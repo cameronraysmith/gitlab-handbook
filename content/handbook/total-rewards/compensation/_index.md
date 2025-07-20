@@ -138,7 +138,7 @@ The Compensation Group is comprised of the CEO, CFO, and Chief People Officer. T
 
 | Approval Type | Approvals Needed | Process |
 | ------------- | ---------------- | ------- |
-| Compensation Requests outside of band (cash/equity) for new hires and current team members | Chief People Officer | [Process Document](https://docs.google.com/document/d/1H9wsq6am4O_Wb5BPDeh8m6cjeR4eBcREQqehB9k01mA/edit#) |
+| Compensation Requests outside of band (cash/equity) for new hires and current team members | Chief People Officer | [Process Document](https://internal.gitlab.com/handbook/people-group/talent-acquisition/compensation-exception-process/) |
 | Approval of Benefit Plan Changes (due to implementation or renewal) | If Under 50k USD, Finance Business Partner (G&A)<br>If 50k-100k USD Finance Business Partner (G&A) and VP, Finance<br>If 100k+ USD Finance Business Partner (G&A), VP, Finance, and CFO | Total Rewards to summarize implementation or renewal details |
 | Final Approval of Annual Compensation Review | Chief People Officer, CFO, and CEO | Total Rewards to present final proposed increases and budgetary impact |
 | Review/approval of Executive and Board Compensation | Chief People Officer and CEO | Total Rewards to present summary of proposal, once approved escalate to Compensation Leadership Development Committee for Final Approval |
