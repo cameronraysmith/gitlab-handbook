@@ -154,7 +154,7 @@ The Senior Director of Strategy and Operations is a [grade 11](/handbook/total-r
 
 #### Senior Director of Strategy and Operations Requirements
 
-- Evidences the ability to seemlessly align cross-functional stakeholders in important initiatives with tradeoffs and
+- Evidences the ability to seamlessly align cross-functional stakeholders in important initiatives with tradeoffs and
 dependencies to achieve project goals
 - Can directly partner with the CEO and other E-Group leaders on projects of importance. Proactively flags areas that need input, and can proactively lead projects
 - Exercises great discretion. Knows when to ask for input, how to effectively work with other team members, and is aware of business sensitivities
@@ -218,7 +218,7 @@ dependencies to achieve project goals
 #### Strategic Technical Partnership Manager for JiHu
 
 - Extends that of the Staff, Principal, or Director level Strategy and Operations
-- Is GitLab's key point of contact with [JiHu](https://about.gitlab.com/blog/2021/03/18/gitlab-licensed-technology-to-new-independent-chinese-company/), an indepedent company in China that is licensed to sell GitLab software
+- Is GitLab's key point of contact with [JiHu](https://about.gitlab.com/blog/2021/03/18/gitlab-licensed-technology-to-new-independent-chinese-company/), an independent company in China that is licensed to sell GitLab software
 - Has experience with B2B and startup tech businesses in China
 - Has a proven ability to manage strategic business alliances and support external groups while coordinating with the internal team, including finance, sales, legal, technical and other team members
 - Has cross-functional and operational experience. This should include direct experience in supporting the operations of different business functions

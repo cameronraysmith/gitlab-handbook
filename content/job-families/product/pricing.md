@@ -90,7 +90,7 @@ The Senior Pricing Manager brings pricing and packaging domain expertise, contri
 
 #### Senior Pricing Manager Responsibilities
 
-- Develop and implement effective pricing strategies for our individal product offerings
+- Develop and implement effective pricing strategies for our individual product offerings
 - Analyze market trends, competitor pricing, and customer data to inform pricing decisions
 - Conduct regular pricing reviews to help create plans for optimization
 - Monitor performance of ongoing initiatives and pricing and packaging changes.
@@ -102,8 +102,8 @@ The Senior Pricing Manager brings pricing and packaging domain expertise, contri
 - Experience in financial analysis and modeling
 - Familiarity in pricing research methodologies, such as conjoint, Van Westendorp, and max diff analysis
 - Strong analytical skills with the ability to interpret complex data and provide actionable insights
-- Comfortable working in an environment of ambiguity, driving towards clarity to acheive results
-- Successful track record of maintaing alignment across key cross functional stakeholders
+- Comfortable working in an environment of ambiguity, driving towards clarity to achieve results
+- Successful track record of maintaining alignment across key cross functional stakeholders
 
 #### Senior Pricing Manager Job Grade
 
@@ -122,7 +122,7 @@ Candidates for this position can expect the hiring process to follow the order b
 
 ### Principal Pricing Manager
 
-The Principal Pricing Manager role builds upon the Senior Pricing Manager role by bringing additional expertise in pricing and packaging strategies, increased influence over strategic pricing decisions, and leading larger cross functional company wide pricing iniatives. This role reports to the [VP of Product Monetization](/job-families/product/product-management-leadership/#senior-director-of-product-monetization).
+The Principal Pricing Manager role builds upon the Senior Pricing Manager role by bringing additional expertise in pricing and packaging strategies, increased influence over strategic pricing decisions, and leading larger cross functional company wide pricing initiatives. This role reports to the [VP of Product Monetization](/job-families/product/product-management-leadership/#senior-director-of-product-monetization).
 
 #### Principal Pricing Manager Responsibilities
 

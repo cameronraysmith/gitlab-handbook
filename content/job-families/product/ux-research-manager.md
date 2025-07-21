@@ -18,7 +18,7 @@ The Manager, UX Research is a [grade 8](/handbook/total-rewards/compensation/com
 
 - Manage a high performing UX Research team.
 - Manage the Research Operations Coordinator by supervising all activities necessary to ensure Research Operations provides efficient support for the UX Research team, and secure compliance
-- Formulate Research Operations strategy to continously improve Research Operations performance
+- Formulate Research Operations strategy to continuously improve Research Operations performance
 - Create an open and collaborative culture based on trust in the UX Research team.
 - Set clear expectations and goals for UX Researchers while holding them accountable for success.
 - Provide clear, actionable feedback and support to develop and grow UX Researchers.
@@ -104,14 +104,14 @@ The Senior Manager, UX Research is a [grade 9](/handbook/total-rewards/compensat
 
 - Create an open and collaborative culture based on trust in the UX Research team.
 - Manage the Research Operations Coordinator by supervising all activities necessary to ensure Research Operations provides efficient support for the UX Research team, and secure compliance
-- **Set Research Operations vision that supports the UX Research vision**, and formulate Research Operations strategy to continously improve ReOps performance.
+- **Set Research Operations vision that supports the UX Research vision**, and formulate Research Operations strategy to continuously improve ReOps performance.
 - Facilitate the creation and execution of UX Research OKRs in collabration with the UX Research team and UX Leadership.
 - Define and manage performance indicators for the UX Research team by actively contributing to the UX Research KPIs on the UX KPIs page in the handbook.
 - Coach UX Research Managers on how to conduct 1:1s, growth, and feedback conversations with their direct reports.
 - Help drive cross-product research by having an awareness of what's happening across all sections through active participation in UX Research peer reviews, UX Forum, and Group Conversations.
 - Actively advocate for UX Research throughout the company, so that the company is aware of what UX Research does, how they do it, and what insights they have delivered.
 - Support UX Research Managers' career development by ensuring: 1) they each have a Career Development Plan in place, 2) there are frequent check-ins on the plan, and 3) when applicable, special projects are being matched to support one's Career Development Plan.
-- Align the way that UX Researchers work with how their cross-functional partners in Product Managment, Product Design, and Engineering prioritize, track, and manage work.
+- Align the way that UX Researchers work with how their cross-functional partners in Product Management, Product Design, and Engineering prioritize, track, and manage work.
 - **Facilitate the creation and execution of UX Research team mission**, lead by example to deliver our mission. **Regularly evaluate** how our team culture matches our mission and adjust accordingly.
 - Facilitate the schedule and content on what the team presents within meetings and events where UX research and/or Research Operations insights are presented out.
 - Stay informed of industry best practices, and help the team to evolve our research practice accordingly.
@@ -194,7 +194,7 @@ The Director, UX Research is a [grade 10](/handbook/total-rewards/compensation/c
 - Identify ways to more efficiently and effectively conduct remote user research, and share those learnings with the wider community.
 - Define and manage [Performance Indicators](/handbook/product/ux/performance-indicators/) for the UX Research team.
 - Independently create and manage [OKRs](/handbook/company/okrs/) for the UX Research team.
-- Align the way that UX Researchers work with how their cross-functional partners in Product Managment, Product Design, and Engineering prioritize, track, and manage work.
+- Align the way that UX Researchers work with how their cross-functional partners in Product Management, Product Design, and Engineering prioritize, track, and manage work.
 - Conduct regular [1:1 meetings](/handbook/leadership/1-1/) with their direct reports and quarterly [skip-level meetings](/handbook/leadership/skip-levels/) with the reports of their direct reports.
 - Provide clear and direct feedback to the people they manage, their own manager, and cross-functional partners when needed.
 - Manage the UX Research budget with oversight from UX leadership.

@@ -33,7 +33,7 @@ As a product manager at GitLab, you are primarily responsible for:
 
 1. Understanding the problem of our users and customers (Sensing Mechanisms)
 1. Defining requirements for a solution that is loved by our users and customers (Product Roadmap & PLG)
-1. Establish plans for your team to realize commericial viability from the product (Aligning Teams with Values)
+1. Establish plans for your team to realize commercial viability from the product (Aligning Teams with Values)
 1. Communicating and enabling adoption of your product area and the entire platform (Thought Leadership)
 
 In addition, as a PM, you also play a critical role in the regular development and operating cadence of GitLab. There are a few specific required tasks that the PMs are directly responsible:
@@ -246,7 +246,7 @@ The Principal Product Manager is a [grade 9](/handbook/total-rewards/compensatio
 
 #### Requirements
 
-Beyond the [base requirements](#base-pm-requirements) and Senior Product Manager Requirements, Prinicipal Product Manager requirements are:
+Beyond the [base requirements](#base-pm-requirements) and Senior Product Manager Requirements, Principal Product Manager requirements are:
 
 - Operational affluence in annual, quarterly, and monthly planning
 - Adept at user journey mapping
@@ -431,7 +431,7 @@ We're looking for product managers that can help us work on the future of develo
 
 #### Requirements
 
-- Experience with import/export/migration features and funcitonality
+- Experience with import/export/migration features and functionality
 - Experience with competitor products
 
 ### Create
@@ -533,7 +533,7 @@ Are you a PM who loves data? Are you interested in being at the nexus of GitLab'
 
 ### Product Analytics
 
-Do you have a passion for ensuring what gets shipped to users is valuable? Are you a Product Manager who has always wanted to build tools that enable other Product Managers and whole organization to make data driven decsions? GitLab's Analytics section will enable different stakeholders (from product, engineering to finance) to answer the key question of DevOps delivery - is what I built valuable to my users?
+Do you have a passion for ensuring what gets shipped to users is valuable? Are you a Product Manager who has always wanted to build tools that enable other Product Managers and whole organization to make data driven decisions? GitLab's Analytics section will enable different stakeholders (from product, engineering to finance) to answer the key question of DevOps delivery - is what I built valuable to my users?
 
 We're looking for a Product Manager to chart GitLab's course in this new stage specifically as we invest in it's key category - Product Analytics.
 
@@ -571,7 +571,7 @@ We're looking for a product manager to mature GitLab Dedicated, GitLab's Enterpr
 #### Responsibilities
 
 - Drive the adoption of GitLab Dedicated
-- Collaborate with Engineering and other teams to build a strong foundation (automated, re-usable, extensible)
+- Collaborate with Engineering and other teams to build a strong foundation (automated, reusable, extensible)
 - Collaborate closely with sales, professional services, support and go-to market teams to scale Dedicated
 - Refine pricing and packaging of Dedicated features
 - Manage P&L statement for the service

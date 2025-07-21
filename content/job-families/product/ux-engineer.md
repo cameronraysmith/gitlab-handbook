@@ -43,7 +43,7 @@ The UX Engineer is a [grade 6](/handbook/total-rewards/compensation/compensation
 
 #### Responsibilities
 
-- **Product knowlege**: Have working knowledge of the group(s) you are assigned.
+- **Product knowledge**: Have working knowledge of the group(s) you are assigned.
 - **Deliverables**: Implementation of design system components and migrations in a secure, well-tested, and performant way. Define best practices to inform how teams design and build across GitLab.
 - **Communication**: Communicate the results of UX activities within your product area to the UX department, cross-functional partners within your product area, and other interested GitLab team-members using clear language that simplifies complexity.
 - **Usability**: Proactively identify both small and large usability issues within your group(s). Incorporate accessibility standards into workflows.
