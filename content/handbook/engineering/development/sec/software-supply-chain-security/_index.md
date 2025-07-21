@@ -48,7 +48,7 @@ Group priorities are reviewed collaboratively with product counterparts and publ
 
 ### Pipeline Security
 
-{{% member-and-role-by-gitlab "fcatteau" "ahuntsman" "cipherboy-gitlab" "dbiryukov"  "iamricecake" "jmallissery" "mgandres" "srajadas" "sroque-worcel" %}}
+{{% member-and-role-by-gitlab "fcatteau" "ahuntsman" "ahuss7" "cipherboy-gitlab" "dbiryukov"  "iamricecake" "jmallissery" "mgandres" "srajadas" "sroque-worcel" %}}
 
 ## Stable Counterparts
 
