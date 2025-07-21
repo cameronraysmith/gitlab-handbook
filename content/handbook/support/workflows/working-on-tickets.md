@@ -107,7 +107,7 @@ the customer's needs and streamline the resolution process:
    details with the customer and review any organizational notes in Zendesk that
    might dictate specific actions or communication methods.
 4. **Adjust Priorities:** If the ticket's priority doesn't align with our
-   [Definitions of Support Impact](https://about.gitlab.com/support/definitions/#definitions-of-support-impact),
+   [Definitions of Support Impact](https://about.gitlab.com/support/#gitlab-support-service-levels),
    discuss and adjust the priority with the customer using the
    `General::Changed priority` macro.
 5. **Prepare for Emergencies:** If the ticket could escalate to an emergency,
@@ -152,7 +152,7 @@ When closing a ticket:
 
 ## Contacting the Customer Success or Account team
 
-Support can connect with the Customer and/or Account team for reasons such as discussing architecture, Professional
+Support can connect with the Customer Success and/or Account team for reasons such as discussing architecture, Professional
 Services, or support collaboration. If escalation is required, follow the
 designated workflow. If no CSM is available, contact the AM, identified in
 Zendesk as `Account Owner`. During FY26Q1 (Feb25-Apr25), APAC are participating in a pilot to reach the CSE (Customer Success engineer) for customers that are `TAM Scale` and don't have a dedicated CSM.  See below if you are in APAC. To involve a CSM or AM, use the following methods:
