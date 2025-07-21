@@ -33,8 +33,8 @@ Please reach out to your aligned People Business Partner (PBP) to engage in the 
 | Aurelia Akpan | Security |
 | Jenny Burns       | Sales - EMEA |
 | Jess Durbin       | Engineering - Core Development, Expansion |
-| Kristina Bullock   |Chief of Staff to the CEO|
-| Kristina Bullock  | Engineering - Customer Support, Infrastructure, Quality |
+| TBD   |Chief of Staff to the CEO|
+| TBD  | Engineering - Customer Support, Infrastructure, Quality |
 | Lauren Tepper     | Sales - AMER, Public Sector, Global Digital, Field Operations  |
 | Brandi McDonald | Sales & Marketing |
 
