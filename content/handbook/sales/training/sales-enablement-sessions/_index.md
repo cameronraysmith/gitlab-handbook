@@ -23,9 +23,6 @@ To see what training is coming soon, view the [Field Enablement Spotlight issue 
 
 | DATE   | TOPIC | SPEAKERS |
 |--------|--------|--------|
-| Jul 3 |   **No Session**      |     |
-| Jul 10 |  Professional Services Update     |  PS Team  |
-| Jul 17 |  GitLab 18.2 Enablement     |  Product Marketing  |
 | Jul 24 |  *No session during the last two weeks of the quarter*   |    |
 | Jul 31 |  *No session during the last two weeks of the quarter*   |    |
 
@@ -36,6 +33,8 @@ To see what training is coming soon, view the [Field Enablement Spotlight issue 
 
 | **Date** | **Topic** | **Public or Private** |
 | ------ | ------ | ------ |
+| 2025-07-17 |  **[GitLab 18.2 Duo Enablement](https://gitlab.highspot.com/items/687935b50bceeadfc5f461d3)**     |  Private  |
+| 2025-07-10 |  **[Maximizing Professional Services Value](https://gitlab.highspot.com/items/686fe4194d23e7ac4fd39622)**     |  Private  |
 | 2025-06-26 |  **[Pipeline Magic: Turning Data into Deals](https://gitlab.highspot.com/items/685d7989eabcc81be123d353)**     |  Private  |
 | 2025-06-16 |  **[GitLab 18.0 Launch Enablement](https://gitlab.highspot.com/items/6850561148d5b77416cf8820)**     |  Private  |
 | 2025-06-12 |  **[Master Working with GitLab Support](https://gitlab.highspot.com/items/684b0383b860240005c2664f)**     | Private  |
