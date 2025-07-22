@@ -157,94 +157,94 @@ The following use cases demonstrate practical applications of AI tools in GitLab
 
 1. Ticket Summarization with ZenDuo
 
-Support Engineers can use [ZenDuo](../../security/customer-support-operations/docs/zendesk/apps/#zenduo) (Duo integration in Zendesk) to automatically summarize long customer tickets. [For example, a complex ticket about token expiry notifications was summarized](https://gitlab.com/gitlab-com/support/support-team-meta/-/issues/6302) into 8 key points with next steps, saving significant time for handovers and reviews.
+   Support Engineers can use [ZenDuo](../../security/customer-support-operations/docs/zendesk/apps/#zenduo) (Duo integration in Zendesk) to automatically summarize long customer tickets. [For example, a complex ticket about token expiry notifications was summarized](https://gitlab.com/gitlab-com/support/support-team-meta/-/issues/6302) into 8 key points with next steps, saving significant time for handovers and reviews.
 
 1. Knowledge Base Article Generation
 
-Support Engineers can use GitLab Duo to generate draft KB articles from Zendesk tickets by:
+   Support Engineers can use GitLab Duo to generate draft KB articles from Zendesk tickets by:
 
-- Passing a KB template to Duo
-- Having it parse the ticket to fill in the template
-- Creating time-effective KB articles with minimal manual effort
+   - Passing a KB template to Duo
+   - Having it parse the ticket to fill in the template
+   - Creating time-effective KB articles with minimal manual effort
 
 1. Ticket Analysis and Insights
 
-Support Engineers can upload entire customer tickets as files to GitLab Duo Agentic Chat/GitLab Duo Workflow to:
+   Support Engineers can upload entire customer tickets as files to GitLab Duo Agentic Chat/GitLab Duo Workflow to:
 
-- Parse ticket data and offer insights
-- Spot details they might have missed
-- Get "another set of eyes" on complex issues
-- Identify patterns across similar tickets
+   - Parse ticket data and offer insights
+   - Spot details they might have missed
+   - Get "another set of eyes" on complex issues
+   - Identify patterns across similar tickets
 
 1. Slack Thread Summarization
 
-Support Engineers can uses an AI tools like GitLab Duo Chat or Claude to summarize long Slack threads, particularly useful for:
+   Support Engineers can uses an AI tools like GitLab Duo Chat or Claude to summarize long Slack threads, particularly useful for:
 
-- CEOC emergency threads with hundreds of messages
-- Reducing 30 minutes of manual reading to seconds
+   - CEOC emergency threads with hundreds of messages
+   - Reducing 30 minutes of manual reading to seconds
 
 1. Code Analysis and Troubleshooting
 
-Support Engineers can use GitLab Duo Chat's Code Explanation feature to:
+   Support Engineers can use GitLab Duo Chat's Code Explanation feature to:
 
-- Understand code paths when they're not developers
-- Identify expected behavior in GitLab codebase
-- Find bugs more efficiently
-- Analyze customer-provided code snippets
+   - Understand code paths when they're not developers
+   - Identify expected behavior in GitLab codebase
+   - Find bugs more efficiently
+   - Analyze customer-provided code snippets
 
 1. Issue and MR Research
 
-Support Engineers can use GitLab Duo Agentic Chat to:
+   Support Engineers can use GitLab Duo Agentic Chat to:
 
-- Search for existing issues or merge requests related to customer problems
-- Find workarounds in long issue discussions
-- Quote specific responses that identify solutions
-- Access GitLab projects, issues, MRs, and documentation
+   - Search for existing issues or merge requests related to customer problems
+   - Find workarounds in long issue discussions
+   - Quote specific responses that identify solutions
+   - Access GitLab projects, issues, MRs, and documentation
 
 1. Customer Communication Enhancement
 
-Support Engineers can use an GitLab Duo Chat or Claude for:
+   Support Engineers can use an GitLab Duo Chat or Claude for:
 
-- Translation of tickets in foreign languages
-- Deciphering difficult to understand customer responses
-- Improving clarity of technical explanations
-- Generating more professional responses
+   - Translation of tickets in foreign languages
+   - Deciphering difficult to understand customer responses
+   - Improving clarity of technical explanations
+   - Generating more professional responses
 
 1. Documentation Creation
 
-Support Engineers can use GitLab Duo Agentic Chat for:
+   Support Engineers can use GitLab Duo Agentic Chat for:
 
-- Auto-generating draft MRs for documentation updates
-- Creating "wire-frame" documentation that can be manually finalized
-- Reacting to "Document this" issues with AI-generated drafts
-- Assisting with doc contributions and improvements
+   - Auto-generating draft MRs for documentation updates
+   - Creating "wire-frame" documentation that can be manually finalized
+   - Reacting to "Document this" issues with AI-generated drafts
+   - Assisting with doc contributions and improvements
 
 1. Log and Data Processing
 
-Support Engineers use GitLab Duo Chat to:
+   Support Engineers use GitLab Duo Chat to:
 
-- Process and summarize logs/data from customer environments
-- Analyze fast-stats output for common problems
-- Parse complex diagnostic information
-- Identify patterns in system logs
+   - Process and summarize logs/data from customer environments
+   - Analyze fast-stats output for common problems
+   - Parse complex diagnostic information
+   - Identify patterns in system logs
 
 1. Workflow Automation with GitLab Duo Workflow
 
-Support Engineers can use GitLab Duo Workflow for:
+   Support Engineers can use GitLab Duo Workflow for:
 
-- Complex multi-step analysis tasks
-- Accessing GitLab's entire codebase, issues, MRs, and documentation
-- Getting comprehensive answers that beat other AI tools in accuracy
-- Handling tasks that require deep GitLab knowledge
+   - Complex multi-step analysis tasks
+   - Accessing GitLab's entire codebase, issues, MRs, and documentation
+   - Getting comprehensive answers that beat other AI tools in accuracy
+   - Handling tasks that require deep GitLab knowledge
 
 1. Training and Onboarding
 
-Support Engineers can use GitLab Duo during:
+   Support Engineers can use GitLab Duo during:
 
-- Duo training modules for Support Engineers
-- Learning GitLab features and troubleshooting
-- Understanding complex customer scenarios
-- Practicing with AI-assisted problem solving
+   - Duo training modules for Support Engineers
+   - Learning GitLab features and troubleshooting
+   - Understanding complex customer scenarios
+   - Practicing with AI-assisted problem solving
 
 These examples show that GitLab Support has deeply integrated AI into their daily workflows, from basic ticket handling to complex technical analysis, significantly improving efficiency and quality of support delivery.
 
