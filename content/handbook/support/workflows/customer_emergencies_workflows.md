@@ -133,6 +133,10 @@ NOTE: 💡Solving emergency tickets will count towards your AQC
 
 - [Customer Events calendar](https://calendar.google.com/calendar/u/0/embed?src=c_8d5a8e9b8c3fc74901bad1799b18e8eafc9e499f7805f9c82f79f9d1e1f9ac4b@group.calendar.google.com)
 
+### Engineering Directory
+
+- [Engineering Directory](https://gitlab-com.gitlab.io/support/toolbox/engineering-directory)
+
 ## Handling Self-managed Emergencies
 
 As the CEOC you will work with the customer along with other Support Engineers to coordinate the resolution of the emergency through the following stages:
@@ -445,6 +449,8 @@ If you are still stuck *and* are having difficulty finding help, contact the [ma
 On rare occasions, you and the manager on-call may decide it's necessary to initiate the [developer escalation process](/handbook/engineering/development/processes/infra-dev-escalation/process/#escalation-process) to get the needed developer input. Keep in mind that the developer who takes the escalation might not be familiar with the aspect of GitLab that is the focus of the emergency, and it can take them time to get up to speed.
 
 To trigger a developer escalation, see [this process outline](/handbook/engineering/development/processes/infra-dev-escalation/process/#process-outline).
+
+You can also refer to the [Engineering Directory](#engineering-directory) to help you identify the relevant teams responsible for the feature or subject area you need help on.
 
 ## Other forms of Emergencies
 
