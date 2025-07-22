@@ -1,6 +1,6 @@
 ---
 title: "Observation Management Procedure"
-description: "This procedure details the  and remediation process for observations."
+description: "This procedure details the remediation process for observations."
 ---
 
 ## Purpose
@@ -38,7 +38,7 @@ graph TD;
 
 ### Observation Workflow Labels
 
-These workflow labels indicate with the observation issue within the lifecycle.
+These workflow labels indicate the observation issue within the lifecycle.
 
 | Label | Description |
 | ------ | ------ |
@@ -61,13 +61,13 @@ Labels in this set are used to categorize issues for metrics and reporting and c
 | RiskRating:: Critical| Risk rating for security compliance observations - Critical|
 | RiskRating:: High| Risk rating for security compliance observations - High|
 | RiskRating:: Moderate| Risk rating for security compliance observations - Moderate|
-| RiskRating::Low | Risk rating for security compliance observations - Low| 
+| RiskRating::Low | Risk rating for security compliance observations - Low|
 | ObservationManager::*** | GitLab team member managing the observation through the [observation phases](/handbook/security/security-assurance/observation-management-procedure/#lifecycle-overview). |
-| Blocked:: Awaiting Remediation Owner Input    | This flags indicates the observation manager is waiting for response from the remediation owner.   |
+| Blocked:: Awaiting Remediation Owner Input    | This flag indicates the observation manager is waiting for a response from the remediation owner.   |
 | Blocked:: Awaiting Observation Manager Input  | This flags the issue for the observation manager on the SecAssurance team                                                                                       |
 | Blocked:: New tool implementation in progress | This flags the issue for pending completion of the new tool                                                                                                     |
 | Upgraded::StORM-Managed                       | This label will be leverage when the observation has been upgraded to a tier 2 risk and will be managed in the StORM program                                    |
-| Upgraded::StORM-Shared                        | This label will be leverage when the observation has been upgraded to a tier 2 risk and remediation is shared by the Security Risk and Security Compliance team |
+| Upgraded::StORM-Shared                        | This label will be leveraged when the observation has been upgraded to a tier 2 risk and remediation is shared by the Security Risk and Security Compliance team |
 | NIST CSF Function:*** | Identifies observations within the NIST CSF function|
 | NIST CSF Category:*** | Identifies observations within the NIST CSF category|
 | seccomp program:***| Identifies which program or external certification is affected by the observation|
@@ -98,7 +98,7 @@ The Observation description should include the who, what, when, where, why, and 
 
 ### Risk Ratings
 
-Tier 3 information system risk ratings are based off the formula below.
+Tier 3 information system risk ratings are based on the formula below.
 
 > Risk Rating = Likelihood x Impact
 
@@ -108,19 +108,21 @@ At GitLab, observations will be rated based on the likelihood the observation ha
 
 | Qualitative <br> Score |  Scoring Guidelines |
 | :--------------------: |  ------------------ |
-| **4** |  The control has observations that have persisted and continue to occur year to year AND/OR the observation noted is associated with the design of the control. |
-| **3** |  The control has had multiple observations in the current fiscal year or prior 9 months, whichever is longer. |
-| **2** |  The observation was identified as a result of management's oversight on the control and may potentially occur again. This is the only observation associated with the control in the current fiscal year or prior 9 months, whichever is longer.    |
-| **1** |  The observation identified is considered to be a one off occurrence for the control as a result of extenuating circumstances. It is unlikely to occur again once remediated. |
+| **4** | **Persistent/Systemic:** The control has recurring observations across multiple years OR the observation stems from a fundamental design flaw in the control. |
+| **3** | **Frequent:** The control has generated multiple observations within the current assessment period (12 months). |
+| **2** | **Occasional:** Inadequate management oversight led to this observation, with potential for recurrence. This is the only observation for this control in the current assessment period.  |
+| **1** |  **Rare:** Isolated incident due to atypical circumstances. Unlikely to recur once addressed. |
 
 #### Determine the impact of the observation
 
-| Qualitative Score | External Audit Impact | Remediation Effort |  Legal & Regulatory Impact | Financial Impact |
-|:----------------:|:---------------------|:-------------------|:-----------------|:-------------------------|
-| **4** | The observation *will* result in a documented finding in the audit. | The observation has remediation effort that requires support at the executive level. |  The observation could directly result in major regulatory action against GitLab. | Loss of $500,000+|
-| **3** | The observation is *likely* to result in a documented finding in the audit. | The observation has remediation effort that requires support at the director level. |  The observation could lead to an investigation or regulatory action. | Loss between $10,000 and $499,999 |
-| **2** | The observation would *likely not* lead to a documented finding in the audit because it is an isolated occurrence. | The observation has remediation effort that requires support at the management level. | The observation could lead to minor regulatory action. | Loss between $1,000 and $9,999 |
-| **1** | The observation would *not* lead to a documented finding in the audit. | The observation was related to extenuating circumstances and requires simple reinforcement of policy/process, no additional management oversight required. |  The observation would not lead to major action by a regulator. | Loss up to $999. |
+*Note: When audit impact and remediation effort scores differ, use the higher score to ensure adequate attention and resources.*
+
+| Qualitative Score | External Audit Impact | Remediation Effort |
+|---|---|---|
+| 4 | **Critical**: *Will* result in a documented audit finding | **Executive-level**: Requires C-suite sponsorship and cross-departmental coordination |
+| 3 | **High**: *Likely* to result in a documented audit finding | **Director-level**: Requires director sponsorship and dedicated resources|
+| 2 | **Medium**: *Not Likely* to result in a documented audit finding | **Manager-level**: Requires management oversight, process updates, and coordination within the department |
+| 1 | **Low**: *Would not* result in audit finding | **Individual Contributor-level**: Simple reinforcement of existing processes or minor procedural clarification |
 
 #### Determining Risk Rating
 
