@@ -514,7 +514,127 @@ If the implementation work is not in the `gitlab-org/` group, a separate interlo
 
 ### GitLab's Product Roadmap R&D Interlock Process
 
-![6 stages of process: feature alignment, R&D alignment discussion, GPM/director review, GTM alignment discussion, VP review, executing](/images/handbook/interlock-process-diagram.png)
+<table>
+    <tr>
+        <th>Stage</th>
+        <th>Steps</th>
+        <th>Outcome</th>
+    </tr>
+    <tr>
+        <td><strong>1. Feature Alignment</strong></td>
+        <td>
+            <ol>
+                <li><strong>PM/EM:</strong> Create epic using the interlock template</li>
+                <li><strong>PM:</strong> Add initial epic description, customer impact, ARR estimates</li>
+                <li><strong>PM:</strong> Apply "Interlock status::Proposal in progress" label</li>
+                <li><strong>PM:</strong> Apply section, stage, group labels</li>
+                <li><strong>PM:</strong> Mention EM and UX on the epic to begin collaboration - agree on initial scope, viability, and UX resource needs</li>
+                <li><strong>UX:</strong> Provide input on design scope and feasibility</li>
+            </ol>
+        </td>
+        <td>
+            <ul>
+                <li>Epic created with initial info</li>
+                <li>Initial identification of P/E-track alignment</li>
+                <li>UX resource needs identified</li>
+                <li>Stage-level alignment</li>
+            </ul>
+        </td>
+    </tr>
+    <tr>
+        <td><strong>2. R&D Alignment Discussion</strong></td>
+        <td>
+            <ol>
+                <li><strong>EM:</strong> Add technical details, assessment, scoping, funding info & due diligence</li>
+                <li><strong>UX:</strong> Add design complexity assessment and resource needs</li>
+                <li><strong>PM/EM/UX:</strong> Collaborate on epic (comments or sync meetings)</li>
+                <li><strong>PM/EM/UX:</strong> Confirm choices and update to "Interlock status::Ready for review"</li>
+                <li><strong>PM/EM:</strong> Add appropriate priority label (P1/P2/P3 or E1/E2/E3)</li>
+                <li><strong>PM:</strong> Mention GPM/Director to request review</li>
+            </ol>
+        </td>
+        <td>
+            <ul>
+                <li>Epic with complete technical and UX assessment</li>
+                <li>P/E priority designation</li>
+                <li>Ready for leadership review</li>
+            </ul>
+        </td>
+    </tr>
+    <tr>
+        <td><strong>3. GPM/Director Review</strong></td>
+        <td>
+            <ol>
+                <li><strong>GPM/Director/UX Director:</strong> Review details on epic</li>
+                <li><strong>GPM/Director/UX Director:</strong> Ask questions via comments</li>
+                <li><strong>GPM/Director:</strong> If approved, update to "Interlock status::GPM/Director approved"</li>
+                <li><strong>GPM/Director:</strong> If not approved, update to "Interlock status::Alternate proposed" and provide feedback</li>
+                <li><strong>PM/EM/UX:</strong> If alternate proposed, address feedback and restart process</li>
+            </ol>
+        </td>
+        <td>
+            <ul>
+                <li>Epic with GPM/Director approval</li>
+                <li>Validated priority level</li>
+            </ul>
+        </td>
+    </tr>
+    <tr>
+        <td><strong>4. GTM Alignment Discussion</strong></td>
+        <td>
+            <ol>
+                <li><strong>PM/PMM:</strong> Review P-track items for external visibility</li>
+                <li><strong>PM/PMM:</strong> Discuss external communication strategy</li>
+                <li><strong>PM/PMM:</strong> Agree on proposed GTM tier (T1/T2/T3)</li>
+                <li><strong>PM:</strong> Add appropriate GTM tier label if applicable</li>
+                <li><strong>PM:</strong> Mention VP to request final review</li>
+            </ol>
+        </td>
+        <td>
+            <ul>
+                <li>Proposed GTM tier assignments (T1/T2/T3)</li>
+                <li>GTM tier labels applied to appropriate epics</li>
+            </ul>
+        </td>
+    </tr>
+    <tr>
+        <td><strong>5. VP Review</strong></td>
+        <td>
+            <ol>
+                <li><strong>VP:</strong> Review epic details and prioritizer assignments</li>
+                <li><strong>VP:</strong> Ask questions via comments</li>
+                <li><strong>VP:</strong> If approved, update to "Interlock status::VP approved"</li>
+                <li><strong>VP:</strong> If not approved, update to "Interlock status::Alternate proposed" and provide feedback</li>
+                <li><strong>PM/EM/UX:</strong> If alternate proposed, address feedback and restart process</li>
+            </ol>
+        </td>
+        <td>
+            <ul>
+                <li>Epic with VP approval</li>
+                <li>Final commitment secured</li>
+            </ul>
+        </td>
+    </tr>
+    <tr>
+        <td><strong>6. Executing</strong></td>
+        <td>
+            <ol>
+                <li><strong>EM:</strong> Updates epic status label to "R&D roadmap status::Executing"</li>
+                <li><strong>EM:</strong> Updates epic with health status labels weekly</li>
+                <li><strong>EM:</strong> Documents any newly identified risks, dependencies as well as timing changes</li>
+                <li><strong>EM:</strong> Links to implementation epics as work begins</li>
+                <li><strong>EM/UX:</strong> Document risks and dependencies as they emerge</li>
+            </ol>
+        </td>
+        <td>
+            <ul>
+                <li>Weekly health status updates</li>
+                <li>Transparent delivery status</li>
+                <li>Early risk identification</li>
+            </ul>
+        </td>
+    </tr>
+</table>
 
 ### When to use this process
 
