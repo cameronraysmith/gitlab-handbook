@@ -1643,19 +1643,17 @@ You will be notified via the Geekbot plug in on slack at 9 AM your local time on
 
 ## Out of Office Process
 
-We follow the processes documented in the [Communicating your time off section](/handbook/people-group/paid-time-off/#communicating-your-time-off) of our handbook page.
+We follow the processes documented in the [Communicating your time off section](/handbook/people-group/paid-time-off/#communicating-your-time-off) of our handbook page. Please follow the below instructions.
 
-Specifically:
-
-1. Add your OOO to [Workday](/handbook/people-group/paid-time-off/#workday)
-1. Notify both your manager and the person covering for you that you will be out of the office. Make sure the person covering for you has details for items to watch or take care of for you while you are OOO.
-1. Add an OOO message for your email. Please ensure you are including a DRI in your OOO email response for people outside the company to contact.
-1. Turn on [Google Calendar's "out of office" setting](https://support.google.com/calendar/answer/7638168?hl=en) (scroll down to "Show when you're out of office") to create an out of office event that will automatically decline new and existing meetings for you. Or, please ensure to manually cancel/decline/reschedule any meetings if you will not be in attendance.
-1. Add an OOO to your Slack profile (this will occur automatically when you submit your OOO to Workday). If you're traveling for an event and not necessarily on PTO/vacation, please ensure you are manually updating your Slack status accordingly.
-1. If your time off was added in Workday, Time off by Deel in Slack will prompt you to add a delegate who will be covering for you. Please fill in this information so it's clear in Slack who people can contact in your absense.
-1. Add an OOO to your GitLab profile and mark yourself as `busy`
-1. If you work in ZIP, please assign assign a delegate by going to ZIP - Settings - Personal Settings - Out of Office.
-1. If you work in Coupa, please [assign a delegate in Coupa](/handbook/business-technology/enterprise-applications/guides/coupa-guide/#how-to-add-a-delegate-in-coupa) so you will not hold approvals while you're enjoying your time off.
+1. WORKDAY: Add your OOO to [Workday](/handbook/people-group/paid-time-off/#workday)
+1. COVERAGE: Notify both your manager and the person covering for you that you will be out of the office. Make sure the person covering for you has all important details needed while you are away.
+1. GMAIL: Add an OOO message for your email. Please ensure you include the contact information of the person covering for you.
+1. ASANA: Go to your Asana settings and toggle on `Set Out of Office` and fill in OOO dates. Then, go to the `About Me` section and specify the dates you are OOO and who can be contacted as your backup support for any reviews, approvals, etc.
+1. GOOGLE CALENDAR: Turn on [Google Calendar's out of office setting](https://support.google.com/calendar/answer/7638168?hl=en) (scroll down to "Show when you're out of office") to create an out of office event that will automatically decline new and existing meetings for you. Or, please ensure to manually cancel/decline/reschedule any meetings if you will not be in attendance.
+1. SLACK: When you submit your OOO through Workday, an OOO notification will automatically be added to your Slack the days you are out. If you're traveling for an event and not necessarily on PTO/vacation, please ensure you are manually updating your Slack status accordingly. If your time off was added in Workday, Time off by Deel in Slack will also prompt you to add a delegate who will be covering for you. Please fill in this information so it's clear in Slack who people can contact in your absense.
+1. GITLAB: Add an OOO to your GitLab profile and mark yourself as `busy`
+1. ZIP: If you work in ZIP, please assign a delegate by going to ZIP - Settings - Personal Settings - Out of Office
+1. COUPA: If you work in Coupa, please [assign a delegate in Coupa](/handbook/business-technology/enterprise-applications/guides/coupa-guide/#how-to-add-a-delegate-in-coupa) so you will not hold approvals while you're enjoying your time off.
 
 ## Field Marketing MR process
 
