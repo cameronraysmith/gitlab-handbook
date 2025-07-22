@@ -23,7 +23,7 @@ Along with this, all celebrants regardless of length of tenure will receive a me
 
 Team members celebrating a GitLab anniversary will have the option to select a custom swag item only available to those celebrating an anniversary. Team members celebrating their one-year anniversary have the option to receive a custom GitLab Tech-Caddy. Those celebrating their three-year anniversary have the option of a branded 3-piece tumbler, pen and notebook set. Folks celebrating their five-year anniversary have the option of a GitLab branded computer backpack. And finally, team members celebrating their tenth-year anniversary have the option of receiving a custom swag package.
 
-No action is required by team members in order to receive these gifts! If you are due an anniversary gift the vendor team, Brilliant, will email you at the beginning of the following month that you are celebrating your anniversary with a specific redemption link. The People Operations team runs a monthly report from Workday looking back to the previous month to identify the eligible team members and share this with the swag vendor.
+No action is required by team members in order to receive these gifts! If you are due an anniversary gift the vendor team, Brilliant, will email you on the day of your anniversary with a specific redemption link. The People Operations team runs a monthly report from Workday during the first week of the new month looking back to the previous month to audit the eligible team members and makes sure all emails were sent out.
 
 #### Redeeming New Hire Swag and Anniversary Swag
 
