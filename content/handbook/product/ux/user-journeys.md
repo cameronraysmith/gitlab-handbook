@@ -58,99 +58,39 @@ Journey map elevation levels connect and inform each other, with micro-level ins
 
 The most effective and informative journey mapping goes beyond assumptions to create user experience maps grounded in real data. It balances research depth with practical needs to generate actionable insights.
 
-### The mapping process
+### Getting started
 
-#### Phase 1: Planning and research setup
+1. Begin by creating an issue using the [User journey issue template](https://gitlab.com/gitlab-org/gitlab/-/issues/new?description_template=User%20Journey).
+    1. Determine who will participate in defining the user journey. You may work async or sync with this team to complete your user journey.
+    1. Identify the fundamentals of your journey such as the job performer, [JTBD](/handbook/product/ux/jobs-to-be-done/), and customer segment.
+    1. Compile research questions, collect existing data, and determine if additional research is needed.
+    1. Map the journey using the [Figjam templates](https://www.figma.com/board/CAw05ogtEWiRrhW48Uqt22/Journey-Mapping-Templates?t=EpYC7EjZOkOQkeUu-6) provided. Review the [journey mapping essentials](#journey-mapping-essentials) section below for steps on how to use the journey map templates.
+    1. Create [actionable insight issues](https://gitlab.com/gitlab-org/gitlab/-/issues/new?description_template=Actionable%20Insight%20-%20Product%20change) for the opportunities identified. Review the [action planning and funnel optimization](#action-planning-and-funnel-optimization) section below for best practices.
+    1. Share your journey in the [#GitLab-user-journeys (internal)](https://gitlab.enterprise.slack.com/archives/C0927BQATJA) slack channel.
 
-**Define your objectives**
+### Journey mapping essentials
 
-- Create a [Research Issue](https://gitlab.com/gitlab-org/ux-research/-/blob/1d435fb36ff8126a3339d935c3a705d3f8bb9c22/.gitlab/issue_templates/Research%20Issue.md) for this project
-- Identify specific questions you want to answer
-- Identify [Jobs to be Done (JTBD)](/handbook/product/ux/jobs-to-be-done/) contained within this user journey. Defining JTBD before user journey mapping ensures you're mapping the right journey by first understanding what users are fundamentally trying to accomplish, rather than just documenting their current process. Without this foundational understanding of the user's core job, you risk creating detailed maps of inefficient or irrelevant workflows instead of designing experiences that truly serve user needs.
-  - A list of existing JTBD exists [here](/handbook/product/ux/jobs-to-be-done/validated-canvases-and-opportunity-scores/).
-  - If the JTBD have not yet been validated, follow the [process to define JTBD](/handbook/product/ux/jobs-to-be-done/jtbd-playbook/). Align with stakeholders on success criteria
-- Determine which customer segments to focus on. These could include, but are not limited to:
-  - **Relationship stage:** Net new customers vs. users joining established groups
-  - **Monetization status:** Paid vs. free users
-  - **Industry context:** Industry/vertical-specific workflows and needs
-  - **Organization size:** Company size considerations (SMB vs. mid-market vs. enterprise)
-  - **User role:** Role-based experiences (GitLab administrators vs. end users)
-  - **User type**: Power users vs. basic users (survey data showed these groups have opposing responses to the same features)
-- Set boundaries for the journey (time span, touchpoints), and based on this and your research questions, determine which [journey map elevation](#journey-map-elevations) is appropriate for your effort.
+1. **Add journey metadata.** Set the stage for the journey by copying necessary content from the user journey issue into the metadata section.
+1. **Create the step-by-step workflow.** Document each step users take to accomplish their selected scenario, keeping steps simple (verb + noun) and arranged chronologically from the user's perspective. Prompt for missing steps, alternative paths, and error scenarios to ensure completeness.
+1. **Group steps into stages.** Group workflow steps into natural stages with clear, action-oriented names that represent what users are trying to accomplish in each phase.
+    - Map user journey stages to funnels that drive first orders (acquisition → trial → purchase), accelerate customer value (onboarding → activation → feature adoption), and enable customer-focused innovation (feedback collection → feature usage → expansion)
+1. **Add additional context.** Fill in the remaining table sections, including who's involved, handoffs, insights, and opportunities. These sections differ depending on the journey map elevation level you chose.
+1. **Link related journeys.** As applicable, add nested journeys to macro and mid maps and parent journeys to mid and micro maps. Nested journeys provide a deeper dive into a particular step of your journey while a parent journey maps one elevation higher. To add a journey preview in Figjam, copy the Figjam link and paste into your Figjam file.
+1. **For micro journeys, add screenshots.** Micro journeys are granular user flows with steps that may be represented by a single screenshot. Include these screenshots for context in your journey map.
+1. **For micro and mid journeys, plot the emotional journey.** Map how users feel throughout the journey using emojis to create an emotional curve, then review where the most significant emotional drops occur and how they correlate with pain points. Emotional journeys are omitted from macro maps because the steps are often too high level to capture one emotion at this elevation.
+1. **Validate your map.** Review your map with your team stakeholders for further feedback. Cross-check insights across different data sources and test your assumptions with additional research if needed.
 
-**Assemble your team**
+### Action planning and funnel optimization
 
-- Include representatives from Product, Design, Engineering, and Customer Support
-- Identify your stakeholders and the roles you’ll ask them to play during the mapping process. These roles may include helping to define scope, key journey touchpoints or research questions, providing existing data, or even participating in research and data collection, or in a workshop.
-
-#### Phase 2: Data collection
-
-**Plan your research approach**
-
-- Identify what data you already have available
-  - Review analytics data for user behavior patterns
-  - Analyze support tickets and customer feedback
-  - Examine survey results and usability testing reports
-  - Collect insights from customer-facing teams
-- A [Journey Mapping Workshop](https://docs.google.com/document/d/1pFjMB3tbegc2v3VgZ7w9gT4w5HzYYu6inqWUkqqOSgo/edit?tab=t.0#heading=h.o6alymjcc5lw) may be employed when you have a lot of data from past research on the journey you are mapping.  Gather stakeholders together and follow the methodology to build out as much of the map as you are able. This will help to uncover touchpoints which need more research, or may result in a complete map.
-  - Map as much of the journey as you can based on existing knowledge, and use new research to fill in gaps or further validate as needed.
-- Determine what new research you need to conduct
-
-**Conduct new research**
-
-- Select the best approach to gather needed data from the various [Research Methods](#research-methodologies) available.
-
-**Document everything**
-
-- Record all data sources and collection methods
-- Note limitations and potential biases in your data
-- Store research materials for future reference
-
-#### Phase 3: Analysis and mapping
-
-**Identify patterns**
-
-- Look for common user paths and behaviors
-- Identify points where users struggle or succeed
-- Note emotional highs and lows in the experience
-- Find differences between user segments
-
-**Create the journey map**
-
-- Use the templates created for GitLab User Journey Mapping
-- Include user actions, thoughts, emotions, and pain points
-- Show touchpoints and interactions with your product
-- Highlight opportunities for improvement
-
-**Validate your map**
-
-- Review findings with research participants when possible
-- Get feedback from customer-facing teams
-- Cross-check insights across different data sources
-- Test your assumptions with additional research if needed
-
-#### Phase 4: Action planning
-
-- Once your Mapping exercise is complete, fill out the Insights Issue Template (link to be added)
-- Post your results, map(s) and findings in our \#GitLab-user-journeys channel
-
-#### Phase 5: Funnel optimization and business impact measurement
-
-**Connect journeys to business objectives**
-
-- Map user journey stages to funnels that drive first orders (acquisition → trial → purchase), accelerate customer value (onboarding → activation → feature adoption), and enable customer-focused innovation (feedback collection → feature usage → expansion)
-- Prioritize journey improvements based on their direct impact on first-order conversion, time-to-value, and product-market fit signals
-
-**Implement measurement and track impact**
-
-- Connect journey improvements to key journey moments that influence first purchase decisions, value realization milestones, and innovation adoption. Collect data from instrumentation or other metrics to show impact, and document improvements.
-
-**Drive continuous optimization**
-
+- Ensure each insight translates into an actionable business opportunity. Create an actionable insights issue for each opportunity.
+- Prioritize journey improvements based on their direct impact on first-order conversion, time-to-value, and product-market fit signals.
+- Collect data from instrumentation or other metrics to show impact, and document improvements.
 - Monitor how journey enhancements affect conversion to first orders, reduce time-to-value, and increase adoption of new features
 - Assess journey optimization contributions to key business objectives, and share success stories demonstrating ROI through improved first-order conversion, faster customer success, and validated innovation direction
 
 ## Research Methodologies
+
+If new research needs to be conducted, select the best approach from below to gather needed data.
 
 ### Quantitative methods
 
