@@ -27,7 +27,7 @@ At GitLab, we take customer success seriously, and our Customer Success Engineer
 
 - Direct interaction with CSEs fostering trust and collaboration.
 
-3\. **[Pooled CSE Model:](/handbook/customer-success/csm/segment/cse/cse-operating-rhythm/#cse-engagement-request-process)**
+3\. **[Pooled CSE Model:](/handbook/customer-success/csm/segment/cse/cse-operating-rhythm/)**
 
 - Collaboration with Account Executives and Renewal Manager on how the customer is adopting the platform, including any potential risks or areas for improvement.
 
