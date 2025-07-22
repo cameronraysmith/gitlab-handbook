@@ -72,10 +72,11 @@ The purpose of the advisory committee is to create cross-functional alignment on
 
 ### Compliance & Reporting
 
-Like all functions at GitLab, transparency is a core focus. Every year GitLab publishes an annual ESG report where we share our approach to managing our key ESG focus areas, provide updates on programs and policies, achievements to date, metrics and targets, and plans for the future.
+Like all functions at GitLab, transparency is a core focus. Every year GitLab publishes an annual sustainability report where we share our approach to managing our key sustainability focus areas, provide updates on programs and policies, achievements to date, metrics and targets, and plans for the future.
 
-* [FY23 ESG Report](/handbook/legal/esg/fy23-esg-report/)
+* [FY25 Sustainability Report](https://res.cloudinary.com/about-gitlab-com/image/upload/v1753130195/cbvd3rruki1ahfl0l9ur.pdf)
 * [FY24 ESG Report](/handbook/company/esg/)
+* [FY23 ESG Report](/handbook/legal/esg/fy23-esg-report/)
 
 The Sustainability team works cross-functionally to prepare GitLab for compliance with ESG regulations.
 
