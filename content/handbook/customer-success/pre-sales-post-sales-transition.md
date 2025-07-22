@@ -9,13 +9,14 @@ As a member of the pre-sales team, closing another successful deal for GitLab, i
 <!-- NOTE: This course probably needs to be checked to ensure it's not conflicting with the new guidelines -->
 Please review this course on [Introducing the Customer Success Manager](https://levelup.gitlab.com/courses/introducing-the-technical-account-manager).
 
-## Engaging a CSM/CSE
+## Engaging a CSA/M/E
 
-Not all accounts qualify for a CSM or CSE. Please view this [internal wiki page](https://gitlab.com/gitlab-com/customer-success/csm/-/wikis/CSM-Segments) with ARR thresholds by sales segment to determine if your account qualifies for either a CSM or CSE.
+Not all accounts qualify for a CSA/M/E.
+In general: CSA/M accounts have Success Tiers attached. CSE managed accounts are above a certain threshold and no Success Tier attached.
 
-To determine if an account already has a CSM assigned, go to the Salesforce account page, scroll to the `Customer Success` section, and see if there is an entry for `Customer Success Manager` (this should be right below the Solutions Architect). If a person is listed there, they are the CSM and you can reach out to them about the account. If `TAM Scale` is listed instead of a person, that means that the account is supported by a CSE. To get a CSE engaged with the account, please reference this [handbook page](/handbook/customer-success/csm/segment/cse/cse-operating-rhythm/#cse-engagement-request-process) on how to request engagement.
+To determine if an account already has a CSA/M assigned, go to the Salesforce account page, scroll to the `Customer Success` section, and see if there is an entry for `Customer Success Manager` (this should be right below the Solutions Architect). If a person is listed there, they are the CSM and you can reach out to them about the account. If `TAM Scale` is listed instead of a person, that means that the account is supported by Success On-Demand (CSE). To get a CSE engaged with the account, please reference this [handbook page](/handbook/customer-success/csm/segment/cse/cse-operating-rhythm/) on how to request engagement.
 
-If you have questions about CSM alignment (either for existing or newly-qualifying customers), please reach out to the CSM Manager supporting that region (see this [handbook page](/handbook/customer-success/csm/csm-manager/#csm-leadership) for details).
+If you have questions about CSM alignment (either for existing or newly-qualifying customers), please reach out to the CSM Manager supporting that region (see this [handbook page](/handbook/customer-success/csm/csm-manager/) for details).
 
 If a customer will be on Dedicated, the account team should notify the CSM Manager they work with and familiarize themselves with the [best practices for engaging CSMs for Dedicated Customers](https://internal.gitlab.com/handbook/customer-success/csm/gitlab-dedicated/) to get them engaged during the pre-sales process.
 
