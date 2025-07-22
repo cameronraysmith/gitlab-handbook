@@ -88,11 +88,12 @@ A list of available training can be found in [Knowledge Base Training Resources]
 
 ## Implementation
 
-We use ZenDesk to create, modify, and  publish knowledge base articles.  Follow the [training to create a knowledge article](https://docs.google.com/document/d/1zEJHhkIxdhYFnOEJrzw3uinXhrvKtvA17Gn7AmZR9yg/edit?tab=t.0#heading=h.4d11fzkgmi1w) IN ZenDesk.
+We use **ZenDesk** to create, modify, and  publish knowledge base articles.  
+Follow the [training to create a knowledge article](https://docs.google.com/document/d/1zEJHhkIxdhYFnOEJrzw3uinXhrvKtvA17Gn7AmZR9yg/edit?tab=t.0#heading=h.4d11fzkgmi1w) IN ZenDesk.
 
 If you are NOT a ZenDesk User, and want to create a knowledge article, you can do so externally!  Follow the process below.
 
-### How to create a knowledge article if you are not in ZenDesk 
+## How to create a knowledge article if you are not in ZenDesk 
 
 Anyone can create a knowledge article- even if you are not in ZenDesk! 
 
