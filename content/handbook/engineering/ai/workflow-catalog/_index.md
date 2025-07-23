@@ -71,7 +71,7 @@ which means our engineers will need to contribute directly to that codebase in p
 **Collaboration Process:**
 
 * Reach out to relevant Duo Agent Platform contacts (listed below) during the planning phase
-* Join their [`#g_duo_workflow`](slack://channel?id=g_duo_workflow) channel
+* Join their [`#g_duo-agent-platform`](https://gitlab.enterprise.slack.com/archives/C07035GQ0TB) channel
 * Follow our [async communication preferences](#communication) by default, but schedule sync meetings
   when needed and ensure key outcomes are documented in GitLab issues
 
