@@ -1,6 +1,6 @@
 ---
 title: Knowledge Base
-description: GitLab Support's Knowledge Base
+description: GitLab Knowledge Base
 ---
 
 The knowledge base (KB) is a repository of solutions to commonly-encountered problems, created and maintained by Support Engineers (SE).
