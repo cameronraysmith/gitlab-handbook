@@ -95,8 +95,6 @@ If you are NOT a ZenDesk User, and want to create a knowledge article, you can d
 
 **How to create a knowledge article if you are not in ZenDesk**
 
-Anyone can create a knowledge article- even if you are not in ZenDesk! 
-
 1. Go to the [Folder and choose a template](https://drive.google.com/drive/folders/1hpHAB51x49bRS1tfUqxiQ56UnlITtFHR)
 2. Create the article using the template and Save the document.
 3. Use the Knowledge Slack Channel [#spt_knowledge-base](https://gitlab.enterprise.slack.com/archives/C07QDCG4AGH) to request the article to be created. Please tag {{< member-by-name "Kirsty Allen" >}} . OR you can Create an ISSUE and Assign to {{< member-by-name "Kirsty Allen" >}} 
