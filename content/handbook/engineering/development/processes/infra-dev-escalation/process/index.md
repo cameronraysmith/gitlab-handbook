@@ -417,17 +417,6 @@ If you have questions about the process, please reach out to `#dev-oncall` in Sl
 
 ### Pagerslack statistics
 
-[Tableau](https://10az.online.tableau.com/#/site/gitlab/workbooks/2225419/views)
-
-{{< tableau height="600px" src="https://us-west-2b.online.tableau.com/t/gitlabpublic/views/PagerslackStats/ofEscalationsperMonth" >}}
-{{< /tableau >}}
-
-{{< tableau height="600px" src="https://us-west-2b.online.tableau.com/t/gitlabpublic/views/PagerslackStats/Responsetime" >}}
-{{< /tableau >}}
-
-{{< tableau height="600px" src="https://us-west-2b.online.tableau.com/t/gitlabpublic/views/PagerslackStats/Percentageofbotescalatedresponses" >}}
-{{< /tableau >}}
-
 ### Notification Settings
 
 To make the First Responder process effective, the engineer on-call must configure their notifications to give them the best chance of noticing and responding to an incident.
