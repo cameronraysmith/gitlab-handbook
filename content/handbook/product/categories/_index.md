@@ -343,12 +343,6 @@ Maybe we should make our features easier to search to replace the section below.
 
 [Monitor stage](/handbook/product/categories/#monitor-stage)
 
-### Other functionality in Engineering Productivity
-
-[Engineering Productivity](/handbook/engineering/infrastructure/engineering-productivity/)
-
-- [GDK](/handbook/engineering/infrastructure/engineering-productivity/gdk/)
-
 ### Other functionality in Developer Experience
 
 [Developer Experience](/handbook/engineering/infrastructure-platforms/developer-experience/)
@@ -358,6 +352,7 @@ Maybe we should make our features easier to search to replace the section below.
 - [GitLab Performance Tool (GPT)](https://gitlab.com/gitlab-org/quality/performance)
 - [Performance Test Data](https://gitlab.com/gitlab-org/quality/performance-data)
 - [Zero Downtime Testing Tool](https://gitlab.com/gitlab-org/quality/zero-downtime-testing-tool)
+- [GitLab Development Kit (GDK)](https://gitlab.com/gitlab-org/gitlab-development-kit)
 
 Internal Customers: [Gitaly](/handbook/engineering/infrastructure-platforms/data-access/gitaly/), [SaaS Platforms section](/handbook/engineering/infrastructure/platforms/), [Infrastructure Department](/handbook/engineering/infrastructure/), [Support Department](/handbook/support/), [Customer Success](/handbook/customer-success/)
 
