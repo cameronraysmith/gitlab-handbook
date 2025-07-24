@@ -303,7 +303,7 @@ To ensure the health and safety of our team members in Germany, and to maintain 
 - [Bullying, Harassment, and Sexual Harassment Policy](https://docs.google.com/document/d/192-0TKUm1x0EmP_SQCnTDOJlDiT_O-O4n7qFFfhWnyA/edit?usp=sharing)
 - [Disciplinary Procedure](https://docs.google.com/document/d/1cTSESXTt1Fn8680AVAcpq1g3wkJ_voFj192ak3rXNcA/edit?usp=sharing)
 - [Grievance Procedure](https://docs.google.com/document/d/1RJ5rWMz_FRiKDOOyAgCn5b4XZkV0dcrKZ82D7etBlUo/edit?usp=sharing)
-- [Protected Disclosure Policy](https://docs.google.com/document/d/1cIRHYLBCKJy2doHcpL4Yg-A4PWaw16IgjWLUCb34OyE/edit?usp=sharing)
+- [Protected Disclosure Policy](https://drive.google.com/drive/folders/1e3EisOUPDKGh4XgjpwOOkrnvW2X8WdAK?usp=drive_link) (This policy is also list on the 'Whistleblowing at GitLab Handbook page' (https://handbook.gitlab.com/handbook/legal/whistleblowing/#country-specific-whistleblower-policies))
 - [Right to Disconnect Policy](/handbook/people-policies/ireland-ltd/right-to-disconnect-policy)
 
 **Health and Safety**
