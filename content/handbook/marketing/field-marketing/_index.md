@@ -1654,6 +1654,7 @@ We follow the processes documented in the [Communicating your time off section](
 1. GITLAB: Add an OOO to your GitLab profile and mark yourself as `busy`
 1. ZIP: If you work in ZIP, please assign a delegate by going to ZIP - Settings - Personal Settings - Out of Office
 1. COUPA: If you work in Coupa, please [assign a delegate in Coupa](/handbook/business-technology/enterprise-applications/guides/coupa-guide/#how-to-add-a-delegate-in-coupa) so you will not hold approvals while you're enjoying your time off.
+1. MDF: If you are an MDF approver, please see handbook details [here](/handbook/marketing/channel-marketing/#pto-process-for-mdf-request-approvers).
 
 ## Field Marketing MR process
 
