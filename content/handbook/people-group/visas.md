@@ -51,6 +51,8 @@ The following list is not exhaustive.
 - Australia Global Talent Employer Sponsored (GTES) Visa
 - Canada CUSMA Visa
 - Japan Highly Skilled Professional Visa
+- Japan Holiday Working Visa
+- Japan J-Find Visa
 - South Korea H1 Working Holiday Visa
 - South Korea D7 Dispatch Visa
 - Singapore S Pass / ONE Pass
