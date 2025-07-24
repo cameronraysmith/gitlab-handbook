@@ -27,8 +27,12 @@ elif [ -n "${CI_PROJECT_ID:-}" ]; then
     echo "MODIFIED_MD_FILES: ${MODIFIED_MD_FILES}"
 elif [ -n "$1" ]; then
     # if $1 exists, locally specified a branch to check against
-    MODIFIED_VALE_FILES="$(git diff --name-only --diff-filter=d "main...$1" | grep '^\.vale' || true)"
-    MODIFIED_MD_FILES="$(git diff --name-only --diff-filter=d "main...$1" | grep '^content/.*\.md$' || true)"
+    if [[ -z ${STARTING_COMMIT+x} ]]; then
+      STARTING_COMMIT="main..."
+    fi
+
+    MODIFIED_VALE_FILES="$(git diff --name-only --diff-filter=d "${STARTING_COMMIT}$1" | grep '^\.vale' || true)"
+    MODIFIED_MD_FILES="$(git diff --name-only --diff-filter=d "${STARTING_COMMIT}$1" | grep '^content/.*\.md$' || true)"
 else
     echo "No branch specified. If testing locally, specify source branch to check against main."
     exit 1
