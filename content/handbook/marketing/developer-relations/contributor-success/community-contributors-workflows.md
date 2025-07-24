@@ -113,6 +113,10 @@ To be completed by a GitLab team member:
 
 The Support team will respond following [this workflow](/handbook/support/license-and-renewals/workflows/self-managed/creating-wider-community-license) within 24 hours.
 
+{{% alert title="Note" color="primary" %}}
+(GitLab team members) You can find a video of this by searching Google Drive [here](https://drive.google.com/drive/u/0/search?q=Wider_EE_Developer_License_Renewal.mov)
+{{% /alert %}}
+
 #### Close
 
 After license is provisioned:
