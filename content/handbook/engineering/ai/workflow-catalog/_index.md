@@ -20,6 +20,11 @@ Depending on the context here are the most appropriate ways to reach out to the 
 * Slack Channel: `#g_workflow_catalog`
 * GitLab group `@gitlab-org/ai-powered/workflow-catalog/engineering` (just engineers)
 
+## What we're working on
+
+Right now, we're working on the first iteration of the Workflow Catalog (the MVP).
+You can track this work in the [MVP epic](https://gitlab.com/groups/gitlab-org/-/epics/17989).
+
 ## How we work
 
 We're just getting started and will be defining how we work as we settle in to the new team.
@@ -29,6 +34,21 @@ Here are some links to get us started:
 * [Issue board](https://gitlab.com/groups/gitlab-org/-/boards/3871464): For all in-flight issues
 * [Team tasks](https://gitlab.com/gitlab-org/ai-powered/workflow-catalog/team-tasks/-/issues): For all non-product related team issues
 * [Async updates](https://gitlab.com/gitlab-org/ai-powered/workflow-catalog/team-tasks/-/issues/?label_name%5B%5D=async%20update)
+
+### DRIs
+
+When working on a large project, we'll split it into epics and issues.
+The Directly Responsible Individual (DRI) for each epic serves as the single point of accountability for that domain.
+The DRI doesn't necessarily do all the work, but owns the success of their epic.
+
+DRI responsibilities:
+
+1. Answer questions about epic status, scope, and technical decisions
+2. Maintain accurate epic and issue descriptions
+3. Monitor and communicate delivery health status
+4. Curate the issue list. Include what's needed and remove what isn't
+5. Keep delivery dates and issue statuses current
+6. Coordinate with other DRIs when work spans multiple epics
 
 ### Communication
 
