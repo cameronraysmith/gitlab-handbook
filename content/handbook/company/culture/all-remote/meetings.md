@@ -77,7 +77,7 @@ This works because of our values, which leads GitLab to hire individuals who enj
 
 #### Record meetings to encourage async participation
 
-You should aim to record all meetings. This allows team members to catch up on what transpired and adds context to notes that were taken during the meeting. Learn more about recording in Zoom in the [Tips and Tricks section of GitLab's Handbook](/handbook/tools-and-tips/zoom/#recording-in-zoom).
+You should aim to record all meetings. This allows team members to catch up on what transpired and adds context to notes that were taken during the meeting. Learn more about recording in Zoom in the [Tips and Tricks section of GitLab's Handbook](/handbook/security/corporate/end-user-services/supported-apps/zoom/zoom-recording).
 
 #### Managing meeting attendance for team members
 
@@ -135,7 +135,7 @@ It's not rude to focus on documentation in a meeting. A surefire way to waste ti
 1. When referencing a team member's name in the meeting agenda, ensure that both the first and last names are displayed. (e.g: When we write the name of the person who is speaking in the agenda, we should write the first and last name or use the tagging feature as a prefix)
 1. For action items, we [go directly to a GitLab issue](/handbook/communication/#start-with-a-merge-request) or [merge request](https://docs.gitlab.com/ee/user/project/merge_requests/). This creates a direct takeaway from the meeting, where ideas are summarized and action can begin immediately. Be sure to add a link the issue or MR in your meeting agenda for reference and completeness.
 1. For optional attendees, or key team members who could not attend the meeting live, tagging them in the resulting GitLab issue(s) enables them to get themselves up to speed and contribute when it is suitable for their schedule.
-1. Record the meeting. You can always delete an unwanted meeting, but you cannot turn back the clock and record a meeting retroactively. This is particularly important if you want to present or wish to have a written transcription of the meeting. Zoom's [Cloud Recording](https://support.zoom.com/hc/en/article?id=zm_kb&sysparm_article=KB0064927) supports [transcription](/handbook/tools-and-tips/zoom#recording-video-transcripts) natively, and [Otter](https://otter.ai) is another popular transcription tool.
+1. Record the meeting. You can always delete an unwanted meeting, but you cannot turn back the clock and record a meeting retroactively. This is particularly important if you want to present or wish to have a written transcription of the meeting. Zoom's [Cloud Recording](https://support.zoom.com/hc/en/article?id=zm_kb&sysparm_article=KB0064927) supports [transcription](/handbook/security/corporate/end-user-services/supported-apps/zoom/zoom-recording/#recording-video-transcripts) natively, and [Otter](https://otter.ai) is another popular transcription tool.
 
 ### 6. Use the right tools
 
