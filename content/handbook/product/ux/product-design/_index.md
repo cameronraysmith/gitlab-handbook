@@ -54,7 +54,7 @@ Product Designers adhere to the [Product Development flow](/handbook/product-dev
 - [Designing with AI](/handbook/product/ux/product-designer/#designing-with-ai)
 - [Design Reach Program](/handbook/product/ux/product-design/design-reach-program)
 
-New GitLab Product Designers should refer to the [Product Designer Workflow handbook page](/handbook/ux/product-design/workflow/) for a comprehensive guide to getting started.
+New GitLab Product Designers should refer to the [Product Designer Workflow handbook page](/handbook/product/ux/product-designer/) for a comprehensive guide to getting started.
 
 ## Product Design Management Workflow
 
