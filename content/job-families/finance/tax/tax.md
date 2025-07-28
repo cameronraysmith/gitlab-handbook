@@ -323,7 +323,7 @@ The Multinational Tax Analyst is a [grade 6](/handbook/total-rewards/compensatio
 
 <secton>
 
-## Director, Global Tax Accounting and Domestic Tax Job Grade 
+## Director, Global Tax Accounting and Domestic Tax 
 
 The Director, Global Tax Accounting and Domestic Tax reports to the VP Tax. 
 
