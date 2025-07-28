@@ -490,7 +490,7 @@ Includes Stage and Group level details
 
 **Performance indicators**
 
-[Engineering PI handbook page](/handbook/engineering/performance-indicators/)
+[Engineering PI internal handbook page](https://internal.gitlab.com/handbook/company/performance-indicators/engineering/)
 
 **Key handbook pages**
 
