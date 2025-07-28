@@ -45,12 +45,9 @@ The following members of other functional teams are our stable counterparts:
 
 ## Metrics and KPIs
 
-These KPIs are a subset of the [Development Department Performance Indicators](/handbook/engineering/development/performance-indicators/).
-
 You can find our dashboards here:
 
 - [Centralized Engineering Metrics](https://10az.online.tableau.com/#/site/gitlab/views/TopEngineeringMetrics_16989570521080/TopEngineeringMetricsDashboard)
-- [Development Department Performance Indicators](/handbook/engineering/development/performance-indicators/)
 
 ## Team OKRs
 
