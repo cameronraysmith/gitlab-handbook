@@ -909,9 +909,9 @@ The below epic is for tracking venues we would like to utilize for future events
 | Region | FM DRI | GitLab User ID | Slack Channel |
 | ------ | ------ | -------------- | ------------- |
 | AMER - FinServ | Beth Parker | `@BParker` | |
-| AMER - Northeast and Southeast| Jonathan Santiago  | `@JonathanSanti`  | |
+| AMER - Northeast and Southeast| Amy Moy | `@amoy1`  | | 
 | AMER - North and Canada  | Julie Wyatt | `@Julie Wyatt` | |
-| AMER - West Coast and Southwest |  Amy Moy | `@amoy1` | |
+| AMER - West Coast and Southwest |  Em Liberato  | `@eliberato` | |
 | AMER - LATAM  |  Amy Moy | `@amoy1` | |
 | AMER - Public Sector | Annatasia DeAngelis and Micaila Gardiner |  `@adeangelis1` `@micailagardiner` | |
 | APJ - APAC/ANZ | Kate Baker | `@kbaker4` | |
@@ -1046,9 +1046,9 @@ The complete list of Marketing Channel Partners are identified in SFDC [here](ht
 | Region | FMM | ESM |
 | ------ | ------ | -------------- |
 | AMER FinServ| Beth Parker | Jay Bahar |
-| AMER Northeast and Southeast| Jonathan Santiago | Jay Bahar |
+| AMER Northeast and Southeast| Amy Moy | Jay Bahar |
 | AMER North and Canada | Julie Wyatt | Jay Bahar |
-| AMER West Coast | Amy Moy | Lisa Cartagena |
+| AMER West Coast | Em Liberato | Lisa Cartagena |
 | AMER Public Sector | Annatasia DeAngelis and Micaila Gardiner | David LaTour |
 | AMER LATAM | Amy Moy | Rodrigo Rios |
 | APJ APAC | Kate Baker and Catherine Chien | SJ Lim |
