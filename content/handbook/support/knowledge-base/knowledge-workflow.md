@@ -11,7 +11,7 @@ The Knowledge Workflow is the process of how information flows through - from cr
 - Draft article is created (using a template)
 - Knowledge Article is **in Progress**
 - The Knowledge Team then reviews the article for accuracy. (Is the formatting correct, are there any spelling errors, do the links work)
-- The article is then ready to be "Reviewed" by a "Technical Reviewer". 
+- The article is then ready to be "Reviewed" by a "Technical Reviewer". (assign the article to a technical reviewr and move to **Awaiting Review**) 
 - The article is Published
 
 Note: 
