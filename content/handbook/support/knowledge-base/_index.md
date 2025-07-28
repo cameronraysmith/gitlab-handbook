@@ -120,7 +120,7 @@ If you are a Light Agent in ZenDesk and would like to **create knowledge article
 - Streamline "Knowledge Centered Service" (KCS), adopting knowledge into the workflow
 Note: Knowledge base articles are dynamically suggested to a user while submitting a ticket.
 
-Knowledge base articles can be found at:
+**Knowledge base articles can be found at**
 
 - [Global support knowledge base](https://support.gitlab.com/hc/en-us/sections/15215649512604-Knowledge-Base)
 - [US Government support knowledge base](https://federal-support.gitlab.com/hc/en-us/sections/29015014994068-Knowledge-Base)
