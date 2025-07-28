@@ -32,13 +32,17 @@ The Code Review group is responsible for the following product categories:
 
 ## Work
 
+### How we work
+
 In general, we use the standard GitLab [engineering workflow](/handbook/engineering/workflow/). To get in touch with the Create:Code Review team, it's best to create an issue in the relevant project (typically [GitLab](https://gitlab.com/gitlab-org/gitlab)) and add the `~"group::code review"` label, along with any other appropriate labels (`~devops::create`, `~section::dev`). Then, feel free to ping the relevant Product Manager and/or Engineering Manager as listed above.
 
 For more urgent items, feel free to use [#g_create_code_review](https://gitlab.slack.com/archives/g_create_code-review) on Slack.
 
-Work on the [GitLab VS Code Extension](https://gitlab.com/gitlab-org/gitlab-vscode-extension) follows a simplified development process. Learn more about it by looking at [CONTRIBUTING.md](https://gitlab.com/gitlab-org/gitlab-vscode-extension/-/blob/main/CONTRIBUTING.md).
-
 [Take a look at the features we support per category here.](/handbook/product/categories/features/#code-review)
+
+### Workflow labels
+
+{{% engineering/workflow-labels "group::code review" %}}
 
 ## Metrics of success
 
@@ -104,7 +108,7 @@ We record our meetings and upload them to the [Create Code Review Playlist](http
 
 #### Code Review Weekly
 
-This is a chance for all members of the Code Review Group to meet to discuss current priorities, blockers, planning, and discuss the [middle of milestone check-in](#middle-of-milestone-check-in).
+This is a chance for all members of the Code Review Group to meet to discuss current priorities, blockers, planning.
 
 The agenda for this meeting is set in advance and anyone can contribute topics. If there are no items on the agenda 30 minutes before the meeting is scheduled to start, we cancel the meeting.
 
@@ -112,15 +116,9 @@ The agenda for this meeting is set in advance and anyone can contribute topics. 
 
 This meeting is focused on collaboration between UX and PM, though all are welcome to attend and contribute.
 
-#### Code Review Performance Round Table
-
-This meeting is for discussing new performance topics, project proposals, and ongoing performance work or concerns.
-
-The [catch-all issue](https://gitlab.com/gitlab-org/create-stage/-/issues/13110) includes the agenda, issue board, and goals.
-
 ## Working with product
 
-Weekly calls between the product manager and engineering managers (frontend and backend) are listed in the "Code Review Group" calendar. Everyone is welcome to join and these calls are used to discuss any roadblocks, concerns, status updates, deliverables, or other thoughts that impact the group. Every 2 weeks (in the middle of a release), a [mid-milestone check-in](#middle-of-milestone-check-in) occurs, to report on the current status of ~"Deliverable"s. Monthly calls occurs under the same calendar where the entire group is encouraged to join, in order to highlight accomplishments/improvements, discuss future iterations, review retrospective concerns and action items, and any other general items that impact the group.
+Weekly calls between the product manager and engineering managers (frontend and backend) are listed in the "Code Review Group" calendar. Everyone is welcome to join and these calls are used to discuss any roadblocks, concerns, status updates, deliverables, or other thoughts that impact the group. Monthly calls occurs under the same calendar where the entire group is encouraged to join, in order to highlight accomplishments/improvements, discuss future iterations, review retrospective concerns and action items, and any other general items that impact the group.
 
 ### Collaborating with other counter parts
 
@@ -137,14 +135,6 @@ Since we support such a large feature set, our team often reviews community cont
 #### Tips and Tricks
 
 For tips, tricks, or quick shell scripts that aren't "ready" or sufficient enough to add to our developer documentation or handbook, we use [the Create stage wiki](https://gitlab.com/groups/gitlab-com/create-stage/-/wikis/home).
-
-### Middle of milestone check-in
-
-{{% include "includes/engineering/midmilestone.md" %}}
-
-### Workflow labels
-
-{{% engineering/workflow-labels "group::code review" %}}
 
 ### Async standup
 
