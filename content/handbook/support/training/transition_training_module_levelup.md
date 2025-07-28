@@ -1,17 +1,13 @@
 ---
-title: Transition training module to GitLab Learn
-description: How to transition a support training module to  GitLab Learn
+title: Transition training module to LevelUp
+description: How to transition a support training module to  LevelUp
 ---
 
-This document covers the process for transitioning existing [GitLab Support training modules](https://gitlab.com/gitlab-com/support/support-training/) to [GitLab Learn](https://gitlab.edcast.com/).
-
-## Requisites
-
-- Complete the GitLab [Learning Evangelist training](https://gitlab.edcast.com/pathways/ECL-f9be1e50-ba17-46b3-af33-731d19b3ffcd).
+This document covers the process for transitioning existing [GitLab Support training modules](https://gitlab.com/gitlab-com/support/support-training/) to [LevelUp](https://levelup.edcast.com/home).
 
 ## Transition template
 
-The following template shows how each element in a Training Module aligns with GitLab Learn components.
+The following template shows how each element in a Training Module aligns with LevelUp components.
 
 ```mermaid
 graph TD;
@@ -19,13 +15,11 @@ graph TD;
     X-->C
     X-->E
 
-    E(Tasks)-->F(GitLab Learn - SmartCards)
-    C(Training Module)-->D(GitLab Learn - Pathways)
+    E(Tasks)-->F(LevelUp - SmartCards)
+    C(Training Module)-->D(LevelUp - Pathways)
+    A(Support Learning Objective)-->B(LevelUp Journey);
 
-    A("Support Learning Objective)-->B(GitLab Learn Journey);
-
-
-    B-->Z(GitLab Learn)
+    B-->Z(LevelUp)
 
     D-->Z
     F-->Z
@@ -33,31 +27,25 @@ graph TD;
 
 ## Transition process
 
-### Step 0 - The Handbook Page
-
-Every training requires its content to be in the handbook; the only exception are trainings with `internal use` only content.
-
 ### Step 1 - Define transition goals
 
-The first step in the transition is to visualize how the training will work on GitLab Learn, what new components will be used, and which limitations you might have.
+The first step in the transition is to visualize how the training will work on LevelUp, what new components will be used, and which limitations you might have.
 
-The key elements to consider in GitLab Learn are:
+The key elements to consider in LevelUp are:
 
-1. Quizzes
+1. **Quizzes**
 
     At the moment, only single or multi-select answer questions are available.
 
-1. Project type SmartCards
+1. **Project type SmartCards**
 
     This smartcard allows the author to request a URL to be given. The functionality is useful for requesting and verifying an issue, such as an access request or pairing issue.
 
-### Step 2 - Create an issue with L&D team for the new pathway
+### Step 2 - Create your Pathway
 
-- [Create an issue](https://gitlab.com/gitlab-com/people-group/learning-development/general/-/issues) with the L&D team using the new pathway template.
+It is recommended to follow the steps listed in the [LevelUp Handbook Page](/handbook/people-group/learning-and-development/level-up/#pathways).
 
-### Step 3 - Create your Pathway
-
-A Training module becomes a pathway in GitLab learn.
+A Training module becomes a pathway in LevelUp.
 
 - Create your pathway
 
@@ -75,13 +63,15 @@ A Training module becomes a pathway in GitLab learn.
 
 ### Step 3 - Create the Smartcards
 
-Tasks become smartcards in GitLab Learn.
+It is recommended to follow the steps listed in the [LevelUp Handbook Page](/handbook/people-group/learning-and-development/level-up/#smartcards).
+
+Tasks become smartcards in LevelUp.
 
 - Select the option to edit the pathway and from there create the smartcards.
 - Any smartcard type can be used.
 - Quizzes are optional but recommended. Depending on how long the training can be, we can have one per section or one halfway through and one in the end.
 - Make sure to set the smartcard as locked, so any smartcard will require the previous one to be completed.
-- Be creative! GitLab Learn offers different smartcard types and also gives room for other tools by allowing `iframes with html`.
+- Be creative! LevelUp offers different smartcard types and also gives room for other tools by allowing `iframes with html`.
 
 ### Step 4 - Test Run
 
@@ -104,6 +94,4 @@ As a collaborator or author, the pathway cannot be fully tested. For this step, 
 
 ## Considerations
 
-- Collaboration in GitLab Learn won't be as flexible as in GitLab, and will depend on `Evangelists` or `Curators` for final updates.
-- The handbook is the single source of truth (SSOT). For this reason, any change to the training must start in its handbook page.
-- A pathway author will be considered as DRI, and must ensure important updates in the training are also present in GitLab Learn as soon as possible.
+- A pathway author will be considered as DRI, and must ensure important updates in the training are also present in LevelUp as soon as possible.
