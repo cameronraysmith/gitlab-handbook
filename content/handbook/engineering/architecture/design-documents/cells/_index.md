@@ -39,6 +39,7 @@ This section links all different technical proposals that are being evaluated.
 
 - Cells Services:
   - [HTTP Routing Service](http_routing_service.md)
+  - [Container Registry Routing Service](container_registry_routing_service.md)
   - [SSH Routing Service](ssh_routing_service.md)
   - [Topology Service](topology_service.md)
   - Planned: Indexing Service
@@ -213,6 +214,7 @@ The Tenant Scale team sees an opportunity to use GitLab Dedicated as a base for 
 - [ADR 014: No clusterwide syncing in Cells 1.0](decisions/014_clusterwide_syncing_in_cells_1_0.md)
 - [ADR 015: Cloud Spanner Region Configuration for Topology Service](decisions/015_spanner_multiregional.md)
 - [ADR 016: Cross Cloud Dependencies](decisions/016_cross_cloud_dependecies.md)
+- [ADR 017: Container Registry Routing Service](decisions/017_container_registry.md)
 
 ## Links
 
