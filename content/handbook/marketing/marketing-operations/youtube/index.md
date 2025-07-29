@@ -118,6 +118,7 @@ You don't need to be worried that something is not of the high enough quality be
 1. We can embed videos if and where they are relevant, for example in docs.
 1. Enhance videos later if we need to ([trim it so it starts immediately](https://support.google.com/youtube/answer/9057455?hl=en), add transcript, extensive description, links to relevant materials).
 1. Follow up later if we need to (rerecord, do an interview).
+1. Please read through the [Don't share secrets](#dont-share-secrets) section before uploading any video to GitLab Unfiltered, to avoid token leak incidents.
 
 ## No extra work
 
@@ -134,6 +135,8 @@ Please note that there is another tab for live videos.
 If you mark a video private when it doesn't need to be, it is be easy to undo: simply mark the video public.
 
 ### Don't share secrets
+
+Starting from July 2025, team members are encouraged to upload videos using [GitLab Vidoe Scanner](https://internal.gitlab.com/handbook/security/product_security/token-leaks/video_scanner/), which is an internal service to help team members mitigate token leak risks in videos published to the GitLab Unfiltered Channel.
 
 Secrets (e.g. access tokens, private keys, passwords, and credentials to systems running on GitLab infrastructure) and GitLab team member personal data (phone numbers, home address) should never be shared in public. Any video that exposes secrets or team member personal data should not be shared as a public YouTube recording.
 
