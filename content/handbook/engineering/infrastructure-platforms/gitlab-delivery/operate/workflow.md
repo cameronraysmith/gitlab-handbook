@@ -1,11 +1,11 @@
 ---
-title: "Self Managed Workflow"
-description: "Overview of how work is performed by Self Managed team."
+title: "Operate Workflow"
+description: "Overview of how work is performed by Operate team."
 ---
 
 ## Overview
 
-The Self Managed team is responsible for installation, upgrades, scaling, migration, and configuration across various deployment methods. Our work often involves:
+The Operate team is responsible for installation, upgrades, scaling, migration, and configuration across various deployment methods. Our work often involves:
 
 1. Responding to both internal and external customer requests
 2. Supporting multiple deployment methods and platforms simultaneously
@@ -85,7 +85,7 @@ flowchart LR
 
 ### Kanban Board Structure
 
-The Self Managed Kanban board would use the following columns, aligned with GitLab's product development workflow:
+The Operate Kanban board would use the following columns, aligned with GitLab's product development workflow:
 
 | Column | Description | WIP Limit |
 |--------|-------------|-----------|
@@ -144,8 +144,8 @@ On the last week's weekly sync meeting every month.
 
 ## Priority definition
 
-Self Managed team uses [infrastructure-wide priority labels](/handbook/product-development/how-we-work/issue-triage/#priority)
-to determine the position in the Kandban columns.
+Operate team uses [infrastructure-wide priority labels](/handbook/product-development/how-we-work/issue-triage/#priority)
+to determine the position in the Kanban columns.
 
 | Priority | Label | Position in Kanban | Action Required |
 |----------|-------|--------------------|-----------------|
@@ -373,7 +373,7 @@ graph LR
 
 Besides the [GitLab product development flow](/handbook/product-development/how-we-work/product-development-flow/#workflow-summary) labels, there are a number of additional **required** labels applied at any time to Epics, issues and merge requests (items):
 
-- `group::Self Managed` - Items specific to, or authored by us.
+- `group::Operate` - Items specific to, or authored by us.
 
 There are also a number of additional **required** labels under certain scenarios:
 
