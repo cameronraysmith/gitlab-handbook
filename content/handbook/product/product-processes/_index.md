@@ -44,7 +44,8 @@ In November 2024 we adjusted our communicated touch points based on feedback fro
 #### Synchronous Product Org Communication Touch Points
 
 - Product All-Team Meeting: We have a quarterly synchronous meeting for the Product Org. As of Nov 2024, we are expanding on the existing content and structure to ensure key strategic updates from each PLT department head are effectively cascading through the organization regularly.
-- Product Key Review: We follow the company wide key-review format which covers key updates to the product division and is shared with cross-functional stakeholders.
+- Product All-Team Get Together: we hold an All-Team get together event once a year, typically at the end of fiscal Q3 or beginning of fiscal Q4. The intent of the All-Team get together is to ensure that each Product division team member across Product Management, UX Research, Product Design, Monetization, Pricing, and Technical Writing functions has the opportunity to have direct face-to-face interaction and engagement with Product Leadership Team (PLT) as well as each other. The goals of this in person event are to promote connection and collaboration that are difficult to create asynchronously due to natural segmentation of day-to-day work streams, and the structure of the event may have team building tracks, as well as one larger “everyone included” activity.
+  - Given the geographic spread of Product division team members, we break the All-Team get together into two discrete events: one in AMER serving team members based in the region, and one in EMEA that serves the team members based in APAC and EMEA. We ask members of PLT to attend both the AMER and EMEA events, and choose locations that (a) offer the lowest overall event + travel costs while (b) optimizing for ease-of-attendance (travel time, visas, etc.) and (c) support the desired outcomes outlined above. 
 
 #### Asynchronous Product Org Communication Touch Points
 
