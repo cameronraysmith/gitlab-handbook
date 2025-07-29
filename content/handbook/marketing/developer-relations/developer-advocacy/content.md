@@ -137,6 +137,10 @@ GitLab Unfiltered YouTube channel:
 - [GitLab Duo Coffee Chat](/handbook/marketing/developer-relations/developer-advocacy/projects/#gitlab-duo-coffee-chat), learning sessions with GitLab Duo and AI.
 - [DevOps with GitLab Duo](https://www.youtube.com/playlist?list=PL05JrBw4t0Krzu4U6gO3tS738hlsQGFz5), learning sessions with GitLab Duo, DevOps and AI.
 
+#### Upload Videos to GitLab Unfiltered channel
+
+Starting from July 2025, team members are encouraged to upload videos to `GitLab Unfiltered` using [GitLab Vidoe Scanner](https://internal.gitlab.com/handbook/security/product_security/token-leaks/video_scanner/), which is an internal service to help team members mitigate token leak risks in videos published to the GitLab Unfiltered Channel. 
+
 #### Vimeo folder
 
 - [Developer Relations](https://vimeo.com/user/115027220/folder/17153021?isPrivate=false) (internal)
