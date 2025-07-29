@@ -44,7 +44,6 @@ In November 2024 we adjusted our communicated touch points based on feedback fro
 #### Synchronous Product Org Communication Touch Points
 
 - Product All-Team Meeting: We have a quarterly synchronous meeting for the Product Org. As of Nov 2024, we are expanding on the existing content and structure to ensure key strategic updates from each PLT department head are effectively cascading through the organization regularly.
-- Product Key Review: We follow the company wide key-review format which covers key updates to the product division and is shared with cross-functional stakeholders.
 
 #### Asynchronous Product Org Communication Touch Points
 
