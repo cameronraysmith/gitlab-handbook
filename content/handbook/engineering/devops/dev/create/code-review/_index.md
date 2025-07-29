@@ -102,6 +102,25 @@ Application Security will be involved in our workflow at the same time that kick
 
 Since we support such a large feature set, our team often reviews community contributions from the wider GitLab community. You're encouraged to give each contributor our version of "[white glove treatment](https://www.merriam-webster.com/dictionary/white-glove)". Providing recognition for their donated time, giving exceedingly helpful reviews, and encouraging them in their contribution are all excellent ways to build a sense of community. If you don't have time to respond to a ping for a review or suggestion, please quickly let the person who pinged you know so they can ping someone else.
 
+### Requests for Help (RFH)
+
+The Code Review group is responsible for responding to [Requests for Help (RFH)](https://gitlab.com/gitlab-com/request-for-help) opened by the Support team.
+These requests are typically to help resolve issues customers are facing.
+
+If non-trivial Support requests reach us via Slack, kindly direct the reporter to open an RFH for our group ([template link](https://gitlab.com/gitlab-com/request-for-help/-/issues/new?issuable_template=SupportRequestTemplate-CodeReview)), for better transparency and efficency in tracking and resolving this type of work.
+
+The RFH workflow is as follows:
+
+1. Follow the common guidance on responsiveness and labelling documented in the [RFH project](https://gitlab.com/gitlab-com/request-for-help).
+1. When an RFH issue is created, the frontend and backend EMs are automatically mentioned. The EMs must triage the issue promptly. The PM may also support with triaging these. Engineers who believe they can be of help can volunteer and assign themselves proactively.
+1. To triage an issue:
+   1. Ask clarifying questions to the issue author.
+   1. Identify if there is any relevant open or closed issue in `gitlab-org/gitlab`.
+   1. Assign the RFH issue to someone on the team, based on domain expertise and/or availability.
+1. EMs regularly check the status of open RFH issues via the [RFH Lifecycle board](https://gitlab.com/gitlab-com/request-for-help/-/boards/9606231?label_name[]=Help%20group%3A%3Acode%20review) or [EM dashboard](https://gitlab.com/gitlab-com/create-stage/code-review-be/-/wikis/EM-dashboard#open-requests-for-help).
+1. RFH issue assignees should surface blockers as soon as any arises.
+1. If an RFH uncovers a common question or a gap in documentation, consider updating relevant handbook pages or documentation to prevent similar future inquiries.
+
 ## Metrics of success
 
 The metrics by which we measure the success of the Code Review category are aligned with our goals for code review, specifically ease of use, love-ability, and efficiency.
