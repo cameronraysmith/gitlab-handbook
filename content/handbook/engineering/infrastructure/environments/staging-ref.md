@@ -13,9 +13,9 @@ Staging Ref is a sandbox environment used for pre-production testing of the late
 
 ### Purpose
 
-- Cover testing needs of Test Platform and Development teams in a production-like environment
+- Cover testing needs of Engineering Department in a production-like environment
 - Admin testing access
-  - Current Staging (`gstg`) has customer data which is a blocker for giving more access to Development and Test Platform teams.
+  - Current Staging (`gstg`) has customer data which is a blocker for giving more access to Engineering teams.
 - Testing different paid tiers
 - Democratizing testing and better test data
 - Better access to test accounts and wider permissions
@@ -130,8 +130,6 @@ As another option you can create an issue in [the access-request project](https:
 
 Note that GitLab configuration changes will be overwritten by a new deployment to the environment. Environment updates can be locked if needed by a request to `@release-managers` in the `#staging-ref` Slack channel.
 
-A simplified process to request SSH access to Staging Ref virtual machines and the GKE cluster is being worked on in [issue#343938](https://gitlab.com/gitlab-org/gitlab/-/issues/343938).
-
 #### Trigger E2E test pipelines
 
 The full or smoke E2E test suite may be triggered on demand in the [staging-ref](https://ops.gitlab.net/gitlab-org/quality/staging-ref/-/pipeline_schedules) project. Results will also be posted to the `#staging-ref` Slack channel.
@@ -187,20 +185,15 @@ link the SAML identity. Use username `gitlab-qa-saml-sso-user1` or `gitlab-qa-sa
 
 ### Future iterations and known limitations
 
-Staging Ref environment has some known limitations that will be worked on:
+Staging Ref environment has some known limitations:
 
-- Test data configuration will be explored ([epic#7020](https://gitlab.com/groups/gitlab-org/-/epics/7020))
-- Configure Shared Runners ([issue#353284](https://gitlab.com/gitlab-org/gitlab/-/issues/353284))
-- Setup Kibana for Staging Ref([issue#351816](https://gitlab.com/gitlab-org/gitlab/-/issues/351816))
-- Configure CustomersDot portal for Staging Ref ([issue#352594](https://gitlab.com/gitlab-org/gitlab/-/issues/352594))
+- Test data configuration ([epic#7020](https://gitlab.com/groups/gitlab-org/-/epics/7020))
+- Shared Runners configuration ([issue#353284](https://gitlab.com/gitlab-org/gitlab/-/issues/353284))
+- Kibana for Staging Ref ([issue#351816](https://gitlab.com/gitlab-org/gitlab/-/issues/351816))
 - Incoming email setup ([issue#348970](https://gitlab.com/gitlab-org/gitlab/-/issues/348970))
-- Configure Unified URL on Staging Ref ([issue#370312](https://gitlab.com/gitlab-org/gitlab/-/issues/370312))
-- Load testing ([issue#344223](https://gitlab.com/gitlab-org/gitlab/-/issues/344223), [issue#344224](https://gitlab.com/gitlab-org/gitlab/-/issues/344224))
-- Increase Staging Ref adoption and gather feedback - ([issue#350744](https://gitlab.com/gitlab-org/gitlab/-/issues/350744))
-- Configure Pages on Staging Ref ([issue#383243](https://gitlab.com/gitlab-org/gitlab/-/issues/383243))
-
-Other outstanding work for Staging Ref is tracked [in GitLab issue tracker](https://gitlab.com/groups/gitlab-org/-/issues/?sort=updated_desc&state=opened&label_name%5B%5D=staging-improvements&label_name%5B%5D=Future&first_page_size=20).
+- Unified URL on Staging Ref ([issue#370312](https://gitlab.com/gitlab-org/gitlab/-/issues/370312))
+- Pages on Staging Ref ([issue#183](https://gitlab.com/gitlab-org/quality/gitlab-environment-toolkit-configs/staging-ref/-/issues/183))
 
 ### Feedback
 
-If you need some additional custom configuration for Staging Ref to be explored or you have other feedback and ideas for improvements, please reach out to [`#eng-allocation-new-staging`](https://gitlab.slack.com/archives/C02BA0YKRUH) Slack channel or add a comment to the feedback [issue#350744](https://gitlab.com/gitlab-org/gitlab/-/issues/350744).
+If you need some additional custom configuration for Staging Ref to be explored or you have other feedback and ideas for improvements, please reach out to [`#staging-ref`](https://gitlab.slack.com/archives/C02LN0K1N3Y) Slack channel or raise an issue in [Staging-Ref GET Config](https://gitlab.com/gitlab-org/quality/gitlab-environment-toolkit-configs/staging-ref).
