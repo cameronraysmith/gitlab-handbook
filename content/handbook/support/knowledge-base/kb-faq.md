@@ -13,6 +13,7 @@ Best Practices:
 
 - Use GitLab Terminology Consistently (Naming Structure).
 - Use Proper [Templates](https://drive.google.com/drive/folders/1hpHAB51x49bRS1tfUqxiQ56UnlITtFHR?usp=sharing) and Structure when creating articles
+- Search articles before creating a new article to avoid having duplicates!
 - Keep articles clear, and focused.
 - Write for Localization (Keep it simple, Write Clearly, and in terms customers can understand/use)
 - Maintain Versions (use a label where appropriate)
