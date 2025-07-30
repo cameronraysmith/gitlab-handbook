@@ -8,6 +8,8 @@ The Knowledge Workflow is the process of how information flows through - from cr
 
 **Create a Knowledge article**
 
+Before Creating a new article, Search the existing knowledge articles to make sure one does not already exist for the issue.
+
 - Draft article is created (using a template)
 - Knowledge Article is **in Progress**
 - The Knowledge Team then reviews the article for accuracy. (Is the formatting correct, are there any spelling errors, do the links work)
