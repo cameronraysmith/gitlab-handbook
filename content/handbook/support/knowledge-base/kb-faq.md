@@ -1,6 +1,6 @@
 ---
 title: FAQ & Best Practices
-description: Common questions and best practice suggestions for partifipating in the Knowledge Base
+description: Common questions and best practice suggestions for participating in the Knowledge Base
 ---
 
 This section is provided to help guide you through Knowledge article best practices, and address frequently asked questions.
