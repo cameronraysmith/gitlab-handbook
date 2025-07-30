@@ -403,23 +403,23 @@ This chart reflects the available signatories for each of GitLab's entities. The
 
 | Entity | Signatory |
 |-------- | -----|
-| GitLab Inc | All Recruiting Leads (Jake Foster, Marissa Farris), Jess Dallmar, Rob Allen, Other People Group Team Members who are employed by Inc. and of the appropriate grade to sign the document. JCLs can be signed by Morgan Wilkins  |
+| GitLab Inc | All Recruiting Leads (Jake Foster, Marissa Farris), Jess Dallmar, Other People Group Team Members who are employed by Inc. and of the appropriate grade to sign the document. JCLs can be signed by Morgan Wilkins  |
 | GitLab Federal LLC    |       Bob Stevens     |
 | GitLab BV Belgium, Dutch & English | Marissa Farris, Jake Foster|
 | GitLab BV, Netherlands | Marissa Farris, Jake Foster|
 | GitLab Canada Corp | Simon Mundy |
-| GitLab France S.A.S. | Jake Foster, Rob Allen |
-| GitLab GK, Japan | Jess Dallmar, Rob Allen & Jack Connors Backup: Simon Mundy|
-| GitLab GmbH | Marissa Farris, Rob Allen |
-| GitLab Iberia S.L (Spain) | Jake Foster, Rob Allen. Backups: Jim Gladen & Simon Mundy |
-| GitLab Ireland LTD | Marissa Farris, Rob Allen, Jake Foster, Jack Connors |
+| GitLab France S.A.S. | Jake Foster|
+| GitLab GK, Japan | Jess Dallmar & Jack Connors Backup: Simon Mundy|
+| GitLab GmbH | Marissa Farris |
+| GitLab Iberia S.L (Spain) | Jake Foster Backups: Jim Gladen & Simon Mundy |
+| GitLab Ireland LTD | Marissa Farris, Jake Foster, Jack Connors |
 | GitLab Israel LTD | Jim Gladen, Simon Mundy|
 | GitLab IT BV | Marissa Farris, Jake Foster, Jack Connors |
-| GitLab PTY Ltd, Australia | Jess Dallmar & Rob Allen, Jack Connors. Backup: Jim Gladen|
-| GitLab PTY Ltd, New Zealand | Jess Dallman & Rob Allen, Jack Connors. Backup: Jim Gladen|
-| GitLab South Korea | Jess Dallmar, Jack Connors & Rob Allen |
-| GitLab Singapore PTE. LTD. | Jess Dallmar, Jack Connors & Rob Allen. Backup: Simon Mundy |
-| GitLab UK Ltd | Marissa Farris, Jake Foster, Rob Allen |
+| GitLab PTY Ltd, Australia | Jess Dallmar, Jack Connors. Backup: Jim Gladen|
+| GitLab PTY Ltd, New Zealand | Jess Dallman, Jack Connors. Backup: Jim Gladen|
+| GitLab South Korea | Jess Dallmar, Jack Connors |
+| GitLab Singapore PTE. LTD. | Jess Dallmar, Jack Connors Backup: Simon Mundy |
+| GitLab UK Ltd | Marissa Farris, Jake Foster |
 | JCLs | Choose signatory from the list above. For the US, Morgan Wilkins can also sign. |
 | PEOs | The Candidate Experience Specialist processing the offer. For JCLs, choose Morgan Wilkins or Marissa Farris |
 
