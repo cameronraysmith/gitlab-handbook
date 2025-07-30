@@ -1,5 +1,5 @@
 ---
-title: "Work Items Custom Status"
+title: "Configurable Work Item Statuses"
 status: ongoing
 creation-date: "2025-02-25"
 authors: [ "@msaleiko" ]
@@ -34,7 +34,8 @@ management.
 
 ## Timeline & status updates
 
-1. Custom Status is the Plan Stage's highest priority in FY26Q2, and we've planned to deliver the first two iterations to General Availability by the 18.2 milestone
+1. Custom Status was the Plan Stage's highest priority in FY26Q2, and we successfully delivered the General Availability release in the `18.2` milestone.
+1. The team is currently working on the MVC2 release which is scheduled for the `18.5` milestone.
 1. Status updates can be derived from the [custom statuses epic](https://gitlab.com/groups/gitlab-org/-/epics/5099)
    and the iteration child epics.
 
@@ -515,68 +516,77 @@ statuses, we refrain from doing so in the forseable future. Specifically we've e
 
 ### Feature flags and licensed feature
 
-We'll use the feature flag `work_item_status_feature_flag` throughout the development of this feature.
-The actor needs to be the root group.
+We use the feature flag `work_item_status_feature_flag` throughout the development of the GA release of the feature.
+This flag is enabled by default in the `18.2` release and is scheduled for removal in `18.4`.
 
-For testing purposes, the feature flag is currently enabled in production for the Plan Stage testing
+For the next release we'll use the feature flag `work_item_status_mvc2` which is disabled by default.
+
+The actor always needs to be the root group.
+
+For testing purposes, all feature flags are enabled in production for the Plan Stage testing
 groups called [gl-demo-premium-plan-stage](https://gitlab.com/gl-demo-premium-plan-stage) and
 [gl-demo-ultimate-plan-stage](https://gitlab.com/gl-demo-ultimate-plan-stage).
 
-We're using [this feature flag rollout issue](https://gitlab.com/gitlab-org/gitlab/-/issues/521286).
+We're using these rollout issues:
+
+1. `work_item_status_feature_flag` [rollout issue](https://gitlab.com/gitlab-org/gitlab/-/issues/521286).
+1. `work_item_status_mvc2` [rollout issue](https://gitlab.com/gitlab-org/gitlab/-/issues/555531).
+
+All work that belongs to other workstreams (for example work item list feature parity) will be hidden behind the workstream specific feature flag.
+Smaller features and general improvements will be released directly.
 
 Since the feature will only be available in Premium and Ultimate tier, we consider it a licensed feature.
 The feature name is `work_item_status`.
-The name differs from the feature flag because we cannot use the same name.
+Feature flag and licensed feature names cannot be the same name.
 
 Status lists on legacy issue boards are managed under a separate licensed feature called `board_status_lists`.
 
 ### Implementation and release plan
 
-We've identified these iterations for this initiative:
+We've identified these releases. We only list must-have requirements here. See the epics for a list of all attached subepics and issues.
 
-#### Iteration 1 (internal dogfooding)
+#### MVC1 (GA)
 
-- [Iteration 1 epic](https://gitlab.com/groups/gitlab-org/-/epics/14793)
-- Implement system-defined status and join model
-- Make the status widget visible on Tasks only
-- Implement status setting and viewing functionality
-- Implement state/status transitions
-- Add `/status` quick action
+We released MVC1 in `18.2` as ["Custom workflow statuses for issues and tasks"](https://about.gitlab.com/releases/2025/07/17/gitlab-18-2-released/#custom-workflow-statuses-for-issues-and-tasks).
+We had a short dogfooding period in our internal `gitlab-org` and `gitlab-com` top level groups.
 
-#### Iteration 2 (GA)
+1. [Iteration 1 (system-defined statuses)](https://gitlab.com/groups/gitlab-org/-/epics/14793)
+   - Implement system-defined status and join model
+   - Make the status widget visible on Tasks only
+   - Implement status setting and viewing functionality
+   - Implement state/status transitions
+   - Add `/status` quick action
+2. [Iteration 2 (custom statuses)](https://gitlab.com/groups/gitlab-org/-/epics/14794)
+   - Implement custom statuses
+   - Expand support to Issues
+   - Board integration (Issues only)
+   - Filter by a single status on legacy issue list views
+   - Status management (create, update, reorder, delete)
 
-- [Iteration 2 epic](https://gitlab.com/groups/gitlab-org/-/epics/14794)
-- Implement custom statuses
-- Expand support to Issues
-- Board integration (Issues only)
-- Filter by a single status on list views (if ready only work item list, else legacy list, no support for legacy epic list)
-- Status management (create, update, reorder, delete)
+#### MVC2
 
-Iteration 2 is the GA release. The `work_item_status_feature_flag` feature flag will be used for internal testing and
-then dogfooding on `gitlab-org` and `gitlab-com`.
+The target milestone for this release is `18.5`.
 
-##### Nice to have
+1. [Iteration 3 (work item list, advanced search an QoL improvements)](https://gitlab.com/groups/gitlab-org/-/epics/17798)
+   - Support status on work item lists, including status badges, filtering, and bulk edit
+   - Advanced search support for faster filtering on work item list
+   - Autocomplete for `/status` quick action
+   - Support status in `gitlab-triage` gem and our internal `triage-ops` automation tooling. This involves adding status to REST APIs.
 
-- Migration from labels to statuses
-
-#### Iteration 3 (fast follow)
-
-- [Iteration 3 epic](https://gitlab.com/groups/gitlab-org/-/epics/17798)
-- Expand support to epics: epic detail view, epic list view, legacy epic board view. If the new board experience becomes available,
-skip implementing the legacy epic board view and focus on the new experience instead.
-
-#### Iteration 4
-
-- [Iteration 4 epic](https://gitlab.com/groups/gitlab-org/-/epics/14795)
-- Customizable status for all work item types
-- Lifecycle management (create, update, assign work item types, delete)
-- Status available on dashboards (more complex because they can be fed by different root namespaces)
-- Calculations for milestone and iteration burndown
+2. [Iteration 4 (multiple lifecycles)](https://gitlab.com/groups/gitlab-org/-/epics/14795)
+   - Lifecycle management (create, update, assign work item types, delete)
+   - Status filtering available on dashboards (more complex because they can be fed by different root namespaces)
 
 #### Future iterations
 
-- [Future iterations epic](https://gitlab.com/groups/gitlab-org/-/epics/16448)
+This is a selection of topics we identified for future iterations.
+[See the epic for all attached issues](https://gitlab.com/groups/gitlab-org/-/epics/16448).
+
+- Expand support to epics: epic detail view, epic list view, legacy epic board view.
+  If the new board experience becomes available, skip implementing the legacy epic board view and focus on the new experience instead.
+- Implement real data migrations for status data instead of mapping when the batched background operations framework (BBO) is finalized.
 - Customize lifecycles / statuses at any hierarchy level (group, subgroup project)
+- Calculations for milestone and iteration burndown
 
 ## Internationalization
 
@@ -642,6 +652,8 @@ view and focus on the new experience instead.
 Statuses that have already been assigned to a work item, have an associated status mapping or are set as one of the default statuses (open, closed, duplicate) in a lifecycle
 can still be updated, but not deleted.
 1. For iteration 2, we will not do any backfilling because we would need to wait for the release after a required stop to finalize the migration. Instead, we will [store the status mappings in the database](https://gitlab.com/gitlab-org/gitlab/-/merge_requests/191822#note_2512770051) when a system-defined lifecycle is converted to a custom lifecycle. Since we also cannot backfill the `work_item_current_statuses` table, we will have fallback logic on the backend so that we return the default status based on state when the associated `CurrentStatus` record is missing.
+1. We won't add support for epics and epic boards in the MVC2 release.
+1. We won't add label to status migration wizard in the MVC2 release.
 
 ## Resources
 
@@ -658,11 +670,11 @@ Please mention the current team in all MRs related to this document to keep ever
 We don't expect everyone to approve changes.
 
 ```text
-@gweaver @nickleonard @donaldcook @ntepluhina @msaleiko @aslota @deepika.guliani @stefanosxan @psimyn @engwan
+@gweaver @nickleonard @donaldcook @ntepluhina @msaleiko @aslota @deepika.guliani @kushalpandya
 ```
 
 Feel free to mention the following people to spread the word:
 
 ```text
-@johnhope @amandarueda @caitlinsteele
+@johnhope @amandarueda
 ```
