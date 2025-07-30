@@ -55,7 +55,7 @@ The minimalistic scope and the stateless nature of the proposed Scanner will ope
 
 * **As a Batch processor**: This is a special case to support [in-storage processing](https://en.wikipedia.org/wiki/In-situ_processing) where the Secret Detection program (+engine) runs where the data resides. This reverse approach is suitable for scan target types having larger data sizes, like source code or job artifacts, to avoid data-transfer costs incurred b/w data storage and scan servers. The primary difference when compared to Embedded mode is that the caller includes the scannable payload within the scan request whereas in Batch mode, the caller points at the scannable payload(s) available at the target host (where the program and data reside), e.g. passing a file path along with the request.
 
-![Batch Mode](/images/engineering/architecture/design-documents/secret_detection/008_scan_mode_batch.jpg "Batch Scan Mode")
+![Batch Mode](/images/engineering/architecture/design-documents/secret_detection/008_scan_mode_batch.png "Batch Scan Mode")
 
 These modes are implemented as Scanner Clients. A `Scanner Client` is a wrapper interface that allows callers to invoke the `Scanner` module. Scanner Clients can be either gRPC service (for distributed processing) or CLI application (for embedded/batch processing).
 
@@ -105,7 +105,7 @@ Processors can be either generic (running on every scan) or conditional (trigger
 
 Here's the illustration representing the internal components of the Scanner:
 
-![Scanner Internals](/images/engineering/architecture/design-documents/secret_detection/008_scan_engine_internals.png "Scanner Internals")
+![Scanner Internals](/images/engineering/architecture/design-documents/secret_detection/008_scanner_internals.png "Scanner Internals")
 
 ### Distribution
 
