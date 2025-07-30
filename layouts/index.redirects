@@ -42,42 +42,6 @@
 # Handbook doesn't use .html style page locations so repoint these
 /*.html /:splat/ 301
 
-# SMB team name updates - remove 2025-07-14
-/handbook/sales/commercial/global_digital_smb/* /handbook/sales/commercial/high_velocity_sales_first_orders/ 301
-/handbook/sales/self-service/ /handbook/sales/high-velocity-sales-fo-team/ 301
-/handbook/sales/self-service/self-service-data/ /handbook/sales/commercial/high_velocity_sales_first_orders/hvs_fo_data_ops/ 301
-/handbook/sales/commercial/gds-feedback/ /handbook/sales/commercial/hvs_fo_feedback/ 301
-/handbook/sales/commercial/handover/ /handbook/sales/commercial/high_velocity_sales_first_orders/ 301
-/handbook/sales/commercial/first-order/ /handbook/sales/commercial/ 301
-/handbook/sales/commercial/activitylogging/ /handbook/sales/commercial/high_velocity_sales_first_orders/ 301
-/handbook/sales/commercial/smb/ /handbook/sales/commercial/high_velocity_sales_first_orders/ 301
-
-# Product Dev flow moved - remove 2025-07-29
-/handbook/product-development-flow/ /handbook/product-development/how-we-work/product-development-flow/ 301
-/handbook/product-development-flow/* /handbook/product-development/how-we-work/product-development-flow/:splat 301
-
-# Non-existent Incubation department - remove 2025-07-29
-/handbook/engineering/development/incubation/ /handbook/engineering/development/ 301
-/handbook/engineering/development/incubation/5-min-production/ https://docs.gitlab.com/cloud_seed/ 301
-/handbook/engineering/development/incubation/ai-assist/ /handbook/engineering/ai/data-science/ai-powered/ 301
-/handbook/engineering/development/incubation/airflow/ https://docs.gitlab.com/ci/yaml/needs/ 301
-/handbook/engineering/development/incubation/apm/ https://docs.gitlab.com/operations/ 301
-/handbook/engineering/development/incubation/cloud-seed/ https://docs.gitlab.com/cloud_seed/ 301
-/handbook/engineering/development/incubation/dependency-firewall/ https://docs.gitlab.com/user/packages/dependency_proxy/ 301
-/handbook/engineering/development/incubation/istio/ https://docs.gitlab.com/charts/installation/tools/ 301
-/handbook/engineering/development/incubation/mlops/ /handbook/engineering/ai/data-science/modelops/ 301
-/handbook/engineering/development/incubation/mlops/* /handbook/engineering/ai/data-science/modelops/ 301
-/handbook/engineering/development/incubation/mobile-devops/ https://docs.gitlab.com/ci/mobile_devops/ 301
-/handbook/engineering/development/incubation/mobile-devops/* https://docs.gitlab.com/ci/mobile_devops/ 301
-/handbook/engineering/development/incubation/monitor-apm/ https://docs.gitlab.com/operations/ 301
-/handbook/engineering/development/incubation/okr/ /handbook/engineering/devops/dev/plan/product-planning/ 301
-/handbook/engineering/development/incubation/no-code/ https://docs.gitlab.com/user/duo_workflow/ 301
-/handbook/engineering/development/incubation/real-time-collaboration/ /handbook/engineering/infrastructure/team/cloud-connector/ 301
-/handbook/engineering/development/incubation/secrets-rotation/ https://docs.gitlab.com/user/application_security/secret_detection/automatic_response/ 301
-/handbook/engineering/development/incubation/self-healing-dependencies/ https://gitlab.com/gitlab-org/gitlab/-/issues/260291 301
-/handbook/engineering/development/incubation/server-runtime/ https://docs.gitlab.com/user/duo_workflow/ 301
-/handbook/engineering/development/incubation/service-desk/ https://docs.gitlab.com/user/project/service_desk/ 301
-
 # Source Code team pages move - remove 2025-08-01
 /handbook/engineering/development/ /handbook/engineering/devops/ 301
 
@@ -161,6 +125,9 @@
 /handbook/product-development/product-development-flow/ /handbook/product-development/how-we-work/product-development-flow/ 301
 /handbook/product-development/product-development-flow/* /handbook/product-development/how-we-work/product-development-flow/:splat 301
 
+# Expansion Engineer page - remove 2025-10-07
+/handbook/engineering/expansion-development/ /handbook/engineering/development/sec/ 301
+
 # Infra library moved - remove 2025-10-10
 /handbook/engineering/infrastructure/library/ https://gitlab.com/gitlab-com/gl-infra/readiness/-/tree/master/library
 /handbook/engineering/infrastructure/library/* https://gitlab.com/gitlab-com/gl-infra/readiness/-/tree/master/library/:splat
@@ -168,5 +135,5 @@
 # Cells project moved - remove 2025-12-22
 /handbook/engineering/infrastructure/cells/ /handbook/engineering/infrastructure-platforms/tenant-scale/cells_and_organizations/ 301
 
-# Expansion Engineer page - remove 2025-10-07
-/handbook/engineering/expansion-development/ /handbook/engineering/development/sec/ 301
+# Triage policy with Duo page moved to docs - remove 2025-12-31
+/handbook/engineering/infrastructure-platforms/developer-experience/development-analytics/create-triage-policy-with-gitlab-duo-workflow-guide/ https://docs.gitlab.com/development/duo_workflow/create_triage_policy_with_gitlab_duo_workflow_guide/ 301
