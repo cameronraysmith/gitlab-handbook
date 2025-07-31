@@ -23,54 +23,6 @@ For more information on email marketing at GitLab, please visit the following pa
 * [Best practices](/handbook/marketing/lifecycle-marketing/email-best-practices/),
 * [Email processes and requests](/handbook/marketing/lifecycle-marketing/email-processes-requests/)
 
-Please reach out to Allie Klatzkin or Alison Lee with any questions.
-
-### Meet the Team
-<!-- DO NOT CHANGE THIS ANCHOR -->
-
-**Allie Klatzkin** _Manager and Team Lead, Lifecycle Marketing_
-
-* **Buyer / User Persona Nurture**: DRI for organization of new content additions to the intelligent nurture, build of new streams within the nurture architecture in collaboration with marketing operations
-* **Action Streams**: Develop and build lifecycle's strategy for interest based action streams
-* **GitLab Ultimate + Duo Enterprise Trial User Campaigns**: DRI for trial nurture, focused on progressing trial users to paid
-* **Calendaring and stakeholder conversations (DRI)**: Lead weekly email calendar conversations to ensure we are prioritizing our email sends per audience
-* **Email Templates**: define needs, organize design, and manage development and testing of new email templates
-* **Email Best Practices, Processes & Optimization**: enable teams across GitLab (mainly Marketing and Sales Dev) on email best practices, as well as streamlining, scaling, and improving email performance
-* **GitLab Corporate Events**: Global templates and scaling process for promoting and following up from corporate events and conferences.
-* **Email point of contact/support**: Reviewing and optimizing AMER & Global events (fmm & corp), campaigns, and newsletter email sends to ensure best practices and compliance with the GitLab brand
-* **Localization**: Owning the translation and localization strategy for email, building new nurtures for prospects
-* **PubSec Nurture**: Rebuild the nurture to educate leads on the value of GitLab for the Public Sector and ultimately generate MQLs
-
-**Alison Lee** _Senior Customer Lifecycle Marketing Manager_
-
-* Customer upsell / cross sell / retention
-* Create and continuously optimize email marketing programs that leverage 3rd party signals (e.g. firmographic or demographic) as well as customer behavior data to drive revenue growth or prevent churn
-* Partner with Customer Success to coordinate marketing and support touchpoints for maximum revenue impact
-* Partner with Marketing Analytics to define customer lifecycle reporting and create dashboards to analyze tests, monitor performance against goals
-* Map GitLab’s customer lifecycle stages and create strategic initiatives for each stage of the customer journey, which include onboarding, expansion, and retention
-* Identify key measurable metrics (SKU upsell, license expansion, churn prevention, etc.) that these lifecycle programs can effectively influence
-* Build and maintain relationships with Product Marketing, Developer Relations, and Sales. Establish feedback loops to ensure messaging in our campaigns is accurate, differentiated, and meaningful to our target personas
-* **Free User Campaigns**: DRI for free user efficiency project, focused on progression of free users to trial to paid
-* **Duo Pro & Duo Enterprise Campaigns**: DRI for email campaigns related to our AI product
-* **Re-engagement nurture**: Develop and implement strategy for re-engagement email nurture
-* **Email point of contact/support**: Reviewing and optimizing AMER & APAC events (fmm) and campaigns sends to ensure best practices and compliance with the GitLab brand
-
-**Christian Baun** _Lifecycle Marketng Manager_
-
-* Manage updates/optimizations to our existing Persona nurture and PubSec nurtures
-* Support localized nurture programs for prospects
-* **Own MM+ transformation of trial nurture**: Pivot self-serve to focus on business trials: optimize for high-value biz trials and reduce wasted spend on low-ROI trials starts with personal emails. 
-* Prospect lifecycle strategy / conversion (enterprise, mm)
-* Manage updates/optimizations to our existing Persona nurture, PubSec nurtures, and FinServ nurtures
-* Ongoing maintenance/optimization of global prospect campaigns post launch (recycled leads nurture, industry nurtures)
-* Support localized nurture programs for prospects
-* Regional/event email reviews for EMEA/APAC
-* Email Templates: manage development and testing of new and existing email templates
-* Epic Conference (formerly DevSecOps World Tour)
-* **Own MM+ transformation of trial nurture**: Pivot self-serve to focus on business trials: optimize for high-value biz trials and reduce wasted spend on low-ROI trials starts with personal emails. 
-* **Email Templates**: manage development and testing of new and existing email templates, using Marketo's builder, or BeeFree
-* **Email point of contact/support**: Reviewing and optimizing EMEA, AMER, and APAC events (fmm) and campaigns sends to ensure best practices and compliance with the GitLab brand
-
 ## Communication
 <!-- DO NOT CHANGE THIS ANCHOR -->
 
