@@ -50,6 +50,44 @@ DRI responsibilities:
 5. Keep delivery dates and issue statuses current
 6. Coordinate with other DRIs when work spans multiple epics
 
+### MoSCoW Prioritization
+
+To effectively prioritize work within our epics, we use the [MoSCoW method](https://en.wikipedia.org/wiki/MoSCoW_method).
+Each issue is assigned one of four labels: [`~MoSCoW::MustHave`](https://gitlab.com/groups/gitlab-org/-/issues/?state=opened&label_name%5B%5D=MoSCoW%3A%3AMustHave&label_name%5B%5D=group%3A%3Aworkflow%20catalog), [`~MoSCoW::ShouldHave`](https://gitlab.com/groups/gitlab-org/-/issues/?state=opened&label_name%5B%5D=MoSCoW%3A%3AShouldHave&label_name%5B%5D=group%3A%3Aworkflow%20catalog), [`~MoSCoW::CouldHave`](https://gitlab.com/groups/gitlab-org/-/issues/?state=opened&label_name%5B%5D=MoSCoW%3A%3ACouldHave&label_name%5B%5D=group%3A%3Aworkflow%20catalog), or [`~MoSCoW::WontHave`](https://gitlab.com/groups/gitlab-org/-/issues/?state=opened&label_name%5B%5D=MoSCoW%3A%3AWontHave&label_name%5B%5D=group%3A%3Aworkflow%20catalog).
+This framework helps us distinguish between work that must ship versus features that may be deferred, and provides clear guidance on what to work on next.
+You can see this prioritization on our [MoSCoW board](https://gitlab.com/groups/gitlab-org/-/boards/9470048?label_name[]=group%3A%3Aworkflow%20catalog)
+
+#### Must Have
+
+Issues labeled **Must Have** are critical requirements that must be completed before we can consider the feature complete.
+These represent the minimum viable functionality and should always be the highest priority.
+
+**When to pick up:** These issues should be tackled first and are never optional.
+
+#### Should Have
+
+Issues labeled **Should Have** are important features that we aim to ship with the main feature.
+However, they can be cut if we need to reduce scope to meet deadlines.
+These represent valuable functionality that significantly improves the user experience.
+
+**When to pick up:** Only after all Must Have issues are completed, assigned, or blocked.
+
+#### Could Have
+
+Issues labeled **Could Have** are nice-to-have features that would enhance the product but aren't essential for the current release.
+These are typically features where we're unsure how much work they'll require or how much value they'll provide.
+They're more likely to be included in future iterations, used as onboarding tasks for new team members, or handled by community contributions.
+
+**When to pick up:** Only when you need something small to fill a gap and can see a quick path to completion.
+
+#### Won't Have
+
+Issues labeled **Won't Have** represent features or requests that we've decided not to implement for this release (or potentially ever).
+Rather than closing these issues immediately, we tag them for clarity and keep them as a record of conscious decisions.
+This helps distinguish between "completed" and "deliberately not pursued."
+
+**When to pick up:** Never. These issues serve as documentation of our decisions rather than actionable work items.
+
 ### Communication
 
 The Workflow Catalog Team communicates based on the following guidelines:
