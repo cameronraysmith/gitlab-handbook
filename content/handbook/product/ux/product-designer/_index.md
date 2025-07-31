@@ -174,7 +174,7 @@ We prioritize [asynchronous](/handbook/values/#bias-towards-asynchronous-communi
 
 #### Who to include in design reviews
 
-Deteermining who to include in a design review can be challenging. Here are some guidelines:
+Determining who to include in a design review can be challenging. Here are some guidelines:
 
 - **Stage group**: Your Product Manager, Engineering Manager, Frontend Engineers, and Product Design Manager should always have opportunities to review and provide feedback. Include them in the issue for ongoing collaboration.
 - **Designers**: Engage peer designers within your Section at any phase of the design process.
