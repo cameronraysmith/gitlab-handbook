@@ -165,7 +165,8 @@ We will set functional sourcing rate % goals that align to the business needs an
 | Tag      | Description |
 | ----------- | ----------- |
 | Project Fig      | Searches focused toward candidates that may identify as women globally       |
-| Project Maple      | Searches focused toward candidates that may identify as one of our race/ethnicity URGs (Underrepresented Groups: Black or Hispanic/Latino, Indigenous/native Alaskan, Hawaiian/Pacific Islander) in the United States       |
+| Project Maple      | Searches focused toward candidates that may identify as one of our race/ethnicity URGs (Underrepresented Groups: Black or Hispanic/Latino, Indigenous/native Alaskan, Hawaiian/Pacific Islander) globally       |
+| Project Spruce      | Searches focused toward candidates across LGBTQ+ communities, Veterans, and team members aligned with GitLab’s [DNA strategy](https://about.gitlab.com/diversity-inclusion-belonging/#inclusion-by-design)—those with disabilities, neurodivergent identities, and accessibility needs globally.        |
 
 **Calculation of the Metric**: We will measure this throughout the course of the quarter at an individual, team, and functional level. Each quarter, along with our hiring and starts goals, our Talent Acquisition Directors will set sourcing rate % goals for their teams. These goals will be influenced by our aspirational hiring rate % goals per function, health of our pipelines and domain. These goals are a [key performance indicator] (https://internal.gitlab.com/handbook/people-group/talent-acquisition/key-performance-indicators/) for our team members and progress to goal is housed in our Tableau Productivity Dashboard.
 
