@@ -975,31 +975,15 @@ FMMs will need to keep a close eye on the time. Notify the team and the next pre
 
 ### Post-Event
 
-**DRI: FMM**
-
-- Close out reporting
-- Raffle award closing
-- Close issue
-- Deactivate Marketo registration campaigns
-  - Under "Schedule" on the `01a Registration Flow (single timeslot)` or `01b Registration Flow (Multi-timeslot)` smart campaign, click `Deactivate` once the webcast has completed.
-
-#### Logging in to the Zoom Webcast Account
-
-For many post-event tasks, you must be logged in to the Field Marketing Zoom Webcast account. To do this:
-
-- Navigate to zoom.com on your web browser
-- Click on `My Account` which will log you into your personal Zoom account
-- Click on your account picture at the top right hand corner
-- Click `Sign Out`
-- Click `Sign In` and utilize the `Zoom Webcast Login` that is saved in the Marketing 1pass
-- You will then be signed in to the Zoom Webcast Account
-- Remember to log out of the Zoom Webcast Account when you are done and sign back in to your personal Zoom account
-
 #### Downloading the Recording from Zoom
 
 **DRI: FMC**
 
-- Please see [this section](/handbook/marketing/field-marketing/field-marketing-owned-virtual-events/#downloading-the-recording-from-zoom) for detailed instructions on how to download a Zoom recording.
+- Please follow detailed instructions in the Workshop/Webcast section of the Asana project.
+
+#### Virtual Workshop Recordings gdrive
+
+- Per the instructions in the Asana project, the FMC will upload the workshop recording to the [Virtual Workshop Recordings gdrive](https://drive.google.com/drive/u/0/folders/1JRy7d-_9iPhOd9KaDyHFVVIjY9twYR3U) for future internal team reference.
 
 #### Closing out Workshops
 
