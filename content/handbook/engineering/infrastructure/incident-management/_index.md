@@ -89,6 +89,31 @@ These are the specific teams that staff the incident response roles or provide a
 | **Infrastructure Liaison** | Communicates with executive team for S1 incidents | All environments | A [grade 10+](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades) member of Infrastructure. |
 | **IM Coordinator** | Coordinates IMOC coverage and onboarding | GitLab.com | A single person dedicated to this function in the Infrastructure department |
 | **EOC Coordinator** | Maintains EOC quality of life and confidence | GitLab.com | A single person dedicated to this function in the Infrastructure department |
+| **Subject Matter Expert (SME)**| Engineers with specific knowledge who can be brought in to support during incidents | GitLab.com / Dedicated | Specific engineers |
+
+### Response Team Tiers
+
+There are different tiers for on-call rotations.
+
+#### Tier 1
+
+The first responders to an incident. Usually paged by the system.
+
+#### Tier 2
+
+Provide subject matter expertise when required. Usually paged by a Tier 1 rotation team-member.
+
+To read more about the setup and expectations of a Tier 2 rotation, please see the related page on [tier 2 on-call](/handbook/engineering/infrastructure/incident-management/tier2-oncall) for more details.
+
+To page a Tier 2 team, use `/inc escalate` in Slack and choose the team you'd like to contact.
+
+#### Best Effort Rotations
+
+Some systems use a best-effort rotation rather than an on-call system. For example, the Release Managers rotation is best effort where a pair of engineers are on duty for a week at a time.
+
+Best effort rotations do not have an SLA and lack of response will not lead to an incident. 
+
+The decision to use a best effort rotation should center around the on-call requirements rather than the size or nature of the team.
 
 ## Role-Team Mapping
 
@@ -285,12 +310,6 @@ Responsibilities of this role:
 4. Facilitate larger changes regarding incident management through coordination and priority setting with other teams inside of SaaS Platforms.
 
 The EOC Coordinator will work closely with the Ops Team on core on-call and incident management concerns, and engage other teams across the organization as needed.
-
-## Tier 2 Oncall
-
-Tier 2 on-calls are established to provide subject matter expertise when required. Additional teams may be added when appropriate.
-To initiate onboarding of a new tier 2 team, follow the guidelines in [Tier 2 Oncall Onboarding for teams](/handbook/engineering/infrastructure/incident-management/tier2-oncall-onboarding)
-To page a Tier 2 team, use `/inc escalate` in Slack and choose the team you'd like to contact.
 
 ## References
 
