@@ -40,11 +40,11 @@ Escalations are rare, but it's still important to have a plan to respond to requ
 
 ### Holiday Coverage and Team Events
 
-The rotation leader must plan coverage for Monday through Friday only. **Weekend coverage is not required during the pilot program.**
-
-Individual team members are not required to work on public holidays in their region, even if they fall on a weekday. Team members must notify the rotation leader of their holidays and the team member should arrange their own coverage swap.
+At certain times of year there are fewer people available to be on-call.
 During these times, the rotation leader needs to plan for how to continue to provide coverage.
 
-For the Pilot program, we are focusing on providing coverage for ordinary working days. This means the rotation owner needs to consider times when many holidays are grouped together and team members are likely to take PTO at the same time around those public holidays.
+#### Specifics regarding the Pilot Program
+
+Team members are not required to work on public holidays in their region, even if they fall on a weekday. Team members must notify the rotation leader of their holidays and the team member should arrange their own coverage swap.
 
 To clarify, the Pilot program does not need to provide weekend or public holiday cover. But if you have team members available in regions where it is not a public holiday, you should arrange your rotation to take this into account.
