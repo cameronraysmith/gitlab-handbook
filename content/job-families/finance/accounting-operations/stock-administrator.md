@@ -5,6 +5,14 @@ description: "Responsible for administering GitLab's equity incentive program wh
 
 ## Levels
 
+| Role                                                | Grade |
+| ----- | ----- |
+| Senior Director, Stock Administration | Level 11 |
+| Director, Stock Administrator | Level 10 |
+| Stock Administration Manager | Level 8 |
+| Senior Stock Administrator | Level 7 |
+| Stock Administrator | Level 6 |
+
 ## Stock Administrator
 
 ### Stock Administrator
@@ -110,7 +118,7 @@ The Stock Administration Manager is a [grade 8](/handbook/total-rewards/compensa
 
 ### Director, Stock Adminstrator
 
-The Director, Stock Adminstrator reports to the VP, Cash Management.
+The Director, Stock Adminstrator reports to the VP, Accounting Operations
 
 #### Director, Stock Adminstrator Job Grade
 
@@ -152,7 +160,7 @@ The Director, Stock Adminstrator is a [grade 10](/handbook/total-rewards/compens
 
 ### Senior Director, Stock Adminstrator
 
-The Senior Director, Stock Adminstrator reports to the VP, Cash Management.
+The Senior Director, Stock Adminstrator reports to the VP, Accounting Operations.
 
 #### Senior Director, Stock Adminstrator Job Grade
 
