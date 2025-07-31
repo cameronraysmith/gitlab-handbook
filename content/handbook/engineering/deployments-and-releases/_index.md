@@ -137,12 +137,12 @@ types.
            Currently Commercial Dedicated is the only SaaS platform that
            is replicated using GitLab Geo.
 
-          | Service Ping Attribute       | Value                       |
-          |------------------------------|-----------------------------|
-          | `installation_type`          | `gitlab-cloud-native-image` |
-          | `gitlab_dedicated`           | `true`                      |
-          | `gitlab_environment_toolkit` | `true`                      |
-          | Autonomous System (ASN)      | Amazon                      |
+           | Service Ping Attribute       | Value                       |
+           |------------------------------|-----------------------------|
+           | `installation_type`          | `gitlab-cloud-native-image` |
+           | `gitlab_dedicated`           | `true`                      |
+           | `gitlab_environment_toolkit` | `true`                      |
+           | Autonomous System (ASN)      | Amazon                      |
 
         1. **US Public Sector** `~deployment-type:saas-dedicated-uspubsec`
 
