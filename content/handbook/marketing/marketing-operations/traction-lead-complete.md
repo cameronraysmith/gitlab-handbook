@@ -12,6 +12,7 @@ twitter_creator: '@gitlab'
 - Contact routing workflow
 - Account routing workflow
 - Lead routing request or question?
+- How to Reassign a lead
 - Traction Lead Flow update process
 
 ## Overview
@@ -34,7 +35,7 @@ GitLab collaborates with Channel Partners to develop co-marketing campaigns incl
 
 ### Partner Sponsored Event
 
-GitLab allows Channel Partners to sponsor our owned events. Traction completes the following steps when it recognizes a new campaign member is associated with a [partner sponsored event](/handbook/marketing/marketing-operations/campaigns-and-programs/#partner-sponsored-event):
+GitLab allows Channel Partners to sponsor our owned events. Traction completes the following steps when it recognizes a new campaign member is associated with a [partner sponsored event](/handbook/marketing/channel-marketing/#partner-sponsored-events):
 
 1. Reviews the lead fields for  `Lead Acquisition Source` = `Partner Sponsored Event` and `Vartopia Partner Account` is not empty
 1. Checks the lead fields for  `[Vartopia] Recalled Date` is empty and `Partner Recalled` equals `False`
@@ -43,7 +44,7 @@ GitLab allows Channel Partners to sponsor our owned events. Traction completes t
 
 ### MDF Campaign
 
-Traction completes the following steps when it recognizes a new campaign member is associated with a [MDF campaign](/handbook/marketing/marketing-operations/campaigns-and-programs/#partner-only-campaigns---mdf-funded):
+Traction completes the following steps when it recognizes a new campaign member is associated with a [MDF campaign](/handbook/marketing/channel-marketing/#mdf-campaigns):
 
 1. Reviews the campaign field for `Will there be MDF funding` = `Yes` and lead field for `Vartopia Partner Account` is not empty.
 1. Checks the lead fields for  `[Vartopia] Recalled Date` is empty and `Partner Recalled` equals `False`
@@ -52,7 +53,7 @@ Traction completes the following steps when it recognizes a new campaign member 
 
 ### Free Trial Campaign
 
-Traction completes the following steps when it recognizes a new campaign member is associated with a [free trial campaign](/handbook/marketing/marketing-operations/campaigns-and-programs/#trials-from-partners):
+Traction completes the following steps when it recognizes a new campaign member is associated with a free trial campaign:
 
 1. Reviews the campaign name if it starts with  `Partner - Trial` and the lead field for `Vartopia Partner Account` is not empty.
 1. Checks the lead fields for  `[Vartopia] Recalled Date` is empty and `Partner Recalled` equals `False`
@@ -61,7 +62,7 @@ Traction completes the following steps when it recognizes a new campaign member 
 
 ### Joint Partner Campaign
 
-Traction completes the following steps when it recognizes a new campaign member is associated with a [joint partner campaign](/handbook/marketing/marketing-operations/campaigns-and-programs/#joint-gitlab-and-partner-events):
+Traction completes the following steps when it recognizes a new campaign member is associated with a [joint partner campaign](/handbook/marketing/channel-marketing/#joint-gitlab-and-partner-campaigns):
 
 1. Reviews the campaign fields for `Is a Channel Partner Involved?` = `Yes` and  `Campaign Member Status` with regards to partner engagement, and the lead field for `Vartopia Partner Account` is not empty.
 1. Verifies the campaign member is not actively worked by GitLab, thus `Person Status` is not `Accepted`, `Qualifying` nor `Qualified`, or `Actively Being Sequenced` = `False`. <br>
@@ -100,6 +101,19 @@ Lead volume low? Receiving leads from an account or territory you're not assigne
 ### General questions
 
 Open a [Marketing Operations issue](https://gitlab.com/gitlab-com/marketing/marketing-operations/-/issues/new) following the format in the issue template.
+
+### How to reassign a lead step by step
+
+1. Update [Admin] Company Address Country. You will need to update the [Admin] Company Address Source field before the country field will save. 
+2. Check the box for Re-run Traction Complete. Save the lead.
+3. Refresh - the lead should now be reassigned. 
+
+Notes:
+
+- The lead will be assigned based on round robins for that region. 
+- This will only work for MQL reassignment- it will not work for HP leads. 
+- This will not work if the lead is matched to an account where there is a BDR assigned ( in APJ) and marked as Actively Working (EMEA & AMER). 
+- Remember that the '[Admin] Company Address Country' also affects account and opportunity routing so don’t update the country unless you are sure of where it is. 
 
 ## Traction Lead Flow Update Process
 

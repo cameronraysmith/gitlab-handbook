@@ -177,6 +177,7 @@ Here is the list of fields that are blocked during a non-trusted import. If you 
 
 - First Name
 - Last Name
+- Job title
 - Company
 - Country
 - City
