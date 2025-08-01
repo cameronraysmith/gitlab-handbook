@@ -508,7 +508,7 @@ as aligned with the upstream Kubernetes release cycle, though slightly behind fo
 
 [GitLab Dedicated](https://docs.gitlab.com/subscriptions/gitlab_dedicated/) operates upon GET as a stepping stone, deploying cloud-native hybrid environments.
 These Dedicated environments can quickly implement supplemental functionality through the use of cloud-native components, provided that the support for them has been integrated into GET.
-Generally speaking, Dedicated can enabled and scale components in alignment with customer usage.
+Generally speaking, Dedicated can enable and scale components in alignment with customer usage.
 It is important to the Dedicated use case that cloud-native is a distinct focus of product delivery.
 
 [GitLab Dedicated for Government](https://docs.gitlab.com/subscriptions/gitlab_dedicated_for_government/) takes this one step further,
