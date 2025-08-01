@@ -82,3 +82,11 @@ In general, we prefer to have more items than we can fit into the agenda, and th
 ## CTO Tech Lead Summit
 
 This is an annual event that we try to host in-person, but will host remote participation as required for individuals to be able to participate. These events are focused on the technical challenges the org is undergoing with invitations that include all identified decision makers as determined by the agenda. The agenda is put together by our Principal+ individual contributors and the CTO.
+
+## CTO Reviews
+
+Periodically, the CTO will ask for a review with team members working on critical programs and initiatives. The reviews allow the CTO to understand the current state and plans in each particular area, dive deeper into details to provide strategic guidance and technical direction, lend support by unblocking barriers, and recognize great work.
+
+These reviews are both proactive and reactive. Teams may be asked to present how they are addressing broad impacting issues, and teams can also request a review of ideas and programs they are wishing to pursue. Topics are selected by the CTO Leadership team based on strategic priority and business impact. Reviews typically focus on current state, key challenges, next steps, and support needed from leadership.
+
+To request a timeslot on the CTO Review calendar, reach out to Audrey Van Belleghem, Chief of Staff to the CTO.
