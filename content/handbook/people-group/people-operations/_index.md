@@ -26,7 +26,7 @@ People Operations provides team member support for all of the functional areas w
 
 #### Our Team
 
-People Operations Specialists support a variety of queries and requests that may fall outside the People policies scope but still relate to the Team Member experience such as Expense Reporting (Accounts Payable) and Payroll.
+People Operations is comprised of both generalists and specialists from within the People Operations fold - all of whom have a broad knowledge of all things people within the context of our unique all-remote environment.
 
 The team collaborates intensively with various internal and external stakeholders to ensure that the GitLab Handbook is consistently maintained, working to ensure that all employment-related information is easily accessible to all whether entity-based or through a PEO.
 
@@ -48,12 +48,10 @@ ServiceNow is a SaaS Enterprise Service Management Platform that enables organiz
 
 | Interaction Type | Communication Mechanism |
 | ----- | ----- |
-| **Internal**: Inquiry is from a current GitLab team member | [HelpLab](/handbook/business-technology/enterprise-applications/guides/helplab-guide/#how-do-i-use-helplab). |
+| **Internal**: Inquiry is from a current GitLab team member | [HelpLab](/handbook/business-technology/enterprise-applications/guides/helplab-guide/#how-do-i-use-helplab) or via email people_operations@gitlab.com |
 | **External**: Inquiry is from a former GitLab team member or External party | people_operations@gitlab.com |
 
 GitLab remains a [Handbook First](/handbook/about/handbook-usage/#why-handbook-first) organization. However, in instances where the answer to a people-related question is not apparent, the next port of call would be People Operations.
-
-The People Operations email alias is restricted and active GitLab team members will **NOT** be able to email this alias, and should be utilizing [HelpLab](/handbook/business-technology/enterprise-applications/guides/helplab-guide/#how-do-i-use-helplab) instead. Former team members or External parties should use the People Operations email for queries or requests.
 
 #### What to Expect (SLA)
 
@@ -71,7 +69,7 @@ On occasion team member interactions i.e. ≤ 1% require the direct input of a S
 
 ### Team Member Satisfaction
 
-The People Operations model was compiled with our team members and their experience of GitLab's all-remote workplace in mind - making feedback an important element in ensuring our efforts and iterations are consistently aligned to the broader [company values](/handbook/values/).
+The People Operations model was compiled with our team members and their experience of GitLabs all-remote workplace in mind - making feedback an important element in ensuring our efforts and iterations are consistently aligned to the broader [company values](/handbook/values/).
 
 ### Metrics
 
