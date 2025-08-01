@@ -3,7 +3,7 @@ title: Knowledge Article Review Process
 description: Reviewing knowledge articles
 ---
 
-This section is provided to help guide you through Knowledge article review process 
+This section is provided to help guide you through the Knowledge article review process 
 
 An Article Review is where we review knowledge articles for accuracy, relevancy and usage.  The Review process typically involves a workflow to make sure everyone stays involved.
 
@@ -23,5 +23,6 @@ The Review will check for:
 - Is the article being used (viewed)
 - Is the article linked to support tickets for resolution
 
-More informaation will be provided as we work with Knowledge Champions to outline this process.  
-Questions can be asked in the dedicated [#spt_knowledge-base](https://gitlab.enterprise.slack.com/archives/C07QDCG4AGH) Slack channel.
+**Note**: More information will be provided as we work with Knowledge Champions to outline this process.  
+
+**Questions** can be asked in the dedicated [#spt_knowledge-base](https://gitlab.enterprise.slack.com/archives/C07QDCG4AGH) Slack channel.
