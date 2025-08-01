@@ -134,12 +134,6 @@ Merge Requests containing Apex Code, Apex Triggers, or Visualforce Pages require
 
 For more information, please review our CONTRIBUTING file.
 
-#### Documentation
-
-- Gearset Deployment screenshot required
-- Courtesy post-implementation review of changes
-- Review that all issues are linked to an MR
-
 #### Issue Sign-offs
 
 Issue Sign-Offs require **three (3) sign-offs**:
@@ -153,6 +147,14 @@ Issue Sign-Offs require **three (3) sign-offs**:
 All Merge Requests created from Gearset will undergo final approval from Salesforce Release Management to ensure all Issue sign-offs have been received, CAB approval is provided and any outstanding conflicts have been resolved.
 
 > **Note:** This final Release Management step is an operational review to ensure all "checklist" items have been completed and an issue is ready for deployment.
+
+#### Post-Deployment Documentation for All Deployment Types
+
+Screenshots will be provided for all deployments - both metadata and non-metadata types.
+
+- Gearset Deployment screenshot required
+- Post-implementation review of changes within Salesforce Production with screenshot
+- Review that all issues are linked to an MR
 
 ### Destructive Changes to Salesforce Fields Configration
 
@@ -394,14 +396,13 @@ Salesforce CRM System Owners should provide the signoff. The signoff matrix is a
 
 Once the issue has been deployed, the issue should be tagged with one of the following deploy label following the [SDLC - Software Development Life Cycle](/handbook/sales/field-operations/sales-systems/#salesforcecom-change-management-processes-and-sdlc-software-development-life-cycle) by the sales systems team member assigned to the issue
 
-- SalesSystems::Deployed - 0 - No Changes
-- SalesSystems::Deployed - 1 - Settings Change
-- SalesSystems::Deployed - 2 - Configuration Change
-- SalesSystems::Deployed - 3 - Code Change
+- entapps-RM no-deployment-made
+- entapps-RM manual-deployment
+- entapps-RM deployed-via-metadata-api
 
 #### [Systems DRI] Screenshot of Completed Change Set Attached and MR Attached (if Code)
 
-If the issue ended up in label `SalesSystems::Deployed - 2 - Configuration Change` OR `SalesSystems::Deployed - 3 - Code Change` the systems member assigned to the issue should add the screenshot of the change set
+If the issue ended up in label `entapps-RM deployed-via-metadata-api`, the systems member assigned to the issue should add the screenshot of the change set
 
 ## Milestone Review and QA
 
