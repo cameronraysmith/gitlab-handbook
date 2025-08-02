@@ -594,7 +594,7 @@
 /content/handbook/support/support-pods/get @lwbrown
 /content/handbook/support/support-pods/git-and-gitaly @jessie
 /content/handbook/support/support-pods/gitlab-dedicated @bcarranza @weimeng-gtlb
-/content/handbook/support/support-pods/import-and-integrate @anton
+/content/handbook/support/support-pods/import @anton
 /content/handbook/support/support-pods/kubernetes @lwbrown
 /content/handbook/support/support-pods/licensing-and-renewals @jemcgrew
 /content/handbook/support/support-pods/performance-and-reliability @cody
