@@ -711,7 +711,7 @@ If the customer needs to change the Quote Start Date (typically for Billing purp
     - Note: If there are multiple billing accounts or subscriptions available, and you are unable to determine which to choose, please ask via the #sales-support Slack Channel.
 
 - Fill out the necessary information on the quote per the instruction under the **New Subscription Quote** section above.
-  - **Note: The Start Date can be later than the original renewal date only if customer has lost access after the renewal grace period. Otherwise no subscription gap is allowed.**
+  - **Note: The Start Date can be later than the original renewal date only if customer has lost access to the paid product. Otherwise no subscription gap is allowed.**
 - Select a Quote Template
 - Click Next and follow the steps listed above (New Subscription Section)
 
