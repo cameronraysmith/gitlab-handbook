@@ -188,7 +188,7 @@ For any approved outside activity in which the GitLab team member will use their
 
 Employees are required to review and acknowledge GitLab's [Code of Business Conduct & Ethics](https://ir.gitlab.com/static-files/7d8c7eb3-cb17-4d68-a607-1b7a1fa1c95d) (aka "CoBCE") upon starting employment at GitLab, and annually thereafter, regardless if there are any changes to the code.
 
-The [People Operations Team](/job-families/people-group/people-connect) tracks the Code of Business Conduct & Ethics [signature completion by new hires](https://internal.gitlab.com/handbook/people-group/people-operations/people-operations/onboarding_process/#request-signature-for-code-of-conduct-2021-acknowledgement-of-relocation-2021-consent-to-collect-and-use-data-regarding-race-ethnicity-and-social-media-policy-acknowledgment) during onboarding. The [People Compliance team](/job-families/people-group/people-compliance) oversees and administers the annual signature process, which is tracked and distributed through Workday. The annual signature process usually launches in April if every year. Process steps include:
+The [People Operations Team](/job-families/people-group/people-operations) tracks the Code of Business Conduct & Ethics [signature completion by new hires](https://internal.gitlab.com/handbook/people-group/people-operations/people-operations/onboarding_process/#request-signature-for-code-of-conduct-2021-acknowledgement-of-relocation-2021-consent-to-collect-and-use-data-regarding-race-ethnicity-and-social-media-policy-acknowledgment) during onboarding. The [People Compliance team](/job-families/people-group/people-compliance) oversees and administers the annual signature process, which is tracked and distributed through Workday. The annual signature process usually launches in April if every year. Process steps include:
 
 1. Legal reviews the most current version of the CoBCE. If any changes are suggested, they are incorporated and a most up-to-date version is created and updated to the Investor Relations section of our handbook.
 1. The most current and updated CoBCE is uploaded to Workday and is formatted as to log team member's acknowledgment of the document, as well as the date it was acknowledged.
@@ -239,7 +239,7 @@ When renewing a contract, if it is to be for 12 months, the timeframes are at be
 - Be sure to write both the Start date and Birth date of the team member in the **Month DD, YYYY** format to prevent confusion.
 - Remove any wording regarding Probation Period [if applicable](#probation-period).
 
-1. When you have a completed contract be sure to allow a team member to peer review it for you. This can be done by posting the document link in the connect-ops-team private slack channel. Indicate that you are reviewing it by using the 'Eyes' emoji.
+1. When you have a completed contract be sure to allow a team member to peer review it for you. This can be done by posting the document link in the People Operations private slack channel. Indicate that you are reviewing it by using the 'Eyes' emoji.
 1. Once reviewed, stage the contract for signing in Docusign.
 1. Ensure that the GitLab signatory is the first to sign, followed by the team member. This can be done by selecting the assign signing order option.
 1. When signed by both parties, save the contract to the team member's Workday Documents folder.
