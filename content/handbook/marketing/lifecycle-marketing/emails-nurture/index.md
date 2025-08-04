@@ -15,4 +15,4 @@ This page focuses on emails and nurture programs, owned and managed by Lifecycle
 
 Please visit our other pages for more information on [email best practices](/handbook/marketing/lifecycle-marketing/email-best-practices), [email processes and requests](/handbook/marketing/lifecycle-marketing/email-processes-requests), and [general team information](/handbook/marketing/lifecycle-marketing/).
 
-**Related Handbook: [Email Management](/handbook/marketing/marketing-operations/email-management/)**
+**Related Handbook:** [Email Management](/handbook/marketing/marketing-operations/email-management/)
