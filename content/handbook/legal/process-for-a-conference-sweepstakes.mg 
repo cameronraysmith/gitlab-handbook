@@ -69,6 +69,7 @@ This process uses an automated workflow to generate rules. This is accomplished 
    1. Not be a family member or living in the same household as a GitLab team member.
 
 ## Proper Administration of the sweepstakes
+
 1. **Entry Forms:**
    1. All entry forms must include the abbreviated rules with a link to the full official rules.
    1. **Surveys:** Within your survey you will need to add a separate screen/page where the participant can select to be entered into the sweepstakes. A suggested way to do this is to have the participant tick a box yes/no to enter the sweepstakes, and if they tick “yes” then capture the required information (no boxes should be pre-ticked). To enter, collect the name, email, country, and zip/postal code. If someone attempts to enter with a country that is not within the promotional territory, the system collecting entries should automatically flag that entry as ineligible. You are not required to notify the entrant that they are ineligible.
@@ -92,15 +93,18 @@ This process uses an automated workflow to generate rules. This is accomplished 
 
              Zip/Postal Code:
 ```
+
 1. You may advertise the sweepstakes via email distribution to those attending the conference or in-person at the conference, before or during the event, provided that all advertising includes the abbreviated rules with a link to the full official rules. The abbreviated rules should be part of the same visual space as the remainder of the advertising message. Advertising should not be made available after the sweepstakes has ended, or to any person not attending the conference. 
 1. No changes are permitted to the sweepstakes, the abbreviated rules, or the plan for advertising after the time period to enter has begun. The reason for this is that the countries designated as eligible under this process were selected in part on the basis that sweepstakes are allowed, and for some countries, under specific conditions. If you wish to advertise to additional persons or a broader audience to raise interest in the survey using the sweepstakes as an incentive, then you should not use this process and instead use the [regular channel of seeking legal approval for a promotional game](/handbook/legal/marketing-collaboration/#promotional-games).
 
 ## Administrative Responsibilities
+
 1. The DRI for each sweepstakes is responsible for determining the eligibility of entries prior to selecting a winner. This may be done manually or through an automated process and should include the rejection of all entries by an individual who submits more than 1 entry, the rejection of any entries where the participant is not a resident of a country within the promotional territory, and the rejection of any entries which do not meet eligibility requirements.
 1. The DRI for each sweepstakes is also responsible for qualifying every proposed winner prior to distributing prizes. This is accomplished through the use of a [Declaration of Eligibility and Release](https://drive.google.com/drive/folders/1KzA3c232H146VvJjXChMqkTaLrY9pK9m/view?usp=sharing) which should be emailed to the proposed winner when they are initially notified. There is a defined window of time for the Declaration to be returned by the proposed winner and failure to do so will result in forfeiture of the Prize. Should a proposed Winner fail to return the Declaration, the DRI may select an alternate winner from the remaining pool of eligible entries, but you are not required to do so. The Declaration of Eligibility and Release will contain personal data of the winner and therefore must be treated in accordance with GitLab standards for the security and protection of personal data. It must also be retained for 24 months after the winner is confirmed.
-   - *[Google Drive folder](https://drive.google.com/drive/u/0/folders/1N_QWaMBUhaaXaO0_zDeoIM7fqb7RuhvV) to store the full executed Declarations. Please create a separate folder for each sweepstakes.*
+   - [Google Drive folder](https://drive.google.com/drive/u/0/folders/1N_QWaMBUhaaXaO0_zDeoIM7fqb7RuhvV) to store the full executed Declarations. Please create a separate folder for each sweepstakes.*
 
 ## Marketing Materials Opt-in Language
+
 1. Express consent is required before sending marketing materials to those who enter a sweepstakes and/or take a survey. The following opt-in language, with a check box, will need to be included at the top of the entry form:
  * [ ] *I consent to receive marketing communications from GitLab about its products, services, and events and understand that I can opt-out at any time by unsubscribing in emails or visiting [GitLab's communication preference center](https://about.gitlab.com/company/preference-center/).*
 
@@ -123,7 +127,7 @@ Abbreviated rules will generate upon submission of the Google Form and will look
          locale and who meet the Eligibility Requirements for the Promotional Game. All entries must be
          received within the Promotion Period. Sponsor is GitLab, Inc., 268 Bush Street, #350, San
          Francisco, CA 94104.
+         
          For the complete Official Rules, click [here](/handbook/legal/conference-sweepstakes-rules/).
 ```
-
 
