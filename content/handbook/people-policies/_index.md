@@ -4,6 +4,8 @@ description: "GitLab's People policies support all GitLab team members and ensur
 controlled_document: true
 ---
 
+<!-- markdownlint-disable MD049 -->
+
 ## Purpose
 
 All of the policies listed below are important for GitLab team members to read and understand as they deal with people benefits, entity specific issues, and procedures and requirements of the company. If you have any questions around the internal policies, please reach out to People Operations via HelpLab.
@@ -50,9 +52,35 @@ Please report any relationship with a significant other or family member to your
 
 ## Individuals with Disabilities Policy
 
-GitLab (“The Company”) complies with all applicable laws, which make it unlawful to discriminate in employment against a qualified individual with a disability. The Company prohibits discrimination against team members and applicants with disabilities in all aspects of employment. Our company’s commitment to this policy includes making reasonable accommodations to otherwise qualified persons with disabilities to enable them to perform the essential functions of their jobs, unless doing so would pose an undue hardship on our business, would pose a direct threat of substantial harm to the team member or others or is otherwise not required by applicable law.
+GitLab (“The Company”) complies with all applicable laws, which make it unlawful to discriminate in employment against a qualified individual with a disability. The Company prohibits discrimination against team members and applicants with disabilities in all aspects of employment. Our company’s commitment to this policy includes making reasonable accommodations to otherwise qualified persons with disabilities to enable them to perform the essential functions of their jobs, unless doing so would pose an undue hardship on our business, would pose a direct threat of substantial harm to the team member or others or is otherwise not required by applicable law. GitLab's approach to disability inclusion encompasses both individual accommodations and an ongoing commitment to supporting and improving accessibility. 
 
-**Team Members Requesting Accommodations**
+### Global Reasonable Accommodation/Adjustment Definition
+
+A reasonable accommodation (or reasonable adjustment) refers to any change or modification made to the work environment, job duties, or application process that enables a qualified individual with a disability to perform the essential functions of their job.
+
+These accommodations are implemented unless they would:
+
+- Create an undue hardship or disproportionate burden for the company
+- Pose a direct threat to health or safety
+- Conflict with local legal requirements
+
+_Note: Specific legal standards for reasonableness vary by country. Please consult with your Team Member Relations Partner for any country-specific queries._
+
+**Global Undue Hardship Definition
+
+An accommodation request would create an undue hardship (or disproportionate burden) if it would:
+
+- Require significant difficulty or expense that is disproportionate to GitLab's available resources
+- Significantly change the core way we operate as a remote-first organization
+- Create legal challenges that are extremely difficult to manage across multiple countries and jurisdictions
+
+This assessment is made through a partnership between the team member, their manager, People Business Partners, Team Member Relations, and Legal, considering the specific essential functions of the role and departmental context.
+
+### Global Accessibility Definition
+
+Accessibility refers to the design of environments, systems, products, and services so that they can be used by all people — regardless of disability or difference — without the need for adaptation.
+
+### Team Members Requesting Accommodations
 
 Please submit your request for an accommodation by submitting a ticket in HelpLab. Your answers will be viewed only by the Team Member Relations Team (TMR), and only the requested accommodation(s) will be shared with your Manager/PBP as needed.
 
