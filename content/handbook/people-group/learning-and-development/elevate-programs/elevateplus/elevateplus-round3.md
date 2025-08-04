@@ -83,7 +83,7 @@ _Please note that Elevate+ is a required training for eligible people leaders at
 
 ### I was asked to fill out the Stakeholder Assessment - what does this mean?
 
-The Elevate+ [stakeholder assessment](/handbook/people-group/learning-and-development/elevate-programs/elevateplus/#measuring-success) is delivered via Culture Amp and helps Elevate+ participants integrate real time feedback into their leadership growth.
+The Elevate+ stakeholder assessment was delivered via Culture Amp and helped Elevate+ participants integrate real time feedback into their leadership growth.
 
 Being nominated to take this assessment means an Elevate+ participant greatly values your feedback and is interested to learn your perspective about their leadership style. Participants will view their self assessment results alongside feedback from stakehodlers, then use this data to guide goals they set during Elevate+.
 
