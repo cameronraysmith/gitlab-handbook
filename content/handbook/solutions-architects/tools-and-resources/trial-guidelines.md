@@ -152,6 +152,8 @@ If you are an existing Premium customer on GitLab SaaS and trialing Ultimate in 
 
 All internal requests regarding licensing, subscriptions, trials, and grace period extensions should be filed using [the GitLab Support Internal Request form](https://support-super-form-gitlab-com-support-support-op-651f22e90ce6d7.gitlab.io/). Customers should not be cc'd on Internal Requests.
 
+_On 2025-08-14, GitLab removed external references to the 14 day grace period from Docs, website, and renewal banners & emails. However, the grace period still exists in our applications and systems. See more info here if needed._
+
 Once accessed the form, enter the email and choose "GitLab L&R Internal Request for Global Customers" or "GitLab L&R Internal Request for US Federal Customers" to renew and extend a trial license.
 
 Note you also need to have [Zendesk Light Agent account](/handbook/support/internal-support/#requesting-a-zendesk-light-agent-account) before you make this request.
