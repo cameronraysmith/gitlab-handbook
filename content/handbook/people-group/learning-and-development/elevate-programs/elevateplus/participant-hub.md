@@ -49,7 +49,7 @@ Making the most out of Elevate+:
 
 ## Certification
 
-Elevate+ concludes with an oral certification to demonstrate your mastery of leadership competencies. Please review [this handbook page](/handbook/people-group/learning-and-development/elevate-programs/elevateplus/#certification) for a detailed outline of the certification process.
+Elevate+ concluded with an oral certification to demonstrate mastery of leadership competencies. We are reviewing certification methods for the next iteration of Elevate+.
 
 ## Module 1: My Leadership Identity
 
