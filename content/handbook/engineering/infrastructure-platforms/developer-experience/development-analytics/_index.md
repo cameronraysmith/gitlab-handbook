@@ -148,3 +148,97 @@ We use [an internal rotation](https://gitlab.com/gitlab-org/quality/analytics/in
 ### Automated Label Migration
 
 For details on label migration, see the [Handbook entry for creating label migration triage policy with GitLab Duo Workflow](https://handbook/engineering/infrastructure-platforms/developer-experience/development-analytics/create-triage-policy-with-gitlab-duo-workflow-guide).
+
+### Our Data Needs
+
+Our team requires flexible and responsive data infrastructure to support **rapid experimentation** and **real-time monitoring**. This section outlines our current platform capabilities and decision-making framework for choosing the appropriate data platform.
+
+#### Current State Analysis
+
+| Requirement | Our Expectation | Why We Need This | Snowflake | Internal Events (Snowflake)* | BigQuery + Grafana |
+|-------------|-----------------|------------------|-----------|-------------------|-------------------|
+| **Data Latency** | < 30 minutes | Real-time incident detection, master-broken monitoring | ❌ 24 hours | ❌ 24 hours | ✅ < 5 minutes |
+| **Self-service Access** | No approval workflows | Rapid experimentation without delays | ❌ Approval needed | ✅ MR review only | ✅ Available |
+| **Email/Slack Alerts** | Native integration | Automated incident response and monitoring | ❌ Not available (requires Tableau) | ❌ Not available | ✅ Native support |
+| **Flexible Data Sources** | Self-service addition | Quick iteration from idea to experiment | ❌ Data team required | ✅ MR review only | ✅ Self-service |
+| **Programmatic API** | Full API access | Automated data processing and integration | ⚠️ Some friction, high security requirements | ⚠️ Some friction, high security requirements | ✅ Full Ruby client |
+
+*Internal Events is a mechanism to push data to Snowflake through MR reviews rather than data team projects, but the resulting data still suffers from Snowflake's 24-hour delay and other limitations.
+
+#### Alternative Data Setup
+
+To address these limitations, we've implemented and validated an alternative setup using:
+
+- **BigQuery** for data storage and querying with partitioned tables and 6-month retention
+- **Grafana** for visualization and alerting with official BigQuery plugin
+- **Ruby components** for data ingestion and programmatic API access
+- **Direct data ingestion** for real-time data feeds
+
+**Proven Capabilities** (validated through CI cache analytics PoC):
+
+- ✅ **Near-real-time data**: <5 minutes vs Snowflake's 24-hour delay
+- ✅ **Easy alerting**: Grafana dashboard with Slack alerts configured
+- ✅ **Programmatic API access**: Ruby BigQuery client working
+- ✅ **Data aggregation**: SQL analytics and time-series analysis functional
+- ✅ **Cost monitoring**: Built-in BigQuery cost estimation and tracking
+
+This setup enables faster iteration cycles and real-time monitoring capabilities that neither Snowflake nor Internal Events can currently provide.
+
+#### Data Platform Decision Framework
+
+Use this decision tree to determine the appropriate data platform for your use case:
+
+```mermaid
+flowchart TD
+    A[Data Platform Decision] --> B{Need near-real-time data?}
+
+    B -->|YES| C{Need alerting?}
+    B -->|NO| D{Data already in Snowflake?}
+
+    C -->|YES| E[BigQuery + Grafana]
+    C -->|NO| F[BigQuery + Grafana]
+
+    D -->|YES| G{Can accept 1-2 days delay?}
+    D -->|NO| H{Can accept 1-2 days delay?}
+
+    G -->|YES| I{Need alerting capabilities?}
+    G -->|NO| J[BigQuery + Grafana]
+
+    H -->|YES| K[Internal Events]
+    H -->|NO| L[BigQuery + Grafana]
+
+    I -->|YES| M[Grafana with Snowflake or BigQuery + Grafana]
+    I -->|NO| N[Snowflake or Internal Events]
+
+    style E fill:#e1f5fe
+    style F fill:#e1f5fe
+    style J fill:#e1f5fe
+    style L fill:#e1f5fe
+    style M fill:#fff3e0
+    style N fill:#e8f5e8
+    style K fill:#e8f5e8
+```
+
+**Legend:**
+
+- 🔵 Blue: BigQuery + Grafana (proven solution)
+- 🟡 Orange: Mixed approach (Snowflake + Grafana)
+- 🟢 Green: Snowflake only (when requirements align)
+
+#### Path to Consolidation
+
+If Snowflake addresses the gaps shown in the Current State Analysis table above, we should consolidate to a single platform to align with company standards and reduce maintenance overhead.
+
+**Current Snowflake Improvement Initiatives:**
+
+| Requirement Gap | Initiative | Status | Link |
+|-----------------|------------|--------|------|
+| **Data Latency** | 🚀 Siphon - reduce delay for gitlab.com data | 🔄 In Progress | [Issue #156](https://gitlab.com/gitlab-org/quality/analytics/team/-/issues/156#note_2589955872) |
+| **Data Latency** | ⚡ Increase frequency for custom data (non-gitlab.com) | 💡 Possible (not done for us yet) | [Issue #156](https://gitlab.com/gitlab-org/quality/analytics/team/-/issues/156#note_2589955872) |
+| **Self-service Access** | 🔓 Enable Snowflake access by default for all GitLab team members | 📝 Proposed | [Issue #22919](https://gitlab.com/gitlab-data/analytics/-/issues/22919) |
+| **Email/Slack Alerts** | 📊 Set up Snowflake as Grafana data source for alerting | 📝 Proposed | [GDK Issue #2795](https://gitlab.com/gitlab-org/gitlab-development-kit/-/issues/2795#note_2653886570) |
+| **Programmatic API** | 🔑 Snowflake service accounts process | ✅ Available | [Handbook Process](https://internal.gitlab.com/handbook/enterprise-data/platform/snowflake/#snowflake-service-accounts-for-other-teams) |
+
+#### When to Reassess
+
+We should evaluate platform capabilities and reassess our data infrastructure decisions **once every quarter**.
