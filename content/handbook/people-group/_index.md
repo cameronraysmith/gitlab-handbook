@@ -112,7 +112,7 @@ Each quarter a Slack reminder will go out in #people-manager-and-above channel t
 Each month on the first Monday there's a calendar reminder to update the calendars on that date. This calendar reminder includes People Business Partners and the DRI in L&D.
 Also with sharing the calendars in the news letters People Business Partners and L&D will be tagged.
 
-The goal of the calendar is to include information at least two quarters ahead of the current quarter. For questions about the updates to the calendars you can always reach out to People Operations.
+The goal of the calendar is to include information at least two quarters ahead of the current quarter. For questions about the updates to the calendars you can always reach out to People Operations team via HelpLab.
 
 ## Support provided by the Legal, Employment team to the People Group
 
@@ -132,12 +132,12 @@ The request should include *all* the required detail and explanation to enable P
 - An explanation of what is needed
 - Whether there's a timeline on the request (ensuring People Operations are provided with as much lead time as possible)
 - Whether all the information needed, has been provided, eg contact names, dual language translations if applicable, links to any relevant documents etc
-- A note on whether an FAQ to share with team members is needed or whether People Operations have enough information to answer any questions which might arise
+- A note on whether an FAQ to share with team members is needed or whether People Operatons have enough information to answer any questions which might arise
 - Whether there are any follow up actions for legal or for People Operations
 - A short explanation or summary (if necessary) or courtesy update for the managers of any affected team members
 - Whether confirmation of completion is needed
 
-To make a request, a copy of the template should be saved, filled out as above, dated and passed to Alissa Meeks/the People Operations Manager so the request can be assessed and assigned to a member of the People Operations team for completion. Once assigned, the member of the People Operations team who will be assisting with the request should touch base with the member of the Legal, Employment team who has made the request, to confirm that the request is being worked on and so it's easy to collaborate on finishing out the task.
+To make a request, a copy of the template should be saved, filled out as above, dated and passed to the People Operations Manager so the request can be assessed and assigned to a member of the People Operations team for completion. Once assigned, the member of the People Operations team who will be assisting with the request should touch base with the member of the Legal, Employment team who has made the request, to confirm that the request is being worked on and so it's easy to collaborate on finishing out the task.
 
 ## Support provided by the People Operations team to the People Business Partner team
 
@@ -145,7 +145,7 @@ Most tasks/requests from the People Business Partners for the People Operations 
 
 ## People Operations Responsibilities & Response Timeline
 
-Please note that the source of truth for role responsibilites is the job family for the [People Operations Team](/job-families/people-group/people-connect). The table below is meant to provide a quick overview of some of the core responsibilities for the team.
+Please note that the source of truth for role responsibilites is the job family for the [People Operations Team](/job-families/people-group/people-operations). The table below is meant to provide a quick overview of some of the core responsibilities for the team.
 
 ### People Operations Team
 
