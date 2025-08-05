@@ -186,7 +186,7 @@ Sales Reps and/or Renewal Managers are [responsible for quoting](/handbook/sales
 
 Creating a partner quote is **very similar** to the process of creating a direct customer quote. There are **only a few minor differences** when quoting via partners, which are documented in the following Deal Desk handbook sections:
 
-- [One-Tier Reseller Direct quotes](/handbook/sales/field-operations/sales-operations/deal-desk/#standard-partnerreseller-quotes)
+- [One-Tier Reseller Direct quotes](/handbook/sales/field-operations/sales-operations/deal-desk/)
 - [Two-Tier Distributor quotes](/handbook/sales/field-operations/sales-operations/deal-desk/#distributor-quotes)
 - [MSP quotes](/handbook/sales/field-operations/sales-operations/deal-desk/#msp-quotes)
 
