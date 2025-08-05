@@ -204,7 +204,7 @@ There are five departments within the Engineering Division:
 ## Other Related Pages
 
 - [CTO Leadership Team](/handbook/engineering/cto-leadership-team/)
-- [Communication](/handbook/engineering/communication/)
+- [Strategic Priority Codes](/handbook/engineering/strategic-priority-codes/)
 - [Database Engineering](/handbook/engineering/development/database/)
 - [Development Principles](/handbook/engineering/development/principles/)
 - [Engineering Automation](/handbook/engineering/automation/)
