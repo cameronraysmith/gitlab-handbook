@@ -94,7 +94,7 @@ These are the past award winners. The quarter indicated covers work completed th
 | Quarter | Category | Award | Winner |
 | --- | --- | --- | --- |
 | FY26-Q1 | Efficiency | Best Design Proposal | **Not Awarded**  |
-| FY26-Q1 | Efficiency | Cost Savings | **Not Awarded** |
+| FY26-Q1 | Efficiency | Cost Savings | Dmitry Gruzd |
 | FY26-Q1 | Efficiency | Software Efficiency | Stanislav Lashmanov |
 | FY26-Q1  | Efficiency | Proactive Avoidance | Gregory Havenga |
 | FY26-Q1 | Efficiency | Security Improvement | Erran Carey |
