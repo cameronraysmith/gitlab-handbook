@@ -209,8 +209,8 @@
 
 ^[Eng-Developer-Experience-department]
 /content/handbook/engineering/automation.md @rymai @marin
-/content/handbook/engineering/infrastructure-platforms/developer-experience/onboarding.md @ghosh-abhinaba @kkolpakova @mgamea @marin @amyphillips
-/content/handbook/engineering/infrastructure-platforms/developer-experience/development-analytics/ @ghosh-abhinaba
+/content/handbook/engineering/infrastructure-platforms/developer-experience/onboarding.md @pjphillips @kkolpakova @mgamea @marin @amyphillips
+/content/handbook/engineering/infrastructure-platforms/developer-experience/development-analytics/ @pjphillips
 /content/handbook/engineering/infrastructure-platforms/developer-experience/developer-tooling/ @mgamea
 /content/handbook/engineering/infrastructure-platforms/developer-experience/test-governance/ @kkolpakova
 
