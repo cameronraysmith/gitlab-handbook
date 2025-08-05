@@ -71,7 +71,11 @@ Once you join the incident Zoom call, take note of any updates that have been ma
 
 #### Provide a clear message and path forward
 
-Use the following table as a **guideline**. If there aren't any material updates to post, but we are approaching the update frequency we can ask the incident manager about posting an update that explains that. For example, if we are in the process of resolving the issue, and we know the process is going to take some time (for example an hour or two), we can provide the update that explains that, and provide an explanation when the next update is going to be posted.
+{{% alert title="Note" color="primary" %}}
+Use the following table as a **guideline**. If there aren't any material updates to post, but we are approaching the update frequency we can ask the incident manager about posting an update that explains that.
+{{% /alert %}}
+
+For example, if we are in the process of resolving the issue, and we know the process is going to take some time (for example an hour or two), we can provide the update that explains that, and provide an explanation when the next update is going to be posted.
 
 | Incident Status | Severity 1 Update Frequency | Severity 2 Update Frequency | Severity 3/4 Update Frequency |
 |--|--|--|--|
@@ -402,24 +406,6 @@ A ready to be published update that closes the incident should look similar to t
 ![Resolve incident](/images/support/cmoc_resolve_incident.png)
 
 After the incident has been closed double check that the status page looks right.
-
-#### Add Post-Mortem
-
-A review will be conducted by production engineering for every incident that matches a [certain criteria](/handbook/engineering/infrastructure-platforms/incident-review). Status.io allows us to add a link to a post-mortem after an incident has been resolved which will then be viewable on our status page for that specific incident.
-
-Do the following to add a post-mortem to a resolved incident:
-
-1. From the dashboard click the `Incidents` button.
-
-   ![Active incident dashboard icon](/images/support/cmoc_update_incident_dashboard.png)
-
-1. Scroll down and click on the title of the incident.
-
-   ![Incident history list](/images/support/cmoc_post_mortem_incident_list.png)
-
-1. Click `Add Post-Mortem` and supply the link to the issue being used for the incident review, this is usually the same issue that was opened for the incident.
-
-   ![Add post-mortem link](/images/support/cmoc_add_post_mortem.png)
 
 #### Check Zendesk
 
