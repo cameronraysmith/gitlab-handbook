@@ -814,7 +814,7 @@ Distributor and Reseller partners can access the [Partner Portal](https://partne
 
 When sharing a Channel Price File with a partner (either a distributor or reseller), please do NOT share the Channel Price File folder or file location. To share a price file, please direct the distributor or partner to log into the Partner Portal, select Asset Library in the menu and search “Price File”. The partner will be able to access and download their most up-to-date Channel Price File via this route.
 
-Price Files for internal use can be found [in this folder](https://drive.google.com/drive/folders/1L-wxZmmIOA4DiOX7vZnOpBsiyBaxVr6S).
+Price Files and an Ecosystem Discount Calculator for internal use can be found [in this folder](https://drive.google.com/drive/folders/1L-wxZmmIOA4DiOX7vZnOpBsiyBaxVr6S).
 
 ## Price File Update Process
 
