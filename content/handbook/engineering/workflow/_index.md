@@ -237,10 +237,7 @@ If a DRI has not acknowledged or signaled working on a fix, any developer can ta
      - To ensure efficient review of the fix, the merge request should only contain the minimum change needed to fix the failure. Additional refactor or improvement to the code should be done as a follow-up.
 1. The resolution DRI must address all failures in the pipeline. Be mindful that the initial opened issue for the incident will only announce the jobs that failed so far. But after you fix those jobs, other subsequent jobs could fail on the same pipeline that you're triaging. The triage DRI is responsible for this whole pipeline, and not only for the initial failed jobs.
 1. Apply the `Pick into auto-deploy` label (along with the needed `severity::1` and `priority::1`) to make sure deployments are unblocked.
-1. If the broken `master` incident affects any stable branches (e.g. <https://gitlab.com/gitlab-org/gitlab/-/merge_requests/25274>) or is caused by a flaky failure,
-   open new merge requests **directly against the active stable branches** and ping the current release manager in the merge requests to avoid
-   delays in releases / security releases.
-   See [How to fix a broken stable branch guide](https://gitlab.com/gitlab-org/release/docs/-/blob/master/general/how-to-fix-broken-stable-branch.md) for more details.
+1. Backport the broken `master` incident to the [maintained stable branches](https://docs.gitlab.com/policy/maintenance/#maintained-versions). See [stable branches](#stable-branches)
 1. Communicate in `#master-broken` when the fix was merged
 1. Once the incident is resolved, select the `Broadcast Master Fixed` workflow in the `#master-broken` channel, and click `Continue the broadcast` to communicate it.
 1. When `master` build was failing and the underlying problem was quarantined /
@@ -349,6 +346,17 @@ The `#master-broken-mirrors` channel is to be used to identify unique failures f
 
 We run JiHu validation pipelines in some of the merge requests, and it can be
 broken at times. When this happens, check [What to do when the validation pipeline failed](../../ceo/office-of-the-ceo/jihu-support/jihu-validation-pipelines.html#what-to-do-when-the-validation-pipeline-failed) for more details.
+
+## Stable branches
+
+To guarantee the readiness of any GitLab release, it is fundamental that failures on stable branches are addressed with priority, similar to master branch failures.
+It is the merge request author's responsibility to backport the following to the [maintained stable branches](https://docs.gitlab.com/policy/maintenance/#maintained-versions):
+
+- Backport any master broken incident that impacts the [maintained versions](https://docs.gitlab.com/policy/maintenance/#maintained-versions).
+- Backport flaky failure fixes, including quarantined specs.
+- Backport catch-up corrective actions that are not bugs (spec fixes, documentation changes, performance improvements, etc).
+
+Follow the [engineering runbook](https://gitlab.com/gitlab-org/release/docs/-/blob/master/general/patch/engineers.md#backporting-a-bug-fix-in-the-gitlab-project) to backport changes to stable branches.
 
 ## Security Issues
 
