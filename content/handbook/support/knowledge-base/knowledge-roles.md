@@ -5,57 +5,51 @@ description: Knowledge Roles and Permissions
 
  Most Knowledge Base tasks are performed within the Zendesk platform (Support and Knowledge Portal). However, some tasks by Knowledge Admins will require manual work outside of Zendesk.
 
-{{< cardpane >}}
-{{% card header="**Knowledge Contributors (Support Engineers, Everyone)**" %}}
+**Knowledge Contributors (Support Engieneers, Everyone)**
 
-| Task | Executed In |
-|------|---------|
-| Create (draft) articles | Zendesk Knowledge|
-| Modify (update) articles | Zendesk Knowledge |
-| Link Knowledge article in a Ticket | Zendesk Support |
+|Task                                   | Executed In                              |                                                                                   
+|:------------------------------------  |:-----------------------------------------|
+|Create (Draft) articles.               |Zendesk knowledge                         |
+|Modify (updated) articles.             |Zendesk knowledge                         |
+|Link Knowledge articles to ticket.     |Zendesk knowledge                         |
 
-{{% /card %}}
+**Technical Reviewers**
 
-{{% card header="**Technical Reviewers**" %}}
+|Task                                   | Executed In                              |                                                                                   
+|:------------------------------------  |:-----------------------------------------|
+|Review & Approve articles              |Zendesk knowledge                         |
+|Publish articles.                      |Zendesk knowledge                         |
+|Create (Draft) articles.               |Zendesk knowledge                         |
+|Modify (updated) articles.             |Zendesk knowledge                         |
+|Link Knowledge articles to ticket.     |Zendesk Support                           |
+|Add/Remove Guide Permissions.          | `support-team.yaml` See: [support-team-yaml docs](/handbook/security/customer-support-operations/docs/gitlab/support-team-yaml-files)  |
+|Archive Articles                       |Zendesk knowledge                         |
 
-| Task | Executed In |
-|------|---------|
-| Review/Approve articles | Zendesk Knowledge |
-| Publish articles | Zendesk Knowledge |
-| Create (draft) articles | Zendesk Knowledge |
-| Modify (update) articles | Zendesk Knowledge |
-| Link Knowledge articles in Zendesk ticket | Zendesk Support |
-| Add / Remove Guide Permissions | `support-team.yaml` See: [support-team-yaml docs](/handbook/security/customer-support-operations/docs/gitlab/support-team-yaml-files) |
-| Archive articles | Zendesk Knowledge |
+**Knowledge Champions**
 
-{{% /card %}}
+|Task                                   | Executed In                              |                                                                                   
+|:------------------------------------  |:-----------------------------------------|
+|Review & Approve articles              |Zendesk knowledge                         |
+|Publish articles.                      |Zendesk knowledge                         |
+|Create (Draft) articles.               |Zendesk knowledge                         |
+|Modify (updated) articles.             |Zendesk knowledge                         |
+|Link Knowledge articles to ticket.     |Zendesk Support                           |
+|Add/Remove Guide Permissions.          | `support-team.yaml` See: [support-team-yaml docs](/handbook/security/customer-support-operations/docs/gitlab/support-team-yaml-files)  |
 
-{{% card header="**Knowledge Champions**" %}}
+**Knowledge Admins (Customer Support Operations)**
 
-| Task | Executed In |
-|------|---------|
-| Create (draft) articles | Zendesk Knowledge|
-| Modify (update) articles | Zendesk Knowledge |
-| Review/Approve articles | Zendesk Knowledge |
-| Link Knowledge articles in Zendesk ticket | Zendesk Support |
-| Add / Remove Guide Permissions | `support-team.yaml` See: [support-team-yaml docs](/handbook/security/customer-support-operations/docs/gitlab/support-team-yaml-files) |
-
-{{% /card %}}
-
-{{% card header="**Knowledge Admins (Customer Support Operations)**" %}}
-
-| Task | Executed In |
-|------|---------|
-| Restore articles | [Feature Request](https://gitlab.com/gitlab-com/gl-security/corp/cust-support-ops/issue-tracker/-/issues/new?description_template=Feature) |
-| Delete articles | Have Knowledge Champion archive, [Feature Request Issue](https://gitlab.com/gitlab-com/gl-security/corp/cust-support-ops/issue-tracker/-/issues/new?description_template=Feature) to have it permanently deleted |
-| History of articles | Zendesk Knowledge (Changelog, available to everyone)|
-| Creating permission sets | [Feature Request](https://gitlab.com/gitlab-com/gl-security/corp/cust-support-ops/issue-tracker/-/issues/new?issuable_template=Feature) with Customer Support Operations |
-| Create (draft) articles | Zendesk Knowledge |
-| Modify (update) articles | Zendesk Knowledge |
-| Link Knowledge articles | Zendesk Support |
-| Create section | [Feature Request](https://gitlab.com/gitlab-com/gl-security/corp/cust-support-ops/issue-tracker/-/issues/new?issuable_template=Feature) with Customer Support Operations |
-| Update section | [Feature Request](https://gitlab.com/gitlab-com/gl-security/corp/cust-support-ops/issue-tracker/-/issues/new?issuable_template=Feature) with Customer Support Operations |
-| Delete section | [Feature Request](https://gitlab.com/gitlab-com/gl-security/corp/cust-support-ops/issue-tracker/-/issues/new?issuable_template=Feature) with Customer Support Operations |
-
-{{% /card %}}
-{{< /cardpane >}}
+|Task                                   | Executed In                              |                                                                                   
+|:------------------------------------  |:-----------------------------------------|
+|Review & Approve articles              |Zendesk knowledge                         |
+|Publish articles.                      |Zendesk knowledge                         |
+|Create (Draft) articles.               |Zendesk knowledge                         |
+|Modify (updated) articles.             |Zendesk knowledge                         |
+|Link Knowledge articles to ticket.     |Zendesk Support                           |
+|Delete articles                        | Have Knowledge Champion archive, [Feature Request Issue](https://gitlab.com/gitlab-com/gl-security/corp/cust-support-ops/issue-tracker/-/issues/new?description_template=Feature) to have it permanently deleted |
+|History of articles                    | Zendesk Knowledge (Changelog, available to everyone)|
+|Creating permission sets | [Feature Request](https://gitlab.com/gitlab-com/gl-security/corp/cust-support-ops/issue-tracker/-/issues/new?issuable_template=Feature) with Customer Support Operations |
+|Restore Articles.                      |[Feature Request](https://gitlab.com/gitlab-com/gl-security/corp/cust-support-ops/issue-tracker/-/issues/new?description_template=Feature) |
+|Add/Remove Guide Permissions.          | `support-team.yaml` See: [support-team-yaml docs](/handbook/security/customer-support-operations/docs/gitlab/support-team-yaml-files)  |
+|Create section                         | [Feature Request](https://gitlab.com/gitlab-com/gl-security/corp/cust-support-ops/issue-tracker/-/issues/new?issuable_template=Feature) with Customer Support Operations |
+|Update section                         | [Feature Request](https://gitlab.com/gitlab-com/gl-security/corp/cust-support-ops/issue-tracker/-/issues/new?issuable_template=Feature) with Customer Support Operations |
+|Delete section                         | [Feature Request](https://gitlab.com/gitlab-com/gl-security/corp/cust-support-ops/issue-tracker/-/issues/new?issuable_template=Feature) with Customer Support Operations |
