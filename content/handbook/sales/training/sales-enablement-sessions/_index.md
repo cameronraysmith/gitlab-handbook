@@ -23,8 +23,20 @@ To see what training is coming soon, view the [Field Enablement Spotlight issue 
 
 | DATE   | TOPIC | SPEAKERS |
 |--------|--------|--------|
-| Jul 24 |  *No session during the last two weeks of the quarter*   |    |
-| Jul 31 |  *No session during the last two weeks of the quarter*   |    |
+| Aug 7 |  Partner Velocity: The New Era of Ecosystem Deals  | Ecosystems & Deal Desk   |
+| Aug 14 | First Order Enablement   |  TBD  |
+| Aug 19 |  Gong <> Best Practices Enablement   |  Sales Tools   |
+| Aug 21 |  GitLab 18.3 Release  |  Product Marketing   |
+| Aug 28 |  New Professional Services Offer  |  Professional Services  |
+| Sep 4 |  Duo Agent Platform: Dedicated Updates  | Product Marketing   |
+| Sep 11 |  GitLab 18.4 Release  |  Product Marketing  |
+| Sep 18 | First Order Enablement    | TBD   |
+| Sep 25 |  TBD  |    |
+| Oct 2  |  TBD  |    |
+| Oct 9 |  GitLab 18.5 Release  | Product Marketing   |
+| Oct 16 |  First Order Enablement  |  TBD  |
+| Oct 23 |  *No session during the last two weeks of the quarter*   |    |
+| Oct 30 |  *No session during the last two weeks of the quarter*   |    |
 
 ## Past Sessions
 
