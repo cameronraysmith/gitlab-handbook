@@ -15,7 +15,7 @@ This feature has been deprecated. The information here is for historic purposes 
 To be eligible for a contact management project, all of the following criteria must be met:
 
 - The requester must be associated to an organization
-- The organization must have an active subscription with GitLab (it cannot be expired or within the grace period)
+- The organization must have an active subscription with GitLab (it cannot be expired)
 - The organization must have a qualifying subscription, which would be one of the following:
   - A GitLab Premium subscription (Self-Managed or gitlab.com)
   - A GitLab Ultimate subscription (Self-Managed or gitlab.com)
