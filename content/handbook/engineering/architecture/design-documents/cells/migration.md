@@ -13,28 +13,30 @@ toc_hide: true
 
 ## Summary
 
-When we reach production and can operate organizations on new [cells](../cells), we need to be able to move [organizations](https://docs.gitlab.com/ee/user/organization/) from GitLab.com into a cell or between any two cells. [The Org Mover project](https://gitlab.com/groups/gitlab-org/-/epics/12857) provides a CLI orchestrator tool that makes the process of moving organization data from one cell to another a breeze. It's designed to ensure no data loss or corruption with minimal downtime.
+When we reach production and can operate organizations on new [cells](../cells), we need to be able to move [organizations](https://docs.gitlab.com/ee/user/organization/) from GitLab.com into a cell or between any two cells. The Organization Migration project provides tooling and processes to do so.
 
-It is important to note that the tool itself isn't responsible for moving data, but it takes care of setting up all the required logistics. It will be developed as a gem within the [gitlab-org/gitlab](https://gitlab.com/gitlab-org/gitlab) codebase.
+The first major target is to begin moving easy-to-move organizations from the legacy cell (legacy GitLab.com infrastructure) to "Protocells" in FY27Q1. We know that we cannot finish Organization Migration as a "complete feature" by then, therefore early iterations must use approaches which are more manual and more specific to this first use-case.
 
 ## Motivation
 
-Org Mover will allow organizations to be moved to our scalable cells architecture, future-proofing our GitLab.com services as GitLab grows. This way, we guarantee that we will be able to deliver a consistently excellent service for our GitLab.com customers with all the advantages that come with the cells architecture.
+Organization Migration will allow organizations to be moved to our scalable cells architecture, future-proofing our GitLab.com services as GitLab grows. This way, we guarantee that we will be able to deliver a consistently excellent service for our GitLab.com customers with all the advantages that come with the cells architecture.
 
 ### Goals
 
 - Move organizations off GitLab.com or between Cells to rebalance them with minimal downtime:
   - Maximum downtime requirements for moving an organization and cutting it over to the target cell are as follows:
-    - Cells 1.5 - 24 hours
-    - Cells 2.0 - Ideally 0. Low enough to not have to coordinate the migration with them.
+    - FY27Q1 initial migrations to Protocells - For cohorts of inactive users, there is no hard requirement on maximum downtime. Cohorts can be small initially. We can use a dump and restore approach during organization downtime if needed.
+    - FY27Q1-FY27Q2 - For cohorts with active users: 24 hours maximum. Consider selecting initial cohorts that have long periods of low activity.
+    - FY27Q2 - Minimizing downtime will become a high priority
+    - Long-term vision - Ideally 0. Low enough to not have to coordinate the migration with them.
   - Reuse Geo code to replicate non-PostgreSQL data continuously for a particular organization.
-  - Implement a reliable and scalable tool to copy all PostgreSQL data for a particular organization from the source database and writes it to the target database present in another cell.
-  - Create the Org mover CLI orchestrator tool that will:
+  - Implement a reliable and scalable tool to copy all PostgreSQL data for a particular organization from the source database and write it to the target database present in another cell.
+  - Create the Organization Migration orchestrator tool that will:
     - Set up and manage the replication of non-PostgreSQL data for a particular organization.
     - Put an organization into a maintenance mode.
     - Start the PostgreSQL data copy.
     - Handle tables exempt from sharding.
-    - Handle the ElasticSearch and Zoekt data.
+    - Rebuild the ElasticSearch and Zoekt data.
     - Rebuild the ClickHouse data.
     - Monitor the replication process.
     - Perform the switchover.
@@ -56,7 +58,7 @@ A organization move can be broken down into five distinct high-level phases:
 
 1. **Continuously replicate an organization's non-PostgreSQL data from the source cell to the target cell.**
 
-    1. Org Mover will reuse [Geo](https://docs.gitlab.com/ee/administration/geo/) code to transfer non-PostgreSQL data continuously to the target cell.
+    1. Organization Migration will reuse [Geo](https://docs.gitlab.com/ee/administration/geo/) code to transfer non-PostgreSQL data continuously to the target cell.
 
        The purpose is to reuse GitLab Geo code to replicate organization data outside the PostgreSQL database (files, Git data, object storage, container registry, etc.) from the source cell to the target cell. Given that cells cannot use PostgreSQL streaming replication, we need to make Geo independent of the method of PostgreSQL replication. This way, the target cell can connect directly to the source cell database or use PostgreSQL logical replication.
 
@@ -74,13 +76,13 @@ A organization move can be broken down into five distinct high-level phases:
 
        Copy data for a particular organization from the source database in multiple tables based on `organization_id` and write it to the database present in the target cell.
 
-       Early Org Mover will implement a tool that uses the [COPY approach](https://gitlab.com/gitlab-org/gitlab/-/issues/473894) to transfer PostgreSQL data during cutover. This requires a long downtime to move large organizations, but can be very quick for small organizations.
+       Early Organization Migration will implement a tool that uses the [COPY approach](https://gitlab.com/gitlab-org/gitlab/-/issues/473894) to transfer PostgreSQL data during cutover. This requires a long downtime to move large organizations, but can be very quick for small organizations.
 
        The tool is also responsible for the secrets/tokens stored at rest (database). It will establish a trust between the source and target cell to either re-encrypt data inline or prepare the encrypted data on the source cell to be re-encrypted with a transport key and re-encrypted to the target cell after the process finishes. This document does not require a decision at the time of writing.
 
     1. Handle tables exempt from sharding.
 
-       Some tables are missing the sharding key, so the Org Mover will need to know how to move the data in each of these tables to the target database. This must happen after the organization database data copy is complete.
+       Some tables are missing the sharding key, so the tooling will need to know how to move the data in each of these tables to the target database. This must happen after the organization database data copy is complete.
 
     1. Handle the ElasticSearch and Zoekt data.
 
@@ -90,7 +92,7 @@ A organization move can be broken down into five distinct high-level phases:
 
        We don't have the `organization_id` available in ClickHouse to move the data to another cell, and most data in ClickHouse is built from PostgreSQL. So once the organization database data copy is complete, we must rebuild the ClickHouse data from PostgreSQL data.
 
-       It is important to note that the Analytics Data Working Group is investigating different ways of syncing data, which would automatically pick up database-level changes and apply them to ClickHouse databases. Since the Org Mover re-creates data on the target cell and drops data from the source cell, changes will be picked up by ClickHouse automatically, and the Org Mover does not need to know about ClickHouse. This is still in [the research phase](https://gitlab.com/gitlab-org/architecture/gitlab-data-analytics/design-doc/-/blob/master/areas/synchronization.md?ref_type=heads#goals-and-objectives.).
+       It is important to note that the Analytics Data Working Group is investigating different ways of syncing data, which would automatically pick up database-level changes and apply them to ClickHouse databases. Since the Organization Migration re-creates data on the target cell and drops data from the source cell, changes will be picked up by ClickHouse automatically, and the Organization Migration does not need to know about ClickHouse. This is still in [the research phase](https://gitlab.com/gitlab-org/architecture/gitlab-data-analytics/design-doc/-/blob/master/areas/synchronization.md?ref_type=heads#goals-and-objectives.).
 
 1. **Switchover and update the routing information.**
 
@@ -119,86 +121,489 @@ A organization move can be broken down into five distinct high-level phases:
 
 ## Implementation Roadmap
 
-Based on roadmap planning as of April 2025, the Org Mover implementation will proceed through several phases:
+Based on the [Near-term vision for Protocells FY26Q3-FY27Q1](#near-term-vision-for-protocells-fy26q3-fy27q1), as of July 2025, the [Organization Migration](https://gitlab.com/groups/gitlab-com/gl-infra/-/epics/1626) implementation will proceed through several phases:
 
-### FY26 Q1-Q2: Design and Foundational Work
+### **FY26 Q3: Protocells Foundation**
 
-1. **Org Mover Design** (FY25 Q4 - FY26 Q2)
-   - Run POCs to validate technical approach
-   - Investigate, discuss, and make critical design decisions
-   - Define the interfaces and components
+**Goal**: Establish the foundational capabilities to move the first cohorts of organizations from the Legacy Cell to Protocells.
 
-2. **Org Mover Foundational Work** (FY26 Q1 - FY26 Q2)
-   - Refactor, fix, and improve scalability of Geo code and data structures for Org Mover on .com
-   - Prepare the existing codebase for the requirements of organization-level operations
+- **Cohort Selection**: Define and select granular cohorts for initial migrations (e.g. first, organizations with no Git repos or object storage data, second, ...)
+- **Add Geo Selective Sync by Organization**: This feature allows Geo to replicate all Git, container registry, and object storage data
+- **Infrastructure Preparation**: Configure Protocells to act as Geo secondary sites of the Legacy Cell
+- **Manual Migration Tooling**: Develop scripts and playbooks for orchestrating an organization data migration
+- **PostgreSQL Data Copy**: Implement PostgreSQL data extraction and insertion for organization-scoped data
 
-3. **Org Mover Org Checksums 1** (FY26 Q2-Q3)
-   - Build selective checksumming by organization
-   - Ignore tables where sharding keys are not available
+### **FY26 Q4: Test and Expand Migration Capabilities**
 
-### FY26 Q3-Q4: Implementation and Testing
+**Goal**: Begin testing migrations in staging and production infrastructure. Expand the cohorts that can be migrated by continuing to support more data types in selective sync by organization.
 
-1. **Org Mover Partial PG Copy** (FY26 Q3)
-   - Implement functionality to move an organization's PostgreSQL data from one cell to another in GDK
-   - Ignore tables where sharding keys are not available
+- **Continue Adding Geo Selective Sync by Organization**: This feature allows Geo to replicate all Git, container registry, and object storage data
+- **Handle replication of cell-local tables**: Handle LFS objects rows, and references to shards table
+- **Basic Validation**: Create checksumming and validation tools for PostgreSQL data
+- **Quiesce data**: Prevent and block writes to an organization's data to ensure data integrity during cutover
+- **Finalize migration**: Re-route requests to the destination cell, allow writes to the organization
 
-2. **Org Mover Org Checksums 2** (FY26 Q4)
-   - Finish building selective checksumming by organization
-   - Depends on completion of sharding work
+### **FY27 Q1: Production Migration Execution**
 
-3. **Org Mover Org Checksums 3** (FY26 Q4)
-   - Selectively roll out checksumming per component on GitLab.com
-   - Validate checksumming features on .com
-   - Let SREs begin cleaning up data on .com
+**Goal**: Begin moving real organizations from the Legacy Cell to Protocells.
 
-### FY27 Q1-Q2: Production Validation
+- **Initial Cohort Migrations**: Start with the smallest, simplest organizations (inactive users, minimal data)
+- **React to High-Priority Needs**: Implement bug fixes and better observability
 
-1. **Org Mover Test Org Move** (FY27 Q1)
-   - Move test organizations on GitLab.com
-   - Validate end-to-end process in production
-   - Identify and address any issues discovered in production
-   - Repeat as frequently as possible
+### **Beyond FY27 Q1: Scale and Optimize**
 
-2. **Org Mover 1: Internal Org Move** (FY27 Q1)
-   - Move an internal organization on GitLab.com that we actually use
-   - Depends on a way to block user writes to the organization
-   - Depends on organization data deletion, so we can reset the destination after each dry run
-   - Validate production performance with our own real data
+**Future Considerations** (timeline to be determined based on learnings from initial migrations):
 
-3. **Org Mover 2: Customer Org Move** (FY27 Q2)
-   - Move a real customer organization on GitLab.com
+- **Automated Orchestration**: Reduce manual intervention required for migrations
+- **Larger Organization Support**: Improve migration experience of more complex organizations with more data
+- **Reduced Downtime**: Minimize maintenance windows
+- **Cross-Cell Rebalancing**: Enable moving organizations between any cells (not just from Legacy Cell)
 
-### FY27 Q2-FY27 Q4: Downsize Legacy Cell
+### **Success Metrics**
 
-1. **Org Mover 3: Minimize Toil** (FY27 Q2-Q3)
-   - Automate Org Mover operations to allow for multiple concurrent moves with minimal manual labor
+In rough order or priority:
 
-2. **Org Mover 4: Reduce downtime with PG Logical Replication** (FY27 Q4)
-   - Implement PostgreSQL logical replication for organization moves
-   - Reduce downtime during cutover phase
-   - Note: May [increase load on legacy database](https://gitlab.com/gitlab-org/gitlab/-/issues/523306), so we expect
-     logical replication to not be usable until many organizations have already been moved
+- Number of organizations successfully migrated from Legacy Cell
+- Data integrity validation (zero data loss)
+- Infrastructure stability during migrations
+- Migration downtime per organization
+- Operational toil reduction over time
 
-### FY28: Cell Rebalancing
+## Long-term vision
 
-1. **Org Mover From Any Cell** (FY28 Q1)
-   - Support manual bi-directional moves (not just from legacy cell)
+### Overview of components involved in data replication
 
-## Organization Isolation and Sharding Dependencies
+The automated data replication system uses a combination of PostgreSQL logical replication, message queuing, and background job processing to continuously sync organization data between cells. This diagram shows the key components and their interactions:
 
-The Org Mover project has key dependencies on other Tenant Scale initiatives:
+```mermaid
+flowchart TD
+  subgraph Source Cell
+    PG1[PG]
+    Gitaly1[Gitaly]
+    GCS1[GCS]
+    SiphonProducer[Siphon producer;<br>row filter by org]
+    Puma[Puma]
+    NATS[NATS]
+  end
 
-1. **Sharding Work Completion** (FY26 Q1-Q3)
-   - Required for clean, performant data separation during migration
-   - Required for Org Mover Org Checksums 2
+  subgraph Destination Cell
+    PG2[PG]
+    Gitaly2[Gitaly]
+    GCS2[GCS]
+    SiphonConsumer[Siphon<br>consumer]
+    Sidekiq[Sidekiq]
+  end
 
-2. **Organization Data Isolation** (FY26 Q4)
-   - Required for clean, performant data separation during migration
+  %% Flow connections
+  SiphonProducer -->|create and read publications| PG1
+  SiphonProducer --> NATS
+  NATS -->|PG data change events| SiphonConsumer
+  SiphonConsumer -->|upsert and delete org data| PG2
 
-3. **Org on new cell** (FY26 Q4)
-   - Required for testing an organization that was migrated to a new cell
+  SiphonConsumer --> Sidekiq
+  Sidekiq -->|mostly reads| PG2
+  Sidekiq -->|ask to do fetch| Gitaly2
+  Sidekiq -->|upload file| GCS2
+
+  Puma --> PG1
+  Puma --> Gitaly1
+  Puma --> GCS1
+  Puma -->|download file| Sidekiq
+  Gitaly2 -->|git fetch| Puma
+```
+
+### Components involved in configuring a new organization migration
+
+Before data replication can begin, several components must be configured and coordinated. An external orchestration system manages the setup process across both source and destination cells.
+
+An application external to both cells, for example something like Switchboard, is responsible for:
+
+- Configuring a NATS service
+- Configuring Siphon producer(s) and consumer(s)
+- Using GitLab Rails API to configure a new organization migration
+
+```mermaid
+flowchart TD
+  Switchboard[Orchestration Application]
+
+  subgraph Destination Cell
+    DestAPI[GitLab Rails API]
+    DestPG[PostgreSQL]
+    SiphonConsumer[Siphon Consumer]
+    DestTrackingPG[Geo Tracking PostgreSQL]
+  end
+
+  subgraph Source Cell
+    SourceAPI[GitLab Rails API]
+    SourcePG[PostgreSQL]
+    SiphonProducer[Siphon Producer]
+    NATS[NATS Service]
+  end
+
+  %% Switchboard initiates the process
+  Switchboard -->|Configure| NATS
+  Switchboard -->|Configure| SiphonProducer
+  Switchboard -->|Configure| SiphonConsumer
+  Switchboard -->|Create org move object| SourceAPI
+  Switchboard -->|Create org move object| DestAPI
+  Switchboard -->|Create DB| DestTrackingPG
+
+  %% API interactions with databases
+  SourceAPI -->|Save settings| SourcePG
+  DestAPI -->|Save settings| DestPG
+
+  %% Subcomponent setup
+  SiphonProducer -->|Create publications| SourcePG
+```
+
+### Data replication flow example
+
+This sequence diagram illustrates how the system handles a typical data change event, using a CI job artifact upload as an example. The flow demonstrates the end-to-end process from initial data creation to final replication and file synchronization.
+
+```mermaid
+sequenceDiagram
+  participant Runner as Runner
+  participant SourcePuma as Puma
+  participant SourcePG as PostgreSQL
+  participant SiphonProducer as Siphon Producer
+  participant NATSService as NATS
+  participant SiphonConsumer as Siphon Consumer
+  participant DestPG as PostgreSQL
+  participant DestSidekiq as Sidekiq
+  participant DestS3 as S3
+
+  Note over SourcePuma,NATSService: Source Cell
+  Runner->>SourcePuma: Upload artifact
+  SourcePuma->>SourcePG: Insert `ci_job_artifacts` row
+  SourcePuma->>SourcePG: Insert `org_1_events` row
+
+  Note over SiphonProducer,SiphonConsumer: PostgreSQL Replication Layer
+  SiphonProducer->>SourcePG: Read from LR publication
+  SiphonProducer->>SiphonProducer: Filter by organization_id
+  SiphonProducer->>NATSService: Publish insert artifact event
+
+  Note over SiphonConsumer,DestSidekiq: Destination Cell - Replication Processing
+  NATSService->>SiphonConsumer: Deliver insert artifact event
+  SiphonConsumer->>DestPG: Upsert `ci_job_artifacts` row
+  SiphonConsumer->>DestPG: Insert `org_1_events` row
+  DestSidekiq->>DestPG: Process `org_1_events` row
+  DestSidekiq->>DestSidekiq: Enqueue artifact sync job
+
+  Note over SourcePuma,DestS3: File Replication
+  DestSidekiq->>DestPG: Insert to `job_artifact_registry` in Tracking DB
+  DestSidekiq->>DestPG: Query artifact metadata
+  DestSidekiq->>SourcePuma: GET /api/v4/internal/geo/retrieve/job_artifact/{id}
+  SourcePuma->>DestSidekiq: Return artifact file
+  DestSidekiq->>DestS3: Upload file
+  DestSidekiq->>DestPG: Update registry status to "synced"
+```
+
+## Near-term vision for Protocells FY26Q3-FY27Q1
+
+The following sections describe many possible paths to performing organization data migration, each with different trade-offs in terms of complexity, downtime, and operational requirements.
+
+The current direction is the [Geo-leveraged migration process](#geo-leveraged-migration-process).
+
+### Geo-leveraged migration process
+
+This approach repurposes existing Geo replication infrastructure to handle organization migration. By configuring the destination cell as a temporary Geo secondary site, we can leverage proven replication mechanisms while minimizing custom development.
+
+Unfortunately we must disable Geo configuration in Protocells. Then we can more easily configure the Protocell to act as a secondary Geo site without designing cascading replication or resolving Geo/Organization Migration conflicts. But this tradeoff is acceptable because legacy GitLab.com does not have Geo as a disaster recovery option.
+
+This approach is aligned with the [Long-term vision](#long-term-vision), unlike the [Fully manual migration process](#fully-manual-migration-process). Therefore if it can be achieved in time, it is more efficient overall.
+
+```mermaid
+sequenceDiagram
+  actor SRE as SRE/Ansible playbook(s)
+  participant LDeploy as Legacy Deployment Tooling
+  participant TS as Topology Service
+  participant LPG as Legacy PG DB
+  participant LRails as Legacy Rails
+  participant PDeploy as Protocell Deployment Tooling
+  participant PPG as Protocell PG DB
+  participant PRails as Protocell Rails
+  Note right of SRE: A process leveraging Geo mostly as-is
+
+  Note right of SRE: Pre-move replication of non-PG data
+
+  Note right of SRE: Copy PG data
+
+  SRE ->> LPG: Select data for org 2
+  LPG ->> SRE: Return data
+  SRE ->> PPG: Insert data for org 2
+  SRE ->> PPG: If session_replication_role is used, check all foreign keys for org 2
+
+  Note right of SRE: Configure Geo
+  SRE ->> PRails: Insert to `geo_nodes` with the Protocell's `geo_node_name`
+  SRE ->> PRails: Choose selective sync by org
+  SRE ->> PRails: Confirm Geo replication is working
+
+  Note right of SRE: Pre-move checks
+  SRE ->> SRE: Both cells same version
+
+  Note right of SRE: Quiesce org 2 data
+  SRE ->> LDeploy: Block post-deployment migrations
+  SRE ->> PDeploy: Block post-deployment migrations
+  SRE ->> LDeploy: Block upgrades
+  SRE ->> PDeploy: Block upgrades
+  SRE ->> LRails: Archive root group
+  SRE ->> TS: Add maintenance page for org 2 (block non-group user actions)
+  SRE ->> SRE: Drain org 2 requests/jobs if possible to observe. Else wait X minutes
+  SRE ->> LPG: Capture unstarted and in-progress background migrations
+
+  Note right of SRE: Copy PG data again
+
+  SRE ->> LPG: Select data for org 2
+  LPG ->> SRE: Return data
+  SRE ->> PPG: Identify data that was deleted on Legacy
+  SRE ->> PRails: Delete data that was deleted on Legacy (including non-PG data)
+  SRE ->> PPG: Insert data for org 2
+  SRE ->> PPG: If session_replication_role is used, check all foreign keys for org 2
+
+  Note right of SRE: Finalize copying non-PG data
+  SRE ->> PRails: Wait until Geo replication and verification is 100%
+
+  Note right of SRE: Validate PG data
+  SRE ->> LPG: Get list of filtered table checksums
+  SRE ->> PPG: Get list of filtered table checksums
+
+  Note right of SRE: Go no-go decision
+
+  SRE ->> TS: Route org 2 to Protocell
+  SRE ->> TS: Remove maintenance page for org 2
+  SRE ->> PRails: Unarchive root group
+
+  Note right of SRE: Post move hooks
+
+  SRE ->> LRails: Re-run background migrations that are in-progress on legacy cell
+```
+
+### Fully manual migration process
+
+This approach provides maximum control, and there are more options for cutting scope if time runs out. If we cannot find the capacity for the [Geo-leveraged migration process](#geo-leveraged-migration-process), then it may be necessary to go with a much more manual approach.
+
+However, this approach may contain more unknown unknowns.
+
+```mermaid
+sequenceDiagram
+  actor SRE as SRE/Ansible playbook(s)
+  participant TS as Topology Service
+  participant LPG as Legacy PG DB
+  participant LRails as Legacy Rails
+  participant LGCS as Legacy GCS
+  participant PPG as Protocell PG DB
+  participant PRails as Protocell Rails
+  participant PSidekiq as Protocell Sidekiq
+  participant PGitaly as Protocell Gitaly
+  participant PS3 as Protocell S3
+  Note right of SRE: A fully manual process
+
+  SRE ->> LRails: Archive root group
+  SRE ->> TS: Add maintenance page for org 2
+  SRE ->> SRE: Drain org 2 requests/jobs if possible to observe. Else wait X minutes
+
+  Note right of SRE: Copy PG data
+  SRE ->> LPG: Select data for org 2
+  LPG ->> SRE: Return data
+  SRE ->> PPG: Select existing data for org 2
+  SRE ->> PPG: Delete org 2 data that should not exist
+  SRE ->> PPG: Insert data for org 2
+  SRE ->> PPG: If session_replication_role is used, check all foreign keys for org 2
+
+  Note right of SRE: Copy Git data
+  SRE ->> LRails: Query Git repository paths for org 2
+  loop For each repository
+    SRE ->> PGitaly: rsync --checksum --archive (bonus, we can dry run this)
+    SRE ->> PPG: Assign shard
+    SRE ->> PGitaly: Will the repo just work?
+  end
+
+  Note right of SRE: Copy object storage data<br>except container registry data
+  loop For each data type
+    SRE ->> PRails: List file paths for org 2
+    LGCS ->> SRE: Stream listed files in parallel
+    SRE ->> PS3: Stream listed files in parallel
+  end
+
+  Note right of SRE: Copy container registry data
+  loop For each container repository in org 2
+    SRE ->> LRails: List tag + digest tuples for the container registry
+    loop For each tag + digest tuple
+      SRE ->> LRegistry: docker pull
+      SRE ->> PRegistry: docker push
+    end
+  end
+
+  Note right of SRE: Validate PG data
+  SRE ->> LPG: Get list of filtered table checksums
+  SRE ->> PPG: Get list of filtered table checksums
+  Note right of SRE: Validate Git data
+  SRE ->> LRails: Get list of repo checksums for org 2
+  SRE ->> PRails: Get list of repo checksums for org 2
+  Note right of SRE: Validate object storage data
+  SRE ->> LRails: Get list of base64 encoded CRC32C checksums for each file for org 2
+  SRE ->> PRails: Get list of base64 encoded CRC32C checksums for each file for org 2
+
+  Note right of SRE: Go no-go decision
+
+  SRE ->> TS: Route org 2 to Protocell
+  SRE ->> TS: Remove maintenance page for org 2
+
+  Note right of SRE: Post move hooks
+
+  SRE ->> LRails: Re-run background migrations that are in-progress on legacy cell
+```
+
+#### Manual options for copying Git data
+
+The following options provide different approaches to copying Git repositories, each with specific advantages and operational considerations.
+
+##### Option 1: Rsync
+
+Direct file-level synchronization using rsync provides the fastest transfer method and allows for dry-run validation. Since an organization's Git repositories are mixed with other organizations', we may need to use an rsync command per repository. To minimize downtime, we must sync while an organization is active, and propagate deletions.
+
+```mermaid
+sequenceDiagram
+  actor SRE as SRE/Ansible playbook(s)
+  participant LPG as Legacy PG DB
+  participant LRails as Legacy Rails
+  participant PRails as Protocell Rails
+  participant PGitaly as Protocell Gitaly
+  participant PPG as Protocell PG DB
+
+  Note right of SRE: Copy Git data option 1 - rsync
+  SRE ->> LRails: Query Git repository paths for org 2
+  loop For each repository
+    SRE ->> PGitaly: rsync --checksum --archive (bonus, we can dry run this)
+    SRE ->> PPG: Assign shard in accordance with rsync destination
+  end
+```
+
+##### Option 2: Backup/restore
+
+Using built-in backup and restore functionality ensures compatibility and handles repository metadata correctly. This approach is slow but provides the highest confidence in data integrity. Minimizing organization downtime is difficult.
+
+```mermaid
+sequenceDiagram
+  actor SRE as SRE/Ansible playbook(s)
+  participant LRails as Legacy Rails
+  participant PRails as Protocell Rails
+  participant PPG as Protocell PG DB
+
+  Note right of SRE: Copy Git data option 2 - Backup/restore
+  SRE ->> LRails: Create selective backup of org 2 repositories
+  SRE ->> SRE: Transfer backup files to Protocell
+  SRE ->> PPG: Assign shards
+  SRE ->> PRails: Restore repositories from backup
+```
+
+##### Option 3: Minimal adaptation of Geo code
+
+This approach reuses existing Geo synchronization logic with minimal modifications, providing a balance between development effort and operational reliability.
+
+```mermaid
+sequenceDiagram
+  actor SRE as SRE/Ansible playbook(s)
+  participant LRails as Legacy Rails
+  participant PRails as Protocell Rails
+  participant PSidekiq as Protocell Sidekiq
+  participant PPG as Protocell PG DB
+  participant PGitaly as Protocell Gitaly
+
+  Note right of SRE: Copy Git data option 3 - Minimal<br>adaptation of Geo code
+  SRE ->> PPG: List org 2 Git repos
+  SRE ->> LRails: Generate long-lived JWT token to authenticate Git requests
+  SRE ->> PRails: Bulk enqueue repo sync jobs in org migration queue
+  SRE ->> PSidekiq: Add a Sidekiq process listening to org migration queue
+  loop Each repo sync job
+    PSidekiq ->> PPG: Assign shard
+    PSidekiq ->> PGitaly: Clone as mirror using JWT for auth
+  end
+```
+
+##### Option 4: Legacy cell temporarily uses protocell's Gitaly storage
+
+This approach minimizes data transfer by moving repositories directly to the destination cell's storage while they're still being served by the source cell. It requires careful coordination but can significantly reduce migration time.
+
+```mermaid
+sequenceDiagram
+  actor SRE as SRE/Ansible playbook(s)
+  participant LPG as Legacy PG DB
+  participant LRails as Legacy Rails
+  participant PPG as Protocell PG DB
+  participant PGitaly as Protocell Gitaly
+
+  Note right of SRE: Copy Git data option 4 - Legacy<br>temporarily uses protocell Gitaly
+  SRE ->> LRails: Configure Protocell Gitalies as additional storage shards
+  SRE ->> LRails: Query all projects for org 2
+  loop For each project
+    SRE ->> LRails: Backup repo so we can restore all org 2 repos if needed
+    SRE ->> LRails: POST /projects/{id}/repository_storage_moves
+    LRails ->> PGitaly: Repos transfer in background
+    SRE ->> LRails: Monitor move status until "finished"
+  end
+  SRE ->> PPG: Assign shards (in accordance with the above moves)
+```
+
+#### Manual options for copying container registry data
+
+Container registry data presents unique challenges due to its distributed nature and blob deduplication. Unlike other data types, container registry blobs are shared across the entire registry and cannot be easily scoped to individual organizations.
+
+How can we identify a specific organization's container registry data? We can query the PostgreSQL database for "container repositories" which are associated with projects.
+
+How can we copy the associated object storage files? Unfortunately the file structure is not entirely scoped by namespace or project. Blobs are deduplicated by digest for the whole registry.
+
+So we probably need to talk to the registry service either directly or through methods in the GitLab Rails application.
+
+##### Option 1: Script doing pull and push
+
+This approach uses standard Docker registry protocols to transfer container images. It's the most straightforward method but can be slow for large registries with many layers.
+
+The inner loop is roughly what the Geo container repository sync job does under the hood.
+
+```mermaid
+sequenceDiagram
+  actor SRE as SRE/Ansible playbook(s)
+  participant LRails as Legacy Rails
+  participant LRegistry as Legacy Registry
+  participant PRegistry as Protocell Registry
+
+  Note right of SRE: Copy container registry data
+  loop For each container repository in org 2
+    SRE ->> LRails: List tag + digest tuples for the container registry
+    loop For each tag + digest tuple
+      SRE ->> LRegistry: docker pull
+      SRE ->> PRegistry: docker push
+    end
+  end
+```
+
+##### Option 2: Use Container Registry API + Blob Mapping
+
+This approach directly manipulates the underlying storage blobs, potentially offering better performance by avoiding the Docker protocol overhead. However, it requires deep knowledge of the registry's internal structure.
+
+```mermaid
+sequenceDiagram
+  actor SRE as SRE/Ansible playbook(s)
+  participant PRails as Protocell Rails
+  participant LGCS as Legacy GCS
+  participant PS3 as Protocell S3
+  participant PPG as Protocell PG DB
+
+  Note right of SRE: Copy container registry data
+  SRE ->> PRails: List container repositories for org 2
+  loop For each container repository
+    SRE ->> PRails: List all tags and manifests
+    SRE ->> PRails: Get blob digests for each manifest
+    SRE ->> LGCS: Copy specific blobs by SHA256 digest
+    SRE ->> PS3: Write blobs to target registry bucket
+  end
+  SRE ->> PPG: Update container repository metadata
+```
 
 ## Migration approaches at different major iterations of Cells
+
+**This section is out-of-date, as are the phase names Cells 1.0, 1.5, and 2.0.** But this content may still be useful as a point of reference.
 
 As we build out Cells, we need a way to test the functionality at each [major iteration](_index.md#cells-iterations). We want to dog food the new Cells deployment together with Organizations. The first iteration of Cells will have limited functionality, therefore, we cannot move all GitLab top-level groups out of the Legacy Cell to another Cell without severely impacting productivity. The following section outlines our approach to moving select top-level groups off the Legacy Cell into another Cell for dog food purposes, and how we reconcile the top-level group as the Cells development progresses through the iterations.
 
