@@ -24,7 +24,7 @@ For example, the Tier 1 EOC rotation uses the following times for shifts (all ti
 
 Rotations do not need to stick to these times and rotation leaders can be flexible with how the shifts are arranged. 3 shifts of equal length are recommended to make it easier to manage, but the rotation leader should consider the ordinary working hours of team members and incorporate this as far as possible.
 
-Use the [team onboarding template](https://gitlab.com/gitlab-com/gl-infra/production-engineering/-/issues/new?description_template=team-incident-onboarding) to set up the new rotation.
+Use the [team onboarding template](https://gitlab.com/gitlab-com/gl-infra/production-engineering/-/issues/new?description_template=onboarding-tier2-oncall) to set up the new rotation.
 
 ### Escalation paths
 
