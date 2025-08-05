@@ -794,7 +794,7 @@ The partner will be prompted to input basic company information that will auto-f
 
 - The GitLab Ecosystem Program provides partners with set discounts based on their program status and whether or not there is an active deal registration.
 - At least one partner employee must complete the GitLab Foundations for Partners training for the partner to qualify for deal registration and program discounts.
-- GitLab employees can access the [partner discount guidance here](https://docs.google.com/document/d/1qiT_2EsnL20c4w0hyZ_CGaJQIzj8CSCsHERoR80cwws/edit?usp=sharing)
+- GitLab employees can access the [partner discount guidance here](https://gitlab.highspot.com/items/672950b937a5d0282b99cb96?lfrm=shp.0#1)
 - Partners can find the discount table in the Asset Library on the [GitLab Partner Portal](https://partners.gitlab.com/).
 
 ## Channel Partner Price Files
