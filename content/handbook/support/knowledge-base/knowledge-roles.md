@@ -5,7 +5,7 @@ description: Knowledge Roles and Permissions
 
  Most Knowledge Base tasks are performed within the Zendesk platform (Support and Knowledge Portal). However, some tasks by Knowledge Admins will require manual work outside of Zendesk.
 
-**Knowledge Contributors (Support Engieneers, Everyone)**
+## Knowledge Contributors (Support Engieneers, Everyone)
 
 |Task                                   | Executed In                              |                                                                                   
 |:------------------------------------  |:-----------------------------------------|
@@ -13,7 +13,7 @@ description: Knowledge Roles and Permissions
 |Modify (updated) articles.             |Zendesk knowledge                         |
 |Link Knowledge articles to ticket.     |Zendesk knowledge                         |
 
-**Technical Reviewers**
+## Technical Reviewers
 
 |Task                                   | Executed In                              |                                                                                   
 |:------------------------------------  |:-----------------------------------------|
@@ -25,7 +25,7 @@ description: Knowledge Roles and Permissions
 |Add/Remove Guide Permissions.          | `support-team.yaml` See: [support-team-yaml docs](/handbook/security/customer-support-operations/docs/gitlab/support-team-yaml-files)  |
 |Archive Articles                       |Zendesk knowledge                         |
 
-**Knowledge Champions**
+## Knowledge Champions
 
 |Task                                   | Executed In                              |                                                                                   
 |:------------------------------------  |:-----------------------------------------|
@@ -36,7 +36,7 @@ description: Knowledge Roles and Permissions
 |Link Knowledge articles to ticket.     |Zendesk Support                           |
 |Add/Remove Guide Permissions.          | `support-team.yaml` See: [support-team-yaml docs](/handbook/security/customer-support-operations/docs/gitlab/support-team-yaml-files)  |
 
-**Knowledge Admins (Customer Support Operations)**
+## Knowledge Admins (Customer Support Operations)
 
 |Task                                   | Executed In                              |                                                                                   
 |:------------------------------------  |:-----------------------------------------|
