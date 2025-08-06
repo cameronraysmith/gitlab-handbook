@@ -137,7 +137,7 @@ There are three roles: Support Engineer, Knowledge Champions and Knowledge Admin
 
 Most Knowledge Base tasks are performed within the Zendesk platform (Support and Knowledge Portal). However, some tasks by Knowledge Admins will require manual work outside of Zendesk.
 
-Please see  **Knowledge Roles Permissions, and Responsibilites Page** for more details
+Please see the  [Knowledge Roles Permissions, and Responsibilites](/handbook/support/knowledge-base/knowledge-roles/) page for more information. 
 
 ### Knowwledge Contributors
 
