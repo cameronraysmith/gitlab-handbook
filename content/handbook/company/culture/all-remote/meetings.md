@@ -51,6 +51,34 @@ We're thoughtful about how we run meetings, because, when done right, they are f
 1. **Upload recording.** When the meeting is recorded, add the recording link and password in the agenda with in 12 hours after the meeting to allow for async consumption for people in different time zones. Also consider uploading to YouTube if it can be done so consistent with SAFE guidelines.
 1. **Assess and Iterate.** Once the meeting concludes, reflect on what worked, what didn't work, and what you need to do differently to run a more effective meeting. This process touches three of our CREDIT values: Iteration, Efficiency, and Results for Customers. By taking a small amount of time after a meeting to focus on continuous improvement, we can apply those improvements in future meetings. This drive for continuous improvement drives Efficiency, which is the foundation for Results.
 
+## How do you run inclusive meetings?
+
+### Avoid Color Coding in Meetings - Use Inclusive Symbols Instead
+
+Color coding (such as red/yellow/green status indicators) creates barriers for participants with color vision deficiencies, which affects approximately 8% of men and 0.5% of women globally. Relying solely on color to convey meaning excludes these team members from fully understanding critical information and can lead to miscommunication or missed context. Instead, use symbols, shapes, patterns, or text labels that convey meaning universally, ensuring all participants have equal access to information regardless of their visual abilities.
+
+### Why to avoid color-only indicators
+
+- **Color blindness impacts millions** - Red-green color blindness alone affects many people
+- **Screen settings vary** - Monitor calibration, blue light filters, and display quality can alter color perception
+- **Cultural meanings differ** - Colors carry different significance across cultures (e.g., red means "stop" in some cultures but "good fortune" in others)
+- **Cognitive load increases** - Processing color meanings requires additional mental effort compared to clear symbols
+- **Accessibility tools may not translate** - Screen readers cannot convey color information to visually impaired users
+
+### Inclusive alternatives to use instead
+
+- **Text labels**: "Complete", "In Progress", "Not Started" instead of green/yellow/red dots
+- **Shapes with meaning**: ✓ (checkmark) for complete, ⟳ (circular arrow) for in progress, ○ (empty circle) for not started
+- **Icons and symbols**: 
+  - ✅ for approved/complete
+  - ⚡ for urgent/attention needed  
+  - ⏸️ for paused/blocked
+  - 🔄 for in progress/ongoing
+- **Patterns and textures**: Solid fill for complete, diagonal lines for in progress, dots for planned
+- **Combination approaches**: Use both color AND symbols (e.g., green checkmark, yellow circle, red X) to accommodate all users
+- **Progress indicators**: "25%", "50%", "75%", "100%" or progress bars with numerical values
+- **Status words**: "Draft", "Review", "Final" or "Open", "Blocked", "Closed"
+
 ## What is a remote meeting?
 
 A remote meeting, also known as a virtual meeting, happens when people use video and audio to connect online.
