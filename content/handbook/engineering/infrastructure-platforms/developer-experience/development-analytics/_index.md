@@ -157,32 +157,38 @@ Our team requires flexible and responsive data infrastructure to support **rapid
 
 | Requirement | Our Expectation | Why We Need This | Snowflake | Internal Events (Snowflake)* | BigQuery + Grafana |
 |-------------|-----------------|------------------|-----------|-------------------|-------------------|
-| **Data Latency** | < 30 minutes | Real-time incident detection, master-broken monitoring | ❌ 24 hours | ❌ 24 hours | ✅ < 5 minutes |
+| **Data Latency** | < 30 minutes | Real-time incident detection, master-broken monitoring | ❌ 12+ hours for GitLab.com data** | ❌ 12+ hours for GitLab.com data** | ✅ < 5 minutes |
 | **Self-service Access** | No approval workflows | Rapid experimentation without delays | ❌ Approval needed | ✅ MR review only | ✅ Available |
 | **Email/Slack Alerts** | Native integration | Automated incident response and monitoring | ❌ Not available (requires Tableau) | ❌ Not available | ✅ Native support |
 | **Flexible Data Sources** | Self-service addition | Quick iteration from idea to experiment | ❌ Data team required | ✅ MR review only | ✅ Self-service |
 | **Programmatic API** | Full API access | Automated data processing and integration | ⚠️ Some friction, high security requirements | ⚠️ Some friction, high security requirements | ✅ Full Ruby client |
 
-*Internal Events is a mechanism to push data to Snowflake through MR reviews rather than data team projects, but the resulting data still suffers from Snowflake's 24-hour delay and other limitations.
+*Internal Events is a mechanism to push data to Snowflake through MR reviews rather than data team projects, but the resulting data still suffers from GitLab.com data availability delays and other limitations.
+
+**GitLab.com Data Limitations:** We can ingest data from a GCS bucket quite quickly, including real-time streaming if needed. For GitLab.com, we're constrained by the schedule of when data becomes available to us. More details are available in the [internal handbook](https://internal.gitlab.com/handbook/enterprise-data/platform/pipelines/saas-gitlab-com/#slo-explaination).
+
+**TLDR:** We receive a snapshot replica twice per day and refresh our Data Platform (Snowflake) data accordingly. This explains the significant delay in data refreshment.
+
+**Project Siphon - Real-time Solution:** We're working on Change Data Capture (CDC) on Postgres to stream data directly to endpoints like Snowflake and ClickHouse. This project is currently in POC phase with 10 tables and will expand beyond that scope.
 
 #### Alternative Data Setup
 
-To address these limitations, we've implemented and validated an alternative setup using:
+To address these GitLab.com data availability limitations, we've implemented and validated an alternative setup using:
 
 - **BigQuery** for data storage and querying with partitioned tables and 6-month retention
 - **Grafana** for visualization and alerting with official BigQuery plugin
 - **Ruby components** for data ingestion and programmatic API access
-- **Direct data ingestion** for real-time data feeds
+- **Direct data ingestion** for real-time data feeds (bypassing GitLab.com snapshot dependency)
 
 **Proven Capabilities** (validated through CI cache analytics PoC):
 
-- ✅ **Near-real-time data**: <5 minutes vs Snowflake's 24-hour delay
+- ✅ **Near-real-time data**: <5 minutes vs GitLab.com snapshot-dependent delay
 - ✅ **Easy alerting**: Grafana dashboard with Slack alerts configured
 - ✅ **Programmatic API access**: Ruby BigQuery client working
 - ✅ **Data aggregation**: SQL analytics and time-series analysis functional
 - ✅ **Cost monitoring**: Built-in BigQuery cost estimation and tracking
 
-This setup enables faster iteration cycles and real-time monitoring capabilities that neither Snowflake nor Internal Events can currently provide.
+This setup enables faster iteration cycles and real-time monitoring capabilities by collecting data directly rather than waiting for GitLab.com snapshot availability.
 
 #### Data Platform Decision Framework
 
@@ -198,8 +204,8 @@ flowchart TD
     C -->|YES| E[BigQuery + Grafana]
     C -->|NO| F[BigQuery + Grafana]
 
-    D -->|YES| G{Can accept 1-2 days delay?}
-    D -->|NO| H{Can accept 1-2 days delay?}
+    D -->|YES| G{Can accept GitLab.com snapshot delay?}
+    D -->|NO| H{Can accept GitLab.com snapshot delay?}
 
     G -->|YES| I{Need alerting capabilities?}
     G -->|NO| J[BigQuery + Grafana]
@@ -227,18 +233,18 @@ flowchart TD
 
 #### Path to Consolidation
 
-If Snowflake addresses the gaps shown in the Current State Analysis table above, we should consolidate to a single platform to align with company standards and reduce maintenance overhead.
+If the GitLab.com data availability constraints are addressed, we should consolidate to a single platform to align with company standards and reduce maintenance overhead.
 
-**Current Snowflake Improvement Initiatives:**
+**Current Improvement Initiatives:**
 
 | Requirement Gap | Initiative | Status | Link |
 |-----------------|------------|--------|------|
-| **Data Latency** | 🚀 Siphon - reduce delay for gitlab.com data | 🔄 In Progress | [Issue #156](https://gitlab.com/gitlab-org/quality/analytics/team/-/issues/156#note_2589955872) |
-| **Data Latency** | ⚡ Increase frequency for custom data (non-gitlab.com) | 💡 Possible (not done for us yet) | [Issue #156](https://gitlab.com/gitlab-org/quality/analytics/team/-/issues/156#note_2589955872) |
+| **GitLab.com Data Latency** | 🚀 **Project Siphon** - Change Data Capture (CDC) on Postgres to stream data directly to Snowflake and ClickHouse | 🔄 In Progress (POC with 10 tables, expanding scope) | [Issue #156](https://gitlab.com/gitlab-org/quality/analytics/team/-/issues/156#note_2589955872) |
+| **Custom Data Latency** | ⚡ Increase ingestion frequency for non-GitLab.com data sources | 💡 Possible (GCS streaming already supported) | [Issue #156](https://gitlab.com/gitlab-org/quality/analytics/team/-/issues/156#note_2589955872) |
 | **Self-service Access** | 🔓 Enable Snowflake access by default for all GitLab team members | 📝 Proposed | [Issue #22919](https://gitlab.com/gitlab-data/analytics/-/issues/22919) |
 | **Email/Slack Alerts** | 📊 Set up Snowflake as Grafana data source for alerting | 📝 Proposed | [GDK Issue #2795](https://gitlab.com/gitlab-org/gitlab-development-kit/-/issues/2795#note_2653886570) |
 | **Programmatic API** | 🔑 Snowflake service accounts process | ✅ Available | [Handbook Process](https://internal.gitlab.com/handbook/enterprise-data/platform/snowflake/#snowflake-service-accounts-for-other-teams) |
 
 #### When to Reassess
 
-We should evaluate platform capabilities and reassess our data infrastructure decisions **once every quarter**.
+We should evaluate platform capabilities and reassess our data infrastructure decisions **once every quarter**, particularly monitoring the progress of Project Siphon's real-time data streaming capabilities.
