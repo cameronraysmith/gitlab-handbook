@@ -158,7 +158,7 @@ sequenceDiagram
     
     TopologyService->>CloudSpanner: BEGIN Transaction
     TopologyService->>CloudSpanner: DELETE claims WHERE lease_op='destroy' AND lease_id=@id, cell_id=@id
-    TopologyService->>CloudSpanner: UPDATE claims SET lease_id=NULL, lease_op='no-ip'<br/>WHERE lease_op='create' AND lease_id=@id AND cell_id=@id
+    TopologyService->>CloudSpanner: UPDATE claims SET lease_id=NULL, lease_op=NULL<br/>WHERE lease_op='create' AND lease_id=@id AND cell_id=@id
     TopologyService->>CloudSpanner: DELETE FROM leases_outstanding WHERE lease_id=@id
     TopologyService->>CloudSpanner: COMMIT Transaction
     
