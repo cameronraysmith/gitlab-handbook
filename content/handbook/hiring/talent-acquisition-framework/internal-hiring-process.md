@@ -71,7 +71,7 @@ As you are both aware, XXX has been interviewing for the XXX role and the team i
 
 ## CES Responsibilities
 
-- When scheduling internal team members during the internal hiring process, use the team member's Google calendar. This allows for a consistent and efficient scheduling process. Internal candidates are notified to:
+- To schedule internal candidates in Modern Loop, recruiters should use the "internal" tag and select the "team member request" option. Unlike external candidates, internal team members don't require an official availability request—CES will automatically reference their Google calendar to coordinate scheduling. Internal candidates are notified to:
   - Block off any times on their calendar when they would prefer not to interview.
   - Have working hours visible on their internal Google Calendar
 - Please follow the scheduling process for executive scheduling
