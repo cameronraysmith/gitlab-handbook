@@ -39,3 +39,5 @@ Successfully manage incoming migrations through FY26Q2 and FY26Q3 and establish 
 - [Cutover Cancellation Impact](https://drive.google.com/drive/folders/12GInLFxnT5BPbPJh1JsemUE089-Ctj0e) 
     
 ## Process
+
+See: [Dedicated Migration Team Process](migration-team-process/)
