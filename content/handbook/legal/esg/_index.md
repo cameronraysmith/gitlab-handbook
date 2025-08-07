@@ -55,7 +55,6 @@ The purpose of the advisory committee is to create cross-functional alignment on
 * Brian Robins (Egroup)
 * Stacy Cline (ESG)
 * Kim Buncle (ESG)
-* Kelsey Turcotte (Investor Relations)
 * Lisa Boughner (Communications)
 * Amie Bright (Marketing)
 * Billy Stallings (Marketing)
@@ -116,6 +115,16 @@ Our sustainable procurement program includes the following initiatives:
 * Provide resources and training to team members responsible for supplier selection on our new expectations of suppliers, aligned with applicable laws.
 
 We look forward to sharing updates on this new initiative.
+
+#### GreenDevOps
+
+The Green DevOps Working Group at GitLab aims to embed sustainability throughout the software development lifecycle to reduce environmental impact while unlocking operational and business value. 
+
+Its core objectives include lowering carbon emissions and energy use, integrating green practices into business processes, enhancing customer capabilities to meet regulatory and sustainability goals, and positioning GitLab as a leader in sustainable DevOps and green software.
+
+Workstreams address areas such as cloud sustainability, CI/CD energy consumption tracking and reduction, community innovation and engagement, sustainable AI and procurement, and reporting. Each workstream is led by the Sustainability team and the relevant functional team member. 
+
+Customers who are interested in providing insights and feedback on sustainability features are encouraged to contact the Sustainability Team at esg@gitlab.com for more information.
 
 ### GiveLab
 
