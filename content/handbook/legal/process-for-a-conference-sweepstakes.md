@@ -27,10 +27,6 @@ This process uses an automated workflow to generate rules. This is accomplished 
    1. Complete the survey at the URL identified in the abbreviated rules. The participant will be given the opportunity to provide their information including their email address at the end of the survey in order to be entered for a chance to win a prize.
 1. The value of each individual prize must be less than $600 USD. See #5 c. and d. for exceptions.
 1. The total aggregate value of all prizes must be less than $1,000 USD.
-1. Gift cards may be awarded as prizes provided:
-   1. Maximum $25.00 USD (or equivalent local currency) per recipient;
-   1. Maximum one gift card per person per calendar year;
-   1. Never awarded to government officials.
 1. **Eligible countries for inclusion:**
    1. Austria
    1. Canada (excluding Quebec) 
@@ -116,11 +112,13 @@ This process uses an automated workflow to generate rules. This is accomplished 
 ## Marketing Materials Opt-in Language
 
 1. Express consent is required before sending marketing materials to those who enter a sweepstakes and/or take a survey. The following opt-in language, with a check box, will need to be included at the top of the entry form:
- * [ ] *I consent to receive marketing communications from GitLab about its products, services, and events and understand that I can opt-out at any time by unsubscribing in emails or visiting [GitLab's communication preference center](https://about.gitlab.com/company/preference-center/).*
+
+- [ ] *I consent to receive marketing communications from GitLab about its products, services, and events and understand that I can opt-out at any time by unsubscribing in emails or visiting [GitLab's communication preference center](https://about.gitlab.com/company/preference-center/).*
 
 ## Standard Promotional Rules and Abbreviated Rules
-There is a set of official rules which applies for every sweepstakes offered and is permanently hosted [here](/handbook/legal/conference-sweepstakes-rules/). The official rules are structured and formatted so that they apply to every sweepstakes. The details which apply to a specific sweepstakes are outlined in the abbreviated rules - generated through the automated workflow of the Google form.
-If any changes are needed to the abbreviated rules before the sweepstakes begins and before any advertising has been launched, reach out to [`@LeeFalc`](https://gitlab.com/LeeFalc). 
+
+- There is a set of official rules which applies for every sweepstakes offered and is permanently hosted [here](/handbook/legal/conference-sweepstakes-rules/). The official rules are structured and formatted so that they apply to every sweepstakes. The details which apply to a specific sweepstakes are outlined in the abbreviated rules - generated through the automated workflow of the Google form.
+- If any changes are needed to the abbreviated rules before the sweepstakes begins and before any advertising has been launched, reach out to [`@LeeFalc`](https://gitlab.com/LeeFalc). 
 
 Abbreviated rules will generate upon submission of the Google Form and will look similar to this:
 
@@ -138,7 +136,5 @@ Abbreviated rules will generate upon submission of the Google Form and will look
          locale and who meet the Eligibility Requirements for the Promotional Game. All entries must be
          received within the Promotion Period. Sponsor is GitLab, Inc., 268 Bush Street, #350, San
          Francisco, CA 94104.
-         
          For the complete Official Rules, click [here](/handbook/legal/conference-sweepstakes-rules/).
 ```
-
