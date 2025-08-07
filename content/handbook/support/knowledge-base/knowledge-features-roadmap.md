@@ -16,12 +16,11 @@ We have features and requests that are being addressed and considered as part of
 |US Government knowledge articles. Provide process for how to add        | In Process      | [6886](https://gitlab.com/gitlab-com/support/support-team-meta/-/issues/6886)                    |
 |Article suggestions in articles (aligned with comments. Need process)   | Investigating   | [Issue 6886](https://gitlab.com/gitlab-com/support/support-team-meta/-/issues/6886)              |
 |Article Review process for relevancy. Ensures articles are up to date   | Investigating   | [6888](https://gitlab.com/gitlab-com/support/support-team-meta/-/issues/6888)                    |
-|Content Standards. Formatting, Links work, spelling, etc.               | Investigating   | [Issue 6887](https://gitlab.com/gitlab-com/support/support-team-meta/-/issues/6887)              |
+|Add Knowledge base link to Community Resources                          | In process.     | [Issue 757]( https://gitlab.com/gitlab-com/marketing/digital-experience/about-gitlab-com/-/issues/757)    |
 |Add Knowledge Base training to the Support Training                     | Investigating   | TBD                                                                                              |
 |Draft article created automatically using AI/Resolved ticket            | Invesitgating   | [6926](https://gitlab.com/gitlab-com/support/support-team-meta/-/issues/6926)                    |
 |Add Troubleshooting information to Knowledge articles                   | In Discussion   | in discussion with Diana Logan and David Tuan.                                                   |
 |Additional layout changes for second layer of knowledge articles.       | In Progresss    | [6936](https://gitlab.com/gitlab-com/support/support-team-meta/-/issues/6936)                    |
-|Assign Knowledge Champion from Support Stable Counterpart               | In Discussion   | Will be addded as feature.                                                                       |
 |Level Up Training to be built around knowledge creation/Review/Etc.     | Investigating.  | Issue to be added                                                                                |
 |Knowledge Articles addded as a source to DuoChat                        | Investigationg  | aligned with DUOChat team looking at eval data sets                                              |
 |Ticket Deflection Page Updates - Doc First/KB First changes             | Investigrationg | TBD                                                                                              |
@@ -43,6 +42,7 @@ We have features and requests that are being addressed and considered as part of
 |What are we working on for SWIR. Provide more updates weekly            | Completed June 2025        |
 |KCS Dashboard Metrics (ZenDesk Guide)                                   | Completed June 2025        |  
 |Add Technical Reviwers to the Skills by Subject Page                    | Completed June 2025        |
+|Assign Knowledge Champion from Support Stable Counterpart               | Completed August 2025.     |
 
 Interested in the Knowledge Management Roadmap?
 
