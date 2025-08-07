@@ -40,13 +40,20 @@ An example DRI schedule is below. Note that AMER 2 is DRI for 30 minutes longer 
 
 ### Emergencies
 
-Emergencies can be raised by GitLab customers by submitting reports on the [Emergency Support form](https://about.gitlab.com/support/#how-to-engage-emergency-support) for the following:
+Emergencies are critical production issues reported by GitLab customers that requires immediate assistance from GitLab Support. These are customer-initiated requests where their GitLab instance is experiencing severe degradation or complete failure, or a critical business process has stopped due to a problem encountered in GitLab. GitLab customers can submit reports on the [Emergency Support form](https://about.gitlab.com/support/#how-to-engage-emergency-support) for the following other [forms of emergencies](#other-forms-of-emergencies):
 
 - [Self-managed Emergencies](#handling-self-managed-emergencies)
 - [License Emergencies](#license-emergencies)
 - [SaaS (GitLab.com) Emergencies](#saas-emergencies)
 - [GitLab Dedicated Emergencies](#gitlab-dedicated-emergencies)
 - [Advanced or Signature Success Tier Emergencies](#supporting-247-coverage-for-customers-on-the-advanced-or-signature-success-tier----phase-1)
+
+### Incidents
+
+An Incident is an unplanned service disruption or degradation affecting GitLab.com or GitLab Dedicated infrastructure, detected and managed by GitLab's internal teams. These are platform-wide issues that impact multiple users on GitLab.com or GitLab Dedicated instance. In some cases, Emergencies reported by customers might reveal wider platform issues and trigger incidents. The DRI for incidents would be:
+
+- [Communications Manager on Call (CMOC)](/handbook/support/workflows/cmoc_workflows.md) - GitLab.com Incidents
+- [GitLab Dedicated Communications Manager on Call (GDCMOC)](/handbook/support/workflows/dedicated_cmoc.md) - GitLab Dedicated Incidents
 
 ### PagerDuty
 
@@ -203,8 +210,8 @@ As the CEOC you will work with the customer along with other Support Engineers t
 ### Stage 5: Close
 
 1. After working with the customer, based on the progress you can:
-    - Close the emergency if the issue is [resolved](#when-the-customer-incident-is-resolved).
-    - Reconvene at a later point and ask customer to raise a [follow up emergency](#when-the-customer-incident-is-not-resolved) if the issue is not resolved and
+    - Close the emergency if the issue is [resolved](#when-the-customer-emergency-is-resolved).
+    - Reconvene at a later point and ask customer to raise a [follow up emergency](#when-the-customer-emergency-is-not-resolved) if the issue is not resolved and
       additional information or resources are needed.
     - [Ask help if you don't know what to do](#what-to-do-if-you-dont-know-what-to-do).
 2. For some emergencies, it would be beneficial to conduct a [retrospective](/handbook/support/workflows/customer-emergency-retro) after the issue is resolved,
@@ -372,9 +379,9 @@ Remember that as the DRI, you maintain ownership of the ticket until one of thes
 - You've properly handed off DRI responsibility to another engineer during your shift change
 - A new emergency ticket is created for follow-up (in which case, link the tickets and ensure the new ticket has a DRI assigned)
 
-#### When the customer incident is not resolved
+#### When the customer emergency is not resolved
 
-Situations may arise where a customer incident has not been resolved, but they need to step away for an extended time period, such as overnight to get rest. Before ending the call in this situation, explain to the customer that they need to create a *new* emergency for follow-up. Creating a new emergency ensures that there is a DRI when the customer is available again.
+Situations may arise where a customer emergency has not been resolved, but they need to step away for an extended time period, such as overnight to get rest. Before ending the call in this situation, explain to the customer that they need to create a *new* emergency for follow-up. Creating a new emergency ensures that there is a DRI when the customer is available again.
 
 For example:
 
@@ -387,9 +394,9 @@ When the call has ended:
 1. Tag the next on-call engineer in the emergency's Slack thread.
 1. Merge into non-emergency ticket to consolidate and link everything.
 
-#### When the customer incident is resolved
+#### When the customer emergency is resolved
 
-As soon as the customer incident is resolved, mark the emergency ticket as solved. Consider whether an emergency summary is necessary to add in an internal comment. Any follow up work should be **in a separate ticket** – do **NOT** continue work within the emergency ticket.
+As soon as the customer emergency is resolved, mark the emergency ticket as solved. Consider whether an emergency summary is necessary to add in an internal comment. Any follow up work should be **in a separate ticket** – do **NOT** continue work within the emergency ticket.
 
 - **Option 1: A related ticket already exists:**
    1. Add an internal comment linking to the (solved) emergency ticket.
@@ -417,7 +424,7 @@ Another option to consider is creating a [pairing issue](https://gitlab.com/gitl
 
 ## What to do if you don't know what to do
 
-First, remember that your primary role is incident management. You are not expected to have all the answers personally and immediately.
+First, remember that your primary role is emergency management. You are not expected to have all the answers personally and immediately.
 
 Your primary job is to coordinate the emergency response. That could mean:
 
@@ -728,7 +735,7 @@ If a non-24x7 eligible customer submits an emergency case outside the [working h
 
 ##### Responding to after hours emergencies
 
-Team members who are working after the 12x5 hours may opt to provide support for customers who are having a production incident at the engineer's own discretion. When addressing these it is important to ensure the following is clear with the customer:
+Team members who are working after the 12x5 hours may opt to provide support for customers who are having a production emergency at the engineer's own discretion. When addressing these it is important to ensure the following is clear with the customer:
 
 - They are not entitled to 24x7 support based on their subscription
 - Emergency support is being provided as a one off exception based on the engineer's availability and future after hours support is not guaranteed
