@@ -1122,9 +1122,13 @@ The 7 webhook feedback automations we send to Integrate are:
 
 - **Bad Data**: This should be generally thought of as being similar to a "spam" lead
 - **Bad Phone**: Fired when a SDR marks the lead's listed phone number as not usable or wrong. Inegrate can return these leads to us with the phone number corrected, while other return webhooks will cannot be returned
-- **Bounce**: The email address was deemed unreachable by Marketo. Either our emails have bounced or are being blocked. We cannot accept or use the lead because Marketo cannot determine if the email address is real
+- **Invalid**: The email address was deemed invalid by Marketo. Either our emails are being blocked, the email address doesn't exist or the domain was identified as a disposble email address. We cannot accept or use the lead because Marketo cannot determine if the email address is real
 - **Competitor**: The lead is part of a competing company and we are not interested in receiving further leads from this competitor. Use this as an error notification, meaning our lead sourcing filters that needs to be addressed
 - **Test**: When Integrate needs to send us test leads, this webhook will be triggered by those incoming leads. Please make sure the teams sending us leads via the service are aware of the needed filters to trigger the automated feedback via webook
+
+### Closed Loop Status Resets
+
+- When a lead is sent into our system by Integrate, they are timestamped by [the Processing for Initial Integrate Closed Loop](https://experience.adobe.com/#/@gitlab/so:194-VVC-221/marketo-engage/classic/SC64759A1ZN19) smart campaign. If a lead is rejected by the closed loop feedback logic and is eventually returned to us after Integrate corrects the lead's info, the [Processing for Repeat Integrate Closed Loop](https://experience.adobe.com/#/@gitlab/so:194-VVC-221/marketo-engage/classic/SC64760A1ZN19) smart campaign resets some lead statuses and their reasons. This way the leads do not re-trip the closed loop logic with outdated info. 
 
 ## Steps to Setup Surveys in Marketo and SFDC
 
