@@ -7,7 +7,7 @@ description: "Process for a Conference Sweepstakes (w/wo a Survey)"
 
 This process is for use by the Marketing Teams to conduct sweepstakes (with or without a survey), at a GitLab booth at a non-GitLab sponsored conference. 
 
-This process uses an automated workflow to generate rules. This is accomplished through a Google Form and not through a GitLab issue. Provided that the request satisfies the [eligibility requirements](#eligibility-requirements-for-proceeding-under-this-process), the requestor will receive a set of abbreviated rules almost immediately (minutes to an hour). If the request does not satisfy the pre-determined requirements, use of the [Promotional Games Legal Template](https://gitlab.com/gitlab-com/marketing/marketing-operations/-/issues/new?issuable_template=promotional_games_legal_template) will be required.
+This process uses an automated workflow to generate rules. This is accomplished through a Google Form and not through a GitLab issue. Provided that the request satisfies the [eligibility requirements](#eligibility-requirements-for-proceeding-under-this-process), the requestor will receive a set of abbreviated rules almost immediately (minutes to an hour). If the request does not satisfy the pre-determined requirements, use of the [Promotional Games Legal Template](https://gitlab.com/gitlab-com/marketing/marketing-operations/-/issues/new?issuable_template=promotional_games_legal_template) will be required. Team members should also be familiar with GitLab's [Gifts and Entertainment Policy](/handbook/legal/policies/gifts-contributions/#gifts-and-entertainment-policy), particularly, restrictions that may apply to government official participation.
 
 ## Process
 
@@ -25,8 +25,8 @@ This process uses an automated workflow to generate rules. This is accomplished 
    1. A QR code located at GitLab’s booth. Entrants must scan the QR code to be brought to the entry form.
    1. Visit the URL identified in the abbreviated rules, and complete the entry form.
    1. Complete the survey at the URL identified in the abbreviated rules. The participant will be given the opportunity to provide their information including their email address at the end of the survey in order to be entered for a chance to win a prize.
-1. The value of each individual prize must be less than $600 USD. See #5 c. and d. for exceptions.
-1. The total aggregate value of all prizes must be less than $1,000 USD.
+1. The value of each individual prize must be less than $600 USD. See #5.9. for an exceptions.
+1. The total aggregate value of all prizes must be less than $1,000 USD. See #5.10. and #5.11. for exceptions.
 1. **Eligible countries for inclusion:**
    1. Austria
    1. Canada (excluding Quebec) 
@@ -41,13 +41,12 @@ This process uses an automated workflow to generate rules. This is accomplished 
    1. The Netherlands can be included provided:
       1. The total aggregate value of all prizes is less than $500 USD;
       1. Advertisements include the full Abbreviated Rules.
-   1. Australia can be included provided:
-      1. Total aggregate value of all prizes is less than $1,000 USD; 
+   1. Australia can be included provided: 
       1. Winners are notified within 2 days of the drawing; 
       1. Records are kept of entries and winners for 12 months after the promotion ends;  
       1. Any prizes shown in advertisements are the actual prizes awarded; 
       1. Prizes are not substituted. 
-1. Prohibited Countries: 
+1. **Prohibited Countries:** 
    1. Not allowed due to gambling laws:
       1. South Korea
       1. Indonesia
@@ -106,8 +105,8 @@ This process uses an automated workflow to generate rules. This is accomplished 
 ## Administrative Responsibilities
 
 1. The DRI for each sweepstakes is responsible for determining the eligibility of entries prior to selecting a winner. This may be done manually or through an automated process and should include the rejection of all entries by an individual who submits more than 1 entry, the rejection of any entries where the participant is not a resident of a country within the promotional territory, and the rejection of any entries which do not meet eligibility requirements.
-1. The DRI for each sweepstakes is also responsible for qualifying every proposed winner prior to distributing prizes. This is accomplished through the use of a [Declaration of Eligibility and Release](https://drive.google.com/drive/folders/1KzA3c232H146VvJjXChMqkTaLrY9pK9m/view?usp=sharing) which should be emailed to the proposed winner when they are initially notified. There is a defined window of time for the Declaration to be returned by the proposed winner and failure to do so will result in forfeiture of the Prize. Should a proposed Winner fail to return the Declaration, the DRI may select an alternate winner from the remaining pool of eligible entries, but you are not required to do so. The Declaration of Eligibility and Release will contain personal data of the winner and therefore must be treated in accordance with GitLab standards for the security and protection of personal data. It must also be retained for 24 months after the winner is confirmed.
-   - [Google Drive folder](https://drive.google.com/drive/u/0/folders/1N_QWaMBUhaaXaO0_zDeoIM7fqb7RuhvV) to store the full executed Declarations. Please create a separate folder for each sweepstakes.*
+1. The DRI for each sweepstakes is also responsible for qualifying every proposed winner prior to distributing prizes. This is accomplished through the use of a [Declaration of Eligibility and Release](https://drive.google.com/file/d/1LsYGszz9B8RYq-oCG46e6ubz9XTvDNk2/view?usp=sharing) which should be emailed to the proposed winner when they are initially notified. There is a defined window of time for the Declaration to be returned by the proposed winner and failure to do so will result in forfeiture of the Prize. Should a proposed Winner fail to return the Declaration, the DRI may select an alternate winner from the remaining pool of eligible entries, but you are not required to do so. The Declaration of Eligibility and Release will contain personal data of the winner and therefore must be treated in accordance with GitLab standards for the security and protection of personal data. It must also be retained for 24 months after the winner is confirmed.
+   - [Google Drive folder](https://drive.google.com/drive/u/0/folders/1N_QWaMBUhaaXaO0_zDeoIM7fqb7RuhvV) to store the full executed Declarations. **Please create a separate folder for each sweepstakes.**
 
 ## Marketing Materials Opt-in Language
 
