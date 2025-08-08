@@ -208,8 +208,6 @@ For example:
 
 ```ruby
 class StaticModel
-  include ActiveModel::Model
-  include ActiveModel::Attributes
   include ActiveRecord::FixedItemsModel::Model
 
   ITEMS = [
@@ -219,7 +217,6 @@ class StaticModel
     }
   ]
 
-  attribute :id, :integer
   attribute :name, :string
 end
 ```
