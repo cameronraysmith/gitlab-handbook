@@ -279,21 +279,17 @@ GitLab GmbH employees in Germany are entitled to both the statutory German paren
 
 **Applying for Parental Leave in Germany**
 
-- Team members must register their Parental Leave in writing (wet signature) sent via mail to the German entity address:
+Germany recently updated their reporting requirements (2025-05-01), and wet signatures/physical mail is no longer required. Team members can electronically sign and submit to their parental leave application to the Absence Management team by emailing leaves@gitlab.com:
 
-   ```text
-   Gitlab GmbH
-   c/o RPI Roehm International
-   Elsenheimerstraße 7
-   80687 München
-   Deutschland
-   ```
+- You can use [example form](https://www.elternzeit.de/downloads/vorlage-antrag-elternzeit.pdf) for your written application.
 
-- Parental leave must be registered 7 weeks before the desired start date if your child is under 3 years old, and 13 weeks prior to the desired start date if your child is between 3 and 8 years old.
-- If your child is under 3 years old, you must declare for which periods within the next two years you want to take Parental Leave for.
-- A request for Parental Leave by facsimile or email does not comply with the written form requirement and is therefore void.
-- Please register your leave, in addition to the written application, by emailing leaves@domain.
-- Submit your Parental Leave in Workday by selecting the `Parental Leave` option.
+Submit your application according to your child's age:
+
+- Children under 3 years: At least **7 weeks** before your intended start date. You must specify all periods you plan to take Parental Leave during the next two years.
+- Children under 3-8: At least **13 weeks** before your intended start date.
+
+- **8 weeks before the start of your leave**, submit your Parental Leave in Workday by selecting the `Leaves > GitLab Parental Leave` option.
+  - You can expect to be contacted by the People Ops team after this with more details regarding your leave.
 - Please familiarize yourself with [GitLab's Parental Leave policy](/handbook/total-rewards/benefits/general-and-entity-benefits/#parental-leave).
 
 **Part-time work during Parental Leave**
@@ -303,7 +299,7 @@ During Parental Leave, employees are [statutorily entitled to part-time work](ht
 - The employer usually employs more than 15 employees,
 - the employment relationship exists for at least six months,
 - the reduction is not opposed by urgent operational reasons, and
-- the employee has submitted the request in writing (wet signature, see above) seven weeks for the period up to the child's third birthday and 13 weeks for the period between the child's third birthday and the completion of his or her eighth year of life before the start of the part-time work.
+- the employee has submitted the request in writing (electronic submission is sufficient) 7 weeks for the period up to the child's third birthday and 13 weeks for the period between the child's third birthday and the completion of his or her eighth year of life before the start of the part-time work.
 
 The request must include the start and scope of the reduced working hours.
 
