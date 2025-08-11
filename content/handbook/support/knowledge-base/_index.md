@@ -136,7 +136,7 @@ Most Knowledge Base tasks are performed within the Zendesk platform (Support and
 
 Please see the  [Knowledge Roles Permissions, and Responsibilites](/handbook/support/knowledge-base/knowledge-roles/) page for more information. 
 
-### Knowwledge Contributors
+### Knowledge Contributors
 
 Everyone can contribute to knowledge! The most important thing is to capture the knowledge you've created while solving a problem.
 The review process will ensure the content is technically accurate and clear.
