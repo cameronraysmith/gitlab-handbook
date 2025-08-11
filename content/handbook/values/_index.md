@@ -661,7 +661,7 @@ We list our [Parental Leave](/handbook/total-rewards/benefits/general-and-entity
 ##### Inclusive language & pronouns
 
 Use **inclusive** language.
-For example, prefer "Hi everybody" or "Hi people" to "Hi guys", and "they" instead of "he/she". While there are several good guides from folks like [18f](https://guides.18f.gov/content-guide/our-style/inclusive-language/), [University of Calgary](https://www.ucalgary.ca/news/ucalgary-guidelines-updated-communicating-about-gender-and-sexual-diversity), and [Buffer](https://buffer.com/resources/inclusive-language-tech/) on using inclusive language, we don't keep an exhaustive list.
+For example, prefer "Hi everybody" or "Hi people" to "Hi guys", and "they" instead of "he/she". While there are several good guides from folks like [Buffer](https://buffer.com/resources/inclusive-language-tech/), [APA](https://www.apa.org/about/apa/equity-diversity-inclusion/language-guidelines) and [The Northern Ireland Civil Services](https://www.finance-ni.gov.uk/publications/civil-service-inclusive-language-guide) on using inclusive language, we don't keep an exhaustive list.
 When new possibly non-inclusive words arise, we prefer to be proactive and look for an alternative.
 If your goal is to be inclusive, it is more effective to make a small adjustment in the vocabulary when some people have a problem with it, rather than making a decision to not change it because some people don't think it is a problem.
 And if you make a mistake (e.g. accidentally using the wrong pronoun or an outdated phrase), acknowledge it, **apologize gracefully and move on**; there is no need to dwell on it, and you can work to avoid making that mistake in the future.
