@@ -131,11 +131,9 @@ The following members of other functional teams are our stable counterparts:
 ## Performance indicators
 
 Delivery Group contributes to [Engineering function performance indicators](https://internal.gitlab.com/handbook/company/performance-indicators/engineering/) through [Infrastructure department performance indicators].
-The group's main performance indicator is [**M**ean **T**ime **T**o **P**roduction](/handbook/engineering/infrastructure/performance-indicators/#mean-time-to-production-mttp) (MTTP), which serves to show how quickly a change introduced through a Merge Request
+The group's main performance indicator is [**M**ean **T**ime **T**o **P**roduction](https://internal.gitlab.com/handbook/company/performance-indicators/product/saas-platforms-section/#mean-time-to-production-mttp) (MTTP), which serves to show how quickly a change introduced through a Merge Request
 is reaching production environment (GitLab.com).
 At the moment of writing, the target for this PI is defined in this [key result](https://gitlab.com/groups/gitlab-com/gl-infra/-/epics/107) epic.
-
-MTTP is further broken down into charts and tables at the Delivery Team Performance Indicators Sisense dashboard.
 
 ## Delivery domain ownership between Delivery teams
 
