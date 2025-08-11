@@ -22,7 +22,7 @@ Best Practices:
     **Note**: If customer facing, make sure they can access any links that are within the article. If they cannot, do not add it.
 - Categorize articles appropriately. This helps with search!
 - Keep articles updated (review). If you find an article that could use more information, updates… do it! We all can contribute to knowledge!
-- Titles of articles need to be Specific (Using key words to help be descriptive). Titles should not be log.
+- Titles of articles need to be Specific (Using key words to help be descriptive). Titles should not be long.
 - Have a Summary of what the article is about to give an overview of the article.
 - Have a Problem statement to help the user understand if it applies to them.
 - Have Clear instructions (Bullet Points, Pictures, Details)
