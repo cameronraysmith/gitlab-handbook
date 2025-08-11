@@ -315,8 +315,6 @@ Example of a Social Learning Live Learning Session on [Building High Performing 
 
 {{< youtube "aezVF1nOBWc" >}}
 
-Social Learning can also occur in GitLab's Learning Experience Platform - [Level Up](https://levelup.gitlab.com/learn/dashboard) and asynchronous forums using GitLab. (i.e. [Elevate](/handbook/people-group/learning-and-development/elevate-programs/))
-
 ## Learning & Development Quarterly Newsletter
 
 The L&D team hosted a quarterly newsletter for five quarters for the community.

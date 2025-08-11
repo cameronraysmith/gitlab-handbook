@@ -12,7 +12,7 @@ There is a lot to learn to make you a great GitLab Customer Success Manager. It 
 
 ## Overview of Role Based Customer Success Manager (CSM) Onboarding
 
-As a CSM, your onboarding experience will be a blended learning experience that includes virtual synchronous meetings, a self-paced [role-based learning path](https://levelup.gitlab.com/learn/learning-path/technical-account-manager-tam-onboarding) on LevelUp (our internal Learning Management System), and a hands-on virtual workshop called [Sales Quick Start](/handbook/sales/onboarding/) (SQS).
+As a CSM, your onboarding experience will be a blended learning experience that includes virtual synchronous meetings, a self-paced [role-based learning path](https://university.gitlab.com/learn/learning-path/technical-account-manager-tam-onboarding) on LevelUp (our internal Learning Management System), and a hands-on virtual workshop called [Sales Quick Start](/handbook/sales/onboarding/) (SQS).
 
 The role-based learning path is highlighted in this [role-specific onboarding guide](https://docs.google.com/document/d/1D5hhfQsqiNlljnC5cfvSqjE3hqIYsdoLWIpgIJ3BRkg/edit). It is recommended that you make a copy of this document and check off items as you complete them.
 
@@ -246,7 +246,7 @@ A great resource to learn how to engage with GitLab product is [available in the
 Collection of key handbook pages and other resources for CSMs to read and focus on when onboarding in their first 3 months
 
 - [CSM - New Team Member - Onboarding Guide](https://docs.google.com/document/d/1D5hhfQsqiNlljnC5cfvSqjE3hqIYsdoLWIpgIJ3BRkg/edit)
-- [CSM Onboarding Learning Path](https://levelup.gitlab.com/learn/learning-path/technical-account-manager-tam-onboarding)
+- [CSM Onboarding Learning Path](https://university.gitlab.com/learn/learning-path/technical-account-manager-tam-onboarding)
 - [Sales Quick Start (SQS) Handbook Page](/handbook/sales/onboarding/)
 - [Customer Success Enablement Issue Board](https://gitlab.com/gitlab-com/sales-team/field-operations/enablement/-/boards/4961994)
 - [CSM Onboarding Feedback Issue](https://gitlab.com/gitlab-com/sales-team/field-operations/enablement/-/issues/2063)
