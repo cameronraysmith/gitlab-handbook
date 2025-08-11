@@ -38,7 +38,7 @@ There are two primary purposes for Organization Isolation:
 
 ### Organization Portability
 
-By establishing clear boundaries around data and features, we can manage Organizations as self-contained structures. This allows Organizations to become portable between our various SaaS and Self Managed platforms, and also interally across our Cells.
+By establishing clear boundaries around data and features, we can manage Organizations as self-contained structures. This allows Organizations to become portable between our various SaaS and Self Managed platforms, and also internally across our Cells.
 
 In the case of Cells, data association between Organizations could mean crossing Cell boundaries which won't work.
 
