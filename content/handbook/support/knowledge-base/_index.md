@@ -6,9 +6,12 @@ description: GitLab Knowledge Base
 The knowledge base (KB) is a repository of solutions to commonly-encountered problems, created and maintained by Support Engineers (SE).
 The knowledge base turns the effort used to solve a single ticket for one customer into a public resource for all GitLab users.
 
-[GitLab Knowledge Article Page](https://support.gitlab.com/hc/en-us/categories/360002276159-Knowledge-Articles)
+**Knowledge base articles can be found here**
 
-Benefits:
+- [Global support knowledge base](https://support.gitlab.com/hc/en-us/sections/15215649512604-Knowledge-Base)
+- [US Government support knowledge base](https://federal-support.gitlab.com/hc/en-us/sections/29015014994068-Knowledge-Base)
+
+**Benefits**:
 
 - Deflects ticket creation.
 - Resolves user problems faster.
@@ -119,12 +122,6 @@ If you are a Light Agent in ZenDesk and would like to **create knowledge article
 - Streamlined Analytics and Reporting
 - Streamline "Knowledge Centered Service" (KCS), adopting knowledge into the workflow
 Note: Knowledge base articles are dynamically suggested to a user while submitting a ticket.
-
-**Knowledge base articles can be found at**
-
-- [Global support knowledge base](https://support.gitlab.com/hc/en-us/sections/15215649512604-Knowledge-Base)
-- [US Government support knowledge base](https://federal-support.gitlab.com/hc/en-us/sections/29015014994068-Knowledge-Base)
-  **Please Note:** US Government articles as of May 2, 2025 are no longer updated to be consistent with the Global Support Site. No new articles will be available on the US Government page until a later date. Date TBD.
 
 ### Roles and Permissions
 
