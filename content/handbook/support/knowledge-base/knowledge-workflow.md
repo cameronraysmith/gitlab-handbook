@@ -20,7 +20,7 @@ Note:
 
 - When Creating the knowledge article it should always be in **In Progress** Status. 
 - **Awaiting Review** status will be used when assigning to a Technical Reviewer
-- **Ready to Publish** status will ONLY be used for articles that are to be reviewed and ready to be published on a specific date (Example: articles set for product releases)
+- **Ready to Publish** status will be used for articles that are  1. Ready to be published, and 2. Reviewed and ready to be published on a specific date (Example: articles set for product releases)
 
 **Modify a Knowledge article**
 
