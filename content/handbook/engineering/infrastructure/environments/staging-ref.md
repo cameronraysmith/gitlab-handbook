@@ -192,8 +192,10 @@ Staging Ref environment has some known limitations:
 - Kibana for Staging Ref ([issue#351816](https://gitlab.com/gitlab-org/gitlab/-/issues/351816))
 - Incoming email setup ([issue#348970](https://gitlab.com/gitlab-org/gitlab/-/issues/348970))
 - Unified URL on Staging Ref ([issue#370312](https://gitlab.com/gitlab-org/gitlab/-/issues/370312))
-- Pages on Staging Ref ([issue#183](https://gitlab.com/gitlab-org/quality/gitlab-environment-toolkit-configs/staging-ref/-/issues/183))
+- Configure wildcard TLS support for staging-ref Pages ([issue#21421](https://gitlab.com/gitlab-com/gl-infra/delivery/-/issues/21421))
 
 ### Feedback
 
-If you need some additional custom configuration for Staging Ref to be explored or you have other feedback and ideas for improvements, please reach out to [`#staging-ref`](https://gitlab.slack.com/archives/C02LN0K1N3Y) Slack channel or raise an issue in [Staging-Ref GET Config](https://gitlab.com/gitlab-org/quality/gitlab-environment-toolkit-configs/staging-ref).
+If you need some additional custom configuration for Staging Ref to be explored or you have other feedback and
+ideas for improvements, please reach out to [`#staging-ref`](https://gitlab.slack.com/archives/C02LN0K1N3Y) Slack
+channel or raise a [feature request](https://gitlab.com/gitlab-com/gl-infra/delivery/-/issues/new?description_template=staging-ref-feature-request).
