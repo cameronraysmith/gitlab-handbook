@@ -34,6 +34,7 @@ This page details processes and general guidelines specific to the Executive Bus
 | [Sales](/handbook/sales/) | **Victoria Reinhardt**<br>Sr EBA | Bob Stevens (VP of AMER Sales) |
 | [Sales](/handbook/sales/) | **Oana Migeon**<br>EBA | Michel Isnard (VP of EMEA Sales) |
 | [Security](/handbook/security/) | **Marisa Carlson**<br>Staff EBA  | Josh Lemos (CISO) <br> Julie Davila (VP of Product Security)  |
+| [Security](/handbook/security/) | **Destiny Jenkins**<br> EBA  | Julie Davila (VP of Product Security) <br> Jorge Lopez (VP of Security Operations)  |
 
 ## Contact us
 
