@@ -248,7 +248,7 @@ As we continue to build on [inclusion](/handbook/values/#diversity-inclusion), r
 1. If possible please include a link with your thanks that points to the subject matter that you are giving thanks for, for example a link to a merge request.
 1. We generally avoid recognizing people for working outside of working hours to minimize the pressure to do so. At times, team members may decide to work outside their core working hours to complete a task or attend an event. When team members work outside their core hours to deliver [results](/handbook/values/#results), we acknowledge their flexibility and contribution [transparently](/handbook/values/#transparency). It is appropriate to thank team members who flex their schedule to meet GitLab goals whether that's resolving a customer emergency, accommodating global team meetings, or delivering on a critical deadline.
 1. Do not thank the CEO or other executives for something that the company paid for, thank GitLab instead.
-1. To thank someone who is not a team member, you can [nominate them for community swag](/handbook/marketing/developer-relations/contributor-success/community-appreciation/).
+1. To thank someone who is not a team member, [nominate them as a Notable Contributor](https://contributors.gitlab.com/docs/notable-contributors).
 1. Understand that everyone doesn't need or want recognition. Once this is advised, please respect when they don't.
 
 #### Values emoji
