@@ -157,6 +157,8 @@ This event type functions similarly to `Owned Event` with the caveat it is only 
 | Registered | Registered for event |  |
 | No Show | Registered but did not attend event |  |
 | Attended | Attended event live| Yes |
+| Canceled| Individual canceled their registration pre-event| |
+| Refunded | Individual was refunded their event related payment pre-event| | 
 
 #### Operational
 
