@@ -25,6 +25,8 @@ EM: {{< member-by-gitlab "ryaanwells" >}}
 
 ### Security Insights
 
+PM: {{< member-by-gitlab "mclausen35" >}}
+
 EM: {{< member-by-gitlab "nmccorrison" >}}
 
 {{< member-and-role-by-gitlab "bwill" "svedova" "charlieeekroon" "dpisek" "lorenzvanherwaarden" "wandering_person" "sming-gitlab" "subashis" >}}
