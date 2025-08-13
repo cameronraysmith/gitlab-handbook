@@ -94,13 +94,13 @@ The onboarding program includes individual role-based learning journeys for AEs,
 
 **Click on a link below to begin your role based e-learning journey.**
 
-- Enterprise, Commercial & Ecosystem Sales - [Sales (AE) Onboarding Journey](https://levelup.gitlab.com/access/saml/login/internal-team-members?returnTo=https://levelup.gitlab.com/learn/learning-path/enterprise-sales-onboarding-journey)
-- Renewals Manager: [Renewals Manager (RM) Onboarding Journey](https://levelup.gitlab.com/access/saml/login/internal-team-members?returnTo=https://university.gitlab.com/learn/learning-path/renewals-manager-onboarding-journey)
+- Enterprise, Commercial & Ecosystem Sales - [Sales (AE) Onboarding Journey](https://university.gitlab.com/access/saml/login/internal-team-members?returnTo=https://university.gitlab.com/learn/learning-path/enterprise-sales-onboarding-journey)
+- Renewals Manager: [Renewals Manager (RM) Onboarding Journey](https://university.gitlab.com/access/saml/login/internal-team-members?returnTo=https://university.gitlab.com/learn/learning-path/renewals-manager-onboarding-journey)
 - Solutions Architect - [Solutions Architect (SA) Onboarding Journey](https://university.gitlab.com/learn/learning-path/solutions-architect-sa-onboarding-journey)
-- Customer Success Management: [(CSM) Onboarding Journey](https://levelup.gitlab.com/access/saml/login/internal-team-members?returnTo=https://levelup.gitlab.com/learn/learning-path/technical-account-manager-tam-onboarding)
-- Customer Success Management: [(CSE) Onboarding Journey](https://levelup.gitlab.com/access/saml/login/internal-team-members?returnTo=https://levelup.gitlab.com/learn/learning-path/scale-customer-success-engineer-cse-onboarding)
+- Customer Success Management: [(CSM) Onboarding Journey](https://university.gitlab.com/access/saml/login/internal-team-members?returnTo=https://university.gitlab.com/learn/learning-path/technical-account-manager-tam-onboarding)
+- Customer Success Management: [(CSE) Onboarding Journey](https://university.gitlab.com/access/saml/login/internal-team-members?returnTo=https://university.gitlab.com/learn/learning-path/scale-customer-success-engineer-cse-onboarding)
 - Sales Development - [Inbound (SDR)](https://university.gitlab.com/pages/sales-development?labels=%5B%22Sales%20Development%22%5D&values=%5B%22Inbound%20(SDR)%22%5D) or [Outbound (BDR)](https://university.gitlab.com/pages/sales-development?labels=%5B%22Sales%20Development%22%5D&values=%5B%22Outbound%20(BDR)%22%5D)
-- All Other Roles - [Sales Quick Start](https://levelup.gitlab.com/learn/course/sales-quick-start)
+- All Other Roles - [Sales Quick Start](https://university.gitlab.com/learn/course/sales-quick-start)
 
 ### Role Based Journeys Coming Soon
 

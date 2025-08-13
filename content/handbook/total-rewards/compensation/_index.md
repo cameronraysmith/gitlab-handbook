@@ -351,7 +351,7 @@ As part of our Q1 OKR, we will be working on ensuring there are materials for a 
 
 ### Compensation Fundamentals Training
 
-Please take time to complete the [Total Rewards Compensation Fundamentals Training](https://levelup.gitlab.com/courses/total-rewards-compensation-fundamentals-training) in Level Up.
+Please take time to complete the [Total Rewards Compensation Fundamentals Training](https://university.gitlab.com/courses/total-rewards-compensation-fundamentals-training) in Level Up.
 
 This training includes details such as:
 

@@ -1434,8 +1434,4 @@ Our [mission](/handbook/company/mission/#mission) is to **enable everyone to con
 ## Mitigating Concerns
 
 We have a page which documents our [Mitigating Concerns](https://internal.gitlab.com/handbook/leadership/mitigating-concerns/). Many of our values help to mitigate some of these concerns.
-
-## GitLab Values Quiz
-
-Anyone with a GitLab account can access the GitLab Values Quiz. To participate in the quiz, you will need to complete this [learning course](https://levelup.gitlab.com/access/saml/login/internal-team-members?returnTo=https://levelup.gitlab.com/learn/course/gitlab-values-training/gitlab-values-training/first-lesson) in Level Up. If you have questions, please reach out to our L&D team at `learning@gitlab.com`.
 <!-- markdownlint-enable MD051 -->
