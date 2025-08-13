@@ -32,8 +32,6 @@ flowchart LR
     I[Infrastructure Platforms]
     click I "/handbook/engineering/infrastructure-platforms/"
 
-    I --> DA[Data Access]
-    click DA "/handbook/engineering/infrastructure-platforms/data-access/"
     I --> DE[Developer Experience]
     click DE "/handbook/engineering/infrastructure-platforms/developer-experience/"
 
@@ -45,17 +43,6 @@ flowchart LR
     click SD "/handbook/engineering/infrastructure-platforms/gitlab-delivery/"
     I --> TS[Tenant Scale]
     click TS "/handbook/engineering/infrastructure-platforms/tenant-scale/"
-
-    DA --> DF[Database Framework]
-    click DF "/handbook/engineering/infrastructure-platforms/data-access/database-framework/"
-    DA --> DO[Database Operations]
-    click DO "/handbook/engineering/infrastructure-platforms/data-access/database-operations/"
-    DA --> Durability
-    click Durability "/handbook/engineering/infrastructure-platforms/data-access/durability/"
-    DA --> Git
-    click Git "/handbook/engineering/infrastructure-platforms/data-access/git/"
-    DA --> Gitaly
-    click Gitaly "/handbook/engineering/infrastructure-platforms/data-access/gitaly/"
 
     PRODENG --> Ops
     click Ops "/handbook/engineering/infrastructure/team/ops/"
@@ -100,11 +87,26 @@ flowchart LR
     SD --> D[Deploy]
     click D "/handbook/engineering/infrastructure-platforms/gitlab-delivery/delivery/"
 
-    TS --> Organizations
+
+    TS --> DA[Data Access]
+    click DA "/handbook/engineering/infrastructure-platforms/data-access/"
+
+    DA --> DO[Database Operations]
+    click DO "/handbook/engineering/infrastructure-platforms/data-access/database-operations/"
+    DA --> Durability
+    click Durability "/handbook/engineering/infrastructure-platforms/data-access/durability/"
+    DA --> Git
+    click Git "/handbook/engineering/infrastructure-platforms/data-access/git/"
+    DA --> Gitaly
+    click Gitaly "/handbook/engineering/infrastructure-platforms/data-access/gitaly/"
+
+    TS --> RT[Runtime]
+    click RT "/handbook/engineering/infrastructure-platforms/tenant-scale/"
+    RT --> Organizations
     click Organizations "/handbook/engineering/infrastructure-platforms/tenant-scale/organizations/"
-    TS --> CI[Cells Infrastructure]
+    RT --> CI[Cells Infrastructure]
     click CI "/handbook/engineering/infrastructure-platforms/tenant-scale/cells-infrastructure/"
-    TS --> Geo
+    RT --> Geo
     click Geo "/handbook/engineering/infrastructure-platforms/tenant-scale/geo/"
 ```
 
