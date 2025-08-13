@@ -1193,7 +1193,7 @@ This is where you can find messaging related to GitLab vs some of our competiors
 - These people are identified by the lead initial source being `UserGems Contact Tracking`
 - UserGems will track that person to their new role and will automatically create a lead with their new details in our system.
 - These leads will be flagged on the **Action Needed BDR dashboards** for you and your manager's review, as well as on the [B2 views](/handbook/marketing/sales-development/#bdr-lead-views)
-- We expect that our [standard RoE](/handbook/marketing/sales-development/#rules-of-engagement-roe) will be followed normally in actioning these leads, similar to MQLs.
+- We expect that our [standard RoE](/handbook/marketing/sales-development/#frequently-asked-questions-faq-and-rules-of-engagement-roe) will be followed normally in actioning these leads, similar to MQLs.
 - These leads will be routed to the BDR team if there's a BDR assigned and any of the following criteria below:
   - MM and First Order
   - Is Focus Account Person
@@ -1216,7 +1216,7 @@ If false, they will be assigned to SDR.
 - These people are identified by the lead initial source being `UserGems - New Hires and Promotions`
 - These people will be automatically be enrolled to a fully automated AI-driven sequence as per the guidelines below.
 - Similar to above, the same people will be flagged on dashboards and reporting for you to consider as intent signals to add their respective accounts to your pipeline.
-- We expect that our [standard RoE](/handbook/marketing/sales-development/#rules-of-engagement-roe) will be followed normally.`
+- We expect that our [standard RoE](/handbook/marketing/sales-development/#frequently-asked-questions-faq-and-rules-of-engagement-roe) will be followed normally.`
 - We are actively working to remove irrelevant prospect titles from being created as part of the `UserGems - New Hires and Promotions` lead sources. If you notice any titles that you feel should not have been created because they're irrelevant to DevOps decision-making in that company, please feel free to use the #usergems-feedback Slack channel to let us know, and we'll work with our CSM to review them.
 - In the meantime, you can also mark these leads as Status `Disqualified` and Disqualified reason `No Authority`
 
@@ -1568,7 +1568,49 @@ Quota and compensation will be assigned by the BDR/SDR Manager and discussed in 
 
 ### Frequently Asked Questions (FAQ) and Rules of Engagement (RoE)
 
-### Rules Of Engagement (RoE)
+### SDR Inbound Rules of Engagement (ROE)
+
+**1. SMB (0 to 250)**
+
+- **Customers**
+  - Do Not Work If:
+    - A lead/contact is route to you, pass to SMB Team
+    - If there is a need for a renewal, convert to a contact and create a renewal case 
+- **Prospects**
+  - SDR is free to work SMB Prospects
+
+**2. MidMarket (250 to 2.4K)**
+
+- **Customers**
+  - Do Not Work If:
+    - A lead/contact is routed to you, pass to:
+      - BDR assigned if Actively Working 
+      - AE Account Owner if not Actively Working
+      - Base BDR if Base territory (AWA or Not)
+      - If the account type is partner pass it to the Account Owner 
+      
+- **Prospects**
+  - Can Work If: 
+    - Not an Actively Working Account 
+    - No open Opps 
+    - Is not a part of a Base Territory
+
+**2. Large/Enterprise (2.5K+)**
+
+- **Customers**
+  - Do Not Work If:
+    - If Actively Working 
+    - If part of a Base Territory  
+    - If in an Open Opportunity
+      - Pass lead/contact to BDR Assigned if AWA
+  - If you work a customer align with the AE before reaching out
+    
+- **Prospects**
+  - Can Work If: 
+    - Not an Actively Working Account 
+    - Is not a part of a Base Territory
+
+### Standard BDR Rules Of Engagement (RoE)
 
 1. Is the lead connecting to accounts from the Financial Services (AMER) or Telecommunications (EMEA) industries?
 
