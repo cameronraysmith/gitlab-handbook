@@ -152,6 +152,8 @@ Until that is possible, a similar flow will be described around the choices of "
 
 ![deployment options workflow](/images/handbook/engineering/architecture/design-documents/selfmanaged_segmentation/lucid_deployment_options.svg)
 
+:link: _[original Lucid diagram](https://lucid.app/lucidchart/6bcd26c7-84e8-4b97-ae14-646306b31dfa/edit?page=0_0#)_
+
 ## Design and Implementation Details
 
 We explored several paths after the discussions of the FY26 CTO Summit, within [Navigating a route towards cloud native](https://docs.google.com/document/d/1agZVZkbDrL8Zocp-PLiunQHFNWedEErUy_-fNEAeD2Y/) (future, `NRTCN`).
@@ -506,7 +508,7 @@ as aligned with the upstream Kubernetes release cycle, though slightly behind fo
 
 [GitLab Dedicated](https://docs.gitlab.com/subscriptions/gitlab_dedicated/) operates upon GET as a stepping stone, deploying cloud-native hybrid environments.
 These Dedicated environments can quickly implement supplemental functionality through the use of cloud-native components, provided that the support for them has been integrated into GET.
-Generally speaking, Dedicated can enabled and scale components in alignment with customer usage.
+Generally speaking, Dedicated can enable and scale components in alignment with customer usage.
 It is important to the Dedicated use case that cloud-native is a distinct focus of product delivery.
 
 [GitLab Dedicated for Government](https://docs.gitlab.com/subscriptions/gitlab_dedicated_for_government/) takes this one step further,
