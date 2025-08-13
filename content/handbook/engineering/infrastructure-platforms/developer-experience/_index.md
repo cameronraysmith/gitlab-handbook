@@ -71,16 +71,3 @@ The DevEx section has internal sync demo calls scheduled for every other week. T
 People who want to demo something should add their name to the demo agenda sheet. Demos do not need to be polished or prepared in advance.
 
 Please ping in the [DevEx Slack channel](https://gitlab.enterprise.slack.com/archives/C07TWBRER7H) if you would like to be added to the invite.  
-
-## Weights
-
-When estimating work, we use Fibonacci Series for weights and limit the highest number to 8. The definitions are as below:
-
-| Weight      | Description                                                                                                                                                                                |
-|-------------|--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| 1 - Trivial | Simple and quick changes such as typo fixes, test tag updates, or trivial documentation additions                                                                                          |
-| 2 - Small   | Straight forward changes with no underlying dependencies needed, such as new tests that use existing factories or page objects                                                             |
-| 3 - Medium  | Well understood changes with a few dependencies. Few surprises can be expected, such as new tests that require new factories or page objects/components                                    |
-| 5 - Large   | A task that will require some investigation and research, in addition to the above weights, such as tests that need framework level changes which can impact other parts of the test suite |
-| 8 - X-large | A very large task that will require much investigation and research. Pushing initiative level                                                                                              |
-| 13 or more  | Please break the work down further, we do not use weights higher than 8. |
