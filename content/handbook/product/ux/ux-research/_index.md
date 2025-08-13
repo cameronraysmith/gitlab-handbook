@@ -164,7 +164,7 @@ The UX Research team is here for you! Reach out in the #ux_research Slack channe
 
 - [Interview Carousel - Becoming a better interviewer 15 minutes at a time](/handbook/product/ux/ux-research/interview-carousel/)
 - [UX Research shadowing](/handbook/product/ux/ux-research/research-shadowing/)
-- [When to conduct UX Research training (internal LevelUp course)](https://levelup.gitlab.com/learn/course/when-to-conduct-ux-research)
+- [When to conduct UX Research training (internal LevelUp course)](https://university.gitlab.com/learn/course/when-to-conduct-ux-research)
 
 #### Resources for UX Researchers
 
