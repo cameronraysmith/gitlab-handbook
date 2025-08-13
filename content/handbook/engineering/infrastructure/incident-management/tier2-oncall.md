@@ -27,6 +27,7 @@ To initiate onboarding of a new Tier 2 team, follow the guidelines in [Tier 2 On
   - Escalation rules for your domain
   - Onboarding material to help team members join this rotation
   - Documentation and runbooks
+- Rotation owners must be in the escalation path for their rotations
 
 ## Expectations for rotation members
 
