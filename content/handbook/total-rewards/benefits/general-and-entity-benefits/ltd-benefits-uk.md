@@ -102,17 +102,13 @@ Unum Life Insurance policyholders have access to a range of support services inc
 
 See additional details on the [Life Insurance Policy](https://drive.google.com/file/d/1wS3XP7C9N64iistpsYPUiD709nTkutvt/view?usp=sharing).
 
-### Employee Assistance Program (EAP)
-
-As part of the life insurance benefit, Unum also offers an Employee Assistance Program for those based in the United Kingdom. For information on how to use the EAP, please see the following [document in the google drive](https://drive.google.com/file/d/1OEXPZxNOq0alVB1fWmF_dso642_F-Yub/view?usp=sharing).
-
-### Help @ Hand
+### Help @ Hand - Your Total Health & Wellbeing Support App
 
 As part of the life insurance benefit, Unum also offers [Help@hand](https://drive.google.com/file/d/1Xh7o57jBac-BfHTdWuUMh7yKi5gXdIIr/view?usp=sharing) providing you and your family with fast, direct access to medical experts through one easy-to-use app, including:
 
+- Mental Health Support including a 24/7 HelpLine and Bereavement Counselling
 - Remote GPs
 - Physiotherapy
-- Mental Health Support
 - Medical Second Opinions
 - Life, money, and well-being support
 
