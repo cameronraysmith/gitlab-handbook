@@ -145,7 +145,7 @@ A nice way to celebrate a team member's new addition to their family is by hosti
 ## Team Member Tool Kit
 
 - Review our [parental leave benefits/policy](/handbook/total-rewards/benefits/general-and-entity-benefits/#parental-leave)
-- Slack channel to connect with other parents — `#intheparenthood` ([Join Slack channel](https://gitlab.slack.com/app_redirect?channel=intheparenthood) - *for GitLab team members only*)
+- Slack channel to connect with other parents — `#parenting` ([Join Slack channel](https://gitlab.enterprise.slack.com/archives/CHADS8G12) - *for GitLab team members only*)
 - Read the handbook section on [returning from parental leave](/handbook/total-rewards/benefits/general-and-entity-benefits/#parental-leave) with tips for the transition back to work
 - Consider participating in the [**Your 4th Trimester program**](/handbook/total-rewards/benefits/general-and-entity-benefits/#return-to-work-resources), a 90-day coaching program to help parents transition back to work.
 - Read [GitLab's guide to parenting as a remote worker](/handbook/company/culture/all-remote/parenting/)
