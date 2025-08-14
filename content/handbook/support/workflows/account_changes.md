@@ -48,9 +48,10 @@ If ownership is verified, then:
 1. [Confirm permission for the changes](#asking-permission).
 1. Add an [Admin Note](/handbook/support/workflows/admin_note) to the user's account.
 
-Example:
+Examples:
 
-1. Removing an identity tied to the user account. The identity should also be verified in these cases.
+- Removing an identity tied to the user account. The identity should also be verified in these cases.
+- Adding a secondary email address to a paid user's account, such as when security emails cannot be delivered for any reason.
 
 ## Releasing an Email Address
 
@@ -68,7 +69,7 @@ The primary (for paid users only, all users should be able to get a new confirma
 1. If the ticket was submitted via the ZD form, please perform an email verification.
 1. Once the user has replied to confirm they own the email address, remove the secondary email from the account
 1. Add an Admin Note to the user's account: `2024-01-30 | removed secondary unverified email address from the account john@xyz.com| https://gitlab.zendesk.com/agent/tickets/`
-1. Reply to the user saying that their email address is now releasd and they can use it to create a new account.
+1. Reply to the user saying that their email address is now released and they can use it to create a new account.
 1. Comment on this feature request
 
 ### Release an email address for an inactive account
