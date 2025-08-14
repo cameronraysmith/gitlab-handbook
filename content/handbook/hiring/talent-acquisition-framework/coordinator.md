@@ -577,6 +577,22 @@ The hiring manager or PBP should provide confirmation of the new start date via 
    1. Request the signatory in the contracts Slack Channel `#contracts-to-sign` to sign the letter
    1. Once the document has been signed, load it onto the candidate's profile in WorkDay
 
+### How to Update a Start Date (AND end date) After a Netherlands contract has been signed
+
+Netherlands contracts are issued as 12-month fixed-term contracts which requires an addendum for BOTH the start and end dates after the contract has been signed.
+
+   Please follow the normal start date change [process](/handbook/hiring/talent-acquisition-framework/coordinator/#how-to-update-a-start-date-after-the-contract-is-signed), thereafter, please follow the following steps:
+
+   1. Make a copy of this Start Date & End Date Amendment [letter](https://docs.google.com/document/d/1rp1rzCRL-L1ezOOc4Gt4WPqp_YFYP19v/edit?usp=sharing&ouid=101374982305306193323&rtpof=true&sd=true)
+   1. Edit all the highlighted details and save the document on your desktop
+   1. In Docusign, create a new envelope and set the signing order as follows:
+      - 1 - GitLab Netherlands Signatory (sign)
+      - 2 - The candidate (sign)
+      - 3 - Alessio Spaggiari (copy)
+   1. Use the TextExpander ‘StartdateNL’ in the body of the email in Docusign
+   1. Request the signatory in the contracts Slack Channel `#contracts-to-sign` to sign the letter
+   1. Once the document has been signed, load it onto the candidate's profile in WorkDay
+
 ### How to Void a Contract Before a Candidate Signs
 
 In rare cases, we may rescind our offer before a candidate signs the contract. Work with the Recruiter, Hiring Manager, People Business Partner, VP of Talent Acquisition, and Contract Employment Counsel on ensuring uniform communication. Once the candidate has been informed verbally and via email by the talent acquisition team, follow these steps:
