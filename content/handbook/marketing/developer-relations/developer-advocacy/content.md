@@ -207,13 +207,101 @@ Source code, demo projects, workshops, tutorials, research, etc. are documented 
 
 For your screen recording:
 
-1. We recommend Quicktime or OBS.
-1. Set window size to an aspect ratio of 16x9. Common resolution is 1920×1080 (16:9 aspect ratio) or 2880×1750 for screen recordings.
-1. If recording for social, consider square (1:1) for multi-platform compatibility or vertical (9:16).
-1. If you're connected to a 4K monitor, it may be easier to capture from your laptop.
-1. Be overly generous with zoom in your IDE so that our viewers can clearly see what is happening on screen. Zoom (`cmd` + `+`) once or twice more than you think you need to.
-1. You can simplify view by hiding unnecessary icons that are nested in top and bottom bars or using Zen mode, `cmd`+`k`+`z`
-1. Additional guidance can be found in the internal handbook: [dev environments](https://internal.gitlab.com/handbook/marketing/developer-relations/developer-advocacy/dev-environments)
+1. Tools: We recommend Quicktime, [OBS](#recording-with-obs) or [Screen Studio](#recording-with-screen-studio).
+   - Post-editing: Adobe Premiere Pro (video cuts, audio gain boost, etc)
+   - Ask @johncoghlan for tool access and create [Access Requests](/handbook/security/corporate/end-user-services/access-requests/).
+1. Aspect Ratio / Resolution: Set window size to an aspect ratio of 16x9.
+   - Common resolution is 1920×1080 (16:9 aspect ratio) or 2880×1750 for screen recordings.
+   - If recording for social, consider square (1:1) for multi-platform compatibility or vertical (9:16).
+   - If you're connected to a 4K monitor, it may be easier to capture from your laptop.
+
+Demo environments setup:
+
+1. User accounts
+   - Prefer the [demo-tanuki account](https://gitlab.com/demo-tanuki) for brand demos. (login is in 1Password, Marketing vault)
+   - Use your own accounts (or GDK admin) for all other demos.
+1. GitLab UI in Chrome browser
+   - Zoom: 125% (or 110% as alternative)
+   - Minimized bookmarks bar (`cmd shift b`)
+   - Theme: White
+   - GitLab layout width: Fluid ([`Profile > Settings > Layout width`](https://docs.gitlab.com/user/profile/preferences/#change-the-layout-width-on-the-ui))
+1. IDEs in [Dev Environments](/handbook/marketing/developer-relations/developer-advocacy/dev-environments/)
+   - Be overly generous with zoom in your IDE so that our viewers can clearly see what is happening on screen.
+   - VS Code: Zoom (`cmd` + `+`) once or twice more than you think you need to.
+   - JetBrains: `Settings > Appearance & Behavior > Appearance > Accessibility > Zoom`. `125%` worked best in tests by @dnsmichi
+   - Simplify your IDE by closing unnecessary tabs and toolbar items.
+   - [Disable all AI integrations from IDE vendors](https://internal.gitlab.com/handbook/marketing/developer-relations/developer-advocacy/dev-environments).
+   - You can simplify view by hiding unnecessary icons that are nested in top and bottom bars or using Zen mode, `cmd`+`k`+`z`
+
+Additional guidance can be found in the internal handbook: [dev environments](https://internal.gitlab.com/handbook/marketing/developer-relations/developer-advocacy/dev-environments)
+
+#### Checklist for external content requests
+
+1. Video should include audio voice-over, or text-only voice-over script.
+1. Which output artifact should be provided (default: mp4).
+1. Delivery format (default: 16:9, 1920x1080) works or needs a custom format.
+1. Where is the video artifact being used (YouTube, blog embed, social).
+
+#### Recording with Screen Studio
+
+Screen Studio offers to capture screen areas, windows and combine it with the webcam view. It comes with a simple intuitive recording and editing UI, and uses intelligent automated ["zooming into scenes"](https://screen.studio/guide/adding-editing-zooms) with a timeline to edit.
+
+Screen Studio provides a minimal overlay UI to [start a recording](https://screen.studio/guide/new-recording).
+
+![Screen Studio overlay menu](/images/handbook/marketing/developer-relations/developer-advocacy/content/screenstudio-overlay-menu.png)
+
+1. Select Display, Window or Area
+   - Screen Studio can record any resolution but it is recommended to use 16:9 or 4:3 depending on [specification](#screen-studio-recording-specifications).
+   - Area: Select the AR and drag through the recording region.
+
+   ![Screen Studio area selection](/images/handbook/marketing/developer-relations/developer-advocacy/content/screenstudio-recording-area-selector.png)
+
+1. Click record to start recording.
+
+After finishing the recording, choose to [save the project first](https://screen.studio/guide/saving-your-project), and then open the editor.
+
+![Screen Studio editor](/images/handbook/marketing/developer-relations/developer-advocacy/content/screenstudio-editor.png)
+
+1. In the editor, you can review all settings, video alignments, Zoom timeline, etc. before saving the final video.
+1. There you can set:
+    - Padding (left and right)
+    - Constant cursor size
+    - Zoom timeline with multiple automated, AI-based zooms
+1. After making these adjustments, save the project.
+1. Then `export` and `Export to file`.
+1. In the [export dialog](https://screen.studio/guide/exporting-the-video), choose `mp4` under `.mp4` dropdown
+
+Screen Studio saves projects on disk in the `~/Screen Studio Projects` folder. Project files follow the name and `.screenstudio` extension, which are containers with raw video files and settings.
+
+!![Screen Studio projects on disk](/images/handbook/marketing/developer-relations/developer-advocacy/content/screenstudio-projects-on-disk.png)
+
+You can inspect them on the terminal with `ls` and re-open them in the `Screen Studio` project list.
+
+![Screen Studio - Open previous projects](/images/handbook/marketing/developer-relations/developer-advocacy/content/screenstudio-open-previous-projects.png)
+
+After finishing the content delivery, it is recommended to upload all video files (exported artifacts and Screen Studio Projects) to the team GDrive to save local storage.
+
+##### Screen Studio Recording specifications
+
+Recordings delivered to product marketing/brand video team need to follow these specs:
+
+1. Resolution: 1920x1080 (16:9 aspect ratio).
+   - Screen Studio can record any resolution that follows the 16:9 aspect ratio requirements, and then export 1920x1080 resolutions (e.g. a 4K monitor, or portion of a 49" monitor)
+1. [Exported recording artifact](https://screen.studio/guide/exporting-the-video): `mp4`
+1. Settings:
+    - No padding
+    - Always show Cursor
+    - Cursor size: 1.2x
+    - No additional Zooms/Edits
+1. No webcam / user view.
+
+Other demo recordings
+
+1. Follow the same settings as for brand video, but experiment with the best layout for the audience.
+   - Add [automated zooms](https://screen.studio/guide/auto-zoom) and review them before export.
+   - Social media: Square video or export as GIF.
+   - YouTube: 16:9, 1920x1080, more padding.
+1. Always add your webcam video to tutorials, walkthroughs and deep-dives to provide a human personal touch.
 
 #### Recording with OBS
 
@@ -221,21 +309,55 @@ In many cases, OBS will allow greater control and flexibility for screen recordi
 
 Here are some tips to keep in mind:
 
-- Scene - a scene is a collection of sources that you will record simultaneously.
-- Sources - sources can be audio, screen recordings, webcams, etc.
-  - To add a source, click the `+` icon. These are the three most common sources you will use:
-    - macOS Screen Capture: screen recordings
-    - Audio Input Capture: optional, when direct voice recording is needed
-    - Video Capture Input: optional with speaker/webcam in the recording
-  - To record your Macbook screen, use `macOS Screen Capture`, give the source a name, and right-click to edit the Source properties.
-  - Properties - these are elements of the Source you can modify. You can choose between different screens (laptop vs monitor) as well as whether to capture the whole screen, a window, or a specific application.
-- Preferences - preferences control how your Scene gets recorded. We recommend the following preferences:
-  - OBS > Preferences > Video
-    - Base (Canvas) Resolution 1920x1080, Aspect ratio 16:9
-    - Output (Scaled) Resolution 1920x1080, Aspect ratio 16:9
-  - OBS > Preferences > Output > Dropdown: Advanced.
-    - OBS > Preferences > Advanced: Enable "Recording > Automatically remux to mp4" (this is important for Adobe Premiere Pro which cannot import mkv containers)
-- Search for `obs-setup.mp4` for a video tutorial showing how to setup OBS
+1. Scene - a scene is a collection of sources that you will record simultaneously.
+1. Sources - sources can be audio, screen recordings, webcams, etc.
+   - To add a source, click the `+` icon. These are the three most common sources you will use:
+      - macOS Screen Capture: screen recordings
+      - Audio Input Capture: optional, when direct voice recording is needed
+      - Video Capture Input: optional with speaker/webcam in the recording
+   - To record your Macbook screen, use `macOS Screen Capture`, give the source a name, and right-click to edit the Source properties.
+   - Properties - these are elements of the Source you can modify. You can choose between different screens (laptop vs monitor) as well as whether to capture the whole screen, a window, or a specific application.
+1. Preferences - preferences control how your Scene gets recorded. We recommend the following preferences:
+   - OBS > Preferences > Video
+      - Base (Canvas) Resolution 1920x1080, Aspect ratio 16:9
+      - Output (Scaled) Resolution 1920x1080, Aspect ratio 16:9
+   - OBS > Preferences > Output > Dropdown: Advanced.
+      - OBS > Preferences > Advanced: Enable "Recording > Automatically remux to mp4" (this is important for Adobe Premiere Pro which cannot import mkv containers)
+
+Review the [Developer Advocacy showcase notes](https://docs.google.com/document/d/1co-DKoR4xn4JNIcynWPjoJsWo3vYzwj8WDFzX3uKrH0/edit?tab=t.0#heading=h.yrmatlea9dpq) (internal) and [recording](https://www.youtube.com/watch?v=qNH8NDShGJA) (public).
+
+#### Post-editing with Adobe Premiere Pro
+
+Access: Requires an [Access Request](/handbook/security/corporate/end-user-services/access-requests/), [example](https://gitlab.com/gitlab-com/team-member-epics/access-requests/-/issues/30951).
+
+Review the [Developer Advocacy showcase notes](https://docs.google.com/document/d/1co-DKoR4xn4JNIcynWPjoJsWo3vYzwj8WDFzX3uKrH0/edit?tab=t.0#heading=h.yrmatlea9dpq) (internal) and [recording](https://www.youtube.com/watch?v=qNH8NDShGJA) (public).
+
+#### Audio gain boost with professional broadcaster microphones
+
+If you are using a professional broadcaster microphone (e.g. Shure SM7B), and the audio gain is too low, there are different options:
+
+1. The hardware solution (audio interface + Cloudlifter) will greatly improve initial results, as the SM7B microphone really needs that extra gain before it reaches your computer.
+1. OBS Recording
+   - Increase the audio gain in OBS during recordings.
+   - Locate `Source > Audio Capture Device`
+   - Right-click and select `Filters`
+   - Set Gain to +10 or +20dB.
+   - Noise Suppression: RNNoise or Speex
+   - Compressor: Ratio 3:1, Threshold -18dB, Attack 6ms, Release 60ms
+   - Limiter: Threshold -6dB, Release 60ms
+   - Tip: Ask [Claude](/handbook/tools-and-tips/ai/claude/) for best practice settings (prompt: `How to boost audio in OBS for a SureSM7B microphone as input?`).
+1. Post-edit for Screen Studio
+   - Edit the Screen Studio exported recording in Adobe Premiere Pro, and adjust the audio.
+   - Create a new project and add the video source in the media browser.
+   - Drag and drop the video into the right editor scope.
+   - Right-click on the audio track, and select `Audio Gain`.
+   - Choose `Set Gain to:` and enter `25 dB`.
+
+#### Recording equipment
+
+Review the discussion and tips in [this FY26Q2 issue (internal)](https://gitlab.com/gitlab-com/marketing/developer-relations/developer-advocacy/developer-advocacy-meta/-/issues/842).
+
+@dnsmichi 's setup is documented on [dnsmichi.at](https://dnsmichi.at/all-remote-workspace/#audio).
 
 ### Product Tours guidelines
 
@@ -257,7 +379,7 @@ Here are some tips to keep in mind:
     - Use **Tooltips** for intermediate steps, enabling the **Backdrop setting** when appropriate.
 11. In the Dialogs, please try using action-specific labels like "Commit," "Install," or "Submit" instead of "Next" to make users feel like they are actively engaging with the product.
 12. **Refer to available examples** – Review [existing product tours](#product-tours) to understand the preferred format.
-13. Before releasing any public facing product tour, request a review from the DA team.
+13. Before releasing any public facing product tour, request a review from the Developer Advocacy team.
 
 #### Requesting Access to Navattic
 
@@ -274,9 +396,9 @@ For questions or assistance, reach out to us in our team channel: [#dev-advocacy
 
 Product tours are published in the following locations:
 
-- [DA Handbook](#product-tours)
-- Highspot
-- Docs (follow the GitLab documentation style guide for demo [links](https://docs.gitlab.com/ee/development/documentation/styleguide/#link-to-click-through-demos))
+- [Developer Advocacy content library](#product-tours)
+- [Highspot](#highspot)
+- [GitLab documentation](https://docs.gitlab.com/) (follow the GitLab documentation style guide for demo [links](https://docs.gitlab.com/ee/development/documentation/styleguide/#link-to-click-through-demos))
 
 Additionally, select tours may be featured on the website.
 
