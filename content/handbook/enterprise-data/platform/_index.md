@@ -300,7 +300,7 @@ Snowflake can be used to perform analyses on the data that is available by writi
 
 ## Additional Access
 
-If a user was created in Snowflake either before the implementation of SCIM via Lumos & okta or if access beyond the default `snowflake_analyst` and `snowflake_analyst_safe` is needed, including the creation of a dev database needed for contrubuting to our dbt project, then an please use an  [Access Request](https://gitlab.com/gitlab-com/team-member-epics/access-requests) documenting the level of access required.
+If a user was created in Snowflake either before the implementation of SCIM via Lumos & okta or if access beyond the default `snowflake_analyst` and `snowflake_analyst_safe` is needed, including the creation of a dev database needed for contrubuting to our dbt project, then please use an  [Access Request](https://gitlab.com/gitlab-com/team-member-epics/access-requests) documenting the level of access required.
 
 * We loosely follow the paradigm explained in [this blog post](https://www.getdbt.com/blog/how-we-configure-snowflake) around permissioning users.
 * When asking to mirror an existing account, please note that access to restricted SAFE data will **not** be provisioned/mirrored (currently provided via `restricted_safe` role).
