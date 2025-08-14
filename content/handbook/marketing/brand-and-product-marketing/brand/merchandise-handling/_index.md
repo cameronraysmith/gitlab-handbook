@@ -6,7 +6,7 @@ title: "GitLab swag program"
 
 This page outlines everything you need to know about the swag program at GitLab. Whether you're ordering swag for yourself or others, follow the processes below to get started.
 
-**NOTE: If you're part of the CRO organization, please visit this handbook page to find out how to order swag. Only follow the process below if you're on a team outside of the CRO org.**
+**NOTE: If you're part of the CRO organization, please visit [this handbook page](/handbook/marketing/brand-and-product-marketing/brand/merchandise-handling/cro-swag) to find out how to order swag. Only follow the process below if you're on a team outside of the CRO org.**
 
 ### Swag shop
 
@@ -26,7 +26,7 @@ _Note: [Brilliant](https://www.brilliantmade.com/) is our approved vendor for al
 
 Purchasing or sending swag on behalf of GitLab? Follow the steps below. 
 
-**NOTE: If you're part of the CRO organization, please visit this handbook page to find out how to order swag. Only follow the process below if you're on a team outside of the CRO org.**
+**NOTE: If you're part of the CRO organization, please visit [this handbook page](/handbook/marketing/brand-and-product-marketing/brand/merchandise-handling/cro-swag) to find out how to order swag. Only follow the process below if you're on a team outside of the CRO org.**
 
 🖐  _**Important note before you proceed:**_ Each team is responsible for their own swag orders. Please ensure that your team or program has the budget to purchase this swag. If you’re unsure, confirm with your manager, ASM, or [Finance Business Partner](/handbook/marketing/brand-and-product-marketing/brand/merchandise-handling/#finance-business-partner-list).
 
