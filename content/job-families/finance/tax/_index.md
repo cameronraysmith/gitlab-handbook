@@ -6,6 +6,8 @@ cascade:
 
 ## Levels
 
+The Tax function has a career ladder represented below:
+
 | Role                                                | Grade |
 | ----- | ----- |
 | VP, Tax | Level 12 |
@@ -16,8 +18,3 @@ cascade:
 | Sr Analyst | Level 7 |
 | Analyst | Level 6 |
 | Jr Analyst | Level 5 |
-
-The Tax function has a career ladder represented below:
-
-| Role                                                | Grade |
-|-----------------------------------------------------|-------|
