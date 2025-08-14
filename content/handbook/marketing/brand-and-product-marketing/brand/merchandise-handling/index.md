@@ -6,6 +6,8 @@ title: "GitLab swag program"
 
 This page outlines everything you need to know about the swag program at GitLab. Whether you're ordering swag for yourself or others, follow the processes below to get started.
 
+**NOTE: If you're part of the CRO organization, please visit this handbook page to find out how to order swag. Only follow the process below if you're on a team outside of the CRO org.**
+
 ### Swag shop
 
 ✨ **Browse the latest GitLab merch in [our swag shop](https://shop.gitlab.com)!** ✨
@@ -14,7 +16,7 @@ If you’re buying something for yourself or a friend, you can order directly th
 
 📦 Don’t forget to use our team member shipping code at checkout (you can find it in the `#swag` Slack channel) for free shipping on behalf of the Brand Strategy team! 📦
 
-If you’re buying something on behalf of GitLab (e.g. for a customer), see the [“how to order swag” section](/handbook/marketing/brand-and-product-marketing/brand/merchandise-handling/#how-to-order-swag).
+If you’re buying something on behalf of GitLab, see the [“how to order swag” section](/handbook/marketing/brand-and-product-marketing/brand/merchandise-handling/#how-to-order-swag).
 
 Don't see an item you're looking for? Submit requests for future items you'd like to see in the swag shop in [this issue](https://gitlab.com/gitlab-com/marketing/brand-product-marketing/brand-strategy/-/issues/432).
 
@@ -22,11 +24,9 @@ _Note: [Brilliant](https://www.brilliantmade.com/) is our approved vendor for al
 
 ### How to order swag  
 
-Purchasing or sending swag on behalf of GitLab? Follow the steps below if you want to:
+Purchasing or sending swag on behalf of GitLab? Follow the steps below. 
 
-- Send swag items or a gift card to a customer
-- Order swag items to take with you to a customer visit or event
-- Order swag items or gift card for internal team members
+**NOTE: If you're part of the CRO organization, please visit this handbook page to find out how to order swag. Only follow the process below if you're on a team outside of the CRO org.**
 
 🖐  _**Important note before you proceed:**_ Each team is responsible for their own swag orders. Please ensure that your team or program has the budget to purchase this swag. If you’re unsure, confirm with your manager, ASM, or [Finance Business Partner](/handbook/marketing/brand-and-product-marketing/brand/merchandise-handling/#finance-business-partner-list).
 
@@ -49,7 +49,7 @@ If you’ve already opened an issue for the order, reach out there. If you have 
 
 **Q: Who should I contact if I have questions about the budget for an order?**
 
-Please contact your manager, ASM, or Finance Business Partner. If you have already opened an issue for the order, it's best to tag them there.  
+Please contact your manager or Finance Business Partner. If you have already opened an issue for the order, it's best to tag them there.  
 
 **Q: Who should I contact with questions about an order I’ve already placed?**
 
@@ -125,7 +125,7 @@ Your Finance Business Partner will provide budget guidance and approval for all 
 | Team | Finance Business Partner |
 | ------ | ------ |
 |    Digital Marketing, Regional Marketing, Enterprise Data and Marketing Ops    |    Luke Holcomb `@lukeholcomb`    |
-|    Brand & Product Marketing, Sales Development, Developer Relations & Strategy    |    Riley OHara `@rohara2`    |
+|    Brand & Product Marketing, Sales Development, Developer Relations & Strategy    |    Luke Holcomb `@lukeholcomb`    |
 |    Direct Sales    |    Kaitlyn Sarmento `@KSarmento`    |
 |    Alliances & Channel    |    Kaitlyn Sarmento `@KSarmento`    |
 |    CS, Pro Serv, and SA    |    Robert Callam `@rcallam`    |
@@ -156,3 +156,4 @@ For guidance on how much budget to request per order, please refer to these spen
 | New hire swag | Talent Brand team: `@cchiodo` |
 | Anniversary swag | People Operations team: `@gl-people-ops-team` |
 | New parent swag | Absence Management team: `@lyndemeiers` |
+| CRO org swag program | CRO EBA team: `@kgillgb` |
