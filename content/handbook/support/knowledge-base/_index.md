@@ -85,6 +85,14 @@ Some questions to consider:
 - Is this information that may need frequent updates?
 - Is this a new issue (with or without a solution) that may cause an influx of support tickets?
 
+## What can be / should be part of a Knowledge Article?
+
+- Overview 
+- Workarounds, Root Cause, Issue
+- Videos (Link to video)
+- Screenshots (Be careful to not add screenshots of Personal Identifiable information)
+- References (be careful of internal links if the article is external)
+
 ### What Training is Available for Knowledge Articles in ZenDesk?
 
 A list of available training can be found in [Knowledge Base Training Resources](../knowledge-base/knowledge-base-training).
