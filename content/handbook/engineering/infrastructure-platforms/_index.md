@@ -137,6 +137,67 @@ The [infrastructure issue tracker](https://gitlab.com/gitlab-com/gl-infra/produc
 
 In addition to tracking the backlog, Infrastructure Platforms department projects are captured in our [Infrastructure Platforms department Epic](https://gitlab.com/groups/gitlab-com/-/epics/1049) as well as in our [Quarterly Objectives & Key Results](https://gitlab.com/groups/gitlab-com/-/epics/1420)
 
+## Design
+
+The [**Infrastructure Library**](https://gitlab.com/gitlab-com/gl-infra/readiness/-/tree/master/library) contains documents that outline our thinking about the problems we are solving and represents the ***current state*** for any topic, playing a significant role in how we produce technical solutions to meet the challenges we face.
+
+## Technical Roadmap
+
+Infrastructure maintains a [Technical Roadmap](/handbook/engineering/#technical-roadmaps)
+for planning projects over the short (1y), medium (2y), and long term (3y).
+This serves as our strategic compass,
+helping us balance immediate needs with long-term sustainability.
+
+The Technical Roadmap is based on the [Product Roadmap](https://about.gitlab.com/direction/),
+where Product provides the "What" (customer needs) and "Why" (business strategy).
+Engineers then determine the "How" (technical implementation),
+while Engineering Managers plan the "When" (scheduling).
+This comprehensive roadmap emphasizes building high-quality,
+complete features in a sustainable manner.
+
+The Technical Roadmap serves three key purposes:
+
+1. It helps build engineering excellence by addressing critical areas that might not show up in product backlogs,
+   such as technical debt, performance improvements, platform improvements, and system scalability.
+
+1. It enables the department to be proactive rather than reactive.
+   By regularly asking key questions like "Where do we see the biggest instability in our systems?" or
+   "What is generating the most toil?", we can address issues before they become critical problems.
+   This helps maintain our SLOs and keeps our customers happy.
+
+1. It aligns engineering efforts with business goals, ensuring technical improvements drive GitLab's success.
+   Each technical roadmap item is prioritized based on business value and strategic alignment.
+
+### Current State
+
+The Infrastructure Roadmap is maintained as a static site.
+GitLab team-members can review the current technical roadmap,
+at [infra-roadmap.gitlab.com](https://infra-roadmap.gitlab.com/).
+
+**NOTE**:
+The Infrastructure Roadmap is not publicly available as some of the projects and
+initiatives may be considered [unSAFE](/handbook/legal/safe-framework/).
+
+The site presents the roadmap in a visual manner, showing:
+
+- Dependencies between planned initiatives
+- Filtering options by confidence, stage, or tags
+- Individual roadmaps for each stage within the department
+- Impact analysis through dependency visualization
+
+### Updating the Roadmap
+
+Changes to the Roadmap are made through merge requests to the [`infra-roadmap`](https://gitlab.com/gitlab-com/gl-infra/infra-roadmap/-/tree/main/data) project.
+The data is stored in YAML format, and changes can be made by editing the YAML.
+This allows for version control and collaborative discussion through the merge request process.
+
+Full instructions for making changes to the Infrastructure Roadmap are available
+in [the project's README.md](https://gitlab.com/gitlab-com/gl-infra/infra-roadmap/-/blob/main/README.md#updating-the-roadmap).
+
+Everyone is encouraged to contribute to the roadmap,
+whether proposing new initiatives or making smaller changes
+like updating descriptions or adding links to relevant issues.
+
 ## Supporting Product Features
 
 We have a model that we use to help us support product features. [This model](/handbook/engineering/infrastructure-platforms/feature-support/) provides details on how we collaborate to ship new features to Production.
