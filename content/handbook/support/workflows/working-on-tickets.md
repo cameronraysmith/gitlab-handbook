@@ -145,6 +145,7 @@ When closing a ticket:
 - Attempt to gain customer agreement before closing tickets.
 - Provide a **closure summary** outlining steps taken to resolve the ticket.
 - Apply appropriate closure codes when solving tickets.
+- Populate the [Product Category](/handbook/support/workflows/product_category_field.md) field
 - Link tickets to knowledge articles or documentation that helped with resolution.
 - Link tickets to RFH issues, bug issues or feature requests by adding the associated issue URL to the `GitLab Issues` text field.
 - Create or update knowledge articles based on ticket resolutions when appropriate.
