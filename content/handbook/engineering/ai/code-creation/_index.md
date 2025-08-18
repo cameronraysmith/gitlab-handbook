@@ -70,7 +70,7 @@ The following people are permanent members of the Code Creation Team:
 
 {{< team-by-manager-slug "mnohr" >}}
 
-You can reach the whole team on GitLab issues/MRs by using the `@code-creation-team` handle.
+You can reach the whole team on GitLab issues/MRs by using the `@gitlab-org/code-creation/engineers` handle.
 
 ## Stable Counterparts
 
