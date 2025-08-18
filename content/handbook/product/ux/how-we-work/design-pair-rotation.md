@@ -26,7 +26,7 @@ Collaborating on key activities offers a unique opportunity to broaden your know
 
 ### Schedule
 
-This is the rotation schedule for [FY26 Q3 and Q4](/handbook/finance/#fiscal-year) (from 2025-08-01 until 2025-01-31).
+This is the rotation schedule for [FY26 Q3 and Q4](/handbook/finance/#fiscal-year) (from 2025-08-01 until 2026-01-31).
 
 <!-- TIP: To update the table below, create the schedule in a temporary spreadsheet, and then copy/paste the rows into an online markdown generator (https://www.google.com/search?q=copy-table-in-excel-and-paste-as-a-markdown-table) -->
 
