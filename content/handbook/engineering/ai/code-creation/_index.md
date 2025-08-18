@@ -100,3 +100,4 @@ The following members of other functional teams are our stable counterparts:
 1. [Error Budget](https://dashboards.gitlab.net/d/stage-groups-detail-code_creation/stage-groups-code-creation-group-error-budget-detail?orgId=1) (Grafana)
 1. [Duo Code Review Monitoring Dashboard](https://log.gprd.gitlab.net/app/r/s/xVFdB) - latency for summarize review, summary merge request, and Duo Code Review (DCR); error rates, metrics for DCR comments, DCR custom instructions, and more (Kibana)
 1. [Duo Code Review Usage Dashboard](https://app.snowflake.com/ys68254/gitlab/#/francoisrose-duo-code-review-dNsR9ByyW) - usage data and stats per project (Snowflake)
+1. [Code Suggestions LSP Sentry Alerts](https://new-sentry.gitlab.net/organizations/gitlab/alerts/rules/gitlab-language-server/51/details/) and the corresponding Slack channel where the alerts are posted: [#g_code_creation_alerts](https://gitlab.enterprise.slack.com/archives/C096BUFJHFU)
