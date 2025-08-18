@@ -47,7 +47,7 @@
 
 # DevOps creation/reorg changes - remove 2025-08-01
 /handbook/engineering/development/dev/ /handbook/engineering/devops/dev/create/source-code/frontend/ 301
-/handbook/engineering/development/analytics/monitor/ /handbook/engineering/data-engineering/analytics/monitor/ 301
+/handbook/engineering/development/analytics/monitor/ /handbook/engineering/data-engineering/analytics/ 301
 /handbook/engineering/development/dev/create/ /handbook/engineering/devops/dev/create/ 301
 /handbook/engineering/development/dev/create/code-review/ /handbook/engineering/devops/dev/create/code-review/ 301
 /handbook/engineering/development/dev/create/import-and-integrate/ /handbook/engineering/devops/dev/create/import-and-integrate/ 301
@@ -137,3 +137,8 @@
 
 # Triage policy with Duo page moved to docs - remove 2025-12-31
 /handbook/engineering/infrastructure-platforms/developer-experience/development-analytics/create-triage-policy-with-gitlab-duo-workflow-guide/ https://docs.gitlab.com/development/duo_workflow/create_triage_policy_with_gitlab_duo_workflow_guide/ 301
+
+# Monitor Stage rename to Analytics - remove 2025-11-30
+/handbook/engineering/frontend/monitor/ /handbook/engineering/frontend/analytics/ 301
+/handbook/engineering/data-engineering/analytics/monitor/ /handbook/engineering/data-engineering/analytics/ 301
+/handbook/engineering/data-engineering/analytics/monitor/* /handbook/engineering/data-engineering/analytics/:splat 301

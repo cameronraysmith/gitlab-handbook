@@ -1,6 +1,6 @@
 ---
-title: "Monitor Stage"
-description: "The Monitor Stage is responsible providing observability and response features."
+title: "Analytics Stage"
+description: "The Analytics Stage is responsible providing observability and response features."
 ---
 
 ## Groups
@@ -13,7 +13,7 @@ This stage consists of the following group:
 
 ## Product Categories
 
-These groups map to the [Monitor Stage product category](/handbook/product/categories/).
+These groups map to the [Analytics Stage product category](/handbook/product/categories/).
 
 ## Demo Environments
 

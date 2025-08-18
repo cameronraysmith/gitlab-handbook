@@ -58,7 +58,7 @@ The AI department engineering structure is different from the Product structure.
 
 ## ClickHouse Datastore usage
 
-[ClickHouse usage by Monitor:Platform Insights group](/handbook/engineering/data-engineering/analytics/monitor/platform-insights/#clickhouse-datastore)
+[ClickHouse usage by Analytics:Platform Insights group](/handbook/engineering/data-engineering/analytics/platform-insights/#clickhouse-datastore)
 
 ## AI Experimentation
 
