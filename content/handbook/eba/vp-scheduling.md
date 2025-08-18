@@ -86,4 +86,15 @@ When scheduling for VPs or Directors at GitLab, please check the scheduling pref
 
 - Please reach out to Liki Simonot (EBA) to schedule or reschedule any meetings for Tim Zallmann, Marin Jankovski, or Maw Wildpaner
 - Please reach out to Vange Ingan (EBA) to schedule or reschedule any meetings for Audrey Van Belleghem
-- Please reach out to Kyra Wright (EBA) to schedule or reschedule any meetings for Michelle Gill, Johnny Scarborough Jr., or Nitin Singhal
+- Please reach out to Kyra Wright (EBA) to schedule or reschedule any meetings for Michelle Gill, or Johnny Scarborough Jr. 
+
+## Scheduling for Legal and Corporate Affairs Leadership
+
+**Eliran Mesika, VP of Corporate Development - Emily Plotkin, Sr. Director of Legal, Employment - Lynsey Sayers, VP of Legal, Privacy & IP - Dan Hodes, Sr. Director of Legal, Risk Management and Dispute Resolution - Sam Rizzo, Sr. Director of Public Policy - Craig Patrick, Chief of Staff, CLO & Head of Corporate Affairs - Matt Taylor, VP of Legal, Commercial - Rashmi Chachra, VP of Legal - Corporate & Compliance - Stacy Cline, Sr. Director of ESG**
+
+- Please reach out to Amanda Wells (EBA) to schedule or reschedule any meetings for Eliran Mesika, Emily Plotkin, Lynsey Sayers, Dan Hodes, and Sam Rizzo.
+- Please reach out to Victoria Hutson (EBA) to schedule or reschedule any meetings for Craig Patrick, Matt Taylor, Rashmi Chachra, and Stacy Cline.
+- Please reach out to EBA before scheduling any meetings with Eliran after 12 pm EST / 7 pm IL time.
+- Please ask EBA if you need to schedule over any busy times, DNB, or work blocks.
+- Please include an agenda and/or topic in all meeting invites and call out any pre-read materials.
+- Please make any meetings added to calendars modifiable by checking the box next to “Modify Event” under Guest Permissions.
