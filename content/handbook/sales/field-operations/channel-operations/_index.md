@@ -832,7 +832,7 @@ The following departments/people will be tagged for gathering this information:
 The following departments/people will be tagged for FYI/Additional Input:
 
 - **Ecosystem Operations:** Marcella Summers
-- **Partner Programs**: David Forsch
+- **Partner Programs**: Ed Cepulis
 - **Deal Desk**: Jesse Rabbits
 - **PubSec Channel**: Pilar Meija
 - **Business Technology**: Caroline Swanson
@@ -871,6 +871,25 @@ Dashboard Features:
 - The `Regional Scorecard` provides certification counts by badge, and by partner and user. You can drill down by country, quarter, and badge.
 - The `PSE Vouchers Used` tab lists partner PSE voucher codes and expiration dates
 - The `PSP Eligibility` tab provides visibility into each partners PSP and compliance status
+
+## Partner Account Mapping 
+
+Our Cloud and Resale partner reps often request joint account mapping with their ESM to identify shared accounts in their territories. The following steps can be used to request an account mapping data pull.
+
+1. ESM or Partner completes the [Account Mapping Template](https://docs.google.com/spreadsheets/d/1DrKmck-8B0hlXFerblB99odU6z9VBUewh3NBPPdTooc/edit?gid=0#gid=0) and sends it to the GitLab ESM.  Account Name and Domain (Columns A-B) are required for the account mapping tool to render results.
+
+2. ESM sends the account mapping template to #global-ecosystem-programs-ops to request a partner mapping data run. 
+
+3. Ecosystem Specialist runs the account mapping template through the [Confidential] [Internal DI Only] Account Mapping 2026 sheet. This doc is only visible to the ecosystem specialist team due to SAFE requirements. 
+
+4. Ecosystem Specialist will copy the results onto two docs:
+
+   - A standalone g-sheet doc that can be shared with the hyperscaler account rep.
+   - The master [INTERNAL ONLY] Account Mapping Results sheet. This is an internal-only view of all account mapping requests. A new tab will be created for each request with the naming convention MM/DD/YY - [Requestor].
+
+5. Ecosystem Specialists will clear the Account Mapping Template and Account Mapping sheet so they are ready for the next user.
+
+6. ESM will share the results with their account rep.
 
 ## Partner Insights
 
@@ -1025,7 +1044,7 @@ Carahsoft's DSOR (Distributor Seller of Record) Program is a partner program des
 
 For deals transacting through the Carahsoft DSOR program, the quote should reflect a normal two-tier channel transaction where the `Distributor` = "Carahsoft Technology Corporation" and `Resale Partner` = the reseller working the opportunity. For more information/instructions on quoting two-tier distribution deals, please refer to [this Deal Desk handbook section](/handbook/sales/field-operations/sales-operations/deal-desk/#distributor-quotes).
 
-To recognize and properly compensate these transactions, please ensure the `CPPO or DSOR Partner` field = "Amazon Web Services" on the opportunity record. Please chatter Chris Novello or Pilar Meija on your DSOR opportunity so they can review the opportunity and update the `CPPO or DSOR Partner` field.
+To recognize and properly compensate these transactions, please ensure the `CPPO or DSOR Partner` field = "Amazon Web Services" on the opportunity record. Please chatter David La Tour or Pilar Meija on your DSOR opportunity so they can review the opportunity and update the `CPPO or DSOR Partner` field.
 
 ### IBM (OEM) Partner Requests & QTC Process
 
