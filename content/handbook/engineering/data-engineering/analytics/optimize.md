@@ -2,7 +2,7 @@
 title: "Optimize Group"
 ---
 
-## Monitor:Optimize
+## Analytics:Optimize
 
 **[Optimize FY26 direction and goals](https://gitlab.com/gitlab-org/gitlab/-/issues/512065)**
 

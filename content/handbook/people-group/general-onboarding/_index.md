@@ -21,7 +21,7 @@ In certain instances, the People Operations team may not be able to assist with 
 
 ## TaNewKi Welcome Call
 
-The People Operations team hosts a **pre-onboarding call** known as the Ta-New-Ki call (a play on the abstract Tanuki i.e. Japanese raccoon dog you will find in our logo). The purpose of this call, which is hosted in Zoom, is to give soon to onboard team members the chance to meet / socialise and to provide an opportunity to ask any lingering questions **ahead** of their start date. Internally we refer to this as an AMA (Ask Me Anything) call. 
+The People Operations team hosts a **pre-onboarding call** known as the Ta-New-Ki call (a play on the abstract Tanuki i.e. Japanese raccoon dog you will find in our logo). The purpose of this call, which is hosted in Zoom, is to give soon to onboard team members the chance to meet / socialise and to provide an opportunity to ask any lingering questions **ahead** of their start date. Internally we refer to this as an AMA (Ask Me Anything) call.
 
 Hiring managers and current team members (such as onboarding buddies), are more than welcome to join the call.
 
@@ -105,7 +105,7 @@ All onboarding related employment templates (country and role based) can be foun
 ### Supplemental onboarding issue templates
 
 - [Interviewing training issue](https://gitlab.com/gitlab-com/people-group/Training/blob/master/.gitlab/issue_templates/interview_training.md)
-- [Monitor group onboarding issue](https://gitlab.com/gitlab-org/monitor/onboarding/blob/master/.gitlab/issue_templates/Monitor_Onboarding.md)
+- [Analytics group onboarding issue](https://gitlab.com/gitlab-org/monitor/onboarding/blob/master/.gitlab/issue_templates/Monitor_Onboarding.md)
 - [Becoming a GitLab manager issue](https://gitlab.com/gitlab-com/people-group/Training/-/blob/master/.gitlab/issue_templates/becoming-a-gitlab-manager.md)
 - [Production engineering onboarding issue](https://gitlab.com/gitlab-com/gl-infra/infrastructure/blob/master/.gitlab/issue_templates/onboarding_template.md)
 - [Security products technical onboarding issue](https://gitlab.com/gitlab-org/secure/onboarding/blob/master/.gitlab/issue_templates/Technical_Onboarding.md)

@@ -3,7 +3,7 @@ title: Analytics Instrumentation - Monitoring and troubleshooting
 description: "The Analytics Instrumentation group work on feature enhancements and implementing privacy focused product analytics across GitLab projects"
 ---
 
-This page aims to contain information and links helpful in monitoring and troubleshooting the internal analytics infrastructure provided by the [Analytics Instrumentation group](/handbook/engineering/data-engineering/analytics/monitor/analytics-instrumentation).
+This page aims to contain information and links helpful in monitoring and troubleshooting the internal analytics infrastructure provided by the [Analytics Instrumentation group](/handbook/engineering/data-engineering/analytics/analytics-instrumentation).
 
 ## Snowplow
 
@@ -142,9 +142,9 @@ If personal or red data is suspected to be present in Snowplow events:
 
 1. Create an incident issue using the [Analytics Instrumentation template](https://gitlab.com/gitlab-org/gitlab/-/issues/new?issuable_template=Analytics%2520Instrumentation%2520Incident&issue%5Bissue_type%5D=incident)
 2. Assign the incident issue to yourself, Engineering Manager and Product Manager
-3. Add the [severity::1](/handbook/product-development/how-we-work/issue-triage/#severity) and [Analytics Instrumentation::Incident-High Severity](/handbook/engineering/data-engineering/analytics/monitor/analytics-instrumentation/#incident-creation) labels
+3. Add the [severity::1](/handbook/product-development/how-we-work/issue-triage/#severity) and [Analytics Instrumentation::Incident-High Severity](/handbook/engineering/data-engineering/analytics/analytics-instrumentation/#incident-creation) labels
 4. Post a message in [#g_analyze_analytics_instrumentation](https://gitlab.slack.com/archives/CL3A7GFPF), [#data](https://gitlab.slack.com/archives/C8D1LGC23) and [#data-rd-analytics](https://gitlab.slack.com/archives/C02C82WDP0U) Slack channels
-5. For incident resolution process and SLO, follow the Analytics Instrumentation [incident management process](/handbook/engineering/data-engineering/analytics/monitor/analytics-instrumentation/#incident-resolution)
+5. For incident resolution process and SLO, follow the Analytics Instrumentation [incident management process](/handbook/engineering/data-engineering/analytics/analytics-instrumentation/#incident-resolution)
 
 ## Service Ping
 

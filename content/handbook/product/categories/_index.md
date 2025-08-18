@@ -329,9 +329,9 @@ Maybe we should make our features easier to search to replace the section below.
 
 - [CI/CD Template Management and Contributions](https://docs.gitlab.com/development/cicd/templates/)
 
-### Other functionality in Monitor stage
+### Other functionality in Analytics Stage
 
-[Monitor stage](/handbook/product/categories/#monitor-stage)
+[Analytics Stage](/handbook/product/categories/#monitor-stage)
 
 ### Other functionality in Developer Experience
 
