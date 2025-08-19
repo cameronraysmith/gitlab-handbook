@@ -462,6 +462,9 @@
 /content/handbook/product-development/ @sabrinafarmer @bill_staples
 /content/handbook/product-development/how-we-work/product-development-flow/ @sabrinafarmer @timzallmann @maw @marin @justinfarris @mflouton @fzimmer @bill_staples
 
+[product-dev-flow required]
+/content/handbook/product-development/how-we-work/product-development-flow/_index.md @david @sabrinafarmer @timzallmann @maw @marin @justinfarris @mflouton @fzimmer @gitlab-com/egroup @gitlab-com/content-sites
+
 ^[Product Design]
 /content/handbook/product/ux/product-design/design-studios.md @pedroms
 

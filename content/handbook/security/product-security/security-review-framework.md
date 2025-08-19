@@ -17,11 +17,11 @@ team routing process that connects you directly with the most relevant security 
 [Infrastructure Security](./infrastructure-security/) with additional specialized support from [Security Platforms and Architecture (SPA)](./security-platforms-architecture/) and [Data Security teams](./data-security/) for features 
 with High or Critical risk scores. This focused approach ensures you receive timely, targeted security guidance without unnecessary process overhead.
 
-The security review framework is designed to work in tandem with the [Product Development Flow](../../product-development/how-we-work/product-development-flow). 
+The security review framework is designed to work in tandem with the [Product Development Flow](/handbook/product-development/how-we-work/product-development-flow/). 
 The ideal trigger point for a security review of a feature is during the Design phase 
-([Validation phase 3: Design](../../product-development/how-we-work/product-development-flow/#validation-phase-3-design) indicated in 
+([Validation phase 3: Design](/handbook/product-development/how-we-work/product-development-flow/#validation-phase-3-design) indicated in 
 issue by `workflow::design` label). 
-The [key-participants](../../product-development/how-we-work/product-development-flow/#key-participants) involved in Design phase are encouraged 
+The [key-participants](/handbook/product-development/how-we-work/roles-and-responsibilities/) involved in Design phase are encouraged 
 to engage with the security review framework to determine whether the feature requires a security review. 
 
 ### Example use-cases
