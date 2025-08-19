@@ -64,7 +64,8 @@ and the metadata generation will be decoupled from it.
 
 - Workhorse is specifically designed for computationally expensive tasks such as
   this one.
-- Go is faster than Ruby for tasks that are computationally expensive.
+- Workhorse already directly uploads the artifacts bundle to object storage (https://docs.gitlab.com/development/workhorse/#specialized-task-handling) to avoid tying up a Rails Web application worker and already computes an MD5/SHA-256 hash as the file is streamed.
+- Workhorse does some preprocessing of the artifacts bundle in gitlab-zip-metadata. It uses HTTP Range Requests to generate the file listing of the artifacts to avoid downloading the entire file.
 
 **Cons:**
 
