@@ -1,11 +1,11 @@
 ---
-title: Duo Workflow Group
-description: "The Duo Workflow group is focused on developing GitLab Duo Workflow, an AI system to automate tasks and help increase productivity in your development workflow."
+title: Agent Foundations Group
+description: "The Agent Foundations group is focused on developing GitLab Duo Workflow, an AI system to automate tasks and help increase productivity in your development workflow."
 ---
 
 ## Vision
 
-The Duo Workflow group is focused on developing GitLab Duo Workflow, an AI system to automate tasks and help increase productivity in your development workflow.
+The Agent Foundations group is focused on developing GitLab the foundations of Agents and Flows, an AI system to automate tasks and help increase productivity in your development workflow.
 
 ### Team Members
 
@@ -15,13 +15,13 @@ The Duo Workflow group is focused on developing GitLab Duo Workflow, an AI syste
 
 **Product, Design & Quality**
 
-{{% engineering/stable-counterparts role="(Product Manager|Technical Writer|Software Engineer in Test|Security Engineer).*(Duo Workflow)" %}}
+{{% engineering/stable-counterparts role="(Product Manager|Technical Writer|Software Engineer in Test|Security Engineer).*(Agent Foundations)" %}}
 
 ### ☎️ How to reach us
 
-Depending on the context here are the most appropriate ways to reach out to the IDE Group:
+Depending on the context here are the most appropriate ways to reach out to the Agent Foundations Group:
 
-* Slack Channel: `#g_duo_workflow`
+* Slack Channel: `#g_agent_foundations`
 * Slack Groups: `@duo-workflow` (entire team) and `@duo-workflow-engs` (just engineers)
 
 ### Technical Components 🛠️
@@ -45,11 +45,11 @@ For an understanding of how these components work together, take a look at the [
 
 ### 📆 Regular team meetings
 
-**❗️Important**: For every meeting, the [Duo Workflow team's meeting document](https://docs.google.com/document/d/15N9G3UWoB_u8KOErdk_aGk5IdBoxEFBWMSgg9FvwVXo/edit?tab=t.0#heading=h.j3rcm4sf2nc9) should be used, and filled with the meeting notes, as well as references to any other sync meeting agendas/notes/recordings which have recently occurred. This will make it easier for people to find any meeting notes.
+**❗️Important**: For every meeting, the [Agent Foundations team's meeting document](https://docs.google.com/document/d/15N9G3UWoB_u8KOErdk_aGk5IdBoxEFBWMSgg9FvwVXo/edit?tab=t.0#heading=h.j3rcm4sf2nc9) should be used, and filled with the meeting notes, as well as references to any other sync meeting agendas/notes/recordings which have recently occurred. This will make it easier for people to find any meeting notes.
 
 #### Team Meetings
 
-1. **Duo Workflow Meeting**
+1. **Agent Foundations Meeting**
    * **When:** Every Monday, 15:00 UTC and every Wednesday 7:00 UTC
    * **What:** This meeting serves as a general sync meeting to bring up any current issues and blockers. We walk the board at least once a week on an alternating basis between the meetings to ensure clarity around current progress and priorities
 
@@ -57,9 +57,9 @@ For an understanding of how these components work together, take a look at the [
 
 * AI-Powered Stage Calendar (Calendar ID: `c_n5pdr2i2i5bjhs8aopahcjtn84@group.calendar.google.com`)
 
-### 📚 Duo Workflow Board Outline
+### 📚 Agent Foundations Board Outline
 
-The Duo Workflow team is following a 2-week iteration process. All currently prioritized issues including an overview of the are visualized in our [iteration board](https://gitlab.com/groups/gitlab-org/-/boards/7828018?milestone_title=Started&label_name[]=group%3A%3Aduo%20workflow). Overview issues that outline the goal and focus points of past iterations and the current one can be found in the [overarching epic](https://gitlab.com/groups/gitlab-org/-/epics/16048).
+The Agent Foundations team is following a 2-week iteration process. All currently prioritized issues including an overview of the are visualized in our [iteration board](https://gitlab.com/groups/gitlab-org/-/boards/7828018?milestone_title=Started&label_name[]=group%3A%3Aduo%20workflow). Overview issues that outline the goal and focus points of past iterations and the current one can be found in the [overarching epic](https://gitlab.com/groups/gitlab-org/-/epics/16048).
 
 We aim for ambitious but achievable planning of the current iteration, and only issues in the current iteration should be actively worked on. If there are no more issues available reach out to the EM/PM of the team for clarification.
 
@@ -81,7 +81,7 @@ We use priority labels to help with understanding the order in which issues shou
 
 ## 👏 Communication
 
-The Duo Workflow Team communicates based on the following guidelines:
+The Agent Foundations Team communicates based on the following guidelines:
 
 1. Always prefer async communication over sync meetings.
 1. Don't shy away from arranging a [sync call](#-ad-hoc-sync-calls) when async is proving inefficient, however always record it to share with team members.
@@ -134,4 +134,4 @@ Demo, Progress and sharing designs is ok, but internal feedback issues and unstr
 
 ### 📹 GitLab Unfiltered Playlist
 
-The Duo Workflow Group collates all video recordings related to the group and its team members in [a playlist](https://www.youtube.com/playlist?list=PL05JrBw4t0KoByUnA4Oq-AAins6hDFwyC) in the [GitLab Unfiltered](https://www.youtube.com/channel/UCMtZ0sc1HHNtGGWZFDRTh5A) YouTube channel.
+The Agent Foundations Group collates all video recordings related to the group and its team members in [a playlist](https://www.youtube.com/playlist?list=PL05JrBw4t0KoByUnA4Oq-AAins6hDFwyC) in the [GitLab Unfiltered](https://www.youtube.com/channel/UCMtZ0sc1HHNtGGWZFDRTh5A) YouTube channel.

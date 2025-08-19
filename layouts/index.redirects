@@ -114,8 +114,8 @@
 /handbook/engineering/ai/data-science/ai-powered/custom-models/ /handbook/engineering/ai/custom-models/ 301
 /handbook/engineering/ai/data-science/ai-powered/duo-chat/ /handbook/engineering/ai/duo-chat/ 301
 /handbook/engineering/ai/data-science/ai-powered/duo-chat/* /handbook/engineering/ai/duo-chat/:splat 301
-/handbook/engineering/ai/data-science/ai-powered/duo-workflow/ /handbook/engineering/ai/duo-agent-platform/ 301
-/handbook/engineering/ai/data-science/ai-powered/duo-workflow/* /handbook/engineering/ai/duo-agent-platform/:splat 301
+/handbook/engineering/ai/data-science/ai-powered/duo-workflow/ /handbook/engineering/ai/agent-foundations/ 301
+/handbook/engineering/ai/data-science/ai-powered/duo-workflow/* /handbook/engineering/ai/agent-foundations/:splat 301
 /handbook/engineering/ai/data-science/ai-powered/workflow-catalog/ /handbook/engineering/ai/workflow-catalog/ 301
 
 # Product Dev pages reorg - remove 2025-10-03
@@ -131,6 +131,10 @@
 # Infra library moved - remove 2025-10-10
 /handbook/engineering/infrastructure/library/ https://gitlab.com/gitlab-com/gl-infra/readiness/-/tree/master/library
 /handbook/engineering/infrastructure/library/* https://gitlab.com/gitlab-com/gl-infra/readiness/-/tree/master/library/:splat
+
+# Duo Agent Platform team rename to Agent Foundations - remove 2025-11-19
+/handbook/engineering/ai/duo-agent-platform/ /handbook/engineering/ai/agent-foundations/ 301
+/handbook/engineering/ai/duo-agent-platform/* /handbook/engineering/ai/agent-foundations/:splat 301
 
 # Cells project moved - remove 2025-12-22
 /handbook/engineering/infrastructure/cells/ /handbook/engineering/infrastructure-platforms/tenant-scale/cells_and_organizations/ 301

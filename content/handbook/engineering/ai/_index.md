@@ -23,7 +23,7 @@ GitLab's unique way of working asynchronously, handbook first method, utilizatio
 ** Code Creation
 ** AI Framework
 ** Duo Chat
-** Duo Agent Platform
+** Agent Foundations
 ** Duo Workflow Catalogue
 ** Global Search
 ** Analyze
@@ -50,7 +50,7 @@ These are the stakeholders:
 | [Code Creation](/handbook/engineering/ai/code-creation/)                                                      | Code Suggestions (Code completion, Code generation)                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                            |
 | [Infrastructure Platforms - Runway](/handbook/engineering/infrastructure/team/runway/)                                                                           | AI Gateway Scalability / Runway infrastructure                                                                                                                                                                                                                                                                                                                                                                                                                                                                            |
 
-| [Duo Agent Platform](/handbook/engineering/ai/duo-agent-platform/)                                                                           | Agentic observability / Reusable Agentic components / Duo workflow service                                                                                                                                                                                                                                                                                                                                                                                                                                                                           |
+| [Agent Foundations](/handbook/engineering/ai/agent-foundations/)                                                                           | Agentic observability / Reusable Agentic components / Duo workflow service                                                                                                                                                                                                                                                                                                                                                                                                                                                                           |
 
 ## Counterparts
 
