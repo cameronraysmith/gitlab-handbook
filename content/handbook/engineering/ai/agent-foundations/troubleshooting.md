@@ -1,19 +1,19 @@
 ---
 title: Troubleshooting
-description: "Information about monitoring and logging tools of Duo Workflow."
+description: "Information about monitoring and logging tools of Flows."
 ---
 
 ## Tools
 
-Duo Workflow uses the following logging and monitoring tools:
+Duo Flows uses the following logging and monitoring tools:
 
 1. [LangSmith](https://smith.langchain.com/o/477de7ad-583e-47b6-a1c4-c4a0300e7aca/projects/p/5409132b-2cf3-4df8-9f14-70204f90ed9b?timeModel=%7B%22duration%22%3A%227d%22%7D) - collects logs scoped to underlaying graph execution, including information like: LLM completions or tool calls
-2. [Google Cloud (GCP) logs explorer](https://cloudlogging.app.goo.gl/wqUxHXbqYzQ7ebb6A)
-3. Sentry error tracking collects error traces for:
-    1. [Duo Workflow Service](https://new-sentry.gitlab.net/organizations/gitlab/issues/?limit=5&project=36&query=&sort=freq&statsPeriod=14d)
-    2. [Duo Workflow Executor](https://new-sentry.gitlab.net/organizations/gitlab/issues/?limit=5&project=40&query=&sort=freq&statsPeriod=14d)
-4. Runway monitoring [dashboard](https://dashboards.gitlab.net/d/runway-service/runway3a-runway-service-metrics?from=now-24h&orgId=1&timezone=utc&to=now&var-PROMETHEUS_DS=mimir-runway&var-environment=gprd&var-region=$__all&var-type=duo-workflow) - this a grafana dashboard that tracks hardware resource consumption for Duo Workflow Service
-5. [Tableau dashboard for internal events tracking](https://10az.online.tableau.com/#/site/gitlab/views/DuoRequestWorkflow/DuoWorkflow) - displays aggregated data collected with internal event tracking, showing additional product metrics like total number of workflows, or distribution between differnt workflow outcomes
+1. [Google Cloud (GCP) logs explorer](https://cloudlogging.app.goo.gl/wqUxHXbqYzQ7ebb6A)
+1. Sentry error tracking collects error traces for:
+   1. [Duo Workflow Service](https://new-sentry.gitlab.net/organizations/gitlab/issues/?limit=5&project=36&query=&sort=freq&statsPeriod=14d)
+   1. [Duo Workflow Executor](https://new-sentry.gitlab.net/organizations/gitlab/issues/?limit=5&project=40&query=&sort=freq&statsPeriod=14d)
+1. Runway monitoring [dashboard](https://dashboards.gitlab.net/d/runway-service/runway3a-runway-service-metrics?from=now-24h&orgId=1&timezone=utc&to=now&var-PROMETHEUS_DS=mimir-runway&var-environment=gprd&var-region=$__all&var-type=duo-workflow) - this a grafana dashboard that tracks hardware resource consumption for Duo Workflow Service
+1. [Tableau dashboard for internal events tracking](https://10az.online.tableau.com/#/site/gitlab/views/DuoRequestWorkflow/DuoWorkflow) - displays aggregated data collected with internal event tracking, showing additional product metrics like total number of workflows, or distribution between differnt workflow outcomes
 
 ### Google Cloud (GCP) Logs explorer
 
@@ -41,9 +41,9 @@ When browsing Runway logs, you can narrow scope to piece of infrastructure that 
 
 The [grpcurl](https://github.com/fullstorydev/grpcurl) is a cli tool that enables you to interact with gRPC servers just like `curl` does for http ones.
 
-An example usage of `grpcurl` for Duo Workflow is shown in the example below:
+An example usage of `grpcurl` for Agent Foundations is shown in the example below:
 
-1. Duo Workflow credentails can be obtained via `curl`
+1. Agent Foundations credentails can be obtained via `curl`
 
 ```bash
 curl -X POST -H "Authorization: Bearer $GITLAB_API_PRIVATE_TOKEN" https://gitlab.com/api/v4/ai/duo_workflows/direct_access
@@ -84,7 +84,7 @@ x-gitlab-realm: saas
 
 ## Tips and tricks
 
-A typical investigation around problematic Duo Workflow execution follows steps listed below:
+A typical investigation around problematic Agent Foundations execution follows steps listed below:
 
 Based on a user report:
 
@@ -94,7 +94,7 @@ Based on a user report:
 
 Based on a Sentry issue:
 
-1. Use Duo Workflow Sentry issue to locate problematic workflow's `correlation_id`.
+1. Use Agent Foundations Sentry issue to locate problematic workflow's `correlation_id`.
 2. Use the `correlation_id` from previous step to filter down logs in gcp logs explorer, example filter: `jsonPayload.correlation_id="e7171f28-706d-4a47-be25-29d9b3751c0e"`
 
 In addition one can use a workflow's `workflow_id` that is being recorded either in sentry or in log explorer to filter down LangSmith logs using `thread_id` filter in _metadata_ and comparing it against `workflow_id`.
