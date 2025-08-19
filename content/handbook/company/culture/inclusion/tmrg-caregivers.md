@@ -39,9 +39,8 @@ We want to support caregivers in a wide variety of situations, such as:
 
 ## Leads
 
-- [Andy Schoenen](https://gitlab.com/Andyschoenen) [Co-Lead]
 - [Charlie Ablett](https://gitlab.com/cablett) [Co-Lead]
-- Open
+- [Andy Schoenen](https://gitlab.com/Andyschoenen) [Co-Lead]
 
 ## Executive Sponsors
 
