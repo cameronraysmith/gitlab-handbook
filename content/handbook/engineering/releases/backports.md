@@ -87,7 +87,7 @@ No it's not. Backporting is a catch-all term for any activity that applies updat
 
 ### How do I get a backport for my bugfix/security issues?
 
-If your backport is a bug or a security fix and covered by the maintenance policy, please follow the [Patch Release Process](/handbook/engineering/releases/#patch-release-process).
+If your backport is a bug or a security fix and covered by the maintenance policy, please follow the [Patch Release Process](/handbook/engineering/releases/patch-releases/#patch-release-process).
 
 For anything outside of the maintenance policy, please follow [the exception process](/handbook/engineering/releases/backports/#what-if-my-backport-is-not-covered-by-the-maintenance-policy)
 

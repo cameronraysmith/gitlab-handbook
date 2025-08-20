@@ -289,6 +289,16 @@ The Release & Deploy group uses priority labels to indicate order under which wo
 
 The group uses priority labels differently to the [general issue triage priority definition](/handbook/product-development/how-we-work/issue-triage/#priority) in order to avoid ambiguity that comes with difference in timelines between Stage teams and Infrastructure teams. We have different timelines (release brings different expectations for Delivery), different DRI's (no PM for Delivery), and different importance (Blocked release means that no one can ship anything).
 
+#### Delivery impact labels
+
+Incidents may optionally have a `Delivery impact:*` label to indicate the impact the incident has when active. This label is intended to help with prioritizing between multiple incidents.
+
+| **Impact label** | **Definition** |
+| ----- | ---------- |
+| Delivery impact::1 | Deployments and/or scheduled releases are fully blocked by this incident. Action should be taken to resolve this immediately |
+| Delivery impact::2 | Deployments and/or scheduled releases will soon become blocked. Resolve as soon as possible |
+| Delivery impact::3 | Deployments and releases are not currently blocked but there is some impact on the delivery process |
+
 #### Other Labels
 
 Some of the labels related to the team management are defined as:
@@ -300,7 +310,7 @@ Some of the labels related to the team management are defined as:
 
 Project labels are defined as needed, but they are required unless the issue describes a team management task.
 
-Incidents impacting Delivery may optionally include an [impact label](/handbook/engineering/releases/#delivery-impact-labels).
+Incidents impacting Delivery may optionally include an [impact label](#delivery-impact-labels).
 
 #### Delivery:Deployments specific ways of working
 

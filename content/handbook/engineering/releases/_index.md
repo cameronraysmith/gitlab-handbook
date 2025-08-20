@@ -104,45 +104,7 @@ The [patch release policy](https://docs.gitlab.com/ee/policy/maintenance.html#pa
 Fixes for versions outside of our [maintenance policy](https://docs.gitlab.com/ee/policy/maintenance.html) must be requested and agreed upon by the release managers and the requester (see
 [backporting to versions outside the maintenance policy](https://docs.gitlab.com/ee/policy/maintenance.html#backporting-to-older-releases) for details).
 
-### Patch release cadence
-
-Patch releases are scheduled twice a month on the Wednesdays before and after the monthly release week. These are best-effort dates and they might be subject to change.
-
-### Patch release process
-
-Patches fix regressions in the current self-managed release and vulnerabilities in the [maintained GitLab versions](https://docs.gitlab.com/policy/maintenance/#maintained-versions).
-
-Overview of the steps involved with creating a patch release:
-
-![Patch release overview](/images/engineering/releases/patch-releases/patch-release-overview.jpg)
-
-* [Diagram source](https://docs.google.com/presentation/d/12JXlLnZ8lQp7ATdaSoL4x_oCUv04rmqzYp6dQb8AXHE/edit#slide=id.g2d0bc50ab08_0_5)
-
-Details of the patch release lifecycle can be found on the [patch release section](/handbook/engineering/releases/patch-releases/)
-
-If you're a GitLab engineer looking:
-
-* To include a bug fix in a patch release, please follow the steps on the [patch release runbook for GitLab engineers](https://gitlab.com/gitlab-org/release/docs/-/blob/master/general/patch/engineers.md).
-* To include a security fix in a patch release, please follow the steps on the [security runbook for GitLab engineers](https://gitlab.com/gitlab-org/release/docs/-/blob/master/general/security/engineer.md).
-
-If you're a GitLab release manager looking:
-
-* To include a bug fix in a patch release, please follow the steps on the [patch release runbook for GitLab release manager](https://gitlab.com/gitlab-org/release/docs/-/blob/master/general/patch/release_managers.md).
-* To include a security fix in a patch release, please follow the steps on the [security runbook for GitLab release manager](https://gitlab.com/gitlab-org/release/docs/-/blob/master/general/security/release_manager.md).
-
-### Patch release information dashboard
-
-GitLab team members can view the [internal Grafana dashboard "Release Information"](https://dashboards.gitlab.net/d/delivery-release_info/delivery3a-release-information?orgId=1) for the following information about the upcoming patch release:
-
-* Upcoming patch release versions (stable version + 2 backport versions)
-* Upcoming patch release date
-* Current status of the patch release
-  * Open: Unmerged security MRs associated with security issues labeled `security-target`, as well as merged bug fix MRs,
-  are expected to be included in the next patch release.
-  * Warning: Signals that teams should get bug and security fixes ready to merge.
-  * Closed: Default branch security MRs have been merged, no further bug or security fixes will be included.
-
-The metrics used to display this information are updated automatically throughout the [patch release process](#patch-release-process).
+Details about the patch release process can be found on the [patch release section](/handbook/engineering/releases/patch-releases/)
 
 ## Internal release overview
 
@@ -150,23 +112,7 @@ Internal releases are reserved for delivering high-severity fixes to GitLab sing
 GitLab Dedicated before public disclosure within [remediation SLAs](/handbook/security/product-security/vulnerability-management/sla/)
 and without disrupting the regular release process.
 
-### Internal release process
-
-Internal releases address high-severity issues in the applicable versions running on single tenant SaaS instances.
-
-Overview of the steps involved with creating an internal release:
-
-![Internal release overview](/images/engineering/releases/internal-releases/internal-release-overview.jpg)
-
-* [Diagram source](https://docs.google.com/presentation/d/1rI47asPEzIaAGZ6t4rQASv88jnJJ17y55k3yD9IVkVI/edit?usp=sharing)
-
-Details of the internal release lifecycle can be found on the [internal release section](/handbook/engineering/releases/internal-releases/)
-
-If you’re a GitLab engineer looking to fix a high-severity issue via an internal release, please follow the steps on the
-[runbook for GitLab engineers](https://gitlab.com/gitlab-org/release/docs/-/blob/master/general/internal-releases/engineers.md).
-
-If you’re a GitLab release manager looking to fix a high-severity issue via an internal release, please follow the steps on the
-[runbook for GitLab release manager](https://gitlab.com/gitlab-org/release/docs/-/blob/master/general/internal-releases/release_managers.md).
+Details about the internal release process can be found on the [internal release section](/handbook/engineering/releases/internal-releases/)
 
 ## Backports overview
 
@@ -175,16 +121,6 @@ For information on backports, visit the [backports page](/handbook/engineering/r
 ## Labels of importance
 
 The release process has a few labels of specific importance.
-
-### Delivery impact labels
-
-Incidents may optionally have a `Delivery impact:*` label to indicate the impact the incident has when active. This label is intended to help with prioritizing between multiple incidents.
-
-| **Impact label** | **Definition** |
-| ----- | ---------- |
-| Delivery impact::1 | Deployments and/or scheduled releases are fully blocked by this incident. Action should be taken to resolve this immediately |
-| Delivery impact::2 | Deployments and/or scheduled releases will soon become blocked. Resolve as soon as possible |
-| Delivery impact::3 | Deployments and releases are not currently blocked but there is some impact on the delivery process |
 
 ### Labels indicating inclusion in upcoming Self-managed release
 
