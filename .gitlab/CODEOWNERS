@@ -622,6 +622,9 @@
 ^[tools-and-tips]
 /content/handbook/tools-and-tips/ai/ @dnsmichi @panand3 @smanzuik @dfrhodes @bill_staples
 
+^[workspace-devfile]
+/.devfile.yaml @zhaochen_li
+
 ^[working-groups]
 /content/handbook/company/working-groups/ @gitlab-com/egroup
 /content/handbook/company/working-groups/ai-integration.md @timzallmann @tmccaslin @bill_staples
