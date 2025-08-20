@@ -161,7 +161,7 @@ Systems Related Labels
 
 Business Impact Labels: What business impact or subject area is driving these changes
 
-- `MktgImpact - Partner Lead Lifecycle` - Impacts to Vartopia and Partner Lead Lifecycle. Such as the Lead Module, Campaign Module and ROI for channel events and lead tracking.
+- `MktgImpact - Partner Lead Lifecycle` - Impacts to Impartner and Partner Lead Lifecycle. Such as the Partner lead, Partner campaign and ROI for channel events and lead tracking.
 - `MktgImpact - Sales Enablement` - Marketing initiatives that will help Sales productivity and efficiency
 - `MktgImpact - Sales Dev Productivity` - Improves productivity of Sales Dev team, such as SLAs, and visibility
 - `MktgImpact - Product Launches` - Issues revolving around a prodct launch or release
@@ -233,38 +233,6 @@ Periodically Marketing Operations and other teams through the marketing org make
 
 ## <i class="far fa-handshake" id="biz-tech-icons"></i> Teams We Work Closely With
 
-### Working with Channel Partner Marketing
-
-#### Channel Partner Marketing Expectation
-
-- To open [issues](https://gitlab.com/gitlab-com/marketing/marketing-operations/-/issues/new) for any new request using the problem statement.
-- Channel Partner Team to respond to mktgops queries on the issue
-- To provide full problem statement on the issue with as much context as possible.
-- Optional - suggested solution for this issue.
-
-#### Marketing Ops Expectation
-
-- To use [labels](/handbook/marketing/marketing-operations/#labeling) to denote where the issue is
-- To use [Milestones](/handbook/marketing/marketing-operations/#milestones) to denote when the work will be done
-- To provide solution options for the problem statement with clear outline of timeline/ potential blockers.
-- To verify possibility of the suggested solution (if there is one).
-
-#### Bi-weekly Meeting
-
- New issues will be prioritized within the bi-weekly meeting where Salina can understand if/what work should be deprioritised to complete the new work.
-
-Salina to
-
-- Add [Priority label](/handbook/marketing/marketing-operations/#labeling)
-- Add [Stage Label](/handbook/marketing/marketing-operations/#labeling)
-- Add milestone to the issue of when she thinks the work will be started
-
-If no new issues- can either discuss issues or skip a week.
-
-#### Milestone MRs
-
-The marketing operations team uses collective merge requests, known as our milestone MRs, to make multiple updates across our handbook, see high-level updates in 1 MR, and avoid conflicts with each other. Here is an [example](https://gitlab.com/gitlab-com/www-gitlab-com/-/merge_requests/71109). We list all major changes with our GitLab username in the description after a commit and link any relevant issues that the commit closes out. If you have an update for the marketing operations handbook, please feel free to use our milestone MR to make a commit and tag us for review to avoid conflicts.
-
 ### Working with Sales Systems for SFDC Updates
 
 The MktgOps team frequently works with the [Sales Systems team](/handbook/sales/field-operations/sales-systems/) to make changes in Salesforce.com (SFDC). See the below information regarding the process for working with Sales Systems for these changes and SLAs we adhere to.
@@ -311,6 +279,10 @@ Workato is a low-code/no-code tool used to for automations and integrations acro
 **Helpful links**
 
 - [How Integrations Team works](/handbook/business-technology/enterprise-applications/integrations/)
+
+### Milestone MRs
+
+The marketing operations team uses collective merge requests, known as our milestone MRs, to make multiple updates across our handbook, see high-level updates in 1 MR, and avoid conflicts with each other. Here is an [example](https://gitlab.com/gitlab-com/www-gitlab-com/-/merge_requests/71109). We list all major changes with our GitLab username in the description after a commit and link any relevant issues that the commit closes out. If you have an update for the marketing operations handbook, please feel free to use our milestone MR to make a commit and tag us for review to avoid conflicts.
 
 ## Stakeholder Mapping
 
@@ -379,7 +351,7 @@ Below are tools in the Marketing Technology stack, organized by tier.
 - [Qualified](/handbook/marketing/marketing-operations/qualified/)
 - [Traction](/handbook/marketing/marketing-operations/traction-lead-complete)
 - [ZoomInfo](/handbook/marketing/marketing-operations/zoominfo/)
-- [Vartopia - Lead Sharing Module](/handbook/marketing/marketing-operations/vartopia/)
+- [Impartner - MDF and Lead Sharing](/handbook/marketing/marketing-operations/impartner/)
 
 #### Operational Technology - Tier 2
 
