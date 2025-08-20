@@ -18,7 +18,7 @@ The People Operations team will be your primary guide throughout onboarding and 
 #### Equipment Setup
 
 - Watch for your Welcome Email from the Candidate Experience Specialist team with instructions for ordering your [laptop](/handbook/security/corporate/end-user-services/laptop-management/) and [equipment](/handbook/finance/expenses/#equipment)
-- Once your laptop arrives, feel free to explore it (Mac users: skip creating an Apple ID—you'll create one with your GitLab email on day one).
+- Please note that your laptop will be locked and will only be unlocked on your official first day (start date). You will then be able to complete the necessary onboarding steps and relevant access per the below.
 
 #### Documentation
 
