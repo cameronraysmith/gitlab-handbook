@@ -396,7 +396,7 @@ During onboarding you may have been asked to set up your GitLab Gmail and your e
 
 ## Company details/Signature on Company Communications
 
-Some company related details are required to be added as a signature to certain forms of communication, where that communication is going from a team member employed by our German entity GitLab GmbH to outside of the company, *and* relates to GitLab's business activities. There are further details listed [here](/handbook/tools-and-tips/#add-company-details-to-certain-company-communications-if-employed-by-our-german-entity) (accessible internally to GitLab only).
+Some company related details are required to be added as a signature to certain forms of communication, where that communication is going from a team member employed by our German entity GitLab GmbH to outside of the company, *and* relates to GitLab's business activities. There are further details listed [here](/handbook/tools-and-tips/#add-company-details-to-certain-company-communications-if-employed-by-our-german-entity).
 
 ## Useful links
 
