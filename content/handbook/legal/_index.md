@@ -72,7 +72,7 @@ The [Authorization Matrix](https://internal.gitlab.com/handbook/company/authoriz
 
 ## Non-Disclosure Agreements
 
-Follow the [non-disclosure agreement process](/handbook/legal/nda/) to learn how to send an NDA (note there’s a separate process for [non-standard NDAs](/handbook/legal/nda/#non-standard-nda-requests)).
+Follow the [non-disclosure agreement process](/handbook/legal/nda/) to send an NDA.
 
 ## NAVEX Compliance Courses
 
