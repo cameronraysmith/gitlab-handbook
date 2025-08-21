@@ -273,8 +273,8 @@ Partner leads still receive operational emails. To exclude them, add `Impartner 
 Partners have many different type of campaigns that fit into specific categories. Each campaign has it's own ROE for lead routing and email practices. See the campaign [flow chart](https://www.figma.com/file/vOe7ohMpZfYCGEG3siIpbU/Partner-%2B-GitLab-Campaign-Workflows_2023-08-28_19-18-38?type=whiteboard&t=QvcXdK9p5nlkFL2I-1) to understand how leads are distributed.
 
 - [MDF Campaigns](/handbook/marketing/channel-marketing/#mdf-campaigns)
-- [Joint Campaigns](/handbook/marketing/channel-marketing/#joint-gitlab-and-partner-campaigns)
-- [Partner Sponsored Events](/handbook/marketing/channel-marketing/#partner-sponsored-events)
+- [Joint Campaigns](/handbook/marketing/channel-marketing/#joint-gitlab-and-partner-campaigns) 
+- [Partner Sponsored Events](/handbook/marketing/channel-marketing/#partner-sponsored-events) 
 - [Partner Managed Campaigns](/handbook/marketing/channel-marketing/#partner-managed-campaigns)
 
 ### MDF Campaigns
@@ -327,7 +327,7 @@ The process above will work for an event with multiple partners driving to it. M
 
 ### Partner Sponsored Events
 
-GitLab allows Channel Partners to sponsor our owned events. The leads acquired by the Channel Partner will be shared regardless of their `Lead Status` and `BDR Prospecting Status` and will not be applicable to the recall process despite `Lead Source` = `Owned Event` and not `Partner Qualified Lead`.
+GitLab allows Channel Partners to sponsor our owned events (example - Corporate Events runs an owned event involving partner sponsors). The leads acquired by the Channel Partner will be shared regardless of their `Lead Status` and `BDR Prospecting Status` and will not be applicable to the recall process despite `Lead Source` = `Owned Event` and not `Partner Qualified Lead`.
 
 `Lead Acquisition Source` needs to be manually updated to `Partner Sponsored Event` in the Marketo program flow. To do so, the steps below must be followed.
 
