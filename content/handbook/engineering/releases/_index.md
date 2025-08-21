@@ -1,17 +1,21 @@
 ---
-title: "Releases"
+title: "GitLab Releases"
 ---
 
-## Overview and terminology
+GitLab has three different release types:
+
+1. **[Monthly release](#monthly-self-managed-overview)**: A GitLab version (XX.YY.0) that [is published on the 3rd Thursday of every month](https://about.gitlab.com/releases/), containig new features, bug fixes and performance improvements from from many successful [deployments on GitLab.com](/handbook/engineering/deployments-and-releases/deployments/). From this monthly release, [patch releases](/handbook/engineering/releases/patch-releases/) are created as needed.
+1. **[Patch release](/handbook/engineering/releases/patch-releases/)**: Patches addressing bug and vulnerabilities per the [GitLab Maintenance policy](https://docs.gitlab.com/policy/maintenance/).
+1. **[Internal release](/handbook/engineering/releases/internal-releases/)**: Private releases reserved for delivering high-severity fixes to GitLab single-tenant SaaS instances like GitLab Dedicated within [remediation SLAs](/handbook/security/product-security/vulnerability-management/sla/).
+
+## Terminology
 
 This page describes the processes used to release packages to self-managed users.
 
-* **[Monthly self-managed release](#monthly-self-managed-overview)**: A GitLab version (XX.YY.0) that [is published every month](https://gitlab.com/gitlab-org/release/docs/blob/master/general/monthly/process.md). From this monthly release, [patch releases](/handbook/engineering/releases/patch-releases/) are created as needed.
-* **[Patch release](#patch-releases-overview)**: Patches addressing bug and vulnerabilities per the [GitLab Maintenance policy](https://docs.gitlab.com/policy/maintenance/).
 * **Maintenance policy**: Describes in detail the release pace of our major, minor and patch releases for self-managed users. The major release yearly cadence was defined [after an all stakeholder discussion](https://gitlab.com/gitlab-com/Product/issues/50).
 * **Upcoming version**: [New GitLab release](https://about.gitlab.com/releases/) (XX.YY.0) being developed.
 * **Maintained versions**: GitLab versions covered by the [maintenance policy](https://docs.gitlab.com/policy/maintenance/#maintained-versions)
-* **[Backports](#backports-overview)**: Bug or security fixes from a recent version applied to an older version.
+* **[Backports](/handbook/engineering/releases/backports/)**: Bug or security fixes from a recent version applied to an older version.
 * **[Stable branches](/handbook/engineering/releases/stable_branches/)**: Source of the GitLab release packages delivered to GitLab customers.
 * **[Auto-deploy](/handbook/engineering/deployments-and-releases/deployments/)**: GitLab process to deploy application changes to GitLab.com
 * **[Release managers](https://about.gitlab.com/community/release-managers/)**: DRI's to deliver GitLab releases and performing deployments to GitLab.com
@@ -96,27 +100,6 @@ GitLab team members can view the [internal Grafana dashboard "Release Informatio
 * Current status of the upcoming monthly release
 
 The metrics used to display this information are updated automatically throughout the [self-managed releases process](#monthly-self-managed-releases-process).
-
-## Patch releases overview
-
-The [patch release policy](https://docs.gitlab.com/ee/policy/maintenance.html#patch-releases) allows bug fixes and security fixes to be backported to the [maintained GitLab Versions](https://docs.gitlab.com/policy/maintenance/#maintained-versions). For GitLab team members looking to prepare backports, refer to the [upcoming patch release versions in the internal grafana dashboard "delivery: Release Information"](https://dashboards.gitlab.net/d/delivery-release_info/delivery3a-release-information?orgId=1&from=now-24h&to=now&timezone=utc&var-PROMETHEUS_DS=mimir-gitlab-ops).
-
-Fixes for versions outside of our [maintenance policy](https://docs.gitlab.com/ee/policy/maintenance.html) must be requested and agreed upon by the release managers and the requester (see
-[backporting to versions outside the maintenance policy](https://docs.gitlab.com/ee/policy/maintenance.html#backporting-to-older-releases) for details).
-
-Details about the patch release process can be found on the [patch release section](/handbook/engineering/releases/patch-releases/)
-
-## Internal release overview
-
-Internal releases are reserved for delivering high-severity fixes to GitLab single-tenant SaaS instances like
-GitLab Dedicated before public disclosure within [remediation SLAs](/handbook/security/product-security/vulnerability-management/sla/)
-and without disrupting the regular release process.
-
-Details about the internal release process can be found on the [internal release section](/handbook/engineering/releases/internal-releases/)
-
-## Backports overview
-
-For information on backports, visit the [backports page](/handbook/engineering/releases/backports).
 
 ## Labels of importance
 

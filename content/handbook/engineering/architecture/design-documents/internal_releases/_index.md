@@ -54,7 +54,7 @@ and self-managed remediation processes.
 * Internal releases: New private release strategy to remediate GitLab SaaS single tenant instances within [specific SLAs](/handbook/security/product-security/vulnerability-management/sla/).
 * GitLab SaaS single tenant instances: SaaS instances managed by GitLab, Inc. At the moment limited to [GitLab Dedicated](https://about.gitlab.com/dedicated/).
 * High-severity issues: Bugs or security vulnerabilities defined as ~"severity::1" having an impact on [availability](/handbook/product-development/how-we-work/issue-triage/#availability), [functionality](/handbook/product-development/how-we-work/issue-triage/#severity) or [critical for security](/handbook/security/product-security/vulnerability-management/sla/) on GitLab SaaS single tenant instances.
-* See [release terminology](/handbook/engineering/releases/#overview-and-terminology) for additional definitions.
+* See [release terminology](/handbook/engineering/releases/#terminology) for additional definitions.
 
 ## Goals and non-goals
 
