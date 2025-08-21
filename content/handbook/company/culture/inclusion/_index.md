@@ -3,7 +3,7 @@ title: "Diversity, Inclusion & Belonging"
 description: "Diversity, Inclusion & Belonging is fundamental to the success of GitLab. We include it in every way possible and in all that we do."
 ---
 
-<<!-- blank line -->
+<!-- blank line -->
 <div style="padding:56.25% 0 0 0;position:relative;"><iframe src="https://player.vimeo.com/video/947155019?badge=0&amp;autopause=0&amp;player_id=0&amp;app_id=58479" frameborder="0" allow="autoplay; fullscreen; picture-in-picture; clipboard-write" style="position:absolute;top:0;left:0;width:100%;height:100%;" title="Get to Know GitLab"></iframe></div><script src="https://player.vimeo.com/api/player.js"></script>
 
 ## Diversity, Inclusion & Belonging at GitLab
@@ -127,7 +127,7 @@ Source: GitLab's People Analytics Team, WorkDay
 ## Diversity, Inclusion and Belonging Team
 
 * [Sherida McMullan](/handbook/company/team/#sheridam) - Vice President, Diversity, Inclusion and Belonging
-* Naomi Johnson * DIB Business Partner
+* Naomi Johnson - DIB Business Partner
 
 ## Values
 
