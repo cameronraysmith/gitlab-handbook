@@ -4,8 +4,8 @@
 | Date       | Host                 | Speaker 1              | Speaker 2              | Speaker 3              |
 |------------|----------------------|------------------------|------------------------|------------------------|
 | 2025-08-06 | Jacki Bauer          | Andrew Bacon           | Julia Miocene          | Dan Mizzi-Harris       |
-| 2025-08-20 | Taurie Davis         | Chad Lavimoniere       | Graham Bachelder       | Russell Dickenson      |
-| 2025-09-03 | Paul Wright          | Taylor Vanderhelm      | Annabel Gray           |                        |
+| 2025-08-20 | Taurie Davis         | Chad Lavimoniere       | Graham Bachelder       |                        |
+| 2025-09-03 | Paul Wright          | Taylor Vanderhelm      | Annabel Gray           | Russell Dickenson      |
 | 2025-09-17 | Emily Sybrant        | Mark Unthank           | Jesse Hoek             | Sam Reiss              |
 | 2025-10-01 | Rayana Verissimo     | Jeremy Elder           | Pedro Moreira da Silva | Becka Lippert          |
 | 2025-10-15 | Marcel van Remmerden | Austin Regnery         | Emily Bauman           | Jesse Young            |
