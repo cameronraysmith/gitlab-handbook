@@ -63,7 +63,9 @@ MRs added after the Thursday, 1 week before release should target the `release-x
 
 ### Monday through Tuesday of release week
 
-- **Contributor Success** adds the [Notable Contributor](#notable-contributor)
+- **Contributor Success** team:
+  - Adds the [Notable Contributor](#notable-contributor)
+  - Verifies the [contributions total](https://10az.online.tableau.com/#/site/gitlab/views/WiderCommunityPIsPart1/MergedMRsperMilestonebasedondate) in the wider community thank you note
 - **Release Post Manager and Technical Writer** perform final reviews
   - Changes after <time datetime="16:00">4 pm UTC (11 am ET / 8 am PT)</time> on the Monday of release week will be done via the `release-X-Y` branch and are subject to approval by the Release Post Manager.
   - The TW Lead verifies the deprecations and removals links in the release post
