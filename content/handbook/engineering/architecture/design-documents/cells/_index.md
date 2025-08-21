@@ -17,20 +17,21 @@ This document is a work-in-progress and represents a very early state of the Cel
 
 Cells is a new architecture for our software as a service platform. This architecture is horizontally scalable, resilient, and provides a more consistent user experience. It may also provide additional features in the future, such as data residency control (regions) and federated features.
 
-For more information about Cells, see also:
-
-## Cells Iterations
-
-- The [Cells 1.0](iterations/cells-1.0.md) target is to deliver a solution
-  for internal customers using the SaaS GitLab.com offering, and foundational work for Cells.
-- The [Cells 1.5](iterations/cells-1.5.md) target is to deliver a migration solution
-  for existing and new enterprise customers using the SaaS GitLab.com offering, built on top of the Cells 1.0 architecture.
-- The [Cells 2.0](iterations/cells-2.0.md) target is to support a public and open source contribution
-  model in a cellular architecture.
-
 ## Goals
 
 See [Goals, Glossary and Requirements](goals.md).
+
+## Cells Iterations
+
+- (On hold) The [Cells 1.0](iterations/cells-1.0.md) target is to deliver a solution
+  for internal customers using the SaaS GitLab.com offering, and foundational work for Cells.
+- (On hold) The [Cells 1.5](iterations/cells-1.5.md) target is to deliver a migration solution
+  for existing and new enterprise customers using the SaaS GitLab.com offering, built on top of the Cells 1.0 architecture.
+- (On hold) The [Cells 2.0](iterations/cells-2.0.md) target is to support a public and open source contribution
+  model in a cellular architecture.
+- [Protocells](https://gitlab.com/groups/gitlab-com/gl-infra/-/epics/1616)
+  replaces Cells 1.0, Cells 1.5, and Cells 2.0 with a new focus of permanently
+  reducing load on the database.
 
 ## Technical proposals
 
