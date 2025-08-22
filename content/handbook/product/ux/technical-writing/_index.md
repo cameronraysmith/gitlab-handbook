@@ -346,6 +346,7 @@ that need to be regularly completed:
 
 Schedule for Docs project maintenance tasks:
 
+- March 2026: {{< member-by-name "Brendan Lynch" >}}
 - February 2026: {{< member-by-name "Evan Read" >}}
 - January 2026: {{< member-by-name "Amy Qualls" >}}
 - December 2025: {{< member-by-name "Ashraf Khamis" >}}
@@ -356,7 +357,6 @@ Schedule for Docs project maintenance tasks:
 - July 2025: {{< member-by-name "Phillip Wells" >}}
 - June 2025: {{< member-by-name "Achilleas Pipinellis" >}}
 - May 2025: {{< member-by-name "Marcel Amirault" >}}
-- March 2025: {{< member-by-name "Brendan Lynch" >}}
 
 <!-- vale handbook.Spelling = YES -->
 
