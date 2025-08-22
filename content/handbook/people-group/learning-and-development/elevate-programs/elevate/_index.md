@@ -31,7 +31,7 @@ In Elevate, participants will:
 
 ## How is the program structured?
 
-Elevate is organized into 6 learning modules, including 2 practice labs. Practice Labs are primarily an interactive session in which you'll practice the concepts taught in the previous module, however, every module will include elements of interactivity. Each module is 60 minutes long, and they take place at 2 week intervals. View the infographic below for more details on what's covered in each module. The session dates will be updated for the next cohort beginning in May soon.
+Elevate is organized into 6 learning modules, including 2 practice labs. Practice Labs are primarily an interactive session in which you'll practice the concepts taught in the previous module, however, every module will include elements of interactivity. Each module is 60 minutes long, and they take place at 2 week intervals. View the infographic below for more details on what's covered in each module. The session dates shown are an example of an Elevate group experience.
 
 ![visual displaying the content in each elevate module](/images/handbook/people-group/elevatemoduleoverviewsv2.png)
 
@@ -92,7 +92,7 @@ We currently plan for a new group of ~50 people leaders to start this program ev
 
 ### Is there opportunity to participate in the program if I am an aspiring manager?
 
-We're planning to launch ElevatePrep in Q1 of FY26, a program specifically designed for aspiring managers. Please reach out to the Talent and Development team in the #learninganddevelopment if you wish to be considered for the next round. We'll be sharing more details on the program soon.
+We've launched the ElevatePrep program in Q1 of FY26, specifically designed for aspiring managers. Please reach out to the Talent and Development team in the #learninganddevelopment if you wish to be considered for the next round. We'll be sharing more details on the program soon.
 
 ### What if I get promoted while I'm part of Elevate?
 
