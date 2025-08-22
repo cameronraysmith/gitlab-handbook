@@ -3,8 +3,6 @@
 
 | Date       | Host                 | Speaker 1              | Speaker 2              | Speaker 3              |
 |------------|----------------------|------------------------|------------------------|------------------------|
-| 2025-08-06 | Jacki Bauer          | Andrew Bacon           | Julia Miocene          | Dan Mizzi-Harris       |
-| 2025-08-20 | Taurie Davis         | Chad Lavimoniere       | Graham Bachelder       |                        |
 | 2025-09-03 | Paul Wright          | Taylor Vanderhelm      | Annabel Gray           | Russell Dickenson      |
 | 2025-09-17 | Emily Sybrant        | Mark Unthank           | Jesse Hoek             | Sam Reiss              |
 | 2025-10-01 | Rayana Verissimo     | Jeremy Elder           | Pedro Moreira da Silva | Becka Lippert          |
@@ -14,7 +12,7 @@
 | 2025-11-26 | Gina Doyle           | Alyssa Trinh           | Sascha Eggenberger     | Andrew Cummins         |
 | 2025-12-10 | Jacki Bauer          | Michael Fangman        | Andrew Bacon           | Katie Macoy            |
 | 2025-12-24 | APAC                 | Michael Le             | Alex Fracazo           | Bonnie Tsang           |
-| 2026-01-07 | Taurie Davis         | Dan Mizzi-Harris       | Tim Noah               | Sam Reiss              |
+| 2026-01-07 | Marissa Henri        | Dan Mizzi-Harris       | Tim Noah               | Sam Reiss              |
 | 2026-01-21 | Paul Wright          | Ilonah Pelaez          | Lina Fowler            | Michael Moyers         |
 | 2026-02-04 | Emily Sybrant        | Nick Brandt            | Veethika Mishra        | Sayo Bittencourt       |
 | 2026-02-18 | Rayana Verissimo     | Graham Bachelder       | Annabel Gray           |                        |
