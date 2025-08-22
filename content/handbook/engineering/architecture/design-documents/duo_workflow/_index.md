@@ -824,6 +824,100 @@ At the `Tools Approval verification Node`, a workflow execution is hibernated to
 correct their course. After the user provides approval we restart the executor
 and resume the workflow.
 
+## Agent Platform Model Selection
+
+### Overview
+
+Agent Platform supports dynamic model selection, allowing GitLab instances to configure AI models at the instance level. This feature reuses model selection logic from self-hosted model infrastructure and AI Gateway, supporting both GitLab-hosted models and self-hosted OpenAI-compatible endpoints. The model metadata is not exposed to users, making it safe to transmit sensitive data like API keys for self-hosted models.
+
+### Architecture
+
+The model selection feature consists of three key components:
+
+1. **Rails Model Metadata Service**: Extracts model configuration from instance-level `Ai::FeatureSetting`
+2. **Header Injection**: Passes model metadata via `x-gitlab-self-hosted-models-metadata` header through Workhorse
+3. **Agent Platform Service Integration**: Intercepts headers and configures LLM requests accordingly
+
+This architecture ensures that self-hosted model metadata (including API keys) is not exposed to users, making it safe to transmit sensitive authentication data between services.
+
+#### Rails Architecture
+
+```mermaid
+graph TD
+    A[Agent Platform Request] --> B[Feature Flag Check]
+    B --> C{agent_platform_model_selection enabled?}
+    C -->|No| D[Standard Processing]
+    C -->|Yes| E[ModelMetadata Service]
+    E --> F[Query duo_agent_platform Setting]
+    F --> G{Model Config Exists?}
+    G -->|No| D
+    G -->|Yes| H[Generate JSON Metadata]
+    H --> I[Inject Header]
+    I --> J[Forward to Agent Platform]
+    D --> K[Response]
+    J --> K
+```
+
+#### End-to-End Request Flow
+
+```mermaid
+sequenceDiagram
+    participant User
+    participant WH as Workhorse
+    participant Rails as GitLab Rails
+    participant AP as Agent Platform Service
+    participant LLM as LLM Provider
+
+    User->>WH: Establish WebSocket connection
+    WH->>Rails: Auth HTTP request to /ws endpoint
+    Rails->>Rails: Check feature flag & query Ai::FeatureSetting
+
+    alt Model Selection Enabled
+        Rails->>Rails: Generate model metadata JSON
+        Rails->>WH: Return headers with x-gitlab-self-hosted-models-metadata
+    else
+        Rails->>WH: Return standard auth headers
+    end
+
+    WH->>AP: Establish gRPC connection with model metadata
+    AP->>AP: Extract & configure model from headers
+
+    loop Agent Platform Communication
+        User->>WH: WebSocket message
+        WH->>AP: Proxy to gRPC
+        AP->>LLM: Request with selected model
+        LLM-->>AP: Response
+        AP-->>WH: gRPC response
+        WH-->>User: WebSocket message
+    end
+```
+
+#### Model Configuration
+
+Models are configured at the instance level through `Ai::FeatureSetting` records:
+
+##### GitLab-Hosted Models
+
+```json
+{
+  "model_provider": "anthropic",
+  "model_name": "claude-3-7-sonnet-20250219"
+}
+```
+
+##### Self-Hosted Models
+
+```json
+{
+  "model_provider": "self_hosted",
+  "model_name": "custom-llama-7b",
+  "api_endpoint": "https://internal-llm.company.com/v1",
+  "api_key": "[ENCRYPTED]"
+}
+```
+
+The feature is controlled by the `agent_platform_model_selection` development flag and uses the `duo_agent_platform` feature setting (ID: 16) for configuration storage.
+
 ## POC - Demos
 
 1. [POC: Solve issue (internal only)](https://www.youtube.com/watch?v=n1mpFirme4o)
