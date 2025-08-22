@@ -195,7 +195,7 @@ If you still have more questions, feel free to ask for guidance in the
 
 Yes, being on-call for incident management is considered `vital to position` for [expenses](/handbook/finance/expenses/) purposes.
 
-### My direct report is serving as Incident Manager. What are my responsibilites as their manager?
+### My direct report is serving as Incident Manager. What are my responsibilities as their manager?
 
 Adding Incident Manager responsibilities to a direct report's role requires cooperation with their manager. The manager should support them when they are assigned Incident Manager duties, particularly
 when shifts overlap with weekends. Please make sure Incident Managers are empowered to delegate, postpone or drop some responsibilities given these additional responsibilities.

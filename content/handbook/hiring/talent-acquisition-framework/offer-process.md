@@ -64,7 +64,7 @@ A description on what to input into each Offer field in Greenhouse can be found 
 - **Department:** This field is synched with Workday and will update as new divisions are created.
 - **Employment Type:** Select either 'full time' or 'intern' pending role type.
 - **Employment Status:** Select non-exempt for all roles with hourly wages which are paid overtime. For salaried, non-overtime eligible roles, select exempt. This information can be found in the Interlock sheet for comfirmation.
-- **Hiring Manager/Hiring Manager Title:** Please provide a full title and prefered name for your hiring manager as seen in Workday.
+- **Hiring Manager/Hiring Manager Title:** Please provide a full title and preferred name for your hiring manager as seen in Workday.
 - **Candidate City:** Choose the actual city where the candidate is located, not their locality.
 - **State/Province:** This field is synched with Workday and is only applicable to the US and Canada.
 - **Candidate Country:** This field is synched with Workday. If the candidate is currently living in a different country than where their contract is stating (ie they currently live in Germany and are going to be working in Netherlands), please choose the place they will be working, but let CES know so they can order a background check for the place where they are currently working. Please note that Northern Ireland is part of the United Kingdom, so ask Enablement if you're unsure of what country to list.

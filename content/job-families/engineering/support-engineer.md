@@ -164,7 +164,7 @@ There are a number of challenges that are unique when it comes to supporting the
 
 ### Support Engineer (Shift)
 
-Responsibilties mirror that of a Support Engineer with the primary variance being that the working hours and on-call shifts do not necessarily align with the traditional working hours of the engineer's region. This role is important for situations where it is not feasible to staff in a "follow the sun" manner.
+Responsibilities mirror that of a Support Engineer with the primary variance being that the working hours and on-call shifts do not necessarily align with the traditional working hours of the engineer's region. This role is important for situations where it is not feasible to staff in a "follow the sun" manner.
 
 #### Requirements
 

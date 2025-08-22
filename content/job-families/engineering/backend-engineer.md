@@ -364,7 +364,7 @@ is an enterprise product feature, built to help speed up the development of dist
 read-only mirrors of a primary GitLab instance. This mirror (a Geo secondary node) reduces the time to clone or fetch
 large repositories and projects, or can be part of a Disaster Recovery solution.
 
-#### Responsibilties
+#### Responsibilities
 
 - Work with the Product Manager to carefully assess technical feasibility of feature requests
 - Deliver proof-of-concept proposals to help guide technical discussions

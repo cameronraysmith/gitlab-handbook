@@ -45,7 +45,7 @@ Docs answer: "How does this work?"
 
 - Offers comprehensive information about Product features, architecture and Usage.
 - Provides an overview of the current version of our products.
-- Often more technical and detailed 
+- Often more technical and detailed
 - Updated less frequently (New Feature releases)
 - Primarily created for engineers, advanced users, Product details
 
@@ -87,7 +87,7 @@ Some questions to consider:
 
 ## What can be / should be part of a Knowledge Article?
 
-- Overview 
+- Overview
 - Workarounds, Root Cause, Issue
 - Videos (Link to video)
 - Screenshots (Be careful to not add screenshots of Personal Identifiable information)
@@ -99,7 +99,7 @@ A list of available training can be found in [Knowledge Base Training Resources]
 
 ## Implementation
 
-We use **ZenDesk** to create, modify, and  publish knowledge base articles.  
+We use **ZenDesk** to create, modify, and  publish knowledge base articles.
 Follow the [training to create a knowledge article](https://docs.google.com/document/d/1zEJHhkIxdhYFnOEJrzw3uinXhrvKtvA17Gn7AmZR9yg/edit?tab=t.0#heading=h.4d11fzkgmi1w) IN ZenDesk.
 
  **Note**: Knowledge Articles for US Gov | Federal are created in the **US Gov Zendesk Instance**. Follow the same process as Global
@@ -110,8 +110,8 @@ If you are NOT a ZenDesk User, and want to create a knowledge article, you can d
 
 1. Go to the [Folder and choose a template](https://drive.google.com/drive/folders/1hpHAB51x49bRS1tfUqxiQ56UnlITtFHR)
 2. Create the article using the template and Save the document.
-3. Use the Knowledge Slack Channel [#spt_knowledge-base](https://gitlab.enterprise.slack.com/archives/C07QDCG4AGH) to request the article to be created. Please tag {{< member-by-name "Kirsty Allen" >}} . OR you can Create an ISSUE and Assign to {{< member-by-name "Kirsty Allen" >}} 
-4. Your Article will be created in ZenDesk and assigned to a reviewer & then Published. You will be notified of Publication. 
+3. Use the Knowledge Slack Channel [#spt_knowledge-base](https://gitlab.enterprise.slack.com/archives/C07QDCG4AGH) to request the article to be created. Please tag {{< member-by-name "Kirsty Allen" >}} . OR you can Create an ISSUE and Assign to {{< member-by-name "Kirsty Allen" >}}
+4. Your Article will be created in ZenDesk and assigned to a reviewer & then Published. You will be notified of Publication.
 
 **Light Agents**
 
@@ -144,7 +144,7 @@ There are three roles: Support Engineer, Knowledge Champions and Knowledge Admin
 
 Most Knowledge Base tasks are performed within the Zendesk platform (Support and Knowledge Portal). However, some tasks by Knowledge Admins will require manual work outside of Zendesk.
 
-Please see the  [Knowledge Roles Permissions, and Responsibilites](/handbook/support/knowledge-base/knowledge-roles/) page for more information. 
+Please see the  [Knowledge Roles Permissions, and Responsibilities](/handbook/support/knowledge-base/knowledge-roles/) page for more information.
 
 ### Knowledge Contributors
 
