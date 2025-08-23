@@ -92,7 +92,7 @@ We currently plan for a new group of ~50 people leaders to start this program ev
 
 ### Is there opportunity to participate in the program if I am an aspiring manager?
 
-We've launched the ElevatePrep program in Q1 of FY26, specifically designed GitLab individual contributors (ICs) who would like to one day step into a people management role or lead multifaceted, cross-functional projects more effectively. ElevatePrep lays the foundation for strong professional skills that support a variety of goals.
+We've launched the ElevatePrep program in Q1 of FY26, specifically designed for GitLab individual contributors (ICs) who would like to one day step into a people management role or lead multifaceted, cross-functional projects more effectively. ElevatePrep lays the foundation for strong professional skills that support a variety of goals.
 
 Please reach out to the Talent and Development team in the #learninganddevelopment if you wish to be considered for the next round. We'll be sharing more details on the program soon.
 
