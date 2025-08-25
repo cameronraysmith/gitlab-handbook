@@ -9,10 +9,10 @@ This section is provided to help guide you through the Knowledge article review 
 
 Understanding when to create a knowledge article versus updating documentation can be tricky sometimes!  Our goal is to help you understand the difference between Docs and Knowledge articles, and how they differ, but also how they can work together.  Use your best judgement! 
 
-**Knowledge Articles** are for problem solving and troubleshooting! These are for specific issues that our customers have.  Knowledge articles are reactive, created from support tickets that provide immediate solutions to the customer issue.
+**Knowledge Articles** are for problem solving and troubleshooting! These are for specific issues that our customers have.  Knowledge articles are *reactive*, created from support tickets that provide immediate solutions to the customer issue.
 The audience is for customers that are having issues,  support engineers that are resolving tickets and anyone searching for fixes to specific error messages or problems.
 
-**Documentation** is for learning and implementing.  Documentation helps users learn Gitlab features from the start. Docs are proactive, and strategic content that explains how things should work.   The audience is more for new users learning GItLab, Administrators, developing features and some capabilities. Use Guidance.  
+**Documentation** is for learning and implementing.  Documentation helps users learn Gitlab features from the start. Docs are *proactive*, and strategic content that explains how things should work.   The audience is more for new users learning GItLab, Administrators, developing features and some capabilities. Use Guidance.  
 
 ### Create a knowledge article when 
 
@@ -30,6 +30,7 @@ The audience is for customers that are having issues,  support engineers that ar
 - Known issues 
 
     **Example GitLab Knowledge Articles**:
+
     "Pipeline fails with 'Docker daemon not running' error in GitLab 15.x with Docker-in-Docker"
 
     "Resolving 502 errors when pushing large files to GitLab with HAProxy"
@@ -49,6 +50,7 @@ The audience is for customers that are having issues,  support engineers that ar
 - Capability descriptions
 
     **Example GitLab Documentation**:
+    
     "Configuring GitLab Runner with Docker executor"
 
     "GitLab CI/CD pipeline configuration reference"
