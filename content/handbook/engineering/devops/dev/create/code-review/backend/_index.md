@@ -167,28 +167,42 @@ assigned to it, and consider sharing it in [#g_create_code-review](https://gitla
 
 {{% include "includes/engineering/create/deep-dives.md" %}}
 
-### Performance Monitoring
+### Monitoring availability and performance
 
 The Create:Code Review BE team is responsible for keeping some API endpoints and
-controller actions performant (e.g. below our target speed index).
+controller actions available (i.e. not emitting errors/500s) and performant (i.e. below our latency targets).
 
-There are Grafana and Kibana dashboards available that the team can check to
-ensure we are meeting these targets.
+#### Availability dashboards
 
-Here are the Kibana dashboards that give a quick overview on how they perform:
+We use the following dashboards to monitor and identify issues impacting our error budget and users of our features:
+
+- [(Grafana) Code Review: group error budget detail](https://dashboards.gitlab.net/d/stage-groups-detail-code_review) (internal only)
+- [(Sentry) Code Review Workflow - Users experiencing errors](https://new-sentry.gitlab.net/organizations/gitlab/dashboard/27/?dataset=events&project=3&statsPeriod=24h) (internal only)
+
+#### Monitoring automation
+
+Alerts for events impacting our feature category are posted to the [#g_create_code-review_alerts](https://gitlab.enterprise.slack.com/archives/C082E78PJJK) Slack channel:
+
+- Prometheus SLO violation alerts ([configuration](https://gitlab.com/gitlab-com/runbooks/-/blob/aab93b33baa1da414f4d03454f887c78d7222463/services/teams.yml#L253-262))
+- Sentry alerts for users experiencing errors ([configuration](https://new-sentry.gitlab.net/organizations/gitlab/alerts/rules/details/9))
+
+Every Monday, the 7-day error budget for the past week is automatically posted in [#g_create_code-review](https://gitlab.enterprise.slack.com/archives/C01EMBKS5DW).
+
+Issues are created automatically for the following database problems:
+
+- [Table growth anomalies](https://gitlab.com/gitlab-com/gl-infra/capacity-planning-trackers/gitlab-com/-/issues/?state=opened&label_name%5B%5D=anomaly&label_name%5B%5D=group%3A%3Acode_review)
+- [Table size approaching or above limits](https://gitlab.com/gitlab-org/gitlab/-/issues/?state=opened&label_name%5B%5D=database%3A%3Atable%20size&label_name%5B%5D=group%3A%3Acode%20review)
+
+#### Performance dashboards
+
+Kibana dashboards grouped by the endpoint/action and sorted by P90 (slowest first):
 
 - [Create::Code Review Controller Actions](https://log.gprd.gitlab.net/app/visualize#/edit/f21d2820-8643-11eb-966b-2361593353f9?_g=(filters%3A!()%2CrefreshInterval%3A(pause%3A!t%2Cvalue%3A0)%2Ctime%3A(from%3Anow-7d%2Cto%3Anow))) (internal only)
 - [Create::Code Review: API Endpoints](https://log.gprd.gitlab.net/app/visualize#/edit/89f9a6f0-8644-11eb-a990-d72c312ff8e9?_g=(filters%3A!()%2CrefreshInterval%3A(pause%3A!t%2Cvalue%3A0)%2Ctime%3A(from%3Anow-7d%2Cto%3Anow))) (internal only)
 - [Create::Code Review: Sidekiq Workers](https://log.gprd.gitlab.net/goto/b73a4a65e136eeedfa00b404a009e31f) (internal only)
 
-These tables are filtered by the endpoints and controller actions that the group
-handles and sorted by P90 (slowest first) for the last 7 days by default.
-
 The [Grafana dashboard](https://dashboards.gitlab.net/d/stage-groups-code_review/stage-groups-group-dashboard-create-code-review?orgId=1)
 shows more specific details about each actions and endpoints.
-
-To see the specific details for certain actions/endpoints, it can be filtered
-by `action` and/or `controller`.
 
 We also have a dashboard specifically for monitoring AI features: [Create: Code Review: AI Features](https://log.gprd.gitlab.net/app/dashboards#/view/f959393c-82c1-4b69-a4d3-2446aab9476c?_g=(refreshInterval%3A(pause%3A!t%2Cvalue%3A60000)%2Ctime%3A(from%3Anow-7d%2Cto%3Anow))) (internal only). This dashboard monitors the performance of code review AI features, specifically tracking P50 (median) duration for both Sidekiq and GraphQL operations.
 
