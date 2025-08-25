@@ -31,8 +31,11 @@ The audience is for customers that are having issues,  support engineers that ar
 
     **Example GitLab Knowledge Articles**:
     "Pipeline fails with 'Docker daemon not running' error in GitLab 15.x with Docker-in-Docker"
+
     "Resolving 502 errors when pushing large files to GitLab with HAProxy"
+
     "Workaround for Runner registration failing with certificate errors on self-signed installations"
+
     "Fixing broken MR diffs after restoring from backup"
 
 #### Update or Create Documentation when
@@ -47,8 +50,11 @@ The audience is for customers that are having issues,  support engineers that ar
 
     **Example GitLab Documentation**:
     "Configuring GitLab Runner with Docker executor"
+
     "GitLab CI/CD pipeline configuration reference"
+
     "Setting up SAML SSO for GitLab"
+
     "GitLab backup and restore procedures"
 
 **When in doubt**:
