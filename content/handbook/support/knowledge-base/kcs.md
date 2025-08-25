@@ -28,4 +28,3 @@ Our Goal is to not only create efficiencies with knowledge and KCS but to help o
 ### Content and Links for KCS
 
 - [Consortium for Service Innovation](https://www.serviceinnovation.org/kcs/) 
-- [Knowledge and KCS Slides](https://docs.google.com/presentation/d/1c0KH0clLx0fCLlfTWKzfue1kzM9LHvcWfu4xe_IXHL4/edit?slide=id.g3453c08cbfa_0_817#slide=id.g3453c08cbfa_0_817)
