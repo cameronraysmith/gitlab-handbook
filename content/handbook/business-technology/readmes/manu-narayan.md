@@ -30,7 +30,7 @@ I am passionate about technology’s ability to act as a true force multiplier f
 
 ## My Weaknesses
 
-Opinionated but not Inflexible: I tend to have strong, well-formed opinions loosely held, especially when I see data, new insights, or well-reasoned arguments that change my perspective. This may come across as stubbornness or inflexibility, but my intent is to challenge people to have a defensible point of view.
+1. **Opinionated but not Inflexible:** I tend to have strong, well-formed opinions loosely held, especially when I see data, new insights, or well-reasoned arguments that change my perspective. This may come across as stubbornness or inflexibility, but my intent is to challenge people to have a defensible point of view.
 
 1. **How to help me:** Come to discussions prepared with data and a clear point of view. Don't be afraid to push back; I value the debate and am always open to changing my mind for the right reasons.
 
