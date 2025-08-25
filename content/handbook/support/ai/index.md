@@ -169,7 +169,7 @@ The following use cases demonstrate practical applications of AI tools in GitLab
 
 1. Ticket Analysis and Insights
 
-   Support Engineers can upload entire customer tickets as files to GitLab Duo Agentic Chat/GitLab Duo Workflow to:
+   Support Engineers can upload entire customer tickets as files to GitLab Duo Agentic Chat/GitLab Duo Agentic Flows to:
 
    - Parse ticket data and offer insights
    - Spot details they might have missed
@@ -228,9 +228,9 @@ The following use cases demonstrate practical applications of AI tools in GitLab
    - Parse complex diagnostic information
    - Identify patterns in system logs
 
-1. Workflow Automation with GitLab Duo Workflow
+1. Workflow Automation with GitLab Duo Agentic Flows
 
-   Support Engineers can use GitLab Duo Workflow for:
+   Support Engineers can use GitLab Duo Agentic Flows for:
 
    - Complex multi-step analysis tasks
    - Accessing GitLab's entire codebase, issues, MRs, and documentation
