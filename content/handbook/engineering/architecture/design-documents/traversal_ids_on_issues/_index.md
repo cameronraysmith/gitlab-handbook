@@ -1,6 +1,6 @@
 ---
 title: "Traversal IDs on issues"
-status: draft
+status: ongoing
 creation-date: "2025-04-22"
 authors: ["@dgruzd", "@nicolasdular"]
 coach: ["@ahegyi"]
@@ -13,6 +13,12 @@ participating-stages: []
 
 To further roll out work items, we need to tackle the scaling problems that are inherent to our hierarchy-based approach to querying data.
 Without addressing these performance problems, the product will not be able to scale appropriately for large organizations.
+
+For more details about the active development, see
+
+- [Decompose issue descriptions](https://gitlab.com/groups/gitlab-org/-/epics/18643)
+- [Denormalize namespace_traversal_ids on issues](https://gitlab.com/groups/gitlab-org/-/epics/18644)
+- [Remove unused issue indexes](https://gitlab.com/groups/gitlab-org/-/epics/18704)
 
 ## Problem Statement
 
