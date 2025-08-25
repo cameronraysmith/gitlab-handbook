@@ -27,7 +27,7 @@ This process uses an automated workflow to generate rules. This is accomplished 
    1. Complete the survey at the URL identified in the abbreviated rules. The participant will be given the opportunity to provide their information including their email address at the end of the survey in order to be entered for a chance to win a prize.
 1. The value of each individual prize must be less than $600 USD. See #5.9. for an exceptions.
 1. The total aggregate value of all prizes must be less than $1,000 USD. See #5.10. and #5.11. for exceptions.
-1. **Eligible countries for inclusion:**
+1. **Eligible countries where a sweepstakes can be conducted:**
    1. Austria
    1. Canada (excluding Quebec) 
    1. Ireland 
@@ -46,7 +46,7 @@ This process uses an automated workflow to generate rules. This is accomplished 
       1. Records are kept of entries and winners for 12 months after the promotion ends;  
       1. Any prizes shown in advertisements are the actual prizes awarded; 
       1. Prizes are not substituted. 
-1. **Prohibited Countries:** 
+1. **Prohibited Countries where a sweepstakes cannot be conducted:** 
    1. Not allowed due to gambling laws:
       1. South Korea
       1. Indonesia
@@ -68,8 +68,10 @@ This process uses an automated workflow to generate rules. This is accomplished 
       1. Syria
       1. Russia
 1. Participants in the sweepstakes must:
-   1. Be legal residents of the included countries;
-   1. Be at least 18 years of age on the date of entry;
+   1. Be at the age of majority in their locale on the date of entry;
+   1. Be physically present at the conference during the Promotion Period;
+   1. Not be a national from any of the Embargoed Countries;
+   1. Not be an exhibitor at the conference;
    1. Not be an employee of GitLab; and
    1. Not be a family member or living in the same household as a GitLab team member.
 
@@ -104,10 +106,10 @@ This process uses an automated workflow to generate rules. This is accomplished 
 
 ## Administrative Responsibilities
 
-1. The DRI for each sweepstakes is responsible for determining the eligibility of entries prior to selecting a winner. This may be done manually or through an automated process and should include the rejection of all entries by an individual who submits more than 1 entry, the rejection of any entries where the participant is not a resident of a country within the promotional territory, and the rejection of any entries which do not meet eligibility requirements.
+1. The DRI for each sweepstakes is responsible for determining the eligibility of entries prior to selecting a winner. This may be done manually or through an automated process and should include the rejection of all entries by an individual who submits more than 1 entry, and the rejection of any entries which do not meet eligibility requirements.
 1. The DRI for each sweepstakes is also responsible for qualifying every proposed winner prior to distributing prizes. This is accomplished through the use of a [Declaration of Eligibility and Release](https://drive.google.com/file/d/1LsYGszz9B8RYq-oCG46e6ubz9XTvDNk2/view?usp=sharing) which should be emailed to the proposed winner when they are initially notified. There is a defined window of time for the Declaration to be returned by the proposed winner and failure to do so will result in forfeiture of the Prize. Should a proposed Winner fail to return the Declaration, the DRI may select an alternate winner from the remaining pool of eligible entries, but you are not required to do so. The Declaration of Eligibility and Release will contain personal data of the winner and therefore must be treated in accordance with GitLab standards for the security and protection of personal data. It must also be retained for 24 months after the winner is confirmed.
    - [Google Drive folder](https://drive.google.com/drive/u/0/folders/1N_QWaMBUhaaXaO0_zDeoIM7fqb7RuhvV) to store the full executed Declarations. **Please create a separate folder for each sweepstakes.**
-1. If the prize will be shipped to the winner(s) rather than distributed at the conference, the DRI will need to confirm with GitLab's vendor, Brilliant, that they will ship to the included countries, as Brilliant does not ship to all countries/territories. 
+1. If the prize will be shipped to the winner(s) rather than distributed at the conference, the DRI will need to confirm with GitLab's vendor, Brilliant, that they will ship to the winner's country, as Brilliant does not ship to all countries/territories. 
 
 ## Marketing Materials Opt-in Language
 
