@@ -42,10 +42,10 @@ Waiting period for pre-existing conditions: 12-month waiting period applies for 
 
 #### Monthly Plan Premium
 
-GitLab will be covering the monthly premium cost *(up to 350 AUD)* of your elected coverage to cover yourself and dependents (if applicable).
-Please note: In addition to the monthly premium credit (up to 350 AUD), GitLab will also cover any fringe benefit tax associated.
+GitLab will be covering the monthly premium cost *(up to 500 AUD)* of your elected coverage to cover yourself and dependents (if applicable).
+Please note: In addition to the monthly premium credit (up to 500 AUD), GitLab will also cover any fringe benefit tax associated.
 
-Up to 350 AUD will be applied to your monthly premium rate when going through your enrollment on BUPA's employer portal. You will be responsible for paying any premiums that may exceed the 350 AUD applied subsidy. *Plan rates can be seen through the [GitLab BUPA employer portal](https://www.bupa.com.au/corporate/gitlab) when reviewing your plan & extra options.*
+Effective 2025-08-01, up to 500 AUD will be applied to your monthly premium rate when going through your enrollment on BUPA's employer portal. You will be responsible for paying any premiums that may exceed the 500 AUD applied subsidy. *Plan rates can be seen through the [GitLab BUPA employer portal](https://www.bupa.com.au/corporate/gitlab) when reviewing your plan & extra options.*
 Payment details will be required to complete your enrollment process on BUPA.
 
 #### Enrolling
