@@ -37,8 +37,6 @@ Our mission is to enable everyone to innovate and succeed on a safe, secure, and
    - Avoiding security jargon
    - Seek opportunities to help others succeed
 
-To help achieve the vision of transparently leading the world to secure outcomes, the Security Division has nominated a [Security Culture Committee](/handbook/security/security-culture/).
-
 ### Division Structure
 
 The Security Division provides essential security operational services, is directly engaged in the development and release processes, and offers consultative and advisory services to better enable the business to function while minimising risk.
