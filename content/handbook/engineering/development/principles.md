@@ -272,7 +272,7 @@ Due date pressure logically leads to a few outcomes:
 
 Only the last two outcomes are acceptable as a general rule. Missing a 'due date' in the form of an assigned milestone is often OK as we put [velocity above predictability](/handbook/engineering/development/principles/#the-importance-of-velocity), and missing the monthly self-managed release does not prevent code from reaching GitLab.com.
 
-For these reasons, and others, we intentionally [do not define a specific date](/handbook/engineering/releases/#timelines) for code to be merged in order to reach a self-managed monthly release. The earlier it is merged, the better. This also means that:
+For these reasons, and others, we intentionally [do not define a specific date](/handbook/engineering/releases/monthly-releases#timelines) for code to be merged in order to reach a self-managed monthly release. The earlier it is merged, the better. This also means that:
 
 1. We don't want merge request authors to [work extra hours](/handbook/values/#measure-impact-not-activity) or otherwise rush to meet a due date.
 1. We don't want [reviewers and maintainers](/handbook/engineering/workflow/code-review/) to be put under pressure to do anything other than meet the [regular SLOs](/handbook/engineering/workflow/code-review/#review-response-slo).
