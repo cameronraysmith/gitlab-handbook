@@ -293,9 +293,11 @@ The Engineering Leads for each Stage, along with their Product Managers, hold we
 
 **Weekly Schedule**
 
-- Wednesday: each Epic DRI updates the status section of their epics with the progress. It is important to surface:
-  - risks and blockers impacting the project
-  - projects that are completed, including a closing summary highlight. These epics will be closed during the Grand Reviews
+- Wednesday: each Epic DRI updates the status section of their epics with the progress. Keep updates short, and include:
+  - New achievements from a high-level, business-oriented point of view. Graphs, demos, visualizations are also welcome.
+  - Changes to risks, blockers, timelines, scope, and whether you need help or surfacing FYI
+  - New key decisions made
+  - Projects that are completed, including a [closing summary highlight in the epic description](/handbook/engineering/infrastructure/platforms/project-management/#when-a-project-is-finished). Leave the epic open, with the In Progress label. These epics will be closed during the Grand Reviews.
 - Thursday: Group Level Reviews conducted and added as threads in [Infrastructure Platforms Top Level epic](https://gitlab.com/groups/gitlab-com/-/epics/2115) (see [example](https://gitlab.com/groups/gitlab-com/-/epics/2115#note_2197983622))
   - Data Access: run by the Data Access Acting Sr. EM and the Group PM
   - Tenant Scale: run by the Tenant Scale Sr. EM and Group PM
