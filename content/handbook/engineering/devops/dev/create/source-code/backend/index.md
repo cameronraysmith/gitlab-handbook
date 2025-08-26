@@ -326,7 +326,7 @@ The Triage Report can be quite long, and it important to deal with it efficientl
 
 ### Engineering cycle
 
-The engineering cycle is centered around the [GitLab Release Date every month](/handbook/engineering/releases/#timelines). This is the only fixed date in the month, and the table below indicates how the other dates can be determined in a given month.
+The engineering cycle is centered around the [GitLab Release Date every month](/handbook/engineering/releases/monthly-releases#timelines). This is the only fixed date in the month, and the table below indicates how the other dates can be determined in a given month.
 
 #### Iteration documents
 

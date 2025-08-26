@@ -561,7 +561,7 @@ All other important dates for a milestone are relative to the release date:
 - **Friday, the day the milestone ends**:
   - Issues for milestone completed, with docs, and have been merged into master.
   - Feature flags should be flipped from default off to default on after verification to be in the release. See [feature flags](/handbook/product-development/how-we-work/product-development-flow/feature-flag-lifecycle/#including-a-feature-behind-feature-flag-in-the-final-release).
-  - Merging by the milestone code cut-off (Friday) **does not guarantee** that the feature will be in the release. See [release timelines](/handbook/engineering/releases/#timelines).
+  - Merging by the milestone code cut-off (Friday) **does not guarantee** that the feature will be in the release. See [release timelines](/handbook/engineering/releases/monthly-releases#timelines).
   - Individual [release post entries](/handbook/marketing/blog/release-posts/#contribution-instructions) merged for all relevant issues.
   - By end of the day, milestone `%x.y` is expired.
 - **On or around Wednesday, the day before the release date**:
