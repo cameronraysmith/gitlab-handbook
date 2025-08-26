@@ -48,9 +48,12 @@ Always be cautious of changes. Many of these can have significant downstream imp
 
 {{% /alert %}}
 
+For more information on what permissions the roles have, please see [this doc](https://docs.google.com/spreadsheets/d/1geQ3AYmlAUVFdgLusQVCaoNacV2yOHULjN2L7LP8rT0/edit?usp=sharing) (internal).
+
 ### Zendesk Global
 
 - [Admin](https://gitlab.zendesk.com/admin/people/team/roles/360004957599)
+- [BPO](https://gitlab.zendesk.com/admin/people/team/roles/21960449459868)
 - [Chat-only agent](https://gitlab.zendesk.com/admin/people/team/roles/11757383830044)
 - [Contributor](https://gitlab.zendesk.com/admin/people/team/roles/360006947540)
 - [GitLab Staff](https://gitlab.zendesk.com/admin/people/team/roles/360005625453)

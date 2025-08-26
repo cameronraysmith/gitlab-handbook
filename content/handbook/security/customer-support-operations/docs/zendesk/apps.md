@@ -122,6 +122,7 @@ App information:
   - Support AMER
   - Support APAC
   - Support EMEA
+  - BPO
 - This application was developed in-house and can be found [GitLab Super App project](https://gitlab.com/gitlab-support-readiness/zendesk-global/apps/gitlab-super-app).
 
 ### GitLab Views
@@ -154,6 +155,7 @@ App information:
   - Support AMER
   - Support APAC
   - Support EMEA
+  - BPO
 - This application was developed in-house and can be found at [Mechanizer project](https://gitlab.com/gitlab-support-readiness/zendesk-global/apps/mechanizer)
 
 ### Notifications App
@@ -294,6 +296,7 @@ App information:
   - Support AMER
   - Support APAC
   - Support EMEA
+  - BPO
 - This application was developed by Unbabel and is available in the [Zendesk Marketplace](https://www.zendesk.com/marketplace/apps/support/43875/unbabel-for-zendesk-support/).
 
 #### Replying with a Translation
@@ -371,6 +374,7 @@ App information:
   - Support AMER
   - Support APAC
   - Support EMEA
+  - BPO
 - This application was developed in-house and can be found [Zendesk Super App project](https://gitlab.com/gitlab-support-readiness/zendesk-global/apps/zendesk-super-app).
 
 ### ZenDuo
