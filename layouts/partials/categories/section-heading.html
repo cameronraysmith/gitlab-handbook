@@ -155,7 +155,14 @@
 {{- with $section_data.tech_writer }}
 {{- range (slice | append .) }}
 {{- with . }}
-{{- $twTeam =  append $twTeam ($team_data.Get . | default slice) }}
+{{- if hasPrefix . "#" }}
+{{- $twTeam = $twTeam | append (dict "name" . "slack_channel" true) }}
+{{- else }}
+{{- $teamMember := $team_data.Get . }}
+{{- if $teamMember }}
+{{- $twTeam = $twTeam | append $teamMember }}
+{{- end }}
+{{- end }}
 {{- end }}
 {{- end }}
 {{- end }}
@@ -442,7 +449,13 @@
 <tr>
     <th>Technical Writing</th>
     <td>
-        {{- range . -}}{{ partial "member/with-team-link" . -}}&nbsp;{{- end -}}
+        {{- range . -}}
+            {{- if .slack_channel -}}
+                <a href="https://gitlab.slack.com/channels/{{ strings.TrimPrefix "#" .name }}"><i class="fa-brands fa-slack"></i> {{ .name }}</a>&nbsp;
+            {{- else -}}
+                {{ partial "member/with-team-link" . -}}&nbsp;
+            {{- end -}}
+        {{- end -}}
     </td>
 </tr>
 {{- end }}
