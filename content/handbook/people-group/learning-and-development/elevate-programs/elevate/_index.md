@@ -2,7 +2,7 @@
 title: Elevate
 ---
 
-Elevate is a live virtual leadership development program for GitLab managers, focused on understanding leadership competencies, building emotional intelligence, giving and recieving great feedback, coaching, and recognizing unconscious bias.
+Elevate is a live virtual leadership development program for GitLab managers, focused on understanding leadership competencies, building emotional intelligence, giving and receiving great feedback, coaching, and recognizing unconscious bias.
 
 Managers at GitLab enable our mission that [everyone can contribute](/handbook/company/mission/). We need to equip our people leaders with the skills to lead globally dispersed, all-remote teams to support our business growth at scale.
 
@@ -60,7 +60,7 @@ People Leaders with direct reports who are in a current Elevate cohort could be 
 
 ## Measuring Success
 
-We evaluate the success of Elevate through a combination of surveys, sentiment scoring, feedback, and analyiss of People data.
+We evaluate the success of Elevate through a combination of surveys, sentiment scoring, feedback, and analysis of People data.
 
 As we roll out the new iteration of the program, we are developing our methods for measuring success, and will add more information here soon.
 
