@@ -148,12 +148,20 @@ You'll know AI is hurting when:
 - Customers or colleagues notice a drop in your response quality
 - Colleagues notice you're not building necessary technical expertise
 
-## How to Use AI Tools: Selection and Use Cases
-
-The following use cases demonstrate practical applications of AI tools in GitLab Support workflows. Each example includes the specific tool used and workflow context to help you identify similar opportunities in your own work.
+## How to Use AI Tools
 
 > [!important]
 > When using AI tools with customer data, follow GitLab's Data Classification Standard and select appropriate tools based on data sensitivity. See [Responsible AI use in customer tickets](#responsible-ai-use-in-customer-tickets) for guidelines on tool selection and data handling requirements.
+
+### Tool selection
+
+When using AI, it is crucial to select the right AI tools and models for your work, whether you need an LLM like Claude Sonnet 4 or integrated tools like GitLab Duo Chat and ZenDuo.
+
+See [AI tool selection](ai-tool-selection.md).
+
+### Use cases
+
+The following use cases demonstrate practical applications of AI tools in GitLab Support workflows. Each example includes the specific tool used and workflow context to help you identify similar opportunities in your own work.
 
 1. Ticket Summarization with ZenDuo
 
