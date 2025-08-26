@@ -157,7 +157,7 @@ You'll know AI is hurting when:
 
 When using AI, it is crucial to select the right AI tools and models for your work, whether you need an LLM like Claude Sonnet 4 or integrated tools like GitLab Duo Chat and ZenDuo.
 
-See [AI tool selection](ai-tool-selection.md).
+See [AI tool selection](./ai-tool-selection.md).
 
 ### Use cases
 
