@@ -1,5 +1,5 @@
 ---
-title: Knowledge Article Docs versus Knowledge Articles
+title: Docs vs. Knowledge Articles
 description:  What is the difference between Knowledge articles and Docs? When do I write a knowledge article or when do I update documentation? 
 ---
 
