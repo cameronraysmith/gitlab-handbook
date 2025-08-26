@@ -1,6 +1,6 @@
 ---
 title: Knowledge Article Docs versus Knowledge Articles
-description:  What is teh difference between Knowledge articles and Docs? When do I write a knowledge article or when do I update documentation? 
+description:  What is the difference between Knowledge articles and Docs? When do I write a knowledge article or when do I update documentation? 
 ---
 
 This section is provided to help guide you through the Knowledge article review process 
