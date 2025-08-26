@@ -141,8 +141,8 @@ This channel will remain open until the escalation is closed and should be liste
 If an [Escalation (For Non Professional Services Projects)](#escalation-for-non-professional-services-projects) has been identified, create an escalation case in Salesforce. Steps for opening the case:
 
 1. Navigate to the account page in Salesforce
-1. Navigate to the next open renewal opportunity under "Opportunities" (Note: if you're having trouble finding the opportunity, you may need to change the Salesforce App. Click the 9-dotted box in the upper left corned and change the Salesforce App to "Sales")
-1. In the top right corner, select the "CS Help" button
+1. Navigate to the next open renewal opportunity under "Opportunities". It helps to sort the list of opportunities by "Close Date" descending. (Note: if you're having trouble finding the opportunity, you may need to change the Salesforce App. Click the 9-dotted box in the upper left corned and change the Salesforce App to "Sales")
+1. In the top right corner, click on "Request Support" and then in the drop down field on "CS Help"
 1. Select the case type: Escalations (CSM/CSE Accounts)
 1. Fill out the required fields in the Escalation Case
 1. Click "Create case"
