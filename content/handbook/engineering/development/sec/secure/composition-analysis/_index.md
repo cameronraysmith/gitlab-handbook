@@ -497,6 +497,14 @@ Before releasing an analyzer with a newer version of its upstream scanner, we mu
 
 Before releasing an analyzer with a newer version of its upstream scanner, we must ensure its license has not changed or is still compatible with [our policy](/handbook/engineering/open-source/#acceptable-licenses).
 
+## FIPS runners
+
+To test FIPS images, we host our own runner instances.
+You can find these by filtering the [VM instances](https://console.cloud.google.com/compute/overview?invt=Ab6F3g&project=group-secure-a89fe7).
+for `sca-fips-runner-`. If you need to provision a new runner, use the
+[provisioning script](https://gitlab.com/gitlab-org/security-products/analyzers/gemnasium/-/blob/6f1125442490f931a61d30f2e24bb31e473a3927/scripts/create_fips_runner.sh)
+and follow the included directions.
+
 ## Monitoring
 
 - [Stage Group dashboard on Grafana](https://dashboards.gitlab.net/d/stage-groups-composition_analysis/stage-groups-group-dashboard-secure-composition-analysis?orgId=1)
