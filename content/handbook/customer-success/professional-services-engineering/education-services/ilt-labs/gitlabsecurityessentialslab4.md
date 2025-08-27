@@ -167,13 +167,13 @@ In this lab, you will learn how to scan for vulnerabilities in your containers.
 
 > Your application's docker image may contain known vulnerabilities. In order to prevent these vulnerabilities from reaching production, you can detect them with Container Scanning. Now that your Docker image is being built and pushed, you can enable Container Scanning.
 
-1. Add the Container Scanning template to the existing `include:` section of `.gitlab-ci.yml`:
+1. Add the Container Scanning component to the existing `include:` section of `.gitlab-ci.yml`:
 
     ```yml
     - component: ilt.gitlabtraining.cloud/components/container-scanning/container-scanning@main
     ```
 
-    > This can be added anywhere in the list of templates.
+    > This can be added anywhere in the list of components.
 
 1. We will need to make sure the Container Scanner is aware of the container that we want to scan, so to do so, we need to override the `container_scanning` job. Copy the code below to override the `CS_IMAGE` variable for the `container_scanning` job:
 
