@@ -14,7 +14,7 @@ The monthly release timelines are concentrated around the [release date](/handbo
 
 Overview of the steps involved on the self-managed release process:
 
-![Self-managed release overview](/images/engineering/releases/self_managed_release_overview.png)
+![Monthly release overview](/images/engineering/releases/self_managed_release_overview.png)
 
 * [Diagram source](https://docs.google.com/presentation/d/1YRjA1dYCXNXp06VltDYlik1MdFyzUvaeXKk69mMPcA4/edit#slide=id.g2951f7d5d31_1_0)
 
@@ -22,9 +22,9 @@ The end-to-end process consists on the following stages:
 
 1. **First steps** - Initial steps to setup the monthly release, including setting up the release schedule and the deployment cadence.
 1. **GitLab.com deployments** - From the start of the milestone up to one week before the release date, GitLab.com receives multiple
-    deployments per day. For application changes to be considered in a self-managed release they need to be successfully deployed to GitLab.com.
+    deployments per day. For application changes to be included in a monthly release they need to be successfully deployed to GitLab.com.
 1. **Candidate commit** - One week before the release date a candidate commit is selected and broadcasted by release managers, the commit is usually
-    the current commit running on GitLab.com. Pending GitLab.com availability, a different commit might be choosen, this means that the availability and
+    the current commit running on GitLab.com. In case of incidents on GitLab.com, a different commit might be choosen, this means that the availability and
     stability of GitLab.com deployments will determine the cutoff date for inclusion in the release. This commit is announced in multiple Slack engineering channels, including
     [#releases](https://gitlab.slack.com/archives/C0XM5UU6B), [#development](https://gitlab.slack.com/archives/C02PF508L), [#backend](https://gitlab.slack.com/archives/C8HG8D9MY), and [#frontend](https://gitlab.slack.com/archives/C0GQHHPGW).
 1. **Release candidate** - A test release candidate (RC) is created, along with a stable branch for the targeted [semver](https://semver.org) version. The release candidate package is built,
@@ -150,12 +150,12 @@ The earlier in the monthly cycle your MR is merged, the higher the chances are f
 There is no guaranteed "cut-off", "freeze" or any other date defined under which the MR will be included.
 
 Availability, security and performance of GitLab.com is a pre-requisite for any monthly self-managed release.
-If GitLab.com is not experiencing any issues, MR's merged as late as 2 days before the [release date](https://about.gitlab.com/releases/) were included in the release.
+When GitLab.com was not experiencing any issues, MR's merged as late as 2 days before the [release date](https://about.gitlab.com/releases/) were included in the release.
 On the opposite side, when GitLab.com stability was lower, MR's merged as early as one week before the [release date](https://about.gitlab.com/releases/) of the month were not included.
 
 In other words:
 
-**The quality and stability of what is delivered by everyone defines the final MR that will be included in the monthly release.**
+**The quality and stability of what is delivered by everyone defines the final list of MRs that will be included in the monthly release.**
 
 For more detailed information:
 
@@ -172,4 +172,4 @@ Depending on the bug details, follow one of the following processes:
 * For [high severity security bugs](/handbook/engineering/releases/patch-releases/#patch-release-types)
 * For [high severity bugs affecting self-managed users](/handbook/engineering/releases/patch-releases/#patch-release-types). If the bug has been found close to the [release date](/handbook/engineering/releases/) of the month please also alert the Release Managers in [#releases](https://gitlab.slack.com/archives/C0XM5UU6B).
 * For [high severity bugs affecting GitLab.com](/handbook/engineering/deployments-and-releases/deployments/#gitlabcom-pick-label)
-* For [high security bugs affecting security merge requests](https://gitlab.com/gitlab-org/release/docs/-/blob/master/general/security/bugs_introduced_by_security_merge_request.md)
+* For [high severity bugs affecting security merge requests](https://gitlab.com/gitlab-org/release/docs/-/blob/master/general/security/bugs_introduced_by_security_merge_request.md)
