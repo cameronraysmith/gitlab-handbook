@@ -742,7 +742,7 @@ The CI/CD pipeline has several stages:
 
 - [Manifests Stage](/handbook/security/identity/platform/manifests)
 - [Auditlog Stage](/handbook/security/identity/platform/auditlog)
-- [Provisioning Stage](/handbook/security/identity/provisioning)
+- [Provisioning Stage](/handbook/security/identity/platform/provisioning)
 
 ### API
 
