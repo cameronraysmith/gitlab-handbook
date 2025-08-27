@@ -39,7 +39,7 @@ graph TD
 
 ### Individual contributors
 
-The following people are members of the API group:
+The following people are members of the [API group](api):
 
 {{< team-by-manager-slug manager="amyphillips" team="DevEx API(.*)" >}}
 
