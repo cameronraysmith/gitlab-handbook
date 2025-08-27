@@ -3,7 +3,7 @@ title: Docs vs. Knowledge Articles
 description:  What is the difference between Knowledge articles and Docs? When do I write a knowledge article or when do I update documentation? 
 ---
 
-This section is provided to help guide you through the Knowledge article review process 
+This section is provided to give you more details about docs and knowledge articles. 
 
 ## Knowledge articles vs Documentation at GitLab
 
