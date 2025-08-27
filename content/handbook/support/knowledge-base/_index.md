@@ -139,7 +139,7 @@ There are three roles: Support Engineer, Knowledge Champions and Knowledge Admin
 
 - **Knowledge Contributors**: Create, update and use KB articles in tickets.
 - **Technical Reviewers**: Will review an article for technical accuracy before its published.
-- **Knowledge Champions**: Create, Modify, Review, publish, as well as Mentor Junior Members (knowledge), identify opportunities for knowledge.
+- **Knowledge Champions (Coaches)**: Create, Modify, Review, publish, as well as Mentor Junior Members (knowledge), identify opportunities for knowledge.
 - **Knowledge Admins**:  Ensure processes are followed, assist with archive, restore.
 
 Most Knowledge Base tasks are performed within the Zendesk platform (Support and Knowledge Portal). However, some tasks by Knowledge Admins will require manual work outside of Zendesk.
