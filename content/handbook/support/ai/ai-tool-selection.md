@@ -6,7 +6,7 @@ description: Guidelines around selecting the best AI tool for the task at hand
 GitLab Support provides access to various AI tools with different capabilities and specializations. This guide helps you select the right tool based on your specific task requirements.
 
 > [!note]
-> This guide assumes you've read the [AI and Support Work](index.md) page and determined that AI will help with your task. If you're unsure whether to use AI, start there first.
+> This guide assumes you've read the [AI and Support Work](_index.md) page and determined that AI will help with your task. If you're unsure whether to use AI, start there first.
 
 ## Quick Reference Table
 
