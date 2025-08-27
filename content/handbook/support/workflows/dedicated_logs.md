@@ -66,7 +66,7 @@ directly with the customer by default. If you think sharing the log entry would
 benefit the customer, please read
 [Sharing internal logs, data & graphs](/handbook/support/workflows/dedicated/#sharing-internal-logs-data--graphs).
 
-GitLab Dedicated customers can request [access to application logs](https://docs.gitlab.com/administration/dedicated/configure_instance/#access-to-application-logs).
+GitLab Dedicated customers can request [access to application logs](https://docs.gitlab.com/administration/dedicated/monitor/#request-access-to-application-logs).
 
 #### Log requests older than 7 days
 

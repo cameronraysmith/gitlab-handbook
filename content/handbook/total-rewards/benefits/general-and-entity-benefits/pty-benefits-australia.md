@@ -660,4 +660,4 @@ GitLab's KiwiSaver contributions will be 3% on top of base salary. Team members 
 
 ### Life Insurance
 
-GitLab does not plan at this time to offer Life Insurance benefits because New Zealanders can access [government payments and services](https://www.workandincome.govt.nz/providers/health-and-disability-practitioners/health-and-disability-related-benefits.html) to help if they get ill, injured or have a disability.
+GitLab does not plan at this time to offer Life Insurance benefits because New Zealanders can access [government payments and services](https://www.workandincome.govt.nz/providers/health-and-disability/helping-people-into-work/index.html) to help if they get ill, injured or have a disability.
