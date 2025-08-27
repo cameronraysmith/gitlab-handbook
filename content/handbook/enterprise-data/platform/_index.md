@@ -302,6 +302,47 @@ Snowflake can be used to perform analyses on the data that is available by writi
 
 If a user was created in Snowflake either before the implementation of SCIM via Lumos & okta or if access beyond the default `snowflake_analyst` and `snowflake_analyst_safe` is needed, including the creation of a dev database needed for contrubuting to our dbt project, then please use an  [Access Request](https://gitlab.com/gitlab-com/team-member-epics/access-requests) documenting the level of access required.
 
+### Provisioning Additional Access
+
+When a user needs a role , i.e `analyst_core` role beyond the standard `snowflake_analyst` or `snowflake_analyst_safe` roles, this needs to go through Permifrost and so `roles.yml` must be updated.
+
+There are two ways to do this, via CI job, and Manual Approach.
+
+#### CI Job Approach
+
+1. **Run CI jobs** following the [MR template](https://gitlab.com/gitlab-data/snowflake-permissions/-/blob/main/.gitlab/merge_request_templates/snowflake_provisioning.md)
+2. After the two CI jobs complete, **add the extra role**, i.e `analyst_core` to the user in `roles.yml`
+
+If you use the CI job approach, you will not have to worry about whether or not the user exists in `roles.yml` and in Snowflake.
+
+#### Manual Approach (Alternative)
+
+<details><summary>Click to expand</summary>
+
+If you prefer to handle this outside of CI jobs, you'll need to determine the current state first:
+
+**Step 1: Check if user exists:**
+
+This query should tell you if the user exists, and also how it was created:
+
+```sql
+SELECT name, created_on, deleted_on, disabled, owner
+FROM SNOWFLAKE.ACCOUNT_USAGE.users
+WHERE LOWER(name) IN 'username';
+```
+
+**Step 2: Handle accordingly based on user's current state:**
+
+* **User created via Permifrost/Security Admin:** Just add the extra role to `roles.yml`
+* **User created via Okta:** Add user + extra role to `roles.yml` + create just the role in Snowflake
+* **User never provisioned:** Add user + extra role to `roles.yml` + create user and role in Snowflake
+
+</details>
+
+**Important:** All extra roles must always be added to `roles.yml` (Permifrost), regardless of the approach used.
+
+### Additional Access Reminders
+
 * We loosely follow the paradigm explained in [this blog post](https://www.getdbt.com/blog/how-we-configure-snowflake) around permissioning users.
 * When asking to mirror an existing account, please note that access to restricted SAFE data will **not** be provisioned/mirrored (currently provided via `restricted_safe` role).
 * Snowflake is part of the [Access Review Procedure](/handbook/security/security-assurance/security-compliance/access-reviews/) and manager will be asked on a quarterly basis to review the access their team members have in Snowflake. It is expected from the manager to understand the available roles(structure) in Snowflake if approving an AR or reviewing their team member access.
@@ -311,6 +352,8 @@ If a user was created in Snowflake either before the implementation of SCIM via 
       * Object roles are directly related to systems and gives Team Members access to **all** of the data we extract from those upstream source systems.
       * To know in all detail what a role entails check the [`roles.yml` file](https://gitlab.com/gitlab-data/snowflake-permissions/-/blob/main/roles.yml).
       * If unsure, during AR process or Access Review, please reach out to a Data Platform Team Member to understand in detail what a specific role entails.
+
+### Historical Provisioning steps
 
 If for whatever reason a user needs to be provisioned outside of Okta and Lumos we have historically use the following process:
 
@@ -453,7 +496,7 @@ graph LR
     A -->|Member of| C[Privileged Role: securityadmin]
 ```
 
-## Snowflake Provisioning Automation
+## Snowflake CI jobs
 
 In FY25-Q1, we are moving towards semi-automating the above `Managing Roles for Snowflake` process, [OKR epic](https://gitlab.com/groups/gitlab-data/-/epics/1128).
 
@@ -894,7 +937,7 @@ We've identified currently 2 types of unforeseen circumstances:
 
 This can be data manipulation action done by a GitLab Team member or by services with access to the data in Snowflake. Some examples are accidentally dropping/truncating a table or running incorrect logic in a transformation.
 
-The vast majority of data in snowflake is copied or derived from copies of our [data sources](/handbook/enterprise-data/platform/#data-sources), which is all managed [idempotently](https://next.docs.getdbt.com/terms/idempotent) with **dbt** and so the most common procedure for data restoration or recovery is through recreating or refreshing objects using [dbt Full Refresh](https://internal.gitlab.com/handbook/enterprise-data/platform/infrastructure/#dbt-full-refresh). For data in the `RAW` database, which comes from our extraction [pipelines](/handbook/enterprise-data/platform/pipelines/) we follow the appropriate [Data refresh procedure](/handbook/enterprise-data/platform/infrastructure/#data-refresh).
+The vast majority of data in snowflake is copied or derived from copies of our [data sources](/handbook/enterprise-data/platform/#data-sources), which is all managed [idempotently](https://next.docs.getdbt.com/terms/idempotent) with **dbt** and so the most common procedure for data restoration or recovery is through recreating or refreshing objects using [dbt Full Refresh](https://internal.gitlab.com/handbook/enterprise-data/platform/infrastructure/#dbt-full-refresh). For data in the `RAW` database, which comes from our extraction [pipelines](/handbook/enterprise-data/platform/pipelines/) we follow the appropriate Data refresh procedure.
 
 However, there are some exceptions to this. Any data in snowflake which is not a result of idempotent processes or that cannot be refreshed in a practical amount of time should be backed up. For this we use Snowflake Time travel. Which includes:
 
