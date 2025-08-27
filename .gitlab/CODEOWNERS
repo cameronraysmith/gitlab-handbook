@@ -269,37 +269,37 @@
 /content/handbook/it/ @mbeee @dzhu-gl @smanzuik @joshlemos
 
 ^[legal]
-/content/handbook/company/esg.md @robin @slcline
-/content/handbook/legal/ @robin
-/content/handbook/legal/esg/ @robin @slcline @kbuncle
-/content/handbook/legal/esg/esg-training.md @robin @slcline @kbuncle
-/content/handbook/legal/privacy/gdpr.md @lasayers @emccrann
+/content/handbook/company/esg.md @robin @slcline @craigpatrick
+/content/handbook/legal/ @robin @craigpatrick
+/content/handbook/legal/esg/ @robin @slcline @kbuncle @craigpatrick
+/content/handbook/legal/esg/esg-training.md @robin @slcline @kbuncle @craigpatrick
+/content/handbook/legal/privacy/gdpr.md @lasayers @emccrann @craigpatrick
 
 ## Approval required pages. See also "Controlled Documents" for more from this section.
 [Legal-and-Corporate-Affairs-approval-required]
-/content/handbook/legal/acceptable-use-policy.md @robin @ktesh @m_taylor @gitlab-com/egroup @gitlab-com/content-sites
-/content/handbook/legal/agile-planning-terms.md @robin @ktesh @m_taylor @gitlab-com/egroup @gitlab-com/content-sites
-/content/handbook/legal/ai-functionality-terms.md @robin @ktesh @m_taylor @gitlab-com/egroup @gitlab-com/content-sites
-/content/handbook/legal/api-terms.md @robin @ktesh @m_taylor @gitlab-com/egroup @gitlab-com/content-sites
-/content/handbook/legal/data-processing-agreement.md @robin @ktesh @m_taylor @gitlab-com/egroup @gitlab-com/content-sites
-/content/handbook/legal/dmca.md @robin @ktesh @m_taylor @gitlab-com/egroup @gitlab-com/content-sites
-/content/handbook/legal/education-agreement.md @robin @ktesh @m_taylor @gitlab-com/egroup @gitlab-com/content-sites
-/content/handbook/legal/opensource-agreement.md @robin @ktesh @m_taylor @gitlab-com/egroup @gitlab-com/content-sites
-/content/handbook/legal/policies/website-terms-of-use.md @robin @ktesh @m_taylor @gitlab-com/egroup @gitlab-com/content-sites
-/content/handbook/legal/professional-services-agreement.md @robin @ktesh @m_taylor @gitlab-com/egroup @gitlab-com/content-sites
-/content/handbook/legal/reseller-agreement.md @robin @ktesh @m_taylor @gitlab-com/egroup @gitlab-com/content-sites
-/content/handbook/legal/subscription-agreement/index.md @robin @ktesh @m_taylor @gitlab-com/egroup @gitlab-com/content-sites
-/content/handbook/legal/technology-partner-agreement.md @robin @ktesh @m_taylor @gitlab-com/egroup @gitlab-com/content-sites
-/content/handbook/legal/testing-agreement.md @robin @ktesh @m_taylor @gitlab-com/egroup @gitlab-com/content-sites
+/content/handbook/legal/acceptable-use-policy.md @robin @craigpatrick @ktesh @m_taylor @gitlab-com/egroup @gitlab-com/content-sites
+/content/handbook/legal/agile-planning-terms.md @robin @craigpatrick @ktesh @m_taylor @gitlab-com/egroup @gitlab-com/content-sites
+/content/handbook/legal/ai-functionality-terms.md @robin @craigpatrick @ktesh @m_taylor @gitlab-com/egroup @gitlab-com/content-sites
+/content/handbook/legal/api-terms.md @robin @ktesh @m_taylor @craigpatrick @gitlab-com/egroup @gitlab-com/content-sites
+/content/handbook/legal/data-processing-agreement.md @robin @ktesh @m_taylor @craigpatrick @gitlab-com/egroup @gitlab-com/content-sites
+/content/handbook/legal/dmca.md @robin @ktesh @m_taylor @craigpatrick @gitlab-com/egroup @gitlab-com/content-sites
+/content/handbook/legal/education-agreement.md @robin @ktesh @craigpatrick @m_taylor @gitlab-com/egroup @gitlab-com/content-sites
+/content/handbook/legal/opensource-agreement.md @robin @ktesh @craigpatrick @m_taylor @gitlab-com/egroup @gitlab-com/content-sites
+/content/handbook/legal/policies/website-terms-of-use.md @robin @craigpatrick @ktesh @m_taylor @gitlab-com/egroup @gitlab-com/content-sites
+/content/handbook/legal/professional-services-agreement.md @robin @craigpatrick @ktesh @m_taylor @gitlab-com/egroup @gitlab-com/content-sites
+/content/handbook/legal/reseller-agreement.md @robin @craigpatrick @ktesh @m_taylor @gitlab-com/egroup @gitlab-com/content-sites
+/content/handbook/legal/subscription-agreement/index.md @robin @ktesh @craigpatrick @m_taylor @gitlab-com/egroup @gitlab-com/content-sites
+/content/handbook/legal/technology-partner-agreement.md @robin @ktesh @craigpatrick @m_taylor @gitlab-com/egroup @gitlab-com/content-sites
+/content/handbook/legal/testing-agreement.md @robin @ktesh @craigpatrick @m_taylor @gitlab-com/egroup @gitlab-com/content-sites
 # The second part of the LACA section is for the legacy agreement pages.
-/content/handbook/legal/ai-functionality-terms-v1.md @robin @ktesh @m_taylor @gitlab-com/egroup @gitlab-com/content-sites
-/content/handbook/legal/legacy/legacy-ospa-v1.md @robin @ktesh @m_taylor @gitlab-com/egroup @gitlab-com/content-sites
-/content/handbook/legal/legacy/legacy-psa-v1.md @robin @ktesh @m_taylor @gitlab-com/egroup @gitlab-com/content-sites
-/content/handbook/legal/legacy/legacy-subscription-agreement-v2.md @robin @ktesh @m_taylor @gitlab-com/egroup @gitlab-com/content-sites
-/content/handbook/legal/legacy/legacy-subscription-agreement-v3.md @robin @ktesh @m_taylor @gitlab-com/egroup @gitlab-com/content-sites
-/content/handbook/legal/legacy/legacy-subscription-agreement-v4.md @robin @ktesh @m_taylor @gitlab-com/egroup @gitlab-com/content-sites
-/content/handbook/legal/testing-agreement-v1.md @robin @ktesh @m_taylor @gitlab-com/egroup @gitlab-com/content-sites
-/content/handbook/legal/testing-agreement-v2.md @robin @ktesh @m_taylor @gitlab-com/egroup @gitlab-com/content-sites
+/content/handbook/legal/ai-functionality-terms-v1.md @robin @craigpatrick @ktesh @m_taylor @gitlab-com/egroup @gitlab-com/content-sites
+/content/handbook/legal/legacy/legacy-ospa-v1.md @robin @craigpatrick @ktesh @m_taylor @gitlab-com/egroup @gitlab-com/content-sites
+/content/handbook/legal/legacy/legacy-psa-v1.md @robin @craigpatrick @ktesh @m_taylor @gitlab-com/egroup @gitlab-com/content-sites
+/content/handbook/legal/legacy/legacy-subscription-agreement-v2.md @robin @craigpatrick @ktesh @m_taylor @gitlab-com/egroup @gitlab-com/content-sites
+/content/handbook/legal/legacy/legacy-subscription-agreement-v3.md @robin @craigpatrick @ktesh @m_taylor @gitlab-com/egroup @gitlab-com/content-sites
+/content/handbook/legal/legacy/legacy-subscription-agreement-v4.md @robin @craigpatrick @ktesh @m_taylor @gitlab-com/egroup @gitlab-com/content-sites
+/content/handbook/legal/testing-agreement-v1.md @robin @ktesh @craigpatrick @m_taylor @gitlab-com/egroup @gitlab-com/content-sites
+/content/handbook/legal/testing-agreement-v2.md @robin @craigpatrick @ktesh @m_taylor @gitlab-com/egroup @gitlab-com/content-sites
 
 ^[marketing]
 /content/handbook/marketing/ @bill_staples
