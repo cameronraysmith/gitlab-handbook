@@ -109,11 +109,11 @@ To add infrastructure as code scanning to your project:
 
 1. Select **Edit > Edit in pipeline editor**.
 
-1. In the `include` section, add the following template:
+1. In the `include` section, add the following component:
 
     ```yml
-    - template: Jobs/SAST-IaC.gitlab-ci.yml
-    ```
+        - component: ilt.gitlabtraining.cloud/components/sast/iac-sast@main
+      ```
 
 1. Select **Commit changes**.
 
