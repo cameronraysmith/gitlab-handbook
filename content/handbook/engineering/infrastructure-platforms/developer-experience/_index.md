@@ -35,7 +35,7 @@ graph TD
 
 ### Management team
 
-{{< team-by-manager-role role="Director, Test Platform" >}}
+{{< team-by-manager-role role="Senior Engineering Manager, DevEx" >}}
 
 ### Individual contributors
 
@@ -53,15 +53,15 @@ The following people are members of the [Developer Tooling group](developer-tool
 
 The following people are members of the [Feature Readiness group](feature-readiness):
 
-{{< team-by-manager-slug "ksvoboda" >}}
+{{< team-by-manager-slug manager="pjphillips" team="Feature Readiness(.*)" >}}
 
 The following people are members of the [Performance Enablement group](performance-enablement):
 
-{{< team-by-manager-slug "ksvoboda" >}}
+{{< team-by-manager-slug manager="amyphillips" team="Performance Enablement(.*)" >}}
 
 The following people are members of the [Test Governance group](test-governance):
 
-{{< team-by-manager-slug "amyphillips" >}}
+{{< team-by-manager-slug "ndenisenko" >}}
 
 ## Project Management
 
