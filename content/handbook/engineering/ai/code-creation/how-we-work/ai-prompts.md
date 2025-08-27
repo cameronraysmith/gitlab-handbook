@@ -5,6 +5,53 @@ description: "Sharing some common prompts we can use with Duo Chat to be more ef
 
 With Duo Agent Platform and Duo Chat we now have access to agents and tools that can make our processes more efficient. Here are some of the prompts we have collected to make this easier.
 
+## Researching File History
+
+### Use Case / Impact
+
+When looking to make a change to a file, we can quickly reference the file history to see what has changed, who has worked on it, and what are the related files. That should help more quickly get up to speed on the previous work that has been done on that file.
+
+### Prompt
+
+You will have to replace `FILE_PATH` with the path to the file you are interested in.
+
+```markdown
+Analyze the complete history for [FILE_PATH] and provide a report with the following information:
+
+**IMPORTANT: Only include information that is directly found in the actual file history, commits, merge requests, and related documentation. Do not infer, guess, or speculate about any details except for identifying subject matter experts.**
+
+**File History Overview:**
+- Total number of changes/modifications to this file
+- Date range of activity (first change to most recent)
+- Last modification date and time
+
+**Key Contributors & Subject Matter Experts:**
+- Top 5 contributors by number of substantive changes (exclude pure refactoring/chores)
+- 5 most recent contributors with substantive changes (feature additions, bug fixes, logic changes)
+- Subject matter experts by area (infer from their commit patterns and areas of focus)
+
+**Bug History & Considerations:**
+- Recent bug fixes affecting this file (last 6 months) - only those explicitly identified as bug fixes
+- Common types of issues/bugs found in this file (based on actual commit messages mentioning bugs/fixes)
+- Critical bugs or security issues (only if explicitly mentioned as such)
+
+**Related Test Files:**
+- Test files that are actually modified in the same commits/merge requests as this file
+
+**Related Files & Dependencies:**
+- Files that are actually changed together with this file in the same commits/merge requests
+- Only include files that appear in the actual git history alongside this file
+
+**Recent Activity (Last 5 Substantive Changes):**
+For each of the last 5 non-trivial modifications:
+- Exact change identifier and author
+- Exact date and commit message
+- Type of change (only if explicitly stated in commit message)
+- Brief description based only on commit message and actual changes
+
+If any section has no concrete information available in the history, exclude that section rather than making assumptions. Use bold text for section headers instead of markdown headers for better readability.
+```
+
 ## Generating Daily Standup Reports
 
 ### Use Case / Impact
