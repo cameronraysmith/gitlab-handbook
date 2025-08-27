@@ -159,6 +159,7 @@ These talks are maintained:
 | Title | Area | Focus | Resources | Last updated | DRI |
 |-------|------|-------|-----------|--------------|-----|
 | Efficient DevSecOps workflows with a little help from My AI Agents | Agentic AI, GitLab Duo | Use cases and problem solving, demos and AMA at [GitLab DACH Roadshow 2025](https://about.gitlab.com/events/dach-roadshow/) | [content task](https://gitlab.com/gitlab-com/marketing/developer-relations/developer-advocacy/developer-advocacy-meta/-/issues/615) | WIP | @dnsmichi |
+| Learning AI 101: Practical Foundations for Developers | Agentic AI | Learning LLMs, RAG, Tools, Agents, MCP use cases and practical prompts, etc. | Open Source @ Siemens 2025 [recording](https://www.youtube.com/watch?v=6NxSJmpjxfo), slides: [public](https://dnsmichi.click/learning-ai-101-os-siemens-2025), [internal](https://docs.google.com/presentation/d/1PUCUrVzKnzc25md8gbh1jYznz-dUFfQcENvbR9xUJ7k/edit?slide=id.g24fd96c3b0d_0_6#slide=id.g24fd96c3b0d_0_6) | 2025-06-03 | @dnsmichi |
 | Efficient DevSecOps workflows with a little help from AI | AI, GitLab Duo | Product use cases with Duo | DACH Roadshow FY25 slides: [public](https://go.gitlab.com/JRFMG4), [internal](https://docs.google.com/presentation/d/1Pm8yT46jpcc3kY0PLZqZlG2slIiFyZiQPKFEgyqqstw/edit)  | 2024-11-14 | @dnsmichi |
 
 ### Workshops
