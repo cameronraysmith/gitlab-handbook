@@ -66,6 +66,7 @@ If you find the ZenDuo prompt consistently providing unhelpful results for certa
 
 ### Common issues
 
+- **"I'm sorry, you have not selected a default GitLab Duo namespace"**: Navigate to [User Preferences](https://gitlab.com/-/profile/preferences) and select a **Default GitLab Duo namespace**. If you're unsure which to choose, select `GitLab.com`.
 - **ZenDuo prompt takes too long**: This is expected behavior for complex tickets. Consider starting the prompt early in your ticket work or while handling other tasks.
 - **Prompt suggests irrelevant categories**: Manual review and selection is always recommended. Use your judgment to select the most appropriate categories. Provide feedback in the feedback issue as the prompt may need tweaking. You can also use the Chat feature of ZenDuo and add a follow up prompt of "those categories are not in the filtered-categories.yml file"
 
