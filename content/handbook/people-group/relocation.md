@@ -153,7 +153,7 @@ The contract phase is unique based upon the team member's relocation. The differ
     - Make a copy of the [Relocation letter](https://docs.google.com/document/d/18V9Qqlaetft8XMXLMPgbTFtZAGgoa7uiuN01-W38c6k/edit) and save it to the [working documents folder](https://drive.google.com/drive/folders/0B4eFM43gu7VPNUlKZEFtNGtSRk0?resourcekey=0-_qX_2OXbs71yJa3HZy0TAQ&usp=sharing).
     - Enter all applicable information based on the relocation request approval email and the team member's Workday profile
 1. Once the Relocation letter has been created, ping the People Operations Team for auditing.
-1. Stage the letter in DocuSign and send for signature to the [applicable signatory](/handbook/hiring/talent-acquisition-framework/coordinator/#entity-contract-signatories) and the team member
+1. Stage the letter in DocuSign and send for signature to the [applicable signatory](/handbook/hiring) and the team member
 1. Upload the signed document to the team member's `Contracts & Changes` folder in Workday.
 1. Update the [Relocation Tracker](https://docs.google.com/spreadsheets/d/1Z45eOZ2rCRIKgGae3eOKQ8lhIbAPikSs5gLz3V8Kh9U/edit?ts=5e7a2c42#gid=972787144) with the details of this relocation.
 1. The People Operations Team member makes any necessary updates to the team member's Workday profile by following these Job Aids:
@@ -174,12 +174,12 @@ The contract phase is unique based upon the team member's relocation. The differ
 
 1. Upload the approval communication from HelpLab to the team members Workday > Documents folder (approvals & confidential)
 1. Create a new [contract](https://internal.gitlab.com/handbook/people-group/people-operations/people-operations/employment_contracts/#employment-agreements) for the team member confirming new compensation (if applicable) and effective date.
-    - If a team member is relocating to France, you should follow [similar steps to CES](/handbook/hiring/talent-acquisition-framework/coordinator/#creating-a-french-and-spain-offer), when creating a French offer, by requesting support from the Legal,Employment Team via email `legal-employment@gitlab.com` to determine which contract template should be used and to have the relocating team member classified under the applicable CBA in France. One of the Legal, Employment Team members will respond with the following information:
+    - If a team member is relocating to France, you should follow [similar steps to CES](/handbook/hiring), when creating a French offer, by requesting support from the Legal,Employment Team via email `legal-employment@gitlab.com` to determine which contract template should be used and to have the relocating team member classified under the applicable CBA in France. One of the Legal, Employment Team members will respond with the following information:
         - The Template that you should use (A,B or C); and
         - The classification wording that should be added to the template (including information on where the wording should be placed on both the English & French sides)
     - No stock options are given through relocation, so that line can be removed
     - [Probation Period](contracts-probation-periods/#probation-period): If a team member has continued service with GitLab (tenure with GitLab has been uninterrupted) and they have already passed the probationary period of their original location or contract, they do not need to go through the probation period of their new location or contract.
-    - A list of all signatories can be found [here](/handbook/hiring/talent-acquisition-framework/coordinator/#entity-contract-signatories).
+    - A list of all signatories can be found [here](/handbook/hiring).
 1. If applicable:
     - A [Mutual Termination Agreement](https://docs.google.com/document/d/1MJCWQupiqfU7rUk99qowHuxd64OPIHKfD05gLlfs7K8/edit) is needed, if the team member is relocating from IT BV.
     - A [Side letter Relocation - Transfer from one entity to another](https://docs.google.com/document/d/1UesnGAH1y0MMgWU37RRX2DuSP14mDLff/edit) is needed if the team member is relocating from one entity to another.
@@ -309,7 +309,7 @@ Once a Mutual Termination Agreement (MTA) has been created by the People Operati
 
 ##### Relocating **to** France 
 
-1. [France requires contracts to be individually drafted by the Legal team.](/handbook/hiring/talent-acquisition-framework/coordinator/#process-for-gitlab-team-members-in-south-korea-or-france)
+1. [France requires contracts to be individually drafted by the Legal team.](/handbook/hiring)
 1. Team member relocating to France will also receive an invite to Mihi (time tracking)
 
 1. If a team member relocating to France is an expatriate who has not been a French tax resident for the 5 calendar years before the calendar year during which they relocate, and they wish to assess their eligibility for the impatriate tax regime, they must let People Operations know three months in advance that they will be undertaking the assessment. The People Operations team can reach out to legal-employment@gitlab.com for support with appropriate contract language once the relocating team member confirms their eligibility. *Note that eligibility is a complex tax matter and the relocating team member should check with their personal tax advisor.*

@@ -32,7 +32,7 @@ Once you agree on the budget with your manager and get approval at the departmen
 
 The first thing to be aware of about sourcing contingent workers candidates is that they are hired as professional services vendors through a [procurement process](/handbook/finance/procurement/). This means that as an engineering manager you get little to no support from talent acquisition recruiters at GitLab.
 
-You should consider your strategy. You may reach out to individuals and hire them directly by using your professional networks or tools such as [LinkedIn Recruiter](/handbook/hiring/gitlab-ambassadors/#4-request-a-linkedin-recruiter-account). You can also engage with a recruitment agency or team augmentation agency for this purpose.
+You should consider your strategy. You may reach out to individuals and hire them directly by using your professional networks or tools such as [LinkedIn Recruiter](/handbook/hiring). You can also engage with a recruitment agency or team augmentation agency for this purpose.
 
 If you choose to hire them directly, you will have less administrative work to get the agency [vetted and approved](/handbook/finance/procurement/) by the procurement department. However, you will have to invest more effort in the sourcing work yourself.
 

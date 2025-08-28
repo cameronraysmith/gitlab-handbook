@@ -1111,7 +1111,7 @@ You can reach advocates on the `#community-advocates` Slack channel.
 You can also reach out to authors of articles related to tech your team is working on, via various publications such as [Medium](https://medium.com). A clear and brief email
 via the publication website or LinkedIn is a good way to engage.
 
-You're able to request a [LinkedIn Recruiter license](/handbook/hiring/sourcing/#linkedin-sourcing). This [Unfiltered video](https://youtu.be/rc2IX1e2sQ8) and [slide deck](https://docs.google.com/presentation/d/1LI9qXLRQSnikPiHztDQBapGrDn5Nimsf-K8g1r3j9Do/edit#slide=id.g29a70c6c35_0_68) provide an overview on how to use LinkedIn Recruiter to source participants for your study.
+You're able to request a [LinkedIn Recruiter license](/handbook/hiring). This [Unfiltered video](https://youtu.be/rc2IX1e2sQ8) and [slide deck](https://docs.google.com/presentation/d/1LI9qXLRQSnikPiHztDQBapGrDn5Nimsf-K8g1r3j9Do/edit#slide=id.g29a70c6c35_0_68) provide an overview on how to use LinkedIn Recruiter to source participants for your study.
 
 If you've tried these tactics and are still having challenges getting the customer feedback you need, connect with your manager for support and
 then consider leveraging the [UX Research team](/handbook/product/ux/ux-research/problem-validation-single-stage-group/).

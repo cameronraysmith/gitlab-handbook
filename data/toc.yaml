@@ -85,8 +85,6 @@
     - name: Hiring
       url: /handbook/hiring
       links:
-        - name: Greenhouse
-          url: greenhouse
         - name: Interviewing
           url: interviewing
         - name: Jobs FAQ

@@ -146,3 +146,19 @@
 /handbook/engineering/frontend/monitor/ /handbook/engineering/frontend/analytics/ 301
 /handbook/engineering/data-engineering/analytics/monitor/ /handbook/engineering/data-engineering/analytics/ 301
 /handbook/engineering/data-engineering/analytics/monitor/* /handbook/engineering/data-engineering/analytics/:splat 301
+
+# People Group - remove 2025-08-18
+/handbook/people-group/calendars/* https://theloop.gitlab.com/home	301
+/handbook/hiring/talent-acquisition-framework/* /handbook/hiring/ 301
+/handbook/people-group/readmes/* /handbook/people-group/ 301
+/handbook/people-group/people-project-program/ /handbook/people-group/ 301
+/handbook/hiring/contractor-conversions/ /handbook/hiring/ 301
+/handbook/hiring/emerging-talent/ /handbook/hiring/ 301
+/handbook/hiring/gitlab-ambassadors/ /handbook/people-group/employment-branding/ 301
+/handbook/hiring/greenhouse/ /handbook/hiring/ 301
+/handbook/hiring/associate-engineer-development/ /handbook/hiring/ 301
+/handbook/hiring/sourcing/ /handbook/hiring/ 301
+/handbook/hiring/recruiting-alignment/ /handbook/hiring/ 301
+/handbook/hiring/meetings/ /handbook/hiring/ 301
+/handbook/people-group/people-ops-tech-analytics/principles/ /handbook/people-group/people-ops-tech-analytics/ 301
+/handbook/people-group/using-gitlab-at-gitlab/ /handbook/people-group/ 301

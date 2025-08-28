@@ -124,7 +124,6 @@ GitLab division README pages are linked below for context. Reading other READMEs
 - [Product READMEs](/handbook/product/)
   - [UX Department READMEs](/handbook/product/ux/#meet-some-of-our-team-members)
 - [Sales Team READMEs](/handbook/sales/readmes/)
-- [People Group READMEs](/handbook/people-group/readmes/)
 - [Finance Team READMEs](/handbook/finance/readmes/)
 - [Legal Team READMEs](/handbook/legal/readmes/)
 - [Office of the CEO READMEs](/handbook/ceo/office-of-the-ceo/readmes)

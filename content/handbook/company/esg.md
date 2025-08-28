@@ -252,7 +252,7 @@ We have committed to four key objectives in FY25:
 
 1. **Increase representation** – Extend our representation of team members from our Disabilities, Neurodivergence and LGBTQIA+  communities. We are working with several partners to help us achieve this goal including but not limited to, Unicorns in Tech, DisabilityIN, and Anita B. Org. Visit [this Handbook page](/handbook/people-group/employment-branding/#external-engagement) to learn more about how we select partners and measure success in attracting team members from these communities.
 
-1. **[Emerging Talent @ GitLab](/handbook/hiring/emerging-talent/)** – Our mission is to attract, acquire, and activate talent to unlock their potential, connecting learning agility with employment opportunities, decoupled from academic-based prerequisites. This is anchored on the belief that building a balanced workforce will enable GitLab to scale effectively and inclusively, and that building a strong foundation today will greatly impact our future growth.
+1. **[Emerging Talent @ GitLab](/handbook/hiring/)** – Our mission is to attract, acquire, and activate talent to unlock their potential, connecting learning agility with employment opportunities, decoupled from academic-based prerequisites. This is anchored on the belief that building a balanced workforce will enable GitLab to scale effectively and inclusively, and that building a strong foundation today will greatly impact our future growth.
 
 1. **Ensure inclusive leadership** – Inclusive leadership is integrated into leadership development experiences and offered as voluntary resources to promote ongoing education and awareness. These experiences span all front-line and aspiring leaders in addition to VP and E-Group populations.
 
