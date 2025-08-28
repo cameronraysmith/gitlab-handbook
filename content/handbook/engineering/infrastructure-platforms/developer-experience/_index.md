@@ -35,29 +35,41 @@ graph TD
 
 ### Management team
 
-{{< team-by-manager-role role="Senior Engineering Manager, DevEx" >}}
+{{< member-and-role-by-gitlab "amyphillips" "pjphillips" "mgamea" "ndenisenko" >}}
 
-### Individual contributors
+### Teams
+
+#### API
 
 The following people are members of the [API group](api):
 
 {{< team-by-manager-slug manager="amyphillips" team="DevEx API(.*)" >}}
 
+#### Development Analytics
+
 The following people are members of the [Development Analytics group](development-analytics):
 
 {{< team-by-manager-slug "pjphillips" >}}
+
+#### Developer Tooling
 
 The following people are members of the [Developer Tooling group](developer-tooling):
 
 {{< team-by-manager-slug "mgamea" >}}
 
+#### Feature Readiness
+
 The following people are members of the [Feature Readiness group](feature-readiness):
 
 {{< team-by-manager-slug manager="pjphillips" team="Feature Readiness(.*)" >}}
 
+#### Performance Enablement
+
 The following people are members of the [Performance Enablement group](performance-enablement):
 
 {{< team-by-manager-slug manager="amyphillips" team="Performance Enablement(.*)" >}}
+
+#### Test Governance
 
 The following people are members of the [Test Governance group](test-governance):
 
