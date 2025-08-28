@@ -13,44 +13,74 @@ toc_hide: true
 
 ## Summary
 
-When we reach production and can operate organizations on new [cells](../cells), we need to be able to move [organizations](https://docs.gitlab.com/ee/user/organization/) from GitLab.com into a cell or between any two cells. The Organization Migration project provides tooling and processes to do so.
+All user data will be wrapped in an [Organization](goals.md#organizations)
+which provides isolation and enables moving an organization from one Cell to
+another, especially from the [Legacy Cell](goals.md#legacy-cell).
 
-The first major target is to begin moving easy-to-move organizations from the legacy cell (legacy GitLab.com infrastructure) to "Protocells" in FY27Q1. We know that we cannot finish Organization Migration as a "complete feature" by then, therefore early iterations must use approaches which are more manual and more specific to this first use-case.
+In [Protocells](https://gitlab.com/groups/gitlab-com/gl-infra/-/epics/1616), we
+will define cohorts consisting of top-level groups that can be moved
+to an organization and then migrated to a Cell.
+
+[Defining](https://gitlab.com/gitlab-com/gl-infra/mstaff/-/issues/474) the cohorts
+is the first part of work, but we also need to build tooling to move organizations
+from the Legacy Cell to a Cell. The first major target is to begin moving
+easy-to-move organizations to Protocells in FY27Q1.
+
+This design document focuses on the migration tooling that moves an organization
+from source to destination. it only mentions Cohorts and Top Level Group
+migration and doesn't go into implementation detail of those.
 
 ## Motivation
 
-Organization Migration will allow organizations to be moved to our scalable cells architecture, future-proofing our GitLab.com services as GitLab grows. This way, we guarantee that we will be able to deliver a consistently excellent service for our GitLab.com customers with all the advantages that come with the cells architecture.
+Cells is only successful if we meet its primary goal to horizontally scale
+GitLab.com. For us to scale we need to move the existing data we have on Legacy
+Cell to new Cells to permanently remove load before we hit database scaling
+limits. This migration capability is essential for future-proofing our GitLab.com
+services as GitLab grows.
 
 ### Goals
 
-- Move organizations off GitLab.com or between Cells to rebalance them with minimal downtime:
-  - Maximum downtime requirements for moving an organization and cutting it over to the target cell are as follows:
-    - FY27Q1 initial migrations to Protocells - For cohorts of inactive users, there is no hard requirement on maximum downtime. Cohorts can be small initially. We can use a dump and restore approach during organization downtime if needed.
-    - FY27Q1-FY27Q2 - For cohorts with active users: 24 hours maximum. Consider selecting initial cohorts that have long periods of low activity.
-    - FY27Q2 - Minimizing downtime will become a high priority
-    - Long-term vision - Ideally 0. Low enough to not have to coordinate the migration with them.
-  - Reuse Geo code to replicate non-PostgreSQL data continuously for a particular organization.
-  - Implement a reliable and scalable tool to copy all PostgreSQL data for a particular organization from the source database and write it to the target database present in another cell.
-  - Create the Organization Migration orchestrator tool that will:
-    - Set up and manage the replication of non-PostgreSQL data for a particular organization.
-    - Put an organization into a maintenance mode.
-    - Start the PostgreSQL data copy.
-    - Handle tables exempt from sharding.
-    - Rebuild the ElasticSearch and Zoekt data.
-    - Rebuild the ClickHouse data.
-    - Monitor the replication process.
-    - Perform the switchover.
-    - Remove all organization data that has been moved over.
-  - Implement robust error handling and monitoring to quickly identify and resolve any issues in the data synchronization process.
-- Ensure there's no data loss or corruption during the move. The process must ensure that all data at the source cell is copied to the target cell.
-- Ensure the process for moving data from one cell to another is timely and allows for reasonable throughput. Moving many organizations simultaneously shouldn't put undue strain on the infrastructure.
-- Ensure there is no downtime while turning on/off the replication on live systems. Both GitLab.com and the target cell will have live organizations with users consuming services. Therefore, we cannot afford to incur downtime to configure the replication.
+- _Interruptible_: If a migration is interrupted like a compute failure or stopped
+  by an operator it should start where it left off.
+- _Hands Off_: The migration should run in the background, and we shouldn't have
+  a team member laptop running the migration.
+- _Code Reuse_: Geo was built to replicate data from one GitLab instance to
+  another, we are doing the same but it's on a organization level.
+- _No Data Loss_: All data that lives on the source Cell should be available on the
+  destination Cell. This means that we have account for all data types such as
+  Object Storage, Postgres, Advanced Search, Exact Code Search, Git, and Container Registry.
+- _No Cell Downtime_: When migrating an organization the source Cell and
+  destination Cell shouldn't incur any downtime.
+- _No Visible Downtime_: The organization should not realize that we are migrating their
+  data. We will never get zero downtime and we will start with some
+  downtime/read-only but will continuously improve this the higher profile
+  customers we migrate.
+- _Large Organizations Support_: Able to migrate terabytes of data in a
+  timely fashion. This means we have to make our tooling scalable to the data.
+- _Concurrency_: Able to migrate multiple organizations at the same time without
+  affecting one another.
+- _Cell Local_: A migration should happen on the destination Cell to prevent a
+  single point of failure for all migrations.
+- _Minimal Throwaway Work_: We should iterate on the migration tooling instead
+  of re-writing it multiple times.
+- _Observability_: At any point in time we need to know where the migration is
+  at, and if there are any problems.
+- _Cell Aware_: The migration tooling needs to also update information in
+  Topology Service to start routing requests to the correct Cell.
+- _No User Visible Performance Impact_: Migration should not degrade performance for
+  neither the source or destination Cell.
+- _Rollback Capability_: If we need to migrate an organization back to the
+  source destination this should be possible.
+- _Dry Run Support_: Operators should be able to test migrations with validation
+  and time estimates without actually moving data.
+- _Security_: All data in transit should be encrypted, and cross-cell communication
+  must use proper authentication and authorization.
 
 ### Non-Goals
 
 - The decision of which organization lives in which cell.
 - Support for self-hosted installations.
-- Geo may or may not be configured, or partially configured, on GitLab.com. This document does not require a decision at the time of writing.
+- Be a replacement to any disaster recovery tooling.
 
 ## High-Level Proposal
 
