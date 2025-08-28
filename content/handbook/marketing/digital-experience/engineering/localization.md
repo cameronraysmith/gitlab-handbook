@@ -51,6 +51,17 @@ As a rule, we are firing off translation requests _after_ the page is live in En
 
 Many of our webpages were built using a variety of standards, so some webpages will require a code change the first time they are localized. For this reason, if it's the first time a page is being translated, it's best if a DEx engineer reviews the page first. After any necessary code changes have been made and merged, content editors can edit translated content. An exception to this rule is the Homepage and Pricing page - please make your edits then tag a DEx engineer to review and publish. In general, we avoid making changes on Fridays so as to avoid any potential bugs appearing on the weekend - if it's anything other than a small content change or typo, try to avoid publishing changes on Fridays.
 
+#### What type of formatting is available in blog posts?
+
+The body of a blog post accepts any valid markdown: here's a demo of the actual tool we use on the repo -  https://markdown-it.github.io/
+
+* example YML file: [https://gitlab.com/gitlab-com/marketing/digital-experience/about-gitlab-com/-/blob[…]ain/content/en-us/blog/a-tale-of-two-editors.yml?ref_type=heads](https://gitlab.com/gitlab-com/marketing/digital-experience/about-gitlab-com/-/blob[…]ain/content/en-us/blog/a-tale-of-two-editors.yml?ref_type=heads)
+* That Blog Page: [https://about.gitlab.com/blog/a-tale-of-two-editors/](https://about.gitlab.com/blog/a-tale-of-two-editors/)
+
+In addition to that, you also have access to a few differente media types like mermaid charts, videos, and code blocks. There are some [examples in the Decap CMS handbook page](/handbook/marketing/digital-experience/decap-cms/#adding-media-to-blog-posts)
+
+Note that this is only available on specific rich properties of the website. If it's not clear whether a certain field supports markdown, please ask!
+
 ### Engineering
 
 #### How Engineering kicks off a translation request
