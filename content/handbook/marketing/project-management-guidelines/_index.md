@@ -2,8 +2,6 @@
 title: "Marketing Project Management Guidelines"
 ---
 
-{{< include "includes/marketing/wip-notice.md" >}}
-
 ### Sub Pages
 
 1. Organization - [Groups and Projects](/handbook/marketing/project-management-guidelines/groups/)
