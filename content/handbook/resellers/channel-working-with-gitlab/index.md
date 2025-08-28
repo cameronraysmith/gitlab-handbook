@@ -173,6 +173,8 @@ Open Partners must purchase through distribution partners in territories with ac
   - **Thailand**: [Get On Technology](https://www.got.co.th/contact) via gitlab@got.co.th (alternative option)
 - **US PubSec**: [Carahsoft](https://www.carahsoft.com/) - gitlab@carahsoft.com
 
+Amazon and Google Cloud Marketplaces act as distribution partners in all regions for AWS CPPO and Google MCPO transactions.
+
 ---
 
 ### Transaction Processing
