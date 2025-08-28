@@ -23,7 +23,6 @@ To see what training is coming soon, view the [Field Enablement Spotlight issue 
 
 | DATE   | TOPIC | SPEAKERS |
 |--------|--------|--------|
-| Aug 28 |  New Professional Services Offer  |  Professional Services  |
 | Sep 4 |  Duo Agent Platform: Dedicated Updates  | Product Marketing   |
 | Sep 11 |  GitLab 18.4 Release  |  Product Marketing  |
 | Sep 18 | First Order Enablement    | Field Enablement   |
@@ -41,6 +40,7 @@ To see what training is coming soon, view the [Field Enablement Spotlight issue 
 
 | **Date** | **Topic** | **Public or Private** |
 | ------ | ------ | ------ |
+| 2025-08-28 |  **[Two New Game Changing Professional Services Offerings](https://gitlab.highspot.com/items/68b096b0b52e064147872ed5)**  |  Private  |
 | 2025-08-21 |  **[GitLab 18.3 Release](https://gitlab.highspot.com/items/68a74fe205c115126bfbb618)**  |  Private   |
 | 2025-08-14 | **[First Order Master Class](https://gitlab.highspot.com/items/689f712f8b2f5fc28a7d72a3)**   |  Private |
 | 2025-08-07 |  **[Partner Velocity: The New Era of Ecosystem Deals](https://gitlab.highspot.com/items/6894dec4130a946fcd0627f1)**  | Private  |
