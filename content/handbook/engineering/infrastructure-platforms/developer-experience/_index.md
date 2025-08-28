@@ -49,7 +49,7 @@ The following people are members of the [API group](api):
 
 The following people are members of the [Development Analytics group](development-analytics):
 
-{{< team-by-manager-slug "pjphillips" >}}
+{{< team-by-manager-slug manager="pjphillips" team="Development Analytics(.*)" >}}
 
 #### Developer Tooling
 
