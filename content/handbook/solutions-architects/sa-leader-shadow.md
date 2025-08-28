@@ -43,7 +43,7 @@ Candidates must:
 | FY26 Q2 | [Chloe Cartron](https://gitlab.com/ChloeCartron) | EMEA |  |
 | FY26 Q2 | [Ted Gieschen](https://gitlab.com/tgieschen) | EMEA |  |
 | FY26 Q3 | [Hossam Hamdy](https://gitlab.com/HossamHamdy) | EMEA |  |
-| FY26 Q4 | [Ryan Taylor](https://gitlab.com/crtaylor) | AMER |  |
+| FY26 Q4 |  |  |  |
 | FY27 Q1 |  |  |  |
 | FY27 Q2 |  |  |  |
 
