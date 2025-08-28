@@ -19,7 +19,12 @@ toc_hide: true
 ## Summary
 
 Create a framework to do Batched Background data Operations (BBO). Data operations targeted on a large set of records should be (sub) batched
-and performed in a safe manner. These operations can be triggered by user/admin actions or from recurring cron jobs.
+and performed in a safe manner.
+
+There are two types of operations.
+
+1. Cell local, it will be performed application wide and mostly triggered by the system (eg: cronjobs).
+2. Organization specific, will be specific to the user and mostly triggered by user actions.
 
 The BBOs should have enough logging and monitoring system to track the progress of the operations.
 
@@ -60,16 +65,16 @@ We do not want to mix BBO with BBM framework (underlying tables/modules) for fol
    migration specific tools
 2. To [avoid STI](https://docs.gitlab.com/development/database/single_table_inheritance).
 3. To not intervene logic in BBM framework to accommodate BBOs and then hide them from Admin UIs and other places.
-4. BBMs are not triggered by user action, so the growth of the tables tend to be in control unlike BBOs.
+4. BBMs are not triggered by user action (organization specific), so the growth of the tables tend to be in control unlike BBOs.
 
 So we want to develop a new framework for batched background data operations by (re)using BBM modules.
 
 #### Cell compatibility
 
-`batched_background_operations` will have `organization_id` (sharding key) and `user_id` attributes which will be populated for user triggered BBOs,
-and those will be _NULL_ for application wide (eg: `inactive_projects_deletion_cron_worker`).
+`batched_background_operations` will have `organization_id` (sharding key) and `user_id` attributes which will be populated for organization-specific BBOs,
+and those will be _NULL_ for cell-local (eg: `inactive_projects_deletion_cron_worker`).
 
-So on moving an organization, organization specific BBOs will be moved and the generic ones don't have to be moved since they will be the same across cells.
+So on moving an organization, organization-specific BBOs will be moved and the cell-local ones don't have to be moved since they will be the same across cells.
 And as they are created from cronjobs, organizations moved to the cell will eventually get processed by them (in the further runs).
 
 ### Use cases
@@ -162,6 +167,8 @@ Settings.cron_jobs['inactive_projects_deletion_cron_worker']['job_class'] = 'Pro
 Settings.cron_jobs['inactive_projects_deletion_cron_worker']['job_arguments'] = { min_cursor: [<last_processed_project_id>] }
 Settings.cron_jobs['inactive_projects_deletion_cron_worker']['batched_operation'] = true
 ```
+
+As the above cronjobs are setup from the app initializer, `job_arguments.min_cursor` can't be static, can be fetched from the cache store.
 
 A sidekiq server middleware will interpret jobs with `{ batched_operation: true }` and create new `batched_background_operations` using the _job_class_ and _job_arguments_.
 
@@ -331,19 +338,18 @@ module Gitlab
     class DeleteAllDoneTodos < BatchedOperationJob
       feature_category <feature_category>
 
-      cursor(:id)
+      # rubocop:disable Database/AvoidScopeTo -- supporting index: index_todos_on_user_id_and_id_done ON todos USING btree (user_id, id) WHERE ((state)::text = 'done'::text);
+      scope_to ->(relation) { relation.with_state(:done).where("user_id = ?", user_id) }
 
-      scope_to ->(relation) do
-        relation
-          .with_state(:done)
-          .where("user_id = ? AND updated_at < ?", user_id, delete_until.to_fs(:db))
-      end
+      cursor(:id)
 
       def perform
         each_sub_batch do |sub_batch|
-          sub_batch.delete_all
+          sub_batch.where("updated_at < ?", delete_until.to_fs(:db))
+                   .delete_all
         end
       end
+      # rubocop:enable Database/AvoidScopeTo
     end
   end
 end
@@ -521,7 +527,7 @@ We will try to avoid this additional table, if not this will be partitioned base
 
 ### Considerations
 
-- Preference should be given to user trigger actions than the cronjobs, to reduce the waiting time on user facing operations.
+- Preference should be given to organization specific operations than the cell local ones, to reduce the waiting time on user facing operations.
 - Sidekiq worker has [data_consistency](https://docs.gitlab.com/development/sidekiq/worker_attributes/#job-data-consistency-strategies) strategies to use database load balancing.
   We might have to add this to BBO as well.
 - Having FF to control pause/resume certain BBO will be helpful to avoid running buggy/destructive BBOs.
