@@ -336,37 +336,13 @@ Leads with certain criteria will be automatically labeled as **Do Not Call** and
 14. If your leads are being reassigned to the `Inquiry Queue`, it’s likely due to a scheduled cleanup job in Traction that updates `Status = Inquiry` to `Inquiry Queue`. To resolve this, add your leads to a Groove flow.
     - **Note:** The cleanup job runs daily at 10:30 PM EST/EDT.
 
-#### Groove Labels
+#### Outreach Handbook Page
 
-We've organized our **Groove Labels** into key categories like **industry, region, play/motion**, or **language** to help you efficiently retrieve the most appropriate content quickly.
+Link to the [Marketing Outreach Handbook Page](/handbook/marketing/marketing-operations/outreach/)
 
-#### How to Use Groove Labels
+#### Sales Dev Sequence Creation Process
 
-On the top-hand of the [flows page](https://groove.clari.com/flows), access the filter menu and search per `label`.
-
-1. **Industry**: Industry-specific labels that group flows per similar sectors.
-2. **Region**: Flows organized by geographical regions, enabling you to target leads with more region-appropriate cadences based on local business culture.
-3. **Play/Motion**: Each label within this category represents a specific sales play or marketing motion. These labels help you align leads with the appropriate strategy based a company's and customer's identified value-drivers.
-4. **Language**: Language-based labels to ensure that you can easily find non-English collateral for our global audience.
-
-#### Groove Templates
-
-We've organized our **Groove Templates** in the same way as our **Groove Labels** —by **industry, region, play/motion**, and **language**—to streamline your outreach efforts. These templates provide consistency and efficiency, and need to be created regardless if you're sending one-off messages or using templates to structure a flow.
-
-We currently have one master SalesDev folder for saving templates, please ensure that any templates that you create are saved under that folder, and tagged with the appropriate collection as per the logic outlined above.
-
-In both cases, it’s essential to tag your templates with the appropriate collection name to maintain consistency and help others easily locate them for future use.
-
-#### New Groove Flow creation
-
-Please follow the instructions on [the Groove handbook page here](/handbook/marketing/marketing-operations/groove/)
-
-**Implement Measurement Clarity and Decision Velocity**
-
-By dogfooding GitLab we have a structured and simplified cadence of quantifying Flow creation in terms of value and results without limiting agency.
-
-**Maintain Equal Contributions in a Shared Reality**
-By maintaining a Single Source of Truth (SSoT) we give the best possible forum for cross-functional collaboration with specific guidelines
+Link to Sales Dev Process can be [found here](/handbook/marketing/marketing-operations/outreach/#sales-dev-sequence-creation-process)
 
 #### Follow Up Groove Flows
 
