@@ -11,6 +11,12 @@ Triagers may choose to subscribe to the `~C0Workflow::Backlog` label and/or peri
 
 ## How to Triage New Issues
 
+### Automated
+
+The [Automate the Customer Zero Triage Process](https://gitlab.com/groups/gitlab-com/gl-security/product-security/product-security-engineering/-/epics/45) epic automated each manual step below by leveraging [gitlab-triage](https://gitlab.com/gitlab-org/ruby/gems/gitlab-triage) and GitLab Duo. For most cases, each new issue should be triaged without manual intervention but in the event GitLab Duo is unable to determine the responsible team, Duo will comment this fact and mention the [Product Security Engineering](/handbook/security/product-security/security-platforms-architecture/product-security-engineering/) team who will triage the issue using the steps below.
+
+### Manual steps
+
 1. Select an issue that does NOT start with the prefixes `DRAFT:` or `WIP:`. Those issues are ones that submitters have started, but they still need to provide additional information before we review them. That's fine! We'd prefer to have visibility into what's coming anyway.
 1. Apply the label `~"C0Workflow::Initial Triage"` to indicate that someone is already triaging this issue so no one duplicates your efforts. You can do this manually or by moving the Issue to the next column on the [issue board](https://gitlab.com/gitlab-com/gl-security/product-security/product-security-engagements/product-security-requests/-/boards/9306316) (internal only). If your triage takes more than just a few minutes, assign the issue to yourself so this shows up in your TODOs and you don't lose track.
 1. Review the information provided in the Issue and determine if sufficient information has been provided for someone to work it. For example, are all of the key fields populated? Do you understand the feature and have all of the information you'd need to do a review?
