@@ -28,7 +28,7 @@ All of our open positions can be found on our [jobs page](https://about.gitlab.c
 {{% /details %}}
 
 {{% details summary="Internal applicants" %}}
-Interested in another role internally? Review internal mobility eligibility [here](/handbook/hiring/talent-acquisition-framework/internal-hiring-process/#team-member-responsibilities).
+Interested in another role internally? Review internal mobility eligibility [here](/handbook/hiring).
 
 If you are a [current team member and are interested in applying](/handbook/people-group/promotions-transfers/#department-transfers) for a current vacancy, please follow the steps below.
 
@@ -237,7 +237,7 @@ Note: In countries with a star (*) hiring is limited to only certain roles
 
 ## What's it like to work at GitLab?
 
-Our [mission](/handbook/company/mission/) makes it clear that we believe in a world where everyone can contribute. We make that possible at GitLab by [running our operations on our product](/handbook/people-group/using-gitlab-at-gitlab/) and staying aligned with our [values](/handbook/values/).
+Our [mission](/handbook/company/mission/) makes it clear that we believe in a world where everyone can contribute. We make that possible at GitLab by [running our operations on our product](/handbook/people-group/) and staying aligned with our [values](/handbook/values/).
 
 {{% details summary="Explore the resources below for a deeper understanding of working at GitLab — one of the world's largest all-remote companies" %}}
 

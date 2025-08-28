@@ -34,9 +34,9 @@ We strive to be as transparent as possible, but these sections are only availabl
 
 ### Team Process Pages
 
-- [Talent Acquisition Productivity](/handbook/hiring/meetings)
-- [Talent Acquisition Alignment](/handbook/hiring/recruiting-alignment/)
-- [Triad Process](/handbook/hiring/talent-acquisition-framework/triadprocess/)
+- [Talent Acquisition Productivity](/handbook/hiring)
+- [Talent Acquisition Alignment](/handbook/hiring)
+- [Triad Process](/handbook/hiring/)
 - [Quarterly Updates](https://internal.gitlab.com/handbook/people-group/talent-acquisition/quarterly-updates/) Note: Internal only
 
 {{% details summary="Shared Definitions" %}}
@@ -63,19 +63,19 @@ Please find pages for potential and active applicants below.
 
 - [Interviewer Prep Requirements](/handbook/hiring/interviewing/)
 - [Conducting a GitLab Interview](/handbook/hiring/conducting-a-gitlab-interview/)
-- [Greenhouse for Interviewers](/handbook/hiring/greenhouse#for-all-interviewers)
+- [Greenhouse for Interviewers](/handbook/hiring)
 
 ### Hiring Manager Processes
 
-- [Hiring Manager Processes](/handbook/hiring/talent-acquisition-framework/hiring-manager/)
+- [Hiring Manager Processes](/handbook/hiring/)
 - [Conducting a GitLab Interview](/handbook/hiring/conducting-a-gitlab-interview/)
-- [Greenhouse for Hiring Managers](/handbook/hiring/greenhouse#for-hiring-managers)
+- [Greenhouse for Hiring Managers](/handbook/hiring)
 
 ### Candidate Experience Specialist Processes
 
-- [Candidate Experience Specialist Responsibilities](/handbook/hiring/talent-acquisition-framework/coordinator)
-- [ModernLoop](/handbook/hiring/talent-acquisition-framework/coordinator/#entity-contract-signatories)
-- [How to Complete a Contract - CES Process](/handbook/hiring/talent-acquisition-framework/coordinator/#entity-contract-signatories)
+- [Candidate Experience Specialist Responsibilities](/handbook/hiring)
+- [ModernLoop](/handbook/hiring/)
+- [How to Complete a Contract - CES Process](/handbook/hiring/)
 
 ### Recruiters and Sourcers
 
@@ -84,19 +84,19 @@ Please find pages for potential and active applicants below.
 {{% details summary="Get your headcount assignments" %}}
 
 - [How to open headcount on R&D](/handbook/engineering/hiring/#hiring-practices)
-- [How to open headcount on Sales and G&A](/handbook/hiring/talent-acquisition-framework/req-creation/#open-requisition-in-greenhouse-dri-recruiter)
+- [How to open headcount on Sales and G&A](/handbook/hiring/)
 {{% /details %}}
 
 {{% details summary="Open a req in Greenhouse" %}}
 
-- [Instructions here](/handbook/hiring/talent-acquisition-framework/req-creation/#open-requisition-in-greenhouse-dri-recruiter)
-- [Open a kickoff session](/handbook/hiring/talent-acquisition-framework/req-overview#step-3-complete-kick-off-session-agree-on-priority-level--complete-a-sourcing-session)
+- [Instructions here](/handbook/hiring/)
+- [Open a kickoff session](/handbook/hiring/)
 {{% /details %}}
 
 {{% details summary="Evergreen requisitions" %}}
 
-- [Creating an evergreen req](/handbook/hiring/talent-acquisition-framework/req-creation/#creating-an-evergreen-requisition)
-- [Evergreen req guide](/handbook/hiring/talent-acquisition-framework/evergreen-requisitions/)
+- [Creating an evergreen req](/handbook/hiring/)
+- [Evergreen req guide](/handbook/hiring/)
 - An Evergreen Job is a requisition that is 'always open'. More specifically, it is used when we have at least 3 openings for a particular job repeated each quarter. There is then one Evergreen job posted for internal, external and passive candidates. It is important that no candidate is hired to an Evergreen job, and instead is moved to an approved opening (aka an opening with a single corresponding GHPiD). TA Leadership will open EVG roles at the start of a fiscal year, with a quarterly review cadence, by leveraging the hiring plan and attrition assumptions. See the pages above for more information.
 - {{% details summary="Tips and Tricks" %}}
 - Know your department before you open your req. If you need to change the department name later, the approval chain will not automatically update. If this happens to you, please contact Enablement.
@@ -106,14 +106,14 @@ Please find pages for potential and active applicants below.
 
 {{% details summary="Post a job in Greenhouse" %}}
 
-- [Post an **internal** job](/handbook/hiring/talent-acquisition-framework/req-creation/#open-requisition-in-greenhouse-dri-recruiter)
-- [Post an **external** job](/handbook/hiring/talent-acquisition-framework/req-creation/#publish-the-job-careers-page--linkedin)
-- [Using Rules](/handbook/hiring/talent-acquisition-framework/req-creation/#using-job-posting-rules-in-greenhouse)
-- [Auto-tags](/handbook/hiring/greenhouse/#auto-tags)
+- [Post an **internal** job](/handbook/hiring/)
+- [Post an **external** job](/handbook/hiring)
+- [Using Rules](/handbook/hiring/)
+- [Auto-tags](/handbook/hiring)
 - {{% details summary="Tips and Tricks" %}}
 - Salary transparency: In select US states, GitLab discloses salaries in job descriptions in accordance with local laws. Total Rewards will add this information to the job's approvals page. When you create your *external* job post, utilize Pay Transparency Rules and select Hiring in the USA. If the job will not be posted in the US, select N/A.
 - EEOC questions should be checked off in the US only
-- [Click here](/handbook/hiring/talent-acquisition-framework/req-creation/#choosing-the-correct-location-for-your-published-job) for more information on selecting the correct location for your job. This will help ensure that your LinkedIn listings are posted in the correct countries.
+- [Click here](/handbook/hiring/) for more information on selecting the correct location for your job. This will help ensure that your LinkedIn listings are posted in the correct countries.
 - Our jobs are now set up to automatically go to Indeed and Glassdoor and be posted as remote roles on both sites. Recruiters should unselect or leave unselected the option in Greenhouse to "publish to free job boards" as this requires us to input city, state, and country data that overrides the remote job listing. There is an automation in place to automatically send jobs to Indeed and Glassdoor.
 {{% /details %}}
 {{% /details %}}
@@ -128,7 +128,7 @@ Please find pages for potential and active applicants below.
 {{% details summary="Set up scorecards and interview plans" %}}
 
 - There are two elements of a scorecard: the Scorecard section and the Interview Plan section. Both are accessible through Job Setup.
-- [**Scorecard**](/handbook/hiring/talent-acquisition-framework/req-creation/#update-the-scorecard) Depending on your department, you may have a lot of your scorecard options pre-filled. R&D scorecards are always set up for you, and may only require small tweaks depending on technical language or job grade.
+- [**Scorecard**](/handbook/hiring/) Depending on your department, you may have a lot of your scorecard options pre-filled. R&D scorecards are always set up for you, and may only require small tweaks depending on technical language or job grade.
 - [**Interview Plan**](https://support.greenhouse.io/hc/en-us/articles/115002276366-Add-an-interview-question-to-an-interview-kit)
 - {{% details summary="Tips and Tricks" %}}
 - Name your interviews in a way that will help your Candidate Experience Specialist partner schedule your interview. We recommend 'Topic -  Interviewer - Time' i.e. 'Values Interview - Beyonce Knowles - 45 min'. If you are pulling from a large interviewer pool, you can discuss with your Candidate Experience Specialist partner if it makes sense to create a Prelude interviewer pool that will help with scheduling.
@@ -147,18 +147,18 @@ Scorecards are required in all stages that require interviews. Confidential, per
 
 - **Get to Know Us:** This is an application review stage.
 - **Qualified:** This is the stage where positive applications will be triaged. Candidates can wait here to be scheduled for interviews, to ensure the right mix of well-qualified candidates are screened at the right times.
-- [**Screening:**](/handbook/hiring/talent-acquisition-framework/req-overview/#screening) Phone or video interview with a recruiter, scheduled through Calendly.
-- [**Assessment:**](/handbook/hiring/talent-acquisition-framework/req-creation/#update-the-interview-plan) This is an optional stage where written assignments can be submitted. Learn more [here](/handbook/hiring/talent-acquisition-framework/req-creation/#update-the-interview-plan).
+- [**Screening:**](/handbook/hiring/) Phone or video interview with a recruiter, scheduled through Calendly.
+- [**Assessment:**](/handbook/hiring/) This is an optional stage where written assignments can be submitted. Learn more [here](/handbook/hiring/).
 - **Initial Interview:** This is the first video interview with a member of the team, which helps determine if they will move forward to additional interviews. This stage ensures we are utilizing the interviewers' and candidates' time thoughtfully, and is typically either a Hiring Manager or Technical interview.
-- [**Team Interview:**](/handbook/hiring/talent-acquisition-framework/req-overview/#team-interview) All other team interviews live here.
-- [**Debrief:**](/handbook/hiring/talent-acquisition-framework/offer-process/#debrief-stage) This will come after the reference check stage for Engineering requisitions, because the reference checks will be initiated as the Justification (R&D's process for the Debrief stage) is initiated. For non-Engineering departments, this will be a holding stage where candidates wait until a decision is made, to track the time it takes for us to reach a decision on a candidate who has completed their interviews. See the [Engineering's Justification process](/handbook/hiring/talent-acquisition-framework/offer-process/#debrief-stage).
+- [**Team Interview:**](/handbook/hiring/) All other team interviews live here.
+- [**Debrief:**](/handbook/hiring/) This will come after the reference check stage for Engineering requisitions, because the reference checks will be initiated as the Justification (R&D's process for the Debrief stage) is initiated. For non-Engineering departments, this will be a holding stage where candidates wait until a decision is made, to track the time it takes for us to reach a decision on a candidate who has completed their interviews. See the [Engineering's Justification process](/handbook/hiring/).
 - [**Reference Check:**](#offers-and-closing-reqs) The reference check stage can sometimes be done in tandem with the Debrief and Background Check and Offer stages. They can be completed by the Hiring Manager or Recruiter.
 - [**Background Check and Offer:**](#offers-and-closing-reqs) Recruiters move candidates into this stage once they're ready to receive their verbal offer. Before that time, this stage is where an offer is prepared and goes through approvals. This is the final stage in the process.
 {{% /details %}}
 
 {{% details summary="Scheduling tools in Greenhouse" %}}
 
-- Candidate Experience Specialists use [Modernloop](/handbook/hiring/talent-acquisition-framework/coordinator/#modernloop) to schedule.
+- Candidate Experience Specialists use [Modernloop](/handbook/hiring/) to schedule.
 {{% /details %}}
 
 {{% details summary="Greenhouse for internal candidates" %}}
@@ -207,7 +207,7 @@ Scorecards are required in all stages that require interviews. Confidential, per
 
 {{% details summary="Reference Checks" %}}
 
-- [Reference check information](/handbook/hiring/talent-acquisition-framework/offer-process/#reference-check-stage)
+- [Reference check information](/handbook/hiring/)
 - Reference check forms are mandatory. If you receive reference check information outside of the form and don't want a candidate to fill it out again, Enablement can help you adjust the form to collect the remaining information. These forms are important because they provide necessary information for the accuracy and completion of a contract.
 - {{% details summary="Tips and Tricks" %}}
 - These forms, just like an offer in Greenhouse, **do not transfer** when you move a candidate from one job to another. Ensure that your candidate is in the role they'll be hired for before sending.
@@ -219,13 +219,13 @@ Scorecards are required in all stages that require interviews. Confidential, per
 
 {{% details summary="Offers" %}}
 
-- [Creating an offer in Greenhouse](/handbook/hiring/talent-acquisition-framework/offer-process/#offer-approval-process)
+- [Creating an offer in Greenhouse](/handbook/hiring/)
 - {{% details summary="Common approval challenges" %}}
 - Offer stuck in approvals: If the offer is stuck in the approvals chain because someone is out of office, the recruiter can talk to the approver's manager about an appropriate temporary adjustment and recommend this to the Enablement team. Recruiters should be proactive in reaching out to approvers if an offer is urgent or a candidate is being inconvenienced by a long wait time. If there is a known OOO, this discussion should happen before there's an offer waiting for approval. Enablement can help with any changes needed.
 - Offer approvals chain is incorrect: If approvers are missing or incorrect, the Recruiter should contact a member of the Enablement team to adjust. The only people with access to make approvers changes are Enablement and Director, Executive Recruiting, who change approval chains to maintain confidentiality for executive positions. Often, approval chains are incorrect because you have chosen the wrong department, so it's important to choose the right one before opening your req.
 {{% /details %}}
-- [Verbal offer information](/handbook/hiring/talent-acquisition-framework/offer-process/#verbal-job-offer)
-- [Declined offer steps](/handbook/hiring/talent-acquisition-framework/offer-process/#declined-offers)
+- [Verbal offer information](/handbook/hiring/)
+- [Declined offer steps](/handbook/hiring/)
 
 {{% details summary="Background screens" %}}
 
@@ -236,8 +236,8 @@ Scorecards are required in all stages that require interviews. Confidential, per
 
 #### Sourcing at GitLab
 
-- [Sourcing overview](/handbook/hiring/sourcing)
-- [Identifying prospects](/handbook/hiring/talent-acquisition-framework/req-overview#step-4-identify--engage-top-talent-prospects)
+- [Sourcing overview](/handbook/hiring/)
+- [Identifying prospects](/handbook/hiring/)
 
 #### Notifications
 
@@ -266,19 +266,19 @@ There are no perfect or required ways to set up your Greenhouse notifications, b
 
 ### Acquisitions
 
-- [**Acquisitions**](talent-acquisition-framework/acquisitions/)
+- [**Acquisitions**](/handbook/hiring/)
 
 ### Internal Mobility
 
-- [Internal Hiring Process](/handbook/hiring/talent-acquisition-framework/internal-hiring-process/)
-- [Posting a job internally](/handbook/hiring/talent-acquisition-framework/req-creation/#post-the-job-internally)
-- [In the offer process](/handbook/hiring/talent-acquisition-framework/offer-process/#offer-approval-process)
+- [Internal Hiring Process](/handbook/hiring/)
+- [Posting a job internally](/handbook/hiring/)
+- [In the offer process](/handbook/hiring/)
 
 ### Emerging Talent
 
-**[Emerging Talent](emerging-talent.md)**
+**[Emerging Talent](/handbook/hiring/)**
 
-- [Associate Engineer Development](/handbook/hiring/associate-engineer-development/)
+- [Associate Engineer Development](/handbook/hiring)
 
 ## Global Hiring Resources
 
@@ -293,10 +293,10 @@ There are no perfect or required ways to set up your Greenhouse notifications, b
 
 - For candidates who are located in Countries where we do not have an entity, we use a PEO (Professional Employment Organization).  The actual employment contracts will be sent and issued by the PEO who also handles the processing and payment of payroll and associated taxes and compliance in each of the countries on behalf of GitLab. The contracts themselves are between the individual and the PEO.
 - GitLab is currently hiring into three PEOs
-- [Remote.com](/handbook/hiring/talent-acquisition-framework/coordinator/#remotecom)
-- [Global Upside](/handbook/hiring/talent-acquisition-framework/coordinator/#preparing-employment-agreements-for-gitlab-team-members-employed-via-global-upside)
-- [Papaya](/handbook/hiring/talent-acquisition-framework/coordinator/#how-to-add-the-new-hire-to-the-papaya-platform)
-- [Global Expansion](/handbook/hiring/talent-acquisition-framework/coordinator/#preparing-employment-agreements-for-gitlab-team-members-employed-via-global-expansion-gx)
+- [Remote.com](/handbook/hiring/)
+- [Global Upside](/handbook/hiring/)
+- [Papaya](/handbook/hiring/)
+- [Global Expansion](/handbook/hiring/)
 - The following timelines to onboarding are advised:
 
 **Remote.com:** [remote.com onboarding timeline](https://support.remote.com/hc/en-us/articles/4411262104589-Employee-Onboarding-Timeline)
@@ -339,8 +339,7 @@ Processing for Italy (Dirigenti) could take up to a month, so we recommend start
 
 ## Other Hiring Pages
 
-- [Greenhouse](/handbook/hiring/greenhouse/)
-- [Talent Acquisition Process Framework](/handbook/hiring/talent-acquisition-framework/)
+- [Greenhouse](/handbook/hiring)
 
 ## Additional Resources
 
@@ -349,7 +348,7 @@ Processing for Italy (Dirigenti) could take up to a month, so we recommend start
 - [Benefits](/handbook/total-rewards/benefits/)
 - [Compensation](/handbook/total-rewards/compensation/)
 - [Contracts](https://internal.gitlab.com/handbook/people-group/people-operations/people-connect/employment_contracts/)
-- [GitLab talent ambassador](/handbook/hiring/gitlab-ambassadors/)
+- [GitLab talent ambassador](/handbook/people-group/employment-branding/)
 - [Onboarding](/handbook/people-group/general-onboarding/)
 - [Stock options](/handbook/total-rewards/stock-options/)
 - [Visas](/handbook/people-group/visas/)
