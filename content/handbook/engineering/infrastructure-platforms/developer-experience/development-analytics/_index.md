@@ -29,7 +29,7 @@ We envision a future where GitLab’s development workflows are seamless, insigh
 
 ## Team members
 
-{{< team-by-manager-slug "pjphillips" >}}
+{{< team-by-manager-slug manager="pjphillips" team="Development Analytics(.*)" >}}
 
 ## Core Responsibilities
 
