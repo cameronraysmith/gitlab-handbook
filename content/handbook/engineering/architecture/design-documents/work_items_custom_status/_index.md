@@ -566,9 +566,9 @@ The target milestone for this release is `18.5`.
 
 1. [Iteration 3 (work item list, advanced search an QoL improvements)](https://gitlab.com/groups/gitlab-org/-/epics/17798)
    - Support status on work item lists, including status badges, filtering, and bulk edit
-   - Advanced search support for faster filtering on work item list
    - Autocomplete for `/status` quick action
-   - Support status in `gitlab-triage` gem and our internal `triage-ops` automation tooling. This involves adding status to REST APIs.
+   - Support status in `gitlab-triage` gem and our internal `triage-ops` automation tooling.
+   - Display status in global search, milestone detail, and iteration detail pages.
 
 2. [Iteration 4 (multiple lifecycles)](https://gitlab.com/groups/gitlab-org/-/epics/14795)
    - Lifecycle management (create, update, assign work item types, delete)
@@ -579,6 +579,8 @@ The target milestone for this release is `18.5`.
 This is a selection of topics we identified for future iterations.
 [See the epic for all attached issues](https://gitlab.com/groups/gitlab-org/-/epics/16448).
 
+- Advanced search support for faster filtering on work item list
+- Global search filtering by status
 - Expand support to epics: epic detail view, epic list view, legacy epic board view.
   If the new board experience becomes available, skip implementing the legacy epic board view and focus on the new experience instead.
 - Implement real data migrations for status data instead of mapping when the batched background operations framework (BBO) is finalized.
@@ -598,6 +600,8 @@ The following internal events are available to track changes to statuses, either
 - `update_custom_status_in_group_settings`
 - `delete_custom_status_in_group_settings`
 - `change_work_item_status_value`
+- `create_custom_lifecycle`
+- `update_custom_lifecycle`
 
 [Here's the work item statuses dashboard](https://app.snowflake.com/ys68254/gitlab/#/custom-statuses-d8Wd9wmn7) in Snowflake.
 
@@ -651,6 +655,7 @@ can still be updated, but not deleted.
 1. For iteration 2, we will not do any backfilling because we would need to wait for the release after a required stop to finalize the migration. Instead, we will [store the status mappings in the database](https://gitlab.com/gitlab-org/gitlab/-/merge_requests/191822#note_2512770051) when a system-defined lifecycle is converted to a custom lifecycle. Since we also cannot backfill the `work_item_current_statuses` table, we will have fallback logic on the backend so that we return the default status based on state when the associated `CurrentStatus` record is missing.
 1. We won't add support for epics and epic boards in the MVC2 release.
 1. We won't add label to status migration wizard in the MVC2 release.
+1. [We won't add status to global search and elastic search support for work item list filtering](https://gitlab.com/groups/gitlab-org/-/epics/17575#note_2712401620) as part of the MVC2 release.
 
 ## Resources
 
@@ -667,7 +672,7 @@ Please mention the current team in all MRs related to this document to keep ever
 We don't expect everyone to approve changes.
 
 ```text
-@gweaver @nickleonard @donaldcook @ntepluhina @msaleiko @aslota @deepika.guliani @kushalpandya
+@gweaver @nickleonard @donaldcook @ntepluhina @msaleiko @aslota @deepika.guliani @cngo
 ```
 
 Feel free to mention the following people to spread the word:
