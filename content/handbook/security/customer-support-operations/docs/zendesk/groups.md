@@ -55,6 +55,16 @@ For information on creating a group, please see [Zendesk documentation](https://
 
 For information on adding an agent to a group, please see [Zendesk documentation](https://support.zendesk.com/hc/en-us/articles/4408821536794-Viewing-and-managing-team-member-group-membership).
 
+## Removing an agent from a group
+
+{{% alert title="Note" color="danger" %}}
+
+This can be a very dangerous action that can have significant downstream impacts. Please see the [Groups workflow](../../workflows/zendesk/groups) for more information.
+
+{{% /alert %}}
+
+For information on adding an agent to a group, please see [Zendesk documentation](https://support.zendesk.com/hc/en-us/articles/4408821536794-Viewing-and-managing-team-member-group-membership).
+
 ## Editing a group
 
 For information on editing a group, please see [Zendesk documentation](https://support.zendesk.com/hc/en-us/articles/4408821199258-Managing-groups#topic_zhr_14b_wqb).
