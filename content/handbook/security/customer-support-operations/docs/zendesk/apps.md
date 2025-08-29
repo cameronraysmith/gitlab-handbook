@@ -848,3 +848,5 @@ To test your app locally, cd into the app directory on your local computer and t
 #### Via the Sandbox
 
 If your app is using secure parameters, you will need to test via the Sandbox instead.
+
+For more information on deploying it to the sandbox (for existing apps), please see [Apps workflow](../../workflows/zendesk/apps)
