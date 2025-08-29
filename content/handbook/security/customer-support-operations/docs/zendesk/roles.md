@@ -20,11 +20,23 @@ Zendesk uses Roles as a way to maintain permission sets for agents.
 
 For information on creating or cloning a role, please see [Zendesk documentation](https://support.zendesk.com/hc/en-us/articles/4408882153882-Creating-custom-roles-and-assigning-agents).
 
-## Assigning an agent to a role
+## Changing the role of an agent
+
+{{% alert title="Note" color="danger" %}}
+
+This can be a very dangerous action that can have significant downstream impacts. Please see the [Roles workflow](../../workflows/zendesk/roles) for more information.
+
+{{% /alert %}}
 
 For information on assigning an agent to a role, please see [Zendesk documentation](https://support.zendesk.com/hc/en-us/articles/4408882153882-Creating-custom-roles-and-assigning-agents#topic_cbu_mmg_bd).
 
 ## Editing a role
+
+{{% alert title="Note" color="danger" %}}
+
+This can be a very dangerous action that can have significant downstream impacts. Please see the [Roles workflow](../../workflows/zendesk/roles) for more information.
+
+{{% /alert %}}
 
 For information on editing a role, please see [Zendesk documentation](https://support.zendesk.com/hc/en-us/articles/4408832292506-Managing-custom-roles#topic_w4w_wyy_qpb).
 
@@ -33,6 +45,8 @@ For information on editing a role, please see [Zendesk documentation](https://su
 {{% alert title="Note" color="warning" %}}
 
 You can only delete a role if no one is assigned to it.
+
+This can be a very dangerous action that can have significant downstream impacts. Please see the [Roles workflow](../../workflows/zendesk/roles) for more information.
 
 {{% /alert %}}
 
