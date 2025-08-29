@@ -216,7 +216,7 @@ List of responsibilities to cover during your shift (Hours to cover is the same 
 Each week, every Support Engineer should aim at least to meet, and preferably to exceed, [the appropriate baseline](/handbook/support/support-engineer-responsibilities/#ticket-baseline)
 from the following list for the number of first responses:
 
-| Ticket type   | FRT goal   |
+| Ticket type   | Assigned tickets goal   |
 | ------------- | ---------- |
 | Self-managed  | 5 tickets  |
 | SaaS          | 5 tickets  |
