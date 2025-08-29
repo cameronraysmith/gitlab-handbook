@@ -34,6 +34,7 @@ Staging Ref is a sandbox environment used for pre-production testing of the late
 - Ultimate license with [Free paid plan by default](#upgrade-paid-plans)
 - [Sentry](https://new-sentry.gitlab.net/organizations/gitlab/projects/staging-ref/) configured for error reporting
 - [Snowplow](https://docs.gitlab.com/ee/development/internal_analytics/internal_event_instrumentation/local_setup_and_debugging.html#configure-a-remote-event-collector) tracking is enabled and collected to `snowplow.trx.gitlab.net`
+- [Audit event streaming](https://docs.gitlab.com/administration/compliance/audit_event_streaming/#google-cloud-logging-destinations) is enabled
 
 #### Deployment process
 
