@@ -149,7 +149,6 @@
 
 # People Group - remove 2025-08-18
 /handbook/people-group/calendars/* https://theloop.gitlab.com/home	301
-/handbook/hiring/talent-acquisition-framework/* /handbook/hiring/ 301
 /handbook/people-group/readmes/* /handbook/people-group/ 301
 /handbook/people-group/people-project-program/ /handbook/people-group/ 301
 /handbook/hiring/contractor-conversions/ /handbook/hiring/ 301
@@ -162,3 +161,13 @@
 /handbook/hiring/meetings/ /handbook/hiring/ 301
 /handbook/people-group/people-ops-tech-analytics/principles/ /handbook/people-group/people-ops-tech-analytics/ 301
 /handbook/people-group/using-gitlab-at-gitlab/ /handbook/people-group/ 301
+/handbook/hiring/talent-acquisition-framework/ /handbook/hiring/ 301
+/handbook/hiring/talent-acquisition-framework/acquisitions/ /handbook/hiring/ 301
+/handbook/hiring/talent-acquisition-framework/evergreen-requisitions/ /handbook/hiring/ 301
+/handbook/hiring/talent-acquisition-framework/hiring-manager/ /handbook/hiring/ 301
+/handbook/hiring/talent-acquisition-framework/internal-hiring-process/ /handbook/hiring/ 301
+/handbook/hiring/talent-acquisition-framework/offer-process/ /handbook/hiring/ 301
+/handbook/hiring/talent-acquisition-framework/req-creation/ /handbook/hiring/ 301
+/handbook/hiring/talent-acquisition-framework/req-overview/ /handbook/hiring/ 301
+/handbook/hiring/talent-acquisition-framework/talent-community/ /handbook/hiring/ 301
+/handbook/hiring/talent-acquisition-framework/triadprocess/ /handbook/hiring/ 301
