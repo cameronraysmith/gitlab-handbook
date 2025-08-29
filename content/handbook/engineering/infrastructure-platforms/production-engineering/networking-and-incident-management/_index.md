@@ -30,6 +30,10 @@ The Networking and Incident Management team focuses on:
 - Slack: [#g_networking_and_incident_management](https://gitlab.enterprise.slack.com/archives/C09BM5XCPBP)
 - Request for help project: [New issue](https://gitlab.com/gitlab-com/request-for-help/-/issues/new?description_template=SupportRequestTemplate-ProductionEngineering-NetworkingAndIncidentManagement)
 
+## Team Members
+
+{{< team-by-manager-slug "steve-abrams" >}}
+
 ## How We Work
 
 We follow [Infrastructure Platforms Project Management practices](/handbook/engineering/infrastructure/platforms/project-management/).
@@ -40,3 +44,4 @@ As a new team within Production Engineering, we are currently establishing our w
 
 - [#g_networking_and_incident_management](https://gitlab.enterprise.slack.com/archives/C09BM5XCPBP)
 - [Top level project epic](https://gitlab.com/groups/gitlab-com/gl-infra/-/epics/1676)
+- [Issue tracker](https://gitlab.com/gitlab-com/gl-infra/production-engineering/-/issues/?sort=created_asc&state=opened&label_name%5B%5D=group%3A%3ANetworking%20%26%20Incident%20Management&first_page_size=100)
