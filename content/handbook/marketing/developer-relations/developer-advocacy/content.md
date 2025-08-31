@@ -82,6 +82,7 @@ Product tours are a self-guided journey emphasizing the 'What' of a feature, ski
 | [GitLab Duo Agent Platform - MCP](https://gitlab.navattic.com/mcp) | GitLab Duo Agent Platform | 2025-08-05 | @iganbaruch |
 | [GitLab Premium and Ultimate with Duo](https://gitlab.navattic.com/gitlab-premium-with-duo) | GitLab Duo Agent Platform | 2025-05-18 | @iganbaruch |
 | [GitLab GitLab Duo with Amazon Q](https://gitlab.navattic.com/duo-with-q) | GitLab Duo Agent Platform | 2025-04-23 | @iganbaruch |
+| [GitLab GitLab Duo with Amazon Q - japanese](https://gitlab.navattic.com/duo-with-q-ja) | GitLab Duo Agent Platform | 2025-08-31 | @nakiyama-ext |
 | [GitLab Duo Agent Platform](https://gitlab.navattic.com/duo-agent-platform) | GitLab Duo Agent Platform | 2025-07-01 | @iganbaruch |
 | [GitLab Duo Self-Hosted](https://gitlab.navattic.com/gitlab-duo-self-hosted) | GitLab Duo Agent Platform | 2025-02-13 | @iganbaruch |
 | [Compliance Frameworks](https://gitlab.navattic.com/compliance) | DevSecOps Platform | 2025-01-27 | @iganbaruch |
@@ -89,12 +90,14 @@ Product tours are a self-guided journey emphasizing the 'What' of a feature, ski
 | [Idea to MR](https://gitlab.navattic.com/duo-q) | GitLab Duo with Amazon Q | 2024-12-03 | @iganbaruch |
 | [Java modernization](https://gitlab.navattic.com/duo-q-transform) | GitLab Duo with Amazon Q | 2024-12-03 | @iganbaruch |
 | [Advanced SAST](https://gitlab.navattic.com/advanced-sast) | DevSecOps Platform | 2024-09-22 | @iganbaruch |
+| [Advanced SAST - Japanese](https://gitlab.navattic.com/advanced-sast-ja) | DevSecOps Platform | 2025-08-31 | @nakiyama-ext |
 | [AI Impact analytics](https://gitlab.navattic.com/ai-impact) | GitLab Duo Agent Platform | 2024-08-13 | @iganbaruch |
 | [Duo Enterprise](https://gitlab.navattic.com/duo-enterprise) | GitLab Duo Agent Platform | 2024-07-28 | @iganbaruch |
 | [Value Stream Management](https://gitlab.navattic.com/vsm) | DevSecOps Platform | 2024-06-25 | @iganbaruch |
 | [Interactive infographic](https://tech-marketing.gitlab.io/static-demos/gitlab-infographic.html) | DevSecOps Platform | 2024-03-24 | @iganbaruch |
 | [Resolving vulnerabilities with GitLab Duo (AI)](https://tech-marketing.gitlab.io/static-demos/pt-explain-vulnerability.html) |GitLab Duo Agent Platform | 2024-02-24 | @iganbaruch |
 | [CI/CD Catalog](https://gitlab.navattic.com/cicd-catalog) | CI/CD | 2024-01-24 | @iganbaruch |
+| [CI/CD Catalog - Japanese](https://gitlab.navattic.com/cicd-catalog-ja) | CI/CD | 2025-08-31 | @nakiyama-ext |
 | [Integrating security to the pipeline](https://gitlab.navattic.com/gitlab-scans) | DevSecOps | 2024-01-24 | @iganbaruch |
 | [Code Suggestions](https://gitlab.navattic.com/code-suggestions) |GitLab Duo Agent Platform | 2024-01-24 | @iganbaruch |
 
