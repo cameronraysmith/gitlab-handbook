@@ -1,6 +1,6 @@
 module gitlab.com/gitlab-com/content-sites/handbook
 
-go 1.24.5
+go 1.25.0
 
 require github.com/google/docsy v0.12.0
 
