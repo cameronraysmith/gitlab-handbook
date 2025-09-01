@@ -256,6 +256,68 @@ The following use cases demonstrate practical applications of AI tools in GitLab
 
 These examples show that GitLab Support has deeply integrated AI into their daily workflows, from basic ticket handling to complex technical analysis, significantly improving efficiency and quality of support delivery.
 
+### Prompt examples
+
+#### Issue Analysis & Diagnosis Prompt
+
+"I'm working on a GitLab support ticket with the following details:
+
+**Issue Summary:** [Brief description of the customer's problem]
+**GitLab Version:** [Customer's GitLab version]
+**Environment:** [Self-managed/SaaS, OS, Omnibus/Charts etc.]
+**Error Messages/Logs:** 
+[Paste relevant error messages or log excerpts here]
+
+**Steps to Reproduce:**
+[List the steps the customer provided]
+
+Please help me:
+
+1. Analyze the error messages/logs to identify the root cause
+1. Suggest potential solutions or troubleshooting steps
+1. Identify if this might be related to known issues or recent changes
+1. Recommend what additional information I should request from the customer if needed
+
+Focus on GitLab-specific issues and provide actionable next steps."
+
+#### Solution Research & Documentation Prompt
+
+"I need to find GitLab documentation and resources for this support case:
+
+**Problem:** [Describe the specific GitLab feature or issue]
+**Customer's Use Case:** [What they're trying to accomplish]
+**Environment:** [Self-managed/SaaS, OS, Omnibus/Charts etc.]
+**Relevant Features:** [CI/CD, Runner, Security, etc.]
+
+Please help me:
+
+1. Find the most relevant official GitLab documentation links
+1. Identify any known workarounds or best practices
+1. Check for recent feature changes or deprecations that might be relevant
+1. Suggest troubleshooting steps specific to this scenario
+1. Point out any configuration requirements or prerequisites
+
+Prioritize official GitLab documentation and proven solutions from the GitLab community."
+
+#### Customer Response & Communication Prompt
+
+"Help me draft a professional response for this GitLab support ticket:
+
+**Customer's Issue:** [Summary of their problem]
+**Root Cause:** [What I've determined is causing the issue]
+**Solution/Next Steps:** [The fix or troubleshooting steps]
+
+Please help me create a response that:
+
+1. Acknowledges their issue clearly and empathetically
+1. Explains the root cause in customer-friendly terms
+1. Provides clear, step-by-step resolution instructions
+1. Includes relevant documentation links
+1. Sets appropriate expectations for timeline/follow-up
+1. Maintains GitLab's professional and helpful tone
+
+Make it technical enough to be useful but accessible to users with varying technical backgrounds."
+
 ## Responsible AI use in customer tickets
 
 - See "[can I use output from an AI in ticket replies](../workflows/working-on-tickets.md#can-i-use-output-from-an-llm-in-ticket-replies)".
