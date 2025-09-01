@@ -201,43 +201,19 @@ Kibana dashboards grouped by the endpoint/action and sorted by P90 (slowest firs
 - [Create::Code Review: API Endpoints](https://log.gprd.gitlab.net/app/visualize#/edit/89f9a6f0-8644-11eb-a990-d72c312ff8e9?_g=(filters%3A!()%2CrefreshInterval%3A(pause%3A!t%2Cvalue%3A0)%2Ctime%3A(from%3Anow-7d%2Cto%3Anow))) (internal only)
 - [Create::Code Review: Sidekiq Workers](https://log.gprd.gitlab.net/goto/b73a4a65e136eeedfa00b404a009e31f) (internal only)
 
-The [Grafana dashboard](https://dashboards.gitlab.net/d/stage-groups-code_review/stage-groups-group-dashboard-create-code-review?orgId=1)
-shows more specific details about each actions and endpoints.
+Grafana dashboards:
+
+- [general: Application SLI Violations](https://dashboards.gitlab.net/d/general-application-sli-violations/general3a-application-sli-violations?orgId=1&from=now-1h&to=now&timezone=utc&var-PROMETHEUS_DS=mimir-gitlab-gprd&var-environment=gprd&var-environment-2=gprd&var-stage=main&var-product_stage=$__all&var-stage_group=code_review&var-component=$__all): apdex and error rate per endpoint
+- [stage-groups: Code Review: Group dashboard](https://dashboards.gitlab.net/d/stage-groups-code_review/stage-groups-group-dashboard-create-code-review?orgId=1): more specific details about each actions and endpoints
 
 We also have a dashboard specifically for monitoring AI features: [Create: Code Review: AI Features](https://log.gprd.gitlab.net/app/dashboards#/view/f959393c-82c1-4b69-a4d3-2446aab9476c?_g=(refreshInterval%3A(pause%3A!t%2Cvalue%3A60000)%2Ctime%3A(from%3Anow-7d%2Cto%3Anow))) (internal only). This dashboard monitors the performance of code review AI features, specifically tracking P50 (median) duration for both Sidekiq and GraphQL operations.
 
 #### Issue identification process
 
-1. Every week we check the kibana and grafana dashboards as per the calendar invite
-2. If we identify an endpoint or worker that meets our severity criteria we create an issue (if not created already) and label it based on our [severity](/handbook/product-development/how-we-work/issue-triage/#severity) and [priority](/handbook/product-development/how-we-work/issue-triage/#priority) criteria
+1. Every week we check the kibana and grafana dashboards listed above
+2. If we identify an endpoint or worker that contributes significantly to the error budget, we create an issue (if not created already) and label it based on our [severity](/handbook/product-development/how-we-work/issue-triage/#severity) and [priority](/handbook/product-development/how-we-work/issue-triage/#priority) criteria
    - If an issue is already created, check whether the severity/priority needs to be updated
-3. This issue should contain as much information on why it is the severity/priority as logs are often held for only 7 days
-4. Using a [specific performance issue board](https://gitlab.com/gitlab-org/gitlab/-/boards/2621072) we can keep track of our current issues and they will be prioritized accordingly during planning
-
-#### Calendar Invites
-
-There are calendar invites that act as a reminder for backend team members
-to check these dashboards weekly on Monday:
-
-- APAC: Check performance dashboards - set on Monday 12AM UTC
-- AMER: Check performance dashboards - set on Monday 4PM UTC
-
-All backend team members are invited to appropriate calendar invites. This
-does not necessarily mean that we only need to take a look at them at those
-specific times.
-
-If a team member sees that an action or endpoint does not meet our target,
-they should create a performance issue if there's no existing one. If there's
-an existing one, team member can either update the issue, investigate or work
-on the issue (if they have spare time).
-
-#### Responsibilities of Issue Triage
-
-- Do a weekly review of the triage board and make sure these issues are investigated by assigning them to developers or performing the investigation
-- Coordinate with Product Manager to get those issues assigned to milestones so that they can be worked on in timely manner
-- Check issues in each column in the order of severity. `~missed-SLO` -> `~approaching-SLO` -> `~severity::1` -> `~severity::2` -> `~severity::3` -> `~severity::4`
-- Ensure the severity label is accurate based on the problem investigated
-- Our aim is getting to 0 issues in `~missed-SLO` column eventually and handle issues well before they get labeled as `~missed-SLO` and `~approaching-SLO`
+3. Performance issues are surfaced during planning automatically using a dedicated GLQL view, to priorize them accordingly
 
 ## Engineering Onboarding
 
