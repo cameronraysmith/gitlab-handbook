@@ -92,6 +92,7 @@ Product tours are a self-guided journey emphasizing the 'What' of a feature, ski
 | [Advanced SAST](https://gitlab.navattic.com/advanced-sast) | DevSecOps Platform | 2024-09-22 | @iganbaruch |
 | [Advanced SAST - Japanese](https://gitlab.navattic.com/advanced-sast-ja) | DevSecOps Platform | 2025-08-31 | @nakiyama-ext |
 | [AI Impact analytics](https://gitlab.navattic.com/ai-impact) | GitLab Duo Agent Platform | 2024-08-13 | @iganbaruch |
+| [AI Impact analytics - japanese](https://gitlab.navattic.com/ai-impact-ja) | GitLab Duo Agent Platform | 2025-09-01 | @nakiyama-ext |
 | [Duo Enterprise](https://gitlab.navattic.com/duo-enterprise) | GitLab Duo Agent Platform | 2024-07-28 | @iganbaruch |
 | [Value Stream Management](https://gitlab.navattic.com/vsm) | DevSecOps Platform | 2024-06-25 | @iganbaruch |
 | [Interactive infographic](https://tech-marketing.gitlab.io/static-demos/gitlab-infographic.html) | DevSecOps Platform | 2024-03-24 | @iganbaruch |
