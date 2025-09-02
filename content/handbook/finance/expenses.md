@@ -414,6 +414,43 @@ The company will cover all work-related travel expenses. This includes lodging a
 
 ![Approved WFH Equipment List](/images/finance/expenses/approved-wfh-equipment-list.png)
 
+## Approved WFH Equipment List
+
+### Computer Equipment/Other
+
+- Keyboard
+- Mouse
+- Webcam
+- Monitor(s) and monitor stands
+- External microphone
+- Headphones or headset
+- Docking station or USB hubs
+- Cables and Adapters
+- Privacy Screen
+- Replacement for Laptop battery
+- Replacement for Laptop charger
+
+### Furniture
+
+- Desk or Work Table
+- Ergonomic office chair
+- Footrest
+- Laptop Stand
+
+### Lighting & Environmental
+
+- Desk Lamp or task lighting
+- Whiteboard or bulletin board
+
+### Other
+
+- Printer, scanner, or all-in-one device
+- Shredder
+- Laptop bag/case
+- Mouse Pad
+- Wrist rest
+- Power strip
+
 {{% panel header="**Coding**" header-bg="green" %}}
 **Expense Type / Navan Policy Category:** Work from home
 {{% /panel %}}
@@ -507,8 +544,19 @@ The company will cover all work-related travel expenses. This includes lodging a
 
 - To maintain your home office equipment, certain items may be required from time to time. Please see list below for acceptable office supplies and consumables.
 - Limit is set at $50.00 per month.
-
 ![Approved Office Supplies List](/images/finance/expenses/approved-office-supplies-list.png)
+
+## Approved Office Supplies List
+
+### Office Supplies
+
+- Printer ink, toner, and paper
+- Stapler
+- Hole punch
+- Paperclips
+- Pens and pencils
+- Notebooks
+- Document shredding fees
 
 {{% panel header="**Coding**" header-bg="green" %}}
 **Expense Type / Navan Policy Category:** Office Supplies
