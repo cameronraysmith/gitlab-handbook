@@ -30,6 +30,7 @@ This group can be referenced in GitLab.com issues using the [`@gl-product-plt`](
 
 Below you'll find the ReadMe's for our Product Division leaders who manage teams.
 
+- [Manav Khurana's README](/handbook/product/readmes/manav-readme/)
 - [Justin Farris's README](https://gitlab.com/justinfarris)
 - [Sarah Waldner's README](https://gitlab.com/sarahwaldner/README)
 
