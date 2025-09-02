@@ -4,5 +4,5 @@ github.com/google/docsy v0.12.0/go.mod h1:1bioDqA493neyFesaTvQ9reV0V2vYy+xUAnlnz
 github.com/google/docsy/dependencies v0.7.2 h1:+t5ufoADQAj4XneFphz4A+UU0ICAxmNaRHVWtMYXPSI=
 github.com/google/docsy/dependencies v0.7.2/go.mod h1:gihhs5gmgeO+wuoay4FwOzob+jYJVyQbNaQOh788lD4=
 github.com/twbs/bootstrap v5.3.6+incompatible/go.mod h1:fZTSrkpSf0/HkL0IIJzvVspTt1r9zuf7XlZau8kpcY0=
-gitlab.com/gitlab-com/content-sites/docsy-gitlab v0.3.54 h1:yppU227kR9Io2YURN7MTTuQPuuNSuhZnzRyh+TV31SY=
-gitlab.com/gitlab-com/content-sites/docsy-gitlab v0.3.54/go.mod h1:k3ncDc2LWQea6D9HIc2HL7abhdey1HlKkRuYA+ss8zI=
+gitlab.com/gitlab-com/content-sites/docsy-gitlab v0.3.56 h1:KMJZTlWmFVk+pvm3gkSvMRWYMAhUV4afmA8B3W6cBGU=
+gitlab.com/gitlab-com/content-sites/docsy-gitlab v0.3.56/go.mod h1:k3ncDc2LWQea6D9HIc2HL7abhdey1HlKkRuYA+ss8zI=
