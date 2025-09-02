@@ -9,7 +9,7 @@ description: "Goldcast is a digital events platform that helps B2B marketers cre
 
 [Goldcast](https://www.goldcast.io/) is one of the official hosts of GitLab's ongoing webcast series. See upcoming and on-demand webcasts [here](https://webcasts.gitlab.com/). 
 
-For questions about Goldcast, reach out to mktgops via our Slack channel or through the `goldcast-webcasts` channel until it is retired in FY26 Q3
+For questions about Goldcast, reach out to mktgops via our Slack channel
 
 ## Link to the original implementation training with Goldcast
 
@@ -42,7 +42,7 @@ Please consider the lessons below as additional resources. As a starting point, 
 ## Official Goldcast Resources
 
 - The [Goldcast Knowledge Base](https://help.goldcast.io/) houses a plethora of step-by-step guides that walk through all aspects of the platform
-- The [Goldcast Hall-of-Fame](https://www.goldcast.io/customer-stories/) shares multitudes of customer stories and their use cases of the Goldcast platform
+- The [Goldcast Hall-of-Fame](https://www.goldcast.io/customer-stories/) shares multiple customer stories and their use cases of the Goldcast platform
 - The [Goldcast Blog](https://www.goldcast.io/blog/) shares additional ways to leverage the platform and other relevant updates from Goldcast
 
 ### Official Goldcast Recommended Resources
@@ -58,7 +58,7 @@ Please consider the lessons below as additional resources. As a starting point, 
 - [Webinars Powered by Smart Technology](https://help.goldcast.io/en_US/webinars-powered-by-smart-event-technology/)
 - [Webinars vs Events](https://help.goldcast.io/en_US/QA-event-setup/webinars-vs-events/)
 - [Running an Event](https://help.goldcast.io/en_US/running-an-event/)
-- [Enchanced Stage Controls](https://help.goldcast.io/en_US/enhanced-stage-controls/)
+- [Enhanced Stage Controls](https://help.goldcast.io/en_US/enhanced-stage-controls/)
 - [Captions and Subtitles](https://help.goldcast.io/en_US/event-settings/16696845638683-captions-and-translated-subtitles/)
 - [How to Create Booths](https://help.goldcast.io/rooms-booths/16633523675419-how-to-create-booths/)
 - [Content Lab](https://help.goldcast.io/en_US/content-lab-home/)
@@ -354,7 +354,7 @@ Best For: Complex, multi-format events
 
 Users can start event creation in either Goldcast or Marketo. Choose based on your workflow preference and setup requirements.
 
-### Event Creation in Goldcast
+### Event Creation in Goldcast (Preferred method)
 
 #### Step 1: Initial Setup
 
@@ -416,7 +416,7 @@ _Note: Renaming doesn't affect sync or Goldcast event_
 
 #### Step 1: Program Setup
 
-1. Duplicate the template: YYYYMMDD_EventName_Webcast_Goldcast_template
+1. Duplicate the template: `YYYYMMDD_EventName_Webcast_Goldcast_template`
 2. Move to appropriate quarter folder
 3. Follow standard naming convention
 
@@ -425,6 +425,8 @@ _Note: Renaming doesn't affect sync or Goldcast event_
 1. Navigate to your program in Marketo
 2. Find Program ID in URL: classic/ME**00000**A1
 3. Copy the number between the letters (e.g., 24014)
+
+![Goldcast Marketo ID](images/marketing/marketing-operations/goldcast/goldcast_marketoid.png)
 
 #### Step 3: Goldcast Event Creation
 
@@ -449,10 +451,10 @@ Once connected, Marketo program tokens will automatically populate, confirming s
 
 | Scenario | Recommended Method | Template Choice |
 | ------ | ------ | ------ |
-|   Simple workflow, want auto-creation    |   Goldcast First    | DGitlab Primary Template (auto-Marketo) |
-|   Need custom Marketo setup first |  Marketo First  | Gitlab Primary Template (w/o Marketo) |
+|   Simple workflow, want auto-creation    |   Goldcast First    | GitLab Primary Template (auto-Marketo) |
+|   Need custom Marketo setup first |  Marketo First  | GitLab Primary Template (w/o Marketo) |
 | Localized event | Goldcast First | Localized Template | 
-| Dry runs/Testing | Goldcast First | Gitlab Primary Template (auto-Marketo) |
+| Dry runs/Testing | Goldcast First | GitLab Primary Template (auto-Marketo) |
 
 ### Important Notes
 
@@ -502,6 +504,9 @@ _Speaker and Staff Management_
 - Invitations: Automatically sends invite emails when adding speakers/staff (with custom Magic links) 
  Note: If the speaker has been added to Goldcast before, once you add an email address all other information will be autopopulated.
 - Profile Setup: Upload name, title, and photo
+
+![Goldcast speaker creation](images/marketing/marketing-operations/goldcast/goldcast_create_speaker.png)
+
 - Customization: Rename speakers tab and add descriptions
 
 _Design and Branding_
@@ -540,7 +545,7 @@ Within a Goldcast event, the menu arrangement differs in placement but carries m
 - **Analytics** - Data collection and performance metrics of your event (for analytics outside of your event, please use “Reports” tab on the left side)
 - **Edit Event** - Event configuration
 
-![Goldcast Event Tabs](/images/marketing/marketing-operations/goldcast/goldcast_eventtabs.png)
+![Goldcast Event Tabs](/images/marketing/marketing-operations/goldcast/goldcast_integration_formid.png)
 
 More about Goldcast Event Tabs [here](https://help.goldcast.io/en_US/virtual-events/16616311404315-getting-started-with-goldcast-setting-up-running-an-event). 
 
@@ -558,7 +563,7 @@ _Edit Event Menu (Event Dashboard)_
 - Manage [downloadable content](https://help.goldcast.io/en_US/program-agenda/16629312472987-setting-up-your-event-agenda#resources-12) and [Q&A](https://help.goldcast.io/en_US/program-agenda/16629312472987-setting-up-your-event-agenda#qa-13) tab 
 - Buffer video configuration
 
-![Goldcast Edit Event](images/marketing/marketing-operations/goldcast/goldcast_edit_event1.png)
+![Goldcast Edit Event1](/images/marketing/marketing-operations/goldcast/goldcast_edit_event1.png)
 
 ![Goldcast Edit Event2](/images/marketing/marketing-operations/goldcast/goldcast_edit_event2.png)
 
@@ -634,8 +639,9 @@ _Available Data_
 _Magic Links_
 
 - Purpose: Direct access links emailed to registrants
-- Troubleshooting: Use this section to find individual attendee access links and share their custom link with them 
-- Access: Available in Analytics dashboard
+- Troubleshooting: Use Analytics tab to find individual attendee access links and share their custom link with them 
+- Access: Available in Analytics 
+
  _Note: Not all Goldcast data syncs to Marketo at launch. Export capabilities for additional data planned for future releases._
 
 More about Magic Links [here](https://www.goldcast.io/blog-post/attendee-experience-event-login). 
@@ -646,7 +652,7 @@ More about Magic Links [here](https://www.goldcast.io/blog-post/attendee-experie
 
 - If token sync fails, find FORM ID and EVENT ID in Integrations menu
 
-[Goldcast Marketo Integration Tab](/images/marketing/marketing-operations/goldcast/goldcast_integration_formid.png)
+![Goldcast Marketo Integration Tab](/images/marketing/marketing-operations/goldcast/goldcast_integration_formid.png)
 
 **Access Issues**
 
@@ -797,6 +803,8 @@ From the Producer view during an event, you'll find key controls organized into 
 - Status displays "Live", when the event is live
 - **Important**: In automatic redirection, the LIVE tag stays visible for 30 minutes after session ends - content shared during this time will be visible to audience and captured in recording
 - 15-minute countdown timer appears before session ends to help with timing
+
+![Goldcast Console](/images/marketing/marketing-operations/goldcast/goldcast_console.png)
 
 Note: Access more controls and settings by clicking your profile icon (or initials) in the top right corner of the Stage. This includes:
 
