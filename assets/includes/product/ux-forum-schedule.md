@@ -5,8 +5,8 @@
 |------------|----------------------|------------------------|------------------------|------------------------|
 | 2025-09-03 | Paul Wright          | Taylor Vanderhelm      | Annabel Gray           | Russell Dickenson      |
 | 2025-09-17 | Emily Sybrant        | Mark Unthank           | Jesse Hoek             | Sam Reiss              |
-| 2025-10-01 | Rayana Verissimo     | Jeremy Elder           | Pedro Moreira da Silva | Becka Lippert          |
-| 2025-10-15 | Marcel van Remmerden | Austin Regnery         | Emily Bauman           | Jesse Young            |
+| 2025-10-01 | Rayana Verissimo     | Austin Regnery         | Pedro Moreira da Silva | Becka Lippert          |
+| 2025-10-15 | Marcel van Remmerden | Jeremy Elder           | Emily Bauman           | Jesse Young            |
 | 2025-10-29 | Chris Micek          | Nick Leonard           | Divya Alagarsamy       | Torian Parker          |
 | 2025-11-12 | Justin Mandell       | Camellia Yang          | Libor Vanc             | Jason Hung             |
 | 2025-11-26 | Gina Doyle           | Alyssa Trinh           | Sascha Eggenberger     | Andrew Cummins         |
