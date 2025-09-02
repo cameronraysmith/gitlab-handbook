@@ -160,7 +160,7 @@ Please see our [identity data](/handbook/company/culture/inclusion/identity-data
 
 ### Talent Acquisition initiatives
 
-[This page provides an overview of our Diversity, Inclusion & Belonging Talent Acquisition initiatives](talent-acquisition-initiatives/).
+[This page provides an overview of our Diversity, Inclusion & Belonging Talent Acquisition initiatives](/handbook/company/culture/inclusion/).
 
 ### Engineering Initiatives
 
