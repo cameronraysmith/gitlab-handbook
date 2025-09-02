@@ -426,8 +426,6 @@ _Note: Renaming doesn't affect sync or Goldcast event_
 2. Find Program ID in URL: classic/ME**00000**A1
 3. Copy the number between the letters (e.g., 24014)
 
-![Goldcast Marketo ID](images/marketing/marketing-operations/goldcast/goldcast_marketoid.png)
-
 #### Step 3: Goldcast Event Creation
 
 1. Create event in Goldcast
@@ -804,7 +802,7 @@ From the Producer view during an event, you'll find key controls organized into 
 - **Important**: In automatic redirection, the LIVE tag stays visible for 30 minutes after session ends - content shared during this time will be visible to audience and captured in recording
 - 15-minute countdown timer appears before session ends to help with timing
 
-![Goldcast Console](/images/marketing/marketing-operations/goldcast/goldcast_console.png)
+![Goldcast console](/images/marketing/marketing-operations/goldcast/goldcast_console.png)
 
 Note: Access more controls and settings by clicking your profile icon (or initials) in the top right corner of the Stage. This includes:
 
@@ -1013,9 +1011,7 @@ Event attendees can view the Goldcast UI in any of the previously mentioned lang
 
 #### Speaker Emails
 
-When adding speakers to an event, the Speaker Invite/Instructions email will be set to the Primary Language initially but can be switched to a standard English template in the Email Schedule section of the event.
-
-![Goldcast Speaker Instruction Email](images/marketing/marketing-operations/goldcast/goldcast_speakeremails.png)
+When adding speakers to an event, the Speaker Invite/Instructions email will be set to the Primary Language initially but can beswitched to a standard English template in the Email Schedule section of the event.
 
 If you would like to send a Primary Language email to one speaker and the standard English email to a different speaker, switch the Speaker Invite/Instructions email before adding one speaker or the other.
 
