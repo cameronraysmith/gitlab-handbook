@@ -92,8 +92,6 @@
     - name: Inclusion & Diversity
       url: inclusion
       links:
-        - name: Ally Resources
-          url: ally-resources
         - name: Gender and Sexual Orientation Identity Definitions and FAQ
           url: orientation-identity
         - name: Unconscious Bias
