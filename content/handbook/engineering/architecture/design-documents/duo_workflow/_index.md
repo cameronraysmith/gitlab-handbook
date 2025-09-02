@@ -835,7 +835,7 @@ Agent Platform supports dynamic model selection, allowing GitLab instances to co
 The model selection feature consists of three key components:
 
 1. **Rails Model Metadata Service**: Extracts model configuration from instance-level `Ai::FeatureSetting`
-2. **Header Injection**: Passes model metadata via `x-gitlab-self-hosted-models-metadata` header through Workhorse
+2. **Header Injection**: Passes model metadata via `x-gitlab-agent-platform-model-metadata` header through Workhorse
 3. **Agent Platform Service Integration**: Intercepts headers and configures LLM requests accordingly
 
 This architecture ensures that self-hosted model metadata (including API keys) is not exposed to users, making it safe to transmit sensitive authentication data between services.
@@ -874,7 +874,7 @@ sequenceDiagram
 
     alt Model Selection Enabled
         Rails->>Rails: Generate model metadata JSON
-        Rails->>WH: Return headers with x-gitlab-self-hosted-models-metadata
+        Rails->>WH: Return headers with x-gitlab-agent-platform-model-metadata
     else
         Rails->>WH: Return standard auth headers
     end
