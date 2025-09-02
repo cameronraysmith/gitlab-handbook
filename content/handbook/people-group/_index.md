@@ -176,7 +176,7 @@ Other listed processes for the People Operations Team can be found [here](https:
 
 | Responsibility | Response Timeline |
 | -------------- | ----------------- |
-| [Administration of the signing of our Code of Business Conduct and Ethics](https://ir.gitlab.com/static-files/7d8c7eb3-cb17-4d68-a607-1b7a1fa1c95d) | Annually in Feb/March |
+| [Administration of the signing of our Code of Business Conduct and Ethics](https://ir.gitlab.com/governance/governance-documents/default.aspx) | Annually in Feb/March |
 
 ## Frequently Requested
 
@@ -257,7 +257,7 @@ We encourage everyone to have an ongoing conversation about career growth with t
 
 ### People Operations
 
-- [Code of Business Conduct and Ethics](https://ir.gitlab.com/static-files/7d8c7eb3-cb17-4d68-a607-1b7a1fa1c95d)
+- [Code of Business Conduct and Ethics](https://ir.gitlab.com/governance/governance-documents/default.aspx)
 - [Promotions and Transfers](/handbook/people-group/promotions-transfers/)
 - [Employment Solutions (International Expansion)](/handbook/people-group/employment-solutions/)
 - [Contracts](https://internal.gitlab.com/handbook/people-group/people-operations/people-operations/employment_contracts/)
