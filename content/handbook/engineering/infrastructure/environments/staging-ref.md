@@ -105,7 +105,7 @@ If you have `gcloud` or `kubectl` set up locally, then follow [Connect from your
 ##### Connect via your browser
 
 1. Get [access to the GCP project `gitlab-staging-ref`](#request-access-to-gcp-project-and-environment)
-1. Visit [`gitlab-toolbox`](https://console.cloud.google.com/kubernetes/deployment/us-east1-c/staging-ref-3k-hybrid-us/default/gitlab-toolbox/overview?project=gitlab-staging-ref) workload in the `gitlab-staging-ref` project
+1. Visit [`gitlab-toolbox`](https://console.cloud.google.com/kubernetes/deployment/us-east1/staging-ref-3k-hybrid-us/default/gitlab-toolbox/overview?project=gitlab-staging-ref) workload in the `gitlab-staging-ref` project
 1. In the **Managed pods** section, click on the **Name** of a Running pod. For example, the **Name** looks like `gitlab-toolbox-5955db475c-ng2xr`.
 1. Click the **Kubectl** dropdown near the top
 1. Hover over **Exec** to reveal a sub menu
