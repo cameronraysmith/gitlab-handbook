@@ -52,7 +52,7 @@ Please report any relationship with a significant other or family member to your
 
 ## Individuals with Disabilities Policy
 
-GitLab (“The Company”) complies with all applicable laws, which make it unlawful to discriminate in employment against a qualified individual with a disability. The Company prohibits discrimination against team members and applicants with disabilities in all aspects of employment. Our company’s commitment to this policy includes making reasonable accommodations to otherwise qualified persons with disabilities to enable them to perform the essential functions of their jobs, unless doing so would pose an undue hardship on our business, would pose a direct threat of substantial harm to the team member or others or is otherwise not required by applicable law. GitLab's approach to disability inclusion encompasses both individual accommodations and an ongoing commitment to supporting and improving accessibility. 
+GitLab (“The Company”) complies with all applicable laws, which make it unlawful to discriminate in employment against a qualified individual with a disability. The Company prohibits discrimination against team members and applicants with disabilities in all aspects of employment. Our company’s commitment to this policy includes making reasonable accommodations to otherwise qualified persons with disabilities to enable them to perform the essential functions of their jobs, unless doing so would pose an undue hardship on our business, would pose a direct threat of substantial harm to the team member or others or is otherwise not required by applicable law. GitLab's approach to disability inclusion encompasses both individual accommodations and an ongoing commitment to supporting and improving accessibility.
 
 ### Global Reasonable Accommodation/Adjustment Definition
 
@@ -440,7 +440,7 @@ To ensure the physical and mental health and safety of our team members in New Z
 **Workplace Harassment Policy**
 
 - [Anti-Harassment Policy](/handbook/people-group/anti-harassment/#introduction)
-- [Code of Business Conduct & Ethics](https://ir.gitlab.com/static-files/7d8c7eb3-cb17-4d68-a607-1b7a1fa1c95d)
+- [Code of Business Conduct & Ethics](https://ir.gitlab.com/governance/governance-documents/default.aspx)
 
 **Fair Employment Practices Policy**
 
