@@ -28,10 +28,7 @@ foundation for ongoing dialogue between Product Management and Engineering
 teams, with the flexibility to adjust ratios as needed for each team's specific
 context.
 
-Every initiative is going to be tracked as a separate slide in the
-[R&D Execution Roadmap](#rd-execution-roadmap) and (after alignment) represented in
-the [R&D Investment Roadmap](#rd-investment-roadmap), the
-[Internal Roadmap](#internal-roadmap) and the [Public Roadmap](#public-roadmap).
+Initiatives are tracked through the [R&D Interlock Dashboard](https://gitlab.com/groups/gitlab-org/-/wikis/CXO-Operational-Dashboards/R&D-Interlock-Dashboard).
 
 - ### P1/P2/P3: Product-Driven Initiatives
 
