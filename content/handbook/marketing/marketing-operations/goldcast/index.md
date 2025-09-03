@@ -503,7 +503,7 @@ _Speaker and Staff Management_
  Note: If the speaker has been added to Goldcast before, once you add an email address all other information will be autopopulated.
 - Profile Setup: Upload name, title, and photo
 
-![Goldcast speaker creation](images/marketing/marketing-operations/goldcast/goldcast_speakeremails.png)
+![Goldcast speaker creation](/images/marketing/marketing-operations/goldcast/goldcast_speakeremails.png)
 
 - Customization: Rename speakers tab and add descriptions
 
