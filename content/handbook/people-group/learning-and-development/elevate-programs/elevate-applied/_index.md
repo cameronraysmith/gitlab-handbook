@@ -44,25 +44,18 @@ All leaders who have earned their Elevate certification gain access to the follo
 
 ## Masterclass Content Partnership
 
-*This section will be populated with curated content from our Masterclass partnership, featuring topics that complement and extend Elevate learning objectives.*
+Our curated Masterclass content provides you with access to insights from renowned leaders, innovators, and experts who have shaped industries and transformed organizations.
 
-### Featured Masterclass Topics
+These courses complement the core principles you learned in Elevate—from effective communication and team building to strategic decision-making and authentic leadership. Whether you're looking to refine your coaching techniques, strengthen your executive presence, or develop advanced problem-solving skills, Masterclass offers real-world perspectives from leaders who have navigated complex challenges at the highest levels.
 
-**Leadership Excellence Series**
+### Featured Masterclass Content
 
-- *[Content to be added: Specific Masterclass courses relevant to Elevate themes]*
-
-**Communication and Influence**
-
-- *[Content to be added: Masterclass sessions on communication, storytelling, and executive presence]*
-
-**Strategic Thinking and Innovation**
-
-- *[Content to be added: Masterclass content on strategic leadership and innovative thinking]*
-
-**Team Performance and Culture**
-
-- *[Content to be added: Masterclass resources on building high-performing teams and organizational culture]*
+- [Crafting Your Professinal Presence](https://www.masterclass.com/sessions/classes/crafting-your-professional-presence)
+- [Critical Leadership Training](https://www.masterclass.com/classes/critical-leadership-training-with-navy-seal-officer-jocko-willink)
+- [Strategic Decision Making](https://www.masterclass.com/sessions/classes/strategic-decision-making)
+- [Leading with Purpose](https://www.masterclass.com/classes/indra-nooyi-teaches-leading-with-purpose)
+- [Values Driven Leadership](https://www.masterclass.com/classes/coach-k-teaches-value-driven-leadership)
+- [Authentic Leadership](https://www.masterclass.com/classes/president-george-w-bush-teaches-authentic-leadership)
 
 ---
 
