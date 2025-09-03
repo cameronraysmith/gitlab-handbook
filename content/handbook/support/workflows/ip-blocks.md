@@ -5,7 +5,7 @@ category: GitLab.com
 subcategory: Troubleshooting
 ---
 
-Users of GitLab.com can find that their IP address has been blocked due to rate limiting. Currently, rate limit parameters on GitLab.com are best described on the [GitLab.com settings docs page](https://docs.gitlab.com/user/gitlab_com/#gitlabcom-specific-rate-limits). The single source of truth for rate limiting on GitLab.com exists in our [infrastructure rate limiting documentation](../../../engineering/infrastructure/rate-limiting/). This page is intended to help Support Engineers troubleshoot issues related to rate limits and IP blocks.
+Users of GitLab.com can find that their IP address has been blocked due to rate limiting. Currently, rate limit parameters on GitLab.com are best described on the [GitLab.com settings docs page](https://docs.gitlab.com/user/gitlab_com/#account-and-limit-settings). The single source of truth for rate limiting on GitLab.com exists in our [infrastructure rate limiting documentation](../../../engineering/infrastructure/rate-limiting/). This page is intended to help Support Engineers troubleshoot issues related to rate limits and IP blocks.
 
 ## Responding
 
