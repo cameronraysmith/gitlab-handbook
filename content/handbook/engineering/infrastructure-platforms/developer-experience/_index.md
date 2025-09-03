@@ -5,13 +5,7 @@ description: "The Developer Experience section is focused on improving the devel
 
 ## Mission
 
-Our mission is to empower developers to focus on innovation, build, and deliver high-quality products to our customers. We aim to achieve this through:
-
-1. State-of-the-art developer tooling.
-2. Robust and reliable test infrastructure.
-3. Data-driven analysis for informed decision-making.
-4. Streamlined release and test governance to ensure consistency, compliance, and quality across the development lifecycle.
-5. Continuous performance profiling.
+Accelerate GitLab's engineering velocity while elevating quality standards by connecting teams, tools, and insights into a cohesive development ecosystem that works for everyone.
 
 ## Team Structure
 
@@ -24,6 +18,7 @@ graph TD
     DE[Developer Experience group]
     click DE "/handbook/engineering/infrastructure-platforms/developer-experience"
 
+    DE --> AP[API]
     DE --> DA[Development Analytics]
     click DA "/handbook/engineering/infrastructure-platforms/developer-experience/development-analytics"
     DE --> DT[Developer Tooling]
@@ -40,45 +35,65 @@ graph TD
 
 ### Management team
 
-{{< team-by-manager-role role="Director, Test Platform" >}}
+{{< member-and-role-by-gitlab "amyphillips" "pjphillips" "mgamea" "ndenisenko" >}}
 
-### Individual contributors
+### Teams
+
+#### API
+
+The following people are members of the [API group](api):
+
+{{< team-by-manager-slug manager="amyphillips" team="Developer Experience:API(.*)" >}}
+
+#### Development Analytics
 
 The following people are members of the [Development Analytics group](development-analytics):
 
-{{< team-by-manager-slug "ghosh-abhinaba" >}}
+{{< team-by-manager-slug manager="pjphillips" team="Development Analytics(.*)" >}}
+
+#### Developer Tooling
 
 The following people are members of the [Developer Tooling group](developer-tooling):
 
 {{< team-by-manager-slug "mgamea" >}}
 
+#### Feature Readiness
+
 The following people are members of the [Feature Readiness group](feature-readiness):
 
-{{< team-by-manager-slug "ksvoboda" >}}
+{{< team-by-manager-slug manager="pjphillips" team="Feature Readiness(.*)" >}}
+
+#### Performance Enablement
 
 The following people are members of the [Performance Enablement group](performance-enablement):
 
-{{< team-by-manager-slug "ksvoboda" >}}
+{{< team-by-manager-slug manager="ndenisenko" team="Performance Enablement(.*)" >}}
+
+#### Test Governance
 
 The following people are members of the [Test Governance group](test-governance):
 
-{{< team-by-manager-slug "amyphillips" >}}
+{{< team-by-manager-slug "ndenisenko" >}}
 
 ## Project Management
 
-We use epics, issues, and issue/epic boards to organize our work, as they complement each other.
+All work is tracked in epics and issues. We follow the [The Infrastructure Platforms Project Management processes](/handbook/engineering/infrastructure/platforms/project-management/)
 
-The structure of epics, and the responsibilities of the DRI are documented on the [The Infrastructure Platforms Project Management handbook page](/handbook/engineering/infrastructure/platforms/project-management/)
+### Starting a new project
 
-## Weights
+Every project starts with an epic. Follow the [Infrastructure Platforms epic guide](/handbook/engineering/infrastructure/platforms/project-management/#epics)
 
-When estimating work, we use Fibonacci Series for weights and limit the highest number to 8. The definitions are as below:
+- Every project should have a DRI assigned. The DRI is responsible for making decisions, maintainign the epic and issues, and providing the weekly epic status update. 
+- We aim to have more than one person working on each project to allow for knowledge sharing. On prorjects with a single thread of work, we can knowledge share by working across timezones. Talk to your EM about the best way for the team to collaborate on work. 
 
-| Weight      | Description                                                                                                                                                                                |
-|-------------|--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| 1 - Trivial | Simple and quick changes such as typo fixes, test tag updates, or trivial documentation additions                                                                                          |
-| 2 - Small   | Straight forward changes with no underlying dependencies needed, such as new tests that use existing factories or page objects                                                             |
-| 3 - Medium  | Well understood changes with a few dependencies. Few surprises can be expected, such as new tests that require new factories or page objects/components                                    |
-| 5 - Large   | A task that will require some investigation and research, in addition to the above weights, such as tests that need framework level changes which can impact other parts of the test suite |
-| 8 - X-large | A very large task that will require much investigation and research. Pushing initiative level                                                                                              |
-| 13 or more  | Please break the work down further, we do not use weights higher than 8. |
+### Completing a project 
+
+After the planned work is completed, follow the [Infrastructure Platforms guide to finishing a project](/handbook/engineering/infrastructure/platforms/project-management/#when-a-project-is-finished)
+
+## Developer Experience Demos
+
+The DevEx section has internal sync demo calls scheduled for every other week. The goal of the demo calls is to build connections and share knowledge across the entire DevEx grup.
+
+People who want to demo something should add their name to the demo agenda sheet. Demos do not need to be polished or prepared in advance.
+
+Please ping in the [DevEx Slack channel](https://gitlab.enterprise.slack.com/archives/C07TWBRER7H) if you would like to be added to the invite.

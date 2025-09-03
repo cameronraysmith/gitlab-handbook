@@ -5,7 +5,7 @@ description: "Information and processes related to Sustainability and ESG"
 
 ## Quick links
 
-* To learn more about Sustainability at GitLab, please take our ESG Training course available on [LevelUp](https://levelup.gitlab.com/access/saml/login/internal-team-members?returnTo=https://levelup.gitlab.com/learn/course/esg-training) and in the [Handbook](/handbook/legal/esg/esg-training/)
+* To learn more about Sustainability at GitLab, please take our ESG Training course available on [LevelUp](https://levelup.edcast.com/insights/ECL-627ad07b-b21d-4044-a109-34b12e711988) and in the [Handbook](/handbook/legal/esg/esg-training/)
 * Join the [#sustainability-esg](https://gitlab.enterprise.slack.com/archives/CPWSJBCDP) Slack channel to follow along for updates, ask questions and provide feedback
 * Customer asking ESG-related questions? Follow the steps outlined in the [Requesting Support with Customer ESG Questions](#requesting-support-with-customer-esg-questions) section below
 * [Sustainability Programs](#esg--sustainability-programs)
@@ -55,7 +55,6 @@ The purpose of the advisory committee is to create cross-functional alignment on
 * Brian Robins (Egroup)
 * Stacy Cline (ESG)
 * Kim Buncle (ESG)
-* Kelsey Turcotte (Investor Relations)
 * Lisa Boughner (Communications)
 * Amie Bright (Marketing)
 * Billy Stallings (Marketing)
@@ -72,10 +71,11 @@ The purpose of the advisory committee is to create cross-functional alignment on
 
 ### Compliance & Reporting
 
-Like all functions at GitLab, transparency is a core focus. Every year GitLab publishes an annual ESG report where we share our approach to managing our key ESG focus areas, provide updates on programs and policies, achievements to date, metrics and targets, and plans for the future.
+Like all functions at GitLab, transparency is a core focus. Every year GitLab publishes an annual sustainability report where we share our approach to managing our key sustainability focus areas, provide updates on programs and policies, achievements to date, metrics and targets, and plans for the future.
 
-* [FY23 ESG Report](/handbook/legal/esg/fy23-esg-report/)
+* [FY25 Sustainability Report](https://res.cloudinary.com/about-gitlab-com/image/upload/v1753130195/cbvd3rruki1ahfl0l9ur.pdf)
 * [FY24 ESG Report](/handbook/company/esg/)
+* [FY23 ESG Report](/handbook/legal/esg/fy23-esg-report/)
 
 The Sustainability team works cross-functionally to prepare GitLab for compliance with ESG regulations.
 
@@ -115,6 +115,16 @@ Our sustainable procurement program includes the following initiatives:
 * Provide resources and training to team members responsible for supplier selection on our new expectations of suppliers, aligned with applicable laws.
 
 We look forward to sharing updates on this new initiative.
+
+#### GreenDevOps
+
+The Green DevOps Working Group at GitLab aims to embed sustainability throughout the software development lifecycle to reduce environmental impact while unlocking operational and business value. 
+
+Its core objectives include lowering carbon emissions and energy use, integrating green practices into business processes, enhancing customer capabilities to meet regulatory and sustainability goals, and positioning GitLab as a leader in sustainable DevOps and green software.
+
+Workstreams address areas such as cloud sustainability, CI/CD energy consumption tracking and reduction, community innovation and engagement, sustainable AI and procurement, and reporting. Each workstream is led by the Sustainability team and the relevant functional team member. 
+
+Customers who are interested in providing insights and feedback on sustainability features are encouraged to contact the Sustainability Team at esg@gitlab.com for more information.
 
 ### GiveLab
 
@@ -190,7 +200,7 @@ Team member participation is voluntary, should not interfere with work commitmen
 
 #### How to Request Volunteer Time Off
 
-Team Members taking time off to volunteer should communicate time off in advance with their manager. To request volunteer time off, follow the [Paid Time Off](/handbook/people-group/paid-time-off/#paid-time-off) procedures outlined in our handbook and reach out to People Connect via HelpLab should you have any concerns. A step-by-step guide on how to request paid time off can be found [here](https://docs.google.com/document/d/1CZvTbPfvCOHDqA9riifMNNN0wsZyaxIql14cj_M5TK8/edit?tab=t.0). Note that volunteer time off should be used towards acceptable volunteer activities and in adherence with our [GitLab Philanthropy Policy](/handbook/legal/philanthropy-policy/).
+Team Members taking time off to volunteer should communicate time off in advance with their manager. To request volunteer time off, follow the [Paid Time Off](/handbook/people-group/paid-time-off/#paid-time-off) procedures outlined in our handbook and reach out to People Operations via HelpLab should you have any concerns. A step-by-step guide on how to request paid time off can be found [here](https://docs.google.com/document/d/1CZvTbPfvCOHDqA9riifMNNN0wsZyaxIql14cj_M5TK8/edit?tab=t.0). Note that volunteer time off should be used towards acceptable volunteer activities and in adherence with our [GitLab Philanthropy Policy](/handbook/legal/philanthropy-policy/).
 
 #### Expenses and Reimbursements for Participation
 

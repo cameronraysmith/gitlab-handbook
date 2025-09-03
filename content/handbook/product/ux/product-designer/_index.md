@@ -48,7 +48,7 @@ As a Product Designer, a key part of your role is to lead and facilitate idea ge
 - **Conduct problem validation research**: Collaborate with Product Managers and UX Researchers to prioritize a round of [problem validation research](/handbook/product/ux/ux-research/problem-validation-and-methods/). Engage with customers to understand their challenges, what disrupts their productivity, and what keeps them up at night.
 - **Discover unknown pain points**:
   - Use [Dovetail](/handbook/product/ux/dovetail/) to analyze data, collaborate on insights, and access our current research repository.
-  - Use [Chorus.ai](https://www.chorus.ai/) to search and listen to sales call recordings and transcriptions for insights.
+  - Use [Gong](https://www.gong.io/) to search and listen to sales call recordings and transcriptions for insights.
   - Explore [Zendesk](https://gitlab.zendesk.com/agent/) to identify existing problems, though it may require effort to parse through tickets due to non-optimial categorization for UX purposes.
 
 For access instructions to Dovetail, Zendesk and Chorus.ai, refer to the relevant guides.
@@ -174,7 +174,7 @@ We prioritize [asynchronous](/handbook/values/#bias-towards-asynchronous-communi
 
 #### Who to include in design reviews
 
-Deteermining who to include in a design review can be challenging. Here are some guidelines:
+Determining who to include in a design review can be challenging. Here are some guidelines:
 
 - **Stage group**: Your Product Manager, Engineering Manager, Frontend Engineers, and Product Design Manager should always have opportunities to review and provide feedback. Include them in the issue for ongoing collaboration.
 - **Designers**: Engage peer designers within your Section at any phase of the design process.

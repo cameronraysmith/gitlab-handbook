@@ -9,20 +9,20 @@ We have features and requests that are being addressed and considered as part of
 
 | Feature                                                                | Status          | Notes    |                                                                                   
 |:---------------------------------------------------------------------- |:----------------|:-------------------------------------------------------------------------------------------------|
-|Local Repository using Markdown. Sync Repository                        | Investigating   | [Feature Request 364](https://gitlab.com/gitlab-com/gl-security/corp/cust-support-ops/issue-tracker/-/issues/364)                                                                          |
+|Local Repository using Markdown. Sync Repository                        | FUTURE.         | [364](https://gitlab.com/gitlab-com/gl-security/corp/cust-support-ops/issue-tracker/-/issues/364)                                                                          |
 |Add Internal comments to articles. Currently dont have a way to add.    | Investigating   | [Issue 6883](https://gitlab.com/gitlab-com/support/support-team-meta/-/issues/6883)              |
 |Update Search Fitlers /streamline. Default to Knowledge articles.       | Investigating   | To be built out                                                                                  |
-|Add Published articles to Slack. Provides notification of published     | Change Requested| [6925](https://gitlab.com/gitlab-com/support/support-team-meta/-/issues/6925)                    |
-|US Government knowledge articles. Provide process for how to add        | In Process      | [6886](https://gitlab.com/gitlab-com/support/support-team-meta/-/issues/6886)                    |
+|Add Published articles to Slack. Provides notification of published     | Unsupported.    | [6925](https://gitlab.com/gitlab-com/support/support-team-meta/-/issues/6925)                    |
 |Article suggestions in articles (aligned with comments. Need process)   | Investigating   | [Issue 6886](https://gitlab.com/gitlab-com/support/support-team-meta/-/issues/6886)              |
-|Article Review process for relevancy. Ensures articles are up to date   | Investigating   | [6888](https://gitlab.com/gitlab-com/support/support-team-meta/-/issues/6888)                    |
-|Content Standards. Formatting, Links work, spelling, etc.               | Investigating   | [Issue 6887](https://gitlab.com/gitlab-com/support/support-team-meta/-/issues/6887)              |
+|Article Review process for relevancy. Ensures articles are up to date   | Champions       | [6888](https://gitlab.com/gitlab-com/support/support-team-meta/-/issues/6888)                    |
 |Add Knowledge Base training to the Support Training                     | Investigating   | TBD                                                                                              |
-|Draft article created automatically by a button/api -no touch by SE.    | Invesitgating   | [6926](https://gitlab.com/gitlab-com/support/support-team-meta/-/issues/6926)                    |
+|Draft article created automatically using AI/Resolved ticket            | Invesitgating   | [6926](https://gitlab.com/gitlab-com/support/support-team-meta/-/issues/6926)                    |
 |Add Troubleshooting information to Knowledge articles                   | In Discussion   | in discussion with Diana Logan and David Tuan.                                                   |
 |Additional layout changes for second layer of knowledge articles.       | In Progresss    | [6936](https://gitlab.com/gitlab-com/support/support-team-meta/-/issues/6936)                    |
+|Knowledge Articles addded as a source to DuoChat                        | In process.     | aligned with Dasha - November Timeframe                                                          |
+|Ticket Deflection Page Updates - Doc First/KB First changes             | Investigrationg | TBD                                                                                              |
 
-Note: For a more Detailed outline of these features read more about them [Feature and Status Phase 2](https://docs.google.com/presentation/d/1flmNz8K6SF5JLMFSFSV00v3lt1Z53UtuH3FgHtNQJEc/edit?slide=id.g35224d618b1_0_0#slide=id.g35224d618b1_0_0) 
+**Note** For a more Detailed outline of these features read more about them [Feature and Status Phase 2](https://docs.google.com/presentation/d/1flmNz8K6SF5JLMFSFSV00v3lt1Z53UtuH3FgHtNQJEc/edit?slide=id.g35224d618b1_0_0#slide=id.g35224d618b1_0_0) 
 
 ### This table provides an overview of what has been **COMPLETED**
 
@@ -39,6 +39,10 @@ Note: For a more Detailed outline of these features read more about them [Featur
 |What are we working on for SWIR. Provide more updates weekly            | Completed June 2025        |
 |KCS Dashboard Metrics (ZenDesk Guide)                                   | Completed June 2025        |  
 |Add Technical Reviwers to the Skills by Subject Page                    | Completed June 2025        |
+|Assign Knowledge Champion from Support Stable Counterpart               | Completed August 2025      |
+|US Government knowledge articles.                                       | Completed August 2025      |
+|Add Knowledge base link to Community Resources                          | Completed August 2025      |
+|Level Up Training to be built around knowledge creation/Review/Etc.     | Completed August 2025      |
 
 Interested in the Knowledge Management Roadmap?
 

@@ -43,7 +43,7 @@ environment, please complete the
 
 #### Documentation Merge Requests
 
-- Follow the [docs MR guidelines](https://docs.gitlab.com/development/documentation/#merge-requests-for-gitlab-documentation) as you create the MR
+- Follow the [docs MR guidelines](https://docs.gitlab.com/development/documentation/) as you create the MR
 - In the MR Description, be sure to include a link to any relevant ticket or issue
 - Add appropriate labels:
   - documentation (the template should be automatically adding this label, but check to make sure).
@@ -67,7 +67,7 @@ environment, please complete the
   - In Support, you might use the post-merge review option if you have an urgent docs MR, such as when we need to publish a docs fix as soon as possible.
   - If it's in the "Troubleshooting section" of any page, follow the guidelines except assign to a support manager who is online who will do a quick review and merge.
   - If it's not, then depending on how quickly you need it, share it in the [#docs Slack channel](https://gitlab.slack.com/archives/C16HYA2P5) asking anyone there to review and merge ASAP. This does not require a post-merge review, as it involves a TW review.
-- Read about [docs deploy](https://docs.gitlab.com/development/documentation/site_architecture/#deploy-the-docs-site). The key thing is to note how often docs are deployed.
+- Read about [docs deploy](https://docs.gitlab.com/development/documentation/site_architecture/deployment_process/). The key thing is to note how often docs are deployed.
   - Optionally, read the rest of the [site architecture information](https://docs.gitlab.com/development/documentation/site_architecture/) to learn how the docs site is built.
 - Also remember to not take feedback personally - we all want the documentation to be accurate and easy to follow, so all feedback from the tech writers will be with this goal in mind!
 

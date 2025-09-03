@@ -15,7 +15,7 @@ For web requests the current organization will be determined in the following or
 
 1. Path params. E.g. `/o/my-org/my-group`, `/my-group/my-project`
 1. Header field
-1. Session variable storing current organization id.
+1. Users Home Organization
 1. The default organization (ID = 1).
 
 ### Path Params
@@ -37,15 +37,11 @@ For example:
 - Frontend JavaScript automatically includes the context in AJAX/API calls
 - Maintains consistent context during interactive sessions
 
-### Session Variable
+### Users Home Organization
 
-- User's last accessed organization stored in session
-- Used for generic pages without explicit resource context
-- Defaults to User's home organization when no context is available
+Every user belongs to one Organization. This organization is known as the Home Organization.
 
-The session variable will assist to disambiguate on pages such as `/explore` and will reduce the roadmap to dogfooding.
-We don't consider session variable usage a long term solution because it will break browser tab usage, and HTTP GET requests won't be idempotent breaking bookmarks and sharing of links.
-Features that depend on the session variable will be considered incomplete until they are scoped appropriately.
+Used as a fallback for any ambiguous authenticated request.
 
 ### The Default Organization
 

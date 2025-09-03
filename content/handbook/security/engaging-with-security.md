@@ -125,10 +125,9 @@ the triage process:
     impacts GitLab operations.
   - `~dependency update` if issue is related to updating to newer versions of the dependencies GitLab requires.
   - `~featureflag::` scoped labels if issue is for a functionality behind a feature flag
-- Issues that contain customer specific data, such as private repository contents,
-should be assigned `~keep confidential`. If possible avoid this by linking
-resources only available to GitLab team member, for example, the originating
-ZenDesk ticket. Label the link with `(GitLab internal)` for clarity.
+- Some issues should be assigned `~keep confidential`. These issues include: 
+  - Issues that contain customer specific data, such as private repository contents, should be assigned `~keep confidential`. If possible avoid this by linking resources only available to GitLab team member, for example, the originating ZenDesk ticket. Label the link with `(GitLab internal)` for clarity.
+  - Issues that contain information or relate to another wider initiative that fixes a larger problem but cannot be disclosed yet  
 
 Occasionally, data that should remain confidential, such as the private
 project contents of a user that reported an issue, may get included in an
@@ -136,7 +135,7 @@ issue. If necessary, a sanitized issue may need to be created with more
 general discussion and examples appropriate for public disclosure prior to
 release.
 
-For review by the Application Security team, @ mention `@gitlab-com/gl-security/product-security/appsec`.
+For review by the PSIRT, @ mention `@gitlab-com/gl-security/product-security/appsec/psirt-group`.
 
 For more *immediate* attention, refer to [Engaging security on-call](/handbook/security/security-operations/sirt/engaging-security-on-call/).
 

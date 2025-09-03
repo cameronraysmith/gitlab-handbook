@@ -60,7 +60,7 @@ Team members who have the skills necessary to succeed in their current role but 
 - Unprofessional behavior, actions or communication towards fellow team members
 - Undesirable behavior that impedes the success of another Team member, Team or GitLab as a whole
 
-If a manager or any team member witnesses or is made aware of any team member behavior that violates our [Code of Conduct](https://ir.gitlab.com/static-files/7d8c7eb3-cb17-4d68-a607-1b7a1fa1c95d) they should immediately reach out to Team Member Relations at `teammemberrelations@gitlab.com`.
+If a manager or any team member witnesses or is made aware of any team member behavior that violates our [Code of Conduct](https://ir.gitlab.com/governance/governance-documents/default.aspx) they should immediately reach out to Team Member Relations at `teammemberrelations@gitlab.com`.
 
 ### Team Member: Discuss Circumstances Immediately With Your Manager
 

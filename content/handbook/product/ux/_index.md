@@ -132,12 +132,6 @@ To understand the specific challenges faced by the UX Department, we hold an asy
 
 {{% product/ux-forum %}}
 
-## UX Week in Review
-
-The [UX Week in Review](https://docs.google.com/document/d/1YCpTr_jXxIe8O8ULBDAJRC3kWD5SzVDdAHptiOYkQEM/edit?tab=t.0#heading=h.9qwiojcv4wzk) is an asynchronous document that includes important updates for everyone in the UX department. This doc is editable by anyone at GitLab and everyone can contribute.
-
-Reminders are sent out weekly in the [#ux](https://gitlab.enterprise.slack.com/archives/C03MSG8B7) Slack channel to add and read updates. UX Managers will receive a monthly reminder in the [#ux_leadership](https://gitlab.enterprise.slack.com/archives/CPQT50BFG) Slack channel to add project updates from across their team.
-
 ## UX Talent Assessment
 
 In UX, we utilize [performance factor worksheets](https://drive.google.com/drive/folders/1KgmIt7Umm0XH2-74jMBpOl67Yko1t2uK) (**🔒 internal only**) as a way to facilitate talent assessment and growth conversations between manager and their direct reports. These worksheets are available in Google Sheets format and the spreadsheets include tabs for a mid-year and year-end review, as well as a tab to list Achievement, Strengths, and Opportunities throughout the year.

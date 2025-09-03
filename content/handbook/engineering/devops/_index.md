@@ -14,63 +14,47 @@ Develop our technical, diverse and global team to drive results that support our
 
 GitLab's unique way of working asynchronously, handbook first method, utilization of the product we develop and clear focus on our values enables very high productivity. We focus on constantly improving quality, usability and reliability of our product to reach maximum customer satisfaction. Community contributions and customer interactions rely on efficient and effective communication. We are a data-driven, customer experience first, open core organization delivering one secure, reliable, world leading DevSecOps platform. Join us in setting new standards, driving innovation, pushing the boundaries of DevSecOps, and consistently delivering exceptional results for our customers.
 
-### Fostering High-Performing Teams for Efficient Execution
+### We make complex workflows simple and intuitive
 
-In today's competitive landscape, GitLab's success hinges on our ability to build and maintain high-performing teams capable of efficient and rapid execution.
+We **are** the platform advantage -- we deliver unmatched DevOps acceleration and efficiency, like in the case of [Siemens](https://about.gitlab.com/customers/siemens/) bringing together 20,000 fragmented developers and growing that to 40,000 through the application of our product. Our product scales seamlessly from startups with simple needs to enterprises with advanced CI/CD workflows and complex repository management. Our solutions reduce time-to-market and our reliability enables teams to focus on innovation, not maintenance. 
 
 #### Key Focus Areas
 
-1. **Team Optimization**
-   - Enhance communication and leadership within groups
-   - Implement efficient processes
-   - Develop situational awareness across teams
-   - Promote continuous upskilling towards group needs and/or the wider engineering division
+1. **Having a rock-solid foundation**
+   - Moving from reactive (bug burndowns) to proactive (pushing scalability boundaries)
+   - Raising the quality bar to deliver Enterprise-grade quality
+   - Optimizing for golden journeys
 
-2. **Streamlined Delivery**
-   - Identify and fix internal and external bottlenecks
-   - Focus on the swift delivery of results meeting acceptance criteria and general quality bar
-   - Look out for improvements in efficiency by enhancing the product and using all its capabilities
+2. **Competitive Displacement**
+   - Targeted competitive wins in high-value areas
+   - Consolidated workflows and reduced operational complexity
+   - Customer-first mindset
 
-3. **Quad Execution**
-   - Clarify responsibilities within quads
-   - Encourage accountability amongst team members and counterparts
-   - Empower quads to execute independently with a clear vision
-
-4. **Innovation and Creativity**
-   - Encourage research and ingenuity by defining clear paths for delivering promising ideas
-   - Tap into the underutilized creative potential within teams
+3. **Innovation and Creativity**: Positioning GitLab as the premier platform for AI-Native software development:
+   - Contributing to company vision of agentic AI 
+   - Key differentiators
+   - Platform intelligence
 
 We aim to create an environment where high-performing teams can thrive, innovate and execute efficiently, ultimately driving GitLab's competitive edge in the market.
 
-### Connect the Dots! In the Product and Between Teams
+### Having a rock-solid foundation
 
-One of our product's greatest strengths and selling points is its unified platform approach. While we currently offer multiple functionalities within a single product, we should strive to further enhance this advantage by creating stronger connections between these different areas.
+Our approach to quality will evolve in 3 phases, ultimately targeting ease of use, intuitiveness, and usefulness. Top of mind will be [depth and stability](/handbook/engineering/#expand-customer-focus-through-depth-and-stability) in support of our evolved customer base.
 
-To fully leverage this strength, we need to:
+#### 3-phases to Quality
 
-1. Integrate features more seamlessly across the platform
-2. Develop cross-functional capabilities that highlight the benefits of our unified approach
-3. Ensure a consistent user experience throughout the product
-4. Align and reuse foundational implementations across the whole platform
-
-Additionally, it's crucial to improve collaboration at the team level especially to support this part of our mission.
-
-We should:
-
-1. Increase awareness of ongoing projects and initiatives across teams
-2. Share knowledge about new technologies and innovations and how they are applied today
-3. Promote understanding of functionalities in different product areas
-4. Foster greater collaboration between teams throughout the entire engineering organization
-
-### Product with a Customer Focus
-
-We will continue our strong partnership with Product to make GitLab the best, most complete DevSecOps platform on the planet. This coordination and prioritization requires a lot of work and effort to provide the right data and make the right decisions. We will focus on a variety of factors, but top of mind will be our parent department's direction to be [customer focused](/handbook/engineering/#expand-customer-focus-through-depth-and-stability).
-
-### Usability
-
-Millions of customers use GitLab, so UX improvements can have a huge collective impact across all of these individuals. We support this effort both in the product development as well as in our architecture. This includes continued conversion of [Pajamas components](/handbook/product/ux/pajamas-design-system/) in order to continue to improve the performance experienced by users.
-
-Development team members should also constantly suggest and investigate how to improve the overall user experience of the product. These can range from enhancing performance (actual and perceived), suggesting new technologies, solving user experience issues efficiently, etc.
+1. Moving from reactive to proactive quality management
+    - Stabilizing incident response 
+    - Normalizing error budget management
+    - Clearing critical issue backlogs
+2. Raising the quality bar to meet customer expectations
+    - Implementing higher quality standards (99.9% → 8.76 hours of downtime per year)
+    - Delivering the improvements customers have been waiting for
+    - Transitioning from “good enough” to “reliably good”
+3. Optimizing golden journeys and workflows
+    - Identifying and perfecting key user paths
+    - Creating seamless experiences in critical workflows
+    - Organization-wide alignment around experience excellence
 
 ## Organization
 
@@ -124,7 +108,7 @@ Here are some curated resources to get you started:
 
 ### Performance Indicators
 
-To better measure our goals and vision, we are tracking [Performance Indicators here](/handbook/engineering/devops/performance-indicators).
+To better measure our goals and vision, we are tracking [Performance Indicators here](https://internal.gitlab.com/handbook/engineering/devops/performance-indicators).
 
 ### People Processes
 

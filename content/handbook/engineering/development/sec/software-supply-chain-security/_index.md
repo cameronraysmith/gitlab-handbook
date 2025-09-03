@@ -48,7 +48,7 @@ Group priorities are reviewed collaboratively with product counterparts and publ
 
 ### Pipeline Security
 
-{{% member-and-role-by-gitlab "fcatteau" "ahuntsman" "cipherboy-gitlab" "dbiryukov"  "iamricecake" "jmallissery" "mgandres" "srajadas" "sroque-worcel" %}}
+{{% team-by-manager-slug manager="ken.mcdonald" team="Engineer(.+)Software Supply Chain Security:Pipeline Security" %}}
 
 ## Stable Counterparts
 

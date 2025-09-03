@@ -65,7 +65,7 @@ Below are best practices when running a roundtable:
 - Ensure questions are prepared between host and GitLab presenter beforehand to lead the conversations within the session
 - Assign notes of each delegate to list leads for upload onto SFDC
 - Pre-analysis of delegates - check to see if their organization is currently a user of GitLab, whether they're CE or EE customers. This could be a great way to start or dig into deeper conversations with the delegate.
-- Ensure you have familiarised yourself with the [White Glove Event Follow Up process](/handbook/marketing/sales-development/#white-glove-event-follow-up-flows) for this type of event.
+- Ensure you have familiarised yourself with the [White Glove Event Follow Up process](/handbook/marketing/sales-development/#white-glove-event-follow-up-sequences) for this type of event.
 
 ## 3rd Party Events
 
@@ -84,7 +84,7 @@ The SLA for executive meetings is at least 120 in advance of the conference star
 
 #### Executive meetings at conferences run by Corporate Events
 
-This occurs when the Corporate Events team sponsors a large conference and requests that Regional Marketing manage scheduling executive meetings during the event, in a separate meeting room. The Marketing Operations team will set up the conference Marketo program and SFDC campaign, as well as the executive meetings Marketo program and SFDC campaign. Executive meetings does not have its own campaign type and is categorized as a [conference](/handbook/marketing/marketing-operations/campaigns-and-programs/#conference), so the conference progression statuses should be utilized. The overall conference is owned by the Corporate Events team, but Marketing Ops will set up the executive meetings as owned by Regional Marketing.
+This occurs when the Corporate Events team sponsors a large conference and requests that Regional Marketing manage scheduling the executive meetings during the event (in a separate meeting room). The Marketing Operations team will set up the main conference Marketo program and SFDC campaign for the Corporate Events team. The FMC will set up the executive meetings Marketo program and SFDC campaign. The FMC will then nest the Marketo program in the folder that was created by Marketing Ops, and add the SFDC campaign as a child campaign to the parent campaign created by Marketing Ops. Executive meetings do not have their own campaign type and they are categorized as a [conference](/handbook/marketing/marketing-operations/campaigns-and-programs/#conference), so the FMC will make sure the conference campaign type is indicated in Allocadia and the FMM will utilize the conference progression statuses for the lead list. The overall conference is owned by the Corporate Events team, but Regional Marketing owns the executive meetings.
 
 #### Executive meetings at conferences run by Regional Marketing
 
@@ -199,7 +199,7 @@ Not every field event or lead are the same. There will be times when meeting/sca
 `High Priority` leads: There are situations where GitLab leadership wants extra attention placed toward a prospective lead/account, assuming the right criteria is met for that lead/account. These leads are referred to as `High Priority` and utilize the `high priority` process. This label not only means its namesake, but it also means the lead will circumvent our normal lead routing and MQL processes to be sent immediately to SDR/BDR for strategic outreach. There are a few reasons why a lead would be marked as `High Priority`, but for this particular handbook page there are two primary definitions to focus on:
 
 - **High Priority Campaign**: This lead was acquired during a `high priority` event. While strategizing for the quarter and year, Sales and Marketing leadership discuss what upcoming field events will be important based on GitLab's current and future goals. If a field event is determined to fit the criteria, all leads collected from this event will be marked as `high priority` and quickly routed for follow up. Leadership will communicate what campaigns qualify
-- **White Glove**: A white glove lead needs strategic outreach and will involve the [SDR, Account Executive and maybe more](/handbook/marketing/sales-development/#white-glove-event-follow-up-flows). Generally, these leads were highly engaged in conversation about GitLab, have detailed event notes about the engagement and or were engaged with specific GitLab team members during the event. White glove leads can exist within a high priority campaign, so use best judgement on which label is most appropriate between the two
+- **White Glove**: A white glove lead needs strategic outreach and will involve the [SDR, Account Executive and maybe more](/handbook/marketing/sales-development/#white-glove-event-follow-up-sequences). Generally, these leads were highly engaged in conversation about GitLab, have detailed event notes about the engagement and or were engaged with specific GitLab team members during the event. White glove leads can exist within a high priority campaign, so use best judgement on which label is most appropriate between the two
 
  Recording `high priority` status for either of these types is simple and included in the spreadsheet used for [self-service list uploads](/handbook/marketing/marketing-operations/automated-list-import/#data-cleaning-instructions) under the `High Priority Reasons?` column - as a dropdown option. The reason feeds into Marketo's `High Priority Reason temp` field, which [then processes](https://engage-ab.marketo.com/?munchkinId=194-VVC-221#/classic/SC56504A1ZN19) the lead for early lead routing.
 
@@ -474,21 +474,25 @@ If a registrant is having issues registering for an event on a GitLab landing pa
 - If they have not already, have them try registering utilizing Chrome.
 - Have them try registering using Incognito Mode.
 
-## Owned Tactics that Involve Collecting Addresses
+## Tactics that Involve Customer PII
 
 There are times that Field Marketing will run campaigns that involve building a landing page in Marketo in order to collect addresses for shipping swag. Examples of these instances are a 5k run, GitLab-hosted tasting event, direct mail campaigns, etc. When collecting addresses, please follow the below instructions for ensuring PII compliancy.
 
-## Landing Page Verbiage
+### Landing Page Verbiage
 
 When collecting addresses on our Marketo landing pages, make sure to always include the following verbiage on the page - `By giving us your address, you are giving us permission to mail items to your home or office. We will not use this data for any other purposes.`
 
-## Pulling Addresses for Swag Sends
+### Pulling Addresses for Swag Sends
 
 Please note that due to PII compliancy, addresses collected in Marketo landing pages are not synced to SFDC. As a result, Marketing Ops support is required to pull the address list from Marketo (Field Marketing does not have this level of access in Marketo).
 
-## Removing PII from Marketo
+### Removing PII from Marketo
 
 Once the report is downloaded (or the event/tactic has ended and all swag has been sent), Marketing Ops will then also delete the PII information directly in Marketo. To request this support, please review [this page](/handbook/marketing/marketing-operations/marketo/#list-exports) and open an [export request issue](https://gitlab.com/gitlab-com/marketing/marketing-operations/-/issues/new?issuable_template=export_request) to specify when a list pull and PII deletion is needed. Also remember to delete PII from any order spreadsheets once swag has shipped.
+
+### PII Compliancy Timeline
+
+Please remember to delete all customer PII within 90 days of an event (inlcuding lead list spreadsheets).
 
 ## Field Marketing Swag
 
@@ -909,9 +913,9 @@ The below epic is for tracking venues we would like to utilize for future events
 | Region | FM DRI | GitLab User ID | Slack Channel |
 | ------ | ------ | -------------- | ------------- |
 | AMER - FinServ | Beth Parker | `@BParker` | |
-| AMER - Northeast and Southeast| Jonathan Santiago  | `@JonathanSanti`  | |
+| AMER - Northeast and Southeast| Amy Moy | `@amoy1`  | | 
 | AMER - North and Canada  | Julie Wyatt | `@Julie Wyatt` | |
-| AMER - West Coast and Southwest |  Amy Moy | `@amoy1` | |
+| AMER - West Coast and Southwest |  Em Liberato  | `@eliberato` | |
 | AMER - LATAM  |  Amy Moy | `@amoy1` | |
 | AMER - Public Sector | Annatasia DeAngelis and Micaila Gardiner |  `@adeangelis1` `@micailagardiner` | |
 | APJ - APAC/ANZ | Kate Baker | `@kbaker4` | |
@@ -1046,9 +1050,9 @@ The complete list of Marketing Channel Partners are identified in SFDC [here](ht
 | Region | FMM | ESM |
 | ------ | ------ | -------------- |
 | AMER FinServ| Beth Parker | Jay Bahar |
-| AMER Northeast and Southeast| Jonathan Santiago | Jay Bahar |
+| AMER Northeast and Southeast| Amy Moy | Jay Bahar |
 | AMER North and Canada | Julie Wyatt | Jay Bahar |
-| AMER West Coast | Amy Moy | Lisa Cartagena |
+| AMER West Coast | Em Liberato | Lisa Cartagena |
 | AMER Public Sector | Annatasia DeAngelis and Micaila Gardiner | David LaTour |
 | AMER LATAM | Amy Moy | Rodrigo Rios |
 | APJ APAC | Kate Baker and Catherine Chien | SJ Lim |
@@ -1643,19 +1647,18 @@ You will be notified via the Geekbot plug in on slack at 9 AM your local time on
 
 ## Out of Office Process
 
-We follow the processes documented in the [Communicating your time off section](/handbook/people-group/paid-time-off/#communicating-your-time-off) of our handbook page.
+We follow the processes documented in the [Communicating your time off section](/handbook/people-group/paid-time-off/#communicating-your-time-off) of our handbook page. Please follow the below instructions.
 
-Specifically:
-
-1. Add your OOO to [Workday](/handbook/people-group/paid-time-off/#workday)
-1. Notify both your manager and the person covering for you that you will be out of the office. Make sure the person covering for you has details for items to watch or take care of for you while you are OOO.
-1. Add an OOO message for your email. Please ensure you are including a DRI in your OOO email response for people outside the company to contact.
-1. Turn on [Google Calendar's "out of office" setting](https://support.google.com/calendar/answer/7638168?hl=en) (scroll down to "Show when you're out of office") to create an out of office event that will automatically decline new and existing meetings for you. Or, please ensure to manually cancel/decline/reschedule any meetings if you will not be in attendance.
-1. Add an OOO to your Slack profile (this will occur automatically when you submit your OOO to Workday). If you're traveling for an event and not necessarily on PTO/vacation, please ensure you are manually updating your Slack status accordingly.
-1. If your time off was added in Workday, Time off by Deel in Slack will prompt you to add a delegate who will be covering for you. Please fill in this information so it's clear in Slack who people can contact in your absense.
-1. Add an OOO to your GitLab profile and mark yourself as `busy`
-1. If you work in ZIP, please assign assign a delegate by going to ZIP - Settings - Personal Settings - Out of Office.
-1. If you work in Coupa, please [assign a delegate in Coupa](/handbook/business-technology/enterprise-applications/guides/coupa-guide/#how-to-add-a-delegate-in-coupa) so you will not hold approvals while you're enjoying your time off.
+1. WORKDAY: Add your OOO to [Workday](/handbook/people-group/paid-time-off/#workday)
+1. COVERAGE: Notify both your manager and the person covering for you that you will be out of the office. Make sure the person covering for you has all important details needed while you are away.
+1. GMAIL: Add an OOO message for your email. Please ensure you include the contact information of the person covering for you.
+1. ASANA: Go to your Asana settings and toggle on `Set Out of Office` and fill in OOO dates. Then, go to the `About Me` section and specify the dates you are OOO and who can be contacted as your backup support for any reviews, approvals, etc.
+1. GOOGLE CALENDAR: Turn on [Google Calendar's out of office setting](https://support.google.com/calendar/answer/7638168?hl=en) (scroll down to "Show when you're out of office") to create an out of office event that will automatically decline new and existing meetings for you. Or, please ensure to manually cancel/decline/reschedule any meetings if you will not be in attendance.
+1. SLACK: When you submit your OOO through Workday, an OOO notification will automatically be added to your Slack the days you are out. If you're traveling for an event and not necessarily on PTO/vacation, please ensure you are manually updating your Slack status accordingly. If your time off was added in Workday, Time off by Deel in Slack will also prompt you to add a delegate who will be covering for you. Please fill in this information so it's clear in Slack who people can contact in your absense.
+1. GITLAB: Add an OOO to your GitLab profile and mark yourself as `busy`
+1. ZIP: If you work in ZIP, please assign a delegate by going to ZIP - Settings - Personal Settings - Out of Office
+1. COUPA: If you work in Coupa, please [assign a delegate in Coupa](/handbook/business-technology/enterprise-applications/guides/coupa-guide/#how-to-add-a-delegate-in-coupa) so you will not hold approvals while you're enjoying your time off.
+1. MDF: If you are an MDF approver, please see handbook details [here](/handbook/marketing/channel-marketing/#pto-process-for-mdf-request-approvers).
 
 ## Field Marketing MR process
 

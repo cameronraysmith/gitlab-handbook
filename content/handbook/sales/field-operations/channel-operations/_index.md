@@ -186,7 +186,7 @@ Sales Reps and/or Renewal Managers are [responsible for quoting](/handbook/sales
 
 Creating a partner quote is **very similar** to the process of creating a direct customer quote. There are **only a few minor differences** when quoting via partners, which are documented in the following Deal Desk handbook sections:
 
-- [One-Tier Reseller Direct quotes](/handbook/sales/field-operations/sales-operations/deal-desk/#standard-partnerreseller-quotes)
+- [One-Tier Reseller Direct quotes](/handbook/sales/field-operations/sales-operations/deal-desk/)
 - [Two-Tier Distributor quotes](/handbook/sales/field-operations/sales-operations/deal-desk/#distributor-quotes)
 - [MSP quotes](/handbook/sales/field-operations/sales-operations/deal-desk/#msp-quotes)
 
@@ -794,7 +794,7 @@ The partner will be prompted to input basic company information that will auto-f
 
 - The GitLab Ecosystem Program provides partners with set discounts based on their program status and whether or not there is an active deal registration.
 - At least one partner employee must complete the GitLab Foundations for Partners training for the partner to qualify for deal registration and program discounts.
-- GitLab employees can access the [partner discount guidance here](https://docs.google.com/document/d/1qiT_2EsnL20c4w0hyZ_CGaJQIzj8CSCsHERoR80cwws/edit?usp=sharing)
+- GitLab employees can access the [partner discount guidance here](https://gitlab.highspot.com/items/672950b937a5d0282b99cb96?lfrm=shp.0#1)
 - Partners can find the discount table in the Asset Library on the [GitLab Partner Portal](https://partners.gitlab.com/).
 
 ## Channel Partner Price Files
@@ -814,7 +814,7 @@ Distributor and Reseller partners can access the [Partner Portal](https://partne
 
 When sharing a Channel Price File with a partner (either a distributor or reseller), please do NOT share the Channel Price File folder or file location. To share a price file, please direct the distributor or partner to log into the Partner Portal, select Asset Library in the menu and search “Price File”. The partner will be able to access and download their most up-to-date Channel Price File via this route.
 
-Price Files for internal use can be found [in this folder](https://drive.google.com/drive/folders/1L-wxZmmIOA4DiOX7vZnOpBsiyBaxVr6S).
+Price Files and an Ecosystem Discount Calculator for internal use can be found [in this folder](https://drive.google.com/drive/folders/1L-wxZmmIOA4DiOX7vZnOpBsiyBaxVr6S).
 
 ## Price File Update Process
 
@@ -832,7 +832,7 @@ The following departments/people will be tagged for gathering this information:
 The following departments/people will be tagged for FYI/Additional Input:
 
 - **Ecosystem Operations:** Marcella Summers
-- **Partner Programs**: David Forsch
+- **Partner Programs**: Ed Cepulis
 - **Deal Desk**: Jesse Rabbits
 - **PubSec Channel**: Pilar Meija
 - **Business Technology**: Caroline Swanson
@@ -871,6 +871,25 @@ Dashboard Features:
 - The `Regional Scorecard` provides certification counts by badge, and by partner and user. You can drill down by country, quarter, and badge.
 - The `PSE Vouchers Used` tab lists partner PSE voucher codes and expiration dates
 - The `PSP Eligibility` tab provides visibility into each partners PSP and compliance status
+
+## Partner Account Mapping 
+
+Our Cloud and Resale partner reps often request joint account mapping with their ESM to identify shared accounts in their territories. The following steps can be used to request an account mapping data pull.
+
+1. ESM or Partner completes the [Account Mapping Template](https://docs.google.com/spreadsheets/d/1DrKmck-8B0hlXFerblB99odU6z9VBUewh3NBPPdTooc/edit?gid=0#gid=0) and sends it to the GitLab ESM.  Account Name and Domain (Columns A-B) are required for the account mapping tool to render results.
+
+2. ESM sends the account mapping template to #global-ecosystem-programs-ops to request a partner mapping data run. 
+
+3. Ecosystem Specialist runs the account mapping template through the [Confidential] [Internal DI Only] Account Mapping 2026 sheet. This doc is only visible to the ecosystem specialist team due to SAFE requirements. 
+
+4. Ecosystem Specialist will copy the results onto two docs:
+
+   - A standalone g-sheet doc that can be shared with the hyperscaler account rep.
+   - The master [INTERNAL ONLY] Account Mapping Results sheet. This is an internal-only view of all account mapping requests. A new tab will be created for each request with the naming convention MM/DD/YY - [Requestor].
+
+5. Ecosystem Specialists will clear the Account Mapping Template and Account Mapping sheet so they are ready for the next user.
+
+6. ESM will share the results with their account rep.
 
 ## Partner Insights
 
@@ -1025,7 +1044,7 @@ Carahsoft's DSOR (Distributor Seller of Record) Program is a partner program des
 
 For deals transacting through the Carahsoft DSOR program, the quote should reflect a normal two-tier channel transaction where the `Distributor` = "Carahsoft Technology Corporation" and `Resale Partner` = the reseller working the opportunity. For more information/instructions on quoting two-tier distribution deals, please refer to [this Deal Desk handbook section](/handbook/sales/field-operations/sales-operations/deal-desk/#distributor-quotes).
 
-To recognize and properly compensate these transactions, please ensure the `CPPO or DSOR Partner` field = "Amazon Web Services" on the opportunity record. Please chatter Chris Novello or Pilar Meija on your DSOR opportunity so they can review the opportunity and update the `CPPO or DSOR Partner` field.
+To recognize and properly compensate these transactions, please ensure the `CPPO or DSOR Partner` field = "Amazon Web Services" on the opportunity record. Please chatter David La Tour or Pilar Meija on your DSOR opportunity so they can review the opportunity and update the `CPPO or DSOR Partner` field.
 
 ### IBM (OEM) Partner Requests & QTC Process
 

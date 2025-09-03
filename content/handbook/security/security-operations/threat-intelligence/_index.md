@@ -128,10 +128,6 @@ Monitoring these metrics helps us continually refine our services, prioritize hi
 
 **Recommendation Outcome Labels:**
 
-- Under review (`RecOutcome::UnderReview`)
-- Accepted and actively being worked on (`RecOutcome::InProgress`)
-- Accepted but backlogged (`RecOutcome::Backlogged`)
-- Accepted but blocked (`RecOutcome::Blocked`)
 - Fully adopted and closed (`RecOutcome::Adopted`)
 - Partially adopted and closed (`RecOutcome::PartiallyAdopted`)
 - Not adopted and closed (`RecOutcome::NotAdopted`)

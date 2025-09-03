@@ -84,7 +84,7 @@ Responsibilities may include but are not limited to:
     - Make it fun! Returning to work can be stressful, so coffee chats are a great time to step away from work and talk about something else.
 1. Be available to help your team member navigate through any company or departmental changes that occurred while on leave.
 
-*Future iterations are still being considered, and will be added to this section as the program evolves. If you have any feedback regarding this program, please contact `leaves@domain` or share with the People Connect team via HelpLab.*
+*Future iterations are still being considered, and will be added to this section as the program evolves. If you have any feedback regarding this program, please contact `leaves@domain` or share with the People Operations team via HelpLab.*
 
 ### What Makes a Successful Reentry Buddy
 
@@ -145,7 +145,7 @@ A nice way to celebrate a team member's new addition to their family is by hosti
 ## Team Member Tool Kit
 
 - Review our [parental leave benefits/policy](/handbook/total-rewards/benefits/general-and-entity-benefits/#parental-leave)
-- Slack channel to connect with other parents — `#intheparenthood` ([Join Slack channel](https://gitlab.slack.com/app_redirect?channel=intheparenthood) - *for GitLab team members only*)
+- Slack channel to connect with other parents — `#parenting` ([Join Slack channel](https://gitlab.enterprise.slack.com/archives/CHADS8G12) - *for GitLab team members only*)
 - Read the handbook section on [returning from parental leave](/handbook/total-rewards/benefits/general-and-entity-benefits/#parental-leave) with tips for the transition back to work
 - Consider participating in the [**Your 4th Trimester program**](/handbook/total-rewards/benefits/general-and-entity-benefits/#return-to-work-resources), a 90-day coaching program to help parents transition back to work.
 - Read [GitLab's guide to parenting as a remote worker](/handbook/company/culture/all-remote/parenting/)

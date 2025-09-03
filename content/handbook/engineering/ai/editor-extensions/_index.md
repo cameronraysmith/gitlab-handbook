@@ -15,7 +15,7 @@ The Create:Editor Extensions Group is responsible for all aspects of the product
 
 The following people are [stable counterparts](/handbook/leadership/#stable-counterparts) of the Create:Editor Extensions Group:
 
-{{< group-by-slugs dashaadu amyqualls jay_mccure tvanderhelm truegreg>}}
+{{< group-by-slugs dashaadu mcorren amyqualls scawood jay_mccure tvanderhelm sam_reiss >}}
 
 ### Product categories
 
@@ -244,21 +244,3 @@ Each extension defines an array of supported languages.
 ## Hiring
 
 Check out our [jobs page](https://about.gitlab.com/jobs/) for current openings.
-
-## Engineering metrics
-
-{{< tableau height="600px" toolbar="hidden" src="https://us-west-2b.online.tableau.com/t/gitlabpublic/views/TopEngineeringMetrics/TopEngineeringMetricsDashboard" >}}
-  {{< tableau/filters "GROUP_LABEL"="editor extensions" >}}
-{{< /tableau >}}
-
-{{< tableau height="600px" src="https://us-west-2b.online.tableau.com/t/gitlabpublic/views/MergeRequestMetrics/OverallMRsbyType_1" >}}
-  {{< tableau/filters "GROUP_LABEL"="editor extensions" >}}
-{{< /tableau >}}
-
-{{< tableau height="600px" src="https://us-west-2b.online.tableau.com/t/gitlabpublic/views/Flakytestissues/FlakyTestIssues" >}}
-  {{< tableau/filters "GROUP_NAME"="editor extensions" >}}
-{{< /tableau >}}
-
-{{< tableau height="600px" src="https://us-west-2b.online.tableau.com/t/gitlabpublic/views/SlowRSpecTestsIssues/SlowRSpecTestsIssuesDashboard" >}}
-  {{< tableau/filters "GROUP_LABEL"="editor extensions" >}}
-{{< /tableau >}}

@@ -23,7 +23,7 @@ These standards apply to all GitLab team members hired through GitLab Israel Ltd
 
 ## Employment Contracts
 
-GitLab's Team Member contract templates, including for Israel, (which will be listed in due course) are [here](https://internal.gitlab.com/handbook/people-group/people-operations/people-connect/employment_contracts/#israel) for reference purposes, viewable by **anyone in GitLab** (internal only). The DRI for all GitLab Team Member contracts is the People Connect Team. Any changes to any contracts should be requested through People Connect and will require approval from our Senior Director of Legal, Employment.
+GitLab's Team Member contract templates, including for Israel, are [here](https://internal.gitlab.com/handbook/people-group/people-operations/people-operations/employment_contracts/#israel) for reference purposes, viewable by **anyone in GitLab** (internal only). The DRI for all GitLab Team Member contracts is the People Operations Team. Any changes to any contracts should be requested through People Operations and will require approval from our Senior Director of Legal, Employment.
 Can't find what you're looking for? Try the main [People Operations page](/handbook/people-group/).
 
 ## Employment Policies
@@ -147,7 +147,7 @@ GitLab does not plan to offer Private Health Insurance at this time because all 
 
 ### Annual Leave
 
-Team members in Israel may make use of [GitLab's Flexible PTO Policy](/handbook/paid-time-off/), as may be amended from time to time, in addition to their statutory vacation entitlements, which will accrue in accordance with local laws. Team members should check their individual employment contracts for the minimum number of vacation days to which they are entitled and note that team members are required to take at least five consecutive vacation days each year.
+Team members in Israel may make use of [GitLab's Flexible PTO Policy](/handbook/people-group/paid-time-off/), as may be amended from time to time, in addition to their statutory vacation entitlements, which will accrue in accordance with local laws. Team members should check their individual employment contracts for the minimum number of vacation days to which they are entitled and note that team members are required to take at least five consecutive vacation days each year.
 
 The accrual and use period for statutory vacation days is the calendar year, from 1 January 1 to 31 December, and any unused statutory vacation leave will be forfeited if not used within the balance period.
 

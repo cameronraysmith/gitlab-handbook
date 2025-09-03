@@ -205,6 +205,14 @@ Once you obtain this information, you should [follow our guide](../../engineerin
 
 Note that IP addresses may be blocked if they are identified as being from a [current US embargoed country](https://ofac.treasury.gov/sanctions-programs-and-country-information) as per [our Terms of Use](/handbook/legal/subscription-agreement/). Blocks are done automatically through Cloudflare's GeoLocation block methods and cannot be changed. You can [enter an IP address](https://www.maxmind.com/en/geoip2-precision-demo) to determine how it is classified and verify against [the list of countries](/handbook/legal/trade-compliance/). A user can consider [requesting a data correction](https://www.maxmind.com/en/geoip-data-correction-request) of their IP address but it is not guaranteed and GitLab has no control over this process.
 
+## Unable to find any log entries in Cloudflare or Kibana?
+
+In cases where you are unable to find any log entries in Cloudflare or Kibana for an IP block, it may be required to reach out to our Production Engineering team. We can [request additional help from the Production Engineering team](/handbook/engineering/infrastructure/rate-limiting/troubleshooting/#requesting-further-assistance) in scenarios like this.
+
+## False positive IP geolocation block
+
+In the case where a user is being blocked from accessing GitLab.com and it is suspected to be a false positive geolocation block we can [request additional help from the Production Engineering team](/handbook/engineering/infrastructure/rate-limiting/troubleshooting/#requesting-further-assistance).
+
 ## Bypass Policy
 
 If a customer has concerns about being rate limited, work with them as much as possible to lower their traffic from a single IP address.

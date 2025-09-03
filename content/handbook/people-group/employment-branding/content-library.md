@@ -15,7 +15,7 @@ Use this content library as a resource whenever you're acting as a talent ambass
 
 | Fact | To date 2022-09-28 |
 | ------ | ------ |
-| Headcount | 2,000+ |
+| Headcount | 2,500+ |
 | Countries | 62 |
 | Remote team members | 100% |
 | Pets | 330+ |
@@ -118,6 +118,9 @@ These awards and lists recognize GitLab's unique culture and help us spread the 
 
 | Articles/Blogs/Features | Category |
 | ------ | ------ |
+| [At GitLab, ‘You’re Not Just Another Number’](https://builtin.com/articles/gitlab-youre-not-just-another-number) | Culture / Sales |
+| [‘If GitLab Wasn’t Already Your Number One Choice, It Should Be’](https://builtin.com/articles/if-gitlab-wasnt-already-your-number-one-choice-it-should-be) | Culture / Sales |
+| [How GitLab Empowered This Account Executive to Grow His Career — Fast](https://builtin.com/articles/how-gitlab-empowered-account-executive-grow-his-career-fast) | Culture / Sales |
 | [Why This Leader Believes ‘GitLab is Unlike Anywhere Else You’ll Ever Work’](https://builtin.com/articles/why-leader-believes-gitlab-unlike-anywhere-else-youll-ever-work?utm_source=bambu&utm_medium=social&utm_campaign=advocacy) | Culture / Product Management |
 | [17 Companies with a Growth-Focused Culture](https://builtin.com/articles/17-companies-growth-focused-culture#GitLab) | Culture / Support |
 | [GitLab TMRGs: Global Resource Groups Supporting Team Members Both in the Workplace and Beyond](https://builtin.com/articles/gitlab-tmrgs-global-resource-groups-supporting-team-members-both-workplace-and-beyond) | DIB / Culture |
@@ -150,7 +153,9 @@ These awards and lists recognize GitLab's unique culture and help us spread the 
 
 | Videos | Category |
 | ------ | ------ |
-| [Life at GitLab YouTube Channel on GitLab Unfiltered](https://www.youtube.com/playlist?list=PL05JrBw4t0KpZ7TlkcjRZdn7dAAjpi97L) | |
+| [The GitLab Sales Advantage](https://www.youtube.com/watch?v=hBgw8EIYRjE&list=PL05JrBw4t0KpZ7TlkcjRZdn7dAAjpi97L&index=1) | Sales |
+| [Co-Create the Future with GitLab](https://www.youtube.com/watch?v=OuZIb5zszQI) | General |
+| [Life at GitLab YouTube Channel on GitLab Unfiltered](https://www.youtube.com/playlist?list=PL05JrBw4t0KpZ7TlkcjRZdn7dAAjpi97L) | General |
 | [Get to Know GitLab](https://vimeo.com/gitlab/gettoknowgitlab) | Culture |
 | [GitLab's Values](https://vimeo.com/956663126) | Culture |
 | [Building the Future of GitLab](hhttps://youtu.be/TBMVj8Oc_9U?si=QJD1sMNCdsrraStf) | Our Technology |

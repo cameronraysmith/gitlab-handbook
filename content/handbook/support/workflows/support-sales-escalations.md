@@ -39,9 +39,9 @@ Since CSMs are assigned based on [certain criteria](/handbook/customer-success/c
 |Make CSM aware of tickets which require managing customer relationship due to expectations mismatch|Zendesk: cc @CSM Slack: @mention CSM|Ticket Workflow: All queues|
 |Add a customer to an organization |Slack: #account-management|Needs Org Workflow|
 
-## Scale Customer Success Engineer (CSE) engagement
+## Success On-Demand (CSE) (aka Scale) engagement
 
-Some organizations do not have a dedicated CSM/CSE but could benefit from Customer Success engagement. In the Zendesk notes, you'll see `Customer Success Manager: CSM Scale`. In cases where it is appropriate, you can reach out to the Account Owner to discuss opening a [CSE Engagement Request](/handbook/customer-success/csm/segment/cse/cse-operating-rhythm/#cse-engagement-request-process).
+Some organizations do not have a dedicated CSM/A but could benefit from Customer Success engagement. In the Zendesk notes, you'll see `Customer Success Manager: TAM Scale`. In cases where it is appropriate, you can reach out to the Account Owner to discuss opening a [CSE Engagement Request](/handbook/customer-success/csm/segment/cse/cse-operating-rhythm/).
 
 Some examples on when this might be appropriate:
 

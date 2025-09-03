@@ -67,6 +67,9 @@ The system is currently live for our engineering and security divisions, details
 - **I have started a course, but my progress bar shows 0% completion. Is my progress lost?**
 - Some courses only report completion, not the ongoing progress. The LevelUp progress bar will reflect it once you finish the course.
 
+- **I received a notification about compliance training, how can I check what courses I've completed in LevelUp??**
+- The best place to check is your [learning transcript](https://levelup.csod.com/DeepLink/ProcessRedirect.aspx?module=transcript), which can be accessed from the top navigation bar in the system by choosing More > System Transcript.
+
 ## Platform Guide
 
 Read on below to learn about the functionality in LevelUp, including terminology, and guides to specific features.

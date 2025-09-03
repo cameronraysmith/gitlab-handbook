@@ -23,6 +23,18 @@ The tables below highlight the current Standard Vendor Terms and Conditions, as 
    <td>Effective February 24, 2023
    </td>
   </tr>
+  <tr>
+   <td><a href="/handbook/finance/procurement/vendor-guidelines/po-terms/">Purchase Order Terms and Conditions</a>
+   </td>
+   <td>Effective July 23, 2025
+   </td>
+  </tr>
+  <tr>
+   <td><a href="/handbook/finance/procurement/vendor-guidelines/vendor-security-addendum/">GitLab Vendor Security Addendum</a>
+   </td>
+   <td>Effective August 8, 2025
+   </td>
+  </tr>
 </table>
 
 **Agreement History**

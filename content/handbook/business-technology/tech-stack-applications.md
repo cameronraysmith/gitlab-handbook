@@ -6,6 +6,28 @@ extra_js:
   - tech-stack.js
 ---
 
+## Announcement - July'25
+
+We will be transitioning the tech_stack from current YML File to HelpLab, effective **Monday, August 4, 2025**.
+
+**Why?**
+
+- Asset Entitlement (who owns what and who has access to what) is critical in maintaining Operational (fiscal, compliance, security) Efficacy
+- HelpLab enables us to maintain the database integrity while promoting better security hygiene
+
+**Coming Soon**
+
+- Here is an early preview of the **[tech_stack in HelpLab](https://helplab.gitlab.systems/esc?id=gitlab_cmdb_applications)**
+- We will be publishing IT Request form to add/manage Software Entitlements in HelpLab
+- We will also publish a Self-Service API Integration instructions
+- Invitations to Office Hour / AMA Sessions 
+
+**Roadmap**
+
+- Field name standardization
+- Generalized field requirements 
+- Access Control of fields adhering to the Principle of Least privilege
+
 ## Definition and Access
 
 > **Note:** Use the **[Tech Stack Index](/handbook/business-technology/tech-stack/)** to browse Tech Stack Apps.
@@ -25,7 +47,7 @@ The historical spreadsheets (deprecated on 2020-10-16 and 2021-03-03) can be fou
 |----------|------------------------------|
 |Business and Technical Owners of Systems|Accountable for completeness and accuracy of Tech Stack data; Process [Tech Stack updates](/handbook/business-technology/tech-stack-applications/#tech-stack-updates); Primary contacts for system-related inquiries and administration.|
 |IT Business Technology| Code Owners of Tech Stack; Advise Business and Technical Owners in supporting systems. |
-|Security Risk|Help facilitate Tech Stack updates, including the [Business Impact Analysis](/handbook/security/security-assurance/security-risk/storm-program/business-impact-analysis/#business-impact-analysis) for new and existing systems.|
+|Security Risk|Help facilitate Tech Stack updates, including the [Business Impact Analysis](/handbook/security/security-assurance/security-risk/storm-program/business-impact-analysis/) for new and existing systems.|
 
 ## Tech Stack Definitions
 
@@ -155,7 +177,7 @@ Many applications listed in the Tech Stack are in-scope for regulatory or other 
 
 ### Updating the Offboarding Templates
 
-The offboarding templates need to be updated when a new system is added to the Tech Stack in order for GitLab to be compliant and remove Team Members from systems once they leave GitLab. There are two different ways to update the offboarding templates.  Pick the option which best suits the usage of the new system. Once the MR is ready to be merged, tag the People Connect team - `@gl-people-connect-team` - for approval and merge.
+The offboarding templates need to be updated when a new system is added to the Tech Stack in order for GitLab to be compliant and remove Team Members from systems once they leave GitLab. There are two different ways to update the offboarding templates.  Pick the option which best suits the usage of the new system. Once the MR is ready to be merged, tag the People Operations team - `@gl-people-ops-team` - for approval and merge.
 
 <details>
 <summary markdown="span">Option 1: New system used by all/many Team Members, across multiple departments</summary>

@@ -20,7 +20,7 @@ description: "Test Governance Group under Developer Experience Stage"
 
 ## Team members
 
-{{< team-by-manager-slug "amyphillips" >}}
+{{< team-by-manager-slug "ndenisenko" >}}
 
 ## Core Responsibilities
 
@@ -62,7 +62,7 @@ graph LR
 #### Working with us through request for help
 
 The Test Governance group aims to better enable teams to apply the principle that [quality is everyone's responsibility](/handbook/engineering/development/principles/#quality).
-Please request all support via the RFH process below. This will allow us to prioritize requests against our planned project roadmap. 
+Please request all support via the RFH process below. This will allow us to prioritize requests against our planned project roadmap.
 Please use the following Request for Help process for all support requests.
 
 #### Request for Help Process
