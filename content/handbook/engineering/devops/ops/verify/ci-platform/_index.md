@@ -101,8 +101,7 @@ The async update comment should include:
   - [ ] Slightly confident
   - [ ] Very confident
 
-_Remember to update the issue status!_
-
+/health_status <on_track|needs_attention|at_risk>
 /cc @jaime
 ```
 
