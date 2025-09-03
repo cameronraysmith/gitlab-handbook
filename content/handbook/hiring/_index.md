@@ -29,17 +29,6 @@ We strive to be as transparent as possible, but these sections are only availabl
 
 [Talent Acquisition Strategy](https://docs.google.com/document/d/1ollQaElBdOK18oUx2VBu9A8aeq0Sg35RmGG9c-DjooA/edit?tab=t.0#heading=h.8zhi3td2dwh9)
 
-## Talent Acquisition Pages and Processes
-
----
-
-### Team Process Pages
-
-- [Talent Acquisition Productivity](/handbook/hiring)
-- [Talent Acquisition Alignment](/handbook/hiring)
-- [Triad Process](/handbook/hiring/)
-- [Quarterly Updates](https://internal.gitlab.com/handbook/people-group/talent-acquisition/quarterly-updates/) (*Internal only*)
-
 <details>
 <summary>Shared Definitions</summary>
 
@@ -91,12 +80,6 @@ Please find pages for potential and active applicants below.
 - [Referral Process](/handbook/hiring/referral-process/)
 - [Details on who is eligible for referrals](/handbook/total-rewards/incentives/#referral-bonuses)
 
-### Internal Mobility
-
-- [Internal Hiring Process](/handbook/hiring/)
-- [Posting a job internally](/handbook/hiring/)
-- [In the offer process](/handbook/hiring/)
-
 ## Global Hiring Resources
 
 <details>
@@ -112,11 +95,6 @@ Please find pages for potential and active applicants below.
 <summary>PEO information and timelines</summary>
 
 - For candidates who are located in Countries where we do not have an entity, we use a PEO (Professional Employment Organization).  The actual employment contracts will be sent and issued by the PEO who also handles the processing and payment of payroll and associated taxes and compliance in each of the countries on behalf of GitLab. The contracts themselves are between the individual and the PEO.
-- GitLab is currently hiring into three PEOs
-- [Remote.com](/handbook/hiring/)
-- [Global Upside](/handbook/hiring/)
-- [Papaya](/handbook/hiring/)
-- [Global Expansion](/handbook/hiring/)
 - The following timelines to onboarding are advised:
 
 **Remote.com:** [remote.com onboarding timeline](https://support.remote.com/hc/en-us/articles/4411262104589-Employee-Onboarding-Timeline)
