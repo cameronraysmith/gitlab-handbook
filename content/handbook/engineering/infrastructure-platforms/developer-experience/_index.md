@@ -21,8 +21,8 @@ graph TD
     DE --> AP[API]
     DE --> DA[Development Analytics]
     click DA "/handbook/engineering/infrastructure-platforms/developer-experience/development-analytics"
-    DE --> DT[Developer Tooling]
-    click DT "/handbook/engineering/infrastructure-platforms/developer-experience/developer-tooling"
+    DE --> DT[Development Tooling]
+    click DT "/handbook/engineering/infrastructure-platforms/developer-experience/development-tooling"
     DE --> FR[Feature Readiness]
     click FR "/handbook/engineering/infrastructure-platforms/developer-experience/feature-readiness"
     DE --> PE[Performance Enablement]
@@ -51,9 +51,9 @@ The following people are members of the [Development Analytics group](developmen
 
 {{< team-by-manager-slug manager="pjphillips" team="Development Analytics(.*)" >}}
 
-#### Developer Tooling
+#### Development Tooling
 
-The following people are members of the [Developer Tooling group](developer-tooling):
+The following people are members of the [Development Tooling group](development-tooling):
 
 {{< team-by-manager-slug "mgamea" >}}
 
