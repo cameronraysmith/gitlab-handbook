@@ -76,7 +76,7 @@ They should select "GitLab.com (SaaS) User Accounts and Login Issues" as the rea
 
 ### If a customer cannot login to GitLab Support Zendesk / customer portal
 
-Customers having difficulty logging into the Zendesk customer portal should first [try our documented troubleshooting steps](https://about.gitlab.com/support/portal/#troubleshooting-support-portal-issues). These steps almost always resolve the difficulty.
+Customers having difficulty logging into the Zendesk customer portal should first [try our documented troubleshooting steps](https://about.gitlab.com/support/portal/#support-portal-troubleshooting). These steps almost always resolve the difficulty.
 
 If those tips do not resolve the problem, you can open an [Internal Request > Other](#internal-requests) on their behalf.
 
@@ -438,8 +438,8 @@ For information relating to priority prospects, please see
 
 The customer has more than likely run into an issue during the purchase process, or is unaware how to apply their subscription to their group. The following documentation outlines how to subscribe to GitLab.com, link their GitLab.com account to [CustomersDot](https://customers.gitlab.com), and apply that subscription to their group.
 
-- [Obtain a GitLab Subscription](https://docs.gitlab.com/subscriptions/#obtain-a-gitlab-subscription)
-- [Manage Your GitLab Account](https://docs.gitlab.com/subscriptions/#manage-your-gitlab-account)
+- [Obtain a GitLab Subscription](https://docs.gitlab.com/subscriptions/manage_subscription/#buy-a-subscription)
+- [Manage Your Subscription](https://docs.gitlab.com/subscriptions/manage_subscription/#renew-subscription)
 
 ### Users in an account I own would like more visibility into their organization's support tickets
 
