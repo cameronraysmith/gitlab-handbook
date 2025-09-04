@@ -153,6 +153,7 @@ These awards and lists recognize GitLab's unique culture and help us spread the 
 
 | Videos | Category |
 | ------ | ------ |
+| [What Sets Us Apart](https://youtu.be/BJQyXT3PoKg?feature=shared) | Sales | 
 | [The GitLab Sales Advantage](https://www.youtube.com/watch?v=hBgw8EIYRjE&list=PL05JrBw4t0KpZ7TlkcjRZdn7dAAjpi97L&index=1) | Sales |
 | [Co-Create the Future with GitLab](https://www.youtube.com/watch?v=OuZIb5zszQI) | General |
 | [Life at GitLab YouTube Channel on GitLab Unfiltered](https://www.youtube.com/playlist?list=PL05JrBw4t0KpZ7TlkcjRZdn7dAAjpi97L) | General |
