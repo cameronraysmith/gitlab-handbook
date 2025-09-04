@@ -527,7 +527,7 @@ If the implementation work is not in the `gitlab-org/` group, a separate interlo
             <ol>
                 <li><strong>PM/EM:</strong> Create epic using the interlock template</li>
                 <li><strong>PM:</strong> Add initial epic description, customer impact, ARR estimates</li>
-                <li><strong>PM:</strong> Apply "Interlock status::Proposal in progress" label</li>
+                <li><strong>PM:</strong> Apply "Interlock status::New/Proposal in progress" label</li>
                 <li><strong>PM:</strong> Apply section, stage, group labels</li>
                 <li><strong>PM:</strong> Mention EM and UX on the epic to begin collaboration - agree on initial scope, viability, and UX resource needs</li>
                 <li><strong>UX:</strong> Provide input on design scope and feasibility</li>
