@@ -136,35 +136,9 @@ These [frequently asked questions](/handbook/engineering/infrastructure/incident
 - [Incident Management](/handbook/engineering/infrastructure/incident-management/) process
 - [Incident Manager On Call onboarding](/handbook/engineering/infrastructure/incident-management/incident-manager-onboarding/)
 
-### Daily Duties for Engineering Directors
+### Availability
 
-The following is a non exhaustive list of daily duties for engineering directors, while some items are only applicable at certain time, though.
-
-1. Review engineering metrics
-    1. DevOps Performance Indicators
-    1. Stage Performance Indicators
-1. Review hiring dashboards
-1. Personal todo list
-1. Personal GitLab board(s) if any
-1. [Working groups](/handbook/company/working-groups/) that the director drives or participates in
-    1. Action items in agenda documents
-    1. Issue boards
-    1. Slack channel
-1. [Infradev triage](/handbook/engineering/workflow/#infradev)
-    1. Follow up open questions and ensure appropriate handling of issues with regard to priority and severity
-    1. [Agenda document](https://docs.google.com/document/d/1wMokFji42Jw4ImfoiQG6dSkHFIWmLVj5Kz6bO3mF948/edit)
-    1. [Infradev board](https://gitlab.com/groups/gitlab-org/-/boards/1193197?label_name%5B%5D=infradev)
-1. [Performance refinement](/handbook/engineering/workflow/#performance-refinement)
-    1. Follow up open questions and ensure appropriate handling of issues with regard to priority and severity
-    1. [Agenda document](https://docs.google.com/document/d/1icG6yrW2oebXz8iXvgfM5JjtMqpsDBCn1v3_VO2ghS0/edit#)
-    1. [Performance board](https://gitlab.com/groups/gitlab-org/-/boards/1233204)
-1. [Infrastructure Development Escalations](/handbook/engineering/workflow/#infradev)
-    1. Triage new issues, enhance Issue details and ensure appropriate handling based on priority and severity
-    1. Sync discussions for infradev Issues are part of the [GitLab SaaS Weekly Meeting](/handbook/engineering/infrastructure)
-    1. [Agenda document](https://docs.google.com/document/d/1fLQQBKt0mShmTk_mJ-BmBM6OFjal63-AH7yKSbMg6_s/edit#)
-    1. [Infradev board](https://gitlab.com/groups/gitlab-org/-/boards/1193197?label_name%5B%5D=infradev)
-1. Holiday Emergency Contact Rotations
-1. [Review and approve security approvals](https://gitlab.com/gitlab-com/www-gitlab-com/-/issues/12296) for the GitLab project when required and informing the security engineering team when a security risk is accepted rather than being resolved prior to approval.
+[Error budgets](/handbook/engineering/error-budgets) are tracked weekly and monthly to understand the reliability of a service aligned to [.com availability](/handbook/engineering/error-budgets/#budget-allocation). When a given team's error budget is "in the red" for a period of 2 weeks, it will be reported on in the [FY26 Product Quality Standup](https://docs.google.com/document/d/18N4_OmA4JLG5wxZfq2irYk6FUVNXP-Arkk691lm35vo/edit?tab=t.0#heading=h.yoksgpvi6fh) until enough weeks have passed in the green to stabilize (minimally a full 28-day period).
 
 ### Cross-Functional Collaboration
 
