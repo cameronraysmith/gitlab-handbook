@@ -192,3 +192,28 @@ For any issues with permissions, please use the knowledge dedicated Slack channe
 
 - **ZenDuo** can assist with generating a *first pass* of an article. **Always** review generated data by Duo for technical accuracy. You are still the subject matter expert (SME) of the article and original customer issue.
 - Only use ZenDuo or Duo chat when providing customer data. Other LLM services, such as Claude, are not approved for [Red data](../../security/standards/data-classification-standard.md#red).
+
+### Linking knowledge and other Content to Support Tickets
+
+**Are you Linking Content to a Support Ticket?**
+
+Did you know that it can be a document, an issue or a knowledge article?   Linking ‘any’ knowledge to a support ticket creates a critical feedback loop for us. It provides valuable insights into opportunities, as well as measurements.  We have not yet made it a  “mandatory process” (yet).  HOWEVER, We need and want this to become the norm’ for you during your support workflow. Try it! 
+
+**How can YOU help?**
+We have the capability to Link knowledge throughout the lifecycle of the ticket (not just at Resolution), however,  we should make sure we link before resolving the ticket completely. 
+:spiral_note_pad: Note: Not **EVER** ticket will require a link. Do not just link for the sake of linking. Link knowledge when it adds value, not just to check a box. It should be helpful!
+
+**When to Link:**
+
+- When an article, document or issue is used to Solve the problem
+- It Benefits the customer
+- It helped in your research for the support ticket
+- Provides knowledge for you and the customer
+
+**When NOT to Link:**
+
+- The article doesn't cover anything with the support ticket (doesn't help)
+- The article wasn't really used to help support the issue
+- Is being used to just to close (doesn't match the issue of the ticket)
+
+Link content when there's real value in the connection. The goal is to build intelligence around support tickets (What documentation helps, Where gaps exist, what could have been deflected).
