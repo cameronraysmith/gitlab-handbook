@@ -40,7 +40,8 @@
 {{ printf "" }}
 
 # Handbook doesn't use .html style page locations so repoint these
-/*.html /:splat/ 301
+/handbook/*.html /handbook/:splat/ 301
+/job-families/*.html /job-families/:splat/ 301
 
 # Source Code team pages move - remove 2025-08-01
 /handbook/engineering/development/ /handbook/engineering/devops/ 301
