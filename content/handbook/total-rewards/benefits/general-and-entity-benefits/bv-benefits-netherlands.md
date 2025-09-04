@@ -11,10 +11,9 @@ Can't find what you're looking for? Try the main [People Operations page](/handb
 
 | Team | How | For|
 |-----|-----|-----|
-| People Operations | [HelpLab](https://helplab.gitlab.systems/esc?id=emp_taxonomy_topic&topic_id=e2367f49474c069067429ee0026d43fa) | All general people related inquiries including time off policies |
-| Non-US Payroll | [HelpLab](https://helplab.gitlab.systems/esc?id=emp_taxonomy_topic&topic_id=7b018859478c069067429ee0026d4352) | All general payroll-related inquiries  |
+| People Operations | [HelpLab](https://helplab.gitlab.systems/esc?id=emp_taxonomy_topic&topic_id=e2367f49474c069067429ee0026d43fa) | All general people related inquiries including time off policies, Bike to work/tax saver commuter scheme, Regeling internet thuis, and visa/sponsorship |
+| Non-US Payroll | [HelpLab](https://helplab.gitlab.systems/esc?id=emp_taxonomy_topic&topic_id=7b018859478c069067429ee0026d4352) | All general payroll-related inquiries, 30% tax ruling inquiries  |
 | Absence Management | leaves@gitlab.com | Leave of absence or sick leave questions and requests |
-| HR Savvy | payroll@savvy-group.eu | Bike to work/tax saver commuter scheme, Regeling internet thuis, 30% tax ruling inquiries, and visa/sponsorship |
 
 ## Vacation Money
 
@@ -117,7 +116,7 @@ The beneficiary is also entitled to an additional lifelong partner's pension tha
 
 ## 30% Tax Ruling
 
-Eligible team members may apply for the 30% Tax Ruling. More information can be found on our [Visas](/handbook/people-group/visas/#30-ruling-in-the-netherlands) page. Kindly note, this can also be [expensed](/handbook/people-group/visas/#expensing). Please submit any queries on the 30% tax ruling to HR Savvy (`payroll@savvy-group.eu`) and copy nonuspayroll@gitlab.com.
+Eligible team members may apply for the 30% Tax Ruling. More information can be found on our [Visas](/handbook/people-group/visas/#30-ruling-in-the-netherlands) page. Kindly note, this can also be [expensed](/handbook/people-group/visas/#expensing).
 
 ## Bike to Work/Tax Saver Commuter Scheme
 
