@@ -40,7 +40,7 @@ Group priorities are reviewed collaboratively with product counterparts and publ
 
 ### Authorization
 
-{{% team-by-manager-slug manager="jayswain" team="Engineer(.*)Software Supply Chain Security:Authorization" %}}
+{{% team-by-manager-slug manager="ajaythomasinc" team="Engineer(.*)Software Supply Chain Security:Authorization" %}}
 
 ### Compliance
 
