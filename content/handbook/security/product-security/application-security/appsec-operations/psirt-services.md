@@ -3,7 +3,7 @@ title: "Product Security Incident Response Team (PSIRT) Services Overview"
 description: Product Security Incident Response Team (PSIRT) Services Overview
 ---
 <!-- markdownlint-disable MD052 -->
-Last updated: May 27, 2025
+Last updated: Sept 4, 2025
 
 ## Product Security Incident Response Team (PSIRT)
 
@@ -24,6 +24,8 @@ The PSIRT's responsibility includes the fifth and final Secure Developer Experie
 [**CVSS Calculation**](/handbook/security/product-security/application-security/runbooks/cvss-calculation/)
 
 [**General process for the application security team in patch releases**](/handbook/security/product-security/application-security/runbooks/security-engineer/)
+
+[**PSIRT Case Lifecycle**](/handbook/security/product-security/application-security/runbooks/psirt-case-lifecycle/)
 
 [**HackerOne Process**](/handbook/security/product-security/application-security/runbooks/hackerone-process/)
 
