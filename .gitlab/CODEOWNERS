@@ -66,7 +66,7 @@
 /content/handbook/ceo/office-of-the-ceo/readmes/yyugitlab.md @yyugitlab
 
 ^[communication]
-/content/handbook/communication/ @drogozinski
+/content/handbook/communication/ @drogozinski @kimhaile
 
 ^[Company-culture]
 /content/handbook/company/culture/ @streas
@@ -401,12 +401,13 @@
 /content/handbook/people-group/celebrations.md @rallen3 @kiacobucci
 /content/handbook/people-group/competencies.md @rallen3 @glucchesi @cbednarz
 /content/handbook/people-group/contracts-probation-periods.md @shensiek @alex_venter @Mowry @kiacobucci
-/content/handbook/people-group/employment-branding/ @drogozinski @cchiodo @rallen3
-/content/handbook/people-group/employment-branding/people-communications.md @drogozinski @rallen3
-/content/handbook/people-group/engagement.md @drogozinski @rallen3
+/content/handbook/people-group/employment-branding/ @jdallmar @drogozinski @cchiodo
+/content/handbook/people-group/employment-branding/people-communications.md @drogozinski @kimhaile
+/content/handbook/people-group/engagement.md @drogozinski
 /content/handbook/people-group/employment-solutions.md @hdevlin @rallen3
 /content/handbook/people-group/engineering/ @anechan
 /content/handbook/people-group/general-onboarding/ @Mowry @alex_venter @ashleyjones @kiacobucci
+/content/handbook/people-group/incident-response.md @rallen3 @drogozinski @dmezza
 /content/handbook/people-group/offboarding/ @rallen3 @kiacobucci
 /content/handbook/people-group/organizational-change-management.md @rallen3
 /content/handbook/people-group/paid-time-off.md @dgoodgame @teranay @JacquelineG
