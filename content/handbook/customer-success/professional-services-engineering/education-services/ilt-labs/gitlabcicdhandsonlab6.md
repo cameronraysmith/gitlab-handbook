@@ -37,55 +37,67 @@ First, let’s make some small adjustments to our code so that it runs as a web 
     To accommodate our new application type, we will modify our CI/CD process by removing the tests to run the application binary. These tests will no longer work, as they will cause the application to pause and wait for connections. Instead, we will deploy this application to a test server to be able to test our application. To start, your CI/CD file should look like this:
 
     ```yaml
-    image: golang
-
-    include:
-        - component: ilt.gitlabtraining.cloud/components/sast/sast@main
-
-    workflow:
+        workflow:
         rules:
             - if: $CI_COMMIT_TAG
-              when: never
+              when: never 
             - when: always
 
-    stages:
+        default:
+        image: golang
+
+        include:
+            - component: $CI_SERVER_FQDN/training-users/session-0a9ee9b9/iu6t0rjr/example-component/sample-template@v0.36.0
+              inputs:
+                stage: build
+
+        stages:
         - test
         - build
         - run
         - release
         - deploy
 
-    test go:
+        test go:
         stage: test
         script: go test array/ArrayUtils
         allow_failure: true
 
-    build go:
+        build go:
         stage: build
         script:
             - go build
         artifacts:
-            paths:
-                - array
+            paths: 
+            - array
         rules:
             - if: $CI_PIPELINE_SOURCE == 'merge_request_event'
 
-    release job:
+        run go:
+        stage: run
+        script:
+            - ./array
+        rules:
+            - if: $CI_PIPELINE_SOURCE == 'merge_request_event'
+
+        release job:
         stage: release
         image: registry.gitlab.com/gitlab-org/release-cli:latest
         script:
             - echo "Generating the latest release!"
-        release:
-            tag_name: "v0.$CI_PIPELINE_IID"
-            description: "The latest release!"
+        release: 
+            tag_name: 'v0.$CI_PIPELINE_IID'
+            description: 'The latest release!'
         rules:
             - if: $CI_COMMIT_REF_NAME == $CI_DEFAULT_BRANCH
 
-    deploy app:
+        deploy app:
         stage: deploy
-        image: ubuntu:latest
+        environment:
+            name: prod
+            url: "https://$ip:80"
         before_script:
-            - "which ssh-agent || ( apt-get update -y && apt-get install openssh-client git -y )"
+            - 'which ssh-agent || ( apt-get update -y && apt-get install openssh-client git -y )'
             - eval $(ssh-agent -s)
             - chmod 400 "$SSH_PRIVATE_KEY"
             - ssh-add "$SSH_PRIVATE_KEY"
@@ -118,6 +130,9 @@ We now have an SSH connection working between the GitLab runner and our target s
     deploy app:
         stage: deploy
         image: ubuntu:latest
+        environment:
+            name: prod
+            url: "https://$ip:80"
         before_script:
             - "which ssh-agent || ( apt-get update -y && apt-get install openssh-client git -y )"
             - eval $(ssh-agent -s)
@@ -129,7 +144,7 @@ We now have an SSH connection working between the GitLab runner and our target s
             - ssh-keyscan -t rsa,ed25519 $ip >> ~/.ssh/known_hosts
             - ssh root@$ip 'ls /'
         rules:
-            - if: $CI_PIPELINE_SOURCE != 'merge_request_event'
+            - if: $CI_COMMIT_REF_NAME == $CI_DEFAULT_BRANCH
     ```
 
     Now, the job will only run on commits to the default branch. With this set, we can now deploy the application.
@@ -150,6 +165,9 @@ We now have an SSH connection working between the GitLab runner and our target s
         deploy app:
             stage: deploy
             image: ubuntu:latest
+            environment:
+                name: prod
+                url: "https://$ip:80"
             before_script:
                 - "which ssh-agent || ( apt-get update -y && apt-get install openssh-client git -y )"
                 - eval $(ssh-agent -s)
@@ -161,7 +179,7 @@ We now have an SSH connection working between the GitLab runner and our target s
                 - ssh-keyscan -t rsa,ed25519 $ip >> ~/.ssh/known_hosts
                 - ssh root@$ip 'ls /'
             rules:
-                - if: $CI_PIPELINE_SOURCE != 'merge_request_event'
+                - if: $CI_COMMIT_REF_NAME == $CI_DEFAULT_BRANCH
     ```
 
     To be able to launch and maintain the execution of our web application, we will need to add it as a system service for our server. To achieve this, we will write a simple system service.
@@ -187,6 +205,9 @@ We now have an SSH connection working between the GitLab runner and our target s
     deploy app:
         stage: deploy
         image: ubuntu:latest
+        environment:
+            name: prod
+            url: "https://$ip:80"
         before_script:
             - "which ssh-agent || ( apt-get update -y && apt-get install openssh-client git -y )"
             - eval $(ssh-agent -s)
@@ -206,15 +227,7 @@ We now have an SSH connection working between the GitLab runner and our target s
             - ssh root@$ip 'systemctl start array.service'
             - ssh root@$ip 'systemctl status array.service'
         rules:
-            - if: $CI_PIPELINE_SOURCE != 'merge_request_event'
-    ```
-
-1. To help store the deployment info, we want to store the server info in a GitLab environment. We can do this with the `environment` keyword. Above the `before_script` keyword, put the following info:
-
-    ```yaml
-    environment:
-        name: prod
-        url: http://$ip:80
+            - if: $CI_COMMIT_REF_NAME == $CI_DEFAULT_BRANCH
     ```
 
 1. After the pipeline has successfully completed, you can navigate to **Operate > Environments** , and see your environment has been deployed. Click on the **Open** button to access your newly deployed application.
