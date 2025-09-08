@@ -34,6 +34,7 @@ Here are some links to get us started:
 * [Issue board](https://gitlab.com/groups/gitlab-org/-/boards/3871464): For all in-flight issues
 * [Team tasks](https://gitlab.com/gitlab-org/ai-powered/workflow-catalog/team-tasks/-/issues): For all non-product related team issues
 * [Async updates](https://gitlab.com/gitlab-org/ai-powered/workflow-catalog/team-tasks/-/issues/?label_name%5B%5D=async%20update)
+* [Team Wiki](https://gitlab.com/gitlab-org/ai-powered/workflow-catalog/team-tasks/-/wikis/home): For product decisions and useful information
 
 ### DRIs
 
