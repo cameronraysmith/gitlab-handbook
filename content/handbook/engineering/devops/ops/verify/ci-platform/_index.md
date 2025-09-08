@@ -107,6 +107,13 @@ The async update comment should include:
 
 ### Async Collaboration
 
+#### Duo Agentic Chat Prompts
+
+We use Duo's Agentic chat capabilities to help the team manage continous tasks that improve our efficiency.
+This list contains prompts we use in our day-to-day activities.
+
+1. Help me triage this bug to apply severity and priority labels. Verify that this report belongs to "~group::ci platform".
+
 #### Every other day
 
 We use [geekbot](https://geekbot.com/) integrated with Slack for our every-other-day async standup to make our current work and upcoming work more visible.
