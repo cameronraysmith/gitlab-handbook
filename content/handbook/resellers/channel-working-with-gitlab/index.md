@@ -90,20 +90,24 @@ The Deal Registration definitions, eligibility, qualifications, and margin incen
 6. Select "Submit the deal" 
 7. Proceed through the review and approval process 
 
-#### Licensing Registration Requirements
+#### Partner Sourced Deal Registration Approval Process
 
-Upon submission, a GitLab Account Executive will:
+1. Submitted registrations are routed to Ecosystem Operations for review
+2. Ecosystem Ops creates a new opportunity or links the existing opportunity to the registration
 
-- Review the application
-- Confirm if you're first to register the opportunity
-- Work with you to verify it's a qualified sales opportunity
-- Schedule a customer meeting to confirm:
-  - Complete and correct information
-  - Qualified sales opportunity exists 
-  - Customer hasn't selected an alternate GitLab reseller 
-  - Partner is eligible to win the business 
-
----
+- **If an opportunity does not yet exist** 
+  - Ecosystem Ops approves the deal registration and creates the opportunity
+- **If an opportunity exists in stages 0 through 2** 
+  - Ecosystem Ops links the opportunity and routes it to the ESM for approval
+  - If the ESM approves, the registration routes to the ASM for final approval
+  - If the ASM does not approve within 10 days, Ecosystem Ops approves the registration
+- **If an opportunity exists in stages 3 through 6**
+  - Ecosystem Ops reviews the Sales Last Activity Date field
+  - If Sales Activity is present, Ecosystem Ops denies the registration
+  - If the opportunity has aged > 180 days since the last activity, Ecosystem Ops approves the registration 
+  - If the opportunity is a renewal with sourced growth, Ecosystem Ops routes it to the ESM for approval 
+    - If the ESM approves, the registration routes to the ASM for approval
+    - If the registration is not approved within 10 days of submission, Ecosystem Ops approves the registration
 
 ### Service Attached Registrations
 
@@ -147,7 +151,7 @@ Requirements:
 
 #### Direct Transactions (Select Partners)
 
-Select Partners and partners in areas without active distributors purchase directly through GitLab. To receive a quote:
+Select Partners and partners in areas without active distributors may purchase directly through GitLab. To receive a quote:
 
 1. Register a deal or contact your Ecosystem Sales Manager
 2. Work with the assigned sales team throughout the opportunity
@@ -176,6 +180,24 @@ Open Partners must purchase through distribution partners in territories with ac
 Amazon and Google Cloud Marketplaces act as distribution partners in all regions for AWS CPPO and Google MCPO transactions.
 
 ---
+
+### Requesting a Quote
+
+#### Select Partners in EMEA and APJ
+
+1. Log into the [partner portal](https://auth.partner-experience.io/p/aab84690f55fc2cde49aaca564cf555b/Account/Login?ReturnUrl=%2Fp%2Faab84690f55fc2cde49aaca564cf555b%2Fconnect%2Fauthorize%2Fcallback%3Frequest%3DeyJhbGciOiJSUzI1NiIsImtpZCI6IkVGRDFDRDAwODkwNDg3NkM3RjVDNjQxMzE5QTk2MzRGIiwidHlwIjoiSldUIn0.eyJjbGllbnRfaWQiOiJweGJmZl9xbGVtODJpand5IiwicmVkaXJlY3RfdXJpIjoiaHR0cHM6Ly9wYXJ0bmVycy5naXRsYWIuY29tL3NpZ25pbi1vaWRjIiwicmVzcG9uc2VfdHlwZSI6ImNvZGUiLCJzY29wZSI6Im9wZW5pZCBwcm9maWxlIG9mZmxpbmVfYWNjZXNzIHBybTpiZmYgcHJtOmFsbF9hcGkiLCJjb2RlX2NoYWxsZW5nZSI6InlfdDQ5LUtIN1ZXM2s0d0dqY0J3RjhIbVRwUTVPci1HRFdWWEdxZndHVTgiLCJjb2RlX2NoYWxsZW5nZV9tZXRob2QiOiJTMjU2Iiwibm9uY2UiOiI2Mzg5MjQ0MDEyOTk2OTc3MDQuWlRjMllXSmtaakF0T0RRM1pDMDBNekl4TFdFeE1qY3RNbUl5TkRBME9XWTFNMlF5WmpJelltUmhOVFF0WmpCaE5pMDBPV1F4TFdFME5UQXRObU5pWVdKaVpUSmxaVEV5IiwidGlkIjoiYWFiODQ2OTBmNTVmYzJjZGU0OWFhY2E1NjRjZjU1NWIiLCJuYmYiOjE3NTY4NDMzMjksImV4cCI6MTc1Njg0MzkyOSwiaXNzIjoicHhiZmZfcWxlbTgyaWp3eSIsImF1ZCI6Imh0dHBzOi8vYXV0aC5wYXJ0bmVyLWV4cGVyaWVuY2UuaW8vcC9hYWI4NDY5MGY1NWZjMmNkZTQ5YWFjYTU2NGNmNTU1YiJ9.Of_g61v6feeFhqmMZYC65gfXzV0q9TAcLs4fcFXXwVjzKg92TMjV8zLQ1lOra5Ym5jWCnH2ApXRcMZACqmTNXDOhLdZKmiHuFMllZspbz5OUeseL1QrxXe6fAWeexoQaIKaRqNnwh19NVJdSH9l-HjZlaXzagMJjXSW_axK4sBfUd4x049YncYWUgAo8iowBKNWPNCShLvNTIXusXTSdcK3J1gpCHHozB8ePookZkng1Z4GF3DhLnN7jkU5DGsfFqZ_ENTKHJXrAnGRNfB90Z5olOLqdi9mSr5pZE3h1m7Y78OOx3gJ4D37VTeVvjA9VqHZ7yHNNx-0Io_dyTMbpeQ%26state%3DCfDJ8EYpDB9wNVVKuGMtCCmPHIg2MwhGNLgKTkRku3AHcsVOw9tuASlqdG9JQTPpzS3yLx7ntLVXMlIZVyiiRjNalqjGZrDy_k9pym6q3RiFs8N19zzX5kGAoz3tOdtYRguTG1n_G5DghKFj8YxdDnecvQ1xl-v-vYX2Zva2yX4UMeaiO6H-fWha9j7qgu88YiEM4TI5-g7penozUFrYOfvl9rPMCbS18pHdVdW8Vdmox8dkEN7Y5Zml8irJ8zGVZKaE-oOmeOc0Rl0uCo8Ne6fSH479uJSsvWGgVgRj5vcIHSJfgLZ2p3AUZ1FG9uBDQV1sbpFYgbVi_hzdcY2XE4ZQXH_TUKMSemrWBnbnbVGGoyGMPODXMsnTIwT2cSfxs0-ntwOoKYdT1gGPQySzdlIuWLRvIXTtBG35cDwSnMCSsDH63PBwf2Xu9CuXx2_9wJSaU_8G7f1yxxJQJHcz2HLww-Y%26x-client-SKU%3DID_NET8_0%26x-client-ver%3D8.0.1.0%26client_id%3Dpxbff_qlem82ijwy%26response_type%3Dcode).
+2. Click on the `Common Requests` page
+3. Complete the quote request form
+4. Click `Submit`. This routes to the Ecosystem Specialist’s case queue. A quote or a status update will be provided within 6 business hours.
+5. When the PO is ready, forward it to partnersupport@gitlab.com via the same email thread your quote was delivered on.
+
+#### Open and Select AMER and PubSec Partners
+
+To receive a quote:
+
+1. Register a deal or contact your Ecosystem Sales Manager
+2. Work with the assigned sales team throughout the opportunity
+3. Submit purchase orders to your assigned sales team
 
 ### Transaction Processing
 
