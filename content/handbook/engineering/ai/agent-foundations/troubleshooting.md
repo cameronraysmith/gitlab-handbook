@@ -82,6 +82,115 @@ x-gitlab-realm: saas
 }
 ```
 
+## Enhanced Logging for Team Members
+
+### Enabling Enhanced Logging
+
+To enable enhanced logging for better troubleshooting, use the following Slack command within the `#production` slack channel:
+
+```bash
+/chatops run feature set duo_workflow_extended_logging --user=your_user_name true
+```
+
+> Replace `your_user_name` with your actual GitLab username.
+
+This will enable detailed tracing in LangSmith, which provides the most comprehensive view of workflow execution including LLM completions, tool calls, and execution flow.
+
+#### Important Privacy and Security Considerations
+
+**⚠️ Data Privacy Warning**: Extended logging captures detailed workflow execution data in LangSmith, including LLM completions, tool calls, prompts, and model responses.
+
+* **NO [RED](../../../security/standards/data-classification-standard#red) DATA**: Do not use Agentic Chat with [RED](../../../security/standards/data-classification-standard#red) data when the `duo_workflow_extended_logging` feature flag is enabled
+* **Forward-only logging**: This feature only logs new interactions after it's enabled. If you experienced an issue before enabling the flag, you'll need to reproduce the issue after enabling the enhanced logging
+* **Access restrictions**: Only GitLab AI Engineering team members have access to the LangSmith logs for troubleshooting purposes
+
+### Getting Your Workflow ID
+
+When reporting issues or requesting assistance, you'll need to provide your `workflow_id`. Here's how to find it in different interfaces:
+
+The following is an example log output from Agentic Chat:
+
+```bash
+2025-08-29T18:27:28:088 [debug]: [DuoWorkflowNodeExecutor][1234567] Running workflow: {
+        "goal": "This is an example question for Agentic Chat to show what happens in the logs",
+        "type": "chat",
+        "existingWorkflowId": "1234567",
+        "metadata": {
+            "projectId": "7654321",
+            "namespaceId": "7654321"
+        },
+        "additionalContext": [],
+        "workspaceFolderPath": "/Users/johnsmith/dev/handbook",
+        "workflowId": "1234567",
+        "connectionType": "grpc",
+        "enabledFeatureFlags": [
+            "duo_workflow_work_item_tools",
+            "duo_workflow_prompt_registry",
+            "use_duo_context_exclusion"
+        ]
+    }
+```
+
+The workflow ID can be found in the `workflowId` field.
+
+#### From IDEs (VS Code, JetBrains, etc.)
+
+1. Open the Duo Chat panel in your IDE
+
+##### **VS Code**
+
+1. Enable Debug Logging - Under the `GitLab Workflow` settings menu enable debugging by checking the `Gitlab: Debug` box
+1. Ask Agentic Chat a question
+1. Open the `GitLab Language Server` log outputs in the VSCode `Output` panel.
+   1. Search for `workflowId` in the `Output` panel.
+      * Ensure that the goal matches the question you were asking.
+
+##### **JetBrains IDEs**
+
+1. Enable Debug Logging - In the GitLab Duo tools setting menu under `Advanced` expand the `GitLab Language Server` section set the `Logging`->`Log Level` setting to `debug`
+1. Ask Agentic Chat a question
+1. Open the `idea.log` log file in your preferred log viewer
+   1. Search for `workflowId` in the logs.
+       * Ensure that the goal matches the question you were asking.
+
+#### From Web Interface (GitLab.com)
+
+1. Go to your GitLab project
+1. Open the Duo Chat interface (chat icon in the sidebar or top navigation)
+1. Open browser dev tools (F12) → Network tab → look for GraphQL requests
+1. Ask Agentic Chat a question
+1. Open the `graphql` request
+   1. Verify the goal in the variable section of the `Payload` of the GraphQL call matches the question you asked agentic chat.
+   1. Switch to the `Response` tab
+   1. The workflow ID will follow the `gid://gitlab/Ai::DuoWorkflows::Workflow/` portion of the `id` (see example response below)
+
+```json
+{
+    "data": {
+        "aiDuoWorkflowCreate": {
+            "workflow": {
+                "id": "gid://gitlab/Ai::DuoWorkflows::Workflow/1234567",
+                "__typename": "DuoWorkflow"
+            },
+            "errors": [],
+            "__typename": "AiDuoWorkflowCreatePayload"
+        }
+    }
+}
+```
+
+The workflow ID in this example is `1234567`
+
+### What to Share with AI Engineers
+
+When requesting assistance, please provide:
+
+* **Workflow ID**: Essential for tracing the specific execution
+* **Expected vs. Actual behavior**: What you expected to happen vs. what actually happened
+* **Steps to reproduce**: If the issue is reproducible
+* **Timestamp**: When the issue occurred (helps narrow down logs)
+* **Any error messages**: Screenshots or copied text of error messages
+
 ## Tips and tricks
 
 A typical investigation around problematic Agent Foundations execution follows steps listed below:
