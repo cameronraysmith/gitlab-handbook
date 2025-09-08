@@ -30,8 +30,17 @@ PSIRT cases have six stages. The first two stages, triage and assessment, are co
 | **Who** | Security Analyst (SA) | Security Engineer (SE) | SA & SE | Security Engineer (SE) | SA & SE | Security Analyst (SA)  |
 | **What** |  Initial review of a case to determine whether it requires a full assessment.  | Full validation and assessment for each platform, including impact, reproduction steps, CWE, CVSS, impacted versions, severity | SE:  Consultation on issue with Engineering and additional variant hunting  SA: Monitoring of caseload SLAs & any Heightened Watch criteria | Review of fix to determine sufficiency | Release of fix and notification to customers in a security release blog post  | Completion of monthly/quarterly reporting If critical, completion of retro and executive reporting. |
 | **Possible Outcomes** | Not valid Full assessment by PSIRT engineer Full assessment by PSIRT engineer with Heightened Watch Handover to SIRT Handover to Vulnerability Management  | Not valid File defect for Engineering File defect for Engineering with Heightened Watch Joint PSIRT/SIRT Incident  | Variants discovered and issue filed Mitigations and workarounds discovered  No additional information discovered Escalate Heightened Watch to Joint PSIRT/SIRT incident | No fix: Risk accepted by Engineering Approve MR for fix RejectMR for fix  | N/A |  |
-| **SLO** | 5 days from case open | Critical/High: 10 days from triage handoff Medium/Low: 20 days from triage handoff | Per GitLab SLAs:  Critical/High: 30 days Medium: 90 days Low: 180 days | N/A | N/A | Critical/High: 15 days from release Medium/Low: 30 days from release |
 | **HackerOne case state** | New <br/> Pending Program Review | Pending Program Review | Triaged | Triaged | Triaged | Closed |
+
+### SLO
+
+We have the following SLO to triage, assess, and complete post-release reporting on vulnerabilities:
+
+| | Critical/High | Medium | Low |
+| :---- | :---- | :---- | :---- |
+| Triage | 5 days | 5 days | 5 days | 
+| Assessment | 10 days from triage handoff | 20 days from triage handoff | 20 days from triage handoff | 
+| Post-Release | 15 days from release | 30 days from release | 30 days from release |
 
 ## PSIRT Triage Workflow
 
