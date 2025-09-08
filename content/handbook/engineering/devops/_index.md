@@ -106,6 +106,11 @@ Here are some curated resources to get you started:
 | Core DevOps Meeting     | Weekly      | Michelle Gill   | Standards discussions, questions, help needed, FYIs, process improvements, collaborating on engineering strategy, event planning, leadership communication dissemination, wider initiative brainstorming, OKRs |
 |[Product Quality Standup](https://docs.google.com/document/d/18N4_OmA4JLG5wxZfq2irYk6FUVNXP-Arkk691lm35vo/edit?tab=t.0#heading=h.yoksgpvi6fh)       | Weekly        | Michelle Gill   | Coordination on shared quality objectives (bug burndown, instrumentation) across groups   |
 
+### Slack Channels
+
+- [#core_devops](https://gitlab.enterprise.slack.com/archives/CG7FPF4KT)
+- [#devops-principals](https://gitlab.enterprise.slack.com/archives/C09ADSQA22F)
+
 ### Performance Indicators
 
 To better measure our goals and vision, we are tracking [Performance Indicators here](https://internal.gitlab.com/handbook/engineering/devops/performance-indicators).
