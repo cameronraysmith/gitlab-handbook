@@ -37,6 +37,8 @@ The following people are members of the Dedicated:Environment Automation Team:
 
 {{< team-by-manager-slug "denhams" >}}
 
+{{< team-by-manager-slug "nitinduttsharma" >}}
+
 The following people are members of the Dedicated:US Public Sector Services Team:
 
 {{< team-by-manager-slug "mckgl" >}}
