@@ -913,7 +913,7 @@ The below epic is for tracking venues we would like to utilize for future events
 | Region | FM DRI | GitLab User ID | Slack Channel |
 | ------ | ------ | -------------- | ------------- |
 | AMER - FinServ | Beth Parker | `@BParker` | |
-| AMER - Northeast and Southeast| Amy Moy | `@amoy1`  | | 
+| AMER - Northeast and Southeast| Stacey Goldman | `@sgoldman`  | | 
 | AMER - North and Canada  | Julie Wyatt | `@Julie Wyatt` | |
 | AMER - West Coast and Southwest |  Em Liberato  | `@eliberato` | |
 | AMER - LATAM  |  Amy Moy | `@amoy1` | |
