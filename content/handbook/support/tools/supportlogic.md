@@ -64,6 +64,8 @@ The following image shows the configuration.
 
 ![Stale NRT Alert configuration](/images/support/supportlogic-stale-nrt-alert.png)
 
+</details>
+
 - Alert for Escalated or Likely to escalate tickets
 
 <details>
@@ -91,8 +93,6 @@ To set up this alert:
 The following image shows the configuration.
 
 ![Escalation Alert configuration](/images/support/escalation_alert_supportlogic.png)
-
-</details>
 
 </details>
 
