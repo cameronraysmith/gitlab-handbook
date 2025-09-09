@@ -15,7 +15,7 @@ Team Member **Resource Group** provide support for an underrepresented group
 
 Team Member **Advocacy Group**
 
-- Team Member Advocacy Groups focus on Inclusion & Belonging of a demographic or social issue that sits outside of URGs and does not focus on team member representation.
+- Team Member Advocacy Groups focus on Inclusion & Belonging of a social issue that sits outside of URGs and does not focus on team member representation.
 
 ### What is not an TMRG at GitLab
 
