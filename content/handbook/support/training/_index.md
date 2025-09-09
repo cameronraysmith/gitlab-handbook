@@ -97,6 +97,7 @@ Typically, for a new team member in Support, completion of the below onboarding 
 | [Zendesk Basics](https://gitlab.com/gitlab-com/support/support-training/-/issues/new?issuable_template=Zendesk%20Basics&%5Bissue%5Dtitle=YOUR%20NAME%20-%20Zendesk%20Basics)                                | 1 Day      | Utilize ZenDesk to perform ticket management                                                                          |
 | [Customer Calls](https://gitlab.com/gitlab-com/support/support-training/-/issues/new?issuable_template=customer_calls&%5Bissue%5Dtitle=YOUR%20NAME%20-%20Customer%20Calls)                                  | 6-12 hours | Understand when and how to organize and lead successful calls with customers                                          |
 | [Documentation](https://gitlab.com/gitlab-com/support/support-training/-/issues/new?issuable_template=Documentation&%5Bissue%5Dtitle=YOUR%20NAME%20-%20Documentation)                                       | 1 Day      | Become proficient in making documentation and merge requests                                                          |
+| [Knowledge Base](https://gitlab.com/gitlab-com/support/support-training/-/issues/new?issuable_template=Knowledge%20Base&%5Bissue%5Dtitle=YOUR%20NAME%20-%20Knowledge%20Base)                                | 1-2 hours  | Understand the GitLab Knowledge Base and learn how to create knowledge articles                                       |
 
 ### GitLab Support Learning Pathway
 
