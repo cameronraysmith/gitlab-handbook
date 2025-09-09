@@ -407,7 +407,7 @@ This chart reflects the available signatories for each of GitLab's entities. The
 | GitLab Federal LLC    |       Bob Stevens     |
 | GitLab BV Belgium, Dutch & English | Marissa Farris, Jake Foster|
 | GitLab BV, Netherlands | Marissa Farris, Jake Foster|
-| GitLab Canada Corp | Simon Mundy |
+| GitLab Canada Corp | Simon Mundy, Rich Song |
 | GitLab France S.A.S. | Jake Foster, Rob Allen |
 | GitLab GK, Japan | Jess Dallmar, Rob Allen & Jack Connors Backup: Simon Mundy|
 | GitLab GmbH | Marissa Farris, Rob Allen |
