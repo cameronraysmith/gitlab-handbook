@@ -293,7 +293,7 @@ The Engineering Leads for each Stage, along with their Product Managers, hold we
 
 **Weekly Schedule**
 
-- Wednesday: each Epic DRI updates the status section of their epics with the progress. Keep updates short, and include:
+- Wednesday (or depending what day is configured for the team): each Epic DRI will receive a [note that mentions them for a status update about updating progress](/handbook/engineering/infrastructure/platforms/project-management/#status-updates-on-project-epics). Keep updates short, and include:
   - New achievements from a high-level, business-oriented point of view. Graphs, demos, visualizations are also welcome.
   - Changes to risks, blockers, timelines, scope, and whether you need help or surfacing FYI
   - New key decisions made
