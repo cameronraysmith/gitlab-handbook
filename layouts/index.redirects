@@ -118,6 +118,10 @@
 /handbook/engineering/ai/data-science/ai-powered/duo-workflow/* /handbook/engineering/ai/agent-foundations/:splat 301
 /handbook/engineering/ai/data-science/ai-powered/workflow-catalog/ /handbook/engineering/ai/workflow-catalog/ 301
 
+# Security Logging pages reorg - remove 2025-10-02
+/handbook/security/product-security/security-logging/ /handbook/security/security-operations/security-logging/ 301
+/handbook/security/product-security/security-logging/critical-logging-methodology/ /handbook/security/security-operations/security-logging/critical-logging-methodology/ 301
+
 # Product Dev pages reorg - remove 2025-10-03
 /handbook/engineering/infrastructure/engineering-productivity/issue-triage/ /handbook/product-development/how-we-work/issue-triage/ 301
 /handbook/product-development/r-and-d-interlock/ /handbook/product-development/how-we-work/r-and-d-interlock/ 301
