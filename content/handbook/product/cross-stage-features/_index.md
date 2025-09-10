@@ -123,7 +123,7 @@ The tables below show the ownership of integrations living in the GitLab codebas
 | Integration | DRI Group | Rationale |
 |---|---|---|
 | [Slack slash commands](https://docs.gitlab.com/ee/user/project/integrations/slack_slash_commands.html) | [TO BE ASSIGNED] | Run slash commands from a Slack workspace to operate on GitLab data |
-| [GitLab for Slack app](https://docs.gitlab.com/ee/user/project/integrations/slack.html) | [TO BE ASSIGNED] | Combination of Slack slash commands integration, and Slack notifications integrations, with additional incident management flows |
+| [GitLab for Slack app](https://docs.gitlab.com/ee/user/project/integrations/slack.html) | group Plan:Project Management | Combination of Slack slash commands integration, and Slack notifications integrations, with additional incident management flows |
 | [Mattermost slash commands](https://docs.gitlab.com/ee/user/project/integrations/mattermost.html) | [TO BE ASSIGNED] | Run slash commands from a Mattermost environment to operate on GitLab data |
 | [Trello PowerUp](https://docs.gitlab.com/ee/integration/trello_power_up.html) | group Plan:Project Management | Board-based project management integration |
 | [Pipeline status emails](https://docs.gitlab.com/ee/user/project/integrations/pipeline_status_emails.html) | group Verify:Pipeline Execution | CI/CD pipeline notification integration |
