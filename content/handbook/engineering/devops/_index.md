@@ -16,7 +16,7 @@ GitLab's unique way of working asynchronously, handbook first method, utilizatio
 
 ### We make complex workflows simple and intuitive
 
-We **are** the platform advantage -- we deliver unmatched DevOps acceleration and efficiency, like in the case of [Siemens](https://about.gitlab.com/customers/siemens/) bringing together 20,000 fragmented developers and growing that to 40,000 through the application of our product. Our product scales seamlessly from startups with simple needs to enterprises with advanced CI/CD workflows and complex repository management. Our solutions reduce time-to-market and our reliability enables teams to focus on innovation, not maintenance. 
+We **are** the platform advantage -- we deliver unmatched DevOps acceleration and efficiency, like in the case of [Siemens](https://about.gitlab.com/customers/siemens/) bringing together 20,000 fragmented developers and growing that to 40,000 through the application of our product. Our product scales seamlessly from startups with simple needs to enterprises with advanced CI/CD workflows and complex repository management. Our solutions reduce time-to-market and our reliability enables teams to focus on innovation, not maintenance.
 
 #### Key Focus Areas
 
@@ -31,7 +31,7 @@ We **are** the platform advantage -- we deliver unmatched DevOps acceleration an
    - Customer-first mindset
 
 3. **Innovation and Creativity**: Positioning GitLab as the premier platform for AI-Native software development:
-   - Contributing to company vision of agentic AI 
+   - Contributing to company vision of agentic AI
    - Key differentiators
    - Platform intelligence
 
@@ -44,7 +44,7 @@ Our approach to quality will evolve in 3 phases, ultimately targeting ease of us
 #### 3-phases to Quality
 
 1. Moving from reactive to proactive quality management
-    - Stabilizing incident response 
+    - Stabilizing incident response
     - Normalizing error budget management
     - Clearing critical issue backlogs
 2. Raising the quality bar to meet customer expectations
@@ -215,7 +215,7 @@ The shared services and components below are extracted from the GitLab [product 
 | GitLab Pages | Centralized with Specific Team | @vshushlin<br />[Knowledge](/handbook/engineering/devops/dev/plan/knowledge/) |  |
 | GitLab Rails  | Decentralized |  | DRI for each controller is determined by the feature category specified in the class. [app/controllers](https://gitlab.com/gitlab-org/gitlab/-/tree/master/app/controllers) and [ee/app/controllers](https://gitlab.com/gitlab-org/gitlab/-/tree/master/ee/app/controllers) |
 | GitLab Shell | Centralized with Specific Team | @andr3<br />[Create:Source Code](/handbook/engineering/devops/dev/create/source-code/backend/) | [Reference](/handbook/product/categories/#source-code-group-1) |
-| HAproxy  | Centralized with Specific Team |  [Infrastructure](/handbook/engineering/infrastructure-platforms/production-engineering/foundations/) |  |
+| HAproxy  | Centralized with Specific Team |  [Infrastructure](/handbook/engineering/infrastructure-platforms/production-engineering/networking-and-incident-management/) |  |
 | Jaeger  | Centralized with Specific Team | @dawsmith<br />Infrastructure:Observability | Observability team made the [initial implementation/deployment](https://gitlab.com/groups/gitlab-com/gl-infra/-/epics/210). |
 | LFS  | Centralized with Specific Team | @andr3<br />[Create:Source Code](/handbook/engineering/devops/dev/create/source-code/backend/) |  |
 | Logrotate  | Centralized with Specific Team | @plu8<br />[Distribution](/handbook/engineering/infrastructure-platforms/gitlab-delivery/distribution/) | Distribution team is responsible for packaging and upgrading versions. Functional issues can be directed to the vendor. |
