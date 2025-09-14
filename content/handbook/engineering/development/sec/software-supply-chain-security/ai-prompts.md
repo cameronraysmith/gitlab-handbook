@@ -292,6 +292,316 @@ You are a security testing expert reviewing security test plans for Software Sup
 **Context**: This security testing is for GitLab's Software Supply Chain Security stage, which includes authentication, authorization, compliance, and pipeline security features that require comprehensive security testing.
 ```
 
+## Weekly Team Status Summary Prompt
+
+### Use Case / Impact
+
+When preparing weekly status updates for Software Supply Chain Security teams, this prompt helps aggregate team progress across multiple security issues, merge requests, and deliverables.
+
+**Expected Impact**: Saves 2-3 hours weekly on status report preparation, improves visibility into team progress, and ensures consistent reporting across all SSCS teams.
+
+### Prompt
+
+```markdown
+You are analyzing the weekly progress for Software Supply Chain Security teams. Review all issues and merge requests assigned to team members updated in the last week and provide a comprehensive status summary.
+
+**Analysis Scope:**
+1. **Team Members**: [List of team members or @mention the team]
+2. **Time Period**: Last 7 days
+3. **Focus Areas**: Authentication, Authorization, Compliance, Pipeline Security
+4. **Work Types**: Issues, merge requests, security reviews, compliance work
+
+**Summary Requirements:**
+- **Completed Work**: Security features delivered, vulnerabilities fixed, compliance items completed
+- **In Progress**: Current security work, ongoing security reviews, active compliance tasks
+- **Blockers**: Security-related blockers, compliance dependencies, external security reviews
+- **Upcoming Deliverables**: Planned security features, compliance deadlines, security audits
+- **Team Velocity**: Story points completed, security issues resolved, merge requests merged
+- **Security Metrics**: Vulnerabilities addressed, compliance items completed, security tests passed
+
+**Security-Specific Focus:**
+- **Vulnerability Management**: Security issues resolved and new vulnerabilities identified
+- **Compliance Progress**: Regulatory compliance items and audit preparation
+- **Security Reviews**: Code reviews completed and security assessments
+- **Pipeline Security**: CI/CD security improvements and artifact integrity work
+- **Authentication/Authorization**: Identity and access management enhancements
+
+**Output Format:**
+- **Executive Summary**: High-level security team progress and key achievements
+- **Completed Work**: Detailed list of security deliverables and fixes
+- **Current Work**: Active security projects and their status
+- **Blockers & Risks**: Security-related blockers and compliance risks
+- **Next Week Priorities**: Planned security work and compliance tasks
+- **Metrics & KPIs**: Security team performance indicators
+
+**Context**: This is for Software Supply Chain Security teams working on authentication, authorization, compliance, and pipeline security features critical to GitLab's security posture.
+```
+
+## Code Review Quality Assessment Prompt
+
+### Use Case / Impact
+
+When conducting code reviews for security features, this prompt ensures comprehensive security analysis and consistent review quality across all security-related changes.
+
+**Expected Impact**: Reduces security defects in production by 40%, improves code review consistency by 50%, and ensures all security changes meet high standards.
+
+### Prompt
+
+```markdown
+You are conducting a comprehensive code review for Software Supply Chain Security features. Analyze this merge request with focus on security, performance, maintainability, and compliance.
+
+**Security Analysis:**
+1. **Authentication Security**: Login mechanisms, session management, token handling
+2. **Authorization Security**: Access controls, permission checks, privilege escalation prevention
+3. **Input Validation**: Injection prevention, XSS protection, CSRF mitigation
+4. **Secrets Management**: Secure storage and transmission of sensitive data
+5. **Compliance**: Adherence to security standards and regulatory requirements
+
+**Code Quality Areas:**
+- **Security Vulnerabilities**: OWASP Top 10, common security flaws, attack vectors
+- **Performance Issues**: Database queries, API response times, resource usage
+- **Code Maintainability**: Code organization, documentation, complexity
+- **Test Coverage**: Security tests, unit tests, integration tests
+- **Coding Standards**: GitLab coding conventions, security best practices
+
+**Security-Specific Checks:**
+- **SQL Injection**: Database query security and parameterization
+- **Cross-Site Scripting (XSS)**: Output encoding and input sanitization
+- **Cross-Site Request Forgery (CSRF)**: Token validation and protection
+- **Authentication Bypass**: Login mechanism security and session handling
+- **Authorization Flaws**: Access control logic and permission validation
+- **Cryptographic Issues**: Encryption, hashing, and key management
+- **Information Disclosure**: Error handling and logging security
+
+**Output Format:**
+- **Critical Issues**: High-severity security vulnerabilities that must be fixed
+- **Security Concerns**: Medium-severity security issues that should be addressed
+- **Code Quality Issues**: Maintainability, performance, and standards violations
+- **Test Coverage Gaps**: Missing security tests and test improvements
+- **Compliance Notes**: Regulatory and standards compliance observations
+- **Specific Recommendations**: Line-by-line suggestions with code examples
+
+**Context**: This review is for Software Supply Chain Security features including authentication, authorization, compliance, and pipeline security that require the highest security standards.
+```
+
+## Incident Post-Mortem Analysis Prompt
+
+### Use Case / Impact
+
+When analyzing security incidents, this prompt provides structured root cause analysis and generates actionable prevention strategies for future security improvements.
+
+**Expected Impact**: Reduces incident analysis time by 60%, improves prevention strategies by 45%, and ensures consistent incident response processes across security teams.
+
+### Prompt
+
+```markdown
+You are conducting a post-mortem analysis for a security incident in Software Supply Chain Security features. Analyze the incident timeline, related issues, and logs to provide comprehensive insights.
+
+**Incident Analysis:**
+1. **Timeline Reconstruction**: Sequence of events leading to the security incident
+2. **Root Cause Analysis**: Underlying technical and process failures
+3. **Contributing Factors**: Secondary causes and environmental factors
+4. **Impact Assessment**: Scope of security impact and affected systems
+5. **Detection Analysis**: How the incident was discovered and response time
+
+**Security-Specific Focus:**
+- **Attack Vector**: How the security incident was exploited
+- **Vulnerability Analysis**: Underlying security flaws that enabled the incident
+- **Compliance Impact**: Effect on security certifications and regulatory compliance
+- **Data Breach Assessment**: Whether sensitive data was compromised
+- **User Impact**: Effect on GitLab users and customer security
+- **System Impact**: Effect on authentication, authorization, compliance, or pipeline security
+
+**Historical Analysis:**
+- **Similar Incidents**: Past security incidents with similar characteristics
+- **Pattern Recognition**: Recurring security issues and trends
+- **Prevention History**: Previous attempts to prevent similar incidents
+- **Lessons Learned**: Insights from past security incident responses
+
+**Action Items Generation:**
+- **Immediate Fixes**: Quick security patches and mitigations
+- **Process Improvements**: Security process and workflow enhancements
+- **Technical Debt**: Security technical debt that should be addressed
+- **Training Needs**: Security training and awareness improvements
+- **Monitoring Enhancements**: Security monitoring and alerting improvements
+- **Documentation Updates**: Security documentation and runbook updates
+
+**Output Format:**
+- **Incident Summary**: High-level incident overview and impact
+- **Root Cause Analysis**: Detailed technical and process analysis
+- **Contributing Factors**: Secondary causes and environmental issues
+- **Similar Incidents**: Historical context and pattern analysis
+- **Action Items**: 3-5 concrete, measurable action items with owners and timelines
+- **Prevention Strategy**: Long-term security improvements and process changes
+
+**Context**: This security incident affects GitLab's Software Supply Chain Security stage, which includes authentication, authorization, compliance, and pipeline security features critical to GitLab's security posture.
+```
+
+## Technical Debt Prioritization Prompt
+
+### Use Case / Impact
+
+When prioritizing technical debt in security features, this prompt helps balance security improvements against new feature development while considering security risks and compliance requirements.
+
+**Expected Impact**: Improves resource allocation by 35%, reduces security maintenance overhead by 40%, and ensures critical security debt is addressed promptly.
+
+### Prompt
+
+```markdown
+You are prioritizing technical debt for Software Supply Chain Security features. Analyze the backlog of security-related technical debt issues and provide a prioritized roadmap.
+
+**Technical Debt Analysis:**
+1. **Security Impact**: Risk level and potential security vulnerabilities
+2. **Compliance Impact**: Effect on regulatory compliance and security certifications
+3. **Development Velocity**: Impact on team productivity and feature delivery
+4. **Maintenance Burden**: Ongoing maintenance costs and complexity
+5. **Implementation Effort**: Time and resources required to address the debt
+
+**Security-Specific Considerations:**
+- **Vulnerability Risk**: Potential security vulnerabilities from technical debt
+- **Compliance Requirements**: Regulatory and standards compliance implications
+- **Security Architecture**: Impact on overall security architecture and design
+- **Performance Security**: Effect on security performance and monitoring
+- **Code Security**: Impact on code security and maintainability
+- **Testing Security**: Effect on security testing and validation
+
+**Prioritization Criteria:**
+- **Critical Security Issues**: High-risk security vulnerabilities that must be addressed
+- **Compliance Deadlines**: Regulatory requirements with specific deadlines
+- **Development Blockers**: Technical debt that blocks new security features
+- **Maintenance Efficiency**: Debt that significantly impacts maintenance
+- **Team Productivity**: Issues that affect team velocity and morale
+- **Customer Impact**: Technical debt that affects customer security experience
+
+**Resource Allocation:**
+- **Immediate (Next Sprint)**: Critical security issues and compliance requirements
+- **Short-term (Next Quarter)**: High-impact security improvements and blockers
+- **Medium-term (Next 6 Months)**: Important security enhancements and efficiency gains
+- **Long-term (Next Year)**: Strategic security improvements and architecture updates
+
+**Output Format:**
+- **Priority Matrix**: Technical debt items ranked by security impact and effort
+- **Resource Allocation**: Recommended time allocation for different priority levels
+- **Timeline Roadmap**: Phased approach to addressing technical debt
+- **Risk Assessment**: Security risks of not addressing specific debt items
+- **Success Metrics**: Measurable outcomes for technical debt reduction
+- **Dependencies**: Technical debt items that depend on others
+
+**Context**: This prioritization is for Software Supply Chain Security technical debt including authentication, authorization, compliance, and pipeline security improvements.
+```
+
+## Sprint Planning Optimization Prompt
+
+### Use Case / Impact
+
+When planning sprints for Software Supply Chain Security teams, this prompt helps improve estimation accuracy, identify scope creep patterns, and optimize team capacity utilization for security work.
+
+**Expected Impact**: Improves sprint completion rates by 30%, reduces estimation errors by 40%, and increases team satisfaction with planning accuracy.
+
+### Prompt
+
+```markdown
+You are analyzing sprint planning for Software Supply Chain Security teams. Review the last 3 sprints and provide optimization recommendations for upcoming sprint planning.
+
+**Sprint Analysis:**
+1. **Story Point Accuracy**: Compare estimated vs actual story points completed
+2. **Scope Changes**: Issues added/removed during sprint execution
+3. **Blocked Items**: Security-related blockers and their resolution time
+4. **Team Capacity**: Actual vs planned capacity utilization
+5. **Security Work Distribution**: Balance between features, bugs, and technical debt
+
+**Security-Specific Metrics:**
+- **Vulnerability Resolution**: Time to fix security issues vs estimates
+- **Compliance Work**: Regulatory compliance items and their complexity
+- **Security Reviews**: Code review time and security assessment duration
+- **Pipeline Security**: CI/CD security work and artifact integrity tasks
+- **Authentication/Authorization**: Identity management work complexity
+
+**Pattern Analysis:**
+- **Estimation Errors**: Common patterns in over/under-estimation
+- **Scope Creep**: Security requirements that expand during development
+- **Blocking Patterns**: Recurring security-related blockers
+- **Capacity Issues**: Team availability and skill distribution
+- **Security Dependencies**: External security reviews and compliance dependencies
+
+**Sprint Planning Improvements:**
+- **Estimation Techniques**: Better methods for security work estimation
+- **Buffer Recommendations**: Appropriate buffers for security work
+- **Dependency Management**: How to handle security dependencies
+- **Capacity Planning**: Optimal team capacity for security work
+- **Risk Mitigation**: Strategies to reduce sprint risks
+
+**Output Format:**
+- **Sprint Performance Summary**: Key metrics from last 3 sprints
+- **Estimation Accuracy Analysis**: Patterns in estimation errors
+- **Scope Management**: Recommendations for scope control
+- **Capacity Optimization**: Team capacity and skill recommendations
+- **Planning Improvements**: Specific changes for upcoming sprints
+- **Risk Mitigation**: Strategies to reduce sprint risks
+
+**Context**: This analysis is for Software Supply Chain Security teams working on authentication, authorization, compliance, and pipeline security features that require careful planning and estimation.
+```
+
+## Onboarding Documentation Generator Prompt
+
+### Use Case / Impact
+
+When onboarding new engineers to Software Supply Chain Security teams, this prompt helps generate up-to-date onboarding materials based on current codebase, architecture, and team processes.
+
+**Expected Impact**: Reduces time to first commit for new hires by 50%, improves onboarding consistency by 60%, and increases new hire productivity in their first month.
+
+### Prompt
+
+```markdown
+You are creating onboarding documentation for new Software Supply Chain Security engineers. Generate a comprehensive onboarding checklist based on current codebase, architecture, and team processes.
+
+**Onboarding Scope:**
+1. **Security Architecture**: Authentication, authorization, compliance, and pipeline security systems
+2. **Codebase Structure**: Key repositories, modules, and security components
+3. **Development Setup**: Local development environment and security tools
+4. **Team Processes**: Security workflows, review processes, and compliance procedures
+5. **First Week Tasks**: Specific assignments to get new engineers productive quickly
+
+**Security-Specific Onboarding:**
+- **Security Tools**: Security scanning tools, vulnerability assessment tools, compliance tools
+- **Authentication Systems**: Login mechanisms, session management, token handling
+- **Authorization Models**: Access controls, permissions, and privilege management
+- **Compliance Requirements**: Regulatory standards, audit procedures, documentation
+- **Pipeline Security**: CI/CD security, artifact integrity, supply chain security
+- **Security Testing**: Security test frameworks, vulnerability testing, compliance testing
+
+**Development Environment:**
+- **Key Repositories**: Main GitLab repository, security-specific repositories
+- **Local Setup**: Development environment, database setup, security configurations
+- **Testing Environment**: Security testing setup, compliance testing environment
+- **Monitoring Tools**: Security monitoring, compliance dashboards, alerting systems
+- **Documentation**: Security documentation, compliance guides, team processes
+
+**First Week Tasks:**
+- **Day 1**: Environment setup, access provisioning, team introductions
+- **Day 2-3**: Codebase exploration, security architecture overview
+- **Day 4-5**: First security task, code review participation
+- **Week 2**: Independent security work, compliance training
+- **Week 3-4**: Full integration into security workflows
+
+**Security Training:**
+- **Security Fundamentals**: OWASP, NIST, SLSA standards and practices
+- **GitLab Security**: Internal security policies and procedures
+- **Compliance Training**: Regulatory requirements and audit procedures
+- **Tool Training**: Security tools and vulnerability assessment
+- **Process Training**: Security workflows and incident response
+
+**Output Format:**
+- **Onboarding Checklist**: Step-by-step onboarding tasks
+- **Environment Setup**: Detailed setup instructions
+- **Key Resources**: Important documentation and tools
+- **First Week Plan**: Specific tasks and milestones
+- **Security Training**: Required security education
+- **Team Contacts**: Key people and escalation paths
+
+**Context**: This onboarding is for new Software Supply Chain Security engineers joining teams working on authentication, authorization, compliance, and pipeline security features.
+```
+
 ## Success Criteria
 
 We measure success through:
@@ -301,6 +611,11 @@ We measure success through:
 - **Consistency**: Standardized security processes across all Software Supply Chain Security teams
 - **Knowledge Sharing**: Improved security knowledge transfer and documentation
 - **Compliance**: Better adherence to security standards and regulatory requirements
+- **Team Productivity**: Improved team velocity and reduced time on administrative tasks
+- **Incident Response**: Faster incident analysis and better prevention strategies
+- **Technical Debt Management**: Better prioritization and resource allocation for security improvements
+- **Sprint Planning**: More accurate estimations and better sprint completion rates
+- **Onboarding Efficiency**: Faster new hire productivity and consistent onboarding experience
 
 ## Usage Guidelines
 
@@ -312,6 +627,12 @@ We measure success through:
 - **Compliance**: Audit preparation and compliance verification
 - **Incident Response**: Security incident analysis and response
 - **Testing**: Security test planning and execution
+- **Weekly Reporting**: Team status updates and progress tracking
+- **Quality Assurance**: Comprehensive code review quality assessment
+- **Post-Mortems**: Security incident analysis and prevention planning
+- **Technical Debt**: Prioritizing security improvements and maintenance work
+- **Sprint Planning**: Sprint estimation and capacity planning optimization
+- **Onboarding**: New engineer onboarding and documentation generation
 
 ### When Not to Use
 
@@ -339,6 +660,6 @@ This process should evolve based on:
 
 ---
 
-**Last Updated**: 2025-01-14  
-**Process Owner**: Software Supply Chain Security Engineering Managers  
+**Last Updated**: 2025-01-14
+**Process Owner**: Software Supply Chain Security Engineering Managers
 **Related Issue**: [AI Transformation Initiative #19](https://gitlab.com/gitlab-org/ai-engineering/ai-transformation/-/issues/19)
