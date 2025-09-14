@@ -170,7 +170,7 @@ You are a security analyst investigating a reported vulnerability in GitLab's Se
 - **Testing Strategy**: How to verify the fix works
 - **Prevention Measures**: How to prevent similar issues
 
-**Context**: This vulnerability affects GitLab's Software Supply Chain Security stage, which includes authentication, authorization, compliance, and pipeline security features.
+**Context**: This vulnerability affects GitLab's Sec Section teams working on security features, vulnerability management, compliance, and security tooling.
 ```
 
 ## Security Documentation Review Prompt
@@ -184,7 +184,7 @@ When reviewing or creating security documentation, this prompt ensures comprehen
 ### Prompt
 
 ```markdown
-You are a security documentation expert reviewing security-related documentation for Software Supply Chain Security features. Analyze this documentation with focus on:
+You are a security documentation expert reviewing security-related documentation for Sec Section features. Analyze this documentation with focus on:
 
 **Documentation Quality:**
 1. **Completeness**: Are all security aspects covered?
@@ -217,7 +217,7 @@ You are a security documentation expert reviewing security-related documentation
 - **Compliance Gaps**: Missing regulatory or standards coverage
 - **Action Items**: Specific changes needed
 
-**Context**: This documentation is for GitLab's Software Supply Chain Security stage, which includes authentication, authorization, compliance, and pipeline security features.
+**Context**: This documentation is for GitLab's Sec Section teams working on security features, vulnerability management, compliance, and security tooling.
 ```
 
 ## Compliance Audit Prompt
@@ -231,7 +231,7 @@ When conducting compliance audits or preparing for security assessments, this pr
 ### Prompt
 
 ```markdown
-You are a compliance auditor reviewing Software Supply Chain Security features for regulatory and standards compliance. Analyze this implementation with focus on:
+You are a compliance auditor reviewing Sec Section features for regulatory and standards compliance. Analyze this implementation with focus on:
 
 **Compliance Frameworks:**
 1. **SOC 2 Type II**: Security, availability, and confidentiality controls
@@ -265,7 +265,7 @@ You are a compliance auditor reviewing Software Supply Chain Security features f
 - **Remediation Plan**: Steps to achieve full compliance
 - **Evidence Collection**: Required documentation and artifacts
 
-**Context**: This audit is for GitLab's Software Supply Chain Security stage, which includes authentication, authorization, compliance, and pipeline security features that must meet enterprise security requirements.
+**Context**: This audit is for GitLab's Sec Section teams working on security features, vulnerability management, compliance, and security tooling that must meet enterprise security requirements.
 ```
 
 ## Security Incident Response Prompt
@@ -279,7 +279,7 @@ When responding to security incidents, this prompt helps provide structured anal
 ### Prompt
 
 ```markdown
-You are a security incident responder handling a security incident in GitLab's Software Supply Chain Security features. Analyze this incident with focus on:
+You are a security incident responder handling a security incident in GitLab's Sec Section features. Analyze this incident with focus on:
 
 **Incident Analysis:**
 1. **Incident Classification**: Type and severity of the security incident
@@ -316,7 +316,7 @@ You are a security incident responder handling a security incident in GitLab's S
 - **Communication Plan**: Stakeholder notification strategy
 - **Follow-up Actions**: Post-incident improvements
 
-**Context**: This security incident affects GitLab's Software Supply Chain Security stage, which includes authentication, authorization, compliance, and pipeline security features critical to GitLab's security posture.
+**Context**: This security incident affects GitLab's Sec Section teams working on security features, vulnerability management, compliance, and security tooling critical to GitLab's security posture.
 ```
 
 ## Security Testing Prompt
@@ -330,7 +330,7 @@ When planning or reviewing security tests, this prompt helps ensure comprehensiv
 ### Prompt
 
 ```markdown
-You are a security testing expert reviewing security test plans for Software Supply Chain Security features. Analyze this testing approach with focus on:
+You are a security testing expert reviewing security test plans for Sec Section features. Analyze this testing approach with focus on:
 
 **Security Testing Areas:**
 1. **Authentication Testing**: Login mechanisms, session management, and identity verification
@@ -369,21 +369,21 @@ You are a security testing expert reviewing security test plans for Software Sup
 - **Test Environment Setup**: Security testing environment requirements
 - **Test Execution Plan**: Step-by-step test execution strategy
 
-**Context**: This security testing is for GitLab's Software Supply Chain Security stage, which includes authentication, authorization, compliance, and pipeline security features that require comprehensive security testing.
+**Context**: This security testing is for GitLab's Sec Section teams working on security features, vulnerability management, compliance, and security tooling that require comprehensive security testing.
 ```
 
 ## Weekly Team Status Summary Prompt
 
 ### Use Case / Impact
 
-When preparing weekly status updates for Software Supply Chain Security teams, this prompt helps aggregate team progress across multiple security issues, merge requests, and deliverables.
+When preparing weekly status updates for Sec Section teams, this prompt helps aggregate team progress across multiple security issues, merge requests, and deliverables.
 
 **Expected Impact**: Saves 2-3 hours weekly on status report preparation, improves visibility into team progress, and ensures consistent reporting across all SSCS teams.
 
 ### Prompt
 
 ```markdown
-You are analyzing the weekly progress for Software Supply Chain Security teams. Review all issues and merge requests assigned to team members updated in the last week and provide a comprehensive status summary.
+You are analyzing the weekly progress for Sec Section teams. Review all issues and merge requests assigned to team members updated in the last week and provide a comprehensive status summary.
 
 **Analysis Scope:**
 1. **Team Members**: [List of team members or @mention the team]
@@ -414,7 +414,7 @@ You are analyzing the weekly progress for Software Supply Chain Security teams. 
 - **Next Week Priorities**: Planned security work and compliance tasks
 - **Metrics & KPIs**: Security team performance indicators
 
-**Context**: This is for Software Supply Chain Security teams working on authentication, authorization, compliance, and pipeline security features critical to GitLab's security posture.
+**Context**: This is for Sec Section teams working on authentication, authorization, compliance, and pipeline security features critical to GitLab's security posture.
 ```
 
 ## Code Review Quality Assessment Prompt
@@ -428,7 +428,7 @@ When conducting code reviews for security features, this prompt ensures comprehe
 ### Prompt
 
 ```markdown
-You are conducting a comprehensive code review for Software Supply Chain Security features. Analyze this merge request with focus on security, performance, maintainability, and compliance.
+You are conducting a comprehensive code review for Sec Section features. Analyze this merge request with focus on security, performance, maintainability, and compliance.
 
 **Security Analysis:**
 1. **Authentication Security**: Login mechanisms, session management, token handling
@@ -461,7 +461,7 @@ You are conducting a comprehensive code review for Software Supply Chain Securit
 - **Compliance Notes**: Regulatory and standards compliance observations
 - **Specific Recommendations**: Line-by-line suggestions with code examples
 
-**Context**: This review is for Software Supply Chain Security features including authentication, authorization, compliance, and pipeline security that require the highest security standards.
+**Context**: This review is for Sec Section features including authentication, authorization, compliance, and pipeline security that require the highest security standards.
 ```
 
 ## Incident Post-Mortem Analysis Prompt
@@ -475,7 +475,7 @@ When analyzing security incidents, this prompt provides structured root cause an
 ### Prompt
 
 ```markdown
-You are conducting a post-mortem analysis for a security incident in Software Supply Chain Security features. Analyze the incident timeline, related issues, and logs to provide comprehensive insights.
+You are conducting a post-mortem analysis for a security incident in Sec Section features. Analyze the incident timeline, related issues, and logs to provide comprehensive insights.
 
 **Incident Analysis:**
 1. **Timeline Reconstruction**: Sequence of events leading to the security incident
@@ -514,7 +514,7 @@ You are conducting a post-mortem analysis for a security incident in Software Su
 - **Action Items**: 3-5 concrete, measurable action items with owners and timelines
 - **Prevention Strategy**: Long-term security improvements and process changes
 
-**Context**: This security incident affects GitLab's Software Supply Chain Security stage, which includes authentication, authorization, compliance, and pipeline security features critical to GitLab's security posture.
+**Context**: This security incident affects GitLab's Sec Section teams working on security features, vulnerability management, compliance, and security tooling critical to GitLab's security posture.
 ```
 
 ## Technical Debt Prioritization Prompt
@@ -528,7 +528,7 @@ When prioritizing technical debt in security features, this prompt helps balance
 ### Prompt
 
 ```markdown
-You are prioritizing technical debt for Software Supply Chain Security features. Analyze the backlog of security-related technical debt issues and provide a prioritized roadmap.
+You are prioritizing technical debt for Sec Section features. Analyze the backlog of security-related technical debt issues and provide a prioritized roadmap.
 
 **Technical Debt Analysis:**
 1. **Security Impact**: Risk level and potential security vulnerabilities
@@ -567,21 +567,21 @@ You are prioritizing technical debt for Software Supply Chain Security features.
 - **Success Metrics**: Measurable outcomes for technical debt reduction
 - **Dependencies**: Technical debt items that depend on others
 
-**Context**: This prioritization is for Software Supply Chain Security technical debt including authentication, authorization, compliance, and pipeline security improvements.
+**Context**: This prioritization is for Sec Section technical debt including authentication, authorization, compliance, and pipeline security improvements.
 ```
 
 ## Sprint Planning Optimization Prompt
 
 ### Use Case / Impact
 
-When planning sprints for Software Supply Chain Security teams, this prompt helps improve estimation accuracy, identify scope creep patterns, and optimize team capacity utilization for security work.
+When planning sprints for Sec Section teams, this prompt helps improve estimation accuracy, identify scope creep patterns, and optimize team capacity utilization for security work.
 
 **Expected Impact**: Improves sprint completion rates by 30%, reduces estimation errors by 40%, and increases team satisfaction with planning accuracy.
 
 ### Prompt
 
 ```markdown
-You are analyzing sprint planning for Software Supply Chain Security teams. Review the last 3 sprints and provide optimization recommendations for upcoming sprint planning.
+You are analyzing sprint planning for Sec Section teams. Review the last 3 sprints and provide optimization recommendations for upcoming sprint planning.
 
 **Sprint Analysis:**
 1. **Story Point Accuracy**: Compare estimated vs actual story points completed
@@ -619,21 +619,21 @@ You are analyzing sprint planning for Software Supply Chain Security teams. Revi
 - **Planning Improvements**: Specific changes for upcoming sprints
 - **Risk Mitigation**: Strategies to reduce sprint risks
 
-**Context**: This analysis is for Software Supply Chain Security teams working on authentication, authorization, compliance, and pipeline security features that require careful planning and estimation.
+**Context**: This analysis is for Sec Section teams working on authentication, authorization, compliance, and pipeline security features that require careful planning and estimation.
 ```
 
 ## Onboarding Documentation Generator Prompt
 
 ### Use Case / Impact
 
-When onboarding new engineers to Software Supply Chain Security teams, this prompt helps generate up-to-date onboarding materials based on current codebase, architecture, and team processes.
+When onboarding new engineers to Sec Section teams, this prompt helps generate up-to-date onboarding materials based on current codebase, architecture, and team processes.
 
 **Expected Impact**: Reduces time to first commit for new hires by 50%, improves onboarding consistency by 60%, and increases new hire productivity in their first month.
 
 ### Prompt
 
 ```markdown
-You are creating onboarding documentation for new Software Supply Chain Security engineers. Generate a comprehensive onboarding checklist based on current codebase, architecture, and team processes.
+You are creating onboarding documentation for new Sec Section engineers. Generate a comprehensive onboarding checklist based on current codebase, architecture, and team processes.
 
 **Onboarding Scope:**
 1. **Security Architecture**: Authentication, authorization, compliance, and pipeline security systems
@@ -679,7 +679,7 @@ You are creating onboarding documentation for new Software Supply Chain Security
 - **Security Training**: Required security education
 - **Team Contacts**: Key people and escalation paths
 
-**Context**: This onboarding is for new Software Supply Chain Security engineers joining teams working on authentication, authorization, compliance, and pipeline security features.
+**Context**: This onboarding is for new Sec Section engineers joining teams working on authentication, authorization, compliance, and pipeline security features.
 ```
 
 ## Vulnerability Management Analysis Prompt
@@ -693,7 +693,7 @@ When analyzing vulnerability reports and findings, this prompt helps security te
 ### Prompt
 
 ```markdown
-You are analyzing vulnerability management data for Software Supply Chain Security teams. Review vulnerability reports, findings, and security scan results to provide comprehensive security insights.
+You are analyzing vulnerability management data for Sec Section teams. Review vulnerability reports, findings, and security scan results to provide comprehensive security insights.
 
 **Vulnerability Analysis:**
 1. **Vulnerability Trends**: Patterns in vulnerability types, severity, and frequency
@@ -725,7 +725,7 @@ You are analyzing vulnerability management data for Software Supply Chain Securi
 - **Compliance Status**: Regulatory compliance impact and requirements
 - **Team Metrics**: Vulnerability resolution performance and recommendations
 
-**Context**: This analysis is for Software Supply Chain Security teams managing vulnerabilities across authentication, authorization, compliance, and pipeline security domains.
+**Context**: This analysis is for Sec Section teams managing vulnerabilities across authentication, authorization, compliance, and pipeline security domains.
 ```
 
 ## Compliance Management Assessment Prompt
@@ -739,7 +739,7 @@ When conducting compliance assessments and preparing for audits, this prompt hel
 ### Prompt
 
 ```markdown
-You are conducting a compliance management assessment for Software Supply Chain Security teams. Analyze compliance frameworks, violations, and status reports to ensure regulatory adherence.
+You are conducting a compliance management assessment for Sec Section teams. Analyze compliance frameworks, violations, and status reports to ensure regulatory adherence.
 
 **Compliance Analysis:**
 1. **Framework Coverage**: SOC2, FedRAMP, GDPR, ISO 27001, NIST compliance status
@@ -780,7 +780,7 @@ You are conducting a compliance management assessment for Software Supply Chain 
 - **Improvement Plan**: Specific actions to improve compliance posture
 - **Documentation Gaps**: Missing or incomplete compliance documentation
 
-**Context**: This assessment is for Software Supply Chain Security teams ensuring compliance across authentication, authorization, compliance, and pipeline security domains.
+**Context**: This assessment is for Sec Section teams ensuring compliance across authentication, authorization, compliance, and pipeline security domains.
 ```
 
 ## Security Policy Management Prompt
@@ -794,7 +794,7 @@ When creating, managing, and enforcing security policies, this prompt helps secu
 ### Prompt
 
 ```markdown
-You are managing security policies for Software Supply Chain Security teams. Analyze policy requirements, create policy documents, and ensure consistent enforcement across projects.
+You are managing security policies for Sec Section teams. Analyze policy requirements, create policy documents, and ensure consistent enforcement across projects.
 
 **Policy Management:**
 1. **Policy Creation**: Develop comprehensive security policies for different domains
@@ -835,7 +835,7 @@ You are managing security policies for Software Supply Chain Security teams. Ana
 - **Improvement Recommendations**: Specific actions to improve policy management
 - **Policy Roadmap**: Plan for policy updates and new policy creation
 
-**Context**: This policy management is for Software Supply Chain Security teams working on authentication, authorization, compliance, and pipeline security policy development and enforcement.
+**Context**: This policy management is for Sec Section teams working on authentication, authorization, compliance, and pipeline security policy development and enforcement.
 ```
 
 ## Security Experiment Analysis Prompt
@@ -849,7 +849,7 @@ When analyzing security experiments and pilot programs, this prompt helps securi
 ### Prompt
 
 ```markdown
-You are analyzing security experiments for Software Supply Chain Security teams. Review experiment data, results, and outcomes to provide insights and recommendations for security initiatives.
+You are analyzing security experiments for Sec Section teams. Review experiment data, results, and outcomes to provide insights and recommendations for security initiatives.
 
 **Experiment Analysis:**
 1. **Experiment Design**: Review experiment methodology and success criteria
@@ -890,7 +890,7 @@ You are analyzing security experiments for Software Supply Chain Security teams.
 - **Risk Assessment**: Security risks and mitigation strategies
 - **Implementation Plan**: Roadmap for broader implementation
 
-**Context**: This analysis is for Software Supply Chain Security teams evaluating experiments in vulnerability management, compliance, security policies, and other security domains.
+**Context**: This analysis is for Sec Section teams evaluating experiments in vulnerability management, compliance, security policies, and other security domains.
 ```
 
 ## SAST False Positive Detection Prompt
@@ -904,7 +904,7 @@ When analyzing SAST (Static Application Security Testing) results, this prompt h
 ### Prompt
 
 ```markdown
-You are analyzing SAST findings to detect false positives for Software Supply Chain Security teams. Review vulnerability reports, code context, and security patterns to identify non-exploitable findings.
+You are analyzing SAST findings to detect false positives for Sec Section teams. Review vulnerability reports, code context, and security patterns to identify non-exploitable findings.
 
 **False Positive Analysis:**
 1. **Code Context Review**: Analyze the surrounding code for mitigating factors
@@ -944,7 +944,7 @@ You are analyzing SAST findings to detect false positives for Software Supply Ch
 - **Edge Cases**: Potential bypasses or exceptions to consider
 - **Recommendation**: Whether to dismiss or investigate further
 
-**Context**: This analysis is for Software Supply Chain Security teams working on SAST false positive detection to improve security tooling accuracy and developer experience.
+**Context**: This analysis is for Sec Section teams working on SAST false positive detection to improve security tooling accuracy and developer experience.
 ```
 
 ## SAST Vulnerability Triage Prompt
@@ -958,7 +958,7 @@ When triaging SAST vulnerabilities, this prompt helps security teams prioritize 
 ### Prompt
 
 ```markdown
-You are triaging SAST vulnerabilities for Software Supply Chain Security teams. Analyze vulnerability findings to prioritize, assess exploitability, and provide remediation guidance.
+You are triaging SAST vulnerabilities for Sec Section teams. Analyze vulnerability findings to prioritize, assess exploitability, and provide remediation guidance.
 
 **Vulnerability Triage:**
 1. **Severity Assessment**: Evaluate CVSS scores and business impact
@@ -998,7 +998,7 @@ You are triaging SAST vulnerabilities for Software Supply Chain Security teams. 
 - **Remediation Steps**: Specific fix recommendations with code examples
 - **False Positive Assessment**: Whether this is likely a false positive
 
-**Context**: This triage is for Software Supply Chain Security teams managing SAST vulnerabilities across authentication, authorization, compliance, and pipeline security domains.
+**Context**: This triage is for Sec Section teams managing SAST vulnerabilities across authentication, authorization, compliance, and pipeline security domains.
 ```
 
 ## Security Tooling Optimization Prompt
@@ -1012,7 +1012,7 @@ When optimizing security tooling and scanning configurations, this prompt helps 
 ### Prompt
 
 ```markdown
-You are optimizing security tooling for Software Supply Chain Security teams. Analyze tool configurations, scanning results, and developer feedback to improve security tool effectiveness.
+You are optimizing security tooling for Sec Section teams. Analyze tool configurations, scanning results, and developer feedback to improve security tool effectiveness.
 
 **Tooling Optimization:**
 1. **Configuration Review**: Analyze current tool settings and rules
@@ -1053,7 +1053,7 @@ You are optimizing security tooling for Software Supply Chain Security teams. An
 - **Implementation Plan**: Step-by-step optimization roadmap
 - **Success Metrics**: How to measure optimization effectiveness
 
-**Context**: This optimization is for Software Supply Chain Security teams improving security tooling across authentication, authorization, compliance, and pipeline security domains.
+**Context**: This optimization is for Sec Section teams improving security tooling across authentication, authorization, compliance, and pipeline security domains.
 ```
 
 ## Success Criteria
@@ -1062,7 +1062,7 @@ We measure success through:
 
 - **Security Quality**: Reduction in security vulnerabilities and compliance issues
 - **Process Efficiency**: Time saved in security reviews, analysis, and documentation
-- **Consistency**: Standardized security processes across all Software Supply Chain Security teams
+- **Consistency**: Standardized security processes across all Sec Section teams
 - **Knowledge Sharing**: Improved security knowledge transfer and documentation
 - **Compliance**: Better adherence to security standards and regulatory requirements
 - **Team Productivity**: Improved team velocity and reduced time on administrative tasks
@@ -1127,5 +1127,5 @@ This process should evolve based on:
 ---
 
 **Last Updated**: 2025-01-14
-**Process Owner**: Software Supply Chain Security Engineering Managers
+**Process Owner**: Sec Section Engineering Managers
 **Related Issue**: [AI Transformation Initiative #19](https://gitlab.com/gitlab-org/ai-engineering/ai-transformation/-/issues/19)
