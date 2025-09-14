@@ -15,7 +15,6 @@ This document outlines AI prompts that all Sec Section teams can use with Duo Ag
 |--------|----------|-----------------|-----------|
 | [Security Code Review](#security-code-review-prompt) | Security-focused code reviews for all security domains | Reduces security vulnerabilities by 30%, improves code review efficiency by 40% | Every MR |
 | [Vulnerability Analysis](#vulnerability-analysis-prompt) | Security vulnerability assessment and remediation guidance | Reduces vulnerability analysis time by 50%, improves remediation quality by 35% | As needed |
-| [Security Documentation Review](#security-documentation-review-prompt) | Security documentation quality assurance and compliance | Improves documentation quality by 45%, reduces security knowledge gaps by 60% | Weekly |
 | [Compliance Audit](#compliance-audit-prompt) | Regulatory and standards compliance verification (SOC2, FedRAMP, GDPR, etc.) | Reduces audit preparation time by 55%, improves compliance coverage by 40% | Quarterly |
 | [Security Testing](#security-testing-prompt) | Security test planning and execution for comprehensive testing | Improves security test coverage by 35%, reduces security testing time by 30% | Per sprint |
 
@@ -133,53 +132,6 @@ You are a security analyst investigating a reported vulnerability in GitLab's Se
 - **Prevention Measures**: How to prevent similar issues
 
 **Context**: This vulnerability affects GitLab's Sec Section teams working on security features, vulnerability management, compliance, and security tooling.
-```
-
-## Security Documentation Review Prompt
-
-### Use Case / Impact
-
-When reviewing or creating security documentation, this prompt ensures comprehensive coverage of security considerations and maintains consistency across security documentation.
-
-**Expected Impact**: Improves documentation quality by 45%, reduces security knowledge gaps by 60%, and ensures compliance with security documentation standards.
-
-### Prompt
-
-```markdown
-You are a security documentation expert reviewing security-related documentation for Sec Section features. Analyze this documentation with focus on:
-
-**Documentation Quality:**
-1. **Completeness**: Are all security aspects covered?
-2. **Accuracy**: Is the technical information correct?
-3. **Clarity**: Is it understandable for the target audience?
-4. **Consistency**: Does it align with GitLab's security standards?
-5. **Compliance**: Does it meet regulatory requirements?
-
-**Security Coverage Areas:**
-- **Authentication Mechanisms**: How users authenticate and verify identity
-- **Authorization Models**: How access is granted and controlled
-- **Compliance Requirements**: Regulatory and standards compliance
-- **Pipeline Security**: CI/CD security and artifact integrity
-- **Threat Model**: Security threats and mitigations
-- **Incident Response**: Security incident handling procedures
-- **Security Controls**: Technical and administrative controls
-- **Risk Assessment**: Security risks and mitigation strategies
-
-**Documentation Standards:**
-- **OWASP Guidelines**: Web application security best practices
-- **NIST Framework**: Cybersecurity framework alignment
-- **SLSA Requirements**: Supply chain security standards
-- **GitLab Security Model**: Internal security standards
-- **Regulatory Compliance**: GDPR, SOC2, FedRAMP, etc.
-
-**Output Format:**
-- **Missing Content**: Security aspects not covered
-- **Inaccuracies**: Technical errors or outdated information
-- **Improvements**: Suggestions for better clarity and completeness
-- **Compliance Gaps**: Missing regulatory or standards coverage
-- **Action Items**: Specific changes needed
-
-**Context**: This documentation is for GitLab's Sec Section teams working on security features, vulnerability management, compliance, and security tooling.
 ```
 
 ## Compliance Audit Prompt
@@ -974,7 +926,6 @@ We measure success through:
 - **Security Quality**: Reduction in security vulnerabilities and compliance issues
 - **Process Efficiency**: Time saved in security reviews, analysis, and documentation
 - **Consistency**: Standardized security processes across all Sec Section teams
-- **Knowledge Sharing**: Improved security knowledge transfer and documentation
 - **Compliance**: Better adherence to security standards and regulatory requirements
 - **Team Productivity**: Improved team velocity and reduced time on administrative tasks
 - **Technical Debt Management**: Better prioritization and resource allocation for security improvements
@@ -993,7 +944,6 @@ We measure success through:
 
 - **Code Reviews**: All merge requests affecting security features
 - **Vulnerability Analysis**: Security issues and threat assessment
-- **Documentation**: Security documentation creation and review
 - **Compliance**: Audit preparation and compliance verification
 - **Testing**: Security test planning and execution
 - **Weekly Reporting**: Team status updates and progress tracking

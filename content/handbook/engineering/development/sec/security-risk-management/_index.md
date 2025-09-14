@@ -19,7 +19,7 @@ description: >-
 
 The Security Risk Management teams can leverage AI prompts to improve security workflows and processes:
 
-* [AI Prompts for Sec Section](/handbook/engineering/development/sec/ai-prompts.md) - Collection of 18 AI prompts for security code review, vulnerability analysis, compliance auditing, security testing, team management, and SAST optimization
+* [AI Prompts for Sec Section](/handbook/engineering/development/sec/ai-prompts.md) - Collection of 17 AI prompts for security code review, vulnerability analysis, compliance auditing, security testing, team management, and SAST optimization
 
 These prompts are designed to enhance productivity, improve security quality, and accelerate development workflows across all Sec Section teams.
 
