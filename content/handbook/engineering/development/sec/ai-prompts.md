@@ -17,7 +17,6 @@ This document outlines AI prompts that all Sec Section teams can use with Duo Ag
 | [Vulnerability Analysis](#vulnerability-analysis-prompt) | Security vulnerability assessment and remediation guidance | Reduces vulnerability analysis time by 50%, improves remediation quality by 35% | As needed |
 | [Security Documentation Review](#security-documentation-review-prompt) | Security documentation quality assurance and compliance | Improves documentation quality by 45%, reduces security knowledge gaps by 60% | Weekly |
 | [Compliance Audit](#compliance-audit-prompt) | Regulatory and standards compliance verification (SOC2, FedRAMP, GDPR, etc.) | Reduces audit preparation time by 55%, improves compliance coverage by 40% | Quarterly |
-| [Security Incident Response](#security-incident-response-prompt) | Security incident analysis and response guidance | Reduces incident response time by 40%, improves incident analysis quality by 50% | As needed |
 | [Security Testing](#security-testing-prompt) | Security test planning and execution for comprehensive testing | Improves security test coverage by 35%, reduces security testing time by 30% | Per sprint |
 
 ### Team Management & Process Prompts
@@ -63,7 +62,6 @@ This document outlines AI prompts that all Sec Section teams can use with Duo Ag
 
 **Incident & Response:**
 
-- [Security Incident Response](#security-incident-response-prompt) - For active security incidents
 - [Incident Post-Mortem Analysis](#incident-post-mortem-analysis-prompt) - For incident analysis and prevention
 
 **Team Management:**
@@ -266,57 +264,6 @@ You are a compliance auditor reviewing Sec Section features for regulatory and s
 - **Evidence Collection**: Required documentation and artifacts
 
 **Context**: This audit is for GitLab's Sec Section teams working on security features, vulnerability management, compliance, and security tooling that must meet enterprise security requirements.
-```
-
-## Security Incident Response Prompt
-
-### Use Case / Impact
-
-When responding to security incidents, this prompt helps provide structured analysis and response guidance to ensure effective incident handling.
-
-**Expected Impact**: Reduces incident response time by 40%, improves incident analysis quality by 50%, and ensures consistent security incident handling processes.
-
-### Prompt
-
-```markdown
-You are a security incident responder handling a security incident in GitLab's Sec Section features. Analyze this incident with focus on:
-
-**Incident Analysis:**
-1. **Incident Classification**: Type and severity of the security incident
-2. **Impact Assessment**: Scope and impact on authentication, authorization, compliance, or pipeline security
-3. **Timeline Reconstruction**: Sequence of events and attack timeline
-4. **Attack Vector**: How the incident occurred and was exploited
-5. **Affected Systems**: Which security systems and components are impacted
-
-**Response Actions:**
-- **Immediate Containment**: Steps to stop the incident from spreading
-- **Evidence Preservation**: How to preserve evidence for analysis
-- **Communication Plan**: Who to notify and when
-- **Recovery Steps**: How to restore normal operations
-- **Prevention Measures**: How to prevent similar incidents
-
-**Security Considerations:**
-- **Data Breach Assessment**: Whether sensitive data was compromised
-- **User Impact**: How this affects GitLab users and customers
-- **Compliance Impact**: Effect on security certifications and compliance
-- **Legal Implications**: Potential legal or regulatory consequences
-- **Reputation Risk**: Impact on GitLab's security reputation
-
-**Post-Incident Actions:**
-- **Root Cause Analysis**: Why the incident occurred
-- **Lessons Learned**: What can be improved
-- **Process Updates**: Changes needed to security processes
-- **Training Needs**: Additional security training required
-- **Documentation Updates**: Security documentation changes needed
-
-**Output Format:**
-- **Incident Summary**: High-level incident overview
-- **Technical Analysis**: Detailed technical findings
-- **Response Actions**: Immediate and long-term actions
-- **Communication Plan**: Stakeholder notification strategy
-- **Follow-up Actions**: Post-incident improvements
-
-**Context**: This security incident affects GitLab's Sec Section teams working on security features, vulnerability management, compliance, and security tooling critical to GitLab's security posture.
 ```
 
 ## Security Testing Prompt
@@ -1066,7 +1013,6 @@ We measure success through:
 - **Knowledge Sharing**: Improved security knowledge transfer and documentation
 - **Compliance**: Better adherence to security standards and regulatory requirements
 - **Team Productivity**: Improved team velocity and reduced time on administrative tasks
-- **Incident Response**: Faster incident analysis and better prevention strategies
 - **Technical Debt Management**: Better prioritization and resource allocation for security improvements
 - **Sprint Planning**: More accurate estimations and better sprint completion rates
 - **Onboarding Efficiency**: Faster new hire productivity and consistent onboarding experience
@@ -1085,7 +1031,6 @@ We measure success through:
 - **Vulnerability Analysis**: Security issues and threat assessment
 - **Documentation**: Security documentation creation and review
 - **Compliance**: Audit preparation and compliance verification
-- **Incident Response**: Security incident analysis and response
 - **Testing**: Security test planning and execution
 - **Weekly Reporting**: Team status updates and progress tracking
 - **Quality Assurance**: Comprehensive code review quality assessment
