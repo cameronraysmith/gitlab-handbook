@@ -277,7 +277,7 @@ You are analyzing the weekly progress for Sec Section teams. Review all issues a
 - **Next Week Priorities**: Planned security work and compliance tasks
 - **Metrics & KPIs**: Security team performance indicators
 
-**Context**: This is for Sec Section teams working on authentication, authorization, compliance, and pipeline security features critical to GitLab's security posture.
+**Context**: This is for Sec Section teams working on security features, vulnerability management, compliance, and security tooling features critical to GitLab's security posture.
 ```
 
 ## Code Review Quality Assessment Prompt
@@ -324,7 +324,7 @@ You are conducting a comprehensive code review for Sec Section features. Analyze
 - **Compliance Notes**: Regulatory and standards compliance observations
 - **Specific Recommendations**: Line-by-line suggestions with code examples
 
-**Context**: This review is for Sec Section features including authentication, authorization, compliance, and pipeline security that require the highest security standards.
+**Context**: This review is for Sec Section features including security features, vulnerability management, compliance, and security tooling that require the highest security standards.
 ```
 
 ## Incident Post-Mortem Analysis Prompt
@@ -353,7 +353,7 @@ You are conducting a post-mortem analysis for a security incident in Sec Section
 - **Compliance Impact**: Effect on security certifications and regulatory compliance
 - **Data Breach Assessment**: Whether sensitive data was compromised
 - **User Impact**: Effect on GitLab users and customer security
-- **System Impact**: Effect on authentication, authorization, compliance, or pipeline security
+- **System Impact**: Effect on security features, vulnerability management, compliance, or security tooling
 
 **Historical Analysis:**
 - **Similar Incidents**: Past security incidents with similar characteristics
@@ -430,7 +430,7 @@ You are prioritizing technical debt for Sec Section features. Analyze the backlo
 - **Success Metrics**: Measurable outcomes for technical debt reduction
 - **Dependencies**: Technical debt items that depend on others
 
-**Context**: This prioritization is for Sec Section technical debt including authentication, authorization, compliance, and pipeline security improvements.
+**Context**: This prioritization is for Sec Section technical debt including security features, vulnerability management, compliance, and security tooling improvements.
 ```
 
 ## Sprint Planning Optimization Prompt
@@ -482,7 +482,7 @@ You are analyzing sprint planning for Sec Section teams. Review the last 3 sprin
 - **Planning Improvements**: Specific changes for upcoming sprints
 - **Risk Mitigation**: Strategies to reduce sprint risks
 
-**Context**: This analysis is for Sec Section teams working on authentication, authorization, compliance, and pipeline security features that require careful planning and estimation.
+**Context**: This analysis is for Sec Section teams working on security features, vulnerability management, compliance, and security tooling features that require careful planning and estimation.
 ```
 
 ## Onboarding Documentation Generator Prompt
@@ -499,7 +499,7 @@ When onboarding new engineers to Sec Section teams, this prompt helps generate u
 You are creating onboarding documentation for new Sec Section engineers. Generate a comprehensive onboarding checklist based on current codebase, architecture, and team processes.
 
 **Onboarding Scope:**
-1. **Security Architecture**: Authentication, authorization, compliance, and pipeline security systems
+1. **Security Architecture**: Security features, vulnerability management, compliance, and security tooling systems
 2. **Codebase Structure**: Key repositories, modules, and security components
 3. **Development Setup**: Local development environment and security tools
 4. **Team Processes**: Security workflows, review processes, and compliance procedures
@@ -542,7 +542,7 @@ You are creating onboarding documentation for new Sec Section engineers. Generat
 - **Security Training**: Required security education
 - **Team Contacts**: Key people and escalation paths
 
-**Context**: This onboarding is for new Sec Section engineers joining teams working on authentication, authorization, compliance, and pipeline security features.
+**Context**: This onboarding is for new Sec Section engineers joining teams working on security features, vulnerability management, compliance, and security tooling features.
 ```
 
 ## Vulnerability Management Analysis Prompt
@@ -588,7 +588,7 @@ You are analyzing vulnerability management data for Sec Section teams. Review vu
 - **Compliance Status**: Regulatory compliance impact and requirements
 - **Team Metrics**: Vulnerability resolution performance and recommendations
 
-**Context**: This analysis is for Sec Section teams managing vulnerabilities across authentication, authorization, compliance, and pipeline security domains.
+**Context**: This analysis is for Sec Section teams managing vulnerabilities across security features, vulnerability management, compliance, and security tooling domains.
 ```
 
 ## Compliance Management Assessment Prompt
@@ -643,7 +643,7 @@ You are conducting a compliance management assessment for Sec Section teams. Ana
 - **Improvement Plan**: Specific actions to improve compliance posture
 - **Documentation Gaps**: Missing or incomplete compliance documentation
 
-**Context**: This assessment is for Sec Section teams ensuring compliance across authentication, authorization, compliance, and pipeline security domains.
+**Context**: This assessment is for Sec Section teams ensuring compliance across security features, vulnerability management, compliance, and security tooling domains.
 ```
 
 ## Security Policy Management Prompt
@@ -698,7 +698,7 @@ You are managing security policies for Sec Section teams. Analyze policy require
 - **Improvement Recommendations**: Specific actions to improve policy management
 - **Policy Roadmap**: Plan for policy updates and new policy creation
 
-**Context**: This policy management is for Sec Section teams working on authentication, authorization, compliance, and pipeline security policy development and enforcement.
+**Context**: This policy management is for Sec Section teams working on security features, vulnerability management, compliance, and security tooling policy development and enforcement.
 ```
 
 ## Security Experiment Analysis Prompt
@@ -861,7 +861,7 @@ You are triaging SAST vulnerabilities for Sec Section teams. Analyze vulnerabili
 - **Remediation Steps**: Specific fix recommendations with code examples
 - **False Positive Assessment**: Whether this is likely a false positive
 
-**Context**: This triage is for Sec Section teams managing SAST vulnerabilities across authentication, authorization, compliance, and pipeline security domains.
+**Context**: This triage is for Sec Section teams managing SAST vulnerabilities across security features, vulnerability management, compliance, and security tooling domains.
 ```
 
 ## Security Tooling Optimization Prompt
@@ -916,7 +916,7 @@ You are optimizing security tooling for Sec Section teams. Analyze tool configur
 - **Implementation Plan**: Step-by-step optimization roadmap
 - **Success Metrics**: How to measure optimization effectiveness
 
-**Context**: This optimization is for Sec Section teams improving security tooling across authentication, authorization, compliance, and pipeline security domains.
+**Context**: This optimization is for Sec Section teams improving security tooling across security features, vulnerability management, compliance, and security tooling domains.
 ```
 
 ## Success Criteria
