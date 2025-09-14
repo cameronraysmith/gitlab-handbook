@@ -7,6 +7,54 @@ description: "A collection of AI prompts for Software Supply Chain Security team
 
 This document outlines AI prompts that Software Supply Chain Security teams can use with Duo Agent to improve security workflows, enhance code review processes, and streamline security analysis tasks. These prompts are designed to meet the criteria outlined in the [AI Transformation Initiative](https://gitlab.com/gitlab-org/ai-engineering/ai-transformation/-/issues/19).
 
+## Table of Contents
+
+### Security-Focused Prompts
+
+| Prompt | Use Case | Expected Impact | Frequency |
+|--------|----------|-----------------|-----------|
+| [Security Code Review](#security-code-review-prompt) | Security-focused code reviews for authentication, authorization, compliance, and pipeline security | Reduces security vulnerabilities by 30%, improves code review efficiency by 40% | Every MR |
+| [Vulnerability Analysis](#vulnerability-analysis-prompt) | Security vulnerability assessment and remediation guidance | Reduces vulnerability analysis time by 50%, improves remediation quality by 35% | As needed |
+| [Security Documentation Review](#security-documentation-review-prompt) | Security documentation quality assurance and compliance | Improves documentation quality by 45%, reduces security knowledge gaps by 60% | Weekly |
+| [Compliance Audit](#compliance-audit-prompt) | Regulatory and standards compliance verification (SOC2, FedRAMP, GDPR, etc.) | Reduces audit preparation time by 55%, improves compliance coverage by 40% | Quarterly |
+| [Security Incident Response](#security-incident-response-prompt) | Security incident analysis and response guidance | Reduces incident response time by 40%, improves incident analysis quality by 50% | As needed |
+| [Security Testing](#security-testing-prompt) | Security test planning and execution for comprehensive testing | Improves security test coverage by 35%, reduces security testing time by 30% | Per sprint |
+
+### Team Management & Process Prompts
+
+| Prompt | Use Case | Expected Impact | Frequency |
+|--------|----------|-----------------|-----------|
+| [Weekly Team Status Summary](#weekly-team-status-summary-prompt) | Team progress tracking and status reporting | Saves 2-3 hours weekly on status report preparation | Weekly |
+| [Code Review Quality Assessment](#code-review-quality-assessment-prompt) | Comprehensive code review quality analysis | Reduces security defects in production by 40%, improves code review consistency by 50% | Every MR |
+| [Incident Post-Mortem Analysis](#incident-post-mortem-analysis-prompt) | Security incident root cause analysis and prevention | Reduces incident analysis time by 60%, improves prevention strategies by 45% | Per incident |
+| [Technical Debt Prioritization](#technical-debt-prioritization-prompt) | Security technical debt management and prioritization | Improves resource allocation by 35%, reduces security maintenance overhead by 40% | Monthly |
+| [Sprint Planning Optimization](#sprint-planning-optimization-prompt) | Sprint estimation and capacity planning optimization | Improves sprint completion rates by 30%, reduces estimation errors by 40% | Per sprint |
+| [Onboarding Documentation Generator](#onboarding-documentation-generator-prompt) | New engineer onboarding and documentation generation | Reduces time to first commit for new hires by 50%, improves onboarding consistency by 60% | Per new hire |
+
+### Quick Reference
+
+**Most Used Prompts:**
+
+- [Security Code Review](#security-code-review-prompt) - For every security-related merge request
+- [Weekly Team Status Summary](#weekly-team-status-summary-prompt) - For weekly team reporting
+- [Code Review Quality Assessment](#code-review-quality-assessment-prompt) - For comprehensive code reviews
+
+**Compliance & Audit:**
+
+- [Compliance Audit](#compliance-audit-prompt) - For regulatory compliance verification
+- [Security Documentation Review](#security-documentation-review-prompt) - For security documentation quality
+
+**Incident & Response:**
+
+- [Security Incident Response](#security-incident-response-prompt) - For active security incidents
+- [Incident Post-Mortem Analysis](#incident-post-mortem-analysis-prompt) - For incident analysis and prevention
+
+**Team Management:**
+
+- [Sprint Planning Optimization](#sprint-planning-optimization-prompt) - For sprint planning and estimation
+- [Technical Debt Prioritization](#technical-debt-prioritization-prompt) - For technical debt management
+- [Onboarding Documentation Generator](#onboarding-documentation-generator-prompt) - For new engineer onboarding
+
 ## Security Code Review Prompt
 
 ### Use Case / Impact
