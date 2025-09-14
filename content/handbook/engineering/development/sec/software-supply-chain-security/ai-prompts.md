@@ -31,6 +31,15 @@ This document outlines AI prompts that Software Supply Chain Security teams can 
 | [Sprint Planning Optimization](#sprint-planning-optimization-prompt) | Sprint estimation and capacity planning optimization | Improves sprint completion rates by 30%, reduces estimation errors by 40% | Per sprint |
 | [Onboarding Documentation Generator](#onboarding-documentation-generator-prompt) | New engineer onboarding and documentation generation | Reduces time to first commit for new hires by 50%, improves onboarding consistency by 60% | Per new hire |
 
+### Security Experiments & Advanced Prompts
+
+| Prompt | Use Case | Expected Impact | Frequency |
+|--------|----------|-----------------|-----------|
+| [Vulnerability Management Analysis](#vulnerability-management-analysis-prompt) | Vulnerability reports analysis and remediation prioritization | Reduces vulnerability analysis time by 45%, improves remediation prioritization by 50% | Weekly |
+| [Compliance Management Assessment](#compliance-management-assessment-prompt) | Compliance assessments and audit preparation | Reduces compliance assessment time by 40%, improves audit readiness by 55% | Monthly |
+| [Security Policy Management](#security-policy-management-prompt) | Security policy creation, management, and enforcement | Improves policy creation efficiency by 50%, enhances policy enforcement consistency by 45% | As needed |
+| [Security Experiment Analysis](#security-experiment-analysis-prompt) | Security experiment evaluation and scaling decisions | Improves experiment analysis efficiency by 40%, enhances decision-making by 50% | Per experiment |
+
 ### Quick Reference
 
 **Most Used Prompts:**
@@ -54,6 +63,13 @@ This document outlines AI prompts that Software Supply Chain Security teams can 
 - [Sprint Planning Optimization](#sprint-planning-optimization-prompt) - For sprint planning and estimation
 - [Technical Debt Prioritization](#technical-debt-prioritization-prompt) - For technical debt management
 - [Onboarding Documentation Generator](#onboarding-documentation-generator-prompt) - For new engineer onboarding
+
+**Security Experiments & Advanced:**
+
+- [Vulnerability Management Analysis](#vulnerability-management-analysis-prompt) - For vulnerability analysis and remediation
+- [Compliance Management Assessment](#compliance-management-assessment-prompt) - For compliance audits and assessments
+- [Security Policy Management](#security-policy-management-prompt) - For policy creation and enforcement
+- [Security Experiment Analysis](#security-experiment-analysis-prompt) - For experiment evaluation and scaling
 
 ## Security Code Review Prompt
 
@@ -650,6 +666,217 @@ You are creating onboarding documentation for new Software Supply Chain Security
 **Context**: This onboarding is for new Software Supply Chain Security engineers joining teams working on authentication, authorization, compliance, and pipeline security features.
 ```
 
+## Vulnerability Management Analysis Prompt
+
+### Use Case / Impact
+
+When analyzing vulnerability reports and findings, this prompt helps security teams understand vulnerability patterns, prioritize remediation efforts, and track security posture improvements.
+
+**Expected Impact**: Reduces vulnerability analysis time by 45%, improves remediation prioritization by 50%, and enhances security posture visibility.
+
+### Prompt
+
+```markdown
+You are analyzing vulnerability management data for Software Supply Chain Security teams. Review vulnerability reports, findings, and security scan results to provide comprehensive security insights.
+
+**Vulnerability Analysis:**
+1. **Vulnerability Trends**: Patterns in vulnerability types, severity, and frequency
+2. **Risk Assessment**: High-risk vulnerabilities requiring immediate attention
+3. **Remediation Status**: Progress on vulnerability fixes and outstanding issues
+4. **Security Posture**: Overall security health and improvement trends
+5. **Compliance Impact**: Vulnerabilities affecting regulatory compliance
+
+**Security-Specific Focus:**
+- **Critical Vulnerabilities**: CVSS 9.0+ vulnerabilities requiring immediate action
+- **Authentication Vulnerabilities**: Login, session, and token-related security issues
+- **Authorization Flaws**: Access control and permission-related vulnerabilities
+- **Compliance Violations**: Vulnerabilities affecting SOC2, FedRAMP, GDPR compliance
+- **Pipeline Security**: CI/CD and artifact integrity vulnerabilities
+- **Dependency Vulnerabilities**: Third-party library and package security issues
+
+**Analysis Requirements:**
+- **Vulnerability Classification**: Categorize by type, severity, and impact
+- **Remediation Priority**: Rank vulnerabilities by business impact and exploitability
+- **Trend Analysis**: Identify patterns and recurring vulnerability types
+- **Compliance Mapping**: Map vulnerabilities to regulatory requirements
+- **Team Performance**: Track vulnerability resolution metrics and SLAs
+
+**Output Format:**
+- **Executive Summary**: High-level security posture and key findings
+- **Critical Issues**: Immediate action items for high-severity vulnerabilities
+- **Trend Analysis**: Vulnerability patterns and security improvement trends
+- **Remediation Roadmap**: Prioritized list of vulnerabilities to address
+- **Compliance Status**: Regulatory compliance impact and requirements
+- **Team Metrics**: Vulnerability resolution performance and recommendations
+
+**Context**: This analysis is for Software Supply Chain Security teams managing vulnerabilities across authentication, authorization, compliance, and pipeline security domains.
+```
+
+## Compliance Management Assessment Prompt
+
+### Use Case / Impact
+
+When conducting compliance assessments and preparing for audits, this prompt helps security teams ensure adherence to regulatory requirements and maintain compliance documentation.
+
+**Expected Impact**: Reduces compliance assessment time by 40%, improves audit readiness by 55%, and ensures consistent compliance reporting.
+
+### Prompt
+
+```markdown
+You are conducting a compliance management assessment for Software Supply Chain Security teams. Analyze compliance frameworks, violations, and status reports to ensure regulatory adherence.
+
+**Compliance Analysis:**
+1. **Framework Coverage**: SOC2, FedRAMP, GDPR, ISO 27001, NIST compliance status
+2. **Violation Assessment**: Current compliance violations and remediation status
+3. **Control Implementation**: Security controls and their effectiveness
+4. **Documentation Review**: Compliance documentation completeness and accuracy
+5. **Audit Readiness**: Preparation status for upcoming compliance audits
+
+**Security-Specific Compliance:**
+- **Authentication Compliance**: Identity and access management regulatory requirements
+- **Authorization Standards**: Access control and privilege management compliance
+- **Data Protection**: GDPR, CCPA, and data privacy regulation adherence
+- **Security Policies**: Policy implementation and enforcement compliance
+- **Incident Response**: Security incident handling and reporting compliance
+- **Vulnerability Management**: Security vulnerability handling and disclosure compliance
+
+**Compliance Requirements:**
+- **SOC2 Type II**: Security, availability, and confidentiality controls
+- **FedRAMP**: Federal Risk and Authorization Management Program compliance
+- **GDPR**: General Data Protection Regulation adherence
+- **ISO 27001**: Information security management system compliance
+- **NIST Framework**: Cybersecurity framework implementation
+- **Industry Standards**: SLSA, OWASP, and security best practices
+
+**Assessment Areas:**
+- **Control Effectiveness**: How well security controls are implemented
+- **Documentation Quality**: Completeness and accuracy of compliance docs
+- **Process Maturity**: Compliance process effectiveness and efficiency
+- **Risk Management**: Compliance risk assessment and mitigation
+- **Training and Awareness**: Team compliance knowledge and training
+- **Monitoring and Reporting**: Compliance monitoring and reporting capabilities
+
+**Output Format:**
+- **Compliance Status**: Current compliance level for each framework
+- **Violation Summary**: Outstanding compliance violations and remediation plans
+- **Control Assessment**: Security control implementation and effectiveness
+- **Audit Readiness**: Preparation status and recommendations
+- **Improvement Plan**: Specific actions to improve compliance posture
+- **Documentation Gaps**: Missing or incomplete compliance documentation
+
+**Context**: This assessment is for Software Supply Chain Security teams ensuring compliance across authentication, authorization, compliance, and pipeline security domains.
+```
+
+## Security Policy Management Prompt
+
+### Use Case / Impact
+
+When creating, managing, and enforcing security policies, this prompt helps security teams develop comprehensive policies and ensure consistent enforcement across projects.
+
+**Expected Impact**: Improves policy creation efficiency by 50%, enhances policy enforcement consistency by 45%, and reduces policy violations by 35%.
+
+### Prompt
+
+```markdown
+You are managing security policies for Software Supply Chain Security teams. Analyze policy requirements, create policy documents, and ensure consistent enforcement across projects.
+
+**Policy Management:**
+1. **Policy Creation**: Develop comprehensive security policies for different domains
+2. **Policy Review**: Assess existing policies for completeness and effectiveness
+3. **Policy Enforcement**: Ensure consistent policy implementation across projects
+4. **Policy Compliance**: Monitor and report on policy adherence
+5. **Policy Updates**: Maintain and update policies based on changing requirements
+
+**Security Policy Domains:**
+- **Authentication Policies**: Login requirements, session management, multi-factor authentication
+- **Authorization Policies**: Access control, privilege management, role-based access
+- **Compliance Policies**: Regulatory adherence, audit requirements, reporting standards
+- **Pipeline Security Policies**: CI/CD security, artifact integrity, supply chain security
+- **Data Protection Policies**: Data classification, handling, and privacy requirements
+- **Incident Response Policies**: Security incident handling and reporting procedures
+
+**Policy Components:**
+- **Policy Statement**: Clear policy objectives and scope
+- **Requirements**: Specific security requirements and controls
+- **Implementation**: How to implement and enforce the policy
+- **Compliance**: How to measure and ensure policy compliance
+- **Exceptions**: Process for handling policy exceptions and waivers
+- **Review Process**: Regular policy review and update procedures
+
+**Policy Types:**
+- **Technical Policies**: System and application security requirements
+- **Administrative Policies**: Process and procedure requirements
+- **Compliance Policies**: Regulatory and standards compliance requirements
+- **Incident Policies**: Security incident handling and response procedures
+- **Training Policies**: Security awareness and training requirements
+- **Monitoring Policies**: Security monitoring and reporting requirements
+
+**Output Format:**
+- **Policy Summary**: Overview of current security policies and their status
+- **Policy Gaps**: Missing or incomplete policies that need to be created
+- **Enforcement Status**: Current policy enforcement effectiveness
+- **Compliance Metrics**: Policy compliance rates and violation trends
+- **Improvement Recommendations**: Specific actions to improve policy management
+- **Policy Roadmap**: Plan for policy updates and new policy creation
+
+**Context**: This policy management is for Software Supply Chain Security teams working on authentication, authorization, compliance, and pipeline security policy development and enforcement.
+```
+
+## Security Experiment Analysis Prompt
+
+### Use Case / Impact
+
+When analyzing security experiments and pilot programs, this prompt helps security teams evaluate experiment results, measure effectiveness, and plan next steps for security initiatives.
+
+**Expected Impact**: Improves experiment analysis efficiency by 40%, enhances decision-making by 50%, and accelerates security innovation adoption.
+
+### Prompt
+
+```markdown
+You are analyzing security experiments for Software Supply Chain Security teams. Review experiment data, results, and outcomes to provide insights and recommendations for security initiatives.
+
+**Experiment Analysis:**
+1. **Experiment Design**: Review experiment methodology and success criteria
+2. **Data Collection**: Analyze experiment data and metrics
+3. **Results Evaluation**: Assess experiment outcomes and effectiveness
+4. **Lessons Learned**: Identify key insights and learnings
+5. **Recommendations**: Provide next steps and scaling recommendations
+
+**Security Experiment Types:**
+- **Vulnerability Management**: New vulnerability detection and remediation tools
+- **Compliance Automation**: Automated compliance checking and reporting
+- **Security Policy Enforcement**: Policy automation and enforcement tools
+- **Authentication Enhancement**: New authentication methods and security features
+- **Authorization Improvements**: Access control and permission management tools
+- **Pipeline Security**: CI/CD security and artifact integrity experiments
+
+**Analysis Framework:**
+- **Success Metrics**: Key performance indicators and success criteria
+- **Effectiveness Measurement**: How well the experiment achieved its goals
+- **Cost-Benefit Analysis**: Resource investment vs. security improvements
+- **Risk Assessment**: Security risks and mitigation strategies
+- **Scalability Evaluation**: Potential for broader implementation
+- **Integration Assessment**: How well the experiment integrates with existing systems
+
+**Security-Specific Metrics:**
+- **Security Improvement**: Reduction in vulnerabilities and security incidents
+- **Compliance Enhancement**: Improved compliance posture and audit readiness
+- **Process Efficiency**: Time savings and workflow improvements
+- **Team Productivity**: Impact on team efficiency and effectiveness
+- **User Experience**: Impact on developer and user experience
+- **Cost Effectiveness**: Resource utilization and cost savings
+
+**Output Format:**
+- **Experiment Summary**: Overview of experiment goals and results
+- **Success Analysis**: Evaluation of experiment success and effectiveness
+- **Key Findings**: Important insights and discoveries
+- **Recommendations**: Next steps and scaling recommendations
+- **Risk Assessment**: Security risks and mitigation strategies
+- **Implementation Plan**: Roadmap for broader implementation
+
+**Context**: This analysis is for Software Supply Chain Security teams evaluating experiments in vulnerability management, compliance, security policies, and other security domains.
+```
+
 ## Success Criteria
 
 We measure success through:
@@ -664,6 +891,10 @@ We measure success through:
 - **Technical Debt Management**: Better prioritization and resource allocation for security improvements
 - **Sprint Planning**: More accurate estimations and better sprint completion rates
 - **Onboarding Efficiency**: Faster new hire productivity and consistent onboarding experience
+- **Vulnerability Management**: Improved vulnerability analysis and remediation prioritization
+- **Compliance Management**: Better compliance posture and audit readiness
+- **Security Policy Management**: Enhanced policy creation and enforcement consistency
+- **Security Experimentation**: Accelerated security innovation and experiment evaluation
 
 ## Usage Guidelines
 
@@ -681,6 +912,10 @@ We measure success through:
 - **Technical Debt**: Prioritizing security improvements and maintenance work
 - **Sprint Planning**: Sprint estimation and capacity planning optimization
 - **Onboarding**: New engineer onboarding and documentation generation
+- **Vulnerability Management**: Vulnerability analysis and remediation prioritization
+- **Compliance Management**: Compliance assessments and audit preparation
+- **Security Policy Management**: Policy creation, management, and enforcement
+- **Security Experimentation**: Experiment analysis and scaling decisions
 
 ### When Not to Use
 
