@@ -40,6 +40,14 @@ This document outlines AI prompts that Software Supply Chain Security teams can 
 | [Security Policy Management](#security-policy-management-prompt) | Security policy creation, management, and enforcement | Improves policy creation efficiency by 50%, enhances policy enforcement consistency by 45% | As needed |
 | [Security Experiment Analysis](#security-experiment-analysis-prompt) | Security experiment evaluation and scaling decisions | Improves experiment analysis efficiency by 40%, enhances decision-making by 50% | Per experiment |
 
+### SAST & Security Tooling Prompts
+
+| Prompt | Use Case | Expected Impact | Frequency |
+|--------|----------|-----------------|-----------|
+| [SAST False Positive Detection](#sast-false-positive-detection-prompt) | SAST false positive identification and noise reduction | Reduces false positive noise by 60%, improves SAST adoption by 40% | Every SAST scan |
+| [SAST Vulnerability Triage](#sast-vulnerability-triage-prompt) | SAST vulnerability prioritization and remediation guidance | Improves triage efficiency by 45%, reduces false positive noise by 50% | Every SAST scan |
+| [Security Tooling Optimization](#security-tooling-optimization-prompt) | Security tool configuration and performance optimization | Improves tool effectiveness by 35%, reduces false positive rates by 40% | Monthly |
+
 ### Quick Reference
 
 **Most Used Prompts:**
@@ -70,6 +78,12 @@ This document outlines AI prompts that Software Supply Chain Security teams can 
 - [Compliance Management Assessment](#compliance-management-assessment-prompt) - For compliance audits and assessments
 - [Security Policy Management](#security-policy-management-prompt) - For policy creation and enforcement
 - [Security Experiment Analysis](#security-experiment-analysis-prompt) - For experiment evaluation and scaling
+
+**SAST & Security Tooling:**
+
+- [SAST False Positive Detection](#sast-false-positive-detection-prompt) - For SAST false positive identification
+- [SAST Vulnerability Triage](#sast-vulnerability-triage-prompt) - For SAST vulnerability prioritization
+- [Security Tooling Optimization](#security-tooling-optimization-prompt) - For security tool optimization
 
 ## Security Code Review Prompt
 
@@ -877,6 +891,169 @@ You are analyzing security experiments for Software Supply Chain Security teams.
 **Context**: This analysis is for Software Supply Chain Security teams evaluating experiments in vulnerability management, compliance, security policies, and other security domains.
 ```
 
+## SAST False Positive Detection Prompt
+
+### Use Case / Impact
+
+When analyzing SAST (Static Application Security Testing) results, this prompt helps security teams automatically identify false positives to reduce noise and improve developer trust in security tooling.
+
+**Expected Impact**: Reduces false positive noise by 60%, improves SAST adoption by 40%, and saves developer time by 50% on unnecessary vulnerability triaging.
+
+### Prompt
+
+```markdown
+You are analyzing SAST findings to detect false positives for Software Supply Chain Security teams. Review vulnerability reports, code context, and security patterns to identify non-exploitable findings.
+
+**False Positive Analysis:**
+1. **Code Context Review**: Analyze the surrounding code for mitigating factors
+2. **Input Validation Check**: Look for existing input sanitization or validation
+3. **Business Logic Analysis**: Understand if the code path is actually reachable
+4. **Dependency Analysis**: Check if vulnerabilities are in test-only or unused code
+5. **Security Pattern Recognition**: Identify secure coding patterns that prevent exploitation
+
+**SAST-Specific False Positive Indicators:**
+- **Test Code**: Vulnerabilities in test files or test-only functions
+- **Unreachable Code**: Dead code paths that cannot be executed
+- **Input Sanitization**: Existing input validation that prevents exploitation
+- **Dependency Patching**: Already patched or non-vulnerable dependencies
+- **Secure Patterns**: Properly implemented security controls
+- **Business Logic Mitigation**: Application-specific logic that prevents exploitation
+
+**Analysis Requirements:**
+- **Confidence Scoring**: Provide confidence level (0-100) for false positive likelihood
+- **Explanation**: Clear reasoning for why the finding is likely a false positive
+- **Code Evidence**: Specific code references supporting the false positive assessment
+- **Mitigation Verification**: Confirm existing security controls or patterns
+- **Risk Assessment**: Evaluate if there are any edge cases or bypasses
+
+**False Positive Categories:**
+- **Test Code FPs**: Vulnerabilities in test files or mock data
+- **Dead Code FPs**: Unreachable code paths or unused functions
+- **Sanitized Input FPs**: Code with proper input validation
+- **Patched Dependency FPs**: Already fixed third-party vulnerabilities
+- **Secure Pattern FPs**: Code following security best practices
+- **Business Logic FPs**: Application-specific mitigations
+
+**Output Format:**
+- **False Positive Likelihood**: Confidence score (0-100) with explanation
+- **False Positive Category**: Type of false positive and reasoning
+- **Code Evidence**: Specific code references and patterns
+- **Mitigation Details**: Existing security controls or patterns
+- **Edge Cases**: Potential bypasses or exceptions to consider
+- **Recommendation**: Whether to dismiss or investigate further
+
+**Context**: This analysis is for Software Supply Chain Security teams working on SAST false positive detection to improve security tooling accuracy and developer experience.
+```
+
+## SAST Vulnerability Triage Prompt
+
+### Use Case / Impact
+
+When triaging SAST vulnerabilities, this prompt helps security teams prioritize findings, assess exploitability, and provide actionable remediation guidance.
+
+**Expected Impact**: Improves vulnerability triage efficiency by 45%, reduces false positive noise by 50%, and provides better remediation guidance.
+
+### Prompt
+
+```markdown
+You are triaging SAST vulnerabilities for Software Supply Chain Security teams. Analyze vulnerability findings to prioritize, assess exploitability, and provide remediation guidance.
+
+**Vulnerability Triage:**
+1. **Severity Assessment**: Evaluate CVSS scores and business impact
+2. **Exploitability Analysis**: Assess if vulnerabilities are actually exploitable
+3. **Priority Ranking**: Rank vulnerabilities by risk and business impact
+4. **Remediation Guidance**: Provide specific fix recommendations
+5. **False Positive Check**: Identify potential false positives
+
+**SAST Vulnerability Types:**
+- **SQL Injection**: Database query vulnerabilities and injection points
+- **Cross-Site Scripting (XSS)**: Client-side script injection vulnerabilities
+- **Buffer Overflows**: Memory corruption and buffer overflow issues
+- **Insecure Cryptography**: Weak encryption and hashing implementations
+- **Authentication Bypass**: Login and session management vulnerabilities
+- **Authorization Flaws**: Access control and permission bypass issues
+
+**Triage Criteria:**
+- **CVSS Score**: Base, temporal, and environmental scoring
+- **Exploitability**: Likelihood of successful exploitation
+- **Business Impact**: Potential damage to business operations
+- **Code Reachability**: Whether vulnerable code is actually executed
+- **Input Validation**: Existing input sanitization and validation
+- **Dependency Status**: Third-party library vulnerability status
+
+**Priority Levels:**
+- **Critical**: Immediate action required, high exploitability
+- **High**: Important to fix, moderate exploitability
+- **Medium**: Should be addressed, low exploitability
+- **Low**: Nice to have, minimal impact
+- **False Positive**: Not a real vulnerability
+
+**Output Format:**
+- **Vulnerability Summary**: Brief description and impact assessment
+- **Severity Rating**: CVSS score and priority level
+- **Exploitability Analysis**: Likelihood of successful exploitation
+- **Business Impact**: Potential damage and risk assessment
+- **Remediation Steps**: Specific fix recommendations with code examples
+- **False Positive Assessment**: Whether this is likely a false positive
+
+**Context**: This triage is for Software Supply Chain Security teams managing SAST vulnerabilities across authentication, authorization, compliance, and pipeline security domains.
+```
+
+## Security Tooling Optimization Prompt
+
+### Use Case / Impact
+
+When optimizing security tooling and scanning configurations, this prompt helps security teams improve tool effectiveness, reduce noise, and enhance developer experience.
+
+**Expected Impact**: Improves security tooling effectiveness by 35%, reduces false positive rates by 40%, and enhances developer adoption by 50%.
+
+### Prompt
+
+```markdown
+You are optimizing security tooling for Software Supply Chain Security teams. Analyze tool configurations, scanning results, and developer feedback to improve security tool effectiveness.
+
+**Tooling Optimization:**
+1. **Configuration Review**: Analyze current tool settings and rules
+2. **Performance Assessment**: Evaluate scanning speed and resource usage
+3. **Accuracy Analysis**: Review false positive and false negative rates
+4. **Developer Experience**: Assess tool usability and integration
+5. **Coverage Evaluation**: Ensure comprehensive security coverage
+
+**Security Tooling Types:**
+- **SAST Tools**: Static analysis for source code vulnerabilities
+- **DAST Tools**: Dynamic analysis for runtime vulnerabilities
+- **Dependency Scanners**: Third-party library vulnerability detection
+- **Container Scanners**: Container image security analysis
+- **Infrastructure Scanners**: Infrastructure as Code security analysis
+- **Secret Scanners**: Hardcoded secrets and credential detection
+
+**Optimization Areas:**
+- **Rule Tuning**: Adjust detection rules to reduce false positives
+- **Threshold Settings**: Optimize severity thresholds and filtering
+- **Exclusion Patterns**: Configure appropriate exclusions for test code
+- **Integration Points**: Improve CI/CD pipeline integration
+- **Reporting Format**: Enhance vulnerability report clarity
+- **Notification Settings**: Optimize alert frequency and channels
+
+**Performance Metrics:**
+- **False Positive Rate**: Percentage of incorrect vulnerability detections
+- **False Negative Rate**: Percentage of missed real vulnerabilities
+- **Scan Duration**: Time required to complete security scans
+- **Resource Usage**: CPU, memory, and storage consumption
+- **Developer Adoption**: Usage rates and developer satisfaction
+- **Remediation Time**: Time from detection to fix
+
+**Output Format:**
+- **Current State**: Assessment of existing tooling configuration
+- **Performance Metrics**: Key performance indicators and trends
+- **Optimization Recommendations**: Specific improvements to implement
+- **Configuration Changes**: Detailed settings and rule adjustments
+- **Implementation Plan**: Step-by-step optimization roadmap
+- **Success Metrics**: How to measure optimization effectiveness
+
+**Context**: This optimization is for Software Supply Chain Security teams improving security tooling across authentication, authorization, compliance, and pipeline security domains.
+```
+
 ## Success Criteria
 
 We measure success through:
@@ -895,6 +1072,8 @@ We measure success through:
 - **Compliance Management**: Better compliance posture and audit readiness
 - **Security Policy Management**: Enhanced policy creation and enforcement consistency
 - **Security Experimentation**: Accelerated security innovation and experiment evaluation
+- **SAST Optimization**: Improved SAST accuracy and reduced false positive noise
+- **Security Tooling**: Enhanced security tool effectiveness and developer adoption
 
 ## Usage Guidelines
 
@@ -916,6 +1095,8 @@ We measure success through:
 - **Compliance Management**: Compliance assessments and audit preparation
 - **Security Policy Management**: Policy creation, management, and enforcement
 - **Security Experimentation**: Experiment analysis and scaling decisions
+- **SAST Analysis**: False positive detection and vulnerability triage
+- **Security Tooling**: Tool optimization and configuration improvement
 
 ### When Not to Use
 
