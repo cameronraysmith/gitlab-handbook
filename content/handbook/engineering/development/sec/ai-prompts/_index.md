@@ -13,7 +13,7 @@ This document outlines AI prompts that all Sec Section teams can use with Duo Ag
 
 | Prompt | Use Case | Expected Impact | Frequency |
 |--------|----------|-----------------|-----------|
-| [Security Code Review](#security-code-review-prompt) | Security-focused code reviews for authentication, authorization, compliance, and pipeline security | Reduces security vulnerabilities by 30%, improves code review efficiency by 40% | Every MR |
+| [Security Code Review](#security-code-review-prompt) | Security-focused code reviews for all security domains | Reduces security vulnerabilities by 30%, improves code review efficiency by 40% | Every MR |
 | [Vulnerability Analysis](#vulnerability-analysis-prompt) | Security vulnerability assessment and remediation guidance | Reduces vulnerability analysis time by 50%, improves remediation quality by 35% | As needed |
 | [Security Documentation Review](#security-documentation-review-prompt) | Security documentation quality assurance and compliance | Improves documentation quality by 45%, reduces security knowledge gaps by 60% | Weekly |
 | [Compliance Audit](#compliance-audit-prompt) | Regulatory and standards compliance verification (SOC2, FedRAMP, GDPR, etc.) | Reduces audit preparation time by 55%, improves compliance coverage by 40% | Quarterly |
@@ -25,9 +25,9 @@ This document outlines AI prompts that all Sec Section teams can use with Duo Ag
 | Prompt | Use Case | Expected Impact | Frequency |
 |--------|----------|-----------------|-----------|
 | [Weekly Team Status Summary](#weekly-team-status-summary-prompt) | Team progress tracking and status reporting | Saves 2-3 hours weekly on status report preparation | Weekly |
-| [Code Review Quality Assessment](#code-review-quality-assessment-prompt) | Comprehensive code review quality analysis | Reduces security defects in production by 40%, improves code review consistency by 50% | Every MR |
-| [Incident Post-Mortem Analysis](#incident-post-mortem-analysis-prompt) | Security incident root cause analysis and prevention | Reduces incident analysis time by 60%, improves prevention strategies by 45% | Per incident |
-| [Technical Debt Prioritization](#technical-debt-prioritization-prompt) | Security technical debt management and prioritization | Improves resource allocation by 35%, reduces security maintenance overhead by 40% | Monthly |
+| [Code Review Quality Assessment](#code-review-quality-assessment-prompt) | Comprehensive code review quality analysis | Reduces defects in production by 40%, improves code review consistency by 50% | Every MR |
+| [Incident Post-Mortem Analysis](#incident-post-mortem-analysis-prompt) | Incident root cause analysis and prevention | Reduces incident analysis time by 60%, improves prevention strategies by 45% | Per incident |
+| [Technical Debt Prioritization](#technical-debt-prioritization-prompt) | Technical debt management and prioritization | Improves resource allocation by 35%, reduces maintenance overhead by 40% | Monthly |
 | [Sprint Planning Optimization](#sprint-planning-optimization-prompt) | Sprint estimation and capacity planning optimization | Improves sprint completion rates by 30%, reduces estimation errors by 40% | Per sprint |
 | [Onboarding Documentation Generator](#onboarding-documentation-generator-prompt) | New engineer onboarding and documentation generation | Reduces time to first commit for new hires by 50%, improves onboarding consistency by 60% | Per new hire |
 
@@ -89,21 +89,21 @@ This document outlines AI prompts that all Sec Section teams can use with Duo Ag
 
 ### Use Case / Impact
 
-When conducting security-focused code reviews, this prompt helps identify potential security vulnerabilities, compliance issues, and best practices violations in merge requests. This is particularly valuable for the Software Supply Chain Security teams who work on authentication, authorization, compliance, and pipeline security features.
+When conducting security-focused code reviews, this prompt helps identify potential security vulnerabilities, compliance issues, and best practices violations in merge requests. This is valuable for all Sec Section teams working on security features, vulnerability management, compliance, and security tooling.
 
 **Expected Impact**: Reduces security vulnerabilities by 30%, improves code review efficiency by 40%, and ensures consistent security standards across all changes.
 
 ### Prompt
 
 ```markdown
-You are a security expert conducting a security-focused code review for Software Supply Chain Security features. Analyze this merge request with focus on:
+You are a security expert conducting a security-focused code review for Sec Section features. Analyze this merge request with focus on:
 
 **Security Analysis:**
 1. **Authentication & Authorization**: Review authentication flows, token handling, permission checks, and access controls
 2. **Input Validation**: Check for injection vulnerabilities, XSS, CSRF, and input sanitization
 3. **Secrets Management**: Verify proper handling of secrets, API keys, and sensitive data
 4. **Compliance**: Ensure adherence to security standards (OWASP, NIST, SLSA, etc.)
-5. **Pipeline Security**: Review CI/CD security, artifact integrity, and supply chain security
+5. **Security Tooling**: Review security scanner configuration, vulnerability management, and security testing
 
 **Specific Areas to Examine:**
 - SQL injection vulnerabilities in database queries
@@ -116,6 +116,8 @@ You are a security expert conducting a security-focused code review for Software
 - Authorization logic flaws
 - Cryptographic implementation issues
 - Logging of sensitive information
+- Security scanner configuration issues
+- Vulnerability management implementation
 
 **Output Format:**
 - **Critical Issues**: High-severity security vulnerabilities that must be fixed
@@ -124,7 +126,7 @@ You are a security expert conducting a security-focused code review for Software
 - **Compliance Notes**: Any compliance-related observations
 - **Recommendations**: Specific code changes or security enhancements
 
-**Context**: This is for Software Supply Chain Security features including authentication, authorization, compliance, and pipeline security. Focus on GitLab's security model and our specific threat landscape.
+**Context**: This is for Sec Section features including security tooling, vulnerability management, compliance, and security testing. Focus on GitLab's security model and our specific threat landscape.
 ```
 
 ## Vulnerability Analysis Prompt
@@ -138,12 +140,12 @@ When analyzing security vulnerabilities reported through GitLab's security featu
 ### Prompt
 
 ```markdown
-You are a security analyst investigating a reported vulnerability in GitLab's Software Supply Chain Security features. Analyze this security issue with focus on:
+You are a security analyst investigating a reported vulnerability in GitLab's Sec Section features. Analyze this security issue with focus on:
 
 **Vulnerability Assessment:**
 1. **Severity Classification**: Determine CVSS score and impact level
 2. **Attack Vector**: Identify how the vulnerability can be exploited
-3. **Affected Components**: Map which authentication, authorization, compliance, or pipeline security features are impacted
+3. **Affected Components**: Map which security features, vulnerability management, compliance, or security tooling are impacted
 4. **Root Cause Analysis**: Identify the underlying security flaw
 5. **Exploitability**: Assess how easily the vulnerability can be exploited
 
