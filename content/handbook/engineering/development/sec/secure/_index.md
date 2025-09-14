@@ -21,6 +21,14 @@ To support the success of GitLab by developing highly usable, hiqh quality tools
 
 The Application Security Testing team works on GitLab's [Secure stage](https://about.gitlab.com/stages-devops-lifecycle/#secure).
 
+## AI Prompts
+
+The Application Security Testing teams can leverage AI prompts to improve security workflows and processes:
+
+- [AI Prompts for Software Supply Chain Security](/handbook/engineering/development/sec/software-supply-chain-security/ai-prompts) - Collection of 19 AI prompts for security code review, vulnerability analysis, compliance auditing, incident response, security testing, team management, and SAST optimization
+
+These prompts are designed to enhance productivity, improve security quality, and accelerate development workflows across all Sec Section teams.
+
 ## Sub-department development people leaders
 
 {{< team-by-manager-slug manager="thomaswoodham" team="Manager(.*)Application Security Testing" >}}
