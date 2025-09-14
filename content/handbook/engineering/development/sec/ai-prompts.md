@@ -984,7 +984,5 @@ This process should evolve based on:
 - **Tool Updates**: New security tools and capabilities
 
 ---
-
-**Last Updated**: 2025-01-14
 **Process Owner**: Sec Section Engineering Managers
 **Related Issue**: [AI Transformation Initiative #19](https://gitlab.com/gitlab-org/ai-engineering/ai-transformation/-/issues/19)
