@@ -47,42 +47,6 @@ This document outlines AI prompts that all Sec Section teams can use with Duo Ag
 | [SAST Vulnerability Triage](#sast-vulnerability-triage-prompt) | SAST vulnerability prioritization and remediation guidance | Improves triage efficiency by 45%, reduces false positive noise by 50% | Every SAST scan |
 | [Security Tooling Optimization](#security-tooling-optimization-prompt) | Security tool configuration and performance optimization | Improves tool effectiveness by 35%, reduces false positive rates by 40% | Monthly |
 
-### Quick Reference
-
-**Most Used Prompts:**
-
-- [Security Code Review](#security-code-review-prompt) - For every security-related merge request
-- [Weekly Team Status Summary](#weekly-team-status-summary-prompt) - For weekly team reporting
-- [Code Review Quality Assessment](#code-review-quality-assessment-prompt) - For comprehensive code reviews
-
-**Compliance & Audit:**
-
-- [Compliance Audit](#compliance-audit-prompt) - For regulatory compliance verification
-- [Security Documentation Review](#security-documentation-review-prompt) - For security documentation quality
-
-**Incident & Response:**
-
-- [Incident Post-Mortem Analysis](#incident-post-mortem-analysis-prompt) - For incident analysis and prevention
-
-**Team Management:**
-
-- [Sprint Planning Optimization](#sprint-planning-optimization-prompt) - For sprint planning and estimation
-- [Technical Debt Prioritization](#technical-debt-prioritization-prompt) - For technical debt management
-- [Onboarding Documentation Generator](#onboarding-documentation-generator-prompt) - For new engineer onboarding
-
-**Security Experiments & Advanced:**
-
-- [Vulnerability Management Analysis](#vulnerability-management-analysis-prompt) - For vulnerability analysis and remediation
-- [Compliance Management Assessment](#compliance-management-assessment-prompt) - For compliance audits and assessments
-- [Security Policy Management](#security-policy-management-prompt) - For policy creation and enforcement
-- [Security Experiment Analysis](#security-experiment-analysis-prompt) - For experiment evaluation and scaling
-
-**SAST & Security Tooling:**
-
-- [SAST False Positive Detection](#sast-false-positive-detection-prompt) - For SAST false positive identification
-- [SAST Vulnerability Triage](#sast-vulnerability-triage-prompt) - For SAST vulnerability prioritization
-- [Security Tooling Optimization](#security-tooling-optimization-prompt) - For security tool optimization
-
 ## Security Code Review Prompt
 
 ### Use Case / Impact
