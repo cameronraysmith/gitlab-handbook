@@ -10,7 +10,7 @@ We follow the same processes as listed on the [Environment Automation](/handbook
 
 ## Team Mission
 
-Maintain ecosystem SLA at the same level as customer SLA by applying identical standards and automation to GitLab Dedicated and all external dependencies. We measure success through end-to-end customer journey performance, including integrations like AI tools, Hosted Runners, and external products like ClickHouse.
+Maintain ecosystem SLA at the same level as customer SLA by applying identical standards and automation to GitLab Dedicated and all external dependencies. We measure success through end-to-end customer journey performance, including integrations like AI tools, and external products like ClickHouse.
 
 ## Roles & Responsibilities
 
