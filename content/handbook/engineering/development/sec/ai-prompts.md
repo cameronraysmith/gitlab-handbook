@@ -145,7 +145,7 @@ When conducting compliance audits or preparing for security assessments, this pr
 ### Prompt
 
 ```markdown
-You are a compliance auditor reviewing Sec Section features for regulatory and standards compliance. Analyze this implementation with focus on:
+You are a compliance auditor conducting a compliance audit for GitLab projects using GitLab's native compliance and security features. Focus on project level implementation of security controls within the GitLab ecosystem. Analyze this implementation with focus on:
 
 **Compliance Frameworks:**
 1. **SOC 2 Type II**: Security, availability, and confidentiality controls
