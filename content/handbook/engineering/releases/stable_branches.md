@@ -29,3 +29,16 @@ the [maintained versions](https://docs.gitlab.com/policy/maintenance/#maintained
 - To account for security fixes and [release environments](https://gitlab.com/gitlab-com/gl-infra/release-environments), security repositories represent the SSOT for stable branches.
 - Tests on stable branches are the same on canonical, security and dev repositories. With the exception
 of release environments that are only available on the GitLab security repository.
+
+## Broken Stable Branches
+
+When stable branch pipelines fail, they follow the same escalation process as [broken master incidents](/handbook/engineering/workflow/#broken-master-escalation), with one key difference: **incidents are created in the [gitlab-org/release/tasks](https://gitlab.com/gitlab-org/release/tasks) project** instead of the master-broken-incidents project.
+
+**Process Overview:**
+
+- Automation detects stable branch failures and creates incidents with appropriate group/category labels
+- Slack notifications are sent to attributed group channels
+- Same triage, escalation, and resolution procedures apply as master-broken incidents
+- Incidents follow the same 4-hour escalation timeline if unaddressed
+
+Engineers should treat stable branch incidents with the same priority as master-broken incidents, as they can block critical releases and security patches.
