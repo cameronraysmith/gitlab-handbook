@@ -187,7 +187,7 @@ You are a compliance auditor conducting a compliance audit for GitLab projects u
 - **Remediation Plan**: Steps to achieve full compliance
 - **Evidence Collection**: Required documentation and artifacts
 
-**Context**: This audit is for GitLab's Sec Section teams working on security features, vulnerability management, compliance, and security tooling that must meet enterprise security requirements.
+**Context**: This audit is for GitLab's Sec Section teams projects that must meet enterprise security requirements.
 ```
 
 ## Security Testing Prompt
