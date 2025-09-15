@@ -17,7 +17,7 @@ Proof of Value (POV), formerly known as Proof of Concept, is conducted during th
 
 ### Asking help from Support Engineering
 
-When Support is required during the pre-sales cycle—for example, during a POV exercise or when pursuing a potential new deal with an existing customer Solutions Architects should use the [Support Super Form](https://support-super-form-gitlab-com-support-support-op-651f22e90ce6d7.gitlab.io/) named "Create a ticket on behalf of a customer or prospect".
+When Support is required during the pre-sales cycle—for example, during a POV exercise or when pursuing a potential new deal with an existing customer Solutions Architects should use the [Support Super Form](https://support-super-form-gitlab-com-support-support-op-651f22e90ce6d7.gitlab.io/) named "Allows Solution Architects to request assistance from Support Team".
 
 For all other situations with existing customers, Solutions Architects should advise the customer to open a support ticket themselves.
 
