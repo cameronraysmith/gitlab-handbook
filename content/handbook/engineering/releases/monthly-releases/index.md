@@ -23,10 +23,6 @@ The end-to-end process consists on the following stages:
 1. **First steps** - Initial steps to setup the monthly release, including setting up the release schedule and the deployment cadence.
 1. **GitLab.com deployments** - From the start of the milestone up to one week before the release date, GitLab.com receives multiple
     deployments per day. For application changes to be included in a monthly release they need to be successfully deployed to GitLab.com.
-1. **Candidate commit** - One week before the release date a candidate commit is selected and broadcasted by release managers, the commit is usually
-    the current commit running on GitLab.com. In case of incidents on GitLab.com, a different commit might be choosen, this means that the availability and
-    stability of GitLab.com deployments will determine the cutoff date for inclusion in the release. This commit is announced in multiple Slack engineering channels, including
-    [#releases](https://gitlab.slack.com/archives/C0XM5UU6B), [#development](https://gitlab.slack.com/archives/C02PF508L), [#backend](https://gitlab.slack.com/archives/C8HG8D9MY), and [#frontend](https://gitlab.slack.com/archives/C0GQHHPGW).
 1. **Release candidate** - A test [release candidate (RC)](#what-is-a-release-candidate-and-when-are-they-created) is created, along with a stable branch for the targeted [semver](https://semver.org) version. The release candidate package is built,
     tested and deployed to the [pre environment](/handbook/engineering/infrastructure/environments/#pre). A successful outcome indicates this package can be used as the final version. At this point [release managers](https://about.gitlab.com/community/release-managers/) will
     announce the final commit to be included in the release.
