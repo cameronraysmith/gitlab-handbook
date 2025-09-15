@@ -1,6 +1,6 @@
 ---
 title: "Security Review Framework"
-description: "GitLab Security Review Framework helps to prioritize features for security review and decides which teams needs to be engaged in the 
+description: "GitLab Security Review Framework (SRF) helps to prioritize features for security review and decides which teams needs to be engaged in the 
 security review along with the type of review that needs to be conducted."
 ---
 
@@ -24,7 +24,12 @@ issue by `workflow::design` label).
 The [key-participants](/handbook/product-development/how-we-work/roles-and-responsibilities/) involved in Design phase are encouraged 
 to engage with the security review framework to determine whether the feature requires a security review. 
 
-### Example use-cases
+### Scope of SRF
+
+1. End to End Security review of a feature
+2. Design reviews
+
+#### Example use-cases
 
 1. As a Product Designer, you want to make sure the design of the new feature has taken into consideration all the security best practices.
 2. As a Developer creating a potential design for implementing the new feature, you like to confirm whether it will lead to loss of 
@@ -34,6 +39,11 @@ verify it with the security team.
 4. As an Product Manager, working on the a 
 [GTM Tier-0](https://docs.google.com/spreadsheets/d/1Pis-VRUYTlitNjoKmDKNQMIf-4bWBo5XjPyWOYo0R54/edit?gid=838006198#gid=838006198&range=B20) feature, 
 you want to make sure the feature does not introduce any security risks to customers.   
+
+#### Following type of requests are out of scope of SRF 
+
+1. Ad-hoc MR review requests (unless the feature is already reviewed by SRF)
+2. General application security questions
 
 How the security review framework fits into a product teams' workflows is visualized in the following 
 section.
