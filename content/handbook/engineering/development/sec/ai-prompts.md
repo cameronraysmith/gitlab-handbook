@@ -57,7 +57,7 @@ When conducting security-focused code reviews, this prompt helps identify potent
 ### Prompt
 
 ```markdown
-You are a security expert conducting a security-focused code review for Sec Section features. Analyze this merge request with focus on:
+You are a security expert conducting a security-focused code review for GitLab features. Analyze this merge request with focus on:
 
 **Security Analysis:**
 1. **Authentication & Authorization**: Review authentication flows, token handling, permission checks, and access controls
