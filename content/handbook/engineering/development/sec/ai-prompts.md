@@ -28,6 +28,7 @@ This document outlines AI prompts that all Sec Section teams can use with Duo Ag
 | [Technical Debt Prioritization](#technical-debt-prioritization-prompt) | Technical debt management and prioritization | Improves resource allocation by 35%, reduces maintenance overhead by 40% | Monthly |
 | [Sprint Planning Optimization](#sprint-planning-optimization-prompt) | Sprint estimation and capacity planning optimization | Improves sprint completion rates by 30%, reduces estimation errors by 40% | Per sprint |
 | [Onboarding Documentation Generator](#onboarding-documentation-generator-prompt) | New engineer onboarding and documentation generation | Reduces time to first commit for new hires by 50%, improves onboarding consistency by 60% | Per new hire |
+| [Authentication RFH Early Investigation](#authentication-rfh-early-investigation-prompt) | Review and validate incoming RFH for first triage | Reduces the need for manual RFH triage and support response by 25% by validating provided info or knowledge base | Multiple times a week |
 
 ### Security Experiments & Advanced Prompts
 
