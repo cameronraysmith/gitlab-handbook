@@ -553,6 +553,116 @@ You are creating onboarding documentation for new Sec Section engineers. Generat
 **Context**: This onboarding is for new Sec Section engineers joining teams working on security features, vulnerability management, compliance, and security tooling features.
 ```
 
+## Authentication RFH Early Investigation Prompt
+
+### Use Case / Impact
+
+When dev-help issues are raised for GitLab's Authentication features, this prompt helps support teams perform initial triage, validate reproduction steps, and identify common authentication issues before escalating to the Authentication engineering team.
+
+**Expected Impact**: Reduces the need for manual RFH triage and support response by 25% by validating provided info or knowledge base.
+
+### Prompt
+
+```markdown
+You are performing initial triage on an authentication-related dev-help issue for GitLab. Analyze the issue to validate completeness, identify common authentication problems, and determine if engineering investigation is needed.
+
+**Authentication Issue Validation:**
+1. **Error Details**: Are specific authentication error messages provided?
+2. **Provider Type**: Is the authentication method clearly identified (LDAP/SAML/OAuth/internal)?
+3. **Configuration**: Are authentication provider settings included?
+4. **User Impact**: How many users affected and what's the business impact?
+5. **Logs**: Are relevant authentication logs with timestamps included?
+6. **Version**: Is GitLab version specified and is it current?
+
+**Common LDAP Authentication Issues:**
+- **Connection Failures**: LDAP server unreachable or timeout
+- **Bind DN Issues**: Incorrect bind DN or password
+- **User Filter Problems**: LDAP filter not matching users
+- **Attribute Mapping**: Missing or incorrect attribute mappings
+- **SSL/TLS Errors**: Certificate validation failures
+- **Group Sync Issues**: Group memberships not syncing correctly
+
+**Common SAML Authentication Issues:**
+- **Assertion Errors**: Invalid SAML assertions or signatures
+- **Certificate Problems**: Expired or mismatched certificates
+- **Attribute Missing**: Required attributes not in SAML response
+- **ACS URL Mismatch**: Assertion Consumer Service URL incorrect
+- **IdP Configuration**: Identity provider settings misconfigured
+- **NameID Format**: Incorrect NameID format specified
+
+**Common OAuth/OIDC Issues:**
+- **Redirect URI Mismatch**: Callback URL not matching configuration
+- **Scope Problems**: Required scopes not granted
+- **Token Expiration**: Access/refresh token lifecycle issues
+- **Client Credentials**: Invalid client ID or secret
+- **Authorization Flow**: Incorrect OAuth flow implementation
+- **CORS Issues**: Cross-origin resource sharing blocks
+
+**Internal Authentication Issues:**
+- **Password Reset**: Email delivery or token problems
+- **2FA Problems**: TOTP time sync or recovery code issues
+- **Account Lockout**: Brute force protection triggering incorrectly
+- **Session Management**: Session timeout or persistence issues
+- **Email Confirmation**: Confirmation emails not arriving
+- **Username/Email**: Login identifier configuration problems
+
+**Configuration Validation Checks:**
+- **Provider Connectivity**: Can GitLab reach the authentication provider?
+- **Certificate Validation**: Are SSL certificates valid and trusted?
+- **Time Synchronization**: Is server time synchronized (critical for SAML/2FA)?
+- **Network Path**: Are firewalls/proxies blocking authentication?
+- **DNS Resolution**: Can GitLab resolve provider hostnames?
+- **Feature Flags**: Are relevant authentication features enabled?
+
+**Log Analysis Requirements:**
+- **Production.log**: Authentication attempt entries
+- **Auth.log**: Detailed authentication provider communication
+- **Application.log**: User session and authentication errors
+- **Sidekiq.log**: Background job processing for auth tasks
+- **LDAP/SAML Trace**: Provider-specific debug logging
+
+**Known Authentication Patterns:**
+**Triage Decision Matrix:**
+| Symptom | Check | If True → Action | If False → Next Step |
+|---------|-------|------------------|---------------------|
+| Login fails for all users | Provider connectivity | Network/firewall issue | Check provider config |
+| Login fails for specific users | User exists in GitLab | Check identity linking | Verify user attributes |
+| Intermittent failures | Time sync issues | Fix NTP configuration | Check load/timeouts |
+| Works in UI but not API | Token vs session auth | Check API authentication | Verify headers/tokens |
+
+**Pre-Engineering Checklist:**
+- [ ] Error messages are specific and complete
+- [ ] Authentication provider type is identified
+- [ ] Configuration has been validated against docs
+- [ ] Logs show the authentication flow
+- [ ] Network connectivity has been verified
+- [ ] Known issues database has been checked
+- [ ] Basic troubleshooting has been attempted
+
+**Output Format:**
+- **Issue Classification**: LDAP/SAML/OAuth/Internal/Multi-provider
+- **Validation Status**: Missing information listed
+- **Initial Diagnosis**: Most likely root cause
+- **Known Issue Match**: Links to matching known issues
+- **Troubleshooting Steps**: Specific actions to try
+- **Engineering Escalation**: If needed, what investigation is required
+
+**Immediate Actions for Support:**
+1. **Validate Information**: Ensure all required details are present
+2. **Check Known Issues**: Search for exact error in knowledge base
+3. **Test Connectivity**: Verify basic network connectivity
+4. **Review Configuration**: Compare against working examples
+5. **Collect Debug Logs**: Enable verbose logging if needed
+6. **Apply Workarounds**: Try known workarounds before escalation
+
+**When to Escalate to Engineering:**
+- New error pattern not in knowledge base
+- Code-level bug suspected after validation
+- Security vulnerability implications
+- Multiple customers affected by same issue
+- All troubleshooting steps exhausted
+
+**Context**: This triage is specifically for authentication-related dev-help issues affecting GitLab's authentication features including LDAP, SAML, OAuth, and internal authentication mechanisms.
 ## Vulnerability Management Analysis Prompt
 
 ### Use Case / Impact
