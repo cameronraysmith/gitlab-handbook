@@ -6,9 +6,9 @@ extra_js:
   - tech-stack.js
 ---
 
-## Announcement - July'25
+## Announcement - August'25
 
-We will be transitioning the tech_stack from current YML File to HelpLab, effective **Monday, August 4, 2025**.
+We will be transitioning the tech_stack from current YML File to HelpLab, in September. See related [epic](https://gitlab.com/groups/gitlab-com/business-technology/enterprise-apps/enterprise-applications-services/-/epics/46) for details.
 
 **Why?**
 
