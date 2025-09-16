@@ -664,6 +664,8 @@ You are performing initial triage on an authentication-related dev-help issue fo
 - All troubleshooting steps exhausted
 
 **Context**: This triage is specifically for authentication-related dev-help issues affecting GitLab's authentication features including LDAP, SAML, OAuth, and internal authentication mechanisms.
+```
+
 ## Vulnerability Management Analysis Prompt
 
 ### Use Case / Impact
