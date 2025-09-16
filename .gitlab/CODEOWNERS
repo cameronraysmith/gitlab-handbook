@@ -54,7 +54,7 @@
 /content/handbook/company/faq-gitlab-licensing-technology-to-independent-chinese-company.md @bill_staples @streas @yyugitlab
 /content/handbook/company/history.md @bill_staples
 /content/handbook/company/only-healthy-constraints.md @bill_staples
-/content/handbook/company/quote-to-cash.md @justinfarris @ppalanikumar @tgolubeva @courtmeddaugh @jeromezng @jameslopez @rhardarson @shreyasagarwal @jrabbits @@mnarayan-gl @rpavon2 @sbaranidharan @juliemalloy @annapiaseczna @simon-mundy @msubramanian @amiebright
+/content/handbook/company/quote-to-cash.md @ppalanikumar @tgolubeva @courtmeddaugh @jeromezng @jameslopez @rhardarson @shreyasagarwal @jrabbits @@mnarayan-gl @rpavon2 @sbaranidharan @juliemalloy @annapiaseczna @simon-mundy @msubramanian @amiebright @manav-gl
 /content/handbook/company/stewardship.md @bill_staples
 /content/handbook/leadership/ @bill_staples @streas
 /content/job-families/board-of-directors/ @bill_staples @robin
@@ -305,7 +305,7 @@
 /content/handbook/marketing/ @bill_staples
 /content/handbook/marketing/account-based-marketing/ @megan_odowd @marcigee
 /content/handbook/marketing/blog/ @Sgittlen @bill_staples
-/content/handbook/marketing/blog/release-posts/ @justinfarris @Sgittlen @bill_staples
+/content/handbook/marketing/blog/release-posts/ @Sgittlen @bill_staples @manav-gl
 /content/handbook/marketing/campaigns/ @aoetama @eirinipan @ikryzeviciene @meilynda @ttran5 @kparisi
 /content/handbook/marketing/channel-marketing/ @laurafagan
 /content/handbook/marketing/corporate-communications/ @cweaver1 @bill_staples
@@ -340,7 +340,7 @@
 /content/handbook/marketing/lifecycle-marketing/emails-nurture/ @aklatzkin @bstallings
 /content/handbook/marketing/localization/ @djsulliv
 /content/handbook/marketing/marketing-career-development/ @bill_staples
-/content/handbook/marketing/marketing-enablement.md  @justinfarris
+/content/handbook/marketing/marketing-enablement.md @manav-gl
 /content/handbook/marketing/marketing-operations/ @christinelee @amy.waller
 /content/handbook/marketing/marketing-strategy-and-platforms.md @christinelee @bill_staples
 /content/handbook/marketing/positioning-faq.md @bill_staples
@@ -440,15 +440,15 @@
 ^[product]
 /content/handbook/product/ @bill_staples
 /content/handbook/product/groups/fulfillment-guide.md @courtmeddaugh
-/content/handbook/product/groups/product-analysis/ @cbraza @justinfarris
+/content/handbook/product/groups/product-analysis/ @cbraza @manav-gl
 /content/handbook/product/groups/product-analysis/engineering/ @ddeng1 @lmai1 @cbraza
-/content/job-families/product/ @vkarnes @mflouton @justinfarris @cbednarz @dparsonage @glucchesi @carlierussell @mwilkins @bill_staples
-/content/job-families/product/pricing.md @justinfarris @cbednarz @glucchesi @carlierussell @mwilkins @bmcdonald5 @JennyBurns @jessdurbin @ltepper
-/content/job-families/product/product-analyst.md @justinfarris @cbraza @cbednarz @glucchesi @carlierussell @mwilkins @bmcdonald5 @JennyBurns @jessdurbin @ltepper
+/content/job-families/product/ @vkarnes @mflouton @cbednarz @dparsonage @glucchesi @carlierussell @mwilkins @bill_staples @manav-gl
+/content/job-families/product/pricing.md @cbednarz @glucchesi @carlierussell @mwilkins @bmcdonald5 @JennyBurns @jessdurbin @ltepper @manav-gl
+/content/job-families/product/product-analyst.md @cbraza @cbednarz @glucchesi @carlierussell @mwilkins @bmcdonald5 @JennyBurns @jessdurbin @ltepper @manav-gl
 /content/job-families/product/product-design-management.md @vkarnes @cbednarz @glucchesi @carlierussell @mwilkins @bmcdonald5 @JennyBurns @jessdurbin @ltepper
 /content/job-families/product/product-designer.md @vkarnes @cbednarz @glucchesi @carlierussell @mwilkins @bmcdonald5 @JennyBurns @jessdurbin @ltepper
-/content/job-families/product/product-management-leadership.md @mflouton @justinfarris @cbednarz @glucchesi @carlierussell @mwilkins @bmcdonald5 @JennyBurns @jessdurbin @ltepper @bill_staples
-/content/job-families/product/product-manager.md @justinfarris @mflouton @fzimmer @cbednarz @glucchesi @carlierussell @mwilkins @bmcdonald5 @JennyBurns @jessdurbin @ltepper @bill_staples
+/content/job-families/product/product-management-leadership.md @mflouton @cbednarz @glucchesi @carlierussell @mwilkins @bmcdonald5 @JennyBurns @jessdurbin @ltepper @bill_staples @manav-gl
+/content/job-families/product/product-manager.md @mflouton @fzimmer @cbednarz @glucchesi @carlierussell @mwilkins @bmcdonald5 @JennyBurns @jessdurbin @ltepper @bill_staples @manav-gl
 /content/job-families/product/technical-writer.md @dianalogan @cbednarz @glucchesi @carlierussell @mwilkins @bmcdonald5 @JennyBurns @jessdurbin @ltepper @bill_staples
 /content/job-families/product/technical-writing-manager.md @dianalogan @cbednarz @glucchesi @carlierussell @mwilkins @bmcdonald5 @JennyBurns @jessdurbin @ltepper @bill_staples
 /content/job-families/product/ux-fullstack-engineer.md @cbednarz @glucchesi @carlierussell @mwilkins @bmcdonald5 @JennyBurns @jessdurbin @ltepper @bill_staples
@@ -461,10 +461,10 @@
 
 ^[product-dev-flow]
 /content/handbook/product-development/ @sabrinafarmer @bill_staples
-/content/handbook/product-development/how-we-work/product-development-flow/ @sabrinafarmer @timzallmann @maw @marin @justinfarris @mflouton @fzimmer @bill_staples
+/content/handbook/product-development/how-we-work/product-development-flow/ @sabrinafarmer @timzallmann @maw @marin @mflouton @fzimmer @bill_staples @manav-gl
 
 [product-dev-flow required]
-/content/handbook/product-development/how-we-work/product-development-flow/_index.md @david @sabrinafarmer @timzallmann @maw @marin @justinfarris @mflouton @fzimmer @gitlab-com/egroup @gitlab-com/content-sites
+/content/handbook/product-development/how-we-work/product-development-flow/_index.md @david @sabrinafarmer @timzallmann @maw @marin @mflouton @fzimmer @gitlab-com/egroup @gitlab-com/content-sites @manav-gl
 
 ^[Product Design]
 /content/handbook/product/ux/product-design/design-studios.md @pedroms
@@ -634,7 +634,7 @@
 /content/handbook/company/working-groups/ai-integration.md @timzallmann @tmccaslin @bill_staples
 /content/handbook/company/working-groups/api-vision.md @g.hickman @arturoherrero @timzallmann
 /content/handbook/company/working-groups/clickhouse-datastore.md @sgoldstein @nhxnguyen @nicolewilliams
-/content/handbook/company/working-groups/cross-functional-prioritization.md @vkarnes @sabrinafarmer @justinfarris
+/content/handbook/company/working-groups/cross-functional-prioritization.md @vkarnes @sabrinafarmer @manav-gl
 /content/handbook/company/working-groups/demo-test-data.md @grantyoung @poffey21 @sabrinafarmer @marin
 /content/handbook/company/working-groups/disaster-recovery.md  @mjwood @andrashorvath
 /content/handbook/company/working-groups/frontend-observability.md @timzallmann @samdbeckham
