@@ -223,3 +223,4 @@ Open an issue using the [Code Review onboarding template for Backend Engineers](
 
 - [Create:Code Review BE Engineer Resources](/handbook/engineering/devops/dev/create/code-review/backend/engineers), e.g. team building and career development
 - [Create:Code Review BE Engineering Manager Responsibilities](/handbook/engineering/devops/dev/create/code-review/backend/manager), e.g. milestone planning, talent assessment, and project management
+- [Create:Code Review AI prompts](/handbook/engineering/devops/dev/create/code-review/ai-prompts/), common prompts we use to be more efficient.
