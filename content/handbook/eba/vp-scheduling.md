@@ -47,10 +47,10 @@ When scheduling for VPs or Directors at GitLab, please check the scheduling pref
 
 ## Scheduling for Finance VPs and Sr. Leadership
 
-**James Shen, VP of Finance - Nabitha Rao, VP of EntApps - Jim Gladen, VP of Tax - Julie Malloy, VP Accounting Operations - Simon Mundy, VP Controller**
+**Danielle Ritter, VP Internal Audit - Jim Gladen, VP of Tax - Julie Malloy, VP Accounting Operations - Simon Mundy, VP Controller - Yao Chew, VP Investor Relations**
 
-- Please reach out to Anita Mall (Sr. EBA) to schedule or reschedule any meetings with James Shen or Nabitha Rao
-- Please reach out to Sarah Hobbs (EBA) to schedule or reschedule any meetings with Jim Gladen, Julie Malloy or Simon Mundy
+- Please reach out to Anita Mall (Sr. EBA) to schedule or reschedule any meetings with Yao Chew or Jim Gladen
+- Please reach out to Sarah Hobbs (EBA) to schedule or reschedule any meetings with Danielle Ritter, Julie Malloy or Simon Mundy
 - Don't schedule over DNB blocks
 - For interviews: CES should tag EBA on Greenhouse to review times submitted by the candidate, or to provide times for the VP
 - If you add any meetings to calendar directly, tick the box "Attendees can modify" so EBA can change if necessary
