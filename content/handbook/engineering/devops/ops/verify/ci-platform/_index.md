@@ -23,7 +23,7 @@ The following people are permanent members of the Verify:CI Platform group:
 ## Useful Links
 
 - [Issue tracker: `~group::ci platform`](https://gitlab.com/groups/gitlab-org/-/issues?label_name%5B%5D=group%3A%3Aci+platform&scope=all)
-- [Slack channel: `#g_ci-platform`](https://gitlab.slack.com/archives/CPCJ8CCCX)
+- [Slack channel: `#g_ci-platform`](https://gitlab.enterprise.slack.com/archives/C06URHZUTBP)
 - [Issue board: `CI Platform Workflow`](https://gitlab.com/groups/gitlab-org/-/boards/7604546)
 
 ## Dashboards
