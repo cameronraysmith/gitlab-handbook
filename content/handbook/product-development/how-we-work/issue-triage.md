@@ -30,7 +30,7 @@ We rely on a combination of self and [AI triage](https://gitlab.com/gitlab-org/q
   - If ~"severity::1" or ~"severity::2": mention the PM/EM from the [group](#group-labels)
 - Assign a [group label](#group-labels).
   - If there is no suitable group label: assign a [stage ("devops") label](https://docs.gitlab.com/ee/development/labels/index.html#stage-labels).
-  - Assign a [`~"backlog::prospective label"`](https://gitlab.com/groups/gitlab-org/-/epics/18639) if the issue is planned for resolution wihtin the next 18 months. Assign [`~"backlog::no-commitment"`](https://gitlab.com/groups/gitlab-org/-/epics/18639) otherwise.
+  - Assign a [`~"backlog::prospective label"`](https://gitlab.com/groups/gitlab-org/-/epics/18639) if the issue is planned for resolution within the next 18 months. Assign [`~"backlog::no-commitment"`](https://gitlab.com/groups/gitlab-org/-/epics/18639) otherwise.
 - Optionally tag relevant [domain experts](/handbook/company/structure/#expert).
 
 ## Complete Triage
@@ -230,7 +230,7 @@ We encourage performance improvements to be broken down. Improve where we can an
 
 #### UX bugs
 
-Some UX-related issues are known to impact our [System Usability Scale (SUS) score](/handbook/product/ux/performance-indicators/system-usability-scale/), which is a focus in our [three-year strategy](https://internal.gitlab.com/handbook/company/three-year-strategy/). We particularily target issues *with* the label `bug::ux`. These issues will have a severity label applied and they follow the [severity](/handbook/product-development/how-we-work/issue-triage/#severity) and [SLOs](/handbook/product-development/how-we-work/issue-triage/#severity-slos) for `type::bug` issues.
+Some UX-related issues are known to impact our [System Usability Scale (SUS) score](/handbook/product/ux/performance-indicators/system-usability-scale/), which is a focus in our [three-year strategy](https://internal.gitlab.com/handbook/company/three-year-strategy/). We particularly target issues *with* the label `bug::ux`. These issues will have a severity label applied and they follow the [severity](/handbook/product-development/how-we-work/issue-triage/#severity) and [SLOs](/handbook/product-development/how-we-work/issue-triage/#severity-slos) for `type::bug` issues.
 
 #### Deferred UX
 
@@ -262,7 +262,7 @@ Severity should be assessed using the following table:
 
 | Severity | Availability impact |
 |-|-|
-| `~"severity::1"` | Absence of this limit enables a single user to negatively impact availablity of GitLab |
+| `~"severity::1"` | Absence of this limit enables a single user to negatively impact availability of GitLab |
 | `~"severity::2"` | Absence of this limit poses a risk to reduced availability of GitLab |
 | `~"severity::3"` | Absence of this limit has a negative impact on ability to manage cost, performance, or availability |
 | `~"severity::4"` | A limit could be applied, but it's absences does not pose availability risk |
