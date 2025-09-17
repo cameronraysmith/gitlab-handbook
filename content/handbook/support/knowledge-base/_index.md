@@ -37,7 +37,8 @@ The knowledge base turns the effort used to solve a single ticket for one custom
 
 ## How Knowledge Articles differ from GitLab docs
 
-The Knowledge Base and our product documentation are both key elements of GitLab's digital support experience that serve different needs
+The Knowledge Base and our product documentation are both key elements of GitLab's digital support experience that serve different needs.
+See [examples and learn more here](../knowledge-base/docs-vs-kb/)
 
 ### Docs
 
