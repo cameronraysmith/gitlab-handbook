@@ -110,7 +110,6 @@ Each Department within Marketing can have "additive" labels - meaning they are u
 - [Marketing Programs](/handbook/marketing/integrated-marketing/digital-strategy/)
 - [Operations](/handbook/marketing/marketing-operations/)
 - [Sales Development Organization](/handbook/marketing/sales-development/)
-- [Field Marketing](/handbook/marketing/field-marketing/#field-marketing-labels-in-gitlab)
 - [Account Based Marketing](/handbook/marketing/account-based-marketing/)
 
 ### Default Issue Text
