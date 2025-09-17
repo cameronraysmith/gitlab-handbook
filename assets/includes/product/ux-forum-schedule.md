@@ -3,7 +3,6 @@
 
 | Date       | Host                 | Speaker 1              | Speaker 2              | Speaker 3              |
 |------------|----------------------|------------------------|------------------------|------------------------|
-| 2025-09-17 | Emily Sybrant        | Bindu Upadhyay           | Jesse Hoek             | Sam Reiss              |
 | 2025-10-01 | Rayana Verissimo     | Austin Regnery         | Pedro Moreira da Silva | Becka Lippert          |
 | 2025-10-15 | Marcel van Remmerden | Jeremy Elder           | Emily Bauman           | Jesse Young            |
 | 2025-10-29 | Chris Micek          | Nick Leonard           | Divya Alagarsamy       | Torian Parker          |
