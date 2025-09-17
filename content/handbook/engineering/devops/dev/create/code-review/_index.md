@@ -185,6 +185,10 @@ It can be hard to figure out where to get started, so here's a handy list of pla
 
 For tips, tricks, or quick shell scripts that aren't "ready" or sufficient enough to add to our developer documentation or handbook, we use [the Create stage wiki](https://gitlab.com/groups/gitlab-com/create-stage/-/wikis/home).
 
+### AI prompts
+
+We maintain a list of [common AI prompts](/handbook/engineering/devops/dev/create/code-review/ai-prompts/) we use to be more efficient.
+
 ## Merge Request Report Widgets shared responsibility
 
 Even though the topic of Merge Request falls under Code Review, the code powering the Merge Request Report Widgets (see [Working Group](/handbook/company/working-groups/merge-request-report-widgets/)) is written and maintained by a larger group.
