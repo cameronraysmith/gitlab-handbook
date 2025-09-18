@@ -9,17 +9,17 @@ We have features and requests that are being addressed and considered as part of
 
 | Feature                                                                | Status          | Notes    |                                                                                   
 |:---------------------------------------------------------------------- |:----------------|:-------------------------------------------------------------------------------------------------|
-|Local Repository using Markdown. Sync Repository                        | FUTURE Process  | [364](https://gitlab.com/gitlab-com/gl-security/corp/cust-support-ops/issue-tracker/-/issues/364)                                                                          |
+|Local Repository using Markdown. Sync Repository                        | BLOCKED-Future  | [364](https://gitlab.com/gitlab-com/gl-security/corp/cust-support-ops/issue-tracker/-/issues/364)                                                                          |
 |Add Internal comments to articles.  Investigating workaround.           | Active          | [Issue 6883](https://gitlab.com/gitlab-com/support/support-team-meta/-/issues/6883)              |
 |Article suggestions in articles (aligned with comments. Need process)   | Active          | [Issue 6886](https://gitlab.com/gitlab-com/support/support-team-meta/-/issues/6886)              |
 |Flag or Fix it - aligns with Comments and suggestions                   | Active          | [Issue 7172](https://gitlab.com/gitlab-com/support/support-team-meta/-/work_items/7172)          |
 |Article Review process for relevancy. Ensures articles are up to date   | Active          | [6888](https://gitlab.com/gitlab-com/support/support-team-meta/-/issues/6888)                    |
-|Draft article created automatically using AI/Resolved ticket            | Invesitgating   | [6926](https://gitlab.com/gitlab-com/support/support-team-meta/-/issues/6926)                    |
+|Draft article created automatically using AI/Resolved ticket            | Active          | [6926](https://gitlab.com/gitlab-com/support/support-team-meta/-/issues/6926)                    |
 |Add Troubleshooting information to Knowledge articles                   | In Discussion   | in discussion with Arty Chan                                                                     |
-|Additional layout changes for second layer of knowledge articles.       | Investigating   | [6936](https://gitlab.com/gitlab-com/support/support-team-meta/-/issues/6936)                    |
-|Knowledge Articles addded as a source to DuoChat                        | In process      | aligned with Dasha - November Timeframe                                                          |
+|Additional layout changes for second layer of knowledge articles.       | Active          | [6936](https://gitlab.com/gitlab-com/support/support-team-meta/-/issues/6936)                    |
+|Knowledge Articles addded as a source to DuoChat                        | November 2025   | aligned with Dasha - November Timeframe                                                          |
 |Ticket Deflection Page Updates - Doc First/KB First changes             | Investigrating  | TBD                                                                                              |
-|Update Search Fitlers - streamline. Default to Knowledge articles.       | Investigating  | Future Request                                                                                   |
+|Update Search Fitlers - streamline. Default to Knowledge articles.      | Investigating  | Future Request                                                                                   |
 |Knowledge Champions - Planning and Process                              | Ongoing         | [7181](https://gitlab.com/gitlab-com/support/support-team-meta/-/issues/7181)                    |
 
 **Note** For a more Detailed outline of these features read more about them [Feature and Status Phase 2](https://docs.google.com/presentation/d/1flmNz8K6SF5JLMFSFSV00v3lt1Z53UtuH3FgHtNQJEc/edit?slide=id.g35224d618b1_0_0#slide=id.g35224d618b1_0_0) 
