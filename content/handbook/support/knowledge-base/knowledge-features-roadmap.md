@@ -18,9 +18,12 @@ We have features and requests that are being addressed and considered as part of
 |Add Troubleshooting information to Knowledge articles                   | In Discussion   | in discussion with Arty Chan                                                                     |
 |Additional layout changes for second layer of knowledge articles.       | Active          | [6936](https://gitlab.com/gitlab-com/support/support-team-meta/-/issues/6936)                    |
 |Knowledge Articles addded as a source to DuoChat                        | November 2025   | aligned with Dasha - November Timeframe                                                          |
-|Ticket Deflection Page Updates - Doc First/KB First changes             | Investigrating  | TBD                                                                                              |
-|Update Search Fitlers - streamline. Default to Knowledge articles.      | Investigating  | Future Request                                                                                   |
+|Ticket Deflection Page Updates - Doc First/KB First changes             | Investigating   | TBD                                                                                              |
+|Update Search Fitlers - streamline. Default to Knowledge articles.      | Investigating   | Future Request                                                                                   |
 |Knowledge Champions - Planning and Process                              | Ongoing         | [7181](https://gitlab.com/gitlab-com/support/support-team-meta/-/issues/7181)                    |
+|Add Published articles to Slack. Provides notification of published     | BLOCKED         | [6885](https://gitlab.com/gitlab-com/support/support-team-meta/-/issues/6885)                    |
+|Signed in Users for Knowledge Articles                                  | Investigating   | TBD.                                                                                             |
+|Linking Knowledge Articles to Support Tickets.                          | Active.         | [6858](https://gitlab.com/gitlab-com/support/support-team-meta/-/issues/6858).                   |
 
 **Note** For a more Detailed outline of these features read more about them [Feature and Status Phase 2](https://docs.google.com/presentation/d/1flmNz8K6SF5JLMFSFSV00v3lt1Z53UtuH3FgHtNQJEc/edit?slide=id.g35224d618b1_0_0#slide=id.g35224d618b1_0_0) 
 
@@ -43,7 +46,7 @@ We have features and requests that are being addressed and considered as part of
 |US Government knowledge articles.                                       | Completed August 2025      |
 |Add Knowledge base link to Community Resources                          | Completed August 2025      |
 |Level Up Training to be built around knowledge creation/Review/Etc.     | Completed August 2025      |
-|Add Published articles to Slack. Provides notification of published     | WILL NOT MOVE FORWARD.     |
+|Promoting NEW Knowledge articles weekly  - IN THE SWIR                  | Completed August 2025.     |
 
 **Additional Resources**
 
