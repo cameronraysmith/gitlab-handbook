@@ -120,7 +120,9 @@ Your feedback drives the evolution of these sessions so please let us know what 
 * Develop new resources based on commonly asked questions
 * Iterate on session structure to maximize value
 
-## <details> <summary>FAQ</summary>
+## FAQ
+
+<details><summary>Click to expand FAQ</summary>
 
 ### Who can attend?
 
