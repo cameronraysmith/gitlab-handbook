@@ -24,22 +24,6 @@ We want to be the most innovative and pipeline centric team within the marketing
 - Market Intelligence
   - Test out new messaging or positioning
 
-## Countries of Focus
-
-In alignment with the FY25 Marketing strategy, Field Marketing focuses on specific countries. Details can be found here in our [internal handbook](https://internal.gitlab.com/handbook/marketing/fy25-strategy/#target-markets-and-segments).
-
-## Cities of Focus
-
-### Tier 1 Cities
-
-A Field Marketer should have no more than 5 cities - cities with the largest LAM - that you want to build a ground swell in and be physically present at least 2 per quarter.
-
-### Tier 2 Cities
-
-A Field Marketer should have no more than 3 Tier 2 cities - cities you want to be physically present in at least 1/quarter.
-
-FMMs should work with Large & MM sales teams to determine these cities.
-
 ## Campaigns, Tactics & Events Types
 
 ### GitLab Connect
@@ -48,7 +32,7 @@ FMMs should work with Large & MM sales teams to determine these cities.
 
 ### Owned Virtual Events
 
-For more information regarding the various owned virtual events the team runs, please visit the [**Field Marketing Owned Virtual Events**](/handbook/marketing/field-marketing/field-marketing-owned-virtual-events/) page.
+For more information regarding the various owned virtual events the team runs, please visit the [**Regional Marketing Owned Virtual Events**](/handbook/marketing/field-marketing/field-marketing-owned-virtual-events/) page.
 
 ### Executive Roundtables
 
@@ -67,7 +51,7 @@ Below are best practices when running a roundtable:
 
 ### Third Party Events
 
-We will sponsor regional 3rd party events in an effort to build the GitLab brand and also to gather leads. Different types of 3rd party events include, but are not limited to:
+We will sponsor regional third party events in an effort to build the GitLab brand and also to gather leads. Different types of third party events include, but are not limited to:
 
 - AWS Summits
 - Gartner conferences
@@ -110,6 +94,10 @@ Regional Marketing utilizes many of [these campaign types](/handbook/marketing/m
 
 ## Regional Marketing Manager Support
 
+To find out what upcoming events GitLab will be involved in please visit the [Asana Marketing Calendar](/handbook/marketing/field-marketing/#asana-marketing-calendar).
+
+If you are interested in requesting Regional Marketing's support for a particular in-person or virtual event or tactic, please use the below chart to reach out to the correct marketer.
+
 | Region | FM DRI | GitLab User ID | Slack Channel |
 | ------ | ------ | -------------- | ------------- |
 | AMER - FinServ | Beth Parker | `@BParker` | |
@@ -123,27 +111,17 @@ Regional Marketing utilizes many of [these campaign types](/handbook/marketing/m
 | APJ - APAC/ANZ | Kate Baker | `@kbaker4` | |
 | APJ - APAC/SEATK and India | Catherine Chien | `@cchien1` | |
 | APJ - Japan  | Shu Kawaguchi | `@skawaguchi1` | |
-| [EMEA Southern Europe](https://gitlab.com/groups/gitlab-com/marketing/-/boards/1426531?&label_name[]=Southern%20Europe) | Juliette Francon | `@ju` | [#emea_southern_europe_fieldmarketing](https://gitlab.slack.com/archives/CQ6FG8ETY) |
-| [EMEA Northern Europe](https://gitlab.com/groups/gitlab-com/marketing/-/boards/1438252?scope=all&utf8=%E2%9C%93&label_name[]=Northern%20Europe&label_name[]=EMEA) | Neha Pujari | `@npujari2` |[#emea_northern_europe_fieldmarketing](https://gitlab.slack.com/archives/CQGV58A90) |
-| [EMEA UK](https://gitlab.com/groups/gitlab-com/marketing/-/boards/1438265?&label_name[]=UK%2FI) | Neha Pujari | `@npujari2` | [#field-marketing-uki](https://gitlab.slack.com/archives/C048KPPE1V1) |
-| [EMEA Central Europe](https://gitlab.com/groups/gitlab-com/marketing/-/boards/1438243?label_name[]=Central%20Europe&label_name[]=EMEA) | Sarina Kraft | `@sarinakraft` | [#emea_central_europe_fieldmarketing](https://gitlab.slack.com/archives/CQJ90VD8B)|
-| [EMEA Telco](https://gitlab.com/groups/gitlab-com/marketing/-/boards/9128658?label_name[]=Telco&label_name[]=FM%20EMEA) | Sergei Rogalin | @srogalin | [#emea_telco_fieldmarketing](https://gitlab.enterprise.slack.com/archives/C08E7CSQQ80)|
-
-To find out what upcoming events GitLab will be involved in please visit the [Asana Marketing Calendar](/handbook/marketing/field-marketing/#asana-marketing-calendar).
-
-### Suggesting an Event or Tactic
-
-If you are interested in requesting Field Marketing's support for a particular in-person or virtual event or tactic, please follow the process listed on our [Events Page](/handbook/marketing/events/#suggesting-an-event).
+| EMEA Southern Europe | Juliette Francon | `@ju` | [#emea_southern_europe_fieldmarketing](https://gitlab.slack.com/archives/CQ6FG8ETY) |
+| EMEA Northern Europe | Neha Pujari | `@npujari2` |[#emea_northern_europe_fieldmarketing](https://gitlab.slack.com/archives/CQGV58A90) |
+| EMEA UK | Neha Pujari | `@npujari2` | [#field-marketing-uki](https://gitlab.slack.com/archives/C048KPPE1V1) |
+| EMEA Central Europe| Sarina Kraft | `@sarinakraft` | [#emea_central_europe_fieldmarketing](https://gitlab.slack.com/archives/CQJ90VD8B)|
+| EMEA Telco| Sergei Rogalin | @srogalin | [#emea_telco_fieldmarketing](https://gitlab.enterprise.slack.com/archives/C08E7CSQQ80)|
 
 ## Confidentiality in GitLab Issues and Epics
 
 When working in GitLab issues and epics, please remember that due to GitLab's value of [Transparency](/handbook/values/#transparency), many of our issues and epics are, by default, public. The best practice is to avoid including any PII or login details in issues and epics directly. If posting details of this nature is a necessity, please remember to always make your [issue](https://docs.gitlab.com/ee/user/project/issues/confidential_issues.html#make-an-issue-confidential) or [epic](https://docs.gitlab.com/ee/user/group/epics/manage_epics.html#make-an-epic-confidential) `Confidential` when doing so. Please also be diligent in your issues and epics regarding comments made by other team members as well. If you notice another team member has posted details that should not remain public, immediately make the [issue](https://docs.gitlab.com/ee/user/project/issues/confidential_issues.html#make-an-issue-confidential) or [epic](https://docs.gitlab.com/ee/user/group/epics/manage_epics.html#make-an-epic-confidential) `Confidential`. Other options to allow our issues to remain public, are including PII in a spreadsheet or document posted in the issue or epic that are only accessible by certain people. If logins need to be shared, please utilize the Marketing Vault in [1Password](/handbook/security/corporate/systems/1password/).
 
 For more information regarding confidentiality levels and compliancy, please visit [this handbook page](/handbook/communication/confidentiality-levels/).
-
-## Global Regional Marketing Vendor Feedback
-
-[This feedback epic](https://gitlab.com/groups/gitlab-com/marketing/-/epics/4736)/spreadsheet is only open to GitLab team members. FMMs and managers to keep details in this spreadsheet regarding both positive and negative experiences with various event vendors for team reference.
 
 ## How Regional Marketing utilizes Claude 
 
@@ -163,46 +141,6 @@ For more information regarding confidentiality levels and compliancy, please vis
   - How GitLab aligns with companies' DevOps and AI strategies
   - Give discussion points on data residency, AI regulations, and implementation
 - Using Claude to help create short fun quiz questions to be used at events. A quiz can be a great way to increase engagement, enhance learning, foster interaction, and create memorable experiences that extend well beyond the event itself. An example here of the prompt and quiz questions [here](https://docs.google.com/document/d/1oWGsV-6nIEJ4psJ3a7v62qu4ywbkHvu-gwvbfbbLcfg/edit?tab=t.8n5nqsxu4dh30)
-
-## Event Lead Collection Should-Knows
-
-Not every field event or lead are the same. There will be times when meeting/scanning leads and notetaking for the interaction will require a tweaked processing procedure. A few examples are below:
-
-`High Priority` leads: There are situations where GitLab leadership wants extra attention placed toward a prospective lead/account, assuming the right criteria is met for that lead/account. These leads are referred to as `High Priority` and utilize the `high priority` process. This label not only means its namesake, but it also means the lead will circumvent our normal lead routing and MQL processes to be sent immediately to SDR/BDR for strategic outreach. There are a few reasons why a lead would be marked as `High Priority`, but for this particular handbook page there are two primary definitions to focus on:
-
-- **High Priority Campaign**: This lead was acquired during a `high priority` event. While strategizing for the quarter and year, Sales and Marketing leadership discuss what upcoming field events will be important based on GitLab's current and future goals. If a field event is determined to fit the criteria, all leads collected from this event will be marked as `high priority` and quickly routed for follow up. Leadership will communicate what campaigns qualify
-- **White Glove**: A white glove lead needs strategic outreach and will involve the [SDR, Account Executive and maybe more](/handbook/marketing/sales-development/#white-glove-event-follow-up-sequences). Generally, these leads were highly engaged in conversation about GitLab, have detailed event notes about the engagement and or were engaged with specific GitLab team members during the event. White glove leads can exist within a high priority campaign, so use best judgement on which label is most appropriate between the two
-
- Recording `high priority` status for either of these types is simple and included in the spreadsheet used for [self-service list uploads](/handbook/marketing/marketing-operations/automated-list-import/#data-cleaning-instructions) under the `High Priority Reasons?` column - as a dropdown option. The reason feeds into Marketo's `High Priority Reason temp` field, which [then processes](https://engage-ab.marketo.com/?munchkinId=194-VVC-221#/classic/SC56504A1ZN19) the lead for early lead routing.
-
-### Post event lead flow for each campaign
-
-After Regional Marketing has executed a campaign, the Regional Marketing Manager is responsible for ensuring that the campaign has been fully operational to include the following:
-
-- The campaign DRI reviews and cleans up the list following the guidelines for [list imports](/handbook/marketing/marketing-operations/list-import/)
-- SDRs should not be asked to follow up leads before they are added to Salesforce
-- If a follow-up email was to go out to all attendees and no-shows, the FMM is responsible for ensuring that emails were sent.
-- Did the campaign respondents receive the correct amount of MQL points they should have received the activity they participated in?
-  - Person scores are available for viewing in our `Custom Links` section of each SFDC campaign. This allows you to view the MQL score of the campaign members, whether they be a lead or contact, all within one view.
-- Did a lead/contact hit our MQL threshold and have the SDRs followed up with this record and moved them beyond the [MQL stage](/handbook/marketing/marketing-operations/)?
-- Update all the relevant tabs in the field marketing campaign event planning sheet.
-
-### Adding SFDC Campaigns to Leads for Attribution
-
-For instructions on how to add a SFDC campaign to a lead for attribution, please watch this two minute [instructional video](https://youtu.be/IYzkR3h4Ajo) (you must be signed into GitLab Unfiltered to view).
-
-### SFDC and Sales Alignment
-
-To help with reporting within SFDC, each Field Marketing Manager is assigned the accounts based on SAE/AE assignment. Field Marketing has decided to align with the SAE/AE vs. 100% geo focused in an effort to foster collaboration.
-
-Routing for geo reps is done through zip codes worldwide. Named accounts and the US Public Sector are manually handled differently. Sales Ops will run monthly audits to update PubSec and Named accounts. Field Marketing Management works with Sales Ops to keep this information up to date.
-
-Should you come across an account you believe should be owned (or perhaps NOT owned by you) please follow these steps:
-
-1. Within the account in SFDC, please chatter @sales-support and provide reason why this account should be updated
-1. If more than 10 accounts need updated or if a FMM changes regions, then please open a [sales ops issue](https://gitlab.com/gitlab-com/sales-team/field-operations/sales-operations/-/issues/new?issuable_template=General%20Request) requesting the update be made.
-
-Complete details on how GitLab Sales handles rules of Account Engagement can be [found here](https://internal.gitlab.com/handbook/sales/go-to-market/rules-of-engagement/).
 
 ## PathFactory
 
@@ -226,11 +164,12 @@ This section will continue to be fleshed out as we rollout to the global Field M
 
 ## Asana
 
-The global Field Marketing team is working with the Marketing Operations team to implement [Asana](https://asana.com/) as our new project management tool.
+The global Regional Marketing team has worked closely with the Marketing Operations team to implement [Asana](https://asana.com/) as our new project management tool.
 
 ### Asana Handbook Page
 
-- [Asana](/handbook/marketing/marketing-operations/asana/)
+- [External Asana Page](/handbook/marketing/marketing-operations/asana/)
+- [Internal Asana Page](https://internal.gitlab.com/handbook/marketing/marketing-ops-and-analytics/marketing-operations/asana/)
 
 ### Asana Marketing Calendar
 
@@ -286,6 +225,46 @@ Please plan your timelines accordingly based on the below SLAs. Keep in mind the
 #### Closing out Asana Projects 
 
 - Once the event is over, the FMM will confirm the lead list has been processed and any remaining tasks for the event have been completed. **NOTE:** You must complete or delete all open tasks in a project or they will still show up in your assigned tasks (see how to bulk complete tasks [here](https://forum.asana.com/t/closing-tasks-for-a-project-set-for-a-completed-status/282266)). The FMM will then go to the top of the page and click `Set status` and select `Complete`. 
+
+## Event Lead Collection Should-Knows
+
+Not every field event or lead are the same. There will be times when meeting/scanning leads and notetaking for the interaction will require a tweaked processing procedure. A few examples are below:
+
+`High Priority` leads: There are situations where GitLab leadership wants extra attention placed toward a prospective lead/account, assuming the right criteria is met for that lead/account. These leads are referred to as `High Priority` and utilize the `high priority` process. This label not only means its namesake, but it also means the lead will circumvent our normal lead routing and MQL processes to be sent immediately to SDR/BDR for strategic outreach. There are a few reasons why a lead would be marked as `High Priority`, but for this particular handbook page there are two primary definitions to focus on:
+
+- **High Priority Campaign**: This lead was acquired during a `high priority` event. While strategizing for the quarter and year, Sales and Marketing leadership discuss what upcoming field events will be important based on GitLab's current and future goals. If a field event is determined to fit the criteria, all leads collected from this event will be marked as `high priority` and quickly routed for follow up. Leadership will communicate what campaigns qualify
+- **White Glove**: A white glove lead needs strategic outreach and will involve the [SDR, Account Executive and maybe more](/handbook/marketing/sales-development/#white-glove-event-follow-up-sequences). Generally, these leads were highly engaged in conversation about GitLab, have detailed event notes about the engagement and or were engaged with specific GitLab team members during the event. White glove leads can exist within a high priority campaign, so use best judgement on which label is most appropriate between the two
+
+ Recording `high priority` status for either of these types is simple and included in the spreadsheet used for [self-service list uploads](/handbook/marketing/marketing-operations/automated-list-import/#data-cleaning-instructions) under the `High Priority Reasons?` column - as a dropdown option. The reason feeds into Marketo's `High Priority Reason temp` field, which [then processes](https://engage-ab.marketo.com/?munchkinId=194-VVC-221#/classic/SC56504A1ZN19) the lead for early lead routing.
+
+### Post event lead flow for each campaign
+
+After Regional Marketing has executed a campaign, the Regional Marketing Manager is responsible for ensuring that the campaign has been fully operational to include the following:
+
+- The campaign DRI reviews and cleans up the list following the guidelines for [list imports](/handbook/marketing/marketing-operations/list-import/)
+- SDRs should not be asked to follow up leads before they are added to Salesforce
+- If a follow-up email was to go out to all attendees and no-shows, the FMM is responsible for ensuring that emails were sent.
+- Did the campaign respondents receive the correct amount of MQL points they should have received the activity they participated in?
+  - Person scores are available for viewing in our `Custom Links` section of each SFDC campaign. This allows you to view the MQL score of the campaign members, whether they be a lead or contact, all within one view.
+- Did a lead/contact hit our MQL threshold and have the SDRs followed up with this record and moved them beyond the [MQL stage](/handbook/marketing/marketing-operations/)?
+- Update all the relevant tabs in the field marketing campaign event planning sheet.
+
+### Adding SFDC Campaigns to Leads for Attribution
+
+For instructions on how to add a SFDC campaign to a lead for attribution, please watch this two minute [instructional video](https://youtu.be/IYzkR3h4Ajo) (you must be signed into GitLab Unfiltered to view).
+
+### SFDC and Sales Alignment
+
+To help with reporting within SFDC, each Field Marketing Manager is assigned the accounts based on SAE/AE assignment. Field Marketing has decided to align with the SAE/AE vs. 100% geo focused in an effort to foster collaboration.
+
+Routing for geo reps is done through zip codes worldwide. Named accounts and the US Public Sector are manually handled differently. Sales Ops will run monthly audits to update PubSec and Named accounts. Field Marketing Management works with Sales Ops to keep this information up to date.
+
+Should you come across an account you believe should be owned (or perhaps NOT owned by you) please follow these steps:
+
+1. Within the account in SFDC, please chatter @sales-support and provide reason why this account should be updated
+1. If more than 10 accounts need updated or if a FMM changes regions, then please open a [sales ops issue](https://gitlab.com/gitlab-com/sales-team/field-operations/sales-operations/-/issues/new?issuable_template=General%20Request) requesting the update be made.
+
+Complete details on how GitLab Sales handles rules of Account Engagement can be [found here](https://internal.gitlab.com/handbook/sales/go-to-market/rules-of-engagement/).
 
 ## Rescheduling or Canceling Events
 
