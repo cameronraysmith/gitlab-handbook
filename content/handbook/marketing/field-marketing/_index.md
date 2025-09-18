@@ -3,15 +3,15 @@ title: "Regional Marketing"
 description: "The role of Regional Marketing at GitLab is to work closely with sales to support marketing messages & pipeline building at a regional level through in-person and virtual interactions."
 ---
 
-## Field Marketing Mission
+## Regional Marketing Mission
 
 The mission of Field Marketing at GitLab is to strategically support the Large, Mid-Market & Public Sector go-to-market teams at **a regional level** through in-person and virtual interactions (quality vs. quantity) as well as serving as the voice of the regional go-to-market teams to the wider marketing team, and being the voice of marketing into the go-to-market teams we support, in order to create, accelerate, and expand the sales pipeline with our direct sellers and partner ecosystem. In alignment with the marketing mission of being New First Order focused, Field Marketing also supports the expand motion with customers.
 
-## Field Marketing Vision
+## Regional Marketing Vision
 
 We want to be the most innovative and pipeline centric team within the marketing organization that uses data to make informed decisions while also continuing to invest in ourselves to promote career growth and opportunities.
 
-## Field Marketing Goals
+## Regional Marketing Goals
 
 - Sales Acceleration
   - Engaging with existing customers
@@ -46,7 +46,7 @@ FMMs should work with Large & MM sales teams to determine these cities.
 
 [GitLab Connect](https://www.youtube.com/watch?v=aKwpNKoI4uU) is a full or half day event with both customers and prospects in attendance sharing stories & lessons learned about GitLab. SAE's will be responsible for asking customers to speak and Marketing, through a combination of SDR outreach, database and ad geotargeting will drive attendance to the event. If you would like to propose a GitLab Connect in your city, please follow [these instructions](/handbook/marketing/events/#suggesting-an-event) for requesting an event. Interested in seeing a GitLab Connect in action? [Check it out.](https://www.youtube.com/watch?v=aKwpNKoI4uU)
 
-### Field Marketing Owned Virtual Events
+### Owned Virtual Events
 
 For more information regarding the various owned virtual events the team runs, please visit the [**Field Marketing Owned Virtual Events**](/handbook/marketing/field-marketing/field-marketing-owned-virtual-events/) page.
 
@@ -108,7 +108,7 @@ The Regional Marketing team sometimes utilizes a meeting scheduling tool called 
 
 Regional Marketing utilizes many of [these campaign types](/handbook/marketing/marketing-operations/campaigns-and-programs/#campaign-type--progression-status) and follows the specific progression statuses listed for each campaign. The various success statuses for each campaign type are utilized during the lead list upload process.
 
-## What's currently scheduled in my region?
+## Regional Marketing Manager Support
 
 | Region | FM DRI | GitLab User ID | Slack Channel |
 | ------ | ------ | -------------- | ------------- |
@@ -117,7 +117,9 @@ Regional Marketing utilizes many of [these campaign types](/handbook/marketing/m
 | AMER - North and Canada  | Julie Wyatt | `@Julie Wyatt` | |
 | AMER - West Coast and Southwest |  Em Liberato  | `@eliberato` | |
 | AMER - LATAM  |  Amy Moy | `@amoy1` | |
-| AMER - Public Sector | Annatasia DeAngelis and Micaila Gardiner |  `@adeangelis1` `@micailagardiner` `@Rpokrashevsky` | |
+| AMER - Public Sector Manager | Annatasia DeAngelis  |  `@adeangelis1` | |
+| AMER - Public Sector Federal | Micaila Gardiner |  `@micailagardiner` | |
+| AMER - Public Sector State, Local, and Education (SLED) | Robert Pokrashevsky | `@Rpokrashevsky` | |
 | APJ - APAC/ANZ | Kate Baker | `@kbaker4` | |
 | APJ - APAC/SEATK and India | Catherine Chien | `@cchien1` | |
 | APJ - Japan  | Shu Kawaguchi | `@skawaguchi1` | |
@@ -139,7 +141,7 @@ When working in GitLab issues and epics, please remember that due to GitLab's va
 
 For more information regarding confidentiality levels and compliancy, please visit [this handbook page](/handbook/communication/confidentiality-levels/).
 
-## Global Field Marketing Vendor Feedback
+## Global Regional Marketing Vendor Feedback
 
 [This feedback epic](https://gitlab.com/groups/gitlab-com/marketing/-/epics/4736)/spreadsheet is only open to GitLab team members. FMMs and managers to keep details in this spreadsheet regarding both positive and negative experiences with various event vendors for team reference.
 
@@ -175,7 +177,7 @@ Not every field event or lead are the same. There will be times when meeting/sca
 
 ### Post event lead flow for each campaign
 
-After Field Marketing has executed a campaign, the Field Marketing Manager is responsible for ensuring that the campaign has been fully operational to include the following:
+After Regional Marketing has executed a campaign, the Regional Marketing Manager is responsible for ensuring that the campaign has been fully operational to include the following:
 
 - The campaign DRI reviews and cleans up the list following the guidelines for [list imports](/handbook/marketing/marketing-operations/list-import/)
 - SDRs should not be asked to follow up leads before they are added to Salesforce
@@ -478,11 +480,11 @@ For information regarding Brand support, please visit the [Brand Design Handbook
 
 ### AMER Field Marketing Swag
 
-The AMER Field Marketing team utilizes GitLab's swag and fulfillment vendor [Brilliant](https://www.brilliantmade.com/) for all of our swag and event asset requirements. Brilliant is available to produce, ship, and store swag and event assets.
+The AMER Field Marketing team utilizes GitLab's swag and fulfillment vendor [Brilliant](https://www.brilliantmade.com/) for all of our swag and event asset requirements. Brilliant is available to produce, ship, and store swag and event assets. Please do not order swag from any other vendor unless prior approval from Brand and procurement has been obtained.
 
 #### Brilliant Store Portal
 
-Field Marketers are responsible for accessing the [Brilliant store portal](https://app.brilliantmade.com/users/sign_in) utilizing their individual logins to order all swag and assets for their events.
+Field Marketers are responsible for accessing the [Brilliant store portal](https://app.brilliantmade.com/users/sign_in) utilizing their individual logins to order all swag and assets for their events. 
 
 ##### Brilliant Store Portal Training
 
@@ -508,7 +510,7 @@ For Brilliant support, please see email addresses below. For any questions or co
 
 ##### Approval Process through the Brilliant Store Portal
 
-- Brilliant will send the FMM an order estimate through the [Brilliant store portal](/handbook/marketing/field-marketing/#brilliant-store-portal) (FMM will receive an email notification). FMM to go to the order estimate and save the order to PDF and submit a [contract request](/handbook/marketing/field-marketing/#field-marketing-contract-requests) to the FMC.
+- Brilliant will send the FMM an order estimate through the [Brilliant store portal](/handbook/marketing/field-marketing/#brilliant-store-portal) (FMM will receive an email notification). FMM to go to the order estimate and save the order to PDF and submit a [contract request](/handbook/marketing/field-marketing/#regional-marketing-contract-requests) to the FMC.
 - FMC to route the order through the procurement process.
 - Once the PO number is obtained, the FMM will log back into the Brilliant store portal, go to the order estimate, and click `approve`. An additional screen will pop up where the FMM will include the PO number and then submit.
 - Once the order is approved in the store portal, Brilliant will submit the order to the vendor.
@@ -832,7 +834,7 @@ It is important to note that there is no limit on link sharing when utilizing th
 ##### Details Regarding Pizzatime Financials and Budgeting
 
 - It is important to note that in order to place an order with Pizzatime, you will be required to request a [Coupa Virtual Card](/handbook/business-technology/enterprise-applications/guides/coupa-virtual-cards/) for payment.
-- Please submit a [Contract Request](/handbook/marketing/field-marketing/#field-marketing-contract-requests) for the Coupa Virtual Card to your FMC with all the required details pertaining to your event.
+- Please submit a [Contract Request](/handbook/marketing/field-marketing/#regional-marketing-contract-requests) for the Coupa Virtual Card to your FMC with all the required details pertaining to your event.
 - **Note**: Ensure all cost estimates have been added to Allocadia. If the final Pizzatime order cost is 10% above the requested Coupa Virtual Card amount, please inform your FMC as they will need to submit a [PO Change Request](/handbook/business-technology/enterprise-applications/guides/coupa-guide/#how-to-do-a-purchase-order-change-request).
 - **Note**: The order confirmation page on Pizzatime will serve as your SOW. The steps below detail how to get to the confirmation page.
 - *To confirm which month the spend will hit, please refer to our [Prepaid Policy](/handbook/finance/accounting/#prepaid-expense-policy).*
@@ -862,7 +864,7 @@ It is important to note that there is no limit on link sharing when utilizing th
 1. Proceed to [book your Pizzatime order](https://app.pizzatime.xyz/book/date).
 1. Follow all of the prompts, selecting food & drink options relative to your event.
 1. Once you reach the confirmation/payment page, take a screenshot of the entire page. Attach this screenshot to your contract request (this serves as your SOW).
-1. Submit a [Contract Request](/handbook/marketing/field-marketing/#field-marketing-contract-requests) to your FMC. They will provide you with your Coupa virtual card information, once the order has been approved and the card has been issued.
+1. Submit a [Contract Request](/handbook/marketing/field-marketing/#regional-marketing-contract-requests) to your FMC. They will provide you with your Coupa virtual card information, once the order has been approved and the card has been issued.
 1. Once you have the Coupa virtual card information from your FMC, proceed to book/pay for your Pizzatime order via the Pizzatime website.
 1. Provide the payment receipt to your FMC for reference.
 
@@ -917,7 +919,7 @@ For more information regarding Partner Marketing, channel, alliance, and hypersc
 
 ### Requesting support for a Public Sector event
 
-Requests will be reviewed by the Staff Public Sector Field Marketing Manager. Even if the event is free or low-cost, all requests must be approved by the manager prior to any commitment to ensure the event or tactic aligns to the marketing strategy within the SLA required below, and the team has the resources to support the event.
+Requests will be reviewed by the Public Sector Regional Marketing team. Even if the event is free or low-cost, all requests must be approved by the manager prior to any commitment to ensure the event or tactic aligns to the marketing strategy within the SLA required below, and the team has the resources to support the event.
 
 #### Requirements
 
@@ -937,186 +939,6 @@ All GitLab donations to charitable organizations must follow the [Philanthropy A
 ### PubSec FMM Calendar share
 
 In alignment with the PubSec team's [process to lock down shared data](https://gitlab.com/gitlab-com/customer-success/okrs/-/issues/150) that is accessible to teams outside of our US PubSec team - (will link to handbook page once its been created!) the Public Sector Field Marketing Managers, by default, will mark their calendar details as private. Google calendar [has a feature](https://support.google.com/calendar/answer/37082?hl=en#zippy=%2Cunderstand-permission-settings-for-shared-calendars%2Cstop-sharing-your-calendar-publicly-with-your-organization-or-with-specific-people) that allows you to share your calendar with individuals once its been marketed as private and at a minimum, the FMM team member should share their calendar with both their direct manager as well as their aligned Field Marketing Specialist, pending those people are US Citizens.
-
-### GitLab Government User Group Program
-
-#### Purpose
-
-To build a community of GitLab users within Government and Education where peers can share best practices, connect with GitLab Team members and collaborate on how to best serve the public sector.
-
-#### Mission Statement
-
-To provide opportunities for discussion, education and community building for individuals who serve the Public Sector through Meetups (both virtual and in person), training and team building
-
-#### User Group Values
-
- Transformation, Collaboration, Education, Iteration, Inclusion
-
-#### Four Pillars of our User Group
-
-1. Member Development: Helping our members grow both through both technical and professional education
-1. Outreach: Engaging with the greater Public Sector community
-1. Awareness & Education: Helping to drive conversations on how DevOps can benefit the communities we serve
-1. Contributing: Continue to support the growth and transformation of DevOps within the technical community
-
-#### Code of Conduct
-
-To ensure a positive experience we will adhere to the GitLab code of conduct [found here](https://about.gitlab.com/community/contribute/code-of-conduct/)
-
-#### Boilerplate Verbiage
-
-Join us as we build a community of GitLab users within Government and Education where peers can share best practices, connect with public sector GitLab Team members and collaborate on how to best serve the public sector.
-
-We are committed to providing opportunities for discussion, education and community building for individuals who serve the public sector. We look forward to connecting through both virtual and in person events, training and team building!
-
-#### Branches
-
-- Caffeine and Collaboration #caffeineandcollaboration
-- User Group Workshops #usergroupworkshop
-- Iterate! Start something new!
-
-#### Recommended Formats for Event
-
-- Roughly 1.5 hours in length
-- Series of 2-3 speakers (one GitLab and 1-2 customers)
-- AMA or Panel
-
-#### Sample Agenda/Example Slide Deck
-
-[Sample Agenda/Example Slide Deck](https://docs.google.com/presentation/d/1hwU1nt8wb8ADtj9JFq-zTg1bbZNf3L5H/edit?usp=sharing&ouid=114806938780598580840&rtpof=true&sd=true)
-
-#### GitLab Forum
-
-- Encourage members, registrants and attendees to get involved and open up discussions on the [GitLab Forum page](https://forum.gitlab.com/c/gitlab-government-user-group/44) for the GitLab Government User Group.
-
-#### Imagery
-
-- Branding should remain consistent across the entire User Group program leveraging marketing approved Tanuki graphics.
-  - Press kit for Tanuki designs can be found [here](https://about.gitlab.com/press/press-kit/)
-
-#### Hashtags and Social Media Promotion
-
-- The following hashtags should be used when promoting on social platforms:
-  - #gitlabgovernmentusergroup
-  - #caffeineandcollaboration (when applicable)
-  - #gitlab
-  - #devops
-  - #devsecops
-  - #gitlabusergroupworkshop (when applicable)
-- Event should be promoted via GitLab's corporate LinkedIn Events page. Reach out to @KiraAubrey in Field Marketing to have the event placed on the site.
-- Event should be promoted via Bambu. Reach out to @KiraAubrey to get a post created, approved and ready for team sharing.
-- Encourage relevant people from the sales, marketing and technical teams to promote via their social pages.
-
-#### When Engaging a Partner
-
-**Consider the following items**:
-
-- Will the partner be hosting the meeting? (applicable to both in-person and virtual versions)
-- Will the partner be collecting the registrations and how/when will those be shared with GitLab?
-- Ensure that the partner is aware this is NOT a marketable event.
-- Ensure branding is in alignment with GitLab Government User Group branding.
-
-#### Backend Processes
-
-**Getting Started with Meetup.com**
-
-1. Create your meetup page on meetup.com
-1. Reach out to the community team to let them know you've created a new meetup and request the GitLab Corporate Account code
-1. The community team will provide you a unique ticket link. Click and follow prompts to have your meetup page join larger GitLab network on Meetup.com
-1. Once page is established alert your team that it is live and encourage page engagement
-1. Once an event has been established it should be announced on the [GitLab Government User Group meetup.com page](https://www.meetup.com/gitlab-government-user-group/). Please reach out to @pmejia and/or @KiraAubrey to have the event published.
-   - **Please Note**: Meetup.com will be leveraged for announcements and save the date messaging. Actual registration will take place on external registration sites via GitLab or the involved partner.
-   - **Best Practice**: Create a Save the Date event for your upcoming event on meetup.com!
-
-#### Best Practices - Sample Timeline for a User Group Run Through Carahsoft
-
-- GitLab Team Member nominates a Speaker and Proposed Topic/ Speaker submission form is received
-- Intro call with GitLab and Speaker
-  - **Agenda**
-    - Confirm topic
-    - Confirm availability for the event
-      - Confirm ability to reference agency in promo materials
-      - What approvals do they need
-      - What details do they need from GitLab to secure approvals
-  - **Discuss Desired Format**
-    - Presentation
-    - Interview
-    - Panel Interview
-  - **Review Logistics**
-    - Carahsoft hosts via Fed Zoom
-    - Meetup.com page will be leveraged (ask speaker to join our user group on meetup!)
-  - **Outline Next Steps**
-    - GitLab to provide speaker with any information needed for approvals
-    - Speaker to secure approvals
-    - GitLab to introduce Carahsoft to schedule the dry run
-    - GitLab and speaker walk through the agenda prior to Dry Run
-    - Speakers will need to provide a headshot and bio
-    - Carahsoft will host Dry Run
-  - **Event Completed**
-    - Follow up between GitLab and Speaker on approvals until they are secured
-    - Team effort between marketing channel and nominator
-    - Follow up between GitLab and Carahsoft once approvals are in flight
-  - **Invite email copy**
-    - Confirmation email copy and resources
-    - Assets
-    - Coffee order form if applicable
-  - **Request Graphics from Carahsoft**
-    - Email banner
-    - Social media
-  - **Update Meetup.com with a Save the Date or Event Placeholder**
-    - Once Approvals are secured Introduce Speakers to Carahsoft
-    - Carahsoft to work on scheduling dry run
-    - Carahsoft to share invite for speakers to leverage
-    - Carahsoft/GitLab to prompt speakers for headshots and bio
-  - **GitLab and Carahsoft to Collaborate on Event Assets**
-    - Slide Deck
-    - Script
-    - Polling Questions
-    - Best practice: separate doc for polling questions
-  - **GitLab and Speaker Sync to Review Content for the Event**
-    - Dry Run for GitLab, Carahsoft and Speaker
-    - Review Zoom logistics
-    - Early login for all participants
-    - Polling question logistics
-    - Review Script and flow for the day of the event
-    - Ensure speakers are comfortable
-    - Reminder to join user group on Meetup.com
-    - Reminder to order coffee if applicable
-  - **Carahsoft and GitLab to leverage cadence call prior to event for moderator prep**
-    - Review script and define responsibilities around hosting, muting, poll questions etc.
-    - Review slides
-  - **Finalize copy for Thank you email and confirm CTA's and resources**
-  - **Carahsoft to Load Poll questions into Zoom meeting**
-  - **Day Before Event**
-    - Carahsoft sends reminder email
-    - GitLab sends reminder email via meetup.com prompting RSVP's to register if they haven't already
-    - Carahsoft confirms all poll questions are loaded
-  - **Day of Event**
-    - GitLab checks meetup.com for any questions and updates invite with zoom link (in case folks want to attend but don't want to register via Carahsoft)
-    - Carahsoft and moderators to join 30 minutes early
-    - Speakers to join 15 minutes early
-    - Carahsoft to kick off event a couple minutes past the start time
-  - **Follow Up**
-    - Carahsoft to send thank you email with resources and prompt to join the next event
-
-#### User Group Event Checklist
-
-```text
-        - Invite Copy
-        - Confirmation email copy
-        - Resources for confirmation email
-        - Coffee order link (if applicable)
-        - Graphics
-        - Email banner
-        - Social
-        - Slide template
-        - Zoom background
-        - Script
-        - Poll questions
-        - Thank you email
-        - Resources
-        - Invite for next event (or meetup.com save the date link)
-```
 
 ## AMER Field Marketing iPad Purchasing and Setup Instructions
 
@@ -1157,38 +979,7 @@ TBD
 
 - Follow the instructions [HERE](/handbook/marketing/brand-and-product-marketing/product-and-solution-marketing/demo/conference-booth-setup/#ipads) to set up Google Drive and Slides
 
-## The Field Marketing Budget
-
-Field Marketing manages its budget in [Allocadia](/handbook/marketing/strategy-performance/allocadia/). Specific instructions on how we manage our expenses:
-
-1. Each FMM will have a quarterly allocation of money to spend based on territory pipeline needs.
-1. Every month on t -6 days (so 6 business days before the start of the next month) finance will do a pull of this data and push it into the company planning tool called Adaptive. Field Marketing Managers must always keep their budgets up to date, but it is essential the budget is accurate for the month prior to t -6 days, as FMM Leadership reviews the budget vs. actuals on a monthly basis.
-   - Via Geekbot, each FMM will receive a reminder t-8 days before the start of the next month - or 2 days before the monthly forecast is due to Finance.
-1. Direct Mail accrual process - Spend should be planned and expensed in the month in which they are sent out to recipients vs. the month in which the recipient could use the direct mail piece, as we have no control over when a gift card (as an example) is used.
-1. Survey accrual process - If you are using a 3rd party to complete a survey, it's the responsibility of the FMM DRI to account for the percent of work that was completed in that month in the budget. As an example, if you signed a contract with a vendor to complete 100 surveys, and in month 1, 50 of the 100 contracted for surveys were completed, then you would account for 50% of the expense in month 1.
-   - This update in monthly expense is due to be updated directly in the budget document, in the correct month, in advance of the t -6 days before the end of the month, which is when Finance does a pull of our budget doc to run a budget vs. actuals comparison
-1. Content Syndication accrual process - If you are using a 3rd party to run a content syndication play, it's the responsibility of the FMM DRI to account for the percent of work that was completed in that month in the budget. As an example, if you signed a contract with a vendor to complete 100 leads, and in month 1, 50 of the 100 contracted for leads were delivered, then you would account for 50% of the expense in month 1.
-   - This update in monthly expense is due to be updated directly in the budget document, in the correct month, in advance of the t -6 days before the end of the month, which is when Finance does a pull of our budget doc to run a budget vs. actuals comparison
-1. The entire cost of the program is to be forecasted for - Sponsorship + lead scanners + monitor + any other auxiliary cost that the company will incur.
-1. If the event is just 1 day, then the start and end date would be the same.
-1. Any expense that is less than $5,000 USD will be expensed against your budget in the month it is paid. This is in alignment with our [GitLab Prepaid Expense Policy](/handbook/finance/accounting/#prepaid-expense-policy). It is essential that you have this expense in the correct month within Allocadia.
-1. For expenses more than $5,000 USD (also in alignment with our Accounting rules), we recognize the expense in the month when the work happens, NOT when we the cash leaves our doors.
-   - As such, when you are running paid digital ads to support campaign work, you must account for the spend in a separate line item (this is aligned with our practice of [creating separate line items for each individual invoice/spend](/handbook/marketing/strategy-performance/allocadia/#buttons). You will keep the same campaign name for the digital spend, but you will need to account for the different vendor and different time frame in the additional line item.
-1. If you are running a campaign that has more than one tactic, and there are specific dates for the tactics, then each tactic will need its own line item in Allocadia.
-    - As an example: If you are running a country specific campaign on CI/CD and there are 2 webinars and a workshop included in that campaign with a different specific date, then each webinar and the workshop will need its own tag, in addition to its own line item in the budget.
-1. Each folder in Allocadia is protected based on the managers/DRI's for each region. Only those with permissions will be able to edit each folder. Please reach out in the #allocadia_mktg-budget-holders slack channel if you need permissions updated.
-1. At times, expenses are shared across an entire region. These expenses are housed in the ALL region folders. Any activity plans should transfer money to the ALL folder when looking to share the cost of expense. The same expense should NOT live in multiple activity plans if its an expense that is shared amongst more than 1 activity plan.
-   - As an example: If all regions within AMER want to collaborate on the same campaign and they each want to spend $5k on the campaign, the FMMs would use the [transfer budget feature within Allocadia](/handbook/marketing/strategy-performance/allocadia/#request-transfer) to transfer that money into the All AMER activity plan. Once in All AMER,  the correct sub-geos should be selected in the details panel so its clear how this campaign will support the different regions/sub-geos. Transferring to the All folders also prevents FMMs from having to divide out the MQLs amongst the various regions as well for ROI calculation purposes.
-   - In order for the shared activity to be pulled into the regional pipeline reporting for QBRs, the FMM will need to remember to also select the ALL folder in addition to their activity plan name in order to pull their full plan noted in [reports 3 & 4 here.](/handbook/marketing/strategy-performance/allocadia/#reports-field-marketing-uses)
-   - [Video walk through](https://youtu.be/w3Vs5lbBogU) - must be logged into YouTube Unfiltered
-   - SFDC campaign owner will be the specific DRI for the overall campaign if running a shared campaign.
-1. When splitting a tactic between territories, all money should be transferred to one activity plan and the PO should be raised from that one line item.
-1. For budgeting purposes we need to stipulate the amount in USD (as we currently operate in USD) in the FMM budget. Allocadia does have a multi-currency function where you right click in the planned or forecasted sections and the conversion amount is completed for you pulling exchange rates that are loaded on the back end by our finance team.
-1. VAT and GST does not need to be included into budget planning as these do not attribute to program expenses, however sales tax in the US does.
-1. As it relates to procurement issues being approved, it is essential that the contract details are submitted with the procurement issue, that way the approver is clear about what they are signing off on.
-    - We aim for an MQL to not cost us more than $500, should a contract be submitted that is over the $500 goal, there needs to be a documented reason + path to success shown in the procurement issue. It is the responsibility of the FMM Country Manager to ensure this documentation is listed in the procurement issue before the issue is sent on to further leadership to review/approve. For C-level and other campaign where we target decision makers, the customer journey needs to be documented and we acknowledge that the MQL might be higher.
-
-## Field Marketing and the Procurement Process
+## Regional Marketing and the Procurement Process
 
 ### Request for a New Regional Marketing Tool/Platform/Software Product
 
@@ -1198,9 +989,9 @@ If you are looking into a new tool, platform, or software product for your team,
 
 [Useful Company Information](https://gitlab.com/gitlab-com/Finance-Division/finance/-/wikis/company-information)
 
-### Field Marketing Contract Requests
+### Regional Marketing Contract Requests
 
-In Field Marketing, the FMCs manage all [Zip requisitions](/handbook/business-technology/enterprise-applications/guides/zip-guide) for their regions. For contracts or invoices ready to submit for approval, the FMM will utilize the Contract Request task in the Asana project and follow the instructions to provide important details required.
+In Regional Marketing, the FMCs manage all [Zip requisitions](/handbook/business-technology/enterprise-applications/guides/zip-guide) for their regions. For contracts or invoices ready to submit for approval, the FMM will utilize the Contract Request task in the Asana project and follow the instructions to provide important details required.
 
 #### SLAs
 
@@ -1229,9 +1020,25 @@ Please make sure you have reviewed our company's [prepaid policy](/handbook/fina
 
 GitLab team members DO NOT have signature authority. This means that FMMs are not allowed to sign any legal documents pertaining to quotes, orders, contracts, BEOs, etc. If you have a document that requires a signature, please submit it in a contract request to your FMC to process through procurement.
 
+#### BEOs/Event Orders
+
+Per the above, we do not have signature authority for any legal/formal document. Please request the vendor provide the final BEOs/event orders (if required) as early as possible. The FMM will submit the document to the FMC in the contract request task. The FMC will then open the existing ZIP for the original contract/agreement, ping the legal and procurement POC, and submit the BEO for signature with an explanation that this is simply the summary of the event and final numbers for approval. The FMC will also specify when the BEO is due to the vendor, so procurement is aware of the turnaround time.
+
+#### Certificate of Insurance (COI)
+
+Our standard COI runs from October 1 to September 30 of the following year. Our current COI can be found [in this gdrive](https://drive.google.com/drive/u/0/folders/1swllrjk5rHUSdXKAyVT3UPEhAyHy2Sz0). GitLab's legal team works with our broker to renew our policy each year and a new COI will be available towards the end of September. Some venues will ask for our standard COI as proof of insurance, in which case, you can send our current COI to them with no changes. However, some venues require we add certain vendors as insurers to the standard COI. In this case, please follow the below instructions.
+
+- Please email our broker at `GitLabcertrequests@lockton.com`
+- Include the insurance clause (copied or a screenshot of the clause from the contract) that states what the vendor requires in the COI
+- Once the broker provides the customized COI, please send to the vendor. Note that the adjusted COI can only be utilized for that particular event.
+
 #### Coupa Card Versus Navan Card
 
 This template is to be utilized for all contracts/orders/invoices that either require a signature/acceptance of terms and conditions and/or are over $5,000 in cost. If your order does not require a contract/signature and is under $5,000, you may utilize your [Navan credit card](/handbook/finance/accounts-payable/corp-credit-cards/) for payment.
+
+#### Swag
+
+Please do NOT use your Navan card for any type of swag purchases. Only a Coupa card or invoice payment through the procurement process is allowed for swag purchases of any kind.
 
 #### Coupa Card Limits
 
