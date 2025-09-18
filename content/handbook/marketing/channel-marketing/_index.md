@@ -268,6 +268,47 @@ Partner leads still receive operational emails. To exclude them, add `Impartner 
 
 **Note: [SSOT - ALL EMAILABLE](https://engage-ab.marketo.com/?munchkinId=194-VVC-221#/classic/SL52996261A1) excludes partner leads.**
 
+## Partner Notifications
+
+Partners receive automated email notifications at two key stages of the partner lead lifecycle: immediately when leads are shared with them through Impartner, and when leads approach their recall deadline after 30 days of inactivity.
+
+### Notification Types
+
+#### Partner Lead Notification
+
+Partners are alerted within 24 hours when new leads are synced to their Impartner portal.
+
+- **Campaign ID**: [34955](https://experience.adobe.com/#/@gitlab/so:194-VVC-221/marketo-engage/classic/SC34955A1ZN19)
+- **Smart List**: [SL53541997 (Within 24 hours leads shared)](https://experience.adobe.com/#/@gitlab/so:194-VVC-221/marketo-engage/classic/SL53541997A1LA1)
+- **Timing**: Triggered for leads shared in the previous 24-hour period
+
+#### Lead Recall Notification  
+
+Partners receive advance notice when leads are approaching their 30-day recall deadline due to inactivity.
+
+- **Campaign ID**: [37430](https://experience.adobe.com/#/@gitlab/so:194-VVC-221/marketo-engage/classic/SC37430A1)
+- **Smart List**: [53542010 (23rd day lead is shared)](https://experience.adobe.com/#/@gitlab/so:194-VVC-221/marketo-engage/classic/SL53542010A1LA1)
+- **Timing**: Sent on day 23 after initial lead sharing (7 days before 30-day recall)
+
+### Technical Implementation
+
+#### Workato Integration
+
+All partner notifications are orchestrated through Workato to ensure reliable delivery and prevent duplicate communications. Workato consolidates multiple lead notifications into single, digest-style emails sent to each partner.
+
+#### Required Fields
+
+The notification system depends on two critical Impartner fields:
+
+- **Partner Synced Date**: Timestamp capturing when the lead was first synced to Impartner
+- **Partner Contact Email**: Primary email address for the designated partner contact
+
+#### Notification Logic
+
+- **Daily Processing**: System identifies leads synced within the last 24 hours and sends consolidated notifications to respective Partner Contact Email addresses
+- **Recall Timing**: On day 23 post-sync, partners receive recall reminder notifications
+- **Delivery Method**: One consolidated email per partner, regardless of lead volume
+
 ## Types of Partner Campaigns
 
 Partners have many different type of campaigns that fit into specific categories. Each campaign has it's own ROE for lead routing and email practices. See the campaign [flow chart](https://www.figma.com/file/vOe7ohMpZfYCGEG3siIpbU/Partner-%2B-GitLab-Campaign-Workflows_2023-08-28_19-18-38?type=whiteboard&t=QvcXdK9p5nlkFL2I-1) to understand how leads are distributed.
