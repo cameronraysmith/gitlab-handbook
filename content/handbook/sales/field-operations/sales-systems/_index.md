@@ -12,20 +12,19 @@ CRM Systems exists to support the GitLab field organization by providing reliabl
 
 ## <i class="fas fa-users" id="biz-tech-icons"></i> Our Team (Org Chart)
 
-- **Kiran Chinthapalli - Director, CRM Systems**
-- **Obbu Sekhar - Senior IT Enterprise Applications Engineer** GitLab handle: [sekharobbu](https://gitlab.com/sekharobbu) Slack handle: @osekhar
-- **Tai Schuller - Staff IT Enterprise Applications Engineer** GitLab handle: [tschuller](https://gitlab.com/tschuller) Slack handle: @Tai Schuller
+- **Kiran Chinthapalli - Director, CRM Systems** GitLab handle: [kchinthapalli1](https://gitlab.com/kchinthapalli1) Slack handle: @Kiran Chinthapalli
+- **Thiru Subramanian - Manager, CRM Systems** GitLab handle: [Thirusubramanian](https://gitlab.com/Thirusubramanian) Slack handle: @Thiru Subramanian
 - **Analissa "Ana" Moreno - IT Enterprise Applications Administrator** GitLab handle: [ana-moreno](https://gitlab.com/ana-moreno) Slack handle: Ana Moreno
 - **Andie Wheeler - IT Enterprise Applications Administrator** GitLab handle:[alwheel](https://gitlab.com/alwheel) Slack handle: @Andie Wheeler
 - **Brett Latham - Senior Business Systems Administrator** GitLab handle: [Dlatham](https://gitlab.com/Dlatham) Slack handle: @Brett Latham
 - **Mohamed Hussain - Business Systems Administrator** GitLab handle: [Moh.hussain](https://gitlab.com/Moh.hussain) Slack handle: @Mohamed Hussain
 - **Neha Sharma - IT Enterprise Applications Administrator** GitLab handle: [nksharma2](https://gitlab.com/nksharma2) Slack handle: @Neha Sharma
 - **Pooja Chowdary Nayidi - IT Enterprise Applications Administrator** GitLab handle: [pnayidi](https://gitlab.com/pnayidi) Slack handle: @Pooja Chowdary Nayidi
-- **Korben Carreno - Manager, CRM Systems** GitLab handle: [kcarreno](https://gitlab.com/kcarreno) Slack handle: @Korben
 - **Christian Böhme - IT Enterprise Applications Engineer** GitLab handle: [chrisboehme](https://gitlab.com/chrisboehme) Slack handle: @Christian Böhme
 - **Deepak Kumar - IT Enterprise Applications Engineer** GitLab handle: [dkumarGitlab](https://gitlab.com/dkumarGitlab) Slack handle: @Deepak Kumar
 - **Devansh Devansh - IT Enterprise Applications Engineer** GitLab handle: [DDevansh](https://gitlab.com/DDevansh) Slack handle: @Devansh
 - **Harshit Bhandari - IT Enterprise Applications Engineer** GitLab handle: [hbhandari3](https://gitlab.com/hbhandari3) Slack handle: @Harshit
+- **Shruti Pisharody - Senior IT Enterprise Applications Engineer** GitLab handle: [shrutisridharan](https://gitlab.com/shrutisridharan) Slack handle: @Shruti Sridharan
 
 ## Salesforce.com Change Management Processes and SDLC (Software Development Life Cycle)
 
@@ -386,9 +385,8 @@ Salesforce CRM System Owners should provide the signoff. The signoff matrix is a
 
 | Main Approver                                         | Backup Approver                                                       |
 |-------------------------------------------------------|-----------------------------------------------------------------------|
-| Korben Carreno - Manager, CRM Systems                 | Nabitha Rao - VP, IT                                                  |
+| Thiru Subramanian - Manager, CRM Systems              | Nishanth Sekhar - Director, Enterprise Applications (Lead to Cash)    |
 | Kiran Chinthapalli - Director, CRM Systems            | Raul Pavon - Director Enterprise architecture and Applications        |
-|                                                       | Nishanth Sekhar - Director, Enterprise Applications (Lead to Cash)    |
 |                                                       | Monali Bhide - Manager, IT Enterprise Applications Engineering        |
 |                                                       | Pratik Gupta - Manager, IT Enterprise Applications Engineering        |
 
