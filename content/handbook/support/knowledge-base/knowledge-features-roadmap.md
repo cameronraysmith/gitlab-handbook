@@ -3,8 +3,6 @@ title: Knowledge Base Features and Roadmap
 description: This section provides the features requested or being worked on, along with our Knowledge Roadmap 
 ---
 
-We have features and requests that are being addressed and considered as part of our knowledge article process. These features are collected from feedback from you all, areas we need to see growth in, as well as enhancements that will help knowledge flow. 
-
 ### This table provides an overview of what we are working on **IN PROGRESS**
 
 | Feature                                                                | Status          | Notes    |                                                                                   
@@ -22,7 +20,7 @@ We have features and requests that are being addressed and considered as part of
 |Update Search Fitlers - streamline. Default to Knowledge articles.      | Investigating   | Future Request                                                                                   |
 |Knowledge Champions - Planning and Process                              | Ongoing         | [7181](https://gitlab.com/gitlab-com/support/support-team-meta/-/issues/7181)                    |
 |Add Published articles to Slack. Provides notification of published     | BLOCKED         | [6885](https://gitlab.com/gitlab-com/support/support-team-meta/-/issues/6885)                    |
-|Signed in Users for Knowledge Articles                                  | Investigating   | TBD.                                                                                             |
+|Signed in Users for Knowledge Articles                                  | Investigating   | [7183](https://gitlab.com/gitlab-com/support/support-team-meta/-/issues/7183)                                                                 |
 |Linking Knowledge Articles to Support Tickets.                          | Active.         | [6858](https://gitlab.com/gitlab-com/support/support-team-meta/-/issues/6858).                   |
 
 **Note** For a more Detailed outline of these features read more about them [Feature and Status Phase 2](https://docs.google.com/presentation/d/1flmNz8K6SF5JLMFSFSV00v3lt1Z53UtuH3FgHtNQJEc/edit?slide=id.g35224d618b1_0_0#slide=id.g35224d618b1_0_0) 
