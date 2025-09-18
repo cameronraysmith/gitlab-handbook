@@ -52,11 +52,6 @@ and use [this KB article](https://support.gitlab.com/hc/en-us/articles/227254764
 Also use the
 [Program-specific contact inboxes](#program-specific-contact-inboxes) workflow.
 
-### Organisation not appearing in SheerID list
-
-Use the
-[Program-specific contact inboxes](#program-specific-contact-inboxes) workflow.
-
 ### "This code has already been used." error when attempting to redeem coupon
 
 Please raise the ticket in `#community-programs` as the coupon may have been erroneously issued.
