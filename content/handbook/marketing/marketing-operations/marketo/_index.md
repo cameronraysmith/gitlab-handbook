@@ -290,7 +290,7 @@ Based on certain criteria, a lead may auto-MQL. Note that any auto-MQL is consid
 
 #### Behavior Scoring
 
-Behavior scoring is based on the actions that person has taken. The cadence of how often they can be scored is listed below. For campaign scoring, there must be a success in order to capture the score, those below are marked with a *. Refer to the [programs page and progression statuses](/handbook/marketing/marketing-operations/campaigns-and-programs) to see what constitues a `success`.
+Behavior scoring is based on the actions that person has taken. The cadence of how often they can be scored is listed below. Behavior scoring is nulled after `Person Score` exceeds `300 pts`. For campaign scoring, there must be a success in order to capture the score, those below are marked with a *. Refer to the [programs page and progression statuses](/handbook/marketing/marketing-operations/campaigns-and-programs) to see what constitutes a `success`.
 
 |**Behavior**|Campaign Description|**Points Assigned**|**Schedule/Flow Limit**|
 |:--------:|:-------:|:-----:|:--------:|
