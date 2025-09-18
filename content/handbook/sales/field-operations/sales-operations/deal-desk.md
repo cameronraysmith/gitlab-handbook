@@ -430,7 +430,7 @@ Please see this [video](https://gitlab.highspot.com/items/67eed1b04e5bc5ca5624e8
 **FAQ:**
 
 1. **Is the payment capture link a payment link?** No, this is strictly a link to capture the payment information. The actual payment happens at a later date (explained in a later question below).
-1. Could we get notifications when the customer has successfully completed the payment capture link form? We are working on this and the notification will show in SFDC once the customer successfully enters the required information.
+1. **Could we get notifications when the customer has successfully completed the payment capture link form?** You should see a notification on SFDC if you are the Opportunity Owner telling you that the payment information has been captured successfully.
 1. **What if the customer does not want to use the payment capture link?** If you are unable to get the customer to submit their credit card payment details for whatever reason, you can switch to Wire payment.
 1. **When should I explain to the customer how the payment capture link works?** We advise that you inform the customer ahead of time on how the payment capture link works and that they will not recieve a license until they provide the payment information.
 1. **At what point in the deal should I send the payment capture link?** Assuming you are also sending an order form, please consider the timing of sharing the order form alongside the payment capture link such that it is a smooth process for the customer.
