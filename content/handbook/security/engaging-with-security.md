@@ -68,6 +68,7 @@ At GitLab we value [being as transparent as possible](/handbook/values/#transpar
 1. Optionally mention issue participants to notify them you intend to make the issue public
 1. Optionally add a comment that explains the CVSS.
 1. Edit the Confidentiality of the issue and set it to Public
+1. Remove the `~publication-pending` label, if one exists.
 
 To facilitate this process the [GitLab Security Bot](https://gitlab.com/gitlab-com/gl-security/engineering-and-research/automation-team/appsec-escalator) comments on confidential issues 30 days after issue closure when they are not labeled `~keep confidential`.
 
