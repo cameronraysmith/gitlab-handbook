@@ -15,6 +15,14 @@ description: >-
   * Main channel: [`#s_srm`](https://gitlab.enterprise.slack.com/archives/C07QUBQ98S1)
   * Aggregated standup channel: [`#s_srm-standup`](https://gitlab.enterprise.slack.com/archives/C07QX7Y63HQ)
 
+## AI Prompts
+
+The Security Risk Management teams can leverage AI prompts to improve security workflows and processes:
+
+* [AI Prompts for Sec Section](/handbook/engineering/development/sec/ai-prompts.md) - Collection of 17 AI prompts for security code review, vulnerability analysis, compliance auditing, security testing, team management, and SAST optimization
+
+These prompts are designed to enhance productivity, improve security quality, and accelerate development workflows across all Sec Section teams.
+
 ## Teams
 
 ### Security Infrastructure

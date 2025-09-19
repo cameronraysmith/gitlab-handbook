@@ -28,6 +28,14 @@ The following teams comprise the sub-department:
 
 It is important to delineate who the EM and PM DRIs are for every functionality, especially where this may not be obvious. This is documented on a dedicated [delineation page](delineate-sec.html).
 
+## AI Prompts
+
+The Sec Section has documented comprehensive AI prompts to improve security workflows and processes across all teams:
+
+- [AI Prompts for Sec Section](/handbook/engineering/development/sec/ai-prompts.md) - Collection of 17 AI prompts for security code review, vulnerability analysis, compliance auditing, security testing, team management, and SAST optimization
+
+These prompts are designed to enhance productivity, improve security quality, and accelerate development workflows across all Sec Section teams.
+
 ## Product Direction
 
 Product direction can be found on the [Sec Section Product Direction](https://about.gitlab.com/direction/security/) handbook page.
