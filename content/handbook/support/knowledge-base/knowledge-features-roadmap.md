@@ -24,8 +24,6 @@ description: This section provides the features requested or being worked on, al
 |Linking Knowledge Articles to Support Tickets.                          | Active.         | [6858](https://gitlab.com/gitlab-com/support/support-team-meta/-/issues/6858).                   |
 |Article Feedback with comment box                                       | Active.         | [8184](https://gitlab.com/gitlab-com/support/support-team-meta/-/issues/7184).                   |
 
-**Note** For a more Detailed outline of these features read more about them [Feature and Status Phase 2](https://docs.google.com/presentation/d/1flmNz8K6SF5JLMFSFSV00v3lt1Z53UtuH3FgHtNQJEc/edit?slide=id.g35224d618b1_0_0#slide=id.g35224d618b1_0_0) 
-
 ### This table provides an overview of what has been **COMPLETED**
 
 | Feature                                                                | Status                     |
