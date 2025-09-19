@@ -54,6 +54,10 @@ The following people of other functional teams are our stable counterparts:
 - [Team error budget - Group Dashboard](https://dashboards.gitlab.net/goto/2YoyikIHR?orgId=1)
 - [Team error budget - Detail Dashboard](https://dashboards.gitlab.net/goto/O6YJZodNR?orgId=1)
 
+## AI prompts
+
+We maintain a list of [common AI prompts](/handbook/engineering/devops/dev/create/source-code/ai-prompts/) we use to be more efficient.
+
 ## Workflow
 
 We use the standard GitLab [engineering workflow](/handbook/engineering/workflow/). To create an issue for the Create:Source Code BE team, add these labels:
