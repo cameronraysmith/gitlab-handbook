@@ -224,7 +224,7 @@ We now have an SSH connection working between the GitLab runner and our target s
             - ssh root@$ip 'ls /www'
             - ssh root@$ip 'ls /lib/systemd/system'
             - ssh root@$ip 'systemctl enable array.service'
-            - ssh root@$ip 'systemctl start array.service'
+            - ssh root@$ip 'systemctl restart array.service'
             - ssh root@$ip 'systemctl status array.service'
         rules:
             - if: $CI_COMMIT_REF_NAME == $CI_DEFAULT_BRANCH
