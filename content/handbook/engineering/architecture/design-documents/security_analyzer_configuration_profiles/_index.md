@@ -41,7 +41,6 @@ There’s also a growing need to standardize configuration and store user-define
 
 Provide GitLab users with a way to:
 
-- Securely store default analyzer configurations within GitLab
 - Securely store user-defined analyzer configurations within GitLab
 - Manage multiple configuration profiles
 - Inject configuration profiles into all possible scan contexts
@@ -52,7 +51,65 @@ Provide GitLab users with a way to:
 
 #### Use cases
 
-### Sequence for CI-based scan
+### Sequence for profile scan context configuration
+
+```mermaid
+sequenceDiagram
+    autonumber
+    participant ProfilesUI
+    participant Rails
+    participant DB
+    participant SEP
+
+    ProfilesUI->>+Rails: Create SD profile
+    Rails->>DB: insert
+    Rails-->>-ProfilesUI: OK
+
+    ProfilesUI->>+Rails: Enable SPP for profile
+
+    note over Rails: Create execution hook for SPP
+    Rails->>DB: insert security_scan_profile_contexts
+    Rails->>DB: update <br>project_security_settings.secret_push_protection_enabled <br>(enable setting)
+    Rails-->>-ProfilesUI: OK
+
+    ProfilesUI->>+Rails: Disable gitlab_personal_access_token rule for SPP
+    Rails->>DB: insert security_scan_profile_rule_overrides
+    Rails->>DB: insert security_scan_profile_rule_override_contexts<br>(associate rule to SPP context)
+
+    Rails-->>-ProfilesUI: Enabled!
+
+    ProfilesUI->>+Rails: <br><br><br><br>Enable Pipeline SD for profile
+
+    note over Rails: Create execution hook for PSD
+    Rails->>DB: insert security_scan_profile_contexts
+    Rails->>SEP: create Security Policy Project w/ SEP
+    Rails-->>-ProfilesUI: OK
+
+    ProfilesUI->>+Rails: Disable gitlab_personal_access_token rule for PSD
+    Rails->>DB: insert security_scan_profile_rule_overrides
+    Rails->>DB: insert security_scan_profile_rule_override_contexts<br>(associate rule to PSD context)
+
+    Rails-->>-ProfilesUI: Enabled!
+
+    ProfilesUI->>+Rails: Add path exclusion
+    Rails->>DB: insert security_scan_profile_exclusions
+    Rails-->>-ProfilesUI: OK
+```
+
+### Sequence for CI-based scans utilizing custom rule exclusions
+
+```mermaid
+sequenceDiagram
+    autonumber
+    Analyzer->>+Rails: GET /api/projects/:id/security_profiles/:scan_type via ci_job_token
+    Rails-->>+Analyzer: {excluded_paths: ["vendor"], rule_overrides: {"gitlab_pat": {status: "disabled"} } }
+    Analyzer->>Analyzer: Execute scan with configuration profile
+    Analyzer->>-Analyzer: Generate report with configuration used
+    Analyzer->>+Rails: Store security report
+    Rails-->>-Rails: Associate profile to security_scan
+```
+
+### Sequence for CI-based scans utilizing custom configuration parameters
 
 ```mermaid
 sequenceDiagram
@@ -67,8 +124,8 @@ sequenceDiagram
 
 ### Non-Goals
 
-Configuration Profiles are focused entirely on the way in which an analyzer executes its scan. The context by which
-a scan is ran (i.e. within CI, upon registry push, upon git push, etc..) is out of scope from the initial design.
+- Configuration Profiles are focused on the way in which an analyzer executes its scan. The configuration and triage of the resulting scan is out of scope of initial design
+- Configuration profiles are not enforced for third-party scans, but are made available if a compliant scan wishes to consume them
 
 ## Terminology
 
@@ -165,39 +222,56 @@ classDiagram
         ...
     }
 
-    class security_scan_configuration_profile_projects {
+    class security_scan_profile_projects {
         project_id: bigint
         profile_id: bigint
     }
 
-    class security_scan_configuration_profiles {
+    class security_scan_profiles {
         id: bigint,
+        namespace_id: bigint,
+        traversal_ids: array,
         ...
     }
 
-    note for security_configuration_profile_exclusions "migration from project_security_exclusions"
-    class security_configuration_profile_exclusions {
+    class security_scan_profile_contexts {
+        id: bigint,
+        context_type: enum, secret_push|secret_pipeline|...
+        ...
+    }
+
+    note for security_scan_profile_exclusions "migration from project_security_exclusions"
+    class security_scan_profile_exclusions {
         id: bigint
         profile_id: bigint
+    }
+
+    %% These are rule exclusions/modifications
+    %% Store only disablements initially
+    note for security_scan_profile_rule_overrides "migration from project_security_exclusions"
+    class security_scan_profile_rule_overrides {
+        id: bigint
+        profile_id: bigint
+        %% replaceable with an enum once synchronization infrastructure is in place
+        identifier: text
+        context_types: array
     }
 
     class security_scans {
         id: bigint
-        created_at: timestamp
-        updated_at: timestamp
         project_id: bigint
         scan_type: text
-        status: smallint
-        pipeline_id: bigint (nullable)
-        build_id: bigint (nullable)
     }
 
     projects <-- namespaces : has_many
     projects --> security_scans : has_many
 
-    security_scan_configuration_profiles --> security_scans : has_many
-    security_scan_configuration_profiles --> security_configuration_profile_exclusions : has_many
-    security_scan_configuration_profile_projects <-- projects : has_many
-    security_scan_configuration_profile_projects <-- security_scan_configuration_profiles : has_many
-    namespaces --> security_scan_configuration_profiles : has_many
+    security_scan_profiles --> security_scans : has_many
+    security_scan_profiles --> security_scan_profile_rule_overrides : has_many
+    security_scan_profile_rule_overrides --> security_scan_profile_contexts
+    security_scan_profiles --> security_scan_profile_contexts : has_many
+    security_scan_profiles --> security_scan_profile_exclusions : has_many
+    security_scan_profile_projects <-- projects : has_many
+    security_scan_profile_projects <-- security_scan_profiles : has_many
+    namespaces --> security_scan_profiles : has_many
 ```
