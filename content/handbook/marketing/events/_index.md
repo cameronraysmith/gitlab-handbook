@@ -700,7 +700,7 @@ If you need support, use the #mktgops slack channel.
 
 All information on swag can be found in the [swag process handbook](/handbook/marketing/brand-and-product-marketing/brand/merchandise-handling/). For event-related swag and tracking purposes, we utilize the tags `swag_corporate` and `swag_community`.
 
-For all details regarding Field Marketing Swag and Event Assets, please visit the Field Marketing page [here](/handbook/marketing/field-marketing/#field-marketing-swag).
+For all details regarding Field Marketing Swag and Event Assets, please visit the Field Marketing page [here](/handbook/marketing/field-marketing/#regional-marketing-swag).
 
 ## Specifics for Developer Relations
 
