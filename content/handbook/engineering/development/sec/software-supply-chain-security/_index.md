@@ -133,10 +133,6 @@ The intent of [shifting left and testing at the right level](https://docs.gitlab
 
 ## AI Prompts
 
-The Software Supply Chain Security teams have documented AI prompts to improve security workflows and processes:
-
-- [AI Prompts for Sec Section](/handbook/engineering/development/sec/ai-prompts.md) - Collection of AI prompts for security code review, vulnerability analysis, compliance auditing, incident response, and security testing
-
 ## Links and resources
 
 {{% include "includes/engineering/software_supply_chain_security-shared-links.md" %}}
