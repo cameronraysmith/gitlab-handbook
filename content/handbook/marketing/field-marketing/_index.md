@@ -3,32 +3,9 @@ title: "Regional Marketing"
 description: "The role of Regional Marketing at GitLab is to work closely with sales to support marketing messages & pipeline building at a regional level through in-person and virtual interactions."
 ---
 
-## Regional Marketing Mission
-
-The mission of Field Marketing at GitLab is to strategically support the Large, Mid-Market & Public Sector go-to-market teams at **a regional level** through in-person and virtual interactions (quality vs. quantity) as well as serving as the voice of the regional go-to-market teams to the wider marketing team, and being the voice of marketing into the go-to-market teams we support, in order to create, accelerate, and expand the sales pipeline with our direct sellers and partner ecosystem. In alignment with the marketing mission of being New First Order focused, Field Marketing also supports the expand motion with customers.
-
 ## Regional Marketing Vision
 
-We want to be the most innovative and pipeline centric team within the marketing organization that uses data to make informed decisions while also continuing to invest in ourselves to promote career growth and opportunities.
-
-## Regional Marketing Goals
-
-- Sales Acceleration
-  - Engaging with existing customers
-  - New growth opportunities
-- Demand
-  - Unique inquiries
-  - Influence of sales accepted opportunities
-  - Influence of sales pipeline
-  - Both direct and channel driven
-- Market Intelligence
-  - Test out new messaging or positioning
-
-## Campaigns, Tactics & Events Types
-
-### GitLab Connect
-
-[GitLab Connect](https://www.youtube.com/watch?v=aKwpNKoI4uU) is a full or half day event with both customers and prospects in attendance sharing stories & lessons learned about GitLab. SAE's will be responsible for asking customers to speak and Marketing, through a combination of SDR outreach, database and ad geotargeting will drive attendance to the event. If you would like to propose a GitLab Connect in your city, please follow [these instructions](/handbook/marketing/events/#suggesting-an-event) for requesting an event. Interested in seeing a GitLab Connect in action? [Check it out.](https://www.youtube.com/watch?v=aKwpNKoI4uU)
+As the Regional Marketing team, we are uniquely positioned to partner with the sales and ecosystem teams to execute on company objectives in local markets, driving awareness and understanding of GitLab’s benefits with integrated activities – including in-person and digital experiences – that source, generate, and progress pipeline, and accelerate adoption.
 
 ### Owned Virtual Events
 
@@ -98,24 +75,24 @@ To find out what upcoming events GitLab will be involved in please visit the [As
 
 If you are interested in requesting Regional Marketing's support for a particular in-person or virtual event or tactic, please use the below chart to reach out to the correct marketer.
 
-| Region | FM DRI | GitLab User ID | Slack Channel |
-| ------ | ------ | -------------- | ------------- |
-| AMER - FinServ | Beth Parker | `@BParker` | |
-| AMER - Northeast and Southeast| Stacey Goldman | `@sgoldman`  | | 
-| AMER - North and Canada  | Julie Wyatt | `@Julie Wyatt` | |
-| AMER - West Coast and Southwest |  Em Liberato  | `@eliberato` | |
-| AMER - LATAM  |  Amy Moy | `@amoy1` | |
-| AMER - Public Sector Manager | Annatasia DeAngelis  |  `@adeangelis1` | |
-| AMER - Public Sector Federal | Micaila Gardiner |  `@micailagardiner` | |
-| AMER - Public Sector State, Local, and Education (SLED) | Robert Pokrashevsky | `@Rpokrashevsky` | |
-| APJ - APAC/ANZ | Kate Baker | `@kbaker4` | |
-| APJ - APAC/SEATK and India | Catherine Chien | `@cchien1` | |
-| APJ - Japan  | Shu Kawaguchi | `@skawaguchi1` | |
-| EMEA Southern Europe | Juliette Francon | `@ju` | [#emea_southern_europe_fieldmarketing](https://gitlab.slack.com/archives/CQ6FG8ETY) |
-| EMEA Northern Europe | Neha Pujari | `@npujari2` |[#emea_northern_europe_fieldmarketing](https://gitlab.slack.com/archives/CQGV58A90) |
-| EMEA UK | Neha Pujari | `@npujari2` | [#field-marketing-uki](https://gitlab.slack.com/archives/C048KPPE1V1) |
-| EMEA Central Europe| Sarina Kraft | `@sarinakraft` | [#emea_central_europe_fieldmarketing](https://gitlab.slack.com/archives/CQJ90VD8B)|
-| EMEA Telco| Sergei Rogalin | @srogalin | [#emea_telco_fieldmarketing](https://gitlab.enterprise.slack.com/archives/C08E7CSQQ80)|
+| Region | FM DRI | GitLab User ID | 
+| ------ | ------ | -------------- | 
+| AMER - FinServ | Beth Parker | `@BParker` | 
+| AMER - Northeast and Southeast| Stacey Goldman | `@sgoldman`  | 
+| AMER - North and Canada  | Julie Wyatt | `@Julie Wyatt` | 
+| AMER - West Coast and Southwest |  Em Liberato  | `@eliberato` | 
+| AMER - LATAM  |  Amy Moy | `@amoy1` | 
+| AMER - Public Sector Manager | Annatasia DeAngelis  |  `@adeangelis1` | 
+| AMER - Public Sector Federal | Micaila Gardiner |  `@micailagardiner` | 
+| AMER - Public Sector State, Local, and Education (SLED) | Robert Pokrashevsky | `@Rpokrashevsky` |
+| APJ - APAC/ANZ | Kate Baker | `@kbaker4` | 
+| APJ - APAC/SEATK and India | Catherine Chien | `@cchien1` | 
+| APJ - Japan  | Shu Kawaguchi | `@skawaguchi1` | 
+| EMEA Southern Europe | Juliette Francon | `@ju` | 
+| EMEA Northern Europe | Neha Pujari | `@npujari2` |
+| EMEA UK | Neha Pujari | `@npujari2` | 
+| EMEA Central Europe| Sarina Kraft | `@sarinakraft` | 
+| EMEA Telco| Sergei Rogalin | @srogalin | 
 
 ## Confidentiality in GitLab Issues and Epics
 
@@ -125,7 +102,7 @@ For more information regarding confidentiality levels and compliancy, please vis
 
 ## How Regional Marketing utilizes Claude 
 
-[Claude](/handbook/tools-and-tips/ai/claude/) is the GitLab-approved AI tool utilized across the company. Below are just a few ways in which Field Marketing integrates Claude into our day-to-day business processes. 
+[Claude](/handbook/tools-and-tips/ai/claude/) is the GitLab-approved AI tool utilized across the company. Below are just a few ways in which Regional Marketing integrates Claude into our day-to-day business processes. 
 
 - Venue searches ([example here](https://claude.ai/share/c7263ab2-1b2d-4645-a44c-d8bf006a4e17))
 - Lead list cleaning ([Asana project here](https://app.asana.com/1/306855239930259/project/1209517412144204/overview/1209517533381809))
@@ -144,13 +121,13 @@ For more information regarding confidentiality levels and compliancy, please vis
 
 ## PathFactory
 
-Via our Marketing Operations team, Field Marketers can request Author Role access to PathFactory to upload and curate assets into tracks that are then disseminated for use in Marketo, about.gitlab.com, and other campaign-related channels. Field Marketing currently has Reporter level access. To view the difference in user roles, head over to the [PathFactory page](/handbook/marketing/marketing-operations/pathfactory/#access).
+Via our Marketing Operations team, Regional Marketers can request Author Role access to PathFactory to upload and curate assets into tracks that are then disseminated for use in Marketo, about.gitlab.com, and other campaign-related channels. Regional Marketing currently has Reporter level access. To view the difference in user roles, head over to the [PathFactory page](/handbook/marketing/marketing-operations/pathfactory/#access).
 
 ### The Benefits of having Author Role Access
 
 1. Efficiency gains: It takes more time to create a request issue for the Campaigns Team and wait for the request to be processed than it takes to upload an asset or create the track yourself.
-1. Ownership: Having author role access to PathFactory will allow Field Marketing to have control on asset uploads and content tracks to ultimately personalise the PathFactory experience according to region, country and target accounts.
-1. Optimisation: Viewing each asset/track's performance can help Field Marketing refine and optimize the content with monthly or quarterly refreshes.
+1. Ownership: Having author role access to PathFactory will allow Regional Marketing to have control on asset uploads and content tracks to ultimately personalise the PathFactory experience according to region, country and target accounts.
+1. Optimization: Viewing each asset/track's performance can help Regional Marketing refine and optimize the content with monthly or quarterly refreshes.
 
 ### Getting Started
 
@@ -160,7 +137,7 @@ Visit the [user role](/handbook/marketing/marketing-operations/pathfactory/#user
 
 Please review the [Pathfactory Training](/handbook/marketing/marketing-operations/pathfactory/#training) videos (specifically the author role training) before submitting an AR to request author role access.
 
-This section will continue to be fleshed out as we rollout to the global Field Marketing team.
+This section will continue to be fleshed out as we rollout to the global Regional Marketing team.
 
 ## Asana
 
@@ -186,7 +163,7 @@ Please visit the internal handbook page [here](https://internal.gitlab.com/handb
 
 ## Process for moving events from Plan to WIP
 
-The following is the process for when a Field Marketing event moves from the draft/plan phase to becoming finalized and actively managed in Asana (WIP).
+The following is the process for when a Regional Marketing event moves from the draft/plan phase to becoming finalized and actively managed in Asana (WIP).
 
 ### SLAs
 
@@ -202,7 +179,7 @@ Please plan your timelines accordingly based on the below SLAs. Keep in mind the
 
 #### Step-by-Step
 
-- FMM pings the FMC in the main Field Marketing issue and requests the FMC create the Asana project
+- FMM pings the FMC in the main Regional Marketing issue and requests the FMC create the Asana project
   - **NOTE:** The FMM will not fill out any additional information in the GitLab issue. All work will be managed in the [Asana](/handbook/marketing/marketing-operations/asana/) project.
 - FMC reviews the Allocadia sub-category and line item panel details, as well as checks that the forecasted cost is in the correct month (according to the [prepaid policy](/handbook/finance/accounting/#prepaid-expense-policy)) for the tactic and makes any changes necessary
   - FMC to make sure the correct FMM and FMC are listed in the Allocadia panel for the event. The team members listed in Allocadia will sync to the GitLab issue and then to the Asana project (Asana tasks will be assigned based on these roles as well).
@@ -228,11 +205,11 @@ Please plan your timelines accordingly based on the below SLAs. Keep in mind the
 
 ## Event Lead Collection Should-Knows
 
-Not every field event or lead are the same. There will be times when meeting/scanning leads and notetaking for the interaction will require a tweaked processing procedure. A few examples are below:
+Not every regional event or lead are the same. There will be times when meeting/scanning leads and notetaking for the interaction will require a tweaked processing procedure. A few examples are below:
 
 `High Priority` leads: There are situations where GitLab leadership wants extra attention placed toward a prospective lead/account, assuming the right criteria is met for that lead/account. These leads are referred to as `High Priority` and utilize the `high priority` process. This label not only means its namesake, but it also means the lead will circumvent our normal lead routing and MQL processes to be sent immediately to SDR/BDR for strategic outreach. There are a few reasons why a lead would be marked as `High Priority`, but for this particular handbook page there are two primary definitions to focus on:
 
-- **High Priority Campaign**: This lead was acquired during a `high priority` event. While strategizing for the quarter and year, Sales and Marketing leadership discuss what upcoming field events will be important based on GitLab's current and future goals. If a field event is determined to fit the criteria, all leads collected from this event will be marked as `high priority` and quickly routed for follow up. Leadership will communicate what campaigns qualify
+- **High Priority Campaign**: This lead was acquired during a `high priority` event. While strategizing for the quarter and year, Sales and Marketing leadership discuss what upcoming regional events will be important based on GitLab's current and future goals. If a regional event is determined to fit the criteria, all leads collected from this event will be marked as `high priority` and quickly routed for follow up. Leadership will communicate what campaigns qualify
 - **White Glove**: A white glove lead needs strategic outreach and will involve the [SDR, Account Executive and maybe more](/handbook/marketing/sales-development/#white-glove-event-follow-up-sequences). Generally, these leads were highly engaged in conversation about GitLab, have detailed event notes about the engagement and or were engaged with specific GitLab team members during the event. White glove leads can exist within a high priority campaign, so use best judgement on which label is most appropriate between the two
 
  Recording `high priority` status for either of these types is simple and included in the spreadsheet used for [self-service list uploads](/handbook/marketing/marketing-operations/automated-list-import/#data-cleaning-instructions) under the `High Priority Reasons?` column - as a dropdown option. The reason feeds into Marketo's `High Priority Reason temp` field, which [then processes](https://engage-ab.marketo.com/?munchkinId=194-VVC-221#/classic/SC56504A1ZN19) the lead for early lead routing.
@@ -247,7 +224,7 @@ After Regional Marketing has executed a campaign, the Regional Marketing Manager
 - Did the campaign respondents receive the correct amount of MQL points they should have received the activity they participated in?
   - Person scores are available for viewing in our `Custom Links` section of each SFDC campaign. This allows you to view the MQL score of the campaign members, whether they be a lead or contact, all within one view.
 - Did a lead/contact hit our MQL threshold and have the SDRs followed up with this record and moved them beyond the [MQL stage](/handbook/marketing/marketing-operations/)?
-- Update all the relevant tabs in the field marketing campaign event planning sheet.
+- Update all the relevant tabs in the regional marketing campaign event planning sheet.
 
 ### Adding SFDC Campaigns to Leads for Attribution
 
@@ -255,9 +232,9 @@ For instructions on how to add a SFDC campaign to a lead for attribution, please
 
 ### SFDC and Sales Alignment
 
-To help with reporting within SFDC, each Field Marketing Manager is assigned the accounts based on SAE/AE assignment. Field Marketing has decided to align with the SAE/AE vs. 100% geo focused in an effort to foster collaboration.
+To help with reporting within SFDC, each Regional Marketing Manager is assigned the accounts based on SAE/AE assignment. Regional Marketing has decided to align with the SAE/AE vs. 100% geo focused in an effort to foster collaboration.
 
-Routing for geo reps is done through zip codes worldwide. Named accounts and the US Public Sector are manually handled differently. Sales Ops will run monthly audits to update PubSec and Named accounts. Field Marketing Management works with Sales Ops to keep this information up to date.
+Routing for geo reps is done through zip codes worldwide. Named accounts and the US Public Sector are manually handled differently. Sales Ops will run monthly audits to update PubSec and Named accounts. Regional Marketing management works with Sales Ops to keep this information up to date.
 
 Should you come across an account you believe should be owned (or perhaps NOT owned by you) please follow these steps:
 
@@ -280,7 +257,7 @@ For all other event types (including in-person workshops), please see instructio
 
 #### FMM Tasks
 
-- FMM to ping the FMC and staff/DRIs in the main Field Marketing issue to communicate the updated date(s).
+- FMM to ping the FMC and staff/DRIs in the Asana project to communicate the updated date(s).
 - FMM to obtain an addendum/updated contract from the venue with the new date(s) (if applicable). The FMM will then re-open the original contract request and ping the FMC with new date(s) and addendum/updated contract.
 - FMM to update the date with any additional vendors (such as Boundless, PizzaTime, etc.).
 - If utilizing their personal Zoom for the event, FMM to make the date change in the Zoom account where the event was set up. Make sure to check the `Notify registrants about changes to this meeting` checkbox so registrants gets the date change email notification with their unique join link from Zoom.
@@ -302,7 +279,7 @@ For all other event types (including in-person workshops), please see instructio
 
 #### FMM Tasks
 
-- FMM to ping the FMC and staff/DRIs in the main Field Marketing issue to communicate the cancellation and close out the issue.
+- FMM to ping the FMC and staff/DRIs in the Asana project to communicate the cancellation and close out the project.
 - FMM to update the cancellation status with any additional vendors (such as Boundless, PizzaTime, etc.).
 - If utilizing their personal Zoom for the event, FMM to delete the event from the Zoom account where the event was set up. Make sure to check the `Send meeting cancellation email to registrants` checkbox so registrants gets the cancellation email notification from Zoom. You will also be able to edit the cancellation message in the body of the email.
 - If there are registrations for the event, please either notify the registrants of the cancellation directly, or ask your FMC to create a cancellation email issue and provide copy in the copy doc. Note that this email must follow the [MOps SLA](/handbook/marketing/marketing-operations/campaign-operations/#slas).
@@ -387,7 +364,7 @@ These instructions are standard across all campaign types and will close down th
 
 If you have closed a Marketo LP registration form because your event has reached capacity but need to add in an important registrant after the fact, please follow the below instructions.
 
-**IMPORTANT NOTE:** Field Marketing does not have access for the below actions. Please ping Marketing Operations in the `#mktgops` Slack channel to add registrants when needed.
+**IMPORTANT NOTE:** Regional Marketing does not have access for the below actions. Please ping Marketing Operations in the `#mktgops` Slack channel to add registrants when needed.
 
 Important context: The landing page and form themselves have no bearing on whether or not someone is synced. The sync relies solely on `Program Members` and their statuses. Thus, a person can fill out a form, but if their program member status is never updated to `Registered`, they will never sync over into the webcast in Zoom. Likewise, we can update someone's status to `Registered` without any form every being filled out, and they will still sucessfully sync to Zoom.
 
@@ -427,7 +404,7 @@ For more information regarding the regional workshop/demo pages, please visit [t
 
 ## Tactics that Involve Customer PII
 
-There are times that Field Marketing will run campaigns that involve building a landing page in Marketo in order to collect addresses for shipping swag. Examples of these instances are a 5k run, GitLab-hosted tasting event, direct mail campaigns, etc. When collecting addresses, please follow the below instructions for ensuring PII compliancy.
+There are times that Regional Marketing will run campaigns that involve building a landing page in Marketo in order to collect addresses for shipping swag. Examples of these instances are a 5k run, GitLab-hosted tasting event, direct mail campaigns, etc. When collecting addresses, please follow the below instructions for ensuring PII compliancy.
 
 ### Landing Page Verbiage
 
@@ -435,7 +412,7 @@ When collecting addresses on our Marketo landing pages, make sure to always incl
 
 ### Pulling Addresses for Swag Sends
 
-Please note that due to PII compliancy, addresses collected in Marketo landing pages are not synced to SFDC. As a result, Marketing Ops support is required to pull the address list from Marketo (Field Marketing does not have this level of access in Marketo).
+Please note that due to PII compliancy, addresses collected in Marketo landing pages are not synced to SFDC. As a result, Marketing Ops support is required to pull the address list from Marketo (Regional Marketing does not have this level of access in Marketo).
 
 ### Removing PII from Marketo
 
@@ -445,7 +422,7 @@ Once the report is downloaded (or the event/tactic has ended and all swag has be
 
 Please remember to delete all customer PII within 90 days of an event (inlcuding lead list spreadsheets).
 
-## Field Marketing Swag
+## Regional Marketing Swag
 
 ### Customer Speaker Gifts
 
@@ -457,13 +434,13 @@ Please note that there is a limit of $75 USD annually per person on customer spe
 
 For information regarding Brand support, please visit the [Brand Design Handbook Page](/handbook/marketing/brand-and-product-marketing/design/). Templates for requesting design/brand support are located [here](/handbook/marketing/brand-and-product-marketing/design/#brand-design-and-video-issue-templates). You can also watch [this video](https://www.youtube.com/watch?v=bBzasucNkh0) (must be logged into GitLab Unfiltered) regarding Brand templates and repos for previous and current brand designs.
 
-### AMER Field Marketing Swag
+### AMER Regional Marketing Swag
 
-The AMER Field Marketing team utilizes GitLab's swag and fulfillment vendor [Brilliant](https://www.brilliantmade.com/) for all of our swag and event asset requirements. Brilliant is available to produce, ship, and store swag and event assets. Please do not order swag from any other vendor unless prior approval from Brand and procurement has been obtained.
+The AMER Regional Marketing team utilizes GitLab's swag and fulfillment vendor [Brilliant](https://www.brilliantmade.com/) for all of our swag and event asset requirements. Brilliant is available to produce, ship, and store swag and event assets. Please do not order swag from any other vendor unless prior approval from Brand and procurement has been obtained.
 
 #### Brilliant Store Portal
 
-Field Marketers are responsible for accessing the [Brilliant store portal](https://app.brilliantmade.com/users/sign_in) utilizing their individual logins to order all swag and assets for their events. 
+Regional Marketers are responsible for accessing the [Brilliant store portal](https://app.brilliantmade.com/users/sign_in) utilizing their individual logins to order all swag and assets for their events. 
 
 ##### Brilliant Store Portal Training
 
@@ -511,11 +488,11 @@ For Brilliant support, please see email addresses below. For any questions or co
 
 If you would like to source a new swag item for the team's inventory, please reach out to `@krogel` directly. All new swag items must be approved by the Brand team for brand consistency.
 
-#### Field Marketing Event Assets
+#### Event Assets
 
 Event assets utilized for shows (including backwalls, tablecloths, popup banners, event kits, etc.) are stocked at the Brilliant warehouse and can be ordered for events using the [Brilliant store portal](https://app.brilliantmade.com/users/sign_in). It is also recommended that each Field Marketer keep a separate GitLab tablecloth, popup banner and table runner with them at home for easy access and to be utilized for events.
 
-#### Returning Field Marketing Event Assets and Swag
+#### Returning Event Assets and Swag
 
 It is the FMM's responsibility to not only ship assets to events, but to also ensure the onsite event DRI ships the items back within **3 days** of the end of the event. Every order placed through the Brilliant portal will include return labels (one return label per box) in a red envelope adhered to the inside flap of the box. The FMM is to make sure the onsite event DRI is aware of the location of the return shipping labels and of their responsibility to ship the items back.
 
@@ -542,9 +519,9 @@ If you would like to order an item(s) from the [GitLab Swag Shop](https://shop.g
 
 **Note:** Order Code = Allocadia line item ID
 
-### EMEA Field Marketing Swag
+### EMEA Regional Marketing Swag
 
-The EMEA Field Marketing team utilises Brilliant to source, fulfill, ship and store (European and UK warehouses) swag branded swag items.  We also utilise vendor [Ten&One](https://tenandone.com/) who can source swag items and who also currently store all EMEA event material. The FMC is responsible for ensuring adequate stock levels and coordinating field event swag logistics. Additional event assets utilized for shows (including backwalls, tablecloths, popup banners, etc.) are stocked at the Ten&One warehouse and can be shipped
+The EMEA Regional Marketing team utilises Brilliant to source, fulfill, ship and store (European and UK warehouses) swag branded swag items.  We also utilise vendor [Ten&One](https://tenandone.com/) who can source swag items and who also currently store all EMEA event material. The FMC is responsible for ensuring adequate stock levels and coordinating regional event swag logistics. Additional event assets utilized for shows (including backwalls, tablecloths, popup banners, etc.) are stocked at the Ten&One warehouse and can be shipped
 
 - **Budget Allocation:**
   - If there is an individual order dedicated to support one specific event (e.g Cloud Expo) an Allocadia line item should be created by the FMM in their regional activity plan under this specific event.
@@ -552,7 +529,7 @@ The EMEA Field Marketing team utilises Brilliant to source, fulfill, ship and st
   - If the event e.g Connect Day is handled by Ten & One as an all-in budget under the contract with Ten & One this should be included in that event sponsorship line item within the FMM's regional plan.
 Please note shipping cost to be included in the SWAG cost that you budget per event.
 
-- **Invoicing:** All invoices for Field Marketing are required to include the campaign's Allocadia ID to allow for proper finance coding.
+- **Invoicing:** All invoices for Regional Marketing are required to include the campaign's Allocadia ID to allow for proper finance coding.
 
 - **Existing Items:** Item descriptions and quantities are listed on the Reachdesk portal, please reach out to `@helenadixon` for current inventory levels.
 - **New Items and Designs:** Requests for new swag items not already available require management approval. Any new swag designs must be approved by the brand team for brand consistency. You can suggest new designs in the swag slack channel or more formally in an issue in the [Swag Project](https://gitlab.com/gitlab-com/swag_suggestions).
@@ -561,8 +538,8 @@ Please note shipping cost to be included in the SWAG cost that you budget per ev
 - **Lead Times:** Please be aware that ordering newly designed swag or placing reorders for existing items requires adequate lead time. Timeframes vary greatly based on the items selected and design approval. General Lead Times: 6 weeks to produce a new item and 2-3 weeks to reorder current designs.
 - **Stickers:** For sticker orders, please utilize our [Sticker Mule](https://www.stickermule.com/) account or contact `@helenadixon` for assistance with ordering.
 Delivery options and timelines are provided during the ordering process. Any new sticker designs must be approved by the brand team for brand consistency. You can suggest new designs in the swag slack channel or more formally in an issue in the [Swag Project](https://gitlab.com/gitlab-com/swag_suggestions).
-- **Non-Marketing, How to request SWAG for EMEA events:** For orders from non-marketing, create an issue in the [Field marketing project](https://gitlab.com/gitlab-com/marketing/field-marketing/issues) using the `EMEA_SWAG_Request_template`. This will add all labels automatically.
-- **Field Marketing, How to request SWAG for EMEA events:** For Field Marketing EMEA, add your SWAG request to the description in the `EMEA_Event_Field_Marketing` template.
+- **Non-Marketing, How to request SWAG for EMEA events:** For orders from non-marketing, create an issue in the [regional marketing project](https://gitlab.com/gitlab-com/marketing/field-marketing/issues) using the `EMEA_SWAG_Request_template`. This will add all labels automatically.
+- **Regional Marketing, How to request SWAG for EMEA events:** For Regional Marketing EMEA, add your SWAG request to the description in the `EMEA_Event_Regional_Marketing` template.
 - **Required information**:
   - Contact name(s)(onsite contact)
   - Complete shipping address (Be specific as possible)
@@ -572,23 +549,23 @@ Delivery options and timelines are provided during the ordering process. Any new
   - Swag items required and Quantities
 - **Return Event Material from event locations to warehouse**: FMC will coordinate with Ten&One the return of all banners, table cloths, back walls, counter top, iPads (not SWAG) back to Ten&One Address: Agentur, Meyerbeerstraße 12, 81247 München, Germany, Phone: +49 89 2554190
 
-### Swag for Non-Field Marketing Teams
+### Swag for Non-Regional Marketing Teams
 
-If you are looking to order swag or event assets for a non-Field Marketing event or would like to order swag for a customer, please see [details here](/handbook/marketing/brand-and-product-marketing/brand/merchandise-handling/).
+If you are looking to order swag or event assets for a non-Regional Marketing event or would like to order swag for a customer, please see [details here](/handbook/marketing/brand-and-product-marketing/brand/merchandise-handling/).
 
-## AMER Field Marketing Badge and Event Check-In Process
+## AMER Event Check-In Process
 
 For details regarding this process, please visit our Events Page [here](/handbook/marketing/events/#amer-field-marketing-badge-and-event-check-in-process).
 
-## Field Marketing Fedex Account
+## Regional Marketing Fedex Account
 
-The Field Marketing team utilizes the Field Marketing Fedex Account for shipping (details located in the Marketing 1pass). Please always include a reference when using the account (Allocadia ID, name of event, etc.) so charges can be tracked appropriately. For any questions regarding the Field Marketing Fedex account, please contact `@krogel`.
+The Regional Marketing team utilizes the Regional Marketing Fedex Account for shipping (details located in the Marketing 1pass). Please always include a reference when using the account (Allocadia ID, name of event, etc.) so charges can be tracked appropriately. For any questions regarding the Regional Marketing Fedex account, please contact `@krogel`.
 
-## Field Marketing Food and Beverage Vendors for Virtual Events
+## Food and Beverage Vendors for Virtual Events
 
-### AMER Field Marketing Virtual Food and Beverage Vendors
+### AMER Virtual Food and Beverage Vendors
 
-The AMER Field Marketing team utilizes [Grubhub](https://www.grubhub.com/) and [Pizzatime](https://pizzatime.xyz/) for all virtual events with a food and beverage component. Both vendors offer a wide range of food and beverage options to fit the needs of your virtual event best.
+The AMER Regional Marketing team utilizes [Grubhub](https://www.grubhub.com/) and [Pizzatime](https://pizzatime.xyz/) for all virtual events with a food and beverage component. Both vendors offer a wide range of food and beverage options to fit the needs of your virtual event best.
 
 #### Grubhub
 
@@ -847,27 +824,6 @@ It is important to note that there is no limit on link sharing when utilizing th
 1. Once you have the Coupa virtual card information from your FMC, proceed to book/pay for your Pizzatime order via the Pizzatime website.
 1. Provide the payment receipt to your FMC for reference.
 
-## Corporate Memberships Owned by GitLab Field Marketing
-
-- [AFCEA](https://www.afcea.org/) - Membership is handled by the Public Sector Field Marketing Manager. Account information is stored in the marketing 1Pass vault. Please ping Kira Aubrey for assistance.
-- [ACT-IAC](https://www.actiac.org) - Membership is handled by the Public Sector Field Marketing Manager. Please ping Kira Aubrey for details if you'd like to join.
-- [Charleston DCA](https://www.charlestondca.org/) - Membership is handled by the Public Sector Field Marketing Manager. Please ping Kira Aubrey for details if you'd like to join.
-- [G2xExchange](https://g2xchange.com/) - Membership is handled by the Public Sector Field Marketing Manager. Please ping Kira Aubrey for details if you'd like to join.
-- [NASCIO](https://www.nascio.org/) - Membership is handled by the Public Sector Field Marketing Manager. Please ping Kira Aubrey for details.
-- [GBEF](https://gbeftech.com) - Membership is handled by the Public Sector Field Marketing Manager. Please ping Kira Aubrey for details.
-- [INSA](https://www.insaonline.org/) - Membership is handled by the Public Sector Field Marketing Manager. Please ping Kira Aubrey for details.
-- [USGIF](https://usgif.org/) - Membership is handled by the Public Sector Field Marketing Manager. Please ping Kira Aubrey for details.
-- [NASTD](https://www.nastd.org/home) - Membership is handled by the Public Sector Field Marketing Manager. Please ping Kira Aubrey for details.
-
-### Field Marketing planning
-
-It is our goal to have [planning](https://drive.google.com/drive/folders/1xtePKOl4RSINaPPr3InQNisYTQyOJ5JE) for each qtr completed four (4) weeks before the next quarter starts. At this time, we have the following time line set for regional plans:
-
-- Q1 plan is due Jan 13
-- Q2 plan is due April 3
-- Q3 plan is due July 3
-- Q4 plan is due Oct 2
-
 ## Regional Marketing and Partner Marketing
 
 For more information regarding Partner Marketing, channel, alliance, and hyperscaler details, as well as MDF processes, please head to the below pages.
@@ -903,11 +859,23 @@ Requests will be reviewed by the Public Sector Regional Marketing team. Even if 
 #### Requirements
 
 - 60 days notice, prior to the start of the event
-- Support needed from Field Marketing (landing page, swag, invites, etc.)
+- Support needed from Regional Marketing (landing page, swag, invites, etc.)
 - Budget
 - Have we run or sponsored this event in the past?
   - If yes - Please provide ROI details from previous SFDC campaign
-  - If no - Please provide valid justification for adding this event to the Field Marketing plan
+  - If no - Please provide valid justification for adding this event to the Regional Marketing plan
+
+### Memberships Owned by US PubSec Regional Marketing
+
+- [AFCEA](https://www.afcea.org/) 
+- [ACT-IAC](https://www.actiac.org) 
+- [Charleston DCA](https://www.charlestondca.org/) 
+- [G2xExchange](https://g2xchange.com/) 
+- [NASCIO](https://www.nascio.org/) 
+- [GBEF](https://gbeftech.com) 
+- [INSA](https://www.insaonline.org/) 
+- [USGIF](https://usgif.org/) 
+- [NASTD](https://www.nastd.org/home)   
 
 ### Charitable Donations for Event Attendance
 
@@ -915,11 +883,11 @@ As incentive for attending an event, GitLab can promote and process a monetary d
 
 All GitLab donations to charitable organizations must follow the [Philanthropy Approval Process](/handbook/legal/esg/#philanthropic-requests).
 
-### PubSec FMM Calendar share
+### PubSec Calendar Share
 
-In alignment with the PubSec team's [process to lock down shared data](https://gitlab.com/gitlab-com/customer-success/okrs/-/issues/150) that is accessible to teams outside of our US PubSec team - (will link to handbook page once its been created!) the Public Sector Field Marketing Managers, by default, will mark their calendar details as private. Google calendar [has a feature](https://support.google.com/calendar/answer/37082?hl=en#zippy=%2Cunderstand-permission-settings-for-shared-calendars%2Cstop-sharing-your-calendar-publicly-with-your-organization-or-with-specific-people) that allows you to share your calendar with individuals once its been marketed as private and at a minimum, the FMM team member should share their calendar with both their direct manager as well as their aligned Field Marketing Specialist, pending those people are US Citizens.
+In alignment with the PubSec team's [process to lock down shared data](https://gitlab.com/gitlab-com/customer-success/okrs/-/issues/150) that is accessible to teams outside of our US PubSec team - (will link to handbook page once its been created!) the Public Sector Regional Marketing Managers, by default, will mark their calendar details as private. Google calendar [has a feature](https://support.google.com/calendar/answer/37082?hl=en#zippy=%2Cunderstand-permission-settings-for-shared-calendars%2Cstop-sharing-your-calendar-publicly-with-your-organization-or-with-specific-people) that allows you to share your calendar with individuals once its been marketed as private and at a minimum, the team member should share their calendar with both their direct manager as well as their regional team.
 
-## AMER Field Marketing iPad Purchasing and Setup Instructions
+## iPad Purchasing and Setup Instructions
 
 ### Purchasing Details
 
@@ -928,7 +896,6 @@ In alignment with the PubSec team's [process to lock down shared data](https://g
 
 - When purchasing, please utilize the GitLab Business Account for corporate discounts. The Apple store/online representative will look up the GitLab Business Account associated with GitLab's 268 Bush St., San Francisco, CA 94104 address.
 - Do not purchase AppleCare
-- iPads can only be purchased by the regional Field Marketing Manager
 
 ### iPad Tracking
 
@@ -938,7 +905,7 @@ In the AMER region, we utilize [this issue](https://gitlab.com/gitlab-com/market
 
 #### EMEA
 
-In the EMEA region, [Ten&One](/handbook/marketing/field-marketing/#emea-field-marketing-swag) is utilized for the team's iPad tracking.
+TBD
 
 #### APAC
 
@@ -948,11 +915,11 @@ TBD
 
 **iPad Password**
 
-- Utilize the password listed in the notes section of the AMER Field Marketing Apple ID located in the Marketing 1Pass
+- Utilize the password listed in the notes section of the AMER Regional Marketing Apple ID located in the Marketing 1Pass
 
-**Field Marketing Apple ID**
+**Regional Marketing Apple ID**
 
-- Log in to the AMER Field Marketing Apple account utilizing the username and password listed under the AMER Field Marketing Apple ID located in the Marketing 1Pass. Please take note of the additional information listed in the notes section regarding cell phone verification.
+- Log in to the AMER Regional Marketing Apple account utilizing the username and password listed under the AMER Regional Marketing Apple ID located in the Marketing 1Pass. Please take note of the additional information listed in the notes section regarding cell phone verification.
 
 **Google Drive and Slides**
 
@@ -1043,9 +1010,9 @@ PLEASE NOTE: These charges follow the [prepaid policy](/handbook/finance/account
 
 Since we often don't have the exact headcount for an event in advance, additional costs (such as AV, F&B, etc.) can be estimated for initial procurement approval. If your additional costs are included in the initial venue contract, please ask the venue to provide pricing for your estimated headcount in the contract (especially for F&B costs, so that you are not only submitting your F&B minimum). This will give us a baseline cost estimate for approval and your FMC will adjust the PO amount as needed, based on final cost (a PO change request will be issued for charges above 10% over the original PO amount). If your additional costs (catering, AV, etc.) are being provided by different vendors from the venue, please make sure you have separate Allocadia line items for those charges and also submit separate contract requests (if a contract is required by the vendors). If the vendor does not require a contract and charges are under $5,000, you can pay with your Navan card.
 
-### Sourcing New Field Marketing Vendors
+### Sourcing New Vendors
 
-Field marketers are always looking for new ways to support the sales teams within their regions and to provide unique, alternative ways to draw potential prospects closer to our company and show value to our current customers in order to expand within those accounts. Field marketers have a vast tool kit of marketing initiatives for precisely that. However, sometimes a gap is identified and field marketers will look to external third party vendors to help fill that gap when it comes to achieving their goals to their marketing metrics.
+Regional marketers are always looking for new ways to support the sales teams within their regions and to provide unique, alternative ways to draw potential prospects closer to our company and show value to our current customers in order to expand within those accounts. Regional marketers have a vast tool kit of marketing initiatives for precisely that. However, sometimes a gap is identified and regional marketers will look to external third party vendors to help fill that gap when it comes to achieving their goals to their marketing metrics.
 
 When souring and selecting a new third-party vendor, there are a few things that should be considered:
 
@@ -1069,14 +1036,14 @@ Once you feel confident that you have chosen the right 3rd party vendor, now is 
 
 #### Working with Brand New Vendors
 
-New vendors are popping up frequently and in the spirit of iteration and testing, the Field Marketing team at time may want to engage with a vendor that is brand new to the space (remember, at one point in time way back in 2011, GitLab the company was brand new too!). You should work with your leader to assess these opportunities. To ensure we are protecting our own company, you should follow these steps when working with a brand new vendor:
+New vendors are popping up frequently and in the spirit of iteration and testing, the Regional Marketing team at time may want to engage with a vendor that is brand new to the space (remember, at one point in time way back in 2011, GitLab the company was brand new too!). You should work with your leader to assess these opportunities. To ensure we are protecting our own company, you should follow these steps when working with a brand new vendor:
 
 1. If contacted via social media or other manner by an unknown individual and/or individual(s) related to an event, review all event/program materials, including a detailed review of the organizers website to confirm past events. In addition, review various social media materials.
 1. If an event is unknown, new or first time, the Team Member can engage with Alliance and Channel Team Members to gather feedback on the events organizer and ensure value, use your netowrk internally and ask around if folks know this vendor.
 
 - Where applicable, request details and documentation related to previous event(s) hosted by the organizer.
 - In situations where an organizer is hosting an inaugural event, Team Members can ask for other partners / sponsors who are participating, and receive direct confirmation from the event space host (e.g, hotel).
-- In situations with first events, the field marketing team can engage the GitLab Legal Team for additional review.
+- In situations with first events, the regional marketing team can engage the GitLab Legal Team for additional review.
 - [Video walk through](https://youtu.be/Ao-HUl15c1A) with our legal team outlining this process can be found on GitLab Unfiltered.
 
 ## Regional Marketing Public Slack Rooms
