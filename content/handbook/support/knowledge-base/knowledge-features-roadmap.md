@@ -22,6 +22,7 @@ description: This section provides the features requested or being worked on, al
 |Add Published articles to Slack. Provides notification of published     | BLOCKED         | [6885](https://gitlab.com/gitlab-com/support/support-team-meta/-/issues/6885)                    |
 |Signed in Users for Knowledge Articles                                  | Investigating   | [7183](https://gitlab.com/gitlab-com/support/support-team-meta/-/issues/7183)                                                                 |
 |Linking Knowledge Articles to Support Tickets.                          | Active.         | [6858](https://gitlab.com/gitlab-com/support/support-team-meta/-/issues/6858).                   |
+|Article Feedback with comment box                                       | Active.         | [8184](https://gitlab.com/gitlab-com/support/support-team-meta/-/issues/7184).                   |
 
 **Note** For a more Detailed outline of these features read more about them [Feature and Status Phase 2](https://docs.google.com/presentation/d/1flmNz8K6SF5JLMFSFSV00v3lt1Z53UtuH3FgHtNQJEc/edit?slide=id.g35224d618b1_0_0#slide=id.g35224d618b1_0_0) 
 
