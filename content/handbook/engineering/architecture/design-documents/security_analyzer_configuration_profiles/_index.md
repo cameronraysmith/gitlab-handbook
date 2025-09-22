@@ -124,7 +124,7 @@ sequenceDiagram
 
 ### Non-Goals
 
-- Configuration Profiles are focused on the way in which an analyzer executes its scan. The configuration and triage of the resulting scan is out of scope of initial design
+- Configuration Profiles are focused on the way in which an analyzer executes its scan. The configuration and triage of the results is out of scope of initial design
 - Configuration profiles are not enforced for third-party scans, but are made available if a compliant scan wishes to consume them
 
 ## Terminology
