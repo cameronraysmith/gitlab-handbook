@@ -126,13 +126,47 @@ Recommended workflow for anyone running a Mac system.
 
 - Ensure you have the `DBT_PROFILE_PATH` environment variable set. This should be set if you've used the [onboarding_script.zsh](https://gitlab.com/gitlab-data/analytics/-/blob/master/admin/onboarding_script.zsh) (recommened to use this as this latest and updated regularly), but if not, you can set it in your `.bashrc` or `.zshrc` by adding `export DBT_PROFILE_PATH="/<your_root_dir/.dbt/"` to the file or simply running the same command in your local terminal session
 - Ensure that you have updated your `.dbt/profiles.yml` with your specific user configuration
-- Ensure your SSH configuration is setup according to the [GitLab directions](https://gitlab.com/help/ssh/README). Your keys should be in `~/.ssh/` and the keys should have been generated with no password.
+- Ensure your SSH configuration is setup according to the [GitLab directions](https://docs.gitlab.com/user/ssh/). Your keys should be in `~/.ssh/` and the keys should have been generated with no password.
   - You will also need access to [this project](https://gitlab.com/gitlab-data/data-tests) to run `dbt deps` for our main project.
 - **NB**: Ensure your default browser is set to chrome. The built-in SSO login only works with chrome
 - **NB**: Ensure you are in the folder where your `/analytics` repo is located. If you installed everything properly `jump analytics` will land you where it is needed in order to run `dbt` commands successfully.
 - **NB**: Before running dbt for the first time run `make prepare-dbt`. This will ensure you have venv installed.
   - This will run a [series of commands](https://gitlab.com/gitlab-data/analytics/-/blob/master/Makefile#L111-114) including downloading and running a `poetry` install script.
   - If you get a certificate error like this `urllib.error.URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1124)>`, follow these [StackOverflow instructions](https://stackoverflow.com/questions/50236117/scraping-ssl-certificate-verify-failed-error-for-http-en-wikipedia-org/53310545#53310545).
+  - If you get an error like this `ssh: connect to host gitlab.com port 22: Operation timed out fatal: Could not read from remote repository.`, and you've made sure you have correct access rights and the repository exists, then it could be an SSH issue where SSH connections to GitLab on port 22 were being blocked by network/firewall. To solve this, configure SSH to use GitLab's alternative SSH service on port 443.
+    
+    Steps:
+
+    Update SSH config for GitLab. Change the port in ~/.ssh/config file. 
+
+    ```bash
+    nano ~/.ssh/config
+    ```
+
+    Add this configuration:
+
+    ```text
+    Host gitlab.com
+    Hostname altssh.gitlab.com
+    User git
+    Port 443
+    PreferredAuthentications publickey
+    IdentityFile ~/.ssh/id_rsa
+    ```
+
+    Test connection
+
+    ```bash
+    ssh -T git@gitlab.com
+    ```
+
+    Accept the host key when prompted
+  
+    ```text
+    The authenticity of host '[altssh.gitlab.com]:443 ([IP]:443)' can't be established.
+    Are you sure you want to continue connecting (yes/no/[fingerprint])?
+    ```
+
 - To start a `dbt` container and run commands from a shell inside it, use `make run-dbt`. This command will install or update the dependencies required for running dbt.
 - To start a `dbt` container without the dependency update use `make run-dbt-no-deps`. This command assumes you already have the dbt dependencies installed. When using this command, if you make changes in any of the dependency packages (e.g. data-tests), you will need to run either `dbt deps` (from within the shell) or `make run-dbt` again for these changes to show up in your repository.
 - This will automatically import everything `dbt` needs to run, including your local `profiles.yml` and repo files
@@ -950,7 +984,7 @@ With a sample table the developer creates a table that represents a sub set of t
 Workflow steps:
 
 - Clone the target sample tables
-  - Using a command such as [`clone-dbt-select-local-user`](/handbook/enterprise-data/platform/dbt-guide/#cloning-into-local-user-db) ensure that there is a full data table to sample from.
+  - Using a command such as [`clone-dbt-select-local-user`](/handbook/enterprise-data/platform/dbt-guide/#cloning-models-locally) ensure that there is a full data table to sample from.
 - Configure the sample for each table to be created
   - Samples are configured in the `samples` macro in the `samples_yml` variable
 
@@ -1291,7 +1325,7 @@ This single snapshot table, due to its SCD Type 2 nature, captures the entire hi
 
 For more on snapshots, including examples, go to [dbt docs](https://docs.getdbt.com/docs/build/snapshots).
 
-Take note of how we [talk about and define snapshots](/handbook/enterprise-data/platform/#snapshots-definition).
+Take note of how we [talk about and define snapshots](/handbook/enterprise-data/platform/#snapshots).
 
 #### Create snapshot tables with `dbt snapshot`
 
@@ -1629,7 +1663,7 @@ Increasing the warehouse size will not always mean an increase in performance an
 - If refactoring has not improved the Model Efficiency, an increase to the Warehouse Size may be warranted.
 - If Model Efficiency is Good but the model is reaching the timeout limit for the warehouse then an increase to the Warehouse Size may be warranted.
 
-The [Snowflake warehouse sizing](/handbook/enterprise-data/platform/pipelines/snowflake-warehouse-optimization/) handbook page has guidelines on properly sizing dbt models.
+The [Snowflake warehouse sizing](/handbook/enterprise-data/platform/snowflake-warehouse-optimization/) handbook page has guidelines on properly sizing dbt models.
 
 ## Upgrading dbt
 
