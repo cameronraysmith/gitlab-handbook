@@ -442,13 +442,13 @@
 /content/handbook/product/groups/fulfillment-guide.md @courtmeddaugh
 /content/handbook/product/groups/product-analysis/ @cbraza @manav-gl
 /content/handbook/product/groups/product-analysis/engineering/ @ddeng1 @lmai1 @cbraza
-/content/job-families/product/ @vkarnes @mflouton @cbednarz @dparsonage @glucchesi @carlierussell @mwilkins @bill_staples @manav-gl
+/content/job-families/product/ @vkarnes @cbednarz @dparsonage @glucchesi @carlierussell @mwilkins @bill_staples @manav-gl
 /content/job-families/product/pricing.md @cbednarz @glucchesi @carlierussell @mwilkins @bmcdonald5 @JennyBurns @jessdurbin @ltepper @manav-gl
 /content/job-families/product/product-analyst.md @cbraza @cbednarz @glucchesi @carlierussell @mwilkins @bmcdonald5 @JennyBurns @jessdurbin @ltepper @manav-gl
 /content/job-families/product/product-design-management.md @vkarnes @cbednarz @glucchesi @carlierussell @mwilkins @bmcdonald5 @JennyBurns @jessdurbin @ltepper
 /content/job-families/product/product-designer.md @vkarnes @cbednarz @glucchesi @carlierussell @mwilkins @bmcdonald5 @JennyBurns @jessdurbin @ltepper
-/content/job-families/product/product-management-leadership.md @mflouton @cbednarz @glucchesi @carlierussell @mwilkins @bmcdonald5 @JennyBurns @jessdurbin @ltepper @bill_staples @manav-gl
-/content/job-families/product/product-manager.md @mflouton @fzimmer @cbednarz @glucchesi @carlierussell @mwilkins @bmcdonald5 @JennyBurns @jessdurbin @ltepper @bill_staples @manav-gl
+/content/job-families/product/product-management-leadership.md @cbednarz @glucchesi @carlierussell @mwilkins @bmcdonald5 @JennyBurns @jessdurbin @ltepper @bill_staples @manav-gl
+/content/job-families/product/product-manager.md @fzimmer @cbednarz @glucchesi @carlierussell @mwilkins @bmcdonald5 @JennyBurns @jessdurbin @ltepper @bill_staples @manav-gl
 /content/job-families/product/technical-writer.md @dianalogan @cbednarz @glucchesi @carlierussell @mwilkins @bmcdonald5 @JennyBurns @jessdurbin @ltepper @bill_staples
 /content/job-families/product/technical-writing-manager.md @dianalogan @cbednarz @glucchesi @carlierussell @mwilkins @bmcdonald5 @JennyBurns @jessdurbin @ltepper @bill_staples
 /content/job-families/product/ux-fullstack-engineer.md @cbednarz @glucchesi @carlierussell @mwilkins @bmcdonald5 @JennyBurns @jessdurbin @ltepper @bill_staples
@@ -461,10 +461,10 @@
 
 ^[product-dev-flow]
 /content/handbook/product-development/ @sabrinafarmer @bill_staples
-/content/handbook/product-development/how-we-work/product-development-flow/ @sabrinafarmer @timzallmann @maw @marin @mflouton @fzimmer @bill_staples @manav-gl
+/content/handbook/product-development/how-we-work/product-development-flow/ @sabrinafarmer @timzallmann @maw @marin @fzimmer @bill_staples @manav-gl
 
 [product-dev-flow required]
-/content/handbook/product-development/how-we-work/product-development-flow/_index.md @david @sabrinafarmer @timzallmann @maw @marin @mflouton @fzimmer @gitlab-com/egroup @gitlab-com/content-sites @manav-gl
+/content/handbook/product-development/how-we-work/product-development-flow/_index.md @david @sabrinafarmer @timzallmann @maw @marin @fzimmer @gitlab-com/egroup @gitlab-com/content-sites @manav-gl
 
 ^[Product Design]
 /content/handbook/product/ux/product-design/design-studios.md @pedroms
