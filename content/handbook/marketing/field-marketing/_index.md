@@ -100,6 +100,10 @@ When working in GitLab issues and epics, please remember that due to GitLab's va
 
 For more information regarding confidentiality levels and compliancy, please visit [this handbook page](/handbook/communication/confidentiality-levels/).
 
+## Helpful Links Spreadsheet
+
+[This spreadsheet](https://docs.google.com/spreadsheets/d/10GNnLT1-r_DV8UZQxNA6Iui4N3wm3-3GgH-VEYZi42U/edit?gid=0#gid=0) helps the team track important links for our Regional Marketing process.
+
 ## How Regional Marketing utilizes Claude 
 
 [Claude](/handbook/tools-and-tips/ai/claude/) is the GitLab-approved AI tool utilized across the company. Below are just a few ways in which Regional Marketing integrates Claude into our day-to-day business processes. 
@@ -143,7 +147,7 @@ This section will continue to be fleshed out as we rollout to the global Regiona
 
 The global Regional Marketing team has worked closely with the Marketing Operations team to implement [Asana](https://asana.com/) as our new project management tool.
 
-### Asana Handbook Page
+### Asana Handbook Pages
 
 - [External Asana Page](/handbook/marketing/marketing-operations/asana/)
 - [Internal Asana Page](https://internal.gitlab.com/handbook/marketing/marketing-ops-and-analytics/marketing-operations/asana/)
@@ -269,7 +273,7 @@ For all other event types (including in-person workshops), please see instructio
 - The FMC will update the date(s) in the appropriate Google calendar for the event invite.
 - The FMC will update the epic details and sub-issue due dates (and issue titles), as well as make the necessary changes to any upcoming asset send dates. If there are any emails scheduled to send, the FMC will ping MOps specially in those issues to have them unschedule the sends first.
 - The FMC will re-open the Marketo LP issue and request the date be changed in the LP. This will most likely change the LP URL as well, in which case, the FMC will update the LP link in the epic and notify the FMM of the changed link (to communicate to the sales team).
-- The FMC will follow [these instructions](/handbook/marketing/events/#how-to-add-events-to-aboutgitlabcomevents) to update the date of the event on the [Events Page](https://about.gitlab.com/events/) (if applicable).
+- The FMC will follow [these instructions](/handbook/marketing/digital-experience/decap-cms/#events) to update the date of the event on the [Events Page](https://about.gitlab.com/events/) (if applicable).
 - Allocadia: FMC to change the ISO date in the SFDC campaign name to the new start date.
 - SFDC: FMC to change the ISO date in the SFDC campaign name to the new date and update the start and end date fields.
 - Marketo: FMC to change the ISO date in the Marketo program to the new date and update the `event date` and `UTM tokens`. Also update [asset expiration](/handbook/marketing/marketing-operations/campaigns-and-programs/#step-5-setting-landing-page--smart-campaign-expiration-asset-expiration).
@@ -289,7 +293,7 @@ For all other event types (including in-person workshops), please see instructio
 - FMC to update Allocadia showing the event as canceled by going to the event sub-category panel and selecting `Yes` to the `Campaign Canceled?` dropdown. FMC to also add in `CANCELED` to the event sub-category title and to the `Official Event/Campaign Name` field so the title in the main issue stays updated.
 - FMC to remove any planned/forecasted costs in Allocadia accordingly.
 - The FMC will delete the Google calendar invite in the appropriate calendar.
-- The FMC will follow [these instructions](/handbook/marketing/events/#how-to-add-events-to-aboutgitlabcomevents) to delete the event from the [Events Page](https://about.gitlab.com/events/) (if applicable)
+- The FMC will follow [these instructions](/handbook/marketing/digital-experience/decap-cms/#events) to delete the event from the [Events Page](https://about.gitlab.com/events/) (if applicable)
 - The FMC will comment regarding the cancellation in all open sub-issues and close out the issues. If there are any emails scheduled to send, the FMC will ping MOps specifically in those issues to have them unschedule the sends first.
 - If applicable, FMC to ping procurement and finance in the Coupa req to notify them that the event has been canceled.
 - If the FMM is not sending their own cancellation email to registrants and would like to send a Marketo cancellation email, create an [issue](https://gitlab.com/gitlab-com/marketing/field-marketing/-/blob/master/.gitlab/issue_templates/request_email_invite.md) for the request and triage to Marketing Ops. Please Note: This email must be scheduled and sent BEFORE the rest of the steps below can be completed.
@@ -320,7 +324,7 @@ To close the LP registration form, the FMC will re-open the Marketo LP issue and
 - The FMC will follow the above instructions to close the LP registration form and update the verbiage to specify the event has reached capacity.
 - If there are remaining invite issues open once registration is closed, the FMC will note this in the issue(s) and close them. If an invite is already scheduled to be sent, the FMC will ask Marketing Ops to unschedule the send before closing the issue. The FMC will update the due date of the issue.
 - If a LinkedIn campaign was run, the FMC will request the ABM team close the LinkedIn registration form in their ABM issue.
-- There is no need to remove the event listing from the [Events Page](/handbook/marketing/events/#how-to-add-events-to-aboutgitlabcomevents) if an event has reached capacity. Having a sold out event listed could create more excitement over the event and encourage future attendees to register for events sooner.
+- There is no need to remove the event listing from the [Events Page](/handbook/marketing/digital-experience/decap-cms/#events) if an event has reached capacity. Having a sold out event listed could create more excitement over the event and encourage future attendees to register for events sooner.
 
 #### Standard verbiage for closing a Marketo LP after the event has occurred
 
@@ -424,6 +428,10 @@ Please remember to delete all customer PII within 90 days of an event (inlcuding
 
 ## Regional Marketing Swag
 
+### Swag for Non-Regional Marketing Teams
+
+If you are looking to order swag or event assets for a non-Regional Marketing event or would like to order swag for a customer, please see [details here](/handbook/marketing/brand-and-product-marketing/brand/merchandise-handling/).
+
 ### Customer Speaker Gifts
 
 If you require information about paying for Speaker travel and hotel stay, please refer to [this section](/handbook/marketing/events/#paying-for-speaker-travel) in the GitLab Event Information page.
@@ -507,7 +515,7 @@ Waukegan, IL 60085
 
 #### Stickers
 
-For sticker orders, please reach out to `@krogel` for details. If all stickers are not utilized at an event, please keep the stickers with you for future events.
+For sticker orders, please see the process [in this spreadsheet](https://docs.google.com/spreadsheets/d/10GNnLT1-r_DV8UZQxNA6Iui4N3wm3-3GgH-VEYZi42U/edit?gid=376942100#gid=376942100&range=A1). If all stickers are not utilized at an event, please keep the stickers with you for future events.
 
 #### Print Collateral
 
@@ -519,41 +527,9 @@ If you would like to order an item(s) from the [GitLab Swag Shop](https://shop.g
 
 **Note:** Order Code = Allocadia line item ID
 
-### EMEA Regional Marketing Swag
+## AMER Badge Process
 
-The EMEA Regional Marketing team utilises Brilliant to source, fulfill, ship and store (European and UK warehouses) swag branded swag items.  We also utilise vendor [Ten&One](https://tenandone.com/) who can source swag items and who also currently store all EMEA event material. The FMC is responsible for ensuring adequate stock levels and coordinating regional event swag logistics. Additional event assets utilized for shows (including backwalls, tablecloths, popup banners, etc.) are stocked at the Ten&One warehouse and can be shipped
-
-- **Budget Allocation:**
-  - If there is an individual order dedicated to support one specific event (e.g Cloud Expo) an Allocadia line item should be created by the FMM in their regional activity plan under this specific event.
-  - If swag is required from the bulk order (e.g AWS, GCP, smaller events) the FMM should assign budget and move it to All EMEA per Quarter.
-  - If the event e.g Connect Day is handled by Ten & One as an all-in budget under the contract with Ten & One this should be included in that event sponsorship line item within the FMM's regional plan.
-Please note shipping cost to be included in the SWAG cost that you budget per event.
-
-- **Invoicing:** All invoices for Regional Marketing are required to include the campaign's Allocadia ID to allow for proper finance coding.
-
-- **Existing Items:** Item descriptions and quantities are listed on the Reachdesk portal, please reach out to `@helenadixon` for current inventory levels.
-- **New Items and Designs:** Requests for new swag items not already available require management approval. Any new swag designs must be approved by the brand team for brand consistency. You can suggest new designs in the swag slack channel or more formally in an issue in the [Swag Project](https://gitlab.com/gitlab-com/swag_suggestions).
-- **Large Orders:** For orders over 500 pieces, contact `@helenadixon` for assistance.
-- **Shipping:** Please make sure to specify all shipping requirements and deadlines when ordering your items and include in the swag section of the relevant issue.
-- **Lead Times:** Please be aware that ordering newly designed swag or placing reorders for existing items requires adequate lead time. Timeframes vary greatly based on the items selected and design approval. General Lead Times: 6 weeks to produce a new item and 2-3 weeks to reorder current designs.
-- **Stickers:** For sticker orders, please utilize our [Sticker Mule](https://www.stickermule.com/) account or contact `@helenadixon` for assistance with ordering.
-Delivery options and timelines are provided during the ordering process. Any new sticker designs must be approved by the brand team for brand consistency. You can suggest new designs in the swag slack channel or more formally in an issue in the [Swag Project](https://gitlab.com/gitlab-com/swag_suggestions).
-- **Non-Marketing, How to request SWAG for EMEA events:** For orders from non-marketing, create an issue in the [regional marketing project](https://gitlab.com/gitlab-com/marketing/field-marketing/issues) using the `EMEA_SWAG_Request_template`. This will add all labels automatically.
-- **Regional Marketing, How to request SWAG for EMEA events:** For Regional Marketing EMEA, add your SWAG request to the description in the `EMEA_Event_Regional_Marketing` template.
-- **Required information**:
-  - Contact name(s)(onsite contact)
-  - Complete shipping address (Be specific as possible)
-  - Phone number
-  - Email address
-  - Date (timeline when shipping can arrive)
-  - Swag items required and Quantities
-- **Return Event Material from event locations to warehouse**: FMC will coordinate with Ten&One the return of all banners, table cloths, back walls, counter top, iPads (not SWAG) back to Ten&One Address: Agentur, Meyerbeerstraße 12, 81247 München, Germany, Phone: +49 89 2554190
-
-### Swag for Non-Regional Marketing Teams
-
-If you are looking to order swag or event assets for a non-Regional Marketing event or would like to order swag for a customer, please see [details here](/handbook/marketing/brand-and-product-marketing/brand/merchandise-handling/).
-
-## AMER Event Check-In Process
+### Self-Serve Badges
 
 For details regarding this process, please visit our Events Page [here](/handbook/marketing/events/#amer-field-marketing-badge-and-event-check-in-process).
 
