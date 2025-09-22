@@ -92,7 +92,7 @@ Below is a full list of our UX Research team handbook content:
 - [Strategic research at GitLab](/handbook/product/ux/ux-research/strategic-research-at-gitlab/)
 - [UX Research tools/applications](/handbook/product/ux/ux-research/research-tools/)
 - [UX Cloud Sandbox](/handbook/product/ux/ux-research/ux-cloud-sandbox/)
-- [UX research in the Artifical Intelligence (AI) space](/handbook/product/ux/ux-research/research-in-the-AI-space/)
+- [UX research in the AI space](/handbook/product/ux/ux-research/research-in-the-AI-space/)
 
 #### Research methods we use at GitLab
 
@@ -181,6 +181,7 @@ Below is a full list of our UX Research team handbook content:
 - [Non-Disclosure Agreements for UX Research](/handbook/product/ux/ux-research-coordination/NDAs/)
 - [How to publish a blog post to encourage community contributions on Actionable Insights](/handbook/product/ux/ux-research/community-contributions-for-actionable-insights/)
 - [How to Conduct UX Research Workshops](/handbook/product/ux/ux-research/how-to-conduct-ux-research-workshops)
+- [How to use AI in UX research](/handbook/product/ux/how-we-work/ai-usage/)
 
 #### Resources for UX Research Operations Coordinators
 
