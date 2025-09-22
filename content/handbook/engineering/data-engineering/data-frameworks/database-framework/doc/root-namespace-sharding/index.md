@@ -147,7 +147,7 @@ For example, it may even be undesirable for a SaaS customer on GitLab.com to acc
 
 In GitLab, we track which projects a user interacted with. Based on that, we conducted an analysis of how many projects, groups and top-level namespaces users interact with on GitLab.com. Here, interaction is defined as performing any kind of action on a project - opening and just looking at a project is not enough in this case (i.e. we're looking at actions that lead to an event). Note this includes users without any activity.
 
-![user-interaction-middle](/images/engineering/infrastructure-platforms/data-access/database-framework/doc/root-namespace-sharding/root-namespace-sharding/user-interaction-middle.png)
+![user-interaction-middle](/images/engineering/data-engineering/data-frameworks/database-framework/doc/root-namespace-sharding/root-namespace-sharding/user-interaction-middle.png)
 
 A summary and the takeaways are:
 
@@ -167,9 +167,9 @@ For "by user" access patterns, we may be able to use this information to first f
 
 ### Technical implementation of database sharding
 
-GitLab is built on PostgreSQL which does not support native sharding (however, it's on the community roadmap). We explored [using CitusDB](/handbook/engineering/infrastructure-platforms/data-access/database-framework/doc/citus/) instead, which is not an option for us.
+GitLab is built on PostgreSQL which does not support native sharding (however, it's on the community roadmap). We explored [using CitusDB](/handbook/engineering/data-engineering/data-frameworks/database-framework/doc/citus/) instead, which is not an option for us.
 
-We also explored using of PostgreSQL features such as [partitioning in combination with foreign-data wrappers](/handbook/engineering/infrastructure-platforms/data-access/database-framework/doc/fdw-sharding/) to implement a notion of a sharding database feature ourselves. While we identified a principal direction how this can be implemented, we are well aware of its complexities. This is not perceived as a "boring" solution and we [do not know of positive reports from other companies going down this road](https://gitlab.com/gitlab-org/database-team/team-tasks/-/issues/57). Also based on our own experience with using FDW for GitLab Geo, we deem this a very complicated approach.
+We also explored using of PostgreSQL features such as [partitioning in combination with foreign-data wrappers](/handbook/engineering/data-engineering/data-frameworks/database-framework/doc/fdw-sharding/) to implement a notion of a sharding database feature ourselves. While we identified a principal direction how this can be implemented, we are well aware of its complexities. This is not perceived as a "boring" solution and we [do not know of positive reports from other companies going down this road](https://gitlab.com/gitlab-org/database-team/team-tasks/-/issues/57). Also based on our own experience with using FDW for GitLab Geo, we deem this a very complicated approach.
 
 Identified complexities reside around the following topics:
 
@@ -201,8 +201,8 @@ In that sense, partitioning is a tool that is readily available for us to make u
 
 Related links for partitioning:
 
-1. [On table partitioning](partitioning.html)
-2. [Table partitioning: Issue group search as an example](issue-group-search-partitioning.html)
+1. [On table partitioning](../partitioning.md)
+2. [Table partitioning: Issue group search as an example](../issue-group-search-partitioning/index.md)
 3. [Database partitioning epic](https://gitlab.com/groups/gitlab-org/-/epics/2023)
 
 #### Where to go from here

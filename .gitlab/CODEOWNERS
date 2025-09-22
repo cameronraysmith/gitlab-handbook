@@ -108,6 +108,7 @@
 /content/handbook/engineering/devops/ @m_gill
 /content/handbook/engineering/ai/ @timzallmann
 /content/handbook/engineering/development/ @timzallmann @dsatcher @m_gill @jeromezng
+/content/handbook/engineering/data-engineering/data-frameworks @alexives
 /content/handbook/engineering/data-engineering/analytics/analytics-instrumentation/ @dennis @abilgi
 /content/handbook/engineering/data-engineering/analytics/platform-insights.md @dennis @nicholasklick
 /content/handbook/engineering/data-engineering/analytics/optimize.md @dennis @blabuschagne
@@ -175,7 +176,6 @@
 /content/handbook/engineering/infrastructure-platforms/ @marin @sabrinafarmer
 /content/handbook/engineering/infrastructure-platforms/tenant-scale/geo/ @luciezhao
 /content/handbook/engineering/infrastructure-platforms/data-access/ @andrashorvath
-/content/handbook/engineering/infrastructure-platforms/data-access/database-framework/ @alexives
 /content/handbook/engineering/infrastructure-platforms/data-access/database-operations/ @rmar1
 /content/handbook/engineering/infrastructure-platforms/data-access/durability/ @jarv
 /content/handbook/engineering/infrastructure-platforms/data-access/gitaly/ @jcaigitlab
