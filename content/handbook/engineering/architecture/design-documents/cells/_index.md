@@ -219,6 +219,7 @@ The Tenant Scale team sees an opportunity to use GitLab Dedicated as a base for 
 - [ADR 017: Container Registry Routing Service](decisions/017_container_registry.md)
 - [ADR 018: Topology Service Transactional Behavior](decisions/018_topology_service_transactional_behavior.md)
 - [ADR 019: AWS Primary Region for Cell Services](decisions/019_aws_primary_region_selection_for_cells.md)
+- [ADR 020: Cloud spanner backup strategy selection for Topology Service](decisions/020_spanner_backup_strategy.md)
 
 ## Links
 
