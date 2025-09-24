@@ -56,8 +56,9 @@ As a company that prides itself on a [family & friends](/handbook/values/#family
 
 ***Note*** *: Contractors of GitLab IT BV are eligible for general benefits but not entity-specific benefits (including public holidays). However, GitLab has chosen to provide a documented allocation of public holiday days annually as part of our commitment to supporting all team members. This allocation will remain at the current level and will not be increased, as it represents our consistent approach for contractors across the organization.
 
-<<details markdown="1">
-<summary>General List of Public Holidays</summary>
+{{% details summary="General List of Public Holidays" %}}
+
+### General List of Public Holidays
 
 For a general list of public holidays by country, follow these steps:
 
@@ -66,20 +67,22 @@ For a general list of public holidays by country, follow these steps:
 1. Select your country of residence
 1. Change the dropdown from ‘All holidays and national observances’ to ‘Public Holidays’
 
-</details>
+{{% /details %}}
 
-<<details markdown="1">
-<summary>How to Enter Public Holidays in Workday</summary>
+{{% details summary="How to Enter Public Holidays in Workday" %}}
+
+### How to Enter Public Holidays in Workday
 
 1. You can enter Public Holidays directly into the Workday app, or through the Workday Slack integration.
 2. Select the day(s) you wish to observe as a public holiday > Click “Time-Off” > Click “Public Holiday” > Optional: add a comment > Click “Submit”
 
 **Important**: All team members must log their time away in Workday. To read more about Workday, please refer to: Workday: Single Source of Truth for Absence.
 
-</details>
+{{% /details %}}
 
-<<details markdown="1">
-<summary>Frequently Asked Public Holiday Questions</summary>
+{{% details summary="Frequently Asked Public Holiday Questions" %}}
+
+### Frequently Asked Public Holiday Questions
 
 ***Help! I’m receiving an error message, what does this mean?***
 
@@ -88,7 +91,7 @@ For a general list of public holidays by country, follow these steps:
 
 ***I still have questions related to public holidays and/or how to categorize my time off, who can I ask?*** Please submit your question to the People Operations team via HelpLab. 
 
-</details>
+{{% /details %}}
 
 ## Sick Time
 
@@ -113,18 +116,20 @@ GitLab's sick time policy supports team members who need time away to recover fr
 
 *Important: Statutory reporting requirements vary depending on the country/location you reside in and will always supersede the reporting requirements outlined below. Please be sure to familiarize yourself with the reporting requirements in your location.*
 
-<<details markdown="1">
-<summary>For Sick Absences 1-5 Consecutive Days</summary>
+{{% details summary="For Sick Absences 1-5 Consecutive Days" %}}
+
+### For Sick Absences 1-5 Consecutive Days
 
 1. Notify your manager of your absence. Please note that you do not need to disclose any medical information (more information on communicating illness-related absence below).
 1. Enter the time away in Workday by selecting the label "Out Sick"
 1. Your sick time will automatically update in Time Off by Deel
 1. If your absence is less than 6 consecutive days, then you do not need to provide a sick note (unless your statutory reporting requirements state otherwise)
 
-</details>
+{{% /details %}}
 
-<<details markdown="1">
-<summary>For Sick Absences that Exceed 6+ Consecutive Days</summary>
+{{% details summary="For Sick Absences that Exceed 6+ Consecutive Days" %}}
+
+### For Sick Absences that Exceed 6+ Consecutive Days
 
 Sick absences that are 6 days or longer are considered a **leave of absence**.
 
@@ -141,7 +146,7 @@ Eligible team members will receive 100% of their weekly wages for up to 25 worki
 
 - For information about attainment, quota, or commissions while on non-parental leave, [this policy](https://internal.gitlab.com/handbook/sales/sales-commission/#leave-of-absences) found in the internal handbook may help. If this doesn't answer your questions or you have specific questions about your scenario, please submit a HelpLab ticket to the sales commission team directly, as they administer the Sales Incentives policies that apply to commission eligible team members on a leave of absence.
 
-</details>
+{{% /details %}}
 
 ### Communicating Illness-Related Leave
 
@@ -176,18 +181,20 @@ GitLab's caregiver sick time policy supports team members who need time away to 
 
 *Important: Statutory reporting requirements vary depending on the country/location you reside in and will always supersede the reporting requirements outlined below. Please be sure to familiarize yourself with the reporting requirements in your location.* 
 
-<<details markdown="1">
-<summary>For Caregiver Sick Absences 1-5 Consecutive Days</summary>
+{{% details summary="For Caregiver Sick Absences 1-5 Consecutive Days" %}}
+
+### For Caregiver Sick Absences 1-5 Consecutive Days
 
 1. Notify your manager of your absence.
 1. Enter the time away in Workday by selecting the label "Caregiver Sick Time"
 1. Your caregiver sick time will automatically update in Time Off by Deel
 1. If your absence is less than 5 consecutive days, then you do not need to provide documentation (unless your statutory reporting requirements state otherwise)
 
-</details>
+{{% /details %}}
 
-<<details markdown="1">
-<summary>For Caregiver Sick Absences 6+ Consecutive Days</summary>
+{{% details summary="For Caregiver Sick Absences 6+ Consecutive Days" %}}
+
+### For Caregiver Sick Absences 6+ Consecutive Days
 
 Caregiver sick absences that are 6 days or longer are considered a **leave of absence**.
 
@@ -205,7 +212,7 @@ Eligible team members will receive 100% of their weekly wages for up to 25 worki
 
 - For information about attainment, quota, or commissions while on non-parental leave, [this policy](https://internal.gitlab.com/handbook/sales/sales-commission/#leave-of-absences) found in the internal handbook may help. If this doesn't answer your questions or you have specific questions about your scenario, please submit a HelpLab ticket to the sales commission team directly, as they administer the Sales Incentives policies that apply to commission eligible team members on a leave of absence.
 
-</details>
+{{% /details %}}
 
 ## Bereavement
 
@@ -217,18 +224,18 @@ At GitLab, we understand that losing a loved one is one of life's most challengi
 
 Bereavement leave at GitLab falls under our Flexible PTO framework, allowing team members to take the time they need when faced with a loss. This benefit is available to all team members on their first day of work.
 
-<<details markdown="1">
-<summary>Key Principles</summary>
+{{% details summary="Key Principles" %}}
 
 - **Flexible Duration**: There is no set limit on bereavement days. We recognize that grief is unique to each person and situation. You can take bereavement continuously or intermittently.
 - **Inclusive Approach**: We don't restrict or tier leave based on relationship to the deceased. This includes loss of pregnancy (birthing and non-birthing parents), family members, friends, colleagues, and pets.
 - **Manager Coordination**: As with all time off at GitLab, team members should coordinate with their manager about their needs and coverage plans.
 - **Confidentiality**: Details shared about a loss will be treated with strict confidentiality and respect.
 
-</details>
+{{% /details %}}
 
-<<details markdown="1">
-<summary>Request Process</summary>
+{{% details summary="Request Process" %}}
+
+### Request Process
 
 We realize that advance notice may not always be possible in these circumstances. You should notify your manager as soon as you're able and enter dates in Workday when you can.
 
@@ -241,33 +248,37 @@ We realize that advance notice may not always be possible in these circumstances
 **No Documentation Required:**
 At GitLab, we trust our team members. We do not require documentation or proof of loss to access bereavement leave (unless required by local/statutory law). This approach builds trust and supports team members during vulnerable times.
 
-</details>
+{{% /details %}}
 
-<<details markdown="1">
-<summary>Pay and Benefits</summary>
+{{% details summary="Pay and Benefits" %}}
+
+### Pay and Benefits
 
 - **Compensation**: Team members receive 100% of their weekly wages during bereavement leave
 - **Benefits Continuation**: GitLab maintains your access to group benefits during leave, subject to benefit plan terms and local legislation
 - **Health Insurance**: Coverage continues on the same terms as active employment, with team members responsible for their premium contributions.
 
-</details>
+{{% /details %}}
 
-<<details markdown="1">
-<summary>Leave Extensions</summary>
+{{% details summary="Leave Extensions" %}}
+
+### Leave Extensions
 
 If your bereavement leave exceeds 25 calendar days, please reach out to your manager, People Business Partner, and the Absence Management Team at leaves@gitlab.com for an extension.
 
-</details>
+{{% /details %}}
 
-<<details markdown="1">
-<summary>Coordination with Other Leaves</summary>
+{{% details summary="Coordination with Other Leaves" %}}
+
+### Coordination with Other Leaves
 
 Bereavement leave may run concurrently with or be supplemented by other job-protected or income-replacement leave as required by applicable laws.
 
-</details>
+{{% /details %}}
 
-<<details markdown="1">
-<summary>Support Resources</summary>
+{{% details summary="Support Resources" %}}
+
+### Support Resources
 
 GitLab provides several resources to support team members experiencing grief:
 
@@ -276,7 +287,7 @@ GitLab provides several resources to support team members experiencing grief:
 - **Life Insurance Support**: Review your location's resources for support that might be offered
 - **Peer Support**: Optional connection with other team members who have experienced similar losses
 
-</details>
+{{% /details %}}
 
 ## Volunteer
 
@@ -284,15 +295,16 @@ GitLab provides several resources to support team members experiencing grief:
 
 GitLab encourages team members to volunteer within their community to take care of others. Volunteer time-off at GitLab falls under our Flexible PTO framework, allowing team members to take time off to support causes that matter to you and your personal commitment to GitLab’s values such as diversity, inclusion and belonging.
 
-<<details markdown="1">
-<summary>Request Process</summary>
+{{% details summary="Request Process" %}}
+
+### Request Process
 
 1. **Notify Your Manager**: Discuss and coordinate time-off with your manager in alignment with our Flexible PTO policy, providing as much notice as possible, but at least twice as many days as your planned time off (e.g., 6 business days notice for 3 days off).
 1. **Document in Workday**: You can enter Volunteer time directly into the Workday app, or through the Workday Slack integration.
       - Select the day(s) you need to take > Click “Time-Off” > Click “Volunteer” > Optional: add a comment > Click “Submit”
 1. **Create a Coverage Plan**: Arrange appropriate coverage for your responsibilities, set expectations around communication during your absence, plan for your return to work.
 
-</details>
+{{% /details %}}
 
 ### Discover GitLab’s Volunteering Opportunities with GiveLab
 
@@ -306,17 +318,19 @@ GiveLab is GitLab’s Team Member Volunteer Program! Read more about how to get 
 
 GitLab will provide leave for any active team member who receives an official summons or court order to participate in judicial, administrative, or quasi-judicial proceedings, including, but not limited to, serving as a juror or a witness and who must take time off of work because of it, provided the team member gives reasonable notice to the company of the requirement to appear in the proceeding and as required by applicable law.
 
-<<details markdown="1">
-<summary>Eligibility & Entitlement</summary>
+{{% details summary="Eligibility & Entitlement" %}}
+
+### Eligibility & Entitlement
 
 This benefit is available to all team members on their first day of work.
 
 Team members on an authorized Leave for Legal Civic Obligations are eligible to pay for up to the equivalent of 25 full working days of such leave, unless otherwise provided by applicable law. Pay for this leave is not available for days when the team member otherwise would not be required to work, regardless of whether the applicable judicial body is in session. Pay for this leave is paid at the eligible team members usual rate of pay based on a regularly scheduled workday.
 
-</details>
+{{% /details %}}
 
-<<details markdown="1">
-<summary>Request Process</summary>
+{{% details summary="Request Process" %}}
+
+### Request Process
 
 1. **Notify Your Manager**: Inform your manager as soon as you receive a summons. Discuss the potential duration and impact on your work responsibilities.
 1. **Document in Workday**: You can enter Jury Duty directly into the Workday app, or through the Workday Slack integration.
@@ -326,25 +340,28 @@ Team members on an authorized Leave for Legal Civic Obligations are eligible to 
 
 We realize in some cases a 30-day notice period may not be possible. In these situations, you should notify your manager as soon as possible and enter the dates in Workday when you can. Please note that for audit and compliance purposes, all team members are required to use Workday as the single source of truth to accurately track and communicate all time off.
 
-</details>
+{{% /details %}}
 
-<<details markdown="1">
-<summary>Required Documentation</summary>
+{{% details summary="Required Documentation" %}}
+
+### Required Documentation
 
 A team member who has been summoned for a judicial proceeding is required to advise their supervisor of the summons or subpoena as soon as is practical after receiving it and to provide the supervisor with a copy of the summons or subpoena. No Legal Civic Proceeding Leave of Absence will be authorized until a copy of the summons is submitted.
 
-</details>
+{{% /details %}}
 
-<<details markdown="1">
-<summary>Pay while on Jury Duty</summary>
+{{% details summary="Pay while on Jury Duty" %}}
+
+### Pay while on Jury Duty
 
 Eligible team members will receive 100% of their weekly wages through paid leave unless the absence for civil legal proceedings exceeds 25 working days. If the absence exceeds 25 working days, the Absence Management will review the case and follow-up with team members on an individual basis.
 
-</details>
+{{% /details %}}
 
-<<details markdown="1">
-<summary>Coordination with other Leaves</summary>
+{{% details summary="Coordination with other Leaves" %}}
+
+### Coordination with other Leaves
 
 This paid leave will run concurrently with or be supplemented by other forms of job-protected or income-replacement leave, depending on eligibility as required by law where applicable.
 
-</details>
+{{% /details %}}
