@@ -232,7 +232,7 @@ GitLab plans to continue to iterate on fertility benefits as we evaluate and enh
 
 ## Parental Leave
 
-GitLab's paid Parental Leave is available for any active team member (regardless of gender) who becomes a parent through childbirth or adoption while working at GitLab. This benefit is available to all team members on their first day of work, as long as their child was born or newly adopted during their employment at GitLab.
+[GitLab's paid Parental Leave](/handbook/people-group/time-off-and-absence/leave-types/#gitlab-parental-leave) is available for any active team member (regardless of gender) who becomes a parent through childbirth or adoption while working at GitLab. This benefit is available to all team members on their first day of work, as long as their child was born or newly adopted during their employment at GitLab.
 
 ### Return-to-work Resources
 

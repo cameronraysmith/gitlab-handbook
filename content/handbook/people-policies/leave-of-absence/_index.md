@@ -33,8 +33,8 @@ This page is designed to educate our team members about the different GitLab-spe
 
 ### Parental Leave
 
-GitLab's paid Parental Leave is for any team member (regardless of gender) who becomes a parent through child birth or adoption.  To learn more about our Parental Leave policy and eligibility requirements, please refer to the [Parental Leave](/handbook/total-rewards/benefits/general-and-entity-benefits/#parental-leave) section in our handbook.
+GitLab's paid Parental Leave is for any team member (regardless of gender) who becomes a parent through child birth or adoption.  To learn more about our Parental Leave policy and eligibility requirements, please refer to the [Parental Leave](/handbook/people-group/time-off-and-absence/leave-types/#gitlab-parental-leave) section in our handbook.
 
 ### Military Leave
 
-GitLab is committed to protecting the rights of team members absent from work due to military leave. To learn more about this Policy, please refer to the Miliary Leave section in our handbook.
+GitLab is committed to protecting the rights of team members absent from work due to military leave. To learn more about this Policy, please refer to the [Miliary Leave](/handbook/people-group/time-off-and-absence/leave-types/#military-leave) section in our handbook.
