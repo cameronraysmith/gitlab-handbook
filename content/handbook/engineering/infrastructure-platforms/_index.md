@@ -44,7 +44,7 @@ flowchart LR
     I --> TS[Tenant Scale]
     click TS "/handbook/engineering/infrastructure-platforms/tenant-scale/"
 
-    PRODENG --> Networking & Incident Management
+    PRODENG --> NIM[Networking & Incident Management]
     click Foundations "/handbook/engineering/infrastructure-platforms/production-engineering/networking-and-incident-management/"
     PRODENG --> Runners[Runners Platform]
     click Runners "/handbook/engineering/infrastructure-platforms/production-engineering/runners-platform/"
