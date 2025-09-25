@@ -146,7 +146,7 @@ GitLab understands there are extenuating circumstances that can occur. In the in
 
 - The team member should notify their manager about the situation, should a period of unavailability be a foreseen possibility.
 - The team member and manager should consider exchanging cell phone numbers to stay in contact as much as possible in the case that the situation should escalate. If you are based in different countries, consider ensuring you and your manager both have an app that facilitates international communication (ex. Whatsapp, Zalo, etc.). If costs are incurred when trying to contact your manager, this can be considered a business expense and can be submitted for reimbursement through [Navan Expense](/handbook/finance/expenses/).
-- Consider leveraging GitLab's flexible [time off policy](/handbook/people-group/paid-time-off/) to take the time you need.
+- Consider leveraging GitLab's flexible [time off policy](/handbook/people-group/time-off-and-absence/time-off-types/) to take the time you need.
 
 #### Examples of Potential Extenuation Circumstances
 
@@ -228,7 +228,7 @@ GitLab strives to maintain a workplace that is free from illegal use, possession
     - Encourage consultation with our employee assistance programs.
 1. What are we doing to get there?
     - Talk about mental health issues and ideas in the #mental_health_aware Slack channel.
-    - GitLab would also like to encourage GitLab team members to take [time off](/handbook/people-group/paid-time-off/) to properly take care of themselves. We encourage the team to go to yoga, take a long lunch, or anything else in their day to day life that assists in their mental and emotional well-being.
+    - GitLab would also like to encourage GitLab team members to take [time off](/handbook/people-group/time-off-and-absence/time-off-types/) to properly take care of themselves. We encourage the team to go to yoga, take a long lunch, or anything else in their day to day life that assists in their mental and emotional well-being.
     - In addition to our current EAP programs available for employees, we encourage GitLab team members to take a look at these [Resources for Employees](https://www.workplacestrategiesformentalhealth.com/topic/Resources-for-employees) for insight into reclaiming well-being at work, off work, and return to work.
     - We believe that our values and culture lends itself to being able to discuss mental health open and honestly without being stigmatized, but let's work together to make it even more inclusive. For example, Finding the right words:
         - "How can we help you do your job?"
@@ -237,7 +237,7 @@ GitLab strives to maintain a workplace that is free from illegal use, possession
         - "It's always OK to ask for help."
         - "It's hard for me to understand exactly what you're going through, but I can see that it's distressing for you."
 
-        For additional information, please see the Mental Wellness Services offered through [Modern Health](/handbook/total-rewards/benefits/modern-health/) and tips on [Leading Through Adversity](/handbook/leadership/managing-conflict/leading-through-adversity/). Additionally, team members should learn to [recognize burnout](/handbook/people-group/paid-time-off/#recognizing-burnout) and to [prevent it](https://about.gitlab.com/blog/2022/05/03/preventing-burnout-a-managers-toolkit/).
+        For additional information, please see the Mental Wellness Services offered through [Modern Health](/handbook/total-rewards/benefits/modern-health/) and tips on [Leading Through Adversity](/handbook/leadership/managing-conflict/leading-through-adversity/). Additionally, team members should learn to [recognize burnout](/handbook/people-group/time-off-and-absence/time-off-types/) and to [prevent it](https://about.gitlab.com/blog/2022/05/03/preventing-burnout-a-managers-toolkit/).
 
 Any questions or concerns? Please feel free to contact the People Operations team via HelpLab.
 
@@ -246,7 +246,7 @@ Any questions or concerns? Please feel free to contact the People Operations tea
 - [Backgound Screenings](/handbook/people-group/contracts-probation-periods/#background-screenings)
 - [Contracts, Background Screenings, Probation Periods, and PIAA](/handbook/people-group/contracts-probation-periods/#piaa-proprietary-information-and-assignment-agreement)
 - [Outside Employment and Activities](/handbook/people-group/contracts-probation-periods/#outside-employment-paid-or-unpaid-projects-and-potentially-conflicting-activities)
-- [Paid Time Off](/handbook/people-group/paid-time-off/)
+- [Paid Time Off](/handbook/people-group/time-off-and-absence/time-off-types/)
 - [General Benefits](/handbook/total-rewards/benefits/general-and-entity-benefits/)
 - [Leave of Absence](/handbook/people-policies/leave-of-absence/)
 - [Return of Property](/handbook/people-group/offboarding/#returning-property-to-gitlab)
