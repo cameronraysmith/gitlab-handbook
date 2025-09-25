@@ -132,12 +132,6 @@ Below are the dates for the FY26-Q4 promotion cycle:
 
 Note: All dates are subject to minor adjustments. Any changes will be communicated in advance.
 
-#### Manager Enablement Sessions (People Manager Pivotal Moments Series)
-
-As part of our new People Manager Pivotal Moments series, the Talent Management & Development team will host specialized sessions focusing on those critical interactions that define your effectiveness as a leader. To support the promotion cycle, these sessions will help managers gain confidence in handling any promotion conversation scenario that comes their way, transforming discussions into opportunities for building trust and driving development.
-
-- Enablement sessions will be available in August - session dates and sign-ups to come
-
 ### FY27-Q2 (May 1)
 
 Status: Dates are to be determined and posted.  Check back!
