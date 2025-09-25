@@ -35,7 +35,7 @@ This group is open to all members of the GitLab community.
 
 ## Executive Sponsors
 
-- [Sherida McMullan](/handbook/company/team/#sheridam)
+- [Amie Bright](/handbook/company/team/#amiebright)
 
 ## Member Involvement
 
