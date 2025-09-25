@@ -9,12 +9,12 @@ description:
 
 ### Overview
 
-GitLab offers a Flexible PTO policy that empowers team members to take the time they need while ensuring business continuity. This policy reflects our values of transparency, collaboration, and GitLab's overall Philosophy to Time Away from Work.
+GitLab offers a Flexible PTO policy that empowers team members to take the time they need while ensuring business continuity. This policy reflects our values of transparency, collaboration, and GitLab's overall [Philosophy to Time Away from Work](/handbook/people-group/time-off-and-absence/time-away-philosophy/#gitlabs-philosophy-to-time-away-from-work).
 
 - Our Flexible PTO policy means that as long as you have coordinated with your manager about your planned time off and made a coverage plan, you are free to take PTO.
 - GitLab does not set a specific limit on the amount of PTO a team member can take per year. However, for time off exceeding 25 consecutive calendar days (including weekends and holidays), special permission is required from your Manager, People Business Partner, and the Absence Management Team at leaves@gitlab.com.
 - All team members are encouraged to take adequate time off to recharge.
-- Team members are not allowed to substitute PTO for sick time. If taking time off for medical needs or sick time, whether physical or mental-health-related, please follow our Sick Time Policy.
+- Team members are not allowed to substitute PTO for sick time. If taking time off for medical needs or sick time, whether physical or mental-health-related, please follow our [Sick Time Policy](/handbook/people-group/time-off-and-absence/time-off-types/#sick-time).
 - We strongly recommend taking at least two consecutive weeks of time off and at minimum 25 days total throughout the year.
 
 ### PTO Protocols (Planning and Coordination)
@@ -31,13 +31,13 @@ GitLab offers a Flexible PTO policy that empowers team members to take the time 
 1. You can enter PTO directly into the Workday app, or through the Workday Slack integration. 
 2. Select the day(s) you want to take > Click “Time-Off” > Click “Paid Time Off” > Optional: add a comment > Click “Submit”
 
-**Important**: All team members must log their time away in Workday. To read more about the Workday Module, please refer to: Workday: Single Source of Truth for Absence.
+**Important**: All team members must log their time away in Workday. To read more about the Workday Module, please refer to: [Workday: Single Source of Truth for Absence](/handbook/people-group/time-off-and-absence/time-away-philosophy/#workday-single-source-of-truth-for-absence).
 
 ***Help! I made a mistake and need to make edits, now what?*** Team members can edit future-dated time off entries and any entries made up to 30 days in the past. Older entries will require a submission to the People Connect team via HelpLab.
 
 ### How to Prepare for PTO
 
-Please read the Communicating (& Preparing for) Planned Time Away page. Managers may have additional action-items review/complete before going on PTO, please visit the Manager Toolkit page.
+Please read the [Communicating (& Preparing for) Planned Time Away](/handbook/people-group/time-off-and-absence/time-away-philosophy/#communicating--preparing-for-planned-time-away) page. Managers may have additional action-items review/complete before going on PTO, please visit the [Manager Toolkit](https://theloop.gitlab.com/site/5ea8f77b-a0c3-4983-ba40-1463a96d8e21/page/772afb15-974d-4798-a383-fd7b49ca724d).
 
 ### Global Statutory Requirements
 
@@ -76,7 +76,7 @@ For a general list of public holidays by country, follow these steps:
 1. You can enter Public Holidays directly into the Workday app, or through the Workday Slack integration.
 2. Select the day(s) you wish to observe as a public holiday > Click “Time-Off” > Click “Public Holiday” > Optional: add a comment > Click “Submit”
 
-**Important**: All team members must log their time away in Workday. To read more about Workday, please refer to: Workday: Single Source of Truth for Absence.
+**Important**: All team members must log their time away in Workday. To read more about Workday, please refer to: [Workday: Single Source of Truth for Absence](/handbook/people-group/time-off-and-absence/time-away-philosophy/#workday-single-source-of-truth-for-absence).
 
 {{% /details %}}
 
@@ -86,7 +86,7 @@ For a general list of public holidays by country, follow these steps:
 
 ***Help! I’m receiving an error message, what does this mean?***
 
-- All team members will see public holiday balance accrual in Workday. If you encounter an error when trying to submit a Public Holiday it is likely because you have met that limit. If you’d still like to have that day off, please utilize GitLab’s Flexible PTO policy.
+- All team members will see public holiday balance accrual in Workday. If you encounter an error when trying to submit a Public Holiday it is likely because you have met that limit. If you’d still like to have that day off, please utilize GitLab’s [Flexible PTO policy](/handbook/people-group/time-off-and-absence/time-off-types/#flexible-paid-time-off-pto).
 - Public Holidays will be listed in Workday with a length of 1 day. You cannot take partial public holidays.
 
 ***I still have questions related to public holidays and/or how to categorize my time off, who can I ask?*** Please submit your question to the People Operations team via HelpLab. 
@@ -103,7 +103,7 @@ GitLab's sick time policy supports team members who need time away to recover fr
 
 - Sick time refers to time away needed to recover from short-term illness or for preventative care.
 - This includes personal illness (such as COVID-19, cold/flu, menstrual pain, surgery).
-- ***But what if I need to care for an ill family member?*** Please follow the Caregiver Sick Time Policy.
+- ***But what if I need to care for an ill family member?*** Please follow the [Caregiver Sick Time Policy](/handbook/people-group/time-off-and-absence/time-off-types/#caregiver-sick-time).
 - Except where required by applicable local law, GitLab’s sick time does not get paid out in case of termination, nor does it reduce your final paycheck in case of a negative balance. 
 
 ### Sick Time Eligibility and Coverage
@@ -120,7 +120,7 @@ GitLab's sick time policy supports team members who need time away to recover fr
 
 ### For Sick Absences 1-5 Consecutive Days
 
-1. Notify your manager of your absence. Please note that you do not need to disclose any medical information (more information on communicating illness-related absence below).
+1. Notify your manager of your absence. Please note that you do not need to disclose any medical information (more information on [communicating illness-related absence](/handbook/people-group/time-off-and-absence/time-off-types/#communicating-illness-related-leave) below).
 1. Enter the time away in Workday by selecting the label "Out Sick"
 1. Your sick time will automatically update in Time Off by Deel
 1. If your absence is less than 6 consecutive days, then you do not need to provide a sick note (unless your statutory reporting requirements state otherwise)

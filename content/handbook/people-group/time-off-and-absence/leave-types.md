@@ -18,7 +18,7 @@ GitLab provides 16 weeks of paid Parental Leave, which must be used prior to the
 - When calculating leave dates, GitLab uses a 1/7 formula (1 week = 7 days), meaning if you return on a Monday, your leave ends on Sunday.
 - If your Parental Leave falls within the 4 scheduled Family and Friends Days, your parental leave will be extended by 4 days.
 - ***FAQ: What happens with public holidays while I'm on Parental Leave?***
-  - GitLab’s Public Holiday policy provides each team member with a public holiday balance to use flexibly to celebrate what’s important to them and must be used within that calendar year. Unused public holidays will not rollover to the next calendar year while on parental leave, unless statutorily required by law.
+  - [GitLab’s Public Holiday](/handbook/people-group/time-off-and-absence/time-off-types/#public-holiday) policy provides each team member with a public holiday balance to use flexibly to celebrate what’s important to them and must be used within that calendar year. Unused public holidays will not rollover to the next calendar year while on parental leave, unless statutorily required by law.
 
 ### Supplement with Paid Time Off
 
@@ -28,7 +28,7 @@ If you need additional time after your Parental Leave:
 - Discuss this with your manager following standard PTO guidelines (double the amount of notice as time requested).
 - Submit PTO dates in Workday by selecting "Paid Time Off" and notify the Absence Management team.
 
-You may not extend paid parental leave through the use of Paid Caregiver Sick Leave, unless you have a family member with a serious health condition.
+You may not extend paid parental leave through the use of Paid [Caregiver Sick Time](/handbook/people-group/time-off-and-absence/time-off-types/#caregiver-sick-time), unless you have a family member with a serious health condition.
 
 ### How to Initiate Your Leave
 
@@ -90,7 +90,7 @@ We realize that advance notice may not always be possible in these circumstances
 
 1. Notify Your Manager: Inform your manager about your need for emergency leave as soon as possible. You only need to share details you're comfortable discussing. You can also work directly with the Absence Management team if you prefer (email leaves@gitlab.com).
 
-- More information about Communicating Unplanned Time Away found here!
+- More information about [Communicating Unplanned Time Away found here](/handbook/people-group/time-off-and-absence/time-away-philosophy/#communicating-unplanned-time-away)!
 
 1. Document in Workday: Enter your emergency leave request through the Workday app or Slack integration:
 
