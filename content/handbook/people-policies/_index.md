@@ -50,9 +50,15 @@ This policy applies to all current team members and candidates for open roles. I
 
 Please report any relationship with a significant other or family member to your People Business Partner, if you find yourself in a reporting relationship with the significant other or family member. Furthermore, if two team members who are in a reporting relationship become significant others or family members in the course of their employment, they should also report the relationship to the People Business Partner. Transfers, promotions, and future work assignments will be made in accordance with all applicable anti-discrimination laws and policies.
 
-## Individuals with Disabilities Policy
+## Global Accessibility and Accommodations Policy
 
-GitLab (“The Company”) complies with all applicable laws, which make it unlawful to discriminate in employment against a qualified individual with a disability. The Company prohibits discrimination against team members and applicants with disabilities in all aspects of employment. Our company’s commitment to this policy includes making reasonable accommodations to otherwise qualified persons with disabilities to enable them to perform the essential functions of their jobs, unless doing so would pose an undue hardship on our business, would pose a direct threat of substantial harm to the team member or others or is otherwise not required by applicable law. GitLab's approach to disability inclusion encompasses both individual accommodations and an ongoing commitment to supporting and improving accessibility.
+### Global Accessibility Definition
+
+Accessibility refers to the design of environments, systems, products, and services so that they can be used by all people — regardless of disability or difference — without the need for adaptation.
+
+**Standard Equipment and Accommodations Framework**
+
+**Standard Equipment:** Available to all team members. This includes ergonomic equipment, adjustable desks, and a standard home office setup accessed through regular processes and budgets. Individualized workplace modifications beyond standard equipment offerings may be provided as a reasonable accommodation/adjustment (see definition below) in accordance with applicable law.
 
 ### Global Reasonable Accommodation/Adjustment Definition
 
@@ -66,7 +72,7 @@ These accommodations are implemented unless they would:
 
 _Note: Specific legal standards for reasonableness vary by country. Please consult with your Team Member Relations Partner for any country-specific queries._
 
-**Global Undue Hardship Definition
+**Global Undue Hardship Definition**
 
 An accommodation request would create an undue hardship (or disproportionate burden) if it would:
 
@@ -76,15 +82,13 @@ An accommodation request would create an undue hardship (or disproportionate bur
 
 This assessment is made through a partnership between the team member, their manager, People Business Partners, Team Member Relations, and Legal, considering the specific essential functions of the role and departmental context.
 
-### Global Accessibility Definition
-
-Accessibility refers to the design of environments, systems, products, and services so that they can be used by all people — regardless of disability or difference — without the need for adaptation.
-
 ### Team Members Requesting Accommodations
 
 Please submit your request for an accommodation by submitting a ticket in HelpLab. Your answers will be viewed only by the Team Member Relations Team (TMR), and only the requested accommodation(s) will be shared with your Manager/PBP as needed.
 
 Team Members are under no obligation to provide GitLab with a diagnosis, but you may be asked questions related to how your condition impacts your ability to perform the essential functions of your job, in accordance with applicable law. The TMR will provide you with any necessary paperwork, and assist you with your request.
+
+**Equipment Procurement:** Any specialized equipment or technology beyond GitLab's standard offerings requires pre-approval before purchase. Equipment purchased without prior approval may not be reimbursed.  All requests can be submitted by opening an Accommodations ticket via HelpLab. 
 
 - [U.S. Specific Policy](/handbook/people-policies/inc-usa/)
 
