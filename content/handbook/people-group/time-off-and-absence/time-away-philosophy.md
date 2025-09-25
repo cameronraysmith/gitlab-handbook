@@ -236,7 +236,7 @@ To see who is out of office:
 
 ### Additional Manager Requirements
 
-As a people manager, you may receive tasks through Workday. If you are going to be away from work for a prolonged period of time, you should set up a delegate in Workday to approve transactions during your absence. Please follow the instructions here, and remember to remove the delegate after returning to work!
+As a people manager, you may receive tasks through Workday. If you are going to be away from work for a prolonged period of time, you should set up a delegate in Workday to approve transactions during your absence. Please follow the instructions [here](https://docs.google.com/document/d/1EJLaFxD2WJbMXxuKkxJESBQ7gNDJ8ClQyJhbXiv2_VU/edit?tab=t.0), and remember to remove the delegate after returning to work!
 
 {{% /details %}}
 
