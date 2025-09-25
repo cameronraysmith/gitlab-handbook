@@ -1,6 +1,6 @@
 ---
 title: Time Off Types
-description:  
+description:  On this page you will find GitLab's time-off policies, including Flexible Paid Time Off (PTO), Public Holidays, Sick Time,  Caregiving Sick Time, Bereavement, Volunteer, and Legal Civic Obligations (Jury Duty).
 ---
 
 ## Flexible Paid Time Off (PTO)

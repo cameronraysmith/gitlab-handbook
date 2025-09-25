@@ -1,6 +1,6 @@
 ---
 title: Leave Types
-description:
+description: On this page you will find GitLab's leave policies, including GitLab Parental Leave, Emergency Leave, Military Leave, Sick Leave, and Caregiving Sick Leave.
 ---
 
 ## GitLab Parental Leave
@@ -139,3 +139,11 @@ When team members return from military service, they will be entitled to return 
 Team members should first review their own country’s Military Leave policies to ensure they are reporting their leave in accordance with any reporting requirements. Whenever possible team members need to provide at least 30 days advance notice by selecting Military Leave under the Leaves dropdown in Workday. GitLab reserves the right to request documentation related to the team member’s Military service. The Absence Management Team will contact you if documentation is needed.
 
 - For any questions about how to initiate a military leave or requests for reinstatement, please contact the Absence Management team by submitting a HelpLab ticket. For GitLab Inc or GitLab Federal team members, please additionally review the [Military Leave policy](/handbook/people-policies/leave-of-absence/us/#us-military-leave).
+
+## Sick Leave
+
+Sick absences that are 6 days or longer are considered a leave of absence. You can read more about this [here](/handbook/people-group/time-off-and-absence/time-off-types/#for-sick-absences-that-exceed-6-consecutive-days).
+
+## Caregiving Sick Leave
+
+Caregiver sick absences that are 6 days or longer are considered a leave of absence. You can read more about this [here](/handbook/people-group/time-off-and-absence/time-off-types/#for-caregiver-sick-absences-6-consecutive-days).

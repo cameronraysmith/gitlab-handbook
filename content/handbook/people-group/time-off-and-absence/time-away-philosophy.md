@@ -1,6 +1,6 @@
 ---
 title: Time Away Philosophy
-description:  
+description:  On this page you will find GitLab’s philosophy to time away from work, communication guidelines, and information about Workday, our primary system for all time away management. 
 ---
 
 ## GitLab's Philosophy to Time Away from Work
