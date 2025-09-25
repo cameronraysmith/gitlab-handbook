@@ -86,7 +86,7 @@ GitLab offers resources related to [Financial Wellness](/handbook/total-rewards/
 
 ## Paid Time Off
 
-GitLab has a "Flexible PTO policy" [time off policy](/handbook/people-group/paid-time-off/) applicable to vacations up to 25 consecutive calendar days off.
+GitLab has a "Flexible PTO policy" [time off policy](/handbook/people-group/time-off-and-absence/time-off-types/) applicable to vacations up to 25 consecutive calendar days off.
 
 ## Growth and Development Fund
 
