@@ -66,7 +66,7 @@ Quarterly planning is used to balance **strategic priorities** with **team capac
 - **Actions:**
   - PMs **regularly update** the [FY26 Dedicated Stage Roadmap Planning spreadsheet](https://docs.google.com/spreadsheets/d/1LLxUPQ5nEaC7J9OcO3TbG1txVOtAQdtqKbkJYa4Jcvk/edit?gid=0#gid=0).
   - Company Interlock process provides top-tier initiatives ([Interlock Tracker](https://docs.google.com/spreadsheets/d/10ZMNCQVhRTbELC1WV4Zme5uEOrmOH3WMqYC1sHdJouw/edit?gid=2120796429#gid=2120796429)).
-  - EA EMs and Chris Balane hold a **weekly Tuesday conversation** to discuss:
+  - EA EMs and PM hold a **weekly Tuesday conversation** to discuss:
     1. Issues-of-the-day
     2. Flags for team awareness
     3. Quarterly planning inputs and updates
@@ -88,8 +88,17 @@ Quarterly planning is used to balance **strategic priorities** with **team capac
   - Async review in the planning issue.
   - Confirm scope, capacity allocation, and commitments.
   - Post summary comment with final decisions, artifacts, and links.
-  - EA EMs and Chris Balane use the **weekly Tuesday conversation** to review outstanding issues, flags, and confirm quarterly decisions.
+  - EA EMs and PM use the **weekly Tuesday conversation** to review outstanding issues, flags, and confirm quarterly decisions.
 - **Deliverables:** Locked-in quarterly plan; planning issue closed.
+
+#### Step 5 – Quarterly Kickoff (Week 1)
+
+- **Owners:** EMs with PM + stakeholders
+- **Actions:**
+  - PM and EMs collaborate on Dedicated Stage Kickoff Presentation (example: [FY26Q3 Dedicated Kickoff](https://docs.google.com/presentation/d/1LBtzebORZ57CGZ6nqJzpF642WPm8iyDmIUU5OV_xjPs/edit?slide=id.g3160fa3b0e2_0_3#slide=id.g3160fa3b0e2_0_3))
+  - PM and EMs fill in previous quarter achievements and next quarter initiatives
+  - PMs and EMs record kickoff video and share with the team
+- **Deliverables:** Quarterly kickoff presentation and recorded video for team alignment
 
 #### Planning Inputs & Sources
 
