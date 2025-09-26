@@ -175,7 +175,7 @@ Please plan your timelines accordingly based on the below SLAs. Keep in mind the
 
 - **Contract Requests:** 3 business days for the FMC to enter into ZIP
 - **Plan to WIP** - 3 business days for the FMC to complete, once the FMM completes the `FMC Checklist` and `Ecosystem Involvement` tasks in the Asana project
-- **Marketing Operations Requests** - [5 business days](/handbook/marketing/marketing-operations/campaign-operations/#slas)
+- **Marketing Operations Requests** - [7 business days](/handbook/marketing/marketing-operations/campaign-operations/#slas)
 
 ### Moving from Plan to WIP
 
@@ -200,6 +200,7 @@ Please plan your timelines accordingly based on the below SLAs. Keep in mind the
 
 - The FMM must fill in and `complete` the `FMC Checklist` task before the FMC will be notified to move the project to WIP.
 - Please always hit the `complete` button for each task, once the task is finished. We have many dependencies built into our Asana template and if you do not `complete` a task, the next steps will not be triggered for other team members.
+- For more information on how the event asset process runs with Marketing Ops, please reference [this page](/handbook/marketing/marketing-operations/campaign-operations/#triage-steps).
 - Please add any appropriate sub-region or country tags to your project. NOTE: The main region categories (AMER, APAC, EMEA, PubSec) will be automatically associated. Many tags are already created in Asana, please utilize these tags and do not edit any existing tags.
   - If you need a new tag created, please request your tag in this [Tag Request Form](https://form.asana.com/?k=iROsm3N8LW4Wb8HY0PFxeQ&d=306855239930259).
 
@@ -246,6 +247,12 @@ Should you come across an account you believe should be owned (or perhaps NOT ow
 1. If more than 10 accounts need updated or if a FMM changes regions, then please open a [sales ops issue](https://gitlab.com/gitlab-com/sales-team/field-operations/sales-operations/-/issues/new?issuable_template=General%20Request) requesting the update be made.
 
 Complete details on how GitLab Sales handles rules of Account Engagement can be [found here](https://internal.gitlab.com/handbook/sales/go-to-market/rules-of-engagement/).
+
+## ROI and Reporting
+
+Regional Marketing utilizes [Tableau](/handbook/enterprise-data/platform/tableau/) for analytics and reporting on events and campaign tactics.
+
+In addition to Tableau, we also utilize numerous saved reports in SFDC under the Regional Marketing folder [here](https://gitlab.lightning.force.com/lightning/r/Folder/00l61000000GAAtAAO/view?queryScope=userFolders).
 
 ## Rescheduling or Canceling Events
 
