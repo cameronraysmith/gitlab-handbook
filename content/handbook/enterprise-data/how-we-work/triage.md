@@ -178,34 +178,6 @@ flowchart TD
     6 --> U
 ```
 
-### Incident
-
-The Data Team follows the [incident definition](/handbook/engineering/infrastructure/incident-management) from Engineering: Incidents are anomalous conditions that result in—or may lead to—service degradation or outages. These events require human intervention to avert disruptions or restore service to operational status.
-
-Service degradation or outages in data can be seen as:
-
-- Data is not available
-- Data is not correct
-- Data is outdated
-- Data leakage
-
-This means the following events (not extensive) are likely to be incidents:
-
-- DBT model failed (and downstream models are skipped)
-- DBT test failure
-- DBT source freshness failure
-- Infrastructural incident (Snowflake not accessible, Tableau not accessible)
-- Data source not available
-- Data pipeline not running
-
-#### Severity
-
-Depending on the nature and impact of the [incident](/handbook/enterprise-data/how-we-work/#incidents) a severity needs to be determined. Currently we don't have a decision matrix in place. To determine the severity, take the following aspects into consideration:
-
-- In case of a data source or data pipeline incident, check the [Data Source Tier](/handbook/enterprise-data/platform/#data-sources).
-- Number of users impacted
-- Impacting Trusted Data models
-
 #### Follow up
 
 - Incidents are always given immediate attention.
