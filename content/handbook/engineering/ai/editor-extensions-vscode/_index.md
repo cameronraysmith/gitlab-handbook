@@ -1,28 +1,15 @@
 ---
-title: "AI-Powered:Editor Extensions Group"
-description: The AI-Powered:Editor Extensions Group is responsible for all product categories that fall under the Editor Extensions group of the AI-Powered stage.
+title: "Editor Extensions: VS Code Group"
+description: We own and maintain code editor extensions for VS Code, WebIDE as well as contributing to the Language Server bringing GitLab’s core features and AI capabilities directly into developer workflows.
 ---
 
-The AI-Powered:Editor Extensions Group is responsible for all aspects of the product categories that fall under the [Editor Extensions group](/handbook/product/categories/#editor-extensions-group) of the [AI-Powered stage](/handbook/product/categories/#ai-powered-stage) of the [DevOps lifecycle](/handbook/product/categories/#devops-stages).
+**Note:** Along with the [Editor Extensions: Multi-Platform](/handbook/engineering/ai/editor-extensions-multi-platform/) team, we are responsible for all aspects of the product categories that fall under the [Editor Extensions group](/handbook/product/categories/#editor-extensions-group) of the [AI-Powered stage](/handbook/product/categories/#ai-powered-stage) of the [DevOps lifecycle](/handbook/product/categories/#devops-stages).
 
 ## Group overview
 
 ### Group members
 
-The Editor Extensions group consists of two Engineering teams in the AI Engineering department:
-
-| Team                       | Engineering Manager                                   | Focus |
-|----------------------------|-------------------------------------------------------|-------|
-| Editor Extensions (Mavryck)     | [Mavryck](/handbook/company/team/#kisha.mavryck)      | VS Code, Web IDE, and supporting features through the Language Server. |
-| Editor Extensions (Amr) | [Amr Elhusseiny](/handbook/company/team/#aelhusseiny) | Multi-platform (IDE and CLI) feature enablement and architecture of Language Server features. |
-
-#### Editor Extensions (Mavryck)
-
 {{< team-by-manager-slug "kisha.mavryck" >}}
-
-#### Editor Extensions (Amr)
-
-{{< team-by-manager-slug "aelhusseiny" >}}
 
 ### Stable counterparts
 
@@ -65,7 +52,7 @@ When the discussion is finished, we stop the recording and stay on the call for 
 
 Editor extensions systems host features and modules owned by different groups.
 
-The [Ownership and Boundaries](/handbook/engineering/ai/editor-extensions/ownership/) page provides clarity and a clear expectation between all parties who author/maintain features in our systems.
+The [Ownership and Boundaries](/handbook/engineering/ai/editor-extensions-vscode/ownership/) page provides clarity and a clear expectation between all parties who author/maintain features in our systems.
 
 ## Group processes
 
