@@ -55,6 +55,8 @@ It’s important to acknowledge that returning to work after Parental Leave can 
 
 About a week before your expected return, the Absence Management team will send you a welcome back email which will share resources and ask you to confirm your return to work date. **Please respond by confirming the date you will return.**
 
+More Return-to-work Resources shared [here](/handbook/total-rewards/benefits/general-and-entity-benefits/#return-to-work-resources).
+
 ### Returning to Work at 50% Capacity
 
 Returning to work after parental leave can be challenging as you balance new family responsibilities while reintegrating into a workplace that has evolved during your absence.
