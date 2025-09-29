@@ -1,6 +1,7 @@
 ---
 title: "Business Continuity Plan"
 controlled_document: true
+tags: security_policy security_policy_cpir
 ---
 
 ## Purpose

@@ -4,6 +4,7 @@ aliases:
 - /handbook/security/software-development-lifecycle-standard
 note: Do not remove alias due to extensive external use where it cannot be updated.
 controlled_document: true
+tags: security_standard security_standard_caplscsi
 ---
 
 ## Purpose

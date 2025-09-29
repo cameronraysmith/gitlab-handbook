@@ -1,6 +1,7 @@
 ---
 title: "Security Third Party Risk Management"
 controlled_document: true
+tags: security_standard security_standard_sasr
 ---
 
 ## GitLab's Integrated Third-Party Risk Management Program

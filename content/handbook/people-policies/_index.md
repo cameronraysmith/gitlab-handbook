@@ -2,6 +2,7 @@
 title: People Policies
 description: "GitLab's People policies support all GitLab team members and ensures their safe and thriving work environment."
 controlled_document: true
+tags: security_policy security_policy_ps
 ---
 
 <!-- markdownlint-disable MD049 -->

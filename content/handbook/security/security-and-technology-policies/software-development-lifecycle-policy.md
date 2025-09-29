@@ -1,5 +1,6 @@
 ---
 title: "Software Development Lifecycle Policy"
+tags: security_policy security_policy_caplscsi
 ---
 
 ## Purpose
