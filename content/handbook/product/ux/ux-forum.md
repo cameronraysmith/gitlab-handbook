@@ -39,7 +39,7 @@ Forums are scheduled every two weeks. They are 60 minutes long to allow up to th
 
 If a speaker can't share on their assigned date, it's their responsibility to make a trade. To make a trade:
 
-- Announce in the `#ux` channel and during the UX weekly call that you'd like to trade.
+- Announce in the `#ux` channel that you'd like to trade.
 - After you identify a trade, make an MR to update the schedule.
 - Ask your Product Design Manager to review and merge.
 
