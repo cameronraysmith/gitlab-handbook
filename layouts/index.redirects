@@ -200,3 +200,6 @@
 
 # Paid Time Off move to Time Off Types - remove 2025-09-24
 /handbook/people-group/paid-time-off/ /handbook/people-group/time-off-and-absence/time-off-types/ 301
+
+# AI Engineering: Split editor extensions team into 2 teams  - remove 2025-12-29
+/handbook/engineering/ai/editor-extensions/ /handbook/engineering/ai/ 301
