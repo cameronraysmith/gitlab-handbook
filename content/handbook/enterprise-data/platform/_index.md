@@ -70,6 +70,7 @@ This document is limited to describe the Data Platform conceptually. There are o
 * [dbt Guide](/handbook/enterprise-data/platform/dbt-guide/)
 * [Enterprise Data Warehouse](/handbook/enterprise-data/platform/edw/)
 * [Data Pump](/handbook/enterprise-data/platform/#data-pump)
+* [Incident Management](/handbook/enterprise-data/data-governance/incident-management/)
 * [Jupyter Guide](/handbook/enterprise-data/platform/jupyter-guide/)
 * [Permifrost](/handbook/enterprise-data/platform/permifrost/)
 * [Python Guide](/handbook/enterprise-data/platform/python-guide/)
@@ -108,7 +109,7 @@ Stitch and Fivetran handle the start of the data pipeline themselves. This means
 Other solutions we use to extract data are:
 
 1. [Meltano](https://internal.gitlab.com/handbook/enterprise-data/platform/Meltano-Gitlab/)
-1. Custom pipelines built in [Python](/handbook/enterprise-data/platform/python-guide/) and orchestrated via [Airflow](/handbook/enterprise-data/platform/infrastructure/#airflow)
+1. Custom pipelines built in [Python](/handbook/enterprise-data/platform/python-guide/) and orchestrated via [Airflow](/handbook/enterprise-data/platform/infrastructure/)
 1. Flows built in Tableau Prep and orchestracted by Tableau Cloud
 1. Snowflake [data share](https://docs.snowflake.com/en/user-guide/data-sharing-intro)
 
