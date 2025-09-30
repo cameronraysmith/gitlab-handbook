@@ -104,48 +104,69 @@ For more information regarding confidentiality levels and compliancy, please vis
 
 [This spreadsheet](https://docs.google.com/spreadsheets/d/10GNnLT1-r_DV8UZQxNA6Iui4N3wm3-3GgH-VEYZi42U/edit?gid=0#gid=0) helps the team track important links for our Regional Marketing process.
 
-## How Regional Marketing utilizes Claude 
+## How Regional Marketing utilizes Claude
 
-[Claude](/handbook/tools-and-tips/ai/claude/) is the GitLab-approved AI tool utilized across the company. Below are just a few ways in which Regional Marketing integrates Claude into our day-to-day business processes. 
+[Claude](/handbook/tools-and-tips/ai/claude/) is the GitLab-approved AI tool utilized across the company. The Regional Marketing team has integrated Claude into daily workflows across several key areas, saving significant time (11.5 to 25.5 hours on the list below) and improving overall work quality. Claude even assisted in tweaking and organizing the details below! 
 
-- Using Claude for venue searches by feeding in all of the event specs and having it research locations ([example here](https://claude.ai/share/c7263ab2-1b2d-4645-a44c-d8bf006a4e17))
-  - TIME SAVINGS: 2+ hours
-- Lead list cleaning, where entries need adjustments to formatting, removing junk data, etc. ([Asana project here](https://app.asana.com/1/306855239930259/project/1209517412144204/overview/1209517533381809)) where MOps is working on one large Claude prompt for all lead lists.
-  - TIME SAVINGS: Depending on the size of the list (30 leads versus 1,000 leads) anywhere from 30 min to 2+ hours
-- Using Claude to evaluate [Tableau](/handbook/enterprise-data/platform/tableau/) reporting for better visibility into ROI and to provide new ideas for strategically implementing company initiatives into our regional event tactics. Claude can also be utilized to create a Markdown file of Tableau's data ([see example here](https://claude.ai/share/9f71d4b8-2f9b-496e-8de0-80915021304d)) to then be transferred to Google sheets for easier filtering and analysing.
-  - TIME SAVINGS: 2+ hours
-- Content creation for event asset copy, as well as general spelling and grammar checks 
-  - TIME SAVINGS: Up to an hour
-- Using Claude to analyze meeting and offsite notes (such as the request for Claude to analyze territory review notes [here](https://claude.ai/share/70a93c4c-06d5-4b6f-9c6e-200844c747b4))
-  - TIME SAVINGS: Up to an hour
-- Using Claude for account research, such as the example the SA team created [here](https://docs.google.com/presentation/d/1xVzH7SLn6WigEkjoY1i94CkPk6bjyC1Am120Ve9SfB8/edit?slide=id.g358e5761807_0_1359#slide=id.g358e5761807_0_1359)
-  - TIME SAVINGS: Up to two hours
-- Using Claude to pull specific information for executive roundtables to provide a structured summary based on company information and attendees (company overview, persona role, opinion on roundtable topic sourced from relevant articles on the web, how GitLab aligns with companies' DevOps and AI strategies, discussion points on data residency, AI regulations, and implementation, etc.)
-  - TIME SAVINGS: Up to two hours
-- Using Claude to help create short fun quiz questions to be used at events. A quiz can be a great way to increase engagement, enhance learning, foster interaction, and create memorable experiences that extend well beyond the event itself. An example here of the prompt and quiz questions [here](https://docs.google.com/document/d/1oWGsV-6nIEJ4psJ3a7v62qu4ywbkHvu-gwvbfbbLcfg/edit?tab=t.8n5nqsxu4dh30)
-  - TIME SAVINGS: Up to an hour
-- Translation support, both for messages and conversations between GitLab and partners and also for first draft of external communications (to then be validated with a native speaker).
-  - TIME SAVINGS: Up to an hour
-- Building project plans with lookback date recommendations ([example here](https://docs.google.com/spreadsheets/d/11MMENu_aKBW6UfFCFrm1DIJmNC_jKfCoG35C3Q-bXP0/edit?gid=0#gid=0)) 
-  - TIME SAVINGS: Up to an hour
-- Personalized outreach where Claude can help craft email sequences for AE outreach that highlights specific pain points and what attendees will gain from each event.
-  - TIME SAVINGS: Up to an hour
-- Asking Claude for the best date/time for in-person events, while avoiding holidays, regional large conferences, and high traffic times. Also used to find the best times to host virtual webinars, yielding maximum attendance.
-  - TIME SAVINGS: Up to an hour, but this example is more about yieling better results overall for the event
-- Highlighting GitLab product knowledge by developing [battle cards](https://docs.google.com/document/d/1cW25Nij1maFLVh0xlwqoaK6tt12O2vE9VWfY0lbOjlo/edit?tab=t.0#heading=h.ommjpx25iz7s) comparing GitLab to competitors, highlighting unique differentiators in the DevSecOps space, etc.
-  - TIME SAVINGS: Up to 2 hours
-- High-level tradeshow research utilizing Claude to analyze the potential customer audience based on the event website information ([example here](https://docs.google.com/document/d/1UIG3732wDiN8X7CDybIHbRbfdBfSNmcqQgLJ6DY-yDE/edit?tab=t.0)) to share with the field and partner sales teams for initial event review.
-  - TIME SAVINGS: Up to an hour
-- GitLab and partner account mapping where the partner provides a list of companies they are planning to target at a joint event, and using Cluade, we can easily map this list with the GitLab FO target account list. Can then provide feedback to the partner for what accounts to focus in on and to invite more decision-makers from these FO accounts.
-  - TIME SAVINGS: Up to an hour
-- Creative partner marketing brainstorming with a new partner by quickly analyzing the partner’s broader technology partnerships and their target industries to better understand their audience ([example here](https://docs.google.com/document/d/1ubKbnBqbfXp62fhn7KeACYnYL4gQTTklZ8RTeS5bstE/edit?tab=t.0)). Note that critical analysis of Claude’s ideas is needed and should always check with ESM and AE teams for accuracy.
-  - TIME SAVINGS: Up to an hour
-- In EMEA, we typically don't recieve registration lists before conferences. While networking portals show all registrants, they're only accessible to registered pass holders and don't allow list exports, making it difficult to share attendee data with AEs and BDRs for outreach. The solution is to save the networking portal pages as PDFs, feed them into Claude, and automatically generate a clean registration list that the team can review ([example here](https://claude.ai/artifacts/e2160dcb-943f-45d7-ac62-39ba6092a56f)). Claude can also be utilized to create a Markdown file of the data to then be transferred to Google sheets for easier filtering and note documentation.
-  - TIME SAVINGS: 30 min
-- Claude can be utilized for customer feedback consolidation and insights. For AWS Summits (and other activities), we were able to gather various feedback docs, notes, and survery results and use Claude to consolidate the information, identify common themes, and provide actionable recommendations for improvements. Claude can also be used to create graphs and slides for visual representations of the feedback (the only drawback is that you can’t easily edit the elements as you can in a Google slide or in Powerpoint).
-  - TIME SAVINGS: Up to 2 hours
-- Recreating documents to fit the requirements of a new event (example of turning [this old sponsorship agreement](https://docs.google.com/document/d/18t5qbAI7EcdLdGZEFHckh5ExTe_fhEOt/edit) into [this new agreement](https://docs.google.com/document/d/1r28vXfPHw2d2xAg7DOxRJLw0DDvcsua2p5gOmYkHZ7M/edit?tab=t.0#heading=h.s7l6zr4s5qo4) by providing Claude with the original template and the newsponsorship prospectus).
-  - TIME SAVINGS: Up to 2 hours
+### Event Planning & Logistics
+
+- **Venue Research**: Search and compare event venues by feeding in all event specs and having Claude research locations ([example](https://claude.ai/share/c7263ab2-1b2d-4645-a44c-d8bf006a4e17))
+  - TIME SAVINGS: 1-2 hours
+- **Event Timing Optimization**: Ask Claude for the best date/time for in-person events while avoiding holidays, regional large conferences, and high traffic times. Also used to find the best times to host virtual webinars, yielding maximum attendance
+  - TIME SAVINGS: 30 minutes to 1 hour
+- **Event Engagement**: Create short fun quiz questions to increase attendee engagement, enhance learning, foster interaction, and create memorable experiences ([example](https://docs.google.com/document/d/1oWGsV-6nIEJ4psJ3a7v62qu4ywbkHvu-gwvbfbbLcfg/edit?tab=t.8n5nqsxu4dh30))
+  - TIME SAVINGS: 30 minutes to 1 hour
+- **Project Planning**: Build project plans with lookback date recommendations ([example](https://claude.ai/share/c7263ab2-1b2d-4645-a44c-d8bf006a4e17))
+  - TIME SAVINGS: 30 minutes to 1 hour
+- **Document Recreation**: Recreate documents to fit new event requirements (example of turning [this old sponsorship agreement](https://claude.ai/share/c7263ab2-1b2d-4645-a44c-d8bf006a4e17) into a new agreement by providing Claude with the original template and the new sponsorship prospectus)
+  - TIME SAVINGS: 1-2 hours
+
+### Data Analysis & List Management
+
+- **Lead List Cleaning**: Clean lead lists where entries need adjustments to formatting, removing junk data, etc. ([Asana project](https://app.asana.com/1/306855239930259/project/1209517412144204/overview/1209517533381809)) - MOps is working on one large Claude prompt for all lead lists
+  - TIME SAVINGS: Depending on the size of the list (30 leads versus 1,000 leads) anywhere from 30 minutes to 2 hours
+- **Tableau Analysis**: Evaluate reporting for better visibility into ROI and generate strategic insights for implementing company initiatives into regional event tactics
+  - TIME SAVINGS: 1-2 hours
+- **Data Transformation**: Create Markdown files of Tableau data ([example](https://claude.ai/share/9f71d4b8-2f9b-496e-8de0-80915021304d)) to transfer to Google Sheets for easier filtering and analysis
+  - TIME SAVINGS: 30 minutes to 1 hour
+- **Registration List Extraction**: In EMEA, conferences typically don't provide registration lists before events. While networking portals show all registrants, they're only accessible to registered pass holders and don't allow list exports. Save networking portal pages as PDFs, feed them into Claude, and automatically generate a clean registration list for the team to review ([example](https://claude.ai/share/c7263ab2-1b2d-4645-a44c-d8bf006a4e17)). Claude can also create a Markdown file of the data to transfer to Google Sheets for easier filtering and note documentation.
+  - TIME SAVINGS: 30 minutes
+- **Customer Feedback Consolidation**: Gather various feedback docs, notes, and survey results from AWS Summits and other activities, consolidate the information, identify common themes, and provide actionable recommendations for improvements. Claude can also create graphs and slides for visual representations (note: elements can't be easily edited as in Google Slides or PowerPoint)
+  - TIME SAVINGS: 30 minutes to 1 hour
+
+### Content Creation & Communication
+
+- **Event Asset Copy**: Generate and refine copy for event materials, as well as general spelling and grammar checks
+  - TIME SAVINGS: 30 minutes to 1 hour
+- **Translation Support**: Translate messages and conversations between GitLab and partners, and create first drafts of external communications (to be validated with a native speaker)
+  - TIME SAVINGS: 30 minutes to 1 hour
+- **Personalized Outreach**: Craft email sequences for AE outreach that highlight specific pain points and what attendees will gain from each event
+  - TIME SAVINGS: 30 minutes to 1 hour
+
+### Strategic Intelligence & Research
+
+- **Meeting Analysis**: Analyze meeting and offsite notes to extract key insights and action items ([example](https://claude.ai/share/70a93c4c-06d5-4b6f-9c6e-200844c747b4))
+  - TIME SAVINGS: 30 minutes
+- **Account Research**: Conduct comprehensive account research using SA team methodologies ([example](https://docs.google.com/presentation/d/1xVzH7SLn6WigEkjoY1i94CkPk6bjyC1Am120Ve9SfB8/edit?slide=id.g358e5761807_0_1359#slide=id.g358e5761807_0_1359))
+  - TIME SAVINGS: 1-2 hours
+- **Tradeshow Research**: Perform high-level tradeshow research by analyzing the potential customer audience based on event website information ([example](https://claude.ai/share/c7263ab2-1b2d-4645-a44c-d8bf006a4e17)) to share with field and partner sales teams for initial event review
+  - TIME SAVINGS: 30 minutes to 1 hour
+- **Product Knowledge**: Develop battle cards comparing GitLab to competitors, highlighting unique differentiators in the DevSecOps space
+  - TIME SAVINGS: 30 minutes to 1 hour
+- **Executive Roundtable Research** Use Claude to pull specific information for executive roundtables and provide structured summaries based on company information and attendees, including:
+  - Company overviews
+  - Persona role analysis
+  - Opinion research on roundtable topics sourced from relevant articles
+  - GitLab alignment with companies' DevOps and AI strategies
+  - Discussion points on data residency, AI regulations, and implementation
+    - TIME SAVINGS: 30 minutes to 1 hour
+
+### Partner Collaboration
+
+- **Account Mapping**: When a partner provides a list of companies they're planning to target at a joint event, use Claude to easily map this list with the GitLab FO target account list. Provide feedback to the partner on what accounts to focus on and invite more decision-makers from these FO accounts
+  - TIME SAVINGS: 30 minutes to 1 hour
+- **Partner Marketing Brainstorming**: Quickly analyze a new partner's broader technology partnerships and their target industries to better understand their audience ([example](https://claude.ai/share/c7263ab2-1b2d-4645-a44c-d8bf006a4e17)). Note: Critical analysis of Claude's ideas is needed and should always be checked with ESM and AE teams for accuracy
+  - TIME SAVINGS: 30 minutes to 1 hour
 
 ## PathFactory
 
