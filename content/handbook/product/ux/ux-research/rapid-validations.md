@@ -1,11 +1,15 @@
 ---
 title: Rapid Validations ("Rapids") 
-description: How *Rapids* work at GitLab
+description: A quick validation method that offers passable confidence when we need to move fast.
 ---
 
 While comprehensive research provides valuable deep insights, teams often need focused validation to maintain velocity and make confident tactical decisions on specific concepts and designs. To address this need, the UX Research team offers *Rapid Validations (or "Rapids")*, a research-led process designed to help teams quickly validate design decisions with real users. 
 
-These streamlined research cycles answer focused questions in around two weeks: *Should we build this? Does our approach make sense? Will users find value?*
+## What are Rapids
+
+Rapids are usually set up for a product domain or an initiative, as a continuously running research programme that runs on a **two weeks** cycle, answering focused questions like: *Should we build this? Does our approach make sense? Will users find value?*
+
+UX Researcher responsible for the product domain or the initiative works with the Product Design Manager, and the Product Manager to assess whether Rapids is needed, and when, based on how fast the team is moving, and how much research is required. Rapids are usually set up when the team needs to adopt a move fast, learn fast delivery model, and paused when the team switch to the plan thoroughly, move deliberately model.
 
 **What are Rapids for?** Quickly test concepts and designs you're unsure about, from early ideas to specific solutions like wireframes, mockups, or prototypes.
 
@@ -14,6 +18,10 @@ These streamlined research cycles answer focused questions in around two weeks: 
 ## What to Expect from Rapids 
 
 Rapids will inform you with quantified scores and qualitative insights around how well your concept or design performs with users, and clear recommendations to help guide your next steps. See report template [here](https://docs.google.com/document/d/1l3GoZslHhSzYBtM1rjMwS4etHsZufVuRvFWPf0aOd78/edit?usp=sharing) (internal link).
+
+### Fast turnaround
+
+It usually takes 2 weeks to go from ideas to insights.
 
 ### Quantified UX Metrics
 
@@ -53,7 +61,9 @@ To make sure your request is a good fit for Rapids and gets prioritized appropri
 
 The UX Research team will schedule your Rapids and inform you of next steps, provide feedback to improve your request, or offer suggestions for alternative research methods if Rapids is not the right fit.
 
-Rapids are a bi-weekly process that starts on Mondays, so make sure you submit your request the week before your tentative Rapids cycle. Earlier submissions are preferred as they allow time for follow-up questions and clarifications.
+Rapids are a **bi-weekly process that starts on Mondays**, so make sure you submit your request the week before your tentative Rapids cycle. Earlier submissions are preferred as they allow time for follow-up questions and clarifications.
+
+Note that for efficiency, each product domain has a default recruitment criteria for their Rapids. If you need different types of participants, it might take longer to schedule your study.
 
 ## How Rapids Work: Who Does What and When
 
