@@ -791,7 +791,7 @@ The [People Operations Specialist](/job-families/people-group/people-operations)
 
 The People Operations Leads will pull a monthly report to check that any qualifying team members did get their Organization Change Checklist is opened.
 
-The [Organization Change Checklist](https://gitlab.com/gitlab-com/people-group/people-operations/employment-templates/-/blob/main/.gitlab/issue_templates/career_mobility.md) will then be created by the People Operations Team member assigned by using the [automated Slack command](/handbook/people-group/engineering/employment-issues/#organization-change-issues) on the effective date or within 3 days after the effective date to allow for the managers to start preparing for the team member's transition.
+The [Organization Change Checklist](https://gitlab.com/gitlab-com/people-group/people-operations/employment-templates/-/blob/main/.gitlab/issue_templates/career_mobility.md) will then be created by the People Operations Team member assigned by using the [automated Slack command](https://theloop.gitlab.com/site/4455aa7f-24d9-41f2-b940-467b54962e4d/page/0fa19bf4-fd6a-41b9-9316-c2dcf3add854) on the effective date or within 3 days after the effective date to allow for the managers to start preparing for the team member's transition.
 
 Important things to ensure:
 

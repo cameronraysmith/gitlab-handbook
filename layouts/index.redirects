@@ -203,3 +203,21 @@
 
 # AI Engineering: Split editor extensions team into 2 teams  - remove 2025-12-29
 /handbook/engineering/ai/editor-extensions/ /handbook/engineering/ai/ 301
+
+# People Group deletes move to Loop - remove 2025-09-26
+/handbook/people-group/engineering/employment-issues/ https://theloop.gitlab.com/site/4455aa7f-24d9-41f2-b940-467b54962e4d/page/0fa19bf4-fd6a-41b9-9316-c2dcf3add854 301
+/handbook/people-group/engineering/miscellaneous/ https://theloop.gitlab.com/site/4455aa7f-24d9-41f2-b940-467b54962e4d/page/0fa19bf4-fd6a-41b9-9316-c2dcf3add854 301
+/handbook/people-group/engineering/nominatorbot/ https://theloop.gitlab.com/site/4455aa7f-24d9-41f2-b940-467b54962e4d/page/0fa19bf4-fd6a-41b9-9316-c2dcf3add854 301
+/handbook/people-group/engineering/offboarding/ https://theloop.gitlab.com/site/4455aa7f-24d9-41f2-b940-467b54962e4d/page/0fa19bf4-fd6a-41b9-9316-c2dcf3add854 301
+/handbook/people-group/engineering/onboarding/ https://theloop.gitlab.com/site/4455aa7f-24d9-41f2-b940-467b54962e4d/page/0fa19bf4-fd6a-41b9-9316-c2dcf3add854 301
+/handbook/people-group/engineering/organization-change/ https://theloop.gitlab.com/site/4455aa7f-24d9-41f2-b940-467b54962e4d/page/0fa19bf4-fd6a-41b9-9316-c2dcf3add854 301
+/handbook/people-group/engineering/ /handbook/people-group/ 301
+/handbook/people-group/engineering/pops-internal-handbook/ /handbook/people-group/ 301
+/handbook/people-group/systems-architecture/ /handbook/people-group/ 301
+/handbook/people-group/tech-stack-guide-workday/ /handbook/people-group/ 301
+/handbook/people-group/engineering/slack-integrations/ https://theloop.gitlab.com/site/4455aa7f-24d9-41f2-b940-467b54962e4d/page/0fa19bf4-fd6a-41b9-9316-c2dcf3add854 301
+/handbook/people-group/engineering/team-pto-calendar/ https://theloop.gitlab.com/site/4455aa7f-24d9-41f2-b940-467b54962e4d/page/0fa19bf4-fd6a-41b9-9316-c2dcf3add854 301
+/handbook/people-group/workday-guide/ https://theloop.gitlab.com/site/4455aa7f-24d9-41f2-b940-467b54962e4d/page/0fa19bf4-fd6a-41b9-9316-c2dcf3add854 301
+/handbook/eba/vp-scheduling/ /handbook/eba/ 301
+/handbook/people-group/employment-branding/awards-process/ /handbook/people-group/employment-branding/ 301
+/handbook/people-group/employment-branding/glassdoor-escalation/ /handbook/people-group/employment-branding/ 301
