@@ -58,6 +58,8 @@ Given that support team has no influence over the process at this point, direct 
 
 **Important:** Do not reset a namespace's `Max Seats` without the necessary approvals in chatter. View this step as waiving trueups, and refer to the sales-ops handbook page [Waived True-Ups: Policy and Approval Requirements](/handbook/sales/field-operations/order-processing/#waived-true-ups-policy-and-approval-requirements)
 
+**For Waived True-Ups of 10 seats or less:** Sales can bypass the True-Up approval process and directly submit a ticket to the Support Super Form using the L&R internal requests option, followed by reset max seats for QSR. When the waived number of seats is specified as <=10, the form field “What is the link to the chatter in SFDC where this was approved?” will be automatically removed, allowing the ticket to be submitted without prior approval.
+
 ### Checking for approvals
 
 In the ticket, follow the URL given as `Chattr link containing approval`.
