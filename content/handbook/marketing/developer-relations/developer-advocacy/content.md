@@ -80,6 +80,7 @@ Product tours are a self-guided journey emphasizing the 'What' of a feature, ski
 | Title | Area | Last updated | DRI |
 |-------|------|--------------|-----|
 | [GitLab Duo Agent Platform](https://dap-demo-hub-dac14a.gitlab.io/) | GitLab Duo Agent Platform | 2025-09-14 | @iganbaruch |
+| [GitLab Duo Self-hosted - japanese](https://gitlab.navattic.com/gitlab-duo-self-hosted-ja) | GitLab Duo Agent Platform | 2025-09-30 | @nakiyama-ext |
 | [GitLab GitLab Duo with Amazon Q - japanese](https://gitlab.navattic.com/duo-with-q-ja) | GitLab Duo Agent Platform | 2025-08-31 | @nakiyama-ext |
 | [Compliance Frameworks](https://gitlab.navattic.com/compliance) | DevSecOps Platform | 2025-01-27 | @iganbaruch |
 | [Compliance Frameworks - Japanese](https://gitlab.navattic.com/compliance-ja) | DevSecOps Platform | 2025-05-27 | @nakiyama-ext |
@@ -89,6 +90,7 @@ Product tours are a self-guided journey emphasizing the 'What' of a feature, ski
 | [Advanced SAST - Japanese](https://gitlab.navattic.com/advanced-sast-ja) | DevSecOps Platform | 2025-08-31 | @nakiyama-ext |
 | [AI Impact analytics - japanese](https://gitlab.navattic.com/ai-impact-ja) | GitLab Duo Agent Platform | 2025-09-01 | @nakiyama-ext |
 | [Value Stream Management](https://gitlab.navattic.com/vsm) | DevSecOps Platform | 2024-06-25 | @iganbaruch |
+| [Value Stream Management - japanese](https://gitlab.navattic.com/vsm-ja) | DevSecOps Platform | 2025-09-30 | @nakiyama-ext |
 | [Interactive infographic](https://tech-marketing.gitlab.io/static-demos/gitlab-infographic.html) | DevSecOps Platform | 2024-03-24 | @iganbaruch |
 | [Resolving vulnerabilities with GitLab Duo (AI)](https://tech-marketing.gitlab.io/static-demos/pt-explain-vulnerability.html) |GitLab Duo Agent Platform | 2024-02-24 | @iganbaruch |
 | [CI/CD Catalog](https://gitlab.navattic.com/cicd-catalog) | CI/CD | 2024-01-24 | @iganbaruch |
