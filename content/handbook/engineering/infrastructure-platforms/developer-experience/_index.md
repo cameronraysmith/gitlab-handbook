@@ -51,6 +51,7 @@ graph TD
     click DE "/handbook/engineering/infrastructure-platforms/developer-experience"
 
     DE --> AP[API]
+    click AP "/handbook/engineering/infrastructure-platforms/developer-experience/api"
     DE --> DA[Development Analytics]
     click DA "/handbook/engineering/infrastructure-platforms/developer-experience/development-analytics"
     DE --> DT[Development Tooling]
