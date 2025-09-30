@@ -294,7 +294,7 @@ solution. Reduce it to its simplest form (see above) and only ship that.
 
 ### Prioritization
 
-See the [Cross-Functional Prioritization page](/handbook/product/cross-functional-prioritization) for more information.
+See the [Cross-Functional Prioritization page](/handbook/product/product-processes/cross-functional-prioritization/) for more information.
 
 #### Prioritization Framework
 
