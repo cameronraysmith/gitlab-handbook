@@ -106,7 +106,7 @@ For more information regarding confidentiality levels and compliancy, please vis
 
 ## How Regional Marketing utilizes Claude
 
-[Claude](/handbook/tools-and-tips/ai/claude/) is the GitLab-approved AI tool utilized across the company. The Regional Marketing team has integrated Claude into daily workflows across several key areas, saving significant time (11.5 to 25.5 hours on the list below) and improving overall work quality. Claude even assisted in tweaking and organizing the details below! 
+[Claude](/handbook/tools-and-tips/ai/claude/) is the GitLab-approved AI tool utilized across the company. The Regional Marketing team has integrated Claude into daily workflows across several key areas, saving significant time (an estimated 11.5 to 25.5 hours based on the list below) and improving overall work quality. Claude even assisted in tweaking and organizing the following examples! 
 
 ### Event Planning & Logistics
 
