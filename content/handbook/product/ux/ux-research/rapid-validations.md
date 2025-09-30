@@ -53,7 +53,7 @@ Go/no-go guidance based on quantified metrics, plus improvement suggestions base
 
 ## How to Request Rapids
 
-To make sure your request is a good fit for Rapids and gets prioritized appropriately, submit it by creating a comment ([template](https://gitlab.com/gitlab-org/ux-research/-/issues/3587#note_2657527091)) on the main epic, stating:
+To make sure your request is a good fit for Rapids and gets prioritized appropriately, submit it by creating a comment on the [main epic](https://gitlab.com/groups/gitlab-org/-/epics/19551) using the [template](https://gitlab.com/gitlab-org/ux-research/-/issues/3587#note_2657527091), ensuring you include:
 
 - Clear description of the design/concept, highlighting 1-3 specific aspects you're unsure about
 - Context: Why does this need validation now? What's driving the urgency?
