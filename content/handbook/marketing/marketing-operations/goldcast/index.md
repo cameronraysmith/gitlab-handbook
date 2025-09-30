@@ -175,29 +175,32 @@ Uploading our own subtitle/caption files [requires reaching out to Support](http
 
 List of sync fields in draft currently. Let MOps know of any more fields to consider. 
 
-| Goldcast Field Name | Marketo Field Name | Update Cadence |
-| ------ | ------ | ------ |
-|   First Name     |   First Name     | Don't update if source is empty |
-|   Last Name     |  Last Name     | Don't update if source is empty |
-| Email| email | Lookup Field |
-|Job Title | Job Title| Don't update if source is empty |
-| Company | Company Name| Don't update if source is empty|
-|City | City| Don't update if source is empty|
-| Country | Country|Don't update if source is empty|
-<!--| State |State |Don't update if source is empty|
-| Data Share Content | Opt-in| Don't update if source is empty |
-|Province|Canadian Province|Don't update if source is empty|
-|State/Territory|Australian State/Territory|Don't update if source is empty|
-| UTM Campaign |original UTM campaign|Only update if target is empty|
-| UTM Campaign | last UTM campaign| Always update|
-| UTM Medium |original UTM medium|Only update if target is empty |
-| UTM Medium |last UTM medium|Always update |
-| UTM Term | original UTM term|Only update if target is empty |
-| UTM Term | last UTM term| Always update |
-| UTM Source |original UTM source|Only update if target is empty |
-| UTM Source |last UTM source|Always update |
-| UTM Content |original UTM content|Only update if target is empty|
-| UTM Content |last UTM content|Always update| -->
+The definition of a `Standard` field vs a `Custom` field is based on what fields are out of the box within Goldcast. Fields labeled as `Standard` have been synced at the instance level, but `Custom` fields are synced on the form object. This means any new forms created that exist outside of the form library will need to have their `Custom` fields synced to Marketo by MOps.
+
+Forms within Goldcast's "form library" are all designed to support UTM parameters and Google Analytics IDs.
+
+| Goldcast Field Name | Marketo Field Name | Update Cadence | Custom or standard field?|
+| ------ | ------ | ------ | ------ |
+|   First Name     |   First Name     | Always update | Standard |
+|   Last Name     |  Last Name     | Always uodate | Standard |
+| Email| email | Lookup Field | Standard |
+|Job Title | Job Title| Only update if target is empty | Standard |
+| Company | Company Name| Only update if target is empty|Standard |
+|City | City| Only update if target is empty|Standard |
+| Country | Country|Only update if target is empty|Standard |
+| State |State |Only update if target is empty|Standard |
+|Province|Canadian Province|Don't update if source is empty| Custom |
+|Australian State/Territory|Australian State/Territory|Only update if target is empty| Custom |
+| UTM Campaign |original UTM campaign|Only update if target is empty|Standard |
+| UTM Campaign | last UTM campaign| Always update|Standard |
+| UTM Medium |original UTM medium|Only update if target is empty |Standard |
+| UTM Medium |last UTM medium|Always update |Standard |
+| UTM Source |original UTM source|Only update if target is empty |Standard |
+| UTM Source |last UTM source|Always update |Standard |
+| UTM Content |original UTM content|Only update if target is empty|Standard |
+| UTM Content |last UTM content|Always update|Standard |
+| UTM Partner ID|lastCRMPartnerID|Always update|Standard |
+| GACLIENTID__c| GACLIENTID__c| Only update if target is empty |Custom |
 
 ## Event Tags
 
