@@ -1,6 +1,7 @@
 ---
 title: Access Requests (ARs)
 controlled_document: true
+tags: security_standard security_standard_acia
 ---
 
 Access Requests are owned by the IT team, while onboarding, offboarding and internal transition requests are owned by the People Operations Team. 

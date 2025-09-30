@@ -2,6 +2,7 @@
 title: "GitLab Offboarding Standards"
 description: "Offboarding process and steps on the backend"
 controlled_document: true
+tags: security_standard security_standard_ps
 ---
 
 ## Purpose

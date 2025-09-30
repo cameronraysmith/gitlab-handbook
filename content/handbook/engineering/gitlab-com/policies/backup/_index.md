@@ -2,6 +2,7 @@
 title: "Backups of GitLab.com"
 description: "This policy specifies requirements for backups of GitLab.com"
 controlled_document: true
+tags: security_policy security_policy_caplscsi
 ---
 
 ## Purpose

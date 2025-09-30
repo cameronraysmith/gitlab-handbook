@@ -2,6 +2,7 @@
 title: "GitLab Internal Acceptable Use Policy"
 description: "This policy specifies requirements related to the use of GitLab computing resources and data assets"
 controlled_document: true
+tags: security_policy security_policy_caplscsi
 ---
 
 ## Purpose

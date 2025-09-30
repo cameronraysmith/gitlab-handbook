@@ -1,6 +1,7 @@
 ---
 title: "Information Security and Artificial Intelligence Management System"
 controlled_document: true
+tags: security_policy security_policy_caplscsi
 ---
 
 ### Purpose

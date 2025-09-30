@@ -3,6 +3,7 @@ title: "Security Incident Response Guide"
 description: " "
 weight: 20
 controlled_document: true
+tags: security_standard security_standard_cpir
 ---
 
 ## Purpose
