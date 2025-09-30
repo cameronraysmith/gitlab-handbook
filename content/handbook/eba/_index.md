@@ -144,7 +144,7 @@ Please remember to reach out to the EBA of the executive you need to schedule fo
 
 <p class="h4"><a href="/handbook/eba/e-group-scheduling/">Scheduling with the E-Group</a></p>
 
-<p class="h4"><a href="/handbook/eba/vp-scheduling/">Scheduling with VPs or Directors</a></p>
+<p class="h4"><a href="/handbook/eba/">Scheduling with VPs or Directors</a></p>
 
 ## What to expect when joining a meeting with E-Group
 

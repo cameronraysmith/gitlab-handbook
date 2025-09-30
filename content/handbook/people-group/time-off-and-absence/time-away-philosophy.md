@@ -201,7 +201,7 @@ Google Calendar Sync: Time away entries flow into Time Off by Deel and sync with
 
 - Calendar invites are sent to managers to track team absences (based on calendar dates, not adjusted for timezones).
 - Managers can decline and manually create correct calendar entries without affecting the time off request.
-- More information is available on the [Team PTO Calendar handbook page](/handbook/people-group/engineering/team-pto-calendar/).
+- More information is available on the [Team PTO Calendar handbook page](https://theloop.gitlab.com/site/4455aa7f-24d9-41f2-b940-467b54962e4d/page/0fa19bf4-fd6a-41b9-9316-c2dcf3add854).
 
 {{% /details %}}
 

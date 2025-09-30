@@ -298,7 +298,7 @@ CXC contracts are issued on a yearly basis, with contracts expiring after one ye
 - Once signed, CXC will send the renewed contract to People Operations.
 - The People Operations Team member uploads the renewed contract to the team member's Workday Contracts & Changes folder and [updates Workday](https://docs.google.com/document/d/1qnRUH2vkBGDi1hWnpGjvfF0G1GvfZLVHUVFuKeu9vKI/edit?usp=sharing) to reflect the new contract.
 
-Standard practice is to automatically renew CXC contracts. The [offboarding process](/handbook/people-group/engineering/offboarding/) will apply should a team member be terminated voluntarily or involuntarily.
+Standard practice is to automatically renew CXC contracts. The [offboarding process](https://theloop.gitlab.com/site/4455aa7f-24d9-41f2-b940-467b54962e4d/page/0fa19bf4-fd6a-41b9-9316-c2dcf3add854/) will apply should a team member be terminated voluntarily or involuntarily.
 
 ## GitLab Inc Best Practices
 
