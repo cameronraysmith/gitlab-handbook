@@ -191,10 +191,6 @@ The retrospective is an event held at the end of each quarter, used to discuss w
 - Discuss what went well and what can be improved on.
 - Communicate any process changes, etc.
 
-### Iteration Changelogs
-
-At the end of every iteration we run a scheduled pipeline job that generates a [changelog for the Buyer Experience repository](https://gitlab.com/gitlab-com/marketing/digital-experience/buyer-experience/-/blob/main/CHANGELOG.md). It shows all the changes made to the project with semantic commits.
-
 ## **FAQ:**
 
 ### Iteration boards
