@@ -79,7 +79,7 @@ GitLab.com services emit network, system, and application logs, which are then s
 
 Logs are stored in a short-term and long-term storage, with their own respective retention policies:
 
-- short-term storage: 7 days
+- short-term storage: 30 days
 - long-term storage: 365 days
 
 Logs in short-term storage are used to actively monitor application activity, spam events, transient errors, system and network authentication
