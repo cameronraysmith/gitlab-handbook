@@ -43,6 +43,8 @@ If a speaker can't share on their assigned date, it's their responsibility to ma
 - After you identify a trade, make an MR to update the schedule.
 - Ask your Product Design Manager to review and merge.
 
+**Live presentation is required**. Please do not record your topic in advance. The value of UX Forums comes from real-time discussion, the ability for attendees to ask questions and engage directly with you about your work, and the opportunity to share your work live with team members. Since we work remotely, these forums are one of the few occasions for this kind of direct interaction.
+
 {{% include "includes/product/ux-forum-schedule.md" %}}
 
 <a href="https://gitlab.com/-/ide/project/gitlab-com/content-sites/handbook/edit/main/-/assets/includes/product/ux-forum-schedule.md" class="btn btn-primary">Update schedule</a>
