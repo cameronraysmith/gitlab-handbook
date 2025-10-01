@@ -18,6 +18,12 @@ Before promoting a rotation on the Pilot Program to 24x7 coverage, sign-off is r
 
 To initiate onboarding of a new Tier 2 team, follow the guidelines in [Tier 2 Oncall Onboarding](/handbook/engineering/infrastructure/incident-management/tier2-oncall-onboarding)
 
+## Slack Channels
+
+There is currently a single Slack channel for all on-call related discussions. This channel is used for trading shifts and arranging coverage, as well as questions and escalations. When onboarding, new engineers and schedule owners should join or be added to `#on-call-general`. 
+
+We will be monitoring the traffic level in this channel during the pilot program and if there is too much traffic, we may split it into smaller channels focused on individual teams.
+
 ## Expectations for rotation owners
 
 - Maintain a 24/7/365 rotation with reliable coverage across time zones (24x5 for pilot rotations)
