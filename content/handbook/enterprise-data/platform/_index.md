@@ -355,42 +355,51 @@ If a user was created in Snowflake either before the implementation of SCIM via 
 
 ### Provisioning Additional Access
 
-When a user needs a role , i.e `analyst_core` role beyond the standard `snowflake_analyst` or `snowflake_analyst_safe` roles, this needs to go through Permifrost and so `roles.yml` must be updated.
+When a user needs a role , i.e `analyst_core` role beyond the standard `snowflake_analyst` or `snowflake_analyst_safe` roles, this needs to go through permifrost and so [`roles.yml`](https://gitlab.com/gitlab-data/snowflake-permissions/-/blob/main/roles.yml) must be updated. Please refer to our [Snowflake Permissions Paradigm](/handbook/enterprise-data/platform/#snowflake-permissions-paradigm) for more information about how we use permifrost.
 
-There are two ways to do this, via CI job, and Manual Approach.
+<details><summary>instructions</summary>
 
-#### CI Job Approach
+**Step 1: Check current access state:**
 
-1. **Run CI jobs** following the [MR template](https://gitlab.com/gitlab-data/snowflake-permissions/-/blob/main/.gitlab/merge_request_templates/snowflake_provisioning.md)
-2. After the two CI jobs complete, **add the extra role**, i.e `analyst_core` to the user in `roles.yml`
+Check to see if the user is already provisioned via permifrost by searching for the username in [`roles.yml`](https://gitlab.com/gitlab-data/snowflake-permissions/-/blob/main/roles.yml).
+If the username is not present in `roles.yml`, you will likely need to create the role and maybe the user in Snowflake.
 
-If you use the CI job approach, you will not have to worry about whether or not the user exists in `roles.yml` and in Snowflake.
-
-#### Manual Approach (Alternative)
-
-<details><summary>Click to expand</summary>
-
-If you prefer to handle this outside of CI jobs, you'll need to determine the current state first:
-
-**Step 1: Check if user exists:**
-
-This query should tell you if the user exists, and also how it was created:
+This state can be verified in Snowflake using the following query, which will return a row for the user and the user role in Snowflake if they exist.
 
 ```sql
-SELECT name, created_on, deleted_on, disabled, owner
+SET username = 'username';
+SELECT
+ 'user' AS record,
+ name, created_on,deleted_on,
+ disabled, owner
 FROM SNOWFLAKE.ACCOUNT_USAGE.users
-WHERE LOWER(name) IN 'username';
+ WHERE LOWER(name) IN ($username)
+UNION
+SELECT
+  'role' AS record,
+  name, created_on, deleted_on,
+  null AS disabled, owner
+FROM SNOWFLAKE.ACCOUNT_USAGE.ROLES
+WHERE LOWER(name) IN ($username);
 ```
 
 **Step 2: Handle accordingly based on user's current state:**
 
-* **User created via Permifrost/Security Admin:** Just add the extra role to `roles.yml`
-* **User created via Okta:** Add user + extra role to `roles.yml` + create just the role in Snowflake
-* **User never provisioned:** Add user + extra role to `roles.yml` + create user and role in Snowflake
+* ***State:* User already exists in `roles.yml`:**
+  * Update [`roles.yml`](https://gitlab.com/gitlab-data/snowflake-permissions/-/blob/main/roles.yml) with the additional roles and/or permissions needed in accordance with our [Snowflake Permissions Paradigm](/handbook/enterprise-data/platform/#snowflake-permissions-paradigm)
+* ***State:* User exists in Snowflake, but needs a [user role](/handbook/enterprise-data/platform/#user-roles) created for `roles.yml`:**
+  * Add the user role to [snowflake-infrastructure/infra/roles.tf](https://gitlab.com/gitlab-data/snowflake-infrastructure/-/blob/main/infra/roles.tf)
+  * Update [`roles.yml`](https://gitlab.com/gitlab-data/snowflake-permissions/-/blob/main/roles.yml) with the additional roles and/or permissions needed in accordance with our [Snowflake Permissions Paradigm](/handbook/enterprise-data/platform/#snowflake-permissions-paradigm)
+* ***State:* User does not exist in Snowflake:**
+  * Create user in Snowflake
+    * The requesting user can do this step themselves via Lumos
+    * sometimes it's easier in bulk requests for the provisioner to do this. options include:
+      * via CI job `👥 users_snowflake_provisioning_snowflake`
+      * manually using snowflake commands
+  * Add the user role to [snowflake-infrastructure/infra/roles.tf](https://gitlab.com/gitlab-data/snowflake-infrastructure/-/blob/main/infra/roles.tf)
+  * Update [`roles.yml`](https://gitlab.com/gitlab-data/snowflake-permissions/-/blob/main/roles.yml) with the additional roles and/or permissions needed in accordance with our [Snowflake Permissions Paradigm](/handbook/enterprise-data/platform/#snowflake-permissions-paradigm)
 
 </details>
-
-**Important:** All extra roles must always be added to `roles.yml` (Permifrost), regardless of the approach used.
 
 ### Additional Access Reminders
 
