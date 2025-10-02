@@ -438,6 +438,8 @@ We provide reports on status of GitLab Dedicated to meet Top Cross-Functional In
 
 ### Backlog Refinement
 
+> **Note:** Epic backlog refinement is integrated into the [Environment Automation team's Quarterly Planning Process](environment-automation/#quarterly-planning-process) and occurs during **Step 4 (Weeks -2 to -1)** prior to each quarter.
+
 Prior to the start of a new quarter, the team will spend time refining the Epic backlog. This process will be led by the EM + PM, who will go through the Epics targeted for the upcoming quarter (according to the [roadmap](https://about.gitlab.com/direction/gitlab_dedicated/#roadmap)) and ensure each Epic contains the following information (pulling in different stakeholders to help fill in the details as necessary):
 
 - MVC Scope
