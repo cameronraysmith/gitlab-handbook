@@ -2,7 +2,9 @@
 title: "Security Awareness Training Standard"
 description: "Security Training Standard"
 controlled_document: true
-tags: security_standard security_standard_at
+tags:
+  - security_standard
+  - security_standard_at
 ---
 
 ## Purpose

@@ -1,7 +1,9 @@
 ---
 title: "GitLab Audit Logging Policy"
 controlled_document: true
-tags: security_policy security_policy_au
+tags:
+  - security_policy
+  - security_policy_au
 ---
 
 ## Purpose

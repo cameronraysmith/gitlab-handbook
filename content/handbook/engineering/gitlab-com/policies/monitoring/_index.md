@@ -2,7 +2,9 @@
 title: "Monitoring of GitLab.com"
 description: "This policy specifies requirements for monitoring of GitLab.com"
 controlled_document: true
-tags: security_policy security_policy_caplscsi
+tags:
+  - security_policy
+  - security_policy_caplscsi
 ---
 
 ## Purpose

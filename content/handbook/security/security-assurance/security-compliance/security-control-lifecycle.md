@@ -1,7 +1,9 @@
 ---
 title: "GCF Security Control Lifecycle"
 controlled_document: true
-tags: security_policy security_policy_caplscsi
+tags:
+  - security_policy
+  - security_policy_caplscsi
 ---
 
 ## Process Overview

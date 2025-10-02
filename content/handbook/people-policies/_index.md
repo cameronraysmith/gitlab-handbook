@@ -2,7 +2,9 @@
 title: People Policies
 description: "GitLab's People policies support all GitLab team members and ensures their safe and thriving work environment."
 controlled_document: true
-tags: security_policy security_policy_ps
+tags:
+  - security_policy
+  - security_policy_ps
 ---
 
 <!-- markdownlint-disable MD049 -->
@@ -89,7 +91,7 @@ Please submit your request for an accommodation by submitting a ticket in HelpLa
 
 Team Members are under no obligation to provide GitLab with a diagnosis, but you may be asked questions related to how your condition impacts your ability to perform the essential functions of your job, in accordance with applicable law. The TMR will provide you with any necessary paperwork, and assist you with your request.
 
-**Equipment Procurement:** Any specialized equipment or technology beyond GitLab's standard offerings requires pre-approval before purchase. Equipment purchased without prior approval may not be reimbursed.  All requests can be submitted by opening an Accommodations ticket via HelpLab. 
+**Equipment Procurement:** Any specialized equipment or technology beyond GitLab's standard offerings requires pre-approval before purchase. Equipment purchased without prior approval may not be reimbursed.  All requests can be submitted by opening an Accommodations ticket via HelpLab.
 
 - [U.S. Specific Policy](/handbook/people-policies/inc-usa/)
 

@@ -1,6 +1,9 @@
 ---
 title: "GitLab Teleport Access Policy"
-tags: security_policy security_policy_au security_policy_acia
+tags:
+  - security_policy
+  - security_policy_au
+  - security_policy_acia
 ---
 
 ## Purpose
