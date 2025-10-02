@@ -106,7 +106,7 @@ For more information regarding confidentiality levels and compliancy, please vis
 
 ## How Regional Marketing utilizes Claude
 
-[Claude](/handbook/tools-and-tips/ai/claude/) is the GitLab-approved AI tool utilized across the company. The Regional Marketing team has integrated Claude into daily workflows across several key areas, saving significant time (an estimated 11.5 to 25.5 hours based on the list below) and improving overall work quality. Claude even assisted in tweaking and organizing the following examples! 
+[Claude](/handbook/tools-and-tips/ai/claude/) is the GitLab-approved AI tool utilized across the company. The Regional Marketing team has integrated Claude into daily workflows across several key areas, improving overall work quality and saving significant time (an estimated 11.5 to 25.5 hours for various campaign types based on the below list, and Regional Marketing has already run over 213 events in FY26 H1). Claude even assisted in refining and organizing the following examples! 
 
 ### Event Planning & Logistics
 
@@ -581,9 +581,19 @@ If you would like to order an item(s) from the [GitLab Swag Shop](https://shop.g
 
 ## AMER Badge Process
 
-### Self-Serve Badges
+### Self-serve Badges
 
 For details regarding this process, please visit our Events Page [here](/handbook/marketing/events/#amer-field-marketing-badge-and-event-check-in-process).
+
+### Vendor-created Badges
+
+Boston Business Printing has been approved by Procurement. Badges can be paid for with your Navan card and appropriate event Allocadia ID.
+
+Bill Joseph  
+Boston Business Printing  
+Phone (617) 482-7955  
+www.bostonbusinessprinting.com  
+info@bostonbusinessprinting.com   
 
 ## Regional Marketing Fedex Account
 
