@@ -476,22 +476,22 @@
 /content/handbook/resellers/ @ecepulis
 /content/handbook/resellers/training.md @ecepulis @isteward
 /content/handbook/sales/ @isteward
-/content/handbook/sales/account-planning/ @lschoenfeld @monicaj @isteward
+/content/handbook/sales/account-planning/ @lschoenfeld @isteward @danielhaden
 /content/handbook/sales/build-value-with-customers.md @isteward
 /content/handbook/sales/club/ @kdemarest @kagarrett
 /content/handbook/sales/command-of-the-message/ @isteward @bill_staples
 /content/handbook/sales/commercial/ @bcaller @MDines @isteward @staylor35
 /content/handbook/sales/commissions/ @isteward
 /content/handbook/sales/faq-from-prospects.md @isteward
-/content/handbook/sales/field-communications/ @monicaj @shannonthompson
-/content/handbook/sales/field-communications/gitlab-highspot/ @monicaj
+/content/handbook/sales/field-communications/ @shannonthompson @danielhaden
+/content/handbook/sales/field-communications/gitlab-highspot/ @danielhaden
 /content/handbook/sales/field-operations/ @isteward
 /content/handbook/sales/field-operations/channel-operations/ @leework
 /content/handbook/sales/field-operations/customer-success-operations/ @isteward
-/content/handbook/sales/field-operations/field-enablement/ @aileenlu @monicaj
+/content/handbook/sales/field-operations/field-enablement/ @aileenlu @danielhaden
 /content/handbook/sales/field-operations/gtm-resources/ @isteward
 /content/handbook/sales/field-operations/order-processing.md @jrabbits
-/content/handbook/sales/field-operations/release-schedule.md @monicaj
+/content/handbook/sales/field-operations/release-schedule.md @danielhaden
 /content/handbook/sales/field-operations/sales-operations/ @isteward
 /content/handbook/sales/field-operations/sales-operations/deal-desk.md @jrabbits
 /content/handbook/sales/field-operations/sales-strategy/ @isteward
@@ -502,32 +502,32 @@
 /content/handbook/sales/insidesales.md @isteward
 /content/handbook/sales/it-agility-director-interview.md @isteward
 /content/handbook/sales/manager-operating-rhythm/ @isteward
-/content/handbook/sales/manager-operating-rhythm/enterprise-sales.md @monicaj
+/content/handbook/sales/manager-operating-rhythm/enterprise-sales.md @danielhaden
 /content/handbook/sales/meddppicc.md @jblevins608
-/content/handbook/sales/negotiate-to-close.md @monicaj
+/content/handbook/sales/negotiate-to-close.md @danielhaden
 /content/handbook/sales/onboarding/ @jblevins608
-/content/handbook/sales/playbook/ @monicaj
-/content/handbook/sales/prospecting.md @monicaj @isteward
+/content/handbook/sales/playbook/ @danielhaden
+/content/handbook/sales/prospecting.md @isteward @danielhaden
 /content/handbook/sales/public-sector.md @isteward
-/content/handbook/sales/qbrs/ @shannonthompson @monicaj
+/content/handbook/sales/qbrs/ @shannonthompson @danielhaden
 /content/handbook/sales/qualification-questions.md @isteward
 /content/handbook/sales/readmes/ @isteward
 /content/handbook/sales/revenue-programs.md @bill_staples
-/content/handbook/sales/sales-google-groups/ @monicaj @shannonthompson
-/content/handbook/sales/sales-meetings.md @monicaj @isteward
+/content/handbook/sales/sales-google-groups/ @shannonthompson @danielhaden
+/content/handbook/sales/sales-meetings.md @isteward @danielhaden
 /content/handbook/sales/sales-operating-procedures/ @isteward
 /content/handbook/sales/sales-renewal-process.md @isteward
 /content/handbook/sales/sales-term-glossary/ @isteward
 /content/handbook/sales/selling-professional-services.md @isteward
-/content/handbook/sales/shadow-program.md @monicaj @isteward
+/content/handbook/sales/shadow-program.md @isteward @danielhaden
 /content/handbook/sales/sop.md @jrabbits
 /content/handbook/sales/tam.md @isteward
 /content/handbook/sales/territories/ @lschoenfeld @isteward
 /content/handbook/sales/territories/latam.md @disastor @ricardoamarilla
-/content/handbook/sales/territory-planning.md @monicaj @isteward
+/content/handbook/sales/territory-planning.md @isteward @danielhaden
 /content/handbook/sales/training/ @jblevins608
 /content/handbook/sales/training/customer-success-skills-exchange.md @pdaliparthi @isteward
-/content/handbook/sales/training/field-certification/ @pdaliparthi @monicaj
+/content/handbook/sales/training/field-certification/ @pdaliparthi @danielhaden
 /content/handbook/sales/training/field-functional-competencies.md @isteward
 /content/handbook/sales/training/sales-enablement-sessions/ @jblevins608
 /content/handbook/sales/training/sko/ @kdemarest @kagarrett
