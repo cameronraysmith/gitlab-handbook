@@ -40,6 +40,52 @@ Once you have access please take the following steps:
 
 ### Best Practices
 
+#### Sequence Naming Convention
+
+- Department
+  - Sales
+  - SD
+  - RM
+  - All Field
+- Inbound or Outbound
+  - IB
+  - OB
+- High Touch or Low Touch
+  - HT
+  - LT
+- Region
+  - Global
+  - AMER
+  - APJ
+  - EMEA
+  - PubSec
+- Team 
+  - EAST
+  - SEUR
+  - META
+  - LATAM
+- Description/Motion
+  - Trial 
+  - Contact Request
+  - Overage 
+  - Google Cloud Follow Up
+  - GitHub Takeout
+- Language
+  - ESP
+  - FR
+  - GER
+  - JP
+  - KOR
+  - PT
+
+**Examples:**
+
+- SD IB LT EMEA Content GER
+- SD OB HT Global CE User
+- Sales Global PIpeGen Day #PGDay
+
+**All Sales Dev Team Members must use this naming convention in their Sequences**
+
 #### Sequence Settings to Check
 
 - Make sure email tracking is enabled on all email steps 
