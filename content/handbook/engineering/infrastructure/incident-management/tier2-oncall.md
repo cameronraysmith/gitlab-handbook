@@ -4,7 +4,7 @@ title: Tier 2 On-Call
 
 The Tier-2 SME On-Call program enhances incident response by establishing a second tier of specialized support. Subject Matter Experts (SMEs) provide domain-specific knowledge to help resolve complex incidents faster, improve MTTR (Mean Time To Recover), and increase ownership and accountability for service reliability.
 
-## Pilot Program
+## Pilot Program (24x5 Coverage)
 
 Tier 2 was introduced at GitLab in 2025. The target for the program is to provide 24/7/365 coverage but in practise many teams are not set up for this coverage.
 
@@ -46,6 +46,27 @@ To initiate onboarding of a new Tier 2 team, follow the guidelines in [Tier 2 On
 - You can take breaks during your shift. You need to ensure that you are able to acknowledge a page within 15 minutes and be back at your desk shortly thereafter.
 - If you are assigned a shift an you can no longer take it, it is your responsibility to find cover. Use your team's slack channel and notify your rotation leader that you are looking for cover.
 - If a personal emergency happens during your shift, in your message to your manager that you will be away you should let them know that you are on-call for this rotation. The manager will take responsibility for finding you cover.
+
+## How can teams participate in Tier 2 when they don't have enough team members?
+
+If your team is too small to sustain an on-call rotation, we can use a Best Effort Rotation in it's place.
+
+Best Effort Rotations are normally used when urgent response is not required. However, this is the most reasonable alternative to help when we have a small team.
+
+With a Best Effort Rotation:
+
+1. There is no set on-call rotation (team members are not on-call).
+2. When there is an escalation to this group, every team member in that region is paged.
+3. If you are paged, there is an expectation that you will make your best effort to respond to the page.
+4. Conversely, Tier 1 rotations will make their best effort to only escalate in dire circumstances.
+5. Unanswered pages revert back to Tier 1. 
+
+If you want to use a Best Effort Rotation, you need to [create an issue for tracking](https://gitlab.com/gitlab-com/gl-infra/production-engineering/-/issues/new?description_template=onboarding-best-effort-rotation). Please include:
+
+1. The participants for this rotation
+2. The location of the participants
+3. Why you are choosing a Best Effort Rotation
+4. How you are preparing to elevate your rotation to 24x5 and what timeframe you expect for this
 
 ## When does Tier 2 get paged?
 
