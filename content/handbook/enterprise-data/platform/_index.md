@@ -19,7 +19,7 @@ Contributing to GitLab's Data Platform is easy and using the platform is intuiti
 
 ### Is Reliable
 
-The data plaform along with the data it delivers is consitent in availability and accuracy
+The data platform along with the data it delivers is consistent in availability and accuracy
 
 * All breaking changes are testable in Dev and/or Staging Environments
 * Automated tests are implemented at every stage of the data delivery process
@@ -29,7 +29,7 @@ The data plaform along with the data it delivers is consitent in availability an
 
 The Data Platform doesn't put people at risk
 
-* Data is only accisible to those authorized by documented approvals
+* Data is only accessible to those authorized by documented approvals
 * The GitLab data team will stick with the [Principle of Least Privilege](https://internal.gitlab.com/handbook/security/access-management-standard/#principle-of-least-privilege) regarding the authorization and authentication
 
 ### Is Maintainable
@@ -268,6 +268,56 @@ to the new structure:
 
 ### Snowflake support portal access
 
+**Prerequisites:**
+
+* Team member must have a verified email address in Snowflake
+* Email verification can be completed via Settings → My Profile in Snowsight
+
+**Access Options:** 
+
+There are three privilege levels for support portal access:
+
+* `MANAGE ORGANIZATION SUPPORT CASES` - View and manage all support cases across the organization
+* `MANAGE ACCOUNT SUPPORT CASES` - View and manage all support cases for the account
+* `MANAGE USER SUPPORT CASES` - View and manage cases opened by the user themselves
+
+**Access Policy:**
+
+Always start with MANAGE USER SUPPORT CASES for individual requests. Higher access levels (MANAGE ACCOUNT or MANAGE ORGANIZATION SUPPORT CASES) require a business justification showing why individual-level access is insufficient.
+
+**Granting Access:**
+
+Only `ACCOUNTADMIN` can grant MANAGE ACCOUNT SUPPORT CASES or MANAGE USER SUPPORT CASES privileges.
+Only `ORGADMIN` can grant MANAGE ORGANIZATION SUPPORT CASES privilege.
+
+Execute the appropriate grant statement:
+
+-- MANAGE USER SUPPORT CASES
+
+```SQL
+USE ROLE ACCOUNTADMIN;
+GRANT MANAGE USER SUPPORT CASES ON ACCOUNT TO ROLE <role_name>;
+```
+
+-- MANAGE ACCOUNT SUPPORT CASES
+
+```SQL
+USE ROLE ACCOUNTADMIN;
+GRANT MANAGE ACCOUNT SUPPORT CASES ON ACCOUNT TO ROLE <role_name>;
+```
+
+-- MANAGE ORGANIZATION SUPPORT CASES 
+
+```SQL
+USE ORGADMIN;
+GRANT MANAGE ORGANIZATION SUPPORT CASES ON ACCOUNT TO ROLE <role_name>;
+```
+
+<role_name> :- This is individual role. Note, users in Snowflake via Okta don't have an user role.
+
+**First-Time Access:**
+When accessing Support for the first time, users must select "Enable Support" in Snowsight.
+
 To get access to snowflake support portal, please follow the below steps.
 
 * When you are in your [Snowsight](https://docs.snowflake.com/en/user-guide/ui-snowsight) instance, open your account (bottom-left corner) and go to the Support option
@@ -301,7 +351,7 @@ Snowflake can be used to perform analyses on the data that is available by writi
 
 ## Additional Access
 
-If a user was created in Snowflake either before the implementation of SCIM via Lumos & okta or if access beyond the default `snowflake_analyst` and `snowflake_analyst_safe` is needed, including the creation of a dev database needed for contrubuting to our dbt project, then please use an  [Access Request](https://gitlab.com/gitlab-com/team-member-epics/access-requests) documenting the level of access required.
+If a user was created in Snowflake either before the implementation of SCIM via Lumos & okta or if access beyond the default `snowflake_analyst` and `snowflake_analyst_safe` is needed, including the creation of a dev database needed for contributing to our dbt project, then please use an  [Access Request](https://gitlab.com/gitlab-com/team-member-epics/access-requests) documenting the level of access required.
 
 ### Provisioning Additional Access
 
@@ -1345,17 +1395,20 @@ To decrease dbt runtime and enhance the efficiency of Snowflake's computing and 
 The deduplication framework consists of two main components:
 
 1. **Airflow**: Airflow consists of 3 deduplication DAG's:
- i. Deduplication DAG for gitlab.com incremental extract `t_deduplication_gitlab_com_incremental`
- ii. Deduplication Staging DAG for gitlab.com scd (full) extract `t_deduplication_gitlab_db_scd`
- iii. Deduplication SCD DAG for CusotmerDot SCD extract.`t_gitlab_customers_db_dbt`
- Since we maintain the list of the tables, we extract data in the manifest file as part of gitab_data_extract pipeline. Airflow relies on the exact source of truth to get the list of the tables for which it has to run the deduplication logic.The DAG is scheduled to run weekly.
 
-2. **Snowflake**: In Snowflake, the following activities are carried out:
- i. Backup tables are created using Snowflake `clone` command with timestamp suffixes in the `TAP_POSTGRES_BKP` schema inside of the RAW database.
- ii. A `temporary` table is created with a deduplicated dataset using a `GROUP BY` clause to eliminate duplicates while retaining the most recent records and managing special columns like `_uploaded_at` and `_task_instance`. The deduplication logic selects all unique rows from the table.
- iii. The temporary tables are swapped with the original tables, while maintaining current grants and permissions.
- iv. Temporary tables are dropped after a successful swap.
- v. Delete the backup table older than 7 days.
+   * Deduplication DAG for gitlab.com incremental extract `t_deduplication_gitlab_com_incremental`
+   * Deduplication Staging DAG for gitlab.com scd (full) extract `t_deduplication_gitlab_db_scd`
+   * Deduplication SCD DAG for CustomerDot SCD extract.`t_gitlab_customers_db_dbt`
+
+   Since we maintain the list of the tables, we extract data in the manifest file as part of gitlab_data_extract pipeline. Airflow relies on the exact source of truth to get the list of the tables for which it has to run the deduplication logic. The DAG is scheduled to run weekly.
+
+1. **Snowflake**: In Snowflake, the following activities are carried out:
+
+   * Backup tables are created using Snowflake `clone` command with timestamp suffixes in the `TAP_POSTGRES_BKP` schema inside of the RAW database.
+   * A `temporary` table is created with a deduplicated dataset using a `GROUP BY` clause to eliminate duplicates while retaining the most recent records and managing special columns like `_uploaded_at` and `_task_instance`. The deduplication logic selects all unique rows from the table.
+   * The temporary tables are swapped with the original tables, while maintaining current grants and permissions.
+   * Temporary tables are dropped after a successful swap.
+   * Delete the backup table older than 7 days.
 
 ## <i class="fas fa-chart-bar fa-fw -text-orange"></i>Visualization
 
