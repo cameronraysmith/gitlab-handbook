@@ -509,6 +509,8 @@ and follow the included directions.
 
 - [Stage Group dashboard on Grafana](https://dashboards.gitlab.net/d/stage-groups-composition_analysis/stage-groups-group-dashboard-secure-composition-analysis?orgId=1)
 - [Continuous Vulnerability Scanning (background processing on the gitlab.com rails platform)](https://log.gprd.gitlab.net/app/r/s/OBQOB)
+- [Dependency Scanning SBOM scan API](https://log.gprd.gitlab.net/app/r/s/fhYY5)
+- [Dependency Scanning analyzers metrics](https://10az.online.tableau.com/#/site/gitlab/workbooks/3648287/views)
 
 ## Runbooks
 
