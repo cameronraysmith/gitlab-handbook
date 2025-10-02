@@ -49,14 +49,7 @@ TBA
 
 ## Team members
 
-Engineering Manager: Paul Phillips (@pjphillips)
-
-| S.No |                    |
-|------|-------------------------|
-| 1    | Richard Chong (@richard.chong)   |
-| 2    | Sanad Liaquat (@sliaquat)    |
-| 3    | Sofia Vistas (@svistas)      |
-| 4    | Alberto Bignotti (@abignotti)      |
+{{< team-by-manager-slug manager="pjphillips" team="Feature Readiness(.*)" >}}
 
 ## Working with us
 
