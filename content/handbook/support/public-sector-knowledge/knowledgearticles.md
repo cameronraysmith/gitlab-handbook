@@ -4,12 +4,12 @@ description: GitLab Public Sector Knowledge Base
 ---
 
 The knowledge base (KB) is a repository of solutions to commonly-encountered problems, created and maintained by Support Engineers (SE).
-The knowledge base turns the effort used to solve a single ticket for one customer into a public resource for all GitLab users.
+The knowledge base turns the effort used to solve a single ticket for one customer into a trusted resource.
 
 **Knowledge base articles can be found here**
 
+- [US Public Sector support knowledge base](https://federal-support.gitlab.com/hc/en-us/sections/29015014994068-Knowledge-Base)
 - [Global support knowledge base](https://support.gitlab.com/hc/en-us/sections/15215649512604-Knowledge-Base)
-- [US Government support knowledge base](https://federal-support.gitlab.com/hc/en-us/sections/29015014994068-Knowledge-Base)
 
 **Benefits**:
 
@@ -35,7 +35,7 @@ The knowledge base turns the effort used to solve a single ticket for one custom
 - **Always be iterating.** The Knowledge Base is as much for us as for our customers. We review and update knowledge as we use and reuse it.
   - Reuse is Review: We improve the quality of our knowledge by always iterating.
 
-## How Knowledge Articles differ from GitLab docs
+## How Knowledge Articles differ from docs
 
 The Knowledge Base and our product documentation are both key elements of GitLab's digital support experience that serve different needs.
 See [examples and learn more here](../knowledge-base/docs-vs-kb/)
@@ -66,7 +66,7 @@ Knowledge articles help users to do tasks, get answers to questions and fix issu
 
 Creating a clear, well-written knowledge article empowers customers to solve issues on their own and helps Support Engineers quickly access accurate, consistent information. Knowledge articles build trust and ensure reliable, repeatable support experiences.
 
-We use *types* of knowledge to efficiently provide the information for our end users. This includes:
+We use *types* of knowledge to efficiently provide the information. This includes:
 
 - How-To
 - Break/Fix
@@ -75,11 +75,11 @@ We use *types* of knowledge to efficiently provide the information for our end u
 
 ## When to create a knowledge article
 
-In short, you should create an article when someone will benefit from the information.
+You should create an article when someone will benefit from the information.
 
 Some questions to consider:
 
-- Will it help customers find information quickly?
+- Will it help someone find information quickly?
 - Does it answer a common question / issue?
 - Does it document a repeatable way to do something?
 - Will it help a customer get what they need without Support intervention?
@@ -89,8 +89,9 @@ Some questions to consider:
 ## What can be / should be part of a Knowledge Article?
 
 - Overview
-- Workarounds, Root Cause, Issue
-- Videos (Link to video)
+- Step by Step Procedures
+- Workarounds, Root Cause
+- Videos (Link to videos)
 - Screenshots (be careful to refrain from adding screenshots of personal identifiable information)
 - References (be careful not to use internal links if the article is external)
 
@@ -102,8 +103,6 @@ A list of available training can be found in [Knowledge Base Training Resources]
 
 We use **ZenDesk** to create, modify, and  publish knowledge base articles.
 Follow the [training to create a knowledge article](https://docs.google.com/document/d/1zEJHhkIxdhYFnOEJrzw3uinXhrvKtvA17Gn7AmZR9yg/edit?tab=t.0#heading=h.4d11fzkgmi1w) in ZenDesk.
-
- **Note**: Knowledge Articles for US Gov | Federal are created in the **US Gov Zendesk Instance**. Follow the same process as Global
 
 If you are NOT a ZenDesk User, and want to create a knowledge article, you can do so externally!  Follow the process below.
 
@@ -136,7 +135,7 @@ Note: Knowledge base articles are dynamically suggested to a user while submitti
 
 ### Roles and Permissions
 
-There are three roles: Support Engineer, Knowledge Champion and Knowledge Admin.
+There are four roles for Knowledge: 
 
 - **Knowledge Contributors**: Create, update and use KB articles in tickets.
 - **Technical Reviewers**: Will review an article for technical accuracy before it is published.
@@ -147,12 +146,12 @@ Most Knowledge Base tasks are performed within the Zendesk platform (Support and
 
 Please see the  [Knowledge Roles Permissions, and Responsibilities](/handbook/support/knowledge-base/knowledge-roles/) page for more information.
 
-### Knowledge Contributors
+**Knowledge Contributors**
 
 Everyone can contribute to knowledge! The most important thing is to capture the knowledge you've created while solving a problem.
 The review process will ensure the content is technically accurate and clear.
 
-### Technical Reviewers
+**Technical Reviewers**
 
 There will be Support Engineers and Support Managers trained as technical reviewers for knowledge articles across the globe.
 
@@ -171,7 +170,7 @@ Technical Reviewers are expected to:
 - Identify trends and opportunities from reporting.
 - Provides feedback for knowledge articles.
 
-### Knowledge Champion
+**Knowledge Champion**
 
 A knowledge champion is someone who will advocate for knowledge, promote KCS and knowledge articles, as well as assist with  driving knowledge management for the product/features. The knowledge champion will help bridge the gap between knowledge and support engineers.
 
@@ -189,21 +188,16 @@ Questions can be asked in the dedicated [#spt_knowledge-base](https://gitlab.ent
 
 For any issues with permissions, please use the knowledge dedicated Slack channel:  [#spt_knowledge-base](https://gitlab.enterprise.slack.com/archives/C07QDCG4AGH) - and  tag  or open an [Issue](https://gitlab.com/gitlab-com/support/support-team-meta) and tag {{< member-by-name "Kirsty Allen" >}}.
 
-### Using AI to generate content
-
-- **ZenDuo** can assist with generating a *first pass* of an article. **Always** review generated data by Duo for technical accuracy. You are still the subject matter expert (SME) of the article and original customer issue.
-- Only use ZenDuo or Duo chat when providing customer data. Other LLM services, such as Claude, are not approved for [Red data](../../security/standards/data-classification-standard.md#red).
-
 ### Linking knowledge and other Content to Support Tickets
 
 **Are you Linking Content to a Support Ticket?**
 
-Did you know that it can be a document, an issue or a knowledge article?   Linking ‘any’ knowledge to a support ticket creates a critical feedback loop for us. It provides valuable insights into opportunities, as well as measurements.  We have not yet made it a  “mandatory process” (yet).  HOWEVER, We need and want this to become the norm’ for you during your support workflow. Try it! 
+Did you know that it can be a document or a knowledge article?   Linking ‘any’ knowledge to a support ticket creates a critical feedback loop for us. It provides valuable insights into opportunities, as well as measurements.  We have not yet made it a  “mandatory process” (yet).  HOWEVER, We need and want this to become the norm’ for you during your support workflow. Try it! 
 
 **How can YOU help?**
 
 We have the capability to Link knowledge throughout the lifecycle of the ticket (not just at Resolution), however,  we should make sure we link before resolving the ticket completely. 
-Note: Not **EVER** ticket will require a link. Do not just link for the sake of linking. Link knowledge when it adds value, not just to check a box. It should be helpful!
+Note: Not **EVERY** ticket will require a link. Do not just link for the sake of linking. Link knowledge when it adds value, not just to check a box. It should be helpful!
 
 **How do I link**
 
