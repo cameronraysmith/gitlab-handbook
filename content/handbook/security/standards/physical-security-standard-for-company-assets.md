@@ -4,7 +4,9 @@ aliases:
 - /handbook/security/physical-security-standard-for-company-assets
 note: Do not remove alias due to extensive external use where it cannot be updated.
 controlled_document: true
-tags: security_standard security_standard_pe
+tags:
+  - security_standard
+  - security_standard_pe
 ---
 
 ## Purpose

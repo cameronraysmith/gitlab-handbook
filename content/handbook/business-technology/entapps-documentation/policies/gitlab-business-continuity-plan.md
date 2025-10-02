@@ -1,7 +1,9 @@
 ---
 title: "Business Continuity Plan"
 controlled_document: true
-tags: security_policy security_policy_cpir
+tags:
+  - security_policy
+  - security_policy_cpir
 ---
 
 ## Purpose
@@ -31,15 +33,15 @@ In case of an all-remote company like GitLab, it is sufficient to have simple co
 
 [Procedures can be found here](/handbook/security/security-operations/sirt/sec-incident-response/#internal-engagement--escalation-for-high-severity-incidents) in the event that an incident needs to be escalated within GitLab. SIRT maintains an [on-call schedule](/handbook/security/security-operations/sirt/engaging-security-on-call/) to ensure ongoing coverage and cross-training for incident response procedures.
 
-Individual system outages should be escalated to system owners per the [Tech Stack](https://gitlab.com/gitlab-com/www-gitlab-com/-/blob/master/data/tech_stack.yml). 
+Individual system outages should be escalated to system owners per the [Tech Stack](https://gitlab.com/gitlab-com/www-gitlab-com/-/blob/master/data/tech_stack.yml).
 
 ### What triggers the Business Continuity Plan
 
-The Business Continuity Plan is triggered during [SIRT's Incident Response Procedures]((/handbook/security/security-operations/sirt/sec-incident-response/) in the event that support is required outside of SIRT's standard operations. 
+The Business Continuity Plan is triggered during [SIRT's Incident Response Procedures]((/handbook/security/security-operations/sirt/sec-incident-response/) in the event that support is required outside of SIRT's standard operations.
 
 Upon activation SIRT will ping the #BCP_Events channel for triage.
 
-BCP for individual system outages are managed by system owners per the [Tech Stack](https://gitlab.com/gitlab-com/www-gitlab-com/-/blob/master/data/tech_stack.yml). 
+BCP for individual system outages are managed by system owners per the [Tech Stack](https://gitlab.com/gitlab-com/www-gitlab-com/-/blob/master/data/tech_stack.yml).
 
 #### Engagement message template
 
