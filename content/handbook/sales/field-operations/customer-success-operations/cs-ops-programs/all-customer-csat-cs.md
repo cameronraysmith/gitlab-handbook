@@ -45,6 +45,7 @@ In order to target leaders and decision-makers on accounts, the following custom
 * Sold-To Billing Contact (if no GitLab Admin exists)
 * GitLab.com Owner role
 * Executive Sponsor
+* Champions
 
 ## **Process**
 
