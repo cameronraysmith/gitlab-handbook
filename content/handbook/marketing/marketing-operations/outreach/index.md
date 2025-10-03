@@ -42,35 +42,41 @@ Once you have access please take the following steps:
 
 #### Sequence Naming Convention
 
-- Department
+**All Sales Dev Team Members must use this naming convention in their Sequences**
+
+PLease take note of the following naming convention. Your sequences should be easy to distinguish using the following format: 
+
+**Department, Inbound or Outbound, High Touch or Low Touch, Region, Description/Motion, Language**
+
+- **Department**
   - Sales
   - SD
   - RM
   - All Field
-- Inbound or Outbound
+- **Inbound or Outbound**
   - IB
   - OB
-- High Touch or Low Touch
+- **High Touch or Low Touch**
   - HT
   - LT
-- Region
+- **Region**
   - Global
   - AMER
   - APJ
   - EMEA
   - PubSec
-- Team 
+- **Team**
   - EAST
   - SEUR
   - META
   - LATAM
-- Description/Motion
+- **Description/Motion**
   - Trial 
   - Contact Request
   - Overage 
   - Google Cloud Follow Up
   - GitHub Takeout
-- Language
+- **Language**
   - ESP
   - FR
   - GER
@@ -83,8 +89,6 @@ Once you have access please take the following steps:
 - SD IB LT EMEA Content GER
 - SD OB HT Global CE User
 - Sales Global PIpeGen Day #PGDay
-
-**All Sales Dev Team Members must use this naming convention in their Sequences**
 
 #### Sequence Settings to Check
 
