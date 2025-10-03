@@ -140,7 +140,7 @@ Team members can also request support from the Sustainability Team to organize l
 
 All team members and volunteer activities must adhere to the [GitLab Philanthropy Policy](/handbook/legal/philanthropy-policy/). Team members must follow GitLab's paid time off (PTO) policy if volunteering during work hours and use the "public service/volunteer" option in Workday.
 
-If volunteering in person, team members may incur some expenses. For calendar year 2024, team members can expense up to a total of $25 for expenses incurred that meet the allowed for reimbursement criteria. All expenses should be submitted in Navan using the "GiveLab" classification. Please note that GitLab does not allow team members to travel to in-person volunteer events. All in-person volunteering should be local to the team member.
+If volunteering in person, team members may incur some expenses. Team members can expense up to a total of $25 per volunteer event for expenses incurred that meet the allowed for reimbursement criteria. All expenses should be submitted in Navan using the "GiveLab" classification. Please note that GitLab does not allow team members to travel to in-person volunteer events. All in-person volunteering should be local to the team member.
 
 As with all [company expenses](/handbook/finance/expenses/#1-policy), team members must be thoughtful in spending the company's money and use best judgment to ensure that all expenses are deemed "ordinary and necessary." Team members should follow all [team member expense responsibilities](/handbook/finance/expenses/#2-responsibilities).
 
@@ -216,7 +216,7 @@ We encourage all team members to contribute to our GiveLab Volunteer Directory. 
 
 The GiveLab Champions are team members who are passionate about giving back to their communities and want to encourage other team members to do the same.
 
-GiveLab Champions self-identify to participate in the voluntary Champions group, managed by the Sustainability team. The GiveLab Champions help activate the GiveLab signature program (launching Fall of 2024), but also work to organize and promote volunteer opportunities year-round.
+GiveLab Champions self-identify to participate in the voluntary Champions group, managed by the Sustainability team. The GiveLab Champions help activate the GiveLab signature program, but also work to organize and promote volunteer opportunities year-round.
 
 #### The importance of GiveLab Champions
 
@@ -261,14 +261,12 @@ The time commitment for a GiveLab Champion is estimated to be 3-5 hours per quar
 
 * Brenda Nyaringita (Engineering)
 * Max Woolf (Engineering)
-* Yasha Rise (Engineering)
 * Rendi Miller (Finance)
 * Emily Plotkin (Legal)
 * Kim Buncle (Legal)
 * Alisha Ward (Marketing)
 * Darwin Sanoy (Marketing)
 * Kristof Goossens (Marketing)
-* Nupur Sharma (Marketing)
 * Tess Dutton (Marketing)
 * Michaela Seferian-Jenkins (Product)
 
