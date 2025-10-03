@@ -2,7 +2,12 @@
 title: GitLab Security Logging Standards
 aliases:
 - /handbook/security/security-logging-standard
+- /handbook/security/standards/security-logging-standard
 note: Do not remove alias due to extensive external use where it cannot be updated.
+toc_hide: true
+tags:
+  - security_standard
+  - security_standard_au
 ---
 
 ## Purpose and Scope
