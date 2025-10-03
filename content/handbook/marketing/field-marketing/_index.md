@@ -971,9 +971,9 @@ If you are looking into a new tool, platform, or software product for your team,
 
 ### GitLab Owned Events with Partner Sponsorships
 
-*Note: We are currently working with the Legal and Billing teams to create issue templates and a more refined process.*
+*Note: We are currently working with the Procurement, Legal and Billing teams to create a template for this types of event in ZIP.*
 
-**SLA:** Please start working with legal as early as possible, but a quarter in advance would be preferred. 
+**SLA:** Please start working with legal as early as possible, but a quarter in advance is preferred. 
 
 #### Events where partners are NOT paying sponsorship fees
 
@@ -994,7 +994,7 @@ If you are looking into a new tool, platform, or software product for your team,
 
 ### Events where partners ARE paying sponsorship fees
 
-- Please follow the steps above (`Add anchor once merged`)
+- Please follow the steps [above](/handbook/marketing/field-marketing/#events-where-partners-are-not-paying-sponsorship-fees) 
 - Create a Billing issue in the [GitLab Finance project](https://gitlab.com/gitlab-com/Finance-Division/finance/-/issues) ([example here](https://gitlab.com/gitlab-com/Finance-Division/finance/-/issues/6709)) to request an invoice be created for the partner(s) and include the following details:
   - Requester name
   - Department: Regional Marketing
