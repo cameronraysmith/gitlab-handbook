@@ -166,10 +166,14 @@ This will ensure a reasonable amount of emitted audit events.
 
 | Path | Operation | Event Type | Stored |
 | :--- | :-------- | :--------- | :----- |
-| `*/project_<id>/secrets/kv/data/explicit/*` | `read` | `repository_read_secret` | No |
-| `*/project_<id>/secrets/kv/data/explicit/*` | `update` | `repository_update_secret` | Yes |
-| `*/group_<id>/secrets/kv/data/explicit/*` | `read` | `group_read_secret` | No |
-| `*/group_<id>/secrets/kv/data/explicit/*` | `update` | `group_update_secret` | Yes |
+| `*/project_<id>/secrets/kv/data/explicit/*` | `read` | `read_project_secret` | No |
+| `*/project_<id>/secrets/kv/data/explicit/*` | `update` | `update_project_secret` | Yes |
+| `*/project_<id>/secrets/kv/data/explicit/*` | `create` | `create_project_secret` | Yes |
+| `*/project_<id>/secrets/kv/data/explicit/*` | `delete` | `delete_project_secret` | Yes |
+| `*/group_<id>/secrets/kv/data/explicit/*` | `read` | `read_group_secret` | No |
+| `*/group_<id>/secrets/kv/data/explicit/*` | `update` | `update_group_secret` | Yes |
+| `*/group_<id>/secrets/kv/data/explicit/*` | `create` | `create_group_secret` | Yes |
+| `*/group_<id>/secrets/kv/data/explicit/*` | `delete` | `delete_group_secret` | Yes |
 
 ## Consequences
 
