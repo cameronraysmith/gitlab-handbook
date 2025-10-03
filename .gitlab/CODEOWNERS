@@ -22,8 +22,8 @@
 
 # Handbook section needs to be near the top as it includes the fallback
 ^[handbook]
-/content/ @bill_staples @streas @gitlab-com/egroup
-/content/handbook/about/handbook-usage.md @bill_staples @streas @gitlab-com/content-sites
+/content/ @bill_staples @gitlab-com/egroup
+/content/handbook/about/handbook-usage.md @bill_staples @gitlab-com/content-sites
 /content/handbook/about/ @gitlab-com/content-sites
 
 # The higher level job-families directory needs to be outside of a section and near the top of this CODEOWNERS file as job-families require additional approvals beyond what's listed in other sections below
@@ -44,36 +44,36 @@
 /content/handbook/business-technology/ @ccurato @mnarayan-gl
 
 ^[ceo-and-company]
-/content/handbook/board-meetings/ @robin @streas
+/content/handbook/board-meetings/ @robin @bill_staples
 /content/handbook/ceo/ @bill_staples
 /content/handbook/ceo/shadow.md @jrotenberry @gitlab-com/office-of-the-ceo
-/content/handbook/company/ @bill_staples @streas @gitlab-com/egroup
-/content/handbook/company/amas.md @bill_staples @streas
+/content/handbook/company/ @bill_staples @gitlab-com/egroup
+/content/handbook/company/amas.md @bill_staples
 /content/handbook/company/being-a-public-company.md @bill_staples
-/content/handbook/company/e-group-weekly.md @bill_staples @streas @gitlab-com/egroup
-/content/handbook/company/faq-gitlab-licensing-technology-to-independent-chinese-company.md @bill_staples @streas @yyugitlab
+/content/handbook/company/e-group-weekly.md @bill_staples @gitlab-com/egroup
+/content/handbook/company/faq-gitlab-licensing-technology-to-independent-chinese-company.md @bill_staples @yyugitlab
 /content/handbook/company/history.md @bill_staples
 /content/handbook/company/only-healthy-constraints.md @bill_staples
 /content/handbook/company/quote-to-cash.md @ppalanikumar @tgolubeva @courtmeddaugh @jeromezng @jameslopez @rhardarson @shreyasagarwal @jrabbits @@mnarayan-gl @rpavon2 @sbaranidharan @juliemalloy @annapiaseczna @simon-mundy @msubramanian @amiebright @manav-gl
 /content/handbook/company/stewardship.md @bill_staples
-/content/handbook/leadership/ @bill_staples @streas
+/content/handbook/leadership/ @bill_staples
 /content/job-families/board-of-directors/ @bill_staples @robin
-/content/job-families/chief-executive-officer @bill_staples @streas
+/content/job-families/chief-executive-officer @bill_staples
 
 ^[office-of-the-ceo]
-/content/handbook/ceo/office-of-the-ceo/ @streas @gitlab-com/office-of-the-ceo
-/content/handbook/ceo/office-of-the-ceo/readmes/streas.md @streas
+/content/handbook/ceo/office-of-the-ceo/ @gitlab-com/office-of-the-ceo @bill_staples
+/content/handbook/ceo/office-of-the-ceo/readmes/streas.md @bill_staples
 /content/handbook/ceo/office-of-the-ceo/readmes/yyugitlab.md @yyugitlab
 
 ^[communication]
 /content/handbook/communication/ @drogozinski @kimhaile
 
 ^[Company-culture]
-/content/handbook/company/culture/ @streas
-/content/handbook/company/culture/all-remote/ @streas
+/content/handbook/company/culture/ @bill_staples
+/content/handbook/company/culture/all-remote/ @bill_staples
 /content/handbook/company/culture/summit/ @bill_staples
 /content/handbook/company/culture/cross-culture-collaboration-guide.md @glucchesi @rallen3
-/content/handbook/company/culture/gitlab-101.md @streas @bill_staples
+/content/handbook/company/culture/gitlab-101.md @bill_staples
 /content/handbook/company/culture/inclusion/ @rallen3
 /content/handbook/company/culture/inclusion/tmrg-gitlab-black/ @erran @madou
 /content/handbook/company/culture/inclusion/erg-gitlab-diversability.md @jgladen @sarahwaldner @leeeee-gtlb
@@ -642,7 +642,7 @@
 /content/handbook/company/working-groups/software-supply-chain-security.md @sarahwaldner @jeromezng
 
 [values]
-/content/handbook/values/ @bill_staples @streas @drogozinski @sheridam @rallen3 @gitlab-com/office-of-the-ceo @gitlab-com/egroup @gitlab-com/content-sites
+/content/handbook/values/ @bill_staples @drogozinski @sheridam @rallen3 @gitlab-com/office-of-the-ceo @gitlab-com/egroup @gitlab-com/content-sites
 
 ##
 ## Please keep the _required_ handbook sections near the end
