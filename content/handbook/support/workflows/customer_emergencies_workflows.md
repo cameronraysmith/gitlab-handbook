@@ -217,6 +217,9 @@ As the CEOC you will work with the customer along with other Support Engineers t
     - [Ask help if you don't know what to do](#what-to-do-if-you-dont-know-what-to-do).
 2. For some emergencies, it would be beneficial to conduct a [retrospective](/handbook/support/workflows/customer-emergency-retro) after the issue is resolved,
    to help support engineers identify any areas that can be improved and iterate on it.
+3. For valid emergencies, consider using [Pairify](https://gitlab.com/gitlab-com/support/toolbox/pairify) to help you capture relevant information after the emergency. 
+   This includes GitLab URLs, Zendesk URLs, Slack handles, and Slack conversations. This helps ensure nothing gets lost in the shuffle. 
+   You can schedule this by using the ![Pairify emoji](/images/support/workflows/assets/pairify.png "Pairify emoji") (`:pairify:`).
 
 #### Determine if the situation qualifies as an emergency
 
