@@ -113,11 +113,11 @@ After there is insight into a problem with the navigation, the Product team DRI 
 
 > If your primary goal is to improve discoverability of your feature, please start by looking for other opportunities to [highlight the functionality](https://design.gitlab.com/usability/feature-discovery/) throughout the product.
 
-1. Before opening an issue, review the [elements and patterns for navigation in Pajamas](https://design.gitlab.com/usability/navigation-sidebar/). It is worth checking the [direction page](https://about.gitlab.com/direction/foundations/personal_productivity/) to see how your proposal aligns or conflicts with upcoming changes.
+1. Before opening an issue, review the [elements and patterns for navigation in Pajamas](https://design.gitlab.com/usability/navigation-sidebar/).
 1. Review the [list of navigation changes](/handbook/product/ux/navigation/#what-are-navigation-changes) and what they are to make sure your change qualifies.
-1. The [Product Manager for Personal Productivity](/handbook/product/categories/#personal-productivity-group) is the [DRI](/handbook/people-group/directly-responsible-individuals/#what-is-a-directly-responsible-individual) for navigation changes. Reach out to them to determine whether your proposal needs [full validation](#full-validation-path) or [limited validation](#limited-validation-path).
+1. The Product Manager for [Growth: Engagement](/handbook/product/categories/#engagement-group) is the [DRI](/handbook/people-group/directly-responsible-individuals/#what-is-a-directly-responsible-individual) for navigation changes. Reach out to them to determine whether your proposal needs [full validation](#full-validation-path) or [limited validation](#limited-validation-path).
 1. You can initiate the review for this process by using the [Navigation Proposal](https://gitlab.com/gitlab-org/gitlab/-/issues/new?issuable_template=Navigation%20Proposals) issue template.
-1. Designers on Personal Productivity will assist the DRI by reviewing the proposal and providing input. The typical turnaround time from the Personal Productivity team will be 1 milestone. After providing feedback, it is the responsibility of the DRI to move the proposal forward and seek additional feedback as needed.
+1. Designers on [Growth: Engagement](/handbook/product/categories/#engagement-group) will assist the DRI by reviewing the proposal and providing input. The typical turnaround time from the [Growth: Engagement](/handbook/product/categories/#engagement-group) team will be 1 milestone. After providing feedback, it is the responsibility of the DRI to move the proposal forward and seek additional feedback as needed.
 1. When you have approval and are ready to start implementation, then follow the [GitLab Docs on adding items to the navigation](https://docs.gitlab.com/development/navigation_sidebar/#adding-page-specific-vue-content).
 
 #### Full validation path
@@ -129,7 +129,7 @@ This path is suitable for navigation changes that affect a majority of GitLab us
 - Removing an existing navigation item
 - Renaming an existing navigation item
 
-The Personal Productivity PM is the DRI for determining if your proposal should follow the full validation path. On this path, we require the following steps be completed and documented as part of the navigation proposal issue.
+The [Growth: Engagement](/handbook/product/categories/#engagement-group) PM is the DRI for determining if your proposal should follow the full validation path. On this path, we require the following steps be completed and documented as part of the navigation proposal issue.
 
 | Step | Requirement |
 | --- | --- |
@@ -147,7 +147,7 @@ This path is suitable for navigation changes that affect a minority of users or 
 - New 3rd party integrations that follow the pattern of existing integrations
 - Changes that bring consistency where there is already inconsistency
 
-The Personal Productivity PM is the DRI for determining if your proposal can follow the limited validation path. On this path, we require the following steps be completed and documented as part of the navigation proposal issue.
+The [Growth: Engagement](/handbook/product/categories/#engagement-group) PM is the DRI for determining if your proposal can follow the limited validation path. On this path, we require the following steps be completed and documented as part of the navigation proposal issue.
 
 | Step | Requirement |
 | --- | --- |
@@ -159,8 +159,8 @@ The Personal Productivity PM is the DRI for determining if your proposal can fol
 
 ### Reconciliation process
 
-The navigation proposal process attempts to balance a focus on core workflows and feature visibility, which means sometimes proposal authors may disagree with the Personal Productivity team decision. If you feel like we've struck the wrong balance, let's follow the [manager mention thread process](/handbook/communication/#scaling-merge-requests-through-manager-mention-mrs-formerly-consolidated-mrs). Add a comment to the proposal and:
+The navigation proposal process attempts to balance a focus on core workflows and feature visibility, which means sometimes proposal authors may disagree with the [Growth: Engagement](/handbook/product/categories/#engagement-group) team decision. If you feel like we've struck the wrong balance, let's follow the [manager mention thread process](/handbook/communication/#scaling-merge-requests-through-manager-mention-mrs-formerly-consolidated-mrs). Add a comment to the proposal and:
 
 1. Summarize why the proposal was rejected and your perspective on why this decision is incorrect
-1. Mention your manager and the Personal Productivity PM manager
+1. Mention your manager and the [Growth: Engagement](/handbook/product/categories/#engagement-group) PM manager
 1. Request their input on the decision
