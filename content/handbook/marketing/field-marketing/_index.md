@@ -548,6 +548,10 @@ For Brilliant support, please see email addresses below. For any questions or co
 
 If you would like to source a new swag item for the team's inventory, please reach out to `@krogel` directly. All new swag items must be approved by the Brand team for brand consistency.
 
+#### Note about swag and PubSec audiences
+
+Please coordinate with our Regional Marketing PubSec team with regards to swag cost limits. Also note that PubSec audiences will not accept any electronic swag made from China due to privacy concerns. The Regional Marketing team's bulk swag purchases will no longer include swag, such as wall adapters or anything that plugs into an electronics device, that is made from China.
+
 #### Event Assets
 
 Event assets utilized for shows (including backwalls, tablecloths, popup banners, event kits, etc.) are stocked at the Brilliant warehouse and can be ordered for events using the [Brilliant store portal](https://app.brilliantmade.com/users/sign_in). It is also recommended that each Field Marketer keep a separate GitLab tablecloth, popup banner and table runner with them at home for easy access and to be utilized for events.
