@@ -3,10 +3,7 @@ title: "UX Research at GitLab"
 description: "We drive **competitive advantage** by delivering **high-impact** insights **grounded in user needs** to guide data-driven decision making, **differentiate our product**, and directly influence **business outcomes**."
 ---
 The UX Research team at GitLab has three functions: User Experience (UX) Research, [Research Operations (ReOps)](/handbook/product/ux/ux-research-coordination/),
-
-```text
  and [Service Design](/handbook/product/ux/ux-research/service-design/).
-```
 
 ### Our Strategic Principles
 
@@ -42,10 +39,7 @@ We build instrumentation that provides continuous insights with minimal ongoing 
 
 Our instrumentation strategy: 
 
-```text
 - We work with cross functional partners to identify [critical user experiences](/handbook/product/ux/tracking-critical-experiences/) to track 
-```
-
 - We identify and report openly and frequently on core UX quality metrics and deep-dives for strategic insights intervention 
 - We work with our counterparts to prioritize improvements when metrics drop below defined thresholds 
 
