@@ -57,7 +57,6 @@ The purpose of the advisory committee is to create cross-functional alignment on
 * Kim Buncle (ESG)
 * Lisa Boughner (Communications)
 * Amie Bright (Marketing)
-* Billy Stallings (Marketing)
 * Sherida McMullan (DIB)
 * Stella Treas (CoS)
 * Scott Rissmiller (Corporate Legal)
