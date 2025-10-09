@@ -82,6 +82,7 @@ Product tours are a self-guided journey emphasizing the 'What' of a feature, ski
 | [GitLab Duo Agent Platform](https://dap-demo-hub-dac14a.gitlab.io/) | GitLab Duo Agent Platform | 2025-09-14 | @iganbaruch |
 | [GitLab Duo Self-hosted - japanese](https://gitlab.navattic.com/gitlab-duo-self-hosted-ja) | GitLab Duo Agent Platform | 2025-09-30 | @nakiyama-ext |
 | [GitLab GitLab Duo with Amazon Q - japanese](https://gitlab.navattic.com/duo-with-q-ja) | GitLab Duo Agent Platform | 2025-08-31 | @nakiyama-ext |
+| [Custom Compliance Frameworks](https://gitlab.navattic.com/custom-compliance) | DevSecOps Platform | 2025-10-09 | @iganbaruch |
 | [Compliance Frameworks](https://gitlab.navattic.com/compliance) | DevSecOps Platform | 2025-01-27 | @iganbaruch |
 | [Compliance Frameworks - Japanese](https://gitlab.navattic.com/compliance-ja) | DevSecOps Platform | 2025-05-27 | @nakiyama-ext |
 | [Idea to MR](https://gitlab.navattic.com/duo-q) | GitLab Duo with Amazon Q | 2024-12-03 | @iganbaruch |
