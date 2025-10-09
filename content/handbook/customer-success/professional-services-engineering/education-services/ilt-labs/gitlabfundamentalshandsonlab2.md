@@ -27,7 +27,7 @@ An epic is created at a group level and defines larger sets of work on a project
 
 In this view, you will see details on your epic. Similar to issues, epics can contain child items and linked items, as well as activity related to the epic. In the right sidebar, there is metadata for the epic, including labs, health status, parent, and time tracking.
 
-## Task C. Defining a milestone
+## Task B. Defining a milestone
 
 A milestone represents a set of work being completed over a fixed time period. A milestone can contain both epics and issues. To create a milestone:
 
@@ -57,7 +57,7 @@ Next, we need to assign issues to the milestone.
 
 You will now see all issues related to the milestone, along with burndown and burnup charts for the milestone dates provided.
 
-## Task D. Issue boards
+## Task C. Issue boards
 
 To help with viewing issues and epics in a singular place, you can utilize issue and epic boards. To start:
 
