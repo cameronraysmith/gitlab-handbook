@@ -143,10 +143,10 @@
 /content/handbook/engineering/devops/ops/verify/ci-platform/ @cheryl.li @drew
 /content/handbook/engineering/development/processes/infra-dev-escalation/ @jameslopez
 /content/handbook/engineering/development/sec/ @rvider @mmishaev @maw
-/content/handbook/engineering/development/sec/software-supply-chain-security/ @adil.farrukh @jayswain @nrosandich @ken.mcdonald @mmishaev
+/content/handbook/engineering/development/sec/software-supply-chain-security/ @adil.farrukh @ajaythomasinc @nrosandich @ken.mcdonald @mmishaev
 /content/handbook/engineering/development/sec/software-supply-chain-security/anti-abuse.md @jayswain
 /content/handbook/engineering/development/sec/software-supply-chain-security/authentication.md @adil.farrukh
-/content/handbook/engineering/development/sec/software-supply-chain-security/authorization.md @jayswain
+/content/handbook/engineering/development/sec/software-supply-chain-security/authorization.md @ajaythomasinc
 /content/handbook/engineering/development/sec/software-supply-chain-security/compliance.md @nrosandich
 /content/handbook/engineering/development/sec/software-supply-chain-security/pipeline-security/ @ken.mcdonald
 /content/handbook/engineering/development/sec/secure/ @maw
