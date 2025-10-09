@@ -238,6 +238,7 @@ Tags can be used to quickly filter webcasts and events by the tagged topic. If y
 #### Event Type Tags
 
 - Type: Workshop (Used for Field Marketing Hands-on workshops)
+- Type: Executive Roundtable (Used for the Executive Roundtable event type)
 - Type: Webcast (only used when another type is not used)
 - Type: ABM Webcast (Used for events designed for a single or small subset of specific accounts)
 - Type: GTM Webcast (A webcast aligned with a GTM, produced by the GTM team)
@@ -277,7 +278,13 @@ Tags can be used to quickly filter webcasts and events by the tagged topic. If y
 
 ## Marketo Program Cloning and Tokens
 
-There are two Marketo program templates to use between webcasts and workshops to accommodate for attribution: For webcasts, the template is named `YYYYMMDD_EventName_Webcast_Goldcast_template` and for workshops it is `YYYYMMDD_EventName_Workshop_Goldcast_template`. Both are found in the [Templates - Goldcast Webcasts folder](https://engage-ab.marketo.com/?munchkinId=194-VVC-221#/classic/ME21842A1/). Goldcast can auto-clone Marketo programs based on a template, as long as the Goldcast template is synced to a Marketo program. The Marketo program created will have the same name as the Goldcast event, ending with a time stamp. The new program will appear in the same folder as the original Marketo program.
+There are twmultiple Marketo program templates to use between event types to accommodate for attribution: 
+
+- For webcasts, the template is named `YYYYMMDD_EventName_Webcast_Goldcast_template`
+- For workshops it is `YYYYMMDD_EventName_Workshop_Goldcast_template`
+- For executive roundtables it is `YYYYMMDD_EventName_Roundtable_Goldcast_template`
+
+All are found in the [Templates - Goldcast Webcasts folder](https://engage-ab.marketo.com/?munchkinId=194-VVC-221#/classic/ME21842A1/). Goldcast can auto-clone Marketo programs based on a template, as long as the Goldcast template is synced to a Marketo program. The Marketo program created will have the same name as the Goldcast event, ending with a time stamp. The new program will appear in the same folder as the original Marketo program.
 
 When working correctly, the Marketo program's tokens will auto-populate - either on program creation (via Goldcast's program cloning feature) or when manually connected to a Goldcast event. The relevant tokens for this process are:
 
@@ -363,7 +370,7 @@ Users can start event creation in either Goldcast or Marketo. Choose based on yo
 
 1. Click the + icon in the top right of Goldcast
 2. Select your event type from primary options (all options are available here > lined to the second above)
-3. For Auto-Marketo Program Creation: Choose  `Gitlab Primary Template (auto-Marketo program creation)` or `GitLab Workshop Template - (auto-Marketo program creation)` depending on your event type
+3. For Auto-Marketo Program Creation: Choose the appropriate template for the event type 
 
 Note: All localized templates automatically create Marketo programs
 
@@ -419,7 +426,7 @@ _Note: Renaming doesn't affect sync or Goldcast event_
 
 #### Step 1: Program Setup
 
-1. Duplicate the template: `YYYYMMDD_EventName_Webcast_Goldcast_template` or `YYYYMMDD_EventName_Workshop_Goldcast_template`
+1. Duplicate the template labeled for the event type
 2. Move to appropriate quarter folder
 3. Follow standard naming convention
 
@@ -452,10 +459,10 @@ Once connected, Marketo program tokens will automatically populate, confirming s
 
 | Scenario | Recommended Method | Template Choice |
 | ------ | ------ | ------ |
-|   Simple workflow, want auto-creation    |   Goldcast First    | GitLab Primary Template (auto-Marketo) or GitLab Workshop Template - (auto-Marketo program creation)  |
+|   Simple workflow, want auto-creation    |   Goldcast First    | GitLab Primary Template (auto-Marketo), GitLab Roundtable Template (auto-Marketo) or GitLab Workshop Template - (auto-Marketo program creation)  |
 |   Need custom Marketo setup first |  Marketo First  | GitLab Primary Template (w/o Marketo) |
 | Localized event | Goldcast First | Localized Template | 
-| Dry runs/Testing | Goldcast First | GitLab Primary Template (auto-Marketo) or GitLab Workshop Template - (auto-Marketo program creation) |
+| Dry runs/Testing | Goldcast First | GitLab Primary Template (auto-Marketo), GitLab Roundtable Template (auto-Marketo) or GitLab Workshop Template - (auto-Marketo program creation) |
 
 ### Important Notes
 
