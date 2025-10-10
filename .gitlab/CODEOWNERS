@@ -177,7 +177,7 @@
 /content/handbook/engineering/infrastructure-platforms/ @marin @sabrinafarmer
 /content/handbook/engineering/infrastructure-platforms/tenant-scale/geo/ @luciezhao
 /content/handbook/engineering/infrastructure-platforms/data-access/ @andrashorvath
-/content/handbook/engineering/infrastructure-platforms/data-access/database-operations/ @rmar1
+/content/handbook/engineering/infrastructure-platforms/data-access/database-operations/ @andrashorvath
 /content/handbook/engineering/infrastructure-platforms/data-access/durability/ @jarv
 /content/handbook/engineering/infrastructure-platforms/data-access/gitaly/ @jcaigitlab
 /content/handbook/engineering/infrastructure-platforms/data-access/git/ @pks-gitlab
