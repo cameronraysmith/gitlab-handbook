@@ -1,3 +1,4 @@
+# See mise-compatible override in mise.toml
 hugo extended_0.149.0
 nodejs 22.19.0
 golang 1.25.0
