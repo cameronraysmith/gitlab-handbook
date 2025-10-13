@@ -31,9 +31,7 @@ These tasks help clarify the scope, reduce risks, and identify the necessary ste
 
 - **Purpose:** Research, investigate, and document or breakdown the necessary work.
   Clearly define the core question or problem you're investigating.
-
 - **Label:** Assign the ~spike label to the issue.
-
 - **Blocking Relationship:**
   - For issue investigations: Mark the investigation as blocking the original issue.
   - For epic investigations: Add the investigation issue to the epic.
@@ -43,7 +41,7 @@ These tasks help clarify the scope, reduce risks, and identify the necessary ste
 - Align with key stakeholders on findings and next steps. Consider using a sync meeting to make decisions together.
 - Depending on the feedback, we can decide to allocate more time or settle for something that works based on the information we have.
 - **For Issue Investigations:** Summarize findings in the investigation issue. The outcome should inform the implementation of the blocked issue.
-  Update the blcoked issues to now include a clear direction and acceptance criteria.
+  Update the blocked issues to now include a clear direction and acceptance criteria.
 - **For Epic Investigations:** Break down and refine the epic into actionable issues. The outcome could include:
   - **Architecture Plan:** High-level technical direction, quality goals (like performance, security), and supporting approaches.
   - **Iteration Plan:** A breakdown of work into clearly scoped, refined issues.
