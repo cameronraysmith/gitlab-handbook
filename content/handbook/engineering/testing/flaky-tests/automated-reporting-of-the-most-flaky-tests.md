@@ -67,10 +67,20 @@ After issues are automatically created:
 
 ## Triage using GitLab Duo Agent
 
-The `ci-alerts` project now includes a [duo chat template (internal)](https://gitlab.com/gitlab-org/quality/analytics/ci-alerts/-/blob/main/templates/flaky-test-triage-report-template.md?ref_type=heads) to triage and generate a structured report for flaky tests. Follow the steps below to triage an issue created for a flaky tests using duo:
+The `ci-alerts` project now includes a [duo chat template (internal)](https://gitlab.com/gitlab-org/quality/analytics/ci-alerts/-/blob/main/templates/flaky-test-triage-report-template.md) to triage and generate a structured report for flaky tests. Follow the steps below to triage an issue created for a flaky tests using duo:
 
-1. Open the `ci-alerts` project locally and ask duo agentic chat _**"Triage this flaky test issue <issue_url>"**_ in the code editor to generate the report.
+[Video (internal)](https://drive.google.com/file/d/1YQtxCrZNlPXnyxzlZoJTDkc0IbPT0qd0/view?usp=sharing)
+
+### Locally in Code editor
+
+Open the [`ci-alerts`](https://gitlab.com/gitlab-org/quality/analytics/ci-alerts) project locally and ask duo agentic chat the following questions
+
+1. _**"Triage this flaky test issue <issue_url> using `flaky-test-triage-report-template.md`"**_ to generate the report.
 2. If satisfied with the report details, prompt duo agent "Post as a comment" to post the report as a comment on the issue.
+
+### On browser
+
+Open the [duo chat template](https://gitlab.com/gitlab-org/quality/analytics/ci-alerts/-/blob/main/templates/flaky-test-triage-report-template.md) on the browser, select the required duo agentic chat model (claude/chatgpt) and ask the same questions as above.
 
 ## Links
 
