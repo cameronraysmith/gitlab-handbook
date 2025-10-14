@@ -140,6 +140,8 @@
 /content/handbook/engineering/devops/ops/verify/pipeline-authoring/ @cheryl.li
 /content/handbook/engineering/devops/ops/verify/pipeline-execution/ @cheryl.li
 /content/handbook/engineering/devops/ops/verify/runner/ @nicolewilliams
+/content/handbook/engineering/devops/ops/verify/runner/runner-core/ @adebayo_a
+/content/handbook/engineering/devops/ops/verify/runner/ci-functions-platform/ @nicolewilliams
 /content/handbook/engineering/devops/ops/verify/ci-platform/ @cheryl.li @drew
 /content/handbook/engineering/development/processes/infra-dev-escalation/ @jameslopez
 /content/handbook/engineering/development/sec/ @rvider @mmishaev @maw
