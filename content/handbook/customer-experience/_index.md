@@ -53,8 +53,7 @@ We create meaningful connections with customers, transforming every interaction 
 ## **Meet Our Team**
 
 Meet our small but mighty CX team\!
-
-* Brittney Sinq \- Head of Customer Experience (CX)  
+  
 * Sarah Schuster \- CX Strategy  
 * Brandon Butterfield \- CX Strategy Analytics
 
