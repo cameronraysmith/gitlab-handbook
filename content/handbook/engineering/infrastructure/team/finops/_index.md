@@ -30,11 +30,11 @@ We achieve these responsbilies by:
 
 - **Label Compliance (Tagging Strategy)**: To ensure the fundamentals of our infrastructure are properly attributed, which forms the bedrock of proper reporting. Consistent tagging enables accurate cost allocation and granular visibility into spending patterns across teams, projects, environments, and business units.
 
-It's important to also call out there is a lifecycle to these items and it all starts with **Label Compliance**. 
+It's important to also call out there is a lifecycle to these items and it all starts with **Label Compliance**.
 
-Effective cloud resource and cost management begins with Label Compliance to establish proper attribution and visibility, which then enables three parallel disciplines: 
+Effective cloud resource and cost management begins with Label Compliance to establish proper attribution and visibility, which then enables three parallel disciplines:
 
-- **Budgeting** to set spending guardrails and accountability, 
+- **Budgeting** to set spending guardrails and accountability,
 - **Forecasting** to predict and plan for future spend
 - **Wastage Monitoring** to continuously identify optimization opportunities
 
@@ -44,7 +44,7 @@ All three work simultaneously and interdependently once the foundational tagging
 
 - **Enable comprehensive cost visibility and accountability**
   - Build and maintain the foundational infrastructure for accurate cost tracking (tagging, account structure, governance)
-  - Establish clear cost allocation and real-time spending visibility across teams and business units 
+  - Establish clear cost allocation and real-time spending visibility across teams and business units
   - Create dashboards and reporting that tie infrastructure cloud costs directly to business outcomes and ownership (DRI-level attribution)
 
 - **Drive proactive cost optimization and efficiency**
@@ -61,10 +61,10 @@ All three work simultaneously and interdependently once the foundational tagging
 
 ## How We Work
 
-If something requires immediate attention, please tag the relevant person/team in the GitLab issue and include a clear description of the urgency. 
+If something requires immediate attention, please tag the relevant person/team in the GitLab issue and include a clear description of the urgency.
 DMs and ad-hoc requests can lead to duplicated work or missed context and should be avoided in favor of formal issue submission. Slack should be used primarily for quick clarifications or urgent escalations but not for initiating work requests.
 
-Whenever possible, we encourage stakeholders to refer to the data available in our data warehouses (e.g., Snowflake, Google BigQuery, etc) to find the data they need. When in doubt, [check dbt](https://dbt.gitlabdata.com/#!/overview). If you still can't find what you need, reach out to us in an issue. 
+Whenever possible, we encourage stakeholders to refer to the data available in our data warehouses (e.g., Snowflake, Google BigQuery, etc) to find the data they need. When in doubt, [check dbt](https://dbt.gitlabdata.com/#!/overview). If you still can't find what you need, reach out to us in an issue.
 
 - **Work Requests:** All tasks and requests should be tracked via [issues in GitLab](https://gitlab.com/gitlab-com/gl-infra/finops/team/-/issues/new?description_template=issue). This allows for clear documentation, prioritization, and tracking of requests.
 - **Roadmap**: Our [roadmap](https://gitlab.com/gitlab-com/gl-infra/finops/team/-/issues/198) is updated weekly.

@@ -175,10 +175,10 @@ This helps the team track inefficiencies in the planning process.
 
 We use the following labels for incidents
 
-| Incident labels | 
+| Incident labels |
 |---|
 | `~"Analytics Instrumentation::Incident-High Severity"` |
-| `~"Analytics Instrumentation::Incident-Medium Severity"` | 
+| `~"Analytics Instrumentation::Incident-Medium Severity"` |
 | `~"Analytics Instrumentation::Incident-Low Severity"` |
 
 ### Picking something to work on

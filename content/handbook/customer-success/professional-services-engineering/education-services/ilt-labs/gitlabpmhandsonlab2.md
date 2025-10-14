@@ -59,7 +59,7 @@ To help you organize your work, GitLab provides epics, iterations, and milestone
 
     - **Label**: Apply labels to your epic, which are metadata tags that can be used to sort and filter your epics.
 
-    - **Parent**: Epics can be children and/or parents of other epics. Parent and children epics can be used to further organize and clarify goals for a team or company. We will create a child epic in the next task. 
+    - **Parent**: Epics can be children and/or parents of other epics. Parent and children epics can be used to further organize and clarify goals for a team or company. We will create a child epic in the next task.
 
     - **Milestone**: Epics can be assigned to milestones to ensure comprehensive planning.
 

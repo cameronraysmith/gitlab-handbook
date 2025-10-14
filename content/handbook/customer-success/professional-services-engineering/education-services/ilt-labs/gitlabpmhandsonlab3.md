@@ -75,7 +75,7 @@ Issues are a core building block in GitLab that enable collaboration, discussion
 
 1. Click the **Create issue** button.
 
-1. Open the issue you just created by clicking on its name. 
+1. Open the issue you just created by clicking on its name.
 
 1. In the issue metadata pane, click **Edit** next to the **Labels** field.
 
