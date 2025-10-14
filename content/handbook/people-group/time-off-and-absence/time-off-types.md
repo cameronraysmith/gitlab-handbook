@@ -47,7 +47,7 @@ As a global company, GitLab is committed to complying with all statutory require
 
 ### Overview 
 
-As a company that prides itself on a [family & friends](/handbook/values/#family-and-friends-first-work-second) first approach no one is expected to attend calls on days they are not working or out of the office for an official public holiday. We encourage all team members to take time off for public holidays. As a company that values [Diversity, Inclusion & Belonging](/handbook/values/#diversity-inclusion--belonging-competency), public holidays will **not** be pre-loaded to Workday, instead team members have the flexibility to elect different dates and celebrate what’s important to them, as long as they do not exceed the balance in Workday.
+As a company that prides itself on a [family & friends](/handbook/values/#family-and-friends-first-work-second) first approach no one is expected to attend calls on days they are not working or out of the office for an official public holiday. We encourage all team members to take time off for public holidays. As a company that values [Diversity, Inclusion & Belonging](/handbook/values/#diversity-inclusion--belonging-competency), public holidays will **not** be pre-loaded to Workday, instead team members have the flexibility to elect different dates and celebrate what’s important to them, as long as they do not exceed the balance in Workday. This means **YOU CAN CHOOSE** the public holidays you want to take.
 
 - All team members will see a public holiday accrual balance in Workday.
 - The balance is country specific and was determined based on the local and/or contractual requirements.
