@@ -20,7 +20,7 @@ Apple hardware is the recommended choice for GitLab team members. Team members m
 
 We pre-order laptops through our global vendors to ensure on time delivery and a consistent experience for all team members.
 
-**Laptop configurations vary by regional inventory availability.** For example, some regions may have 2024 models in Space Gray while others have 2025 models in Silver. 
+**Laptop configurations vary by regional inventory availability.** For example, some regions may have 2024 models in Space Gray while others have 2025 models in Silver.
 
 > **Note**: In most cases, we will prioritize new hire laptop orders over refreshes. Refreshes may be delayed, depending on stock availability.
 

@@ -738,7 +738,7 @@ Below is some more information to help you get set up with your [Navan](https://
 
 ### Navan End Users Guide
 
-- Please refer to the [Navan End Users Guide](/handbook/business-technology/enterprise-applications/guides/navan-expense-guide/) for instructions on how to use the Navan Expense Tool. Any related questions can be directed to the team via HelpLab. 
+- Please refer to the [Navan End Users Guide](/handbook/business-technology/enterprise-applications/guides/navan-expense-guide/) for instructions on how to use the Navan Expense Tool. Any related questions can be directed to the team via HelpLab.
 
 ### Navan Loyalty Program
 

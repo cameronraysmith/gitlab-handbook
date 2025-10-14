@@ -14,7 +14,7 @@ This document does simplify some concepts (intentionally or unintentionally), so
 
 > Note:
 The protobuf and database structures used in this document are only for presenting the behavior
-and does not represent the final data structures used. 
+and does not represent the final data structures used.
 
 ## Essential Concepts
 

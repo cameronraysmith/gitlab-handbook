@@ -10,8 +10,8 @@ As an Internal Audit leader, I've worked places where audit is seen as a necessa
 
 ## My Personal Values
 
-- **There is always room to evolve** - continuous improvement and efficiency personally and professionally 
-- **Partnership over policing** - Internal audit should be trusted business partner and value driver 
+- **There is always room to evolve** - continuous improvement and efficiency personally and professionally
+- **Partnership over policing** - Internal audit should be trusted business partner and value driver
 - **Integrity** - be honest, do what you say you will do, and don’t be a jerk
 - **Life experiences are as important as work** - Make time for personal well-being alongside professional excellence (this is a work in progress for me)
 
@@ -40,7 +40,7 @@ As an Internal Audit leader, I've worked places where audit is seen as a necessa
 
     - Operational audits - advisory or assurance projects
     - Enterprise risk management - facilitates the company wide ERM program and works with leadership to building
-    - SOX compliance validation - testing of controls to support mgmt’s SOX conclusions 
+    - SOX compliance validation - testing of controls to support mgmt’s SOX conclusions
 
 1. I'm your advocate for:
 
@@ -55,7 +55,7 @@ As an Internal Audit leader, I've worked places where audit is seen as a necessa
 - **Preferred method of comm**: slack
 - **Channels**: slack, email, text, phone calls all welcome
 - **Urgency**: If urgent, call or text my cell
-- **Meetings**: please leverage my amazing EBA, Sarah Hobbs to help get time on my calendar. Even if it doesn’t seem like I have time, feel free to reach out via slack or email. I will always make time for important matters and I LOVE to help folks with career advice 
+- **Meetings**: please leverage my amazing EBA, Sarah Hobbs to help get time on my calendar. Even if it doesn’t seem like I have time, feel free to reach out via slack or email. I will always make time for important matters and I LOVE to help folks with career advice
 - **Direct feedback welcome**: I'll share my perspective directly and want to understand yours. Blunt is better than unsaid
 - **Work hours**: West Coast USA (PST). I check in around 6:30-7am, support my kids' morning routine, then at my desk 8-9am PST
 
@@ -71,6 +71,6 @@ As an Internal Audit leader, I've worked places where audit is seen as a necessa
 ## FAQs
 
 1. Is an internal audit the same as an external audit?
-    - No, we are part of the company and share the same goals to make GitLab a successful endearing company 
+    - No, we are part of the company and share the same goals to make GitLab a successful endearing company
 1. Can you do my taxes?
     - I don’t even do my own taxes, you don’t want me to do yours
