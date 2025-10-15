@@ -330,6 +330,7 @@ The generator will not create an MR for a confidential issue. To add a release p
   - Images should be placed in `/source/images/unreleased/`
 - Update the `data/features.yml` (if applicable) to include your feature and commit the changes as part of the same merge request
 - Complete the PM checklist included in the [Release Post Item MR template](https://gitlab.com/gitlab-com/www-gitlab-com/blob/master/.gitlab/merge_request_templates/Release-Post-Item.md), which includes but not limited to these tasks:
+  - Add the appropriate `release post item::` scoped label based on the [content type](#content)
   - Assign the MR to the relevant Tech Writer for review
   - Assign the MR to the relevant Product Marketing Manager, and/or Director if additional review is needed
   - Once all content is reviewed and complete, add the `Ready` label and assign MR to the appropriate Engineering Manager (EM) to merge when the feature is deployed and enabled.
@@ -951,12 +952,12 @@ For the subscription tier where the feature is available, use `available_in` wit
 
 ##### Offering
 
-Features can be made available on GitLab.com, GitLab Self-Managed, and GitLab Dedicated using the following fields:
+Features must be specified as available on GitLab.com, GitLab Self-Managed, or GitLab Dedicated using the following fields:
 
 | Field | Description | Default |
 |----|----|---|
 | `gitlab_com` | Controls availability on GitLab.com. | `true` |
-| `self_managed` | Controls availability on GitLab Self-Managed. | `true` if the tier contains `core`, `premium`, or `ultimate` |
+| `self_managed` | Controls availability on GitLab Self-Managed. | `true` |
 | `gitlab_dedicated` | Controls availability on GitLab Dedicated. | `false` |
 
 Common scenarios:
@@ -977,26 +978,12 @@ Common scenarios:
     gitlab_dedicated: false
   ```
 
-  Or simply:
-
-  ```yaml
-    available_in: [ultimate]
-    gitlab_com: false
-  ```
-
 - For features available for GitLab.com and GitLab Self-Managed:
 
   ```yaml
     gitlab_com: true
     self_managed: true
     gitlab_dedicated: false
-  ```
-
-  Or simply:
-
-  ```yaml
-    available_in: [ultimate]
-    gitlab_com: true
   ```
 
 - For features available only on GitLab Dedicated:
