@@ -14,7 +14,7 @@ Anyone at GitLab can contribute an experiment idea.
 2. The issue will be automatically assigned to the DEx Design Manager and Marketing Analyst to complete the remaining sections and experiment setup.
 
    - **UX Designers**: Responsible for initial experiment setup and variation design using the visual editor.
-   - **DEx Engineers**: Handle experiments requiring advanced configurations beyond the visual editor's capabilities.
+   - **DEx Engineers**: Handle experiments requiring advanced configurations beyond the visual editor's capabilities. This may require using their [utilities](https://docs.developers.optimizely.com/web-experimentation/reference/utilities)
    - **Marketing Analysts**: Manage audience targeting, traffic allocation, roll-out strategy, and success metrics definition.
 
 3. **Localization Considerations**: When determining if separate experiments are needed for localized paths:
