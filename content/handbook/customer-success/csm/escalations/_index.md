@@ -141,12 +141,13 @@ This channel will remain open until the escalation is closed and should be liste
 If an [Escalation (For Non Professional Services Projects)](#escalation-for-non-professional-services-projects) has been identified, create an escalation case in Salesforce. Steps for opening the case:
 
 1. Navigate to the account page in Salesforce
-1. Navigate to the next open renewal opportunity under "Opportunities". It helps to sort the list of opportunities by "Close Date" descending. (Note: if you're having trouble finding the opportunity, you may need to change the Salesforce App. Click the 9-dotted box in the upper left corned and change the Salesforce App to "Sales")
+1. Navigate to the next open renewal opportunity under "Opportunities". It helps to sort the list of opportunities by "Close Date" descending. (Note: if you're having trouble finding the opportunity, you may need to change the Salesforce App. Click the 9-dotted box in the upper left corner and change the Salesforce App to "Sales")
 1. In the top right corner, click on "Request Support" and then in the drop down field on "CS Help"
 1. Select the case type: Escalations (CSM/CSE Accounts)
 1. Fill out the required fields in the Escalation Case
+1. For the required field "Internal Customer Escalation Slack Channel" paste the Slack channel link (not just the channel name). To get this link, hover over the #esc_customername channel in Slack and right-click, then go to Copy > Copy Link. Paste this link in the required field in Salesforce.
 1. Click "Create case"
-1. Complete other fields in the opened case: Customer Escalation Slack channel, Customer Collaboration project, Customer meeting notes, Escalation Exit criteria. At this time, you can also edit any of the fields initially filled out when opening the case.
+1. Complete other fields in the opened case: Customer Collaboration project, Customer meeting notes, Escalation Exit criteria. At this time, you can also edit any of the fields initially filled out when opening the case.
 
 For a CSM Managed account, the Case Owner will be the assigned CSM. For a CSE account, the Case Owner will be the regional CSE leader.
 
