@@ -114,7 +114,7 @@
 /content/handbook/engineering/data-engineering/analytics/optimize.md @dennis @blabuschagne
 /content/handbook/engineering/ai/search/ @changzhengliu
 /content/handbook/engineering/ai/code-creation/ @mnohr @jordanjanes
-/content/handbook/engineering/ai/editor-extensions-vscode/ @mcorren @dashaadu @kisha.mavryck
+/content/handbook/engineering/ai/editor-extensions-vscode/ @mcorren @dashaadu @donaldcook
 /content/handbook/engineering/ai/editor-extensions-multi-platform/ @mcorren @dashaadu @aelhusseiny
 /content/handbook/engineering/ai/ai-framework/ @timzallmann
 /content/handbook/engineering/ai/custom-models/ @timzallmann
@@ -124,10 +124,10 @@
 /content/handbook/engineering/devops/dev/ @m_gill
 /content/handbook/engineering/devops/dev/create/ @dsatcher
 /content/handbook/engineering/devops/dev/create/remote-development/ @adebayo_a
-/content/handbook/engineering/devops/dev/plan/ @donaldcook @m_gill @johnhope @acroitor @blabuschagne @vshushlin
+/content/handbook/engineering/devops/dev/plan/ @m_gill @johnhope @acroitor @blabuschagne @vshushlin
 /content/handbook/engineering/devops/dev/plan/knowledge.md @acroitor
 /content/handbook/engineering/devops/dev/plan/product-planning/ @vshushlin
-/content/handbook/engineering/devops/dev/plan/project-management.md @donaldcook
+/content/handbook/engineering/devops/dev/plan/project-management.md @acroitor
 /content/handbook/engineering/development/fulfillment/ @jeromezng @courtmeddaugh
 /content/handbook/engineering/development/fulfillment/fulfillment-platform.md @jameslopez
 /content/handbook/engineering/development/fulfillment/provision.md @rhardarson @ppalanikumar
