@@ -4,9 +4,9 @@ title: Solutions Architects Processes
 
 ## SA Opportunity Hygiene
 
-This Section of the handbood describes all the processes Solutions Architects are either responsible for or are involved in, several of which require an updates and tracking in Sales Force, GitLab's record of accounts and opportunities.
+This Section of the handbook describes all the processes Solutions Architects are either responsible for or are involved in, several of which require updates and tracking in Sales Force, GitLab's record of accounts and opportunities.
 
-To increase the SA's efficiency, a checklist of all [SA's Opportunity updates](/handbook/solutions-architects/processes/sa-opportunity-hygiene.md) has been created, to assist the SA, in keeping track their opportunity responsbiliies on a weekly basis.
+To increase the SA's efficiency, a checklist of all [SA's Opportunity updates](/handbook/solutions-architects/processes/sa-opportunity-hygiene.md) has been created, to assist the SA, in keeping track of their opportunity responsibilities on a weekly basis.
 
 ## SA Process Maps
 
@@ -52,8 +52,8 @@ Customer Success Planning core goal is to identify and state:
 
 ## Positioning Professional Services
 
-Solutions Architects should be pitching professional services at every qualified customer opportunity due to long term customer sucess and growth. Please use this [deck](https://docs.google.com/presentation/d/1pXPE84FAv4zhFBwwM7cSy0WbhjUeJ7mrbp1PPjxLBaA/edit#slide=id.g122779ad4b2_0_0) and [rubric](https://docs.google.com/presentation/d/1pXPE84FAv4zhFBwwM7cSy0WbhjUeJ7mrbp1PPjxLBaA/edit#slide=id.g122779ad4b2_0_0) to familirize yourself with the catalog listed [here](https://about.gitlab.com/services/catalog/).
-Please add "Positioned PS" as SA activity type after you have positoned it for your opportunity.
+Solutions Architects should be pitching professional services at every qualified customer opportunity due to long term customer sucess and growth. Please use this [deck](https://docs.google.com/presentation/d/1pXPE84FAv4zhFBwwM7cSy0WbhjUeJ7mrbp1PPjxLBaA/edit#slide=id.g122779ad4b2_0_0) and [rubric](https://docs.google.com/presentation/d/1pXPE84FAv4zhFBwwM7cSy0WbhjUeJ7mrbp1PPjxLBaA/edit#slide=id.g122779ad4b2_0_0) to familiarize yourself with the catalog listed [here](https://about.gitlab.com/services/catalog/).
+Please add "Positioned PS" as SA activity type after you have positioned it for your opportunity.
 
 ## Engaging Professional Services
 
@@ -87,11 +87,11 @@ handbook page.
 ## SA Initiatives and OKRs
 
 Solutions Architects record and track their OKRs (Objectives and Key Results) and Initiatives in the [SA Initiatives](https://gitlab.com/gitlab-com/customer-success/solutions-architecture-leaders/sa-initiatives) GitLab project.
-OKRs are directly realted to the fiscal year SA focus areas as well as [company OKRs](/handbook/company/okrs/). Initiatives are independent of focus areas and OKRs.
+OKRs are directly related to the fiscal year SA focus areas as well as [company OKRs](/handbook/company/okrs/). Initiatives are independent of focus areas and OKRs.
 Every Solution Architect can start a new Initiative and OKR as well as contribute to existing.
-Both are ideally broken down to quarterly achievable efforts with DRIs (Direct Responsible Individual) for each action item as well as measurble deliverables (Key Results).
+Both are ideally broken down to quarterly achievable efforts with DRIs (Direct Responsible Individual) for each action item as well as measurable deliverables (Key Results).
 For documentation and tracking use the OKR and Initiatives template provided in the [project](https://gitlab.com/gitlab-com/customer-success/solutions-architecture-leaders/sa-initiatives) and apply the corresponding labels.
-At the end of the quarter each Inititative and OKR should be successfully closed, archieved or moved to the next quarter if necessary. New planning starts at the beginning of the new quarter.
+At the end of the quarter each Initiative and OKR should be successfully closed, achieved, or moved to the next quarter, if necessary. New planning starts at the beginning of the new quarter.
 
 ## Cross-functional Sales Team Processes
 
@@ -406,4 +406,4 @@ The best way to do this is by filling out [this](https://gitlab.com/gitlab-com/c
 
 **Specifc Demos**
 
-First check out the [CS Shared Demo Space](https://gitlab.com/gitlab-learn-labs/webinars) and make sure that the demo you are looking for dosent already exist. You may need to request access to be able to see some of the content. If you still dont see content for what you are looking for or think one of the demos needs an update please open an issue by following the READEME [here](https://gitlab.com/gitlab-learn-labs/webinars/dev-issue-board)
+First check out the [CS Shared Demo Space](https://gitlab.com/gitlab-learn-labs/webinars) and make sure that the demo you are looking for doesn't already exist. You may need to request access to be able to see some of the content. If you still dont see content for what you are looking for or think one of the demos needs an update please open an issue by following the READEME [here](https://gitlab.com/gitlab-learn-labs/webinars/dev-issue-board)
