@@ -24,7 +24,7 @@ Incidents are _always_ given immediate attention.
 The goal of incident management is to organize chaos into swift incident
 resolution. To that end, incident management provides:
 
-1. [staffing arrangements](./on-call/_index.md) for response teams to make sure that there are team members available to resolve incidents,
+1. [on-call arrangements](./on-call/_index.md) for response teams to make sure that there are team members available to resolve incidents,
 1. well-defined [roles and responsibilities](#incident-response-roles) and [workflow](#incident-workflow) for members of the incident team,
 1. control points to manage the flow information and the resolution path,
 1. an incident review where lessons and techniques are extracted and shared
