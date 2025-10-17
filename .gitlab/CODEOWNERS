@@ -600,13 +600,13 @@
 /content/handbook/support/support-pods/geo @rvzon @anton
 /content/handbook/support/support-pods/get @lwbrown
 /content/handbook/support/support-pods/git-and-gitaly @jessie
-/content/handbook/support/support-pods/gitlab-dedicated @bcarranza @weimeng-gtlb
+/content/handbook/support/support-pods/gitlab-dedicated @weimeng-gtlb @leeeee-gtlb
 /content/handbook/support/support-pods/import @anton
 /content/handbook/support/support-pods/kubernetes @lwbrown
 /content/handbook/support/support-pods/licensing-and-renewals @jemcgrew
 /content/handbook/support/support-pods/performance-and-reliability @cody
 /content/handbook/support/support-pods/runner @jfarmiloe @tmarsh1
-/content/handbook/support/support-pods/sec @katrinleinweber-gtlb @bcarranza
+/content/handbook/support/support-pods/sec @katrinleinweber-gtlb @leeeee-gtlb
 /content/handbook/support/support-pods/training @mbadeau @jgaughan
 /content/handbook/support/support-pods/upgrade @davinwalker
 /content/handbook/support/support-pods/example-pod.md @weimeng-gtlb
