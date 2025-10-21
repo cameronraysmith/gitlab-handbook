@@ -128,7 +128,6 @@ To better measure our goals and vision, we are tracking [Performance Indicators 
    - [GitLab Performance Testing](/handbook/engineering/testing/performance-tools/)
    - [Getting started with the GraphQL API](https://docs.gitlab.com/ee/api/graphql/getting_started.html)
    - [Database Engineering](/handbook/engineering/development/database/)
-   - [Reliability Training](/handbook/engineering/training/reliability)
 
 ## How We Work
 
