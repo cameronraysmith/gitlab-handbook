@@ -107,7 +107,7 @@ On-Call rotations notified by a human:
 | **Communications Manager On Call (CMOC)** | [Communications Lead](./roles/communications-lead.html) | Staffs the Communications Manager role | All environments | Generally a member of the support team at GitLab. |
 | **Infrastructure Leadership** | n/a | Provides escalation support for high severity incidents | All environments | A Staff+ or EM in the Infrastructure, Platform department. |
 | **Infrastructure Liaison** | n/a | Communicates with executive team for S1 incidents | All environments | A [grade 10+](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades) member of Infrastructure. |
-| **Subject Matter Expert (Tier 2 SME)**| [Incident Responder](./roles/incident-responder.html) |  Engineers with specific knowledge who can be brought in to support during incidents | GitLab.com / Dedicated | Specific engineers |
+| **Subject Matter Expert (Tier 2 SME)**| [Incident Responder](./roles/incident-responder.html) |  Engineers with specific knowledge who can be brought in to support during incidents | GitLab.com / Dedicated | [Engineers with specific knowledge](/handbook/engineering/infrastructure/incident-management/tier2-escalations.md) |
 
 ## Role-Team Mapping
 
@@ -129,7 +129,7 @@ See a more detailed breakdown of [incident lead responsibilities](./roles/incide
 
 ### Incident Responder Responsibilities
 
-An Incident Responder is anyone who contributes to the technical investigation and resolution of an incident. While the EOC team typically serves as primary responders, any GitLab team member with relevant expertise may be called upon to assist. 
+An Incident Responder is anyone who contributes to the technical investigation and resolution of an incident. While the EOC team typically serves as primary responders, any GitLab team member with relevant expertise may be called upon to assist.
 
 See a more detailed breakdown of [incident responder responsibilities](./roles/incident-responder.html)
 
@@ -151,7 +151,7 @@ EOCs should review [incident responder responsibilities](./roles/incident-respon
 
 ### Incident Manager On Call (IMOC) Responsibilities
 
-The Incident Manager On Call typically serves as the Incident Lead and is responsible for tactical leadership and coordination during incidents. 
+The Incident Manager On Call typically serves as the Incident Lead and is responsible for tactical leadership and coordination during incidents.
 
 IMOCs should review both [incident lead responsibilities](./roles/incident-lead.html) and [communications lead responsibilities](./roles/communications-lead.html) since the Incident Lead may also act as the communications lead in many lower severity incidents.
 
