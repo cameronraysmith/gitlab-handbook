@@ -1,13 +1,13 @@
 ---
 title: "GitLab Fundamentals - Hands-On Lab: Analytics"
-description: "This Hands-On Guide walks you through the process of viewing analytics in GitLab."
+description: "This Hands-On Guide walks you through the process of handling analytics in GitLab."
 ---
 
 > Estimated time to complete: 20 minutes
 
 ## Objectives
 
-The goal of this lab is to get an overview of the different analytics available to you in GitLab.
+The goal of this lab is to get an overview of the different analytics available to you in GitLab, and how to create your own Value Stream Analytics Board..
 
 ## Task A. Viewing your analytics
 
@@ -22,6 +22,8 @@ The goal of this lab is to get an overview of the different analytics available 
 1. In the left sidebar, select **Analyze > CI/CD Analytics**.
 
     In this report, you will see details about your CI/CD pipelines. Here you can see how many pipelines have run in your project, the duration of the pipelines, and failure rates of pipelines.
+
+1. Feel free to explroe the other Analytics board as much as you like to see the different systems you can analyze. Once you are finished, you may move onto the next task.
 
 ## Task B. Creating a Value Stream Analytics Dashboard
 
