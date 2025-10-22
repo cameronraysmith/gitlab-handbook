@@ -5,7 +5,7 @@ description: "Review various workflows associated with the GitLab for Education,
 
 ## About
 
-This handbook page describes various workflows associated with [GitLab's community programs](/handbook/marketing/developer-relations/community-programs/), including GitLab for Education, GitLab for Open Source, and GitLab for Startups.
+This handbook page describes various workflows associated with [GitLab's strategy programs](/handbook/marketing/developer-relations/strategy-programs/), including GitLab for Education, GitLab for Open Source, and GitLab for Startups.
 By maintaining this page, we aim to establish more transparency into our workflows so GitLab team members can integrate with them.
 
 ## Support queues
@@ -20,17 +20,17 @@ Use the comment templates to answer to the questions. Use https://docs.google.co
 Community Programs applications workflows have been automated since FY23Q3.
 The Community Programs team partners with a third party, [SheerID](https://www.sheerid.com/), to assist in processing applications to community programs.
 
-The Community Programs team processes applications to [GitLab's community programs](/handbook/marketing/developer-relations/community-programs/) with a seven-stage workflow:
+The Community Programs team processes applications to [GitLab's strategy programs](/handbook/marketing/developer-relations/strategy-programs/) with a seven-stage workflow:
 
 | Stage | Description |
 | ------ | ------ |
-| 0. [Application](/handbook/marketing/developer-relations/community-programs/community-programs-workflows/#application) | Applicant completes an application form and submits it for eligibility verification. |
-| 1. [Verification](/handbook/marketing/developer-relations/community-programs/community-programs-workflows/#verification) | SheerID and/or Commuity Programs team verifies applicant's eligibility. |
-| 2. [Booking](/handbook/marketing/developer-relations/community-programs/community-programs-workflows/#booking) | Successfully verified applicants receive an email with instructions for activating complimentary GitLab licenses. Applicants receive coupon codes and enter those codes during checkout via a program-specific checkout page in the GitLab Customers Portal. |
-| 3. [Provisioning](/handbook/marketing/developer-relations/community-programs/community-programs-workflows/#provisioning) | Subscription licenses are provisioned through the web direct process on the GitLab Customers Portal. |
-| 4. [Compliance](/handbook/marketing/developer-relations/community-programs/community-programs-workflows/#compliance) | (Stage handled by Sales-Support and Billing Ops teams. |
-| 5. [Renewal](/handbook/marketing/developer-relations/community-programs/community-programs-workflows/#renewal) | Program members receive notifications when their subscriptions are due to expire. They also receive insturctions for renewing those subscriptions. |
-| 6. [Support](/handbook/marketing/developer-relations/community-programs/community-programs-workflows/#supporting-the-automated-application-workflow) | Both new applicants and renewing members can seek support for issues they encounter during most stages of the application process. |
+| 0. [Application](/handbook/marketing/developer-relations/strategy-programs/community-programs-workflows/#application) | Applicant completes an application form and submits it for eligibility verification. |
+| 1. [Verification](/handbook/marketing/developer-relations/strategy-programs/community-programs-workflows/#verification) | SheerID and/or Commuity Programs team verifies applicant's eligibility. |
+| 2. [Booking](/handbook/marketing/developer-relations/strategy-programs/community-programs-workflows/#booking) | Successfully verified applicants receive an email with instructions for activating complimentary GitLab licenses. Applicants receive coupon codes and enter those codes during checkout via a program-specific checkout page in the GitLab Customers Portal. |
+| 3. [Provisioning](/handbook/marketing/developer-relations/strategy-programs/community-programs-workflows/#provisioning) | Subscription licenses are provisioned through the web direct process on the GitLab Customers Portal. |
+| 4. [Compliance](/handbook/marketing/developer-relations/strategy-programs/community-programs-workflows/#compliance) | (Stage handled by Sales-Support and Billing Ops teams. |
+| 5. [Renewal](/handbook/marketing/developer-relations/strategy-programs/community-programs-workflows/#renewal) | Program members receive notifications when their subscriptions are due to expire. They also receive insturctions for renewing those subscriptions. |
+| 6. [Support](/handbook/marketing/developer-relations/strategy-programs/community-programs-workflows/#supporting-the-automated-application-workflow) | Both new applicants and renewing members can seek support for issues they encounter during most stages of the application process. |
 
 ### Application
 
@@ -43,16 +43,16 @@ GitLab team members requiring access to the MySheerID portal can request an acco
 We review GitLab's contract with SheerID on an annual basis.
 Costs are based on the total number of verifications across all programs.
 
-The application to GitLab for Startups is [a Marketo form](/handbook/marketing/developer-relations/community-programs/community-programs-workflows/startups-program-workflows).
+The application to GitLab for Startups is [a Marketo form](/handbook/marketing/developer-relations/strategy-programs/community-programs-workflows/startups-program-workflows).
 
 ### Verification
 
 The verification process differs by program.
 See these handbook pages for more detail:
 
-* [GitLab for Education workflows](/handbook/marketing/developer-relations/community-programs/community-programs-workflows/edu-program-workflows)
-* [GitLab for Open Source workflows](/handbook/marketing/developer-relations/community-programs/community-programs-workflows/oss-program-workflows)
-* [GitLab for Startups workflows](/handbook/marketing/developer-relations/community-programs/community-programs-workflows/startups-program-workflows)
+* [GitLab for Education workflows](/handbook/marketing/developer-relations/strategy-programs/community-programs-workflows/edu-program-workflows)
+* [GitLab for Open Source workflows](/handbook/marketing/developer-relations/strategy-programs/community-programs-workflows/oss-program-workflows)
+* [GitLab for Startups workflows](/handbook/marketing/developer-relations/strategy-programs/community-programs-workflows/startups-program-workflows)
 
 Upon successful verification, applicants receive an email with instructions for obtaining their licenses.
 These instructions include a unique coupon code generated by the fulfillment team at GitLab (via a coupon code generator).
@@ -118,7 +118,7 @@ The Community Programs team will then collaborate with GitLab's Legal team to de
 
 In cases where the Community Programs team believes a program member's actions violate the terms of a Program Agreement, and the violation is curable, the team will enact the following procedure to begin redress and ensure compliance.
 
-First, the team will notify the program member of the suspected violation with a message that conforms to [the appropriate template](https://gitlab.com/gitlab-com/marketing/developer-relations/community-programs/operations/-/blob/main/support-macros/opensource/oss-program-eligibility-violation.md).
+First, the team will notify the program member of the suspected violation with a message that conforms to [the appropriate template](https://gitlab.com/gitlab-com/marketing/developer-relations/strategy-programs/operations/-/blob/main/support-macros/opensource/oss-program-eligibility-violation.md).
 The purpose of this message is to:
 
 * Serve as formal notice that under the terms of an applicable Agreement the program member's current use of the licenses granted is not in compliance with the terms of the applicable Agreement.
@@ -151,7 +151,7 @@ To do this, they use the same application forms they used when initially enrolli
 
 The success email will contain a direct link to a program-specific page for each program (Education/Open Source) in the GitLab Customers Portal.
 The program-specific pages are not available directly in the GitLab Customers Portal without the direct link.
-See [Community Programs' internal handbook](https://internal.gitlab.com/handbook/marketing/developer-relations/community-programs/) for direct links to these portals.
+See [Strategy Programs' internal handbook](https://internal.gitlab.com/handbook/marketing/developer-relations/strategy-programs/) for direct links to these portals.
 
 As they did when initially applying for the program, applicants enter their unique coupon codes during the checkout process.
 
@@ -183,11 +183,11 @@ Sales team members receiving inbound requests regarding community programs shoul
 
 | If the lead is inquiring about | Then take this action |
 | ------------------------------ | --------------------- |
-| Whether they qualify for a specific program | Send the relevant [marketing or handbook page](/handbook/marketing/developer-relations/community-programs/#meet-the-programs) detailing the program's requirements |
-| How to apply for program membership | Send the relevant [marketing or application page](/handbook/marketing/developer-relations/community-programs/#meet-the-programs) with instructions and an application form |
-| How to renew | Send the [relevant marketing or application page](/handbook/marketing/developer-relations/community-programs/#meet-the-programs) with renewal instructions and the application form |
-| How to alter some aspect of a subscription | Ask them to [email the relevant program](/handbook/marketing/developer-relations/community-programs/#meet-the-programs) for assistance |
-| An edge case | Ask them to [email the relevant program](/handbook/marketing/developer-relations/community-programs/#meet-the-programs) for assistance |
+| Whether they qualify for a specific program | Send the relevant [marketing or handbook page](/handbook/marketing/developer-relations/strategy-programs/#active-programs) detailing the program's requirements |
+| How to apply for program membership | Send the relevant [marketing or application page](/handbook/marketing/developer-relations/strategy-programs/#active-programs) with instructions and an application form |
+| How to renew | Send the [relevant marketing or application page](/handbook/marketing/developer-relations/strategy-programs/#active-programs) with renewal instructions and the application form |
+| How to alter some aspect of a subscription | Ask them to [email the relevant program](/handbook/marketing/developer-relations/strategy-programs/#active-programs) for assistance |
+| An edge case | Ask them to [email the relevant program](/handbook/marketing/developer-relations/strategy-programs/#active-programs) for assistance |
 
 ## Common program-related Salesforce workflows
 
