@@ -6,7 +6,7 @@ description: "Details on program-specific workflows related to the GitLab for St
 ## Overview
 
 This page contains details regarding workflows specific to the [GitLab for Startups](https://about.gitlab.com/solutions/startups/join/) program.
-Please see the [Community Programs Workflows page](/handbook/marketing/developer-relations/community-programs/community-programs-workflows/) for complete details on the program's application process.
+Please see the [Community Programs Workflows page](/handbook/marketing/developer-relations/strategy-programs/community-programs-workflows/) for complete details on the program's application process.
 
 Currently, only VC- or accelerator-backed startups are eligibile for the program.
 Startups are not eligible for the program if they have been paying GitLab customers within one calendar year.
@@ -63,7 +63,7 @@ Scenario: User did not submit complete application
 
 In **GitLab Service Desk**:
 
-1. Navigate to the [Support-Macros](https://gitlab.com/gitlab-com/marketing/developer-relations/community-programs/operations/-/tree/main/support-macros?ref_type=heads0) Use the the "Funding Info" macro.
+1. Navigate to the [Support-Macros](https://gitlab.com/gitlab-com/marketing/developer-relations/strategy-programs/operations/-/tree/main/support-macros?ref_type=heads0) Use the the "Funding Info" macro.
 
 Then, in **Salesforce**:
 
@@ -125,4 +125,4 @@ Then, in **Salesforce**:
 
 For more clarification regarding Startups sales process, please refer to this [highspot page](https://gitlab.highspot.com/items/6410e355fb9e0fe9d2823fcc?lfrm=irel.1#3)
 
-If they do not qualify, send them the [Startups:: Rejection macro](/handbook/marketing/developer-relations/community-programs/community-programs-workflows/startups-program-workflows/) and offer to connect them to sales via the [Sales handoff process](/handbook/marketing/developer-relations/community-programs/community-programs-workflows/).
+If they do not qualify, send them the [Startups:: Rejection macro](/handbook/marketing/developer-relations/strategy-programs/community-programs-workflows/startups-program-workflows/) and offer to connect them to sales via the [Sales handoff process](/handbook/marketing/developer-relations/strategy-programs/community-programs-workflows/).
