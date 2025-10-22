@@ -26,7 +26,7 @@ Security Compliance maintains GitLab's position as the most trusted DevSecOps pl
 - [Policy-as-code](policy-as-code.md)
 - [Automated evidence collection and control testing](automated-control-testing.md)
 - [User Access Reviews](access-reviews.md)
-- [Risk-based control testing](risk-based-control-testing.md)
+- [Risk-based control testing](risk-based-compliance.md)
 - [PCI Internal Control Review](pci-internal-control-review.md)
 - [FedRAMP Continuous Monitoring](fedramp-compliance.md)
 
@@ -179,7 +179,7 @@ When the above information is being added, the Epic will move from Triage to Rea
 
 - Slack
   - Feel free to tag `@sec-compliance-team` to reach the entire Security Compliance team
-  - The `#sec-assurance` slack channel is the best place for questions relating to our team
+  - The `#security-help` or `#security-discuss` slack channel is the best place for questions relating to our team (you can also tag @security-assurance)
 - Tag us in GitLab
   - `@gitlab-com/gl-security/security-assurance/security-compliance`
 

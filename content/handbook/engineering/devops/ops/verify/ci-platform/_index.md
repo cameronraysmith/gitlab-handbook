@@ -5,25 +5,29 @@ description: "The GitLab Verify:CI Platform Group Handbook page"
 
 ## Vision
 
+To provide the foundational platform that makes GitLab CI scalable, reliable, and performant for millions of developers worldwide.
+
 Our team is responsible for the following categories:
 
-- [CI Scaling](https://about.gitlab.com/direction/verify/#continuous-integration-ci-scaling)
+- [CI Scaling](https://about.gitlab.com/direction/verify/#vision)
+- [Fleet Visibility](https://about.gitlab.com/direction/verify/#fleet-visibility)
 
 ## Mission
 
-- Ensure that GitLab Continuous Integration is scalable, performant and reliable, by improving the resiliency of our product, as well as future proofing the CI platform as we grow.
-- Support database and infrastructure initiatives that our CI Platform requires to remain operational.
+- Ensure that GitLab Continuous Integration is scalable, performant and reliable by improving product resiliency and future-proofing the CI platform as we grow.
+- Provide fleet visibility and CI/CD analytics to enable proactive management of CI/CD efficiency and infrastructure costs.
+- Support database and infrastructure initiatives that our CI Platform requires to remain operational. [Operational aspects outlined in our technical roadmap](/handbook/engineering/devops/ops/verify/#fy25-to-fy26).
 
 ## Team Members
 
 The following people are permanent members of the Verify:CI Platform group:
 
-{{< team-by-manager-role role="Senior Manager(.+)Verify" team="CI Platform" >}}
+{{< team-by-manager-role role="Engineering Manager(.*)Verify:CI Platform" >}}
 
 ## Useful Links
 
 - [Issue tracker: `~group::ci platform`](https://gitlab.com/groups/gitlab-org/-/issues?label_name%5B%5D=group%3A%3Aci+platform&scope=all)
-- [Slack channel: `#g_ci-platform`](https://gitlab.slack.com/archives/CPCJ8CCCX)
+- [Slack channel: `#g_ci-platform`](https://gitlab.enterprise.slack.com/archives/C06URHZUTBP)
 - [Issue board: `CI Platform Workflow`](https://gitlab.com/groups/gitlab-org/-/boards/7604546)
 
 ## Dashboards
@@ -32,19 +36,113 @@ See [internal handbook page](https://internal.gitlab.com/handbook/engineering/co
 
 ## How we work
 
-### Workflow
+### Milestone Planning Process
 
-TBD
+Given the nature of CI Platform's work, we do not have a stable Product counterpart. However, we use planning issues as a place to visually centralize the work
+we are committing to in a milestone.
 
-### Planning
+Engineering Manager responsibilities:
 
-TBD
+- Reviews carryover work from previous milestone
+- Evaluates realistic delivery capacity
+
+Team member responsibilities:
+
+- Selects next set of issues from their projects to meet roadmap timelines
+- Surfaces risks and timeline impacts early
+
+Non-roadmap items that may be planned include:
+
+- Security issues (to meet SLAs)
+- Customer bugs and requests for help (RFH)
+- Minor reliability/performance fixes
+
+Instrumentation is a key requirement for all features to measure impact and effectiveness. This helps us validate adoption and make data-driven decisions.
+
+### Issue Management
+
+#### Workflow
+
+We use the issue status field to note the current state of the issue.
+
+- **New/Start**: issues that have just been created
+- **Problem Validation**: applies to features and bugs we want to work on but have not a clear proposal or implementation details ([need refinement](#problem-validation--refinement))
+- **Blocked**: issues that require other issues to be completed first
+- **Ready for development**: issues that have a clear implementation and have [weight set](#issue-weighting-guidelines)
+- **In dev**: work has started and is currently in progress
+- **In review**: all related MRs are now in the review process
+- **Verification**: all MRs have been merged and are waiting to be verified in pre/staging/production
+- **Complete**: all has been verified, the issue can be closed
+
+#### Issue Weighting Guidelines
+
+| Weight | Description | Confidence Level |
+| ------ | ----------- | -----------------|
+| 1: Trivial | Well understood, no investigation needed, exact solution known | ≥90% |
+| 2: Small | Well understood, minimal investigation needed, few surprises expected | ≥75% |
+| 3: Medium | Well understood but requires investigation, some surprises expected | ≥60% |
+| 4: Large | Basic understanding, requires further investigation, can potentially be broken down as the work progresses | ≥50% |
+| Larger | Should be broken down into smaller issues | ≥40% |
+
+An issue with weight 1 should take no more than 2 days to complete.
+
+#### Problem Validation / Refinement
+
+When an issue is in the `Problem Validation` state and is part of the current milestone, the aim is to have it ready for development
+in the following milestone. For example, if issue #123 state is `Problem Validation` in milestone 18.4, refinement should have been completed
+before the end of the milestone. It should be `Ready for development` in 18.5.
+
+Follow these steps:
+
+1. Review description for accuracy and verify if proposal/solution is ready for development
+   1. If issue it's not ready, schedule time during the milestone to clarify the requirements
+   1. If necessary, break down the issue into smaller sub issues or open a Spike issue to investigate the problem further
+1. Assign [appropriate weight](#issue-weighting-guidelines)
+1. Set status to `Ready for development`
+
+#### Async Status Updates
+
+**Why we do this:** In our globally distributed team, async updates are our superpower - they help teammates across timezones stay connected to your work, prepare for handoffs, and jump in to help when needed.
+
+**When:** Please update your assigned issues by Friday midday GMT each week at the latest (or more frequently when significant changes occur). This ensures everyone has visibility and sufficient time to adjust plans for next week if necessary
+
+**Where:** Add updates directly in the issue comments rather than merge requests - this keeps the full story in one place.
+
+**Update Template**
+
+```markdown
+## Status Update
+
+**Progress this week:** <!-- What got done? Any wins or learnings? --->
+- ... 
+
+**What's next:** <!-- Planned work for next week -->
+- ...
+
+**Blockers:** <!-- Any blockers or questions? Tag specific people if needed -->
+- None <!-- (if no blockers) -->
+
+**Confidence for current milestone:**
+- [ ] :red_circle: At risk - may not make it
+- [ ] :yellow_circle: Some concerns - watching closely
+- [ ] :green_circle: On track - confident we'll deliver
+
+/health_status <on_track|needs_attention|at_risk>
+/cc @gitlab-com/ci-platform-group
+```
 
 ### Async Collaboration
 
+#### Duo Agentic Chat Prompts
+
+We use Duo's Agentic chat capabilities to help the team manage continuous tasks that improve our efficiency.
+This list contains prompts we use in our day-to-day activities.
+
+1. Help me triage this bug to apply severity and priority labels. Verify that this report belongs to "~group::ci platform".
+
 #### Every other day
 
-We use [geekbot](https://geekbot.com/) integrated with Slack for our every-other-day async standup to make our current work and upcoming work more visible.
+We use [Geekbot](https://geekbot.com/) integrated with Slack for our every-other-day async standup to make our current work and upcoming work more visible.
 
 #### Weekly
 

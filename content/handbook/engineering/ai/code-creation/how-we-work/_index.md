@@ -5,7 +5,7 @@ description: "Working processes, communication practices, and operational proced
 
 ## Introduction
 
-Welcome to the Code Creation group's working processes guide. This handbook page outlines how our team operates on a day-to-day basis, including our communication channels, issue tracking, development workflows, and milestone planning processes. 
+Welcome to the Code Creation group's working processes guide. This handbook page outlines how our team operates on a day-to-day basis, including our communication channels, issue tracking, development workflows, and milestone planning processes.
 
 We're a globally distributed team working on AI-powered code creation features, and we've developed these practices to ensure clear communication, transparency, and effective collaboration across time zones. These processes help us maintain alignment with our goals while providing the flexibility needed for innovation and problem-solving.
 
@@ -28,7 +28,7 @@ To help get started as a developer with the Code Creation team, we have created 
 
 ## Time Off
 
-Team members should add any [planned time off](/handbook/people-group/paid-time-off/#paid-time-off) in the “Workday” slack app, in accordance with the [taking time off](/handbook/engineering/#taking-time-off) policy, including creating a [PTO coverage issue](https://gitlab.com/gitlab-com/engineering-division/pto-coverage/-/issues/new).
+Team members should add any [planned time off](/handbook/people-group/time-off-and-absence/time-off-types/) in the “Workday” slack app, in accordance with the [taking time off](/handbook/engineering/#taking-time-off) policy, including creating a [PTO coverage issue](https://gitlab.com/gitlab-com/engineering-division/pto-coverage/-/issues/new).
 
 ## Milestone Meetings
 
@@ -44,40 +44,8 @@ See the [Code Creation Milestone Planning](/handbook/engineering/ai/code-creatio
 
 ## Weekly Status Updates
 
-We maintain a practice of weekly async status updates to ensure clear communication, track progress effectively, and maintain transparency across our team. This process aligns with our core values by fostering collaboration, driving results, and promoting efficiency through structured communication.
+See the [Weekly Async Updates](/handbook/engineering/ai/code-creation/how-we-work/async-updates/) page for more information on our practice of posting transparent status updates.
 
-### Timing and Frequency
+## AI Prompts
 
-- Team members post updates every Wednesday
-- Updates are required for all assigned issues
-- Multiple updates may be needed if working on multiple issues
-
-### Template
-
-This is the template to use for the updates
-
-```markdown
-## Async Status Update yyyy-mm-dd
-
-- **Progress & Status**: _What progress have you made? What's the current state?_
-- **Next Steps**: _What are your planned next actions?_
-- **Blockers**: _Are you blocked or need assistance with this?_
-- **How confident are you that this will make it to the current milestone?**
-    - [ ] Not confident
-    - [ ] Slightly confident
-    - [ ] Very confident
-
-_Remember to update the workflow label!_
-
-/cc @mnohr @jordanjanes
-```
-
-Be sure to tag the engineering manager, product manager, and any team members you are collaborating with.
-
-### Best practices
-
-- Be specific and concise in updates
-- Always include next steps, even if they're tentative
-- Flag blockers early - don't wait until they become critical
-- Use the template consistently for easier scanning
-- Link to relevant issues or documentation when appropriate
+We have a collection of prompts we can use with Duo Chat or Duo Agent Platform to help us work more efficiently. You can find them on the [AI Prompts](/handbook/engineering/ai/code-creation/how-we-work/ai-prompts/) page.

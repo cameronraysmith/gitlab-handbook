@@ -52,7 +52,7 @@ If another support engineer joins your emergency call, feel free to assign them 
 
 ### Take care of yourself
 
-Make a real effort to de-stress during your on-call shift. After being on-call, consider taking time off, as noted in the [main GitLab Handbook](/handbook/people-group/paid-time-off/). Just being available for emergencies and outages causes stress, even if there are no pages. Resting is critical for proper functioning. Just let your team know.
+Make a real effort to de-stress during your on-call shift. After being on-call, consider taking time off, as noted in the [main GitLab Handbook](/handbook/people-group/time-off-and-absence/time-off-types/). Just being available for emergencies and outages causes stress, even if there are no pages. Resting is critical for proper functioning. Just let your team know.
 
 When you get a notification from PagerDuty give yourself a few minutes to prepare.
 
@@ -322,9 +322,9 @@ By the end of each month, we will populate PD one more month into the future. Ex
 
 Create an issue under the [EMEA On-call Tracking Epic](https://gitlab.com/groups/gitlab-com/support/-/epics/344) using the [EMEA PagerDuty Rotation Change](https://gitlab.com/gitlab-com/support/support-team-meta/-/issues/new?description_template=EMEA%20PagerDuty%20Rotation%20Change) template. Issues for changes can be submitted every month.
 
-- Changes to shadow rotations can happen immediately. 
-- Changes to any other rotations will go into effect after 3 months + current month. 
-  - If it is necessary to add or remove a team member from a rotation sooner, overrides in PagerDuty can be used. 
+- Changes to shadow rotations can happen immediately.
+- Changes to any other rotations will go into effect after 3 months + current month.
+  - If it is necessary to add or remove a team member from a rotation sooner, overrides in PagerDuty can be used.
   - Manager approval is not needed, but managers will be mentioned in the change issue.
 - Support Manager On Call (SMOC) schedule only needs issues for adding and removing team members. The monthly update is coordinated between the DRIs listed below.
 

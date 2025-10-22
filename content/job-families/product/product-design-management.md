@@ -17,7 +17,7 @@ The Product Design Manager is a [grade 8](/handbook/total-rewards/compensation/c
 * **Cross-product collaboration:** Proactively identify large, strategic UX opportunities that span both inside your areas and across the product. Work with other product design managers, staff, and principal product designers to drive cross-product initiatives through awareness and prioritization.
 * **Design quality:** Be a frequent and active participant in milestones by reviewing UX deliverables (such as research and designs) that your team creates, and provide feedback to ensure high-quality output.
 * **Research:** Identify strategic user research initiatives that span multiple stage groups (and possibly the entire product), and work with other product design/research managers to organize research efforts. Help product designers identify when research is needed for their stage group.
-* **UX evangelism:** Communicate the value of UX to cross-functional GitLab team members and work with them to leverage the [product development flow](/handbook/product-development/how-we-work/product-development-flow/). Work closely with PMs to provide visibility and awareness into UX initiaties (including OKRs) and advocate for their prioritization.
+* **UX evangelism:** Communicate the value of UX to cross-functional GitLab team members and work with them to leverage the [product development flow](/handbook/product-development/how-we-work/product-development-flow/). Work closely with PMs to provide visibility and awareness into UX initiates (including OKRs) and advocate for their prioritization.
 * **Usability:** Help the product teams of areas you support to prioritize UX initiatives including [Deferred UX](/handbook/product/ux/performance-indicators/#deferred-ux), triage and resolution of UX bugs, and overall usability improvements to the product. Lead [UX Scorecard](/handbook/product/ux/ux-scorecards) initiatives in order to consistently measure the experience of your product areas and show improvements over time.
 * **UX process**: Set up and manage collaborative processes within your team to ensure product designers, technical writers, and researchers are actively working together. Make sure they have exposure to the work that is happening within the broader team. Collaborate with your peers to make improvements to how we work across the design organization.
 * **Hiring:** Help source talent, interview, and conduct portfolio reviews of product design candidates to hire a world-class team. Review and provide feedback on interview scorecards to maintain a high-quality interview process.
@@ -45,19 +45,6 @@ You'll spend your time collaborating with a [cross-functional team](/handbook/pr
 * [Leadership at GitLab](/handbook/leadership).
 * Ability to use GitLab.
 
-#### UX Paper Cuts
-
-The UX Paper Cuts team is responsible for identifying and fixing small but impactful usability issues in the GitLab product. The team occasionally takes on larger efforts that target known challenges users face within the DevSecOps lifecycle. Like the Foundations team, UX Paper Cuts does not work within a specific product area, but across the product as a whole, identifying issues and creating merge requests to continually [improve the user experience](https://papercuts.gitlab.com/).
-
-### UX Paper Cuts Requirements
-
-* Experience leading a group of designers who work on complex products.
-* A clear philosophy about how to successfully hire and manage remote design teams.
-* Experience working in both start-up and enterprise environments.
-* Experience writing CSS/HTML and be comfortable working in Git.
-* Proficiency with software like Figma or Sketch.
-* Strong collaboration skills.
-
 ### Interview Process
 
 Candidates can expect the hiring process to follow the below order, although it can change depending on calendar availability. Please keep in mind that candidates can be declined at any stage of the process.
@@ -68,8 +55,6 @@ Candidates can expect the hiring process to follow the below order, although it 
 * **Interview with hiring manager** In this interview, the interviewer will want to understand the experience you have as a manager, what types of teams you have led, and your management style. The interviewer will also want to understand how you define strategy, how you work with researchers, how you handle conflict, and how you've dealt with difficult situations in the past. Be prepared to talk about your work, experience with Design Systems, and your technical ability.
 * **Interview with a group product manager** In this interview, the interviewer will want to understand how your career experiences will set you up for success at GitLab. They will also look to understand how you work with cross-functional partners, the domains you've worked in previously, and the types of teams you've led.
 * **Interview with senior manager or director of product design** In this interview, the interviewer will want to understand the experience you have as a manager, your experience working remotely, and how these two elements of your career intersect. They will also look to understand your technical skills and the types of products you've worked on previously.
-
-If you are interviewing for the UX Paper Cuts specialty, the hiring process is the same but does not include an interview with a group product manager.
 
 ## Senior Manager of Product Design
 

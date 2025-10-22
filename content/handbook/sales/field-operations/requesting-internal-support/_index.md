@@ -55,7 +55,7 @@ The following teams are available to handle internal support requests:
 - [Legal](/handbook/legal/customer-negotiations/#how-to-reach-the-legal-commercial-team)
   - Legal cases can be created from an Opportunity in Salesforce by selecting the “Legal Request” button at the top of the page
   - @Legal for reviewing locked accounts due to trade compliance controls
-- [Request CS Support](/handbook/customer-success/csm/segment/cse/cse-operating-rhythm/#cse-engagement-request-process)
+- [Request CS Support](/handbook/customer-success/csm/segment/cse/cse-operating-rhythm/)
   - On an opportunity, navigate to the drop down menu and choose “CS Support” to request one of the following:
     - CSE Help (Not Escalations)
     - At-Risk Account Help (CSM red accounts & CSM/CSE escalations)

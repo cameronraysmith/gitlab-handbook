@@ -40,7 +40,7 @@ Employ the following workflows for:
 - For handover tickets prioritize open tickets first then pending tickets.
 - Ensure tickets rehomed from other regions get assigned within the same day.
 - Ensure customers' choice of preferred region is honored or questioned within 8 business hours of ticket creation.
-- Tickets should be taken and self-assigned as they come in by one of the team members responsible for that time segment, regardless of region specified. The first response should happen 
+- Tickets should be taken and self-assigned as they come in by one of the team members responsible for that time segment, regardless of region specified. The first response should happen
   with the goal of targeting 100% FRT SLA achievement during your coverage hours, with a stretch goal of greater than 70% of tickets replied to within half of the FRT SLA clock.
 - The customer contact region should only be considered at the end of the assignee's day, at which point the assignee decides, based on customer input, if the ticket should be handed over or retained.
 
@@ -48,7 +48,7 @@ Employ the following workflows for:
 
 - Assign tickets to yourself using the "Take It" button and update status to `Open` or `Pending`.
 - Please note that the SLA clock continues to run until you've sent a public response to the user.
-- Keep in mind that the status will change from New `n`, to Open `o`, as soon as you assign the ticket. It won't be obvious that it is still at FRT stage. 
+- Keep in mind that the status will change from New `n`, to Open `o`, as soon as you assign the ticket. It won't be obvious that it is still at FRT stage.
 - Manually CC yourself on the ticket so that if it gets reassigned, you can still track it.
 - Hand over tickets to other regions within 2 hours of each region's start of day.
 
@@ -67,7 +67,7 @@ Employ the following workflows for:
 
 ## Managing Zendesk attachments
 
-When working with Zendesk tickets, you may need to download attachments to your laptop. While [our laptops have full disk encryption](/handbook/security/corporate/end-user-services/laptop-management/laptop-security/encryption), we need to be careful with downloaded attachments as they can contain [RED data (customer data)](../../security/standards/data-classification-standard.md#red)):
+When working with Zendesk tickets, you may need to download attachments to your laptop. While [our laptops have full disk encryption](/handbook/security/corporate/end-user-services/laptop-management/laptop-security/encryption), we need to be careful with downloaded attachments as they can contain [RED data (customer data)](/handbook/security/policies_and_standards/data-classification-standard/#red)):
 
 1. Keep downloads in a dedicated folder for easier management, for example with [Zendesk Download Router](https://gitlab.com/gitlab-com/support/toolbox/zd-dl-router)
 1. Automate the deletion of downloaded attachments as soon as possible after resolving the ticket
@@ -107,7 +107,7 @@ the customer's needs and streamline the resolution process:
    details with the customer and review any organizational notes in Zendesk that
    might dictate specific actions or communication methods.
 4. **Adjust Priorities:** If the ticket's priority doesn't align with our
-   [Definitions of Support Impact](https://about.gitlab.com/support/definitions/#definitions-of-support-impact),
+   [Definitions of Support Impact](https://about.gitlab.com/support/#gitlab-support-service-levels),
    discuss and adjust the priority with the customer using the
    `General::Changed priority` macro.
 5. **Prepare for Emergencies:** If the ticket could escalate to an emergency,
@@ -145,6 +145,7 @@ When closing a ticket:
 - Attempt to gain customer agreement before closing tickets.
 - Provide a **closure summary** outlining steps taken to resolve the ticket.
 - Apply appropriate closure codes when solving tickets.
+- Populate the [Product Category](/handbook/support/workflows/product_category_field.md) field
 - Link tickets to knowledge articles or documentation that helped with resolution.
 - Link tickets to RFH issues, bug issues or feature requests by adding the associated issue URL to the `GitLab Issues` text field.
 - Create or update knowledge articles based on ticket resolutions when appropriate.
@@ -152,7 +153,7 @@ When closing a ticket:
 
 ## Contacting the Customer Success or Account team
 
-Support can connect with the Customer and/or Account team for reasons such as discussing architecture, Professional
+Support can connect with the Customer Success and/or Account team for reasons such as discussing architecture, Professional
 Services, or support collaboration. If escalation is required, follow the
 designated workflow. If no CSM is available, contact the AM, identified in
 Zendesk as `Account Owner`. During FY26Q1 (Feb25-Apr25), APAC are participating in a pilot to reach the CSE (Customer Success engineer) for customers that are `TAM Scale` and don't have a dedicated CSM.  See below if you are in APAC. To involve a CSM or AM, use the following methods:
@@ -194,6 +195,20 @@ Some customers have an Assigned Support Engineer (ASE) who will own their
 tickets. This will be apparent from the org note in the ticket. For such
 customers, see [the ASE workflow](../enhanced-support-offerings/offering-assigned-support-engineer/working-with-ases/global-support-and-ases.md).
 
+### Weekend focus for Shift engineers
+
+Be familiar with the responsibilities of being on-call for High Priority tickets for GitLab's [Success Signature](https://gitlab.zendesk.com/agent/search/1?copy&type=organization&q=sub_ss_enterprise%3Atrue) and [Success Advanced](https://gitlab.zendesk.com/agent/search/1?copy&type=organization&q=sub_ss_growth%3Atrue) customers.
+
+Over the weekend, Shift engineers will focus on *meeting First Response Times (FRT) for high-priority tickets for Signature and Advanced Customers*.
+
+List of responsibilities to cover during your shift (Hours to cover is the same as the CEOC hours):
+
+1. Meet FRT for high priority Signature and Advanced tickets
+1. Meet NRT for Signature and Advanced tickets that are at risk of breaching
+1. Assist the On-call Engineer (CEOC) with their workload
+1. Document common issues and solutions to build knowledge base
+1. Work on Next Response Times (NRT) for existing tickets adding internal comments (no public replies allowed)
+
 ## FAQ
 
 ### How many new tickets should I pick up each week?
@@ -201,7 +216,7 @@ customers, see [the ASE workflow](../enhanced-support-offerings/offering-assigne
 Each week, every Support Engineer should aim at least to meet, and preferably to exceed, [the appropriate baseline](/handbook/support/support-engineer-responsibilities/#ticket-baseline)
 from the following list for the number of first responses:
 
-| Ticket type   | FRT goal   |
+| Ticket type   | Assigned tickets goal   |
 | ------------- | ---------- |
 | Self-managed  | 5 tickets  |
 | SaaS          | 5 tickets  |
@@ -340,8 +355,8 @@ While you can use a tool like GitLab Duo to help when researching and when writi
   - You should pay special attention to making sure whether things like environment variables, configuration options, UI settings and documentation URLs actually exist
   - You should double check that any bugs or feature availability identified aligns with the GitLab version/edition/tier/install method that the customer is using
   - You should make sure that you can understand, can explain and have tested any commands or code snippets generated by an LLM and shared with a customer
-  - You should not send text from an LLM to a customer verbatim without _at least_ verifying it for technical accuracy first
-- Be mindful of GitLab's [Data Classification Standard](/handbook/security/standards/data-classification-standard/) and the [kind of input](https://internal.gitlab.com/handbook/legal-and-corporate-affairs/ai-tool-usage-guidelines/#input) you have in mind when selecting a tool
+  - You should not send text from an LLM to a customer verbatim without ***at least*** verifying it for technical accuracy first
+- Be mindful of GitLab's [Data Classification Standard](/handbook/security/policies_and_standards/data-classification-standard/) and the [kind of input](https://internal.gitlab.com/handbook/legal-and-corporate-affairs/ai-tool-usage-guidelines/#input) you have in mind when selecting a tool
   - When working with customer data, always consider whether you need to anonymize information before sharing with any LLM
   - Take special care with customer screenshots, logs, and configuration files which may contain sensitive or identifying information
 - LLMs can be useful for refining and improving a response you have drafted to a customer (such as checking for clarity, completeness, and tone), however responsibility for the final response always lies with the Support Engineer, not the tool.

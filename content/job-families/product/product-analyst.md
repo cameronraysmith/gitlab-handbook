@@ -247,7 +247,7 @@ The Senior Manager, Product Data Insights role is a [grade 9](/handbook/total-re
 - Proactively identify strategic opportunities for product team via data analysis
 - Ensure team is delivering high-quality work and maintaining a consistent [velocity](/handbook/product/groups/product-analysis/team-processes/#team-velocity-calculations)
 - Mentor and coach members of the team, including managers to increase the impact of their teams
-- Conduct and maintain skip-level 1:1s and feedback sessions ensuring the team is operaring in line with GitLab's values
+- Conduct and maintain skip-level 1:1s and feedback sessions ensuring the team is operating in line with GitLab's values
 - Work cross-functionally with other leaders through the company (including Product, IT, Sales, and Marketing) ensuring the team's direction is aligned with company needs.
 - Be a thought partner to other members of the team, including delivering feedback on analysis
 - Proacively identify and prioritize high impact, cross section work for the Product division.

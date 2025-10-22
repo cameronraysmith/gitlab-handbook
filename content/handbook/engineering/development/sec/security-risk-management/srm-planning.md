@@ -47,7 +47,7 @@ We assign issues for refinement to ensure we have focus on the highest-priority 
 
 By the week prior to the completion of the current milestone, the scope of the next release is finalized by EMs and PMs.
 
-* EM output: `Deliverable` labels are applied to issues we are committing to deliver. It's up to the EM's discretion what issues receive this label which is used in the calculation of our [Say Do Ratio](/handbook/engineering/development/performance-indicators/). Factors include: confidence that the issue will be completed in the milestone, completion of issues rolled over from the previous milestones, commitments with other groups or stakeholders.
+* EM output: `Deliverable` labels are applied to issues we are committing to deliver. It's up to the EM's discretion what issues receive this label which is used in the calculation of our Say Do Ratio. Factors include: confidence that the issue will be completed in the milestone, completion of issues rolled over from the previous milestones, commitments with other groups or stakeholders.
 * EM output: Move issues that we are unlikely to deliver to the next iteration.
 * PM output: Issues with `Deliverable` labels in the `workflow::ready for dev` state have been confirmed to be in the correct priority order.
 
@@ -209,7 +209,7 @@ The issue verification should be done by someone else other than the MR author[^
 
 ## Planning for PTO
 
-We follow the [GitLab team members Guide to Time Off](/handbook/people-group/paid-time-off/#a-gitlab-team-members-guide-to-time-off) and the engineering process to [create PTO Coverage](/handbook/engineering/#1-creating-an-engineering-coverage-issue) issues. PTO Coverage issues are recommended for 3 days or more.
+We follow the [GitLab team members Guide to Time Off](/handbook/people-group/time-off-and-absence/time-off-types/) and the engineering process to [create PTO Coverage](/handbook/engineering/#1-creating-an-engineering-coverage-issue) issues. PTO Coverage issues are recommended for 3 days or more.
 
 1. Grade 8 team members (EMs, Staff+) should create PTO Coverage issues in the centralized [Engineering Division / PTO Coverage](https://gitlab.com/gitlab-com/engineering-division/pto-coverage/-/issues/new?description_template=Default) project.
 1. Other team members should create PTO coverage issues in our [Security Risk Management](https://gitlab.com/gitlab-com/security-risk-management-stage/-/issues/new?description_template=ooo_template) project.

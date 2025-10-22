@@ -23,11 +23,8 @@ To see what training is coming soon, view the [Field Enablement Spotlight issue 
 
 | DATE   | TOPIC | SPEAKERS |
 |--------|--------|--------|
-| Jul 3 |   **No Session**      |     |
-| Jul 10 |  Professional Services Update     |  PS Team  |
-| Jul 17 |  GitLab 18.2 Enablement     |  Product Marketing  |
-| Jul 24 |  *No session during the last two weeks of the quarter*   |    |
-| Jul 31 |  *No session during the last two weeks of the quarter*   |    |
+| Oct 23 |  *No session during the last two weeks of the quarter*   |    |
+| Oct 30 |  *No session during the last two weeks of the quarter*   |    |
 
 ## Past Sessions
 
@@ -36,6 +33,19 @@ To see what training is coming soon, view the [Field Enablement Spotlight issue 
 
 | **Date** | **Topic** | **Public or Private** |
 | ------ | ------ | ------ |
+| 2025-10-21 |  **[GitLab 18.5 Release Enablement](https://gitlab.highspot.com/items/68f7be2993bdcc0dfdcb4c3a)**  |  Private  |
+| 2025-10-09 | **[Gartner Application Security Magic Quadrant + Critical SFDC Updates](https://gitlab.highspot.com/items/68e7ee9e09da0b5885d6646e)**  |  Private  |
+| 2025-00-30  | **[First Order Competitive Takeout + Gartner DevOps MQ](https://gitlab.highspot.com/items/68dc3823c7989a81fd4776b4)** |  Private  |
+| 2025-09-25 |  **[Gong AI Workflows & Best Practices](https://gitlab.highspot.com/items/68d587162f37e29e87ed94ee)**   |  Private  |
+| 2025-09-23 | **[GitLab 18.4 Release + Gartner AI Code Assistants Magic Quadrant](https://gitlab.highspot.com/items/68d2d0df5e698e6ee5c31e31)**  |  Private  |
+| 2025-09-11 |  **[Mastering the Art of Pipeline Generation](https://gitlab.highspot.com/items/68c3004d1210c2073ae7c8d7)** | Private |
+| 2025-09-04 |  **[Duo Agent Platform: Dedicated Updates](https://gitlab.highspot.com/items/68b9ce4f686bf998ab6dbfc0)**  | Private   |
+| 2025-08-28 |  **[Two New Game Changing Professional Services Offerings](https://gitlab.highspot.com/items/68b096b0b52e064147872ed5)**  |  Private  |
+| 2025-08-21 |  **[GitLab 18.3 Release](https://gitlab.highspot.com/items/68a74fe205c115126bfbb618)**  |  Private   |
+| 2025-08-14 | **[First Order Master Class](https://gitlab.highspot.com/items/689f712f8b2f5fc28a7d72a3)**   |  Private |
+| 2025-08-07 |  **[Partner Velocity: The New Era of Ecosystem Deals](https://gitlab.highspot.com/items/6894dec4130a946fcd0627f1)**  | Private  |
+| 2025-07-17 |  **[GitLab 18.2 Duo Enablement](https://gitlab.highspot.com/items/687935b50bceeadfc5f461d3)**     |  Private  |
+| 2025-07-10 |  **[Maximizing Professional Services Value](https://gitlab.highspot.com/items/686fe4194d23e7ac4fd39622)**     |  Private  |
 | 2025-06-26 |  **[Pipeline Magic: Turning Data into Deals](https://gitlab.highspot.com/items/685d7989eabcc81be123d353)**     |  Private  |
 | 2025-06-16 |  **[GitLab 18.0 Launch Enablement](https://gitlab.highspot.com/items/6850561148d5b77416cf8820)**     |  Private  |
 | 2025-06-12 |  **[Master Working with GitLab Support](https://gitlab.highspot.com/items/684b0383b860240005c2664f)**     | Private  |

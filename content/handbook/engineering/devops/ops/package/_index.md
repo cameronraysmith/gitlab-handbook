@@ -71,6 +71,49 @@ Instrumentation is a key requirement for all features to measure impact and effe
 
 ### Issue Management
 
+#### Backlog Labeling Process
+
+When triaging issues, apply appropriate backlog labels based on commitment level:
+
+- **`backlog::prospective`**: Issues we plan to work on within the next 24 months
+- **`backlog::no-commitment`**: Issues with user interest but unlikely to be prioritized in the next 24 months
+
+#### Issue Organization by Type
+
+##### Feature Issues (`type::feature`)
+
+- Assign to appropriate epics
+- Apply priority labels (`priority::1` through `priority::4`) to all epics
+- Close issues for unsupported formats (Go repository, RPM)
+- Move low-demand format requests to `backlog::no-commitment` (Rust, Dart, Swift, etc.)
+
+##### Maintenance Issues (`type::maintenance`)
+
+- Assign to relevant maintenance epics:
+  - **Package Registry Maintenance Epic** (&19029)
+  - **Container Registry Maintenance Epic** (&19037)
+- Sub-epic categories:
+  - Security and compliance
+  - Performance optimization
+  - Infrastructure & operations
+  - Data management & cleanup
+  - Code improvements
+  - Testing & QA
+  - Documentation
+
+##### Bug Issues (`type::bug`)
+
+- Apply priority labels to ensure proper triage
+- Label with `backlog::prospective` for bugs planned for resolution
+- Close stale bugs that no longer apply to current roadmap
+
+#### Epic Management
+
+- Consolidate related epics to reduce fragmentation
+- Remove duplicate epics
+- Ensure all prospective epics have scoped priority labels
+- Regularly review epic scope and merge overlapping initiatives
+
 #### Async Issue Updates
 
 The purpose of async updates is to communicate progress and allow others to prepare for upcoming work as necessary. In an all-remote culture, we keep the updates asynchronous and put them directly in the issues.
@@ -99,11 +142,10 @@ An issue with weight 1 should take no more than 2 days to complete.
 
 #### Container Registry
 
-- [Tag immutability](https://gitlab.com/groups/gitlab-org/-/epics/15139) (DRI: @jdrpereira)
-- [Protected tags](https://gitlab.com/groups/gitlab-org/-/epics/15608) (DRI: @rchanila)
 - [Metadata database GA](https://gitlab.com/groups/gitlab-org/-/epics/5521) (DRI: @hswimelar)
 - [Database load balancing](https://gitlab.com/groups/gitlab-org/-/epics/8591) (DRI: @jdrpereira)
 - [Background migration support](https://gitlab.com/groups/gitlab-org/-/epics/13609) (DRI: @suleimiahmed)
+- [Beta: Docker Virtual Registry](https://gitlab.com/groups/gitlab-org/-/epics/6061) (DRI: @adie.po)
 
 #### Package Registry
 
@@ -116,18 +158,7 @@ An issue with weight 1 should take no more than 2 days to complete.
 
 ### Breaking Changes Process
 
-[Breaking changes](https://docs.gitlab.com/ee/development/deprecation_guidelines/#minimize-the-impact-of-breaking-changes) can be disruptive to our customers' workflow and we attempt to avoid them or reduce the impact.  When a breaking change is unavoidable, we provide as much visibility and advance notice as possible.
-
-1. Announce deprecations, breaking changes, and removals at least 3 milestones before implementation
-2. Before major version milestone:
-   - Implement breaking change with a feature flag
-   - Feature flags are mandatory unless explicitly justified
-3. In major version milestone:
-   - Roll out the feature flag
-   - If stable, open feature flag cleanup MR
-   - If issues occur:
-     - Fix before milestone end and re-roll out, or
-     - Disable flag and defer to next major version
+Review and follow the [breaking changes, deprecations and removals guidance](https://docs.gitlab.com/ee/development/deprecation_guidelines/) as leadership approval is required before announcing or proceeding with any breaking change.
 
 ### Releasing New Package Formats
 
@@ -153,6 +184,8 @@ We follow a structured process for releasing new package formats:
    - Feature flag removal
    - Self-managed release
    - Release communications
+
+Review the [guidelines on multi-version compatibility](https://docs.gitlab.com/development/multi_version_compatibility/) to ensure appropriate handling of changes relating to the backend and frontend.
 
 ### Alert and CI Flake Management
 

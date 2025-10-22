@@ -3,6 +3,17 @@ title: Zoom - Additional Configuration
 description: Additional Zoom setup and configuration steps
 ---
 
+## Index
+
+- [Test Audio and Video in Zoom](#test-audio-and-video-in-zoom)
+- [Customize your Zoom Profile](#customize-your-zoom-profile)
+- [Create a customized Personal link](#create-a-customized-personal-link)
+- [Zoom Waiting Rooms](#zoom-waiting-rooms)
+- [Enable Screen Sharing](#enable-screen-sharing)
+- [Enable captions and live transcription](#enable-captions-and-live-transcription)
+- [Set up a shortcut for muting in Zoom](#set-up-a-shortcut-for-muting-in-zoom)
+- [Enabling email notifications for hosts when attendees join firs](#enabling-email-notifications-for-hosts-when-attendees-join-first)
+
 ## Test Audio and Video in Zoom
 
 Before using Zoom for the first time, it is recommended to [test your audio]( https://support.zoom.com/hc/en/article?id=zm_kb&sysparm_article=KB0062765) as well as [test your video](https://support.zoom.com/hc/en/article?id=zm_kb&sysparm_article=KB0061836).
@@ -17,12 +28,12 @@ You can customize various settings in Zoom; including your display name, locatio
 
 ## Create a customized Personal link
 
-Personalized links allow you to create shorter and more memorble links for your Zoom meetings. 
+Personalized links allow you to create shorter and more memorble links for your Zoom meetings.
 
 <div class="w3-panel w3-yellow">
   <h3>Talent Acquisition Team</h3>
   <p>Personalized Links are used to schedule interviews. It is important that the default naming convention (<code>gitlab.firstnamelastname</code>) is used and there is no password set for meetings.</p>
-</div> 
+</div>
 
 Your personal link is a great way to provide a consistent, easy-to-read-and-remember meeting room for colleagues and customers.\
  However, there are some drawbacks to reusing the same meeting, such as participants joining an ongoing meeting when two are scheduled back to back. In some cases it may be better to use a unique meeting link.
@@ -31,7 +42,7 @@ Your personal link is a great way to provide a consistent, easy-to-read-and-reme
 
 1. Go to your [profile page](https://gitlab.zoom.us/profile).
 1. In the Meeting section, you can see your "Personal Link"
-1. Select **Customize** and **Save Change** once you are done 
+1. Select **Customize** and **Save Change** once you are done
 1. Navigate to the [meetings page](https://gitlab.zoom.us/meeting).
 1. Select the top tab "Personal Room".
 1. Towards the bottom of the page, select "Edit" and uncheck the "Passcode" box.
@@ -55,7 +66,7 @@ In order to share your screen with call participants, you need to grant Zoom the
 <div class="w3-panel w3-yellow">
   <h3>Attention!</h3>
   <p>We recommend to enable this setting ASAP as enabling this setting will require restarting the Zoom app and the EUS team may ask you to share your screen during support sessions.</p>
-</div> 
+</div>
 
 1. Open Zoom and start a meeting using **New meeting**
 1. Click **Share** and select a screen or application window to share
@@ -73,7 +84,7 @@ If you are the meeting host, consider enabling live transcriptions for accessibi
 
 If the host is not present, no one can enable live transcription. If you've created a meeting but won't be attending, consider assigning alternative host permissions to someone who will be present, so they can enable live transcription.
 
-### Set up a shortcut for muting in Zoom
+## Set up a shortcut for muting in Zoom
 
 Sometimes you need a hot key to mute/unmute, even when Zoom is not the selected window.
 Follow these steps to set it up:
@@ -82,7 +93,7 @@ Follow these steps to set it up:
 1. Tick the box for `Enable Global Shortcut` to `Mute/Unmute My Audio`
 1. You can map it to any keyboard shortcut such as `F1` (Cmd 1)
 
-### Enabling email notifications for hosts when attendees join first
+## Enabling email notifications for hosts when attendees join first
 
 1. Go to your Zoom account [settings](https://gitlab.zoom.us/profile/setting).
 1. Click the `Meeting` tab.

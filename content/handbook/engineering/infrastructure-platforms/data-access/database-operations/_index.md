@@ -1,12 +1,12 @@
 ---
-title: "Database Operations Team  (formerly known as the Database Reliablity Engineering (DBRE) team)"
+title: "Database Operations Team"
 ---
 
 ## Mission
 
 The mission of the Database Operations team at GitLab is to Build, Run, Own and Evolve the entire lifecycle of the PostgreSQL database engine for GitLab.com.
 
-The team is focused on owning the reliability, scalability, performance & security of the database engine and its supporting services. The team should be seeking to build their services on top of [Production Engineering::Foundations](/handbook/engineering/infrastructure-platforms/production-engineering/foundations/_index.md) services and cloud vendor managed products, where appropriate, to reduce complexity, improve efficiency and deliver new capabilities quicker.
+The team is focused on owning the reliability, scalability, performance & security of the database engine and its supporting services. The team should be seeking to build their services on top of [Runway](/handbook/engineering/infrastructure/team/runway/_index.md) services and cloud vendor managed products, where appropriate, to reduce complexity, improve efficiency and deliver new capabilities quicker.
 
 The team uses [Engineering Principals](/handbook/engineering/development/principles/) to guide the decisions it makes for it's services. The team does not explicitly have any self hosted product responsibilities but we should contribute the lessons we learn running the database engine for GitLab at scale in production  back to the Product, Development & Support teams to improve overall customer experience with GitLab, as well as collaborating with the Support teams when self managed customers encounter complex database engine issues.
 
@@ -46,13 +46,11 @@ Systems or services explicitly not owned by us:
 | Reaching us | [`#g_database_operations`](https://gitlab.enterprise.slack.com/archives/C02K0JTKAHJ) <br> `@gitlab-org/data-access/dbo` |
 | Weekly Agenda | [Weekly APAC and EMEA/AMER](https://docs.google.com/document/d/1d8YrRO4Vw_pHXohgwq-lEBM75ihMtkLpcd2_cFa6Yrs/edit#) |
 
-## DBO Escalations
+## How to contact the team
 
-We have a detailed [DBO escalation process](dbre-escalation-process) which provides escalation guidelines for handling database related production incidents.
-
-## OKRs
-
-We use quarterly [Objectives and Key Results](/handbook/company/okrs/) to plan and measure our Key Performance Indicators (KPIs).
+1. Outages and customer emergencies: please use the [DBO escalation process](dbre-escalation-process)
+1. Customer issues: please open a RFH issue [here](https://gitlab.com/gitlab-com/request-for-help/-/issues/new?related_item_id=undefined&type=ISSUE&description_template=SupportRequestTemplate-DatabaseOperations)
+1. Project work and other requests: please open an issue [in the team issue tracker](https://gitlab.com/gitlab-com/gl-infra/data-access/dbo/dbo-issue-tracker/-/issues/new?related_item_id=undefined&type=ISSUE&description_template=New_DBO_Project)
 
 ## Performance indicators
 
@@ -86,7 +84,7 @@ The following tools can be helpful:
 
 If you have identified a Postgres Performance Problem and want to dive deeper, we reccomend these runbooks and dashboards. They are best used together, with the runbooks explaining how to understand the dashboards.
 
-Dashboards: 
+Dashboards:
 
 - [Postgres node performance overview (high-level)](https://dashboards.gitlab.net/d/postgres-ai-node-performance-overview)
 - [Postgres aggregated query performance analysis](https://dashboards.gitlab.net/d/postgres-ai-NEW_postgres_ai_02)

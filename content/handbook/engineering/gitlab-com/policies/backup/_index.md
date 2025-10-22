@@ -2,6 +2,9 @@
 title: "Backups of GitLab.com"
 description: "This policy specifies requirements for backups of GitLab.com"
 controlled_document: true
+tags:
+  - security_policy
+  - security_policy_caplscsi
 ---
 
 ## Purpose
@@ -45,15 +48,29 @@ GitLab defines:
 
 #### PostgreSQL Databases
 
-GitLab.com database backups are taken every 24 hours, with incremental updates every 60 seconds. The data is securely streamed to [GCS](https://cloud.google.com/storage), encrypted, and retained for 90 days. The CustomersDot database is backed up daily with a retention period of 7 days.
-
-All databases are continuously monitored to ensure successful backups, with alerts triggered for missing backups. Restore processes are validated through regular restoration from disk snapshots and replaying WAL segments.
+| Area                | Details                                                                                                           |
+| ------------------- | ----------------------------------------------------------------------------------------------------------------- |
+| Backup frequency    | A full backup is taken every 24 hours, with incremental updates every 60 seconds                                  |
+| Storage             | Stored in [GCS](https://cloud.google.com/storage)                                                                 |
+| Encryption          | Backup data is encrypted in transit and at rest                                                                   |
+| Retention           | 90 days (7 days for CustomersDot database)                                                                        |
+| Loss prevention     | [Soft Delete](https://cloud.google.com/storage/docs/soft-delete) enabled, with 7 day retention                    |
+| Location/redundancy | [Multi-region geo redundancy](https://cloud.google.com/storage/docs/availability-durability)                      |
+| Monitoring          | All databases are continuously monitored to ensure successful backups, with alerts triggered for missing backups. |
+| Restore validation  | Regular restoration from disk snapshots and replaying WAL segments                                                |
 
 #### Git Repositories
 
-Repositories are backed up hourly using block-level disk snapshots. These snapshots are stored in multi-region object storage and retained for 14 days. All disks are monitored, with alerts triggered for missing snapshots.
-
-Restore validation is conducted by randomly sampling disks and restoring recent snapshots.
+| Area                | Details                                                                                      |
+| ------------------- | -------------------------------------------------------------------------------------------- |
+| Backup frequency    | Repositories are backed up hourly using block-level disk snapshots.                          |
+| Storage             | Stored as GCP [Standard snapshots](https://cloud.google.com/compute/docs/disks/snapshots)    |
+| Encryption          | Snapshots are encrypted at rest                                                              |
+| Retention           | 14 days                                                                                      |
+| Loss prevention     | Retained after source disk deletion                                                          |
+| Location/redundancy | [Multi-region geo redundancy](https://cloud.google.com/storage/docs/availability-durability) |
+| Monitoring          | All disks are monitored, with alerts triggered for missing snapshots                         |
+| Restore validation  | Conducted by randomly sampling disks and restoring recent snapshots.                         |
 
 #### Object Storage
 
@@ -61,27 +78,12 @@ Data stored in Object Storage (GCS) benefits from Google's [99.999999999% annual
 
 Automated restore validation is not required for Object Storage due to its inherent protections through versioning and soft delete.
 
-### Disaster Recovery
-
-For disaster recovery, backups are validated through periodic restoration exercises called "Game Days" to ensure compliance with recovery time objective (RTO) and recovery point objective (RPO) targets.
-GitLab.com is deployed in the `us-east1` region across multiple GCP availability zones.
-For short-term outages affecting a single zone within `us-east1`, unaffected zones will scale to restore service.
-For the Gitaly service, recovery from backups will be necessary if data loss occurs.
-
-Disaster recovery operations adhere to the [Disaster Recovery runbooks](https://gitlab.com/gitlab-com/runbooks/-/tree/master/docs/disaster-recovery).
-These procedures target specific services to allow parallelized recovery efforts.
-
-Mock disaster recovery (DR) events are conducted quarterly to simulate incidents affecting one or more services.
-These exercises validate DR processes and readiness for real incidents.
-
-During these [Game Days](https://gitlab.com/gitlab-com/runbooks/-/blob/master/docs/disaster-recovery/gameday.md), RTO and RPO targets are validated by [recording measurements for each procedure](https://gitlab.com/gitlab-com/runbooks/-/blob/master/docs/disaster-recovery/recovery-measurements.md).
-
 ## Exceptions
 
 Exceptions to this policy will be managed in accordance with the [Information Security Policy Exception Management Process](/handbook/security/controlled-document-procedure/#exceptions).
 
 ## References
 
-- [Records Retention & Disposal](/handbook/security/standards/records-retention-deletion/)
+- [Records Retention & Disposal](/handbook/security/policies_and_standards/records-retention-deletion/)
 - [Disaster Recovery runbooks](https://gitlab.com/gitlab-com/runbooks/-/tree/master/docs/disaster-recovery)
 - [GameDays](https://gitlab.com/gitlab-com/runbooks/-/blob/master/docs/disaster-recovery/gameday.md)

@@ -19,14 +19,14 @@ This TMRG is focused on 4 key areas of impact. We call them our pillars. Review 
 | ----- | ----- | ----- |
 | Awareness and Education | Increase awareness of the experience of TMRG members at GitLab and educate allies. | |
 | Professional Development | Increase access to opportunity for career and professional growth of TMRG members | [Women at GitLab Mentorship Program](mentorship-program/) |
-| Recruiting and Retention | Increase the successful recruitment and retention of women at GitLab | Participate in [candidate TMRG calls](/handbook/hiring/talent-acquisition-framework/coordinator/#reference-check-forms) by joining the [#candidate_tmrg-call Slack channel](https://app.slack.com/client/T02592416/C03JEQPSN3V/thread/C012GP5CGCR-1655385119.184549) |
+| Recruiting and Retention | Increase the successful recruitment and retention of women at GitLab | Participate in [candidate TMRG calls](/handbook/hiring) by joining the [#candidate_tmrg-call Slack channel](https://app.slack.com/client/T02592416/C03JEQPSN3V/thread/C012GP5CGCR-1655385119.184549) |
 | Business Influence | Start and contribute to discusses that influence GitLab the business. | Surface burnout data to People Leadership |
 
 ## Leads
 
-- [Kyla Gradin Dahl](/handbook/company/team/#kyla) Lead
 - [Winnie Chan](/handbook/company/team/#wyychan) Co-Lead
 - [Gosia Ksionek](/handbook/company/team/#mksionek) Co-Lead
+- [Sara Cuesta](/handbook/company/team/#sglad) Co-lead
 
 ## Executive Sponsors
 
@@ -35,6 +35,7 @@ This TMRG is focused on 4 key areas of impact. We call them our pillars. Review 
 ## How to Join
 
 - Please sign up [here](https://groups.google.com/a/gitlab.com/g/womenstmrg) to be added to the Women TMRG Google Group. This will ensure you're added to upcoming TMRG calendar events. **It might take up to 24 hours before the calendar events appear on your calendar. If there is an event happening within 24 hours of you joining the Google Group, please post in the #women Slack channel to be added manually.**
+  -- When you click this link, you will see a "You don't have permission to access this content" message. Below it, you should see a "For access, try joining the group" message with a link. Click the link and follow the process.
 - Join the [#women](https://app.slack.com/client/T02592416/C7V402V8X/thread/CMEH4ML5C-1646249913.156129) Slack channel for conversation, announcements, and connecting with other TMRG members. Please introduce yourself in the channel when you join!
 
 ## Member Involvement

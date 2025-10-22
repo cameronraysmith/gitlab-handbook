@@ -147,7 +147,7 @@ From 1 January 2023, team members in Ireland are entitled to 3 days of paid sick
 - 2025: 7 days
 - 2026: 10 days
 
-Ireland's statutory sick leave policy offers a floor level of protection and does not interfere with existing, more favorable, sick pay schemes such as GitLab's [Sick Time policy](/handbook/people-group/paid-time-off/#sick-time---taking-and-reporting). When allowed by law, GitLab's Sick Leave policy will run concurrently with this leave policy.
+Ireland's statutory sick leave policy offers a floor level of protection and does not interfere with existing, more favorable, sick pay schemes such as GitLab's [Sick Time policy](/handbook/people-group/time-off-and-absence/time-off-types/). When allowed by law, GitLab's Sick Leave policy will run concurrently with this leave policy.
 
 #### Statutory Sick Leave Pay Calculations
 
@@ -282,7 +282,7 @@ To initiate your leave, submit your time off by selecting the `Parental Leave` c
 
 ## Company stamp
 
-Please see 'Company Stamp Ireland' in the People Connect 1password folder for contact details to request a company stamp on any forms or letters.
+Please see 'Company Stamp Ireland' in the People Operations 1password folder for contact details to request a company stamp on any forms or letters.
 
 </details>
 

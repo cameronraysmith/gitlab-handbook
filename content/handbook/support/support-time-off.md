@@ -5,7 +5,7 @@ description: Guidelines for how time off applies to Support team members and wha
 
 ## Support Team Member Time Off
 
-The Support Team follows [GitLab's paid time off policy](/handbook/people-group/paid-time-off/).
+The Support Team follows [GitLab's paid time off policy](/handbook/people-group/time-off-and-absence/time-off-types/).
 We balance that with the need to deliver support to our customers every day.
 This page is intended to provide all Support Team Members with an understanding
 of what we need to do to achieve that balance, making it possible for all to
@@ -70,7 +70,7 @@ A little thoughtfulness on everybody's part will go a long way toward making it
 possible for everyone to take their desired days off. As you look to plan your
 time off, please:
 
-- ensure you know the [company wide paid time off guidelines](/handbook/people-group/paid-time-off/#a-gitlab-team-members-guide-to-time-off)
+- ensure you know the [company wide paid time off guidelines](/handbook/people-group/time-off-and-absence/time-off-types/)
 - consider a different time off schedule if your [regional capacity calendar](https://gitlab.com/gitlab-com/support/toolbox/support-calendar) shows that on any of the days you would be absent, the regional team would be short by 20% or more of its people
 - check the regional calendar and coordinate with your manager to ensure we have sufficient cover for days with low availability. You can do this by ensuring that you are subscribed to your associated regional calendar (i.e., `EMEA - OOO`, `AMER - OOO`, `APAC - OOO`) and that prior to booking time off, you check the calendar:
   - 🟩 Green: You're good to book PTO.
@@ -129,7 +129,7 @@ For high priority tickets, tend towards a handing over to someone else:
 
 1. Change your workflow in advance of your absence:
    1. A week in advance: Start thinking about whether you may need to hand off tickets, and pair with others to get them up to speed.
-   1. Two to three days in advance: stop taking new tickets.
+   1. One day in advance: Stop assigning new tickets with your own region as the preferred region. Instead, prioritize FRT-stage tickets from other regions that you can respond to initially and then reassign (reHome) after your first reply.
    1. Work to resolve and close as many of your assigned tickets as possible.
    1. Contribute more to first responses and other people's tickets - internal comments, pairing
       sessions - to make up for not taking new tickets of your own.
@@ -198,7 +198,7 @@ Otherwise:
 ## General Tips
 
 In addition to the company-wide tips in
-[Communicating Your Time Off](/handbook/people-group/paid-time-off/#communicating-your-time-off),
+[Communicating Your Time Off](/handbook/people-group/time-off-and-absence/time-off-types/),
 take a look at these tips to increase your ability to disconnect from work,
 truly make the most of your time off, and make it easier to return to work:
 
@@ -242,7 +242,7 @@ If you unassigned some of your tickets before going on PTO, take the time to go 
 
 ### Before PTO is taken
 
-The manager will conduct a thorough review of all ongoing tasks, responsibilities, and projects. 
+The manager will conduct a thorough review of all ongoing tasks, responsibilities, and projects.
 
 1. List Key Responsibilities: The manager will prepare a comprehensive list of all tasks that require attention during their absence.
 1. Determine Priority: The manager will assess which tasks are time-sensitive and which can be delayed. They will prioritize duties based on urgency, impact, and team dependency.
@@ -261,10 +261,36 @@ Documenting the Process: The manager will create an issue to outline
 
 ### Communicate
 
-The manager will inform the team and relevant stakeholders about the temporary delegation of responsibilities. 
+The manager will inform the team and relevant stakeholders about the temporary delegation of responsibilities.
 
 ### After PTO
 
 Conduct a Debriefing: The manager will meet with the team member to review the progress made, any challenges encountered, and the outcomes of decisions made in their absence.
 
-For more tips, check [returning from pto](/handbook/people-group/paid-time-off/#returning-from-pto).
+For more tips, check [returning from pto](/handbook/people-group/time-off-and-absence/time-off-types/).
+
+## Shift Engineer Time Off
+
+### Planning Coverage for Time Off
+
+Before their time off, Shift Engineers should find coverage for their weekend shifts. The following people should be considered first for covering shifts:
+
+1. Other Shift Engineers.
+1. Support Engineers in the CEOC role leading up to the weekend.
+1. Other Support Engineers, or ask a Manager for assistance finding coverage.
+
+Coverage is only required for weekends days being taken off. All other days can follow the normal time off recommendations.
+
+### Sick Time
+
+If you are sick, [page the on-call Support Manager](/handbook/support/on-call/#engaging-the-on-call-manager) as soon as you know you will be out on a weekend.
+
+### Guidelines for Covering a Weekend Shift
+
+If you are covering for a Shift Engineer, be mindful of what tickets are allowed to have [public replies](/handbook/support/workflows/working-on-tickets/#weekend-focus-for-shift-engineers) posted during a weekend.
+
+### Holidays as a Shift Engineer
+
+If a holiday occurs on a weekend, and you'd like to take it off, follow the guidance to plan coverage for your time off.
+
+You are also welcome to work the holiday, and float the holiday time to another day of your choosing. It's recommended that you float the holiday to any day within one month before or after the holiday.

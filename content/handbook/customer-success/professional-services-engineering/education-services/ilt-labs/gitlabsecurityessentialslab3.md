@@ -54,21 +54,6 @@ Our initial project has been built and we want to start on the deployment proces
 
 1. Select **Commit changes**, and keep the **Commit to the current main branch** selected. Select **Commit changes**.
 
-    This project will also use Docker for deployments. To enable this, we will use the pre-existing Dockerfile.
-
-1. Navigate to your project.
-
-1. Select the **Dockerfile** file, and Select **Edit > Edit single file**.
-
-1. Remove the previous content, and add the following lines instead:
-
-    ```Dockerfile
-    FROM python:3.4-alpine
-    ADD main.py .
-    ```
-
-1. Select **Commit changes**, and keep the **Commit to the current main branch** selected. Select **Commit changes**.
-
 ## Task B. Add dependency scanning
 
 Now that you have dependencies added to your project, you want to ensure that the dependencies do not contain any security vulnerabilities. To validate this, you can add Dependency Scanning to your project.
@@ -91,13 +76,13 @@ Now that you have dependencies added to your project, you want to ensure that th
 
 1. Select your most recent pipeline. You should now see a job titled `dependency-scanning`. Once this pipeline completes, you will be able to view the results of the security scan:
 
-1. In the left sidebar, select **Secure > Vulnerability report**. 
+1. In the left sidebar, select **Secure > Vulnerability report**.
 
-1. In the **Vulnerability report**, filter for the Dependency Scanning tool by clicking on the search bar, clicking **Report Type** and then clicking **Dependency Scanning**. 
+1. In the **Vulnerability report**, filter for the Dependency Scanning tool by clicking on the search bar, clicking **Report Type** and then clicking **Dependency Scanning**.
 
 1. Click on each vulnerability to review the findings. In the results, you will see various vulnerabilities in our version of the requests library. Let's fix these issues in our `requirements.txt` file.
 
-1. When you select a vulnerability in the report, you will see a target version number to fix each issue. The first vulnerability recommends an upgrade to version 2.32.0 or above, the second vulnerability recommends an upgrade to version 2.31.0 or above. From this, we can determine that 2.32.0 will fix all our vulnerabilities. To set this version, edit your existing `requirements.txt` file. Update the `requests` import to:
+1. When you select a vulnerability in the report, you will see a target version number to fix each issue. The first vulnerability recommends an upgrade to version 2.32.4, the second vulnerability recommends an upgrade to version 2.32.0 or above, and the third vulnerability recommends an upgrade to version 2.31.0 or above. From this, we can determine that 2.32.4 will fix all our vulnerabilities. To set this version, edit your existing `requirements.txt` file. Update the `requests` import to:
 
     ```python
     #
@@ -106,11 +91,11 @@ Now that you have dependencies added to your project, you want to ensure that th
     #
     #    pip-compile --output-file=requirements.txt requirements.in
     #
-    requests==2.32.0
+    requests==2.32.4
     ...
     ```
 
-1. Commit these changes and verify that the vulnerability is no longer detected. 
+1. Commit these changes and verify that the vulnerability is no longer detected.
 
 1. In addition to scanning for vulnerabilities, dependency scanning also provides a list of dependencies for your project. To view this, in the left sidebar, select **Secure > Dependency list**.
 
@@ -120,15 +105,15 @@ Now that you have dependencies added to your project, you want to ensure that th
 
 To add infrastructure as code scanning to your project:
 
-1. Open your `.gitlab-ci.yml` file. 
+1. Open your `.gitlab-ci.yml` file.
 
 1. Select **Edit > Edit in pipeline editor**.
 
-1. In the `include` section, add the following template:
+1. In the `include` section, add the following component:
 
     ```yml
-    - template: Jobs/SAST-IaC.gitlab-ci.yml
-    ```
+        - component: ilt.gitlabtraining.cloud/components/sast/iac-sast@main
+      ```
 
 1. Select **Commit changes**.
 
@@ -138,7 +123,7 @@ To add infrastructure as code scanning to your project:
 
 1. Navigate to **Secure > Vulnerability Reports**.
 
-1. Review the results of your IaC scan. We can filter by selecting the **Scanner** dropdown in th **Search or filter vulnerabilities...** bar and selecting **kics**. These results will be labeled as the SAST tool. Some examples include **Missing User Instructions** and **S3 bucket allows public policy**.
+1. Review the results of your IaC scan. We can filter by selecting the **Scanner** dropdown in the **Search or filter vulnerabilities...** bar and selecting **kics**. These results will be labeled as the SAST report type.
 
 ## Lab Guide Complete
 

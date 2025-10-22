@@ -80,6 +80,7 @@ GitLab's HackerOne process manages vulnerability reports through a structured wo
 
 - When the `GitLab Team` queue is empty, regularly check that the `H1 Triage` queue doesn't contain reports that are rated as `Critical` or `High`. If there are such rated reports, evaluate if they are indeed `Critical` or `High`, and if so handle them directly without waiting on `H1 Triage`.
   - Generally speaking it's a good practice to keep an eye on the `H1 Triage` and `New` queues to look for `Criticals` and `Highs`.
+  - If a `Critical` report in the `New` queue has been evaluated by an AppSec engineer to be a lower severity, enter a comment in the report to `Team only` detailing why this report does not appear to be `Critical`. This will inform other team members it has already been quickly reviewed to avoid duplicate work. Be sure to leave the case in the `New` queue and leave a note informing H1 to continue to triage the case through their workflow.  
 - The AppSec engineer on rotation should make every effort to ensure that _all_ H1 reports that are assigned to `GitLab Team` within their triage week are both assigned (to themselves) and properly triaged.
   - If a report wasn't re-assigned to the person on rotation, the next person on rotation can freely assign it to them.
 
@@ -358,9 +359,10 @@ Remediation of this vulnerability happens within the SIRT issue and typically in
   - Once a fix is shipped, award the remaining amount (or full amount if none was awarded at time of triage) using the `02 - Bounty Award` common response
   - Add a 💰 emoji to the bug bounty council thread after paying the bounty award.
 
-We can award GitLab swag to reporters who have submitted a quality report that did not qualify for a monetary reward in our Bug Bounty program. To award swag, please follow the [swag nomination process](/handbook/marketing/developer-relations/contributor-success/community-appreciation/#nomination-process) that is managed by our Developer Relations team.
+We can award [Contributor Success store](https://rewards.gitlab.com/) credits to reporters who have submitted a quality report that did not qualify for a monetary reward in our Bug Bounty program.
+To award credits, please reach out to the Contributor Success team on Slack.
 
-We can also request to plant trees in the GitLab Forest as a non-monetary rewards, where reporters for various reasons can't accept swag or a monetary award. The amount varies based on the severity, please add a note in the request form based on the [list here](https://gitlab.com/gitlab-com/gl-security/hackerone/administration/-/issues/1#note_2139914536) (Internal link).
+Reward credits do not have a monetary value, and can also be used to plant trees in the GitLab Forest. This is helpful where reporters for various reasons can't accept swag or a monetary award. The number of credits varies based on the severity, please indicate this when reaching out to Contributor Success.
 
 ### Managing issues
 

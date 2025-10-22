@@ -42,10 +42,10 @@ Waiting period for pre-existing conditions: 12-month waiting period applies for 
 
 #### Monthly Plan Premium
 
-GitLab will be covering the monthly premium cost *(up to 350 AUD)* of your elected coverage to cover yourself and dependents (if applicable).
-Please note: In addition to the monthly premium credit (up to 350 AUD), GitLab will also cover any fringe benefit tax associated.
+GitLab will be covering the monthly premium cost *(up to 500 AUD)* of your elected coverage to cover yourself and dependents (if applicable).
+Please note: In addition to the monthly premium credit (up to 500 AUD), GitLab will also cover any fringe benefit tax associated.
 
-Up to 350 AUD will be applied to your monthly premium rate when going through your enrollment on BUPA's employer portal. You will be responsible for paying any premiums that may exceed the 350 AUD applied subsidy. *Plan rates can be seen through the [GitLab BUPA employer portal](https://www.bupa.com.au/corporate/gitlab) when reviewing your plan & extra options.*
+Effective 2025-08-01, up to 500 AUD will be applied to your monthly premium rate when going through your enrollment on BUPA's employer portal. You will be responsible for paying any premiums that may exceed the 500 AUD applied subsidy. *Plan rates can be seen through the [GitLab BUPA employer portal](https://www.bupa.com.au/corporate/gitlab) when reviewing your plan & extra options.*
 Payment details will be required to complete your enrollment process on BUPA.
 
 #### Enrolling
@@ -69,7 +69,7 @@ The Total Rewards team will inform BUPA of leaves on a monthly basis.
 If you have any questions on the plan, help enrolling on BUPA's portal, have any other questions comparing your current plan with BUPA's offerings - you can reach out to BUPA for direct plan support at *1300-662-074* or utilize their virtual chat support on the portal for basic questions.
 
 Additionally, please feel free to reach out to our consultants, WTW, for direct support and assistance on any enrollment, plan, or questions you may have with the medical plan.
-Please email *paul.dervan@wtwco.com* and cc' *total-rewards@gitlab.com*
+Please email *fred.mills@wtwco.com* and cc' *total-rewards@gitlab.com*
 
 ### Superannuation
 
@@ -92,9 +92,9 @@ Team members in Australia have the option to make concessional super contributio
 *Salary Sacrifice FAQ*
 
 - How do I make concessional contributions to my superannuation?
-  - Email total-rewards@gitlab.com with the percentage or amount of your salary that you would like to sacrifice.
+  -You can set up or modify concessional contributions through payroll. Follow the instructions in the [Australia section](https://internal.gitlab.com/handbook/finance/payroll/#australia) of the Internal Payroll Handbook page under "Updating Changes to Superannuation Fund."
 - Can I change the amount or opt out?
-  - Yes, if you wish to change the amount/percentage or opt out, simply send total-rewards@gitlab.com an email.
+  - Yes, you can adjust your contribution percentage or opt out at any time using the same process outlined in the [Australia section](https://internal.gitlab.com/handbook/finance/payroll/#australia) of the Internal Payroll Handbook page.
 - Is it possible to start from any month?
   - Yes, it would be processed on the next available payroll.
 - Does the payroll provider monitor or stop the concessional cap per year?
@@ -138,13 +138,13 @@ Engineers based in Australia who are part of the Development and Infrastructure 
 - 8-hour shift = 1 day time in lieu
 - 24-hour shift = 3 days time in lieu
 
-For weekend shifts please be particularly mindful about managing your time to **ensure you are not exceeding a 38 hour work-week**, and feel free to leverage our [flexible PTO policy](/handbook/people-group/paid-time-off/#paid-time-off) to complement time in lieu.
+For weekend shifts please be particularly mindful about managing your time to **ensure you are not exceeding a 38 hour work-week**, and feel free to leverage our [flexible PTO policy](/handbook/people-group/time-off-and-absence/time-off-types/) to complement time in lieu.
 
 *Note: The full shift (state of readiness) is compensated by time in lieu - rather than only the "actual time worked"*
 
 #### What should I do when I want to take more time off after an on-call shift?
 
-If you need additional time to ensure a good work/life balance, on top of the time in lieu, you can leverage our Flexible [PTO policy as described here](/handbook/people-group/paid-time-off/#paid-time-off).
+If you need additional time to ensure a good work/life balance, on top of the time in lieu, you can leverage our Flexible [PTO policy as described here](/handbook/people-group/time-off-and-absence/time-off-types/).
 
 #### When can time in lieu be taken?
 
@@ -376,7 +376,7 @@ Eligible employees who are the carer of a child born or adopted from 1 July 2024
 
 At GitLab (the “Company”), we care about the safety, health, and well-being of all team members and focus not on hours worked but rather on [asynchronous communication](/handbook/values/#bias-towards-asynchronous-communication) and results. We believe that [family and friends come first and work comes second](/handbook/values/#family-and-friends-first-work-second). In line with the Company’s values, we understand that “[unplugging](/handbook/company/culture/all-remote/mental-health/#your-rest-ethic-is-as-important-as-your-work-ethic)” from work is essential to a [healthy and balanced life](/handbook/company/culture/all-remote/people/#worklife-harmony). Technological advancements, global events, and work demands can sometimes make us forget that we need a break to recharge.
 
-Team members are expected to disconnect from work and work-related communications outside of normal working hours and during PTO and there are many suggestions in the Handbook for [communicating when you will be away](/handbook/people-group/paid-time-off/#communicating-your-time-off) so other people can manage their time efficiently, projects don’t slip through the cracks, and so that team members are not disturbed while away.
+Team members are expected to disconnect from work and work-related communications outside of normal working hours and during PTO and there are many suggestions in the Handbook for [communicating when you will be away](/handbook/people-group/time-off-and-absence/time-off-types/) so other people can manage their time efficiently, projects don’t slip through the cracks, and so that team members are not disturbed while away.
 
 This guidance reminds team members in Australia of their workplace right to disconnect (codified from 26 August 2024) and how the Company is committed to supporting team members in doing so.
 
@@ -489,7 +489,7 @@ If it's impossible to find a replacement and the team member ends up taking the 
 
 - Team members in New Zealand are entitled to 10 days' of statutory sick leave after six months of current continuous employment with GitLab. For each 12 months after meeting the above criteria, each team member gets at least ten days sick leave.
 - If in any year the team member doesn't meet the criteria, then they don't get any new sick leave entitlement, but can use their sick leave balance which may have carried over. An employee may re-qualify for sick leave as soon as they meet the criteria.  The maximum amount of sick leave that can be accumulated under the Holidays Act 2003 is 20 days.
-- Sick Leave runs concurrently with GitLab's [Sick Time Policy](/handbook/people-group/paid-time-off/#sick-time---taking-and-reporting).
+- Sick Leave runs concurrently with GitLab's [Sick Time Policy](/handbook/people-group/time-off-and-absence/time-off-types/).
 
 *How to Apply:*
 
@@ -571,7 +571,7 @@ For more information related to this policy, please reivew the [Employment New Z
 
 <summary>Election Voting Leave</summary>
 
-- Team members are entitled to 2 hours of paid time off to vote in general (parliamentary) elections on polling day if they are registered as an elector of the district and have not had a reasonable opportunity to vote before starting work. GitLab encourages you to [take time off to vote](/handbook/people-group/paid-time-off/#a-gitlab-team-members-guide-to-time-off) or volunteer at the polls.
+- Team members are entitled to 2 hours of paid time off to vote in general (parliamentary) elections on polling day if they are registered as an elector of the district and have not had a reasonable opportunity to vote before starting work. GitLab encourages you to [take time off to vote](/handbook/people-group/time-off-and-absence/time-off-types/) or volunteer at the polls.
 - This leave runs concurrently with GitLab PTO. Team members must select `Paid Time Off` in Workday to ensure that statutory entitlements are properly tracked.
 
 For more information related to this policy, please reivew the [Employment New Zealand website](https://www.employment.govt.nz/leave-and-holidays/time-off-to-vote)
@@ -660,4 +660,4 @@ GitLab's KiwiSaver contributions will be 3% on top of base salary. Team members 
 
 ### Life Insurance
 
-GitLab does not plan at this time to offer Life Insurance benefits because New Zealanders can access [government payments and services](https://www.workandincome.govt.nz/providers/health-and-disability-practitioners/health-and-disability-related-benefits.html) to help if they get ill, injured or have a disability.
+GitLab does not plan at this time to offer Life Insurance benefits because New Zealanders can access [government payments and services](https://www.workandincome.govt.nz/providers/health-and-disability/helping-people-into-work/index.html) to help if they get ill, injured or have a disability.

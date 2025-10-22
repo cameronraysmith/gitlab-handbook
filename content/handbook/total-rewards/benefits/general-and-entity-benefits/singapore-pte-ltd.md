@@ -3,92 +3,129 @@ title: "GitLab Singapore Pte Ltd"
 description: "Discover GitLab's benefits for team members in Singapore"
 ---
 
-The Total Rewards team hosted a [Singapore Benefits Webinar](https://drive.google.com/file/d/1dA0aM-wdgaIRDJTCpDmGd-IWMaf3skaq/view?usp=sharing) on 31-07-2024 with WTW to go over the benefit plans below.
+## We've Got You Covered
+
+**Clear benefits, real support**
+
+At GitLab, we believe team member benefits should be simple to understand and there when you need them. From life's big moments to everyday questions, our comprehensive coverage gives you clarity and confidence so you can focus on your work and life.
+In addition to the local benefits listed below, all Singapore team members have access to the [company-wide benefits](/handbook/total-rewards/benefits/general-and-entity-benefits/#all-remote) available to all team members globally.
 
 ## Medical
 
-Effective 2024-08-01 GitLab Singapore Team Members will be enrolled in Medical Insurance Benefits via HSBC Insurance.
+GitLab Singapore team members are enrolled in comprehensive medical insurance benefits through HSBC Insurance.
 
-Coverage will inlcude:
+<details markdown="1">
 
-- Group Hospital and Surgical
-- Group Major Medical
-- Group Maternity
-- Group Outpatient General Practitioner
-- Group Outpatient Specialist
-- Group Dental
+<summary>Key Features</summary>
 
-Please see an overview of coverage on the [GitLab Singapore Benefit Deck](https://drive.google.com/file/d/1EhdoC9Dgkf_5919-WZeuBJtdWeNz8hWp/view?usp=sharing) on Slide 15 - 38
-See Slide 51 for details on Claims procedures.
+- **Hospital and Surgical** - Coverage for inpatient procedures and hospital stays
+- **Major Medical** - Protection for significant medical expenses
+- **Maternity** - Support for growing families
+- **Outpatient General Practitioner** - Everyday medical care when you need it
+- **Outpatient Specialist** - Access to specialized medical expertise
+- **Dental** - Coverage for oral health needs
 
-Please see the list of [IHP Panel Clinics](https://drive.google.com/file/d/1FO3ZpkrHGuaqooMNDUrCI62i2JQOW6vE/view?usp=sharing)
+</details>
 
-### Team Members undergoing Specialist visits
+<details markdown="1">
 
-1. Confirm if your provider is under the [IHP Panel Clinics](https://drive.google.com/file/d/1FO3ZpkrHGuaqooMNDUrCI62i2JQOW6vE/view?usp=sharing)
-2. If your specialist is under the IHP Panel:, contact IHP at  +64 6715 9422,  before your appointment. IHP will inform the clinic in advance of your visit for a smooth cashless arrangement.
-3. If your specialist is not under the IHP Panel:, please obtain a specialist memo indicating the purpose of the visit and medical diagnosis. Submit the memo along with your claim on the IHP portal.
+<summary>How to Access Specialist Care</summary>
 
-### IHP Portal Access
+**Step 1:** Check if your specialist is in the IHP Panel Clinics Directory via the [IHP Mobile App or Portal](https://drive.google.com/file/d/1OajuRXQ1Td9zfsrAcxYGjPZZ0uCv8G4h/view)
 
-Login to the IHP Portal to
+**Step 2:**
 
-- Submit your claims and view your claims history
-- Teleconsultation
-- Find a panel provider location
-- Request of Letter of Gaurantee
-- View Entitlement Table
-- Connect to the Hotline
-- I-Health Palace - Market Place
-- Online Resources.
+- **If your specialist is in the panel:** Contact IHP at +64 6715 9422 before your appointment for cashless arrangement
+- **If your specialist is not in the panel:** Obtain a specialist memo with diagnosis and submit with your claim through the IHP portal
 
-**How to register**
+</details>
 
-See the [IHP Portal and Mobile Guide](https://drive.google.com/file/d/1OajuRXQ1Td9zfsrAcxYGjPZZ0uCv8G4h/view?usp=sharing) for instructions on enrolling in to the portal and mobile guide.
+<details markdown="1">
 
-### Letter of Guarantee (LOG)
+<summary>IHP Portal - Your benefits hub</summary>
 
-Please see slide 49 of teh [IHP Portal and Mobile Guide](https://drive.google.com/file/d/1OajuRXQ1Td9zfsrAcxYGjPZZ0uCv8G4h/view?usp=sharing) for instructions on requesting a Letter of Gaurantee.
+Access the IHP Portal to:
 
-### Willis Towers Watson Claims Assistance
+- Submit and track claims
+- Schedule teleconsultations
+- Find panel providers near you
+- Request Letters of Guarantee - see slide 49 of the [IHP Portal and Mobile Guide](https://drive.google.com/file/d/1OajuRXQ1Td9zfsrAcxYGjPZZ0uCv8G4h/view)
+- View your benefit entitlements
+- Access the member hotline
+- Shop the I-Health Palace marketplace
+- Find helpful resources
 
-[Willis Towers Watson](https://www.wtwco.com/en-sg/solutions/health-and-benefits) (WTW) is the broker for GitLab's group benefit plans and can assist members with any benefit questions or claims issues.
+**Getting Started:** See the [IHP Portal and Mobile Guide](https://drive.google.com/file/d/1OajuRXQ1Td9zfsrAcxYGjPZZ0uCv8G4h/view?usp=sharing) for registration instructions and mobile app setup.
+</details>
 
-For any claims issues or benefits queries, please reach out to the WTW team at `claims.sg@willistowerswatson.com` .
+<details markdown="1">
 
-### Enrollment
+<summary>How to Report a Claim</summary>
 
-New Team Members will be prompted to fill out a Singapore Benefits Onboarding Form during onboarding.
-Once completed, the Total Rewards team will receive the form and will work with our broker,  Willis Towers Watson, to enroll team members into the group plans.
-Team Members will receive underwriting forms from WTW within the first month from their hire date.
+Willis Towers Watson (WTW) serves as GitLab's benefits broker and is here to help with any questions or claims issues.
 
-Team Members who experience a qualified status change can update their information by sending an email to the Total Rewards Team at total-rewards@gitlab.com
+**Contact:** [claims.sg@wtwco.com](mailto:claims.sg@wtwco.com)
 
-When adding a new dependent to the plan, please include the following information in your request to Global Upside:
+</details>
 
-- Dependent Name
-- Dependent Date of Birth
-- NRIC Number
+<details markdown="1">
+
+<summary>How to Enroll</summary>
+
+**New Team Members:** You'll receive a Singapore Benefits Onboarding Form during your first week. Once completed, our Total Rewards team works with Willis Towers Watson to enroll you in all group plans. Expect underwriting forms from WTW within your first month.
+
+**Life Changes:** Email [total-rewards@gitlab.com](mailto:total-rewards@gitlab.com) with updates. When adding dependents, include:
+
+- Dependent's full name
+- Date of birth
+- NRIC number
 - Gender
 - Nationality
 
+</details>
+
+<details markdown="1">
+
+<summary>Full Cover Details & Resources</summary>
+
+- [GitLab Singapore Benefit Overview](https://drive.google.com/file/d/1btQKyv4v1PEk1YKiCwqdDFoqhF6zPiT8/view?usp=sharing) (Details on slides 10-36, claims procedures on slide 49)
+- [Benefits Webinar Recording](https://www.google.com/url?q=https://drive.google.com/file/d/16DAmm9C8slL3xrYwgyOL1I-ofPeQ_zRY/view?usp%3Dsharing&sa=D&source=calendar&ust=1756166393281605&usg=AOvVaw27QRyaekjJHqQtS-cezAJk) (Aug 13 2025)
+
+</details>
+
 ## Annual Health Screening
 
-GitLab offers all Singapore Team Members an annual Health Screening through Fullerton Health.
+GitLab provides all Singapore team members with an annual Executive Health Screening (Premium Scan) through Fullerton Health. This comprehensive screening helps you stay on top of your health with preventive care.
 
-Team Members can book an Executive Health Screening (Premium Scan) at one of Fullerton Health’s locations throughout Singapore. The cost of the screening will be invoiced directly to GitLab. The benefit renews in the Calendar Year.
+<details markdown="1">
 
-Team Members can upgrade their scan or add Optional Tests and Screenings at their own cost. For additional details on the locations, what is included in the screenings, as well as information on how to book your appointment, please see the [Fullerton Health Guide](https://drive.google.com/file/d/1C35dLvk92DftxpguoDKOP-u3QnfUdL-L/view?usp=sharing).
+<summary>What's Included</summary>
 
-You can sign up for the benefit and book an appointment via the [Fullerton Health Website](https://bookappt.fullertonhealth.com/#/login). Click on “Sign Up”, fill out your information, and search for “GITLAB SINGAPORE PTE LTD” under the Company drop down.
+- Executive Health Screening at any Fullerton Health location in Singapore
+- Direct billing to GitLab (not CPF payable)
+- Option to add tests or upgrade at your own cost
+- Benefit renews each calendar year
 
-Note: Since GitLab pays for the benefit directly, this benefit is not considered CPF payable
+</details>
 
-Contact Details for Fullerton Health: Email ehs@fullertonhealth.com +65 6333 3636 (Option 3)
+<details markdown="1">
 
-### Administration of Health Screening
+<summary>How to Book Your Screening</summary>
 
-Fullerton Health will send the invoice directly to total-rewards@gitlab.com team for payment. The Total Rewards team will review and forward to Accounts Payable to process the invoice. These invoices will come through on an ad-hoc basis. As with all discretionary benefit offerings, GitLab may modify or remove this benefit at its discretion.
+1. Visit the [Fullerton Health Website](https://bookappt.fullertonhealth.com/#/login)
+2. Click "Sign Up" and complete your information
+3. Search for "GITLAB SINGAPORE PTE LTD" in the company dropdown
+4. Review the [Fullerton Health Guide](https://drive.google.com/file/d/1C35dLvk92DftxpguoDKOP-u3QnfUdL-L/view?usp=sharing) for locations and screening details
+
+</details>
+
+<details markdown="1">
+
+<summary>Contact Information</summary>
+
+Contact Fullerton Health at [ehs@fullertonhealth.com](mailto:ehs@fullertonhealth.com) or +65 6333 3636 (Option 3)
+
+</details>
 
 ## Pension
 
@@ -100,13 +137,13 @@ GitLab offers company paid Group Term Life through HSBC Insurance. Coverage is s
 
 **Underwriting**:  Members are automatically coverd up to the Free Cover Limit of $150,000 SGD. In order to recieve the full coverage of $500,000 SGD, team members must complete medical underwriting requirements.
 
-For more details on the coverage of the Life Insurance plan, please refer to slides 39-44 of the [GitLab Singapore Benefit Deck](https://drive.google.com/file/d/1EhdoC9Dgkf_5919-WZeuBJtdWeNz8hWp/view?usp=sharing)
+For more details on the coverage of the Life Insurance plan, please refer to slides 37-42 of the [GitLab Singapore Benefit Deck](https://drive.google.com/file/d/1btQKyv4v1PEk1YKiCwqdDFoqhF6zPiT8/view?usp=sharing)
 
 ## Group Personal Accident Insurance
 
 As of 1 Aug 2022, the Group Personal Accident plans will be covered by [Zurich](https://www.zurich.com/). Coverage is sum insured $500,000 SGD per member. Under the Zurich Personal Accident coverage, team members will also recieve extended benefits including ambulance cost coverage, emergency travel expenses, trauma counseling, and more.
 
-For more information on the Group Personal Accident insurance plan, please refer to slides 46-49, of the [GitLab Singapore Benefit Deck](https://drive.google.com/file/d/1EhdoC9Dgkf_5919-WZeuBJtdWeNz8hWp/view?usp=sharing) and the [Group Personal Accident Insurance Policy](https://drive.google.com/file/d/1LHYCWa0Q_8_giWC7-B-_H1okVNbo-qA8/view?usp=sharing).
+For more information on the Group Personal Accident insurance plan, please refer to slides 44-47, of the [GitLab Singapore Benefit Deck](https://drive.google.com/file/d/1btQKyv4v1PEk1YKiCwqdDFoqhF6zPiT8/view?usp=sharing) and the [Group Personal Accident Insurance Policy](https://drive.google.com/file/d/1LHYCWa0Q_8_giWC7-B-_H1okVNbo-qA8/view?usp=sharing).
 
 ## GitLab Singapore Pte Ltd Parental Leave
 

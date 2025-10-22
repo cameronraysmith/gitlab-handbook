@@ -5,9 +5,11 @@ ACLs
 actuals
 Adafruit
 adjacencies
+ADRs
 AEs
 Airbnb
 Airtable
+agentic
 Akismet
 Alertmanager
 Algolia
@@ -578,6 +580,7 @@ idmapper
 Iglu
 IGPs
 IIFEs
+IJWTs
 Immer
 iMovie
 impactful
@@ -663,6 +666,7 @@ kubectl
 Kubernetes
 Kubesec
 Kucoin
+Kudoboard
 Kustomization
 Kustomize
 kwargs
@@ -1339,6 +1343,7 @@ Ubuntu
 Udemy
 UIDs
 UIs
+UJWTs
 unapplied
 unapprove
 unapproved

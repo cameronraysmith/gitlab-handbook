@@ -102,17 +102,13 @@ Unum Life Insurance policyholders have access to a range of support services inc
 
 See additional details on the [Life Insurance Policy](https://drive.google.com/file/d/1wS3XP7C9N64iistpsYPUiD709nTkutvt/view?usp=sharing).
 
-### Employee Assistance Program (EAP)
-
-As part of the life insurance benefit, Unum also offers an Employee Assistance Program for those based in the United Kingdom. For information on how to use the EAP, please see the following [document in the google drive](https://drive.google.com/file/d/1OEXPZxNOq0alVB1fWmF_dso642_F-Yub/view?usp=sharing).
-
-### Help @ Hand
+### Help @ Hand - Your Total Health & Wellbeing Support App
 
 As part of the life insurance benefit, Unum also offers [Help@hand](https://drive.google.com/file/d/1Xh7o57jBac-BfHTdWuUMh7yKi5gXdIIr/view?usp=sharing) providing you and your family with fast, direct access to medical experts through one easy-to-use app, including:
 
+- Mental Health Support including a 24/7 HelpLine and Bereavement Counselling
 - Remote GPs
 - Physiotherapy
-- Mental Health Support
 - Medical Second Opinions
 - Life, money, and well-being support
 
@@ -181,7 +177,7 @@ If an employee does not meet these criteria then they will be considered an **En
 
 The following process is followed by GitLab People Operations to join the Scheme during onboarding:
 
-- During onboarding, the People Connect Team informs Papaya Payroll of a new hire that joined the company in the UK.
+- During onboarding, the Payroll Team informs Papaya Payroll of a new hire that joined the company in the UK.
 - Once Papaya payroll has this information, the employee will be set up on the payroll and added to the pension file for Scottish Widows in preparation to be uploaded.
 - The pension file is sent to Scottish Widows around the end of 6th of each month and will include any joiners/changes/leavers from the previous month's payroll run. For example everyone who has been included on the pension file in October (the cut off is 15th October) Scottish Widows will be notified around 6th November
 - Any employee who joins after 20th or has not been included on the pension file will be picked up in the following month's file.
@@ -441,7 +437,7 @@ To apply for Adoption Leave:
 New right to neonatal care leave and pay beginning April 6, 2025.
 
 **Neonatal Care Leave (NCL)** will apply to parents of babies who are admitted into neonatal care up to 28 days old and who have a continuous stay in hospital of 7 full days or longer. These measures will allow eligible parents to take up to 12 weeks of leave (and, if eligible, pay) on top of any other leave they may be entitled to, including maternity and paternity leave. The leave must be taken within 68 weeks of your baby's birth. Neonatal Care Leave is a day-one right.
- 
+
 There are two tiers of Neonatal Care Leave:
 **Tier 1:** Available when the child is in neo-natal care, and the first week after their release. The leave must be taken in 7 continuous day blocks. Overlap with a pre-booked parental leave, the SNCL can be paused to allow the other parental leave to be taken. Team members must provide notice to their employer as soon as reasonably practicable.
 
@@ -450,7 +446,7 @@ There are two tiers of Neonatal Care Leave:
 **Neonatal Care Pay (NCP)** is available to eligible employed parents who will be able to claim up to 12 weeks of NCP.
 To be eligible, team members must:
 
-- Have at least 26 weeks of continuous service with their employer and, 
+- Have at least 26 weeks of continuous service with their employer and,
 - Meet the minimum earnings threshold  (Your average gross weekly earnings must be at least equal to the lower earnings limit, for April 2024-25, this is £123 per week.)
 
 Eligible team members will receive the lower of:
