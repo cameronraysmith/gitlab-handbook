@@ -11,7 +11,7 @@ title: Incident Roles - Incident Lead
 3. Ensure that the incident issue is appropriately restricted based on [data classification](/handbook/engineering/infrastructure/incident-management/#incident-data-classification), to mark the issue as confidential use `/incident field` and set the `Keep GitLab Issue Confidential` to `true`
 4. The Incident Lead should not consider immediate work on an incident completed until the Incident Summary is filled out with useful information to describe all the key aspects of the Incident.
 5. Ensuring that the Timeline section of the incident in the `post-incident` tab is accurate and complete with the start and end of the customer impact.
-6. Ensuring that the root cause is stated clearly and plainly in the incident description by updating the `causes` section in the `/incident summary`, or can be alternatively shared as an internal status update using the `:pushpin:` (📌) emoji or confidential follow-up if the root cause cannot be made public.
+6. Ensuring that the root cause is stated clearly and plainly in the incident description by updating the `causes` section in the `/incident summary`, or can be alternatively shared as an internal status update using emoji reactions. Reacting with the `:pushpin:` will post a public comment on the GitLab incident issue, reacting with a `:star:` will add an internal comment to the GitLab incident issue.
 7. Ensure all follow-up items are properly documented and assign initial owners when possible.
 
 ### After the incident
