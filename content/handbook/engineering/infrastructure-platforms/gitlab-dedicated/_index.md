@@ -560,7 +560,7 @@ Epics and child epics should contain the following labels:
 1. A label indicating the phase of the roadmap in which the epic is scheduled to be delivered epic, such as `FY25-Q2`
 1. A scoped `workflow-infra` label
 1. All relevant GitLab Dedicated team labels
-1. If the epic is labeled `workflow-infra::In Progress`, then a health status label should be applied. (`health::on track`, `health::needs attention`, `health:at risk` by the epic DRI. This label is regularly updated as part of status updates.)
+1. If the epic is labeled `workflow-infra::In Progress`, then a health status label should be applied. (`health::on track`, `health::needs attention`, `health::at risk` by the epic DRI. This label is regularly updated as part of status updates.)
 
 #### Workflow labels
 
@@ -663,9 +663,9 @@ as a high priority task that is second only to active incidents:
    - Check the tips below for suggestions on quickly assessing predictions as false positives;
      this is a good way to quickly reduce the number of issues requiring more work
    - If evaluation requires non-trivial investigation over more than a day calendar time,
-     label it `capacity-planning:investigate` and investigate when you have dealt with higher priority capacity planning issues
+     label it `capacity-planning::investigate` and investigate when you have dealt with higher priority capacity planning issues
    - If you assess that it warrants active action in the near future and is not already `capacity-planning::in-progress`:
-      1. Label it `~capacity-planning:in-progress`,
+      1. Label it `~capacity-planning::in-progress`,
       1. Add or update the due date to next week, and
       1. Create a remediation [issue](https://gitlab.com/gitlab-com/gl-infra/gitlab-dedicated/team/-/issues/new?issuable_template=saturation_risk)
       - Take into consideration whether we have existing remediation options
