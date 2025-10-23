@@ -211,7 +211,7 @@ The Analytics Instrumentation team uses OKRs to provide clear alignment between 
 
 - **Week 1:** Identify broad themes we should work on.
   - PM/EM identify 3-4 major themes for the quarter based on:
-    - [Company-wide objectives](https://university.gitlab.com/learn/course/draft-fy26-company-memo/main/fy26-company-memo)
+    - [Company-wide objectives](https://levelup.edcast.com/pathways/ECL-4c48518c-565b-4817-a15c-62a98d80c79f)
     - Product direction and roadmap priorities
     - Technical debt and platform improvement epics labelled [Analytics Instrumentation: Engineering & Tech Debt](https://gitlab.com/gitlab-org/gitlab/-/issues?sort=updated_desc&state=opened&label_name%5B%5D=Analytics%20Instrumentation%3A%3AEngineering%20%26%20Tech%20Debt&first_page_size=100)
 
