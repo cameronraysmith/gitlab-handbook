@@ -55,30 +55,32 @@ GitLab APIs.
 sequenceDiagram
     participant External Identity Provider
     participant Client
-    participant GitLab STS as GitLab Secure Token Service
+    participant GitLab IAM
     participant GitLab Rails
 
     External Identity Provider->>External Identity Provider: Mint identity token
     External Identity Provider->>Client: Provide external identity token
 
-    Client->>GitLab STS: Send external token
+    Client->>GitLab IAM: Send external token
 
-    GitLab STS->>GitLab Rails: Verify if external IdP is allowed
-    GitLab Rails-->>GitLab STS: Confirm IdP is allowed
+    GitLab IAM->>GitLab Rails: Verify if external IdP is allowed
+    GitLab Rails-->>GitLab IAM: Confirm IdP is allowed
 
-    GitLab STS->>External Identity Provider: Request JWKs
-    External Identity Provider-->>GitLab STS: Return JWKs
+    GitLab IAM->>External Identity Provider: Request JWKs
+    External Identity Provider-->>GitLab IAM: Return JWKs
 
-    GitLab STS->>GitLab STS: Validate external token signature
+    GitLab IAM->>GitLab IAM: Validate external token signature
 
-    GitLab STS->>GitLab Rails: Request identity mapping metadata
-    GitLab Rails-->>GitLab STS: Return identity mapping metadata
+    GitLab IAM->>GitLab Rails: Request identity mapping metadata
+    GitLab Rails-->>GitLab IAM: Return identity mapping metadata
 
-    GitLab STS->>GitLab STS: Mint new token including mapped principal
-    GitLab STS-->>Client: Return new token
+    GitLab IAM->>GitLab IAM: Mint new token including mapped principal
+    GitLab IAM-->>Client: Return new token
 
-    Client->>GitLab Rails: Authenticate with new token
-    GitLab Rails-->>Client: Process authenticated request
+    Client->>GitLab IAM: Authenticate with new token
+    GitLab IAM->>GitLab Rails: Forward authenticated request
+    GitLab Rails-->>GitLab IAM: Process authenticated request
+    GitLab IAM-->>Client: Return response
 ```
 
 ## Decisions
