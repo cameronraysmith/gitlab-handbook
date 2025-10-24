@@ -58,7 +58,6 @@ If you are currently in the IMOC rotation and you have been selected for Tier 2 
 Your rotation leader considers:
 
 - **Equal frequency** — Everyone gets roughly the same number of shifts
-- **Timezone fairness** — Scheduling nights/weekends to balance across regions
 - **Predictability** — Publishing schedules far in advance so you can plan
 - **Historical load** — Not putting the same person on-call too many times in a row
 
