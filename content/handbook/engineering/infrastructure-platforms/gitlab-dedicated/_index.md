@@ -127,9 +127,10 @@ A PCL is manually enforced once the following requirements are met:
 
 The following dates are currently scheduled PCLs.
 
-| Dates                                        | Type   | Reason                                            |
-|----------------------------------------------|--------|---------------------------------------------------|
-| 2024-12-23 03:00 UTC -> 2025-01-06 03:00 UTC | Hard   | Year End Holidays (Low team member availability)  |
+| Platform          | Dates                                        | Type   | Reason                                            |
+|-------------------|----------------------------------------------|--------|---------------------------------------------------|
+| Dedicated for Gov | 2025-11-26 14:00 UTC -> 2025-12-01 14:00 UTC | Hard   | USA Thanksgiving (Low team member availability)   |
+| Dedicated for Gov | 2025-12-22 14:00 UTC -> 2026-01-12 14:00 UTC | Hard   | Year End Holidays (Low team member availability)  |
 
 Times for the dates without a time specified begin at 09:00 UTC and end the next day at 09:00 UTC.
 
