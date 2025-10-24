@@ -113,7 +113,7 @@ Follow these steps:
 ```markdown
 ## Status Update
 
-**Progress this week:** <!-- What got done? Any wins or learnings? --->
+**Progress this week:** <!-- What got done? Any wins or learnings? -->
 - ... 
 
 **What's next:** <!-- Planned work for next week -->
