@@ -412,7 +412,17 @@ A bonus in this context is not a monetary grant. These bonus points can only be 
 
 #### Process
 
-Once an issue with a community bonus label is closed, it appears on [a triage report](https://gitlab.com/gitlab-org/developer-relations/contributor-success/team-task/-/issues/960). A Contributor Success team member will award the bonus points via the [Contributor platform](https://contributors.gitlab.com):
+Once an issue with a community bonus label is closed, it appears on [a triage report](https://gitlab.com/gitlab-org/developer-relations/contributor-success/team-task/-/issues/960). A Contributor Success team member will:
+
+##### Verify the contribution
+
+- Visit the issue and check it is assigned to a wider community contributor.
+- Check the linked merge requests were authored by a wider community contributor.
+- If the above is clear, proceed to [award the bonus points](#award-the-bonus-points).
+- If the above is not true, remove the `community-bonus::` scoped label.
+- If there is any uncertainty, ping the relevant team on the issue to confirm.
+
+##### Award the bonus points
 
 - Go to https://contributors.gitlab.com/users/[GitLab username]
 - Scroll down to **Bonus Points**
