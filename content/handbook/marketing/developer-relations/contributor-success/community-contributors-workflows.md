@@ -193,30 +193,19 @@ See [GitLab Notable Contributor Selection Process](/handbook/marketing/developer
 
 ## Contributor Thanks messages
 
-The Contributor Success team has been regularly thanking GitLab team members and Wider community members for active participation in Merge Requests. At the moment, this takes the form of:
+The Contributor Success team has been regularly thanking wider community members for active participation in merge requests.
+This takes the form of a weekly thanks message in:
 
-- A weekly thanks message in the `#thanks` channel in slack - Thanking GitLab team members for participation in `Community Contribution` Merge Requests.
-- A weekly thanks message in the `#thanks` channel in discord - Thanking wider community members for having MRs merged, as well as participating in other's MRs that were merged.
-- A monthly thread on the forum, with the weekly posts from discord crossposted.
+- The `#thanks` channel in discord.
+- The `community` area of the forum.
+ 
+Thanking wider community members for having MRs merged, as well as participating in other's MRs that were merged.
 
-These messages are generated with the help of a [script](https://gitlab.com/gitlab-org/developer-relations/contributor-success/toolbox) that is being maintained and iterated on by the Contributor Success Team. The script runs on a Monday morning, and injects the messages into the `#contributor-success` channel in slack.
+These messages are generated with the help of a [script](https://gitlab.com/gitlab-org/developer-relations/contributor-success/toolbox).
+The script runs on a Monday morning.
 
-### Weekly message posting
+Tracking issue:
 
-To post the messages:
-
-- Copy the appropriate message from the `#contributor-success` Slack channel into the appropriate `#thanks` channel. The `Scope: GitLab Team mode` message goes to Slack `#thanks` and the `Scope: Wider Community mode` message goes to Discord `#thanks`.
-- Verify the content is applicable to the audience (i.e. the internal message in slack, etc)
-- Validate any automated user handle expansions to verify the correct person and add missing user handles.
-- Send the message!
-- Post the wider community message on the forum, too, under the [Community](https://forum.gitlab.com/c/community/39) category, with the addition of a crosslink to the Discord post.
-  - If this is the first post since a release, open a new topic with the title: `GitLab x.xx Release Community Thanks` and use the tag `thanks`.
-  - Otherwise, add a new message on the existing thread.
-- Update the assignee of the tracking issues and due dates.
-
-Tracking issues:
-
-- [Internal Weekly message](https://gitlab.com/gitlab-org/developer-relations/contributor-success/team-task/-/issues/85)
 - [Wider Community message](https://gitlab.com/gitlab-org/developer-relations/contributor-success/team-task/-/issues/186)
 
 ### Manual execution
@@ -226,18 +215,6 @@ In the event you need to generate the message(s) manually, you will need to foll
 1. Check out the latest `main` branch of the toolbox project: `git clone git@gitlab.com:gitlab-org/developer-relations/contributor-success/toolbox.git`
 1. Change directory to the checked out project: `cd toolbox`
 1. Install the required gems: `bundle install`
-
-To generate the internal weekly message:
-
-1. Execute the script following the 'weekly' example [here](https://gitlab.com/gitlab-org/developer-relations/contributor-success/toolbox/#community-mr-participants)
-1. Paste the resulting message into `#thanks` in slack, taking care to note the keystrokes: `Paste this message into slack using Cmd-v, then apply formatting using Cmd-Shift-F`
-1. Double check the message that was pasted - making sure to edit `@` mentions where slack has 'helpfully' incorrectly linked the user.
-1. If exceptions were raised in the script for missing managers attempt to track down the acting manager or the next level up report and manually cc them in the message.
-1. Send the message and join in the celebrations!
-1. Record the PI numbers from the message in the [tracking issue](https://gitlab.com/gitlab-org/developer-relations/contributor-success/team-task/-/issues/85) if necessary.
-1. Update the assignee of the tracking issue and due date.
-
-To generate the external community message:
 
 1. Execute the script following the 'wider' example [here](https://gitlab.com/gitlab-org/developer-relations/contributor-success/toolbox/#community-mr-participants)
 1. Make sure to check the duration for which you want to run the report.
