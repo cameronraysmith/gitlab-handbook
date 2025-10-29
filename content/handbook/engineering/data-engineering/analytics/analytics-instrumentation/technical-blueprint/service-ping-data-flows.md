@@ -5,15 +5,24 @@ description: "Documentation of service ping data flows across different deployme
 
 ## Overview
 
-This document provides a comprehensive view of how Service Ping data flows across GitLab's different deployment types. Service Ping is GitLab's mechanism for collecting usage analytics and operational metrics from GitLab instances to help improve the product and provide insights to both GitLab and our customers.
+This document provides a comprehensive view of how Service Ping data flows across GitLab's different deployment types and metric sources. Service Ping is GitLab's mechanism for collecting usage analytics and operational metrics from GitLab instances to help improve the product and provide insights to both GitLab and our customers.
 
-The data flows vary significantly depending on the deployment type:
+The data flows vary significantly across two key dimensions:
 
+**Deployment Types:**
 - **GitLab.com (SaaS)**: Our multi-tenant cloud offering with the highest volume of data
 - **Self-Managed**: Customer-hosted GitLab instances with varying configurations
 - **GitLab Dedicated**: Single-tenant cloud instances managed by GitLab
 
-Each deployment type has unique characteristics in terms of data collection frequency, payload size, network topology, and privacy considerations. Understanding these differences is crucial for maintaining data quality, ensuring reliable collection, and troubleshooting issues across our analytics infrastructure.
+**Metric Source Types:**
+- **Database Metrics**: Aggregated counts and statistics from the GitLab database
+- **Redis Metrics**: Usage counters and feature adoption data stored in Redis
+- **Prometheus Metrics**: Infrastructure and application performance metrics
+- **License Metrics**: Subscription and feature usage data
+- **Configuration Metrics**: Instance settings and feature flags
+- **Custom Metrics**: Application-specific measurements and business logic calculations
+
+Each combination of deployment type and metric source has unique characteristics in terms of data collection frequency, payload size, network topology, aggregation methods, and privacy considerations. Understanding these differences is crucial for maintaining data quality, ensuring reliable collection, optimizing performance, and troubleshooting issues across our analytics infrastructure.
 
 ### Service Ping Metric Types
 
