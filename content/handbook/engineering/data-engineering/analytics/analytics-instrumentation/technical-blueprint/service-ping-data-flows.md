@@ -49,5 +49,3 @@ The Service Ping data flow for self-managed instances follows a multi-stage proc
 
 6. **Data Warehouse Ingestion**: Finally, the data is ingested from Google Cloud Storage into Snowflake, where it becomes available for analytics, reporting, and business intelligence purposes.
 
-This flow ensures that usage data from self-managed GitLab instances is collected in a privacy-focused manner while providing valuable insights for product development and customer success.
-
