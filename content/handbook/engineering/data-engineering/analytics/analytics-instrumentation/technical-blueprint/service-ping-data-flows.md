@@ -16,7 +16,7 @@ The data flows vary across two key dimensions:
 
 **Metric Source Types:**
 - **Database**: Aggregated counts and statistics from the GitLab database
-- **Redis HLL**: HyperLogLog counters stored in Redis for unique user tracking
+- **Redis HLL**: HyperLogLog counters stored in Redis for unique count tracking
 - **System**: System-level metrics and configuration data
 - **Internal Events**: Event-based tracking and analytics
 - **Redis**: General Redis-based counters and metrics
