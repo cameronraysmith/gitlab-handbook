@@ -15,12 +15,13 @@ The data flows vary across two key dimensions:
 - **GitLab Dedicated**: Single-tenant cloud instances managed by GitLab
 
 **Metric Source Types:**
-- **Database Metrics**: Aggregated counts and statistics from the GitLab database
-- **Redis Metrics**: Usage counters and feature adoption data stored in Redis
-- **Prometheus Metrics**: Infrastructure and application performance metrics
-- **License Metrics**: Subscription and feature usage data
-- **Configuration Metrics**: Instance settings and feature flags
-- **Custom Metrics**: Application-specific measurements and business logic calculations
+- **Database**: Aggregated counts and statistics from the GitLab database
+- **Redis HLL**: HyperLogLog counters stored in Redis for unique user tracking
+- **System**: System-level metrics and configuration data
+- **Internal Events**: Event-based tracking and analytics
+- **Redis**: General Redis-based counters and metrics
+- **License**: Subscription and licensing information
+- **Prometheus**: Infrastructure and application performance metrics
 
 ## Self-Managed Instance Data Flow
 
