@@ -10,11 +10,13 @@ This document shows how Service Ping data flows across GitLab's different deploy
 The data flows vary across two key dimensions:
 
 **Deployment Types:**
+
 - **GitLab.com (SaaS)**: Multi-tenant cloud offering
 - **Self-Managed**: Customer-hosted GitLab instances
 - **GitLab Dedicated**: Single-tenant cloud instances managed by GitLab
 
 **Metric Source Types:**
+
 - **Database**: Aggregated counts and statistics from the GitLab database
 - **Redis HLL**: HyperLogLog counters stored in Redis for unique count tracking
 - **System**: System-level metrics and configuration data
