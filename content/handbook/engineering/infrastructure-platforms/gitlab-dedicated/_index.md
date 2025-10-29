@@ -121,7 +121,7 @@ but there are some differences worth noting.
 
 A PCL is manually enforced once the following requirements are met:
 
-1. A PCL [issue](https://gitlab.com/gitlab-com/gl-infra/gitlab-dedicated/team/-/issues/3946) describing the PCL period is created.
+1. A PCL [issue](https://gitlab.com/gitlab-com/gl-infra/gitlab-dedicated/team/-/issues/10237) describing the PCL period is created.
 2. An MR updating the scheduled PCLs table is approved by the Infrastructure Platforms Engineering Director
 3. Customer changes using Switchboard are prevented for the duration of the PCL.
 
@@ -131,6 +131,7 @@ The following dates are currently scheduled PCLs.
 |-------------------|----------------------------------------------|--------|---------------------------------------------------|
 | Dedicated for Gov | 2025-11-26 14:00 UTC -> 2025-12-01 14:00 UTC | Hard   | USA Thanksgiving (Low team member availability)   |
 | Dedicated for Gov | 2025-12-22 14:00 UTC -> 2026-01-12 14:00 UTC | Hard   | Year End Holidays (Low team member availability)  |
+| Dedicated Commercial | 2025-12-22 03:00 UTC -> 2026-01-12 03:00 UTC | Hard   | Year End Holidays (Low team member availability)  |
 
 Times for the dates without a time specified begin at 09:00 UTC and end the next day at 09:00 UTC.
 
