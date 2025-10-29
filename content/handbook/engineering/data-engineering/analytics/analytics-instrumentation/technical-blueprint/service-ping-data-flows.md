@@ -22,14 +22,3 @@ The data flows vary across two key dimensions:
 - **Configuration Metrics**: Instance settings and feature flags
 - **Custom Metrics**: Application-specific measurements and business logic calculations
 
-### Service Ping Metric Types
-
-Service Ping collects different types of metrics, each with distinct data flow patterns and collection mechanisms:
-
-- **Database Metrics**: Aggregated counts and statistics from the GitLab database (users, projects, issues, etc.)
-- **Redis Metrics**: Usage counters and feature adoption data stored in Redis
-- **Prometheus Metrics**: Infrastructure and application performance metrics
-- **License Metrics**: Subscription and feature usage data
-- **Configuration Metrics**: Instance settings and feature flags
-- **Custom Metrics**: Application-specific measurements and business logic calculations
-
