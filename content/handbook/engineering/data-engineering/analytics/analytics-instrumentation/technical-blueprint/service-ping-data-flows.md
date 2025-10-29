@@ -31,3 +31,23 @@ The following sequence diagram shows how Service Ping data flows from feature us
 
 ![Self-Managed Service Ping Flow](diagrams/self-managed-service-ping-flow.svg)
 
+### Data Flow Explanation
+
+The Service Ping data flow for self-managed instances follows a multi-stage process:
+
+1. **Data Generation**: As users interact with GitLab features, two types of data are generated:
+   - **Analytics tracking**: Ruby code executes `track_event()` calls and JavaScript code executes `trackEvent()` calls (which hit an API endpoint that wraps `track_event()`) to increment metrics stored in Redis clusters
+   - **Transactional data**: Regular user interactions with the system (creating issues, commits, etc.) are stored in the PostgreSQL database as part of normal application operations
+
+2. **Periodic Collection**: On a weekly schedule, the Service Ping process fetches metrics from both Redis and PostgreSQL. This includes retrieving counters, aggregated statistics, and other usage data accumulated since the last collection.
+
+3. **Payload Construction**: The collected data is assembled into a structured JSON payload containing all the metrics organized by their source types (database, redis_hll, system, internal events, redis, license, prometheus).
+
+4. **Transmission**: The JSON payload is sent via HTTP POST to the Version App endpoint, which serves as the central collection point for Service Ping data from all GitLab instances.
+
+5. **Storage and Export**: Version App stores the received data in its database. A scheduled pipeline job then exports this data to Google Cloud Storage, making it available for further processing.
+
+6. **Data Warehouse Ingestion**: Finally, the data is ingested from Google Cloud Storage into Snowflake, where it becomes available for analytics, reporting, and business intelligence purposes.
+
+This flow ensures that usage data from self-managed GitLab instances is collected in a privacy-focused manner while providing valuable insights for product development and customer success.
+
