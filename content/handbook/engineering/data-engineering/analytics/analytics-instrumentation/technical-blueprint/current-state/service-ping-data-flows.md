@@ -48,4 +48,3 @@ The Service Ping data flow for self-managed instances follows a multi-stage proc
 5. **Storage and Export**: Version App stores the received data in its database. A scheduled pipeline job then exports this data to Google Cloud Storage, making it available for further processing.
 
 6. **Data Warehouse Ingestion**: Finally, the data is ingested from Google Cloud Storage into Snowflake, where it becomes available for analytics, reporting, and business intelligence purposes.
-
