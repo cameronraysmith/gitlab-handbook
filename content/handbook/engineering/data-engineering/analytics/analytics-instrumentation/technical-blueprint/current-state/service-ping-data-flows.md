@@ -29,7 +29,7 @@ The data flows vary across two key dimensions:
 
 The following sequence diagram shows how Service Ping data flows from feature usage to the data warehouse for self-managed GitLab instances:
 
-![Self-Managed Service Ping Flow](diagrams/self-managed-service-ping-flow.svg)
+![Self-Managed Service Ping Flow](/images/engineering/data-engineering/analytics/analytics-instrumentation/technical-blueprint/current-state/self-managed-service-ping-flow.svg)
 
 ### Data Flow Explanation
 
