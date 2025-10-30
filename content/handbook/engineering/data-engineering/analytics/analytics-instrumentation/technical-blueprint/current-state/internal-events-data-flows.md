@@ -18,4 +18,4 @@ The data flow varies based on the following factors:
 - **GitLab Monolith**: Core GitLab application and primary service
 - **AI Gateway**: Service handling AI-powered features and requests
 - **GitLab Language Server**: Language support and code intelligence service
-- **Switchboard**: Routing and communication service
+- **Switchboard**: Service that allows GitLab Dedicated customers to manage their tenant environments
