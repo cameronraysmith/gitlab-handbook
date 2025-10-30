@@ -29,7 +29,28 @@ The data flows vary across two key dimensions:
 
 The following sequence diagram shows how Service Ping data flows from feature usage to the data warehouse for self-managed GitLab instances:
 
-![Self-Managed Service Ping Flow](/images/engineering/data-engineering/analytics/analytics-instrumentation/technical-blueprint/current-state/self-managed-service-ping-flow.svg)
+```mermaid
+sequenceDiagram
+    participant Monolith as GitLab Monolith
+    participant Redis as Redis
+    participant PostgreSQL as PostgreSQL
+    participant ServicePing as Service Ping
+    participant VersionApp as Version App
+    participant GCS as Google Cloud Storage
+    participant Snowflake as Snowflake
+    Monolith->>Redis: track_event() calls<br/>increment metrics
+    Monolith->>PostgreSQL: Store transactional data
+
+    Redis->>ServicePing: Fetch metrics
+
+    PostgreSQL->>ServicePing: Fetch aggregated data
+
+    ServicePing->>VersionApp: POST Service Ping<br/>(JSON payload)
+
+    VersionApp->>GCS: Scheduled pipeline export
+
+    GCS->>Snowflake: Data ingestion
+```
 
 ### Data Flow Explanation
 
