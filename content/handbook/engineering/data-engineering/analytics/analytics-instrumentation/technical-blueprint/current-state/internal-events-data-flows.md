@@ -117,7 +117,7 @@ sequenceDiagram
     Snowpipe->>Snowflake: Load enriched bad events data
 ```
 
-### Failure Path Explanation
+#### Failure Path Explanation
 
 There are two validation failure points in the internal events pipeline:
 
