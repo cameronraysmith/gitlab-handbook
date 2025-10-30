@@ -67,10 +67,62 @@ Internal events tracking requires GitLab 18.0+ and customer opt-in for self-mana
 
 **Collection**: Events are sent as JSON payloads to the Snowplow collector at `snowplow.trx.gitlab.net`. The endpoint is configured as an AWS Internet Gateway that routes traffic to an autoscaling group running Snowplow collector VMs.
 
-**Validation & Routing**: The collector validates payloads and routes them to AWS Kinesis streams - "good events" for valid data and "bad events" for invalid data.
+**Validation & Routing**: The collector validates JSON structure and routes events to AWS Kinesis streams - "good events" for valid data and "bad events" for invalid data.
 
 **Enrichment**: A second autoscaling group running Snowplow enricher VMs consumes good events from Kinesis, references the GitLab Iglu schema repository for validation and enrichment, then sends processed events back to Kinesis.
 
 **Storage Pipeline**: AWS Firehose consumes enriched events, Lambda functions process them, and data is stored in S3 buckets.
 
 **Data Warehouse**: Amazon SQS notifications trigger Snowpipe when new files arrive in S3, which then loads the data into Snowflake for analytics.
+
+### Failure Path Data Flow
+
+The following diagram shows the two validation failure paths that can occur during event processing:
+
+```mermaid
+sequenceDiagram
+    participant Monolith as GitLab Monolith
+    participant Gateway as AWS Internet Gateway
+    participant Collector as Snowplow Collector
+    participant BadKinesis as Bad Events Kinesis
+    participant BadFirehose as Bad Events Firehose
+    participant Enricher as Snowplow Enricher
+    participant Iglu as GitLab Iglu Schema
+    participant EnrichedBadKinesis as Enriched Bad Events Kinesis
+    participant EnrichedBadFirehose as Enriched Bad Events Firehose
+    participant S3 as AWS S3
+    participant SQS as Amazon SQS
+    participant Snowpipe as Snowpipe
+    participant Snowflake as Snowflake
+
+    Note over Monolith,Collector: Failure Path 1: JSON Structure Validation
+    Monolith->>Gateway: Send malformed JSON payload
+    Gateway->>Collector: Route to collector VMs
+    Collector->>Collector: Validate JSON structure
+    Collector-->>BadKinesis: JSON validation fails
+    BadKinesis->>BadFirehose: Route bad events
+    BadFirehose->>S3: Store in bad_event folder
+    S3->>SQS: Notify new bad event file
+    SQS->>Snowpipe: Trigger ingestion
+    Snowpipe->>Snowflake: Load bad events data
+
+    Note over Enricher,Snowflake: Failure Path 2: Schema Validation
+    Enricher->>Iglu: Request schema validation
+    Iglu-->>Enricher: Schema validation fails
+    Enricher->>EnrichedBadKinesis: Send to enriched bad events
+    EnrichedBadKinesis->>EnrichedBadFirehose: Route enriched bad events
+    EnrichedBadFirehose->>S3: Store in enriched_bad_event folder
+    S3->>SQS: Notify new enriched bad event file
+    SQS->>Snowpipe: Trigger ingestion
+    Snowpipe->>Snowflake: Load enriched bad events data
+```
+
+### Failure Path Explanation
+
+There are two validation failure points in the internal events pipeline:
+
+**JSON Structure Validation Failure**: The first autoscaling group (collectors) validates the basic JSON structure of incoming payloads. When validation fails, events are routed to a dedicated "bad events" Kinesis stream, then processed by Firehose and stored in the `bad_event` folder in S3.
+
+**Schema Validation Failure**: The second autoscaling group (enrichers) validates events against GitLab's Iglu schema repository. When schema validation fails, events are sent to an "enriched bad events" Kinesis stream, processed by Firehose, and stored in the `enriched_bad_event` folder in S3.
+
+**Bad Events Processing**: Both types of failed events follow the same downstream processing as successful events - S3 notifications trigger Snowpipe via SQS, which ingests the bad event data into Snowflake for analysis and debugging.
