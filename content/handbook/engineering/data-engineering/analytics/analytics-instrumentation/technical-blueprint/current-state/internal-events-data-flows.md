@@ -7,13 +7,15 @@ description: "Documentation of internal data flows across different deployment t
 
 The data flow varies based on the following factors:
 
-**Deployment types:**
-- Self managed
-- Dedicated
-- .com
+**Deployment Types:**
+
+- **Self-Managed**: Customer-hosted GitLab instances
+- **GitLab Dedicated**: Single-tenant cloud instances managed by GitLab
+- **GitLab.com (SaaS)**: Multi-tenant cloud offering
 
 **Services:**
-- GitLab monolith
-- AI gateway
-- GitLab language server
-- Switchboard
+
+- **GitLab Monolith**: Core GitLab application and primary service
+- **AI Gateway**: Service handling AI-powered features and requests
+- **GitLab Language Server**: Language support and code intelligence service
+- **Switchboard**: Routing and communication service
