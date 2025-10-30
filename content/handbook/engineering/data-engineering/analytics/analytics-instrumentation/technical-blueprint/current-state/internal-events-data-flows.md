@@ -1,19 +1,6 @@
-# Internal events data flows
-
-This document describes the current state of internal events data flows within GitLab's analytics instrumentation system. It outlines how internal events are captured, processed, and flow through our data pipeline infrastructure.
+---
+title: Internal Events Data Flows
+description: "Documentation of internal data flows across different deployment types"
+---
 
 ## Overview
-
-<!-- Add overview content here -->
-
-## Data Flow Architecture
-
-<!-- Add data flow architecture details here -->
-
-## Current Implementation
-
-<!-- Add current implementation details here -->
-
-## Key Components
-
-<!-- Add key components information here -->
