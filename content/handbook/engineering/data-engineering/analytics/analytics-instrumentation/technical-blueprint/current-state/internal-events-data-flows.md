@@ -22,6 +22,8 @@ The data flow varies based on the following factors:
 
 ## Self-Managed Instance Data Flow (GitLab Monolith)
 
+### Happy Path Data Flow
+
 The following sequence diagram shows how Internal Events data flows from feature usage to the data warehouse for self-managed GitLab instances:
 
 ```mermaid
