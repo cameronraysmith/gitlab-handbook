@@ -52,7 +52,7 @@ The tables below show the ownership of integrations living in the GitLab codebas
 | [Pivotal Tracker](https://docs.gitlab.com/ee/user/project/integrations/pivotal_tracker.html) | group Plan:Project Management | Agile project management integration |
 | [Redmine](https://docs.gitlab.com/ee/user/project/integrations/redmine.html) | group Plan:Project Management | Issue tracking and project management |
 | [YouTrack](https://docs.gitlab.com/ee/user/project/integrations/youtrack.html) | group Plan:Project Management | Issue tracking integration |
-| [ZenTao integration](https://docs.gitlab.com/user/project/integrations/zentao/) | JiHu Engineering team | External issue tracking integration |
+| [ZenTao integration](https://docs.gitlab.com/user/project/integrations/zentao/) | group Plan:Project Management | External issue tracking integration |
 
 #### Source Code Integrations
 
