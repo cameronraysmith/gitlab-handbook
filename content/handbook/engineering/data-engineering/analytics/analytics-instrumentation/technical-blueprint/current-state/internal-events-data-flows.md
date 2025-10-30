@@ -58,7 +58,7 @@ sequenceDiagram
     Snowpipe->>Snowflake: Load data into warehouse
 ```
 
-#### Data Flow Explanation
+### Data Flow Explanation
 
 Internal events tracking requires GitLab 18.0+ and customer opt-in for self-managed instances.
 
