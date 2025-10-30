@@ -26,7 +26,6 @@ The following sequence diagram shows how Internal Events data flows from feature
 
 ```mermaid
 sequenceDiagram
-    participant User as User
     participant Monolith as GitLab Monolith
     participant Gateway as AWS Internet Gateway
     participant Collector as Snowplow Collector
@@ -40,7 +39,7 @@ sequenceDiagram
     participant Snowpipe as Snowpipe
     participant Snowflake as Snowflake
 
-    User->>Monolith: Interact with GitLab features
+    Note over Monolith: User interacts with GitLab features
     Monolith->>Monolith: Execute track_event() calls<br/>(Ruby) or trackEvent() calls (JS)
     Monolith->>Gateway: Send JSON payload to<br/>snowplow.trx.gitlab.net
     Gateway->>Collector: Route to autoscaling group<br/>running collector VMs
