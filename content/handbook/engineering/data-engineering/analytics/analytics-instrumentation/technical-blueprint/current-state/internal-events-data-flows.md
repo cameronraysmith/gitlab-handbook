@@ -103,9 +103,6 @@ sequenceDiagram
     Collector-->>BadKinesis: JSON validation fails
     BadKinesis->>BadFirehose: Route bad events
     BadFirehose->>S3: Store in bad_event folder
-    S3->>SQS: Notify new bad event file
-    SQS->>Snowpipe: Trigger ingestion
-    Snowpipe->>Snowflake: Load bad events data
 
     Note over Enricher,Snowflake: Failure Path 2: Schema Validation
     Enricher->>Iglu: Request schema validation
