@@ -39,7 +39,7 @@ The Service Ping data flow for self-managed instances follows a multi-stage proc
    - **Analytics tracking**: Ruby code executes `track_event()` calls and JavaScript code executes `trackEvent()` calls (which hit an API endpoint that wraps `track_event()`) to increment metrics stored in Redis clusters
    - **Transactional data**: Regular user interactions with the system (creating issues, commits, etc.) are stored in the PostgreSQL database as part of normal application operations
 
-2. **Periodic Collection**: On a weekly schedule, the Service Ping process fetches metrics from both Redis and PostgreSQL. This includes retrieving counters, aggregated statistics, and other usage data accumulated since the last collection.
+2. **Periodic Collection**: On a weekly schedule, the Service Ping process fetches metrics from both Redis and PostgreSQL. This includes retrieving counters, aggregated statistics, and other usage data.
 
 3. **Payload Construction**: The collected data is assembled into a structured JSON payload containing all the metrics organized by their source types (database, redis_hll, system, internal events, redis, license, prometheus).
 
