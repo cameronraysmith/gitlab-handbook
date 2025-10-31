@@ -28,7 +28,6 @@ This page is designed to educate our team members about the different GitLab-spe
 - [GitLab Iberia s.r.l Spain](/handbook/entity/iberia-srl-spain/#spain-specific-team-member-benefits)
 - [GitLab India Private Ltd](/handbook/entity/india-pvt-ltd/#india-specific-leave)
 - [Remote Technology (Brazil, Denmark, Italy, Switzerland, Hungary, and Sweden)](/handbook/total-rewards/benefits/general-and-entity-benefits/remote-com/)
-- [Papaya Global (UAE and Italy)](/handbook/total-rewards/benefits/general-and-entity-benefits/papaya-global/)
 - [Global Expansion (Austria, Chile, Costa Rica, Kenya, Latvia, Mexico, Philippines, South Africa, and UAE)](/handbook/total-rewards/benefits/general-and-entity-benefits/global-expansion/)
 
 ### Parental Leave
