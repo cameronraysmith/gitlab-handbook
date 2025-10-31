@@ -66,7 +66,7 @@ Internal events tracking requires GitLab 18.0+ and customer opt-in for self-mana
 
 **Event Generation**: User interactions with instrumented features trigger `track_event()` calls in Ruby or `trackEvent()` calls in JavaScript (which wrap the Ruby method via API).
 
-**Collection**: Events are sent as JSON payloads to the Snowplow collector at `snowplow.trx.gitlab.net`. The endpoint is configured as an AWS Internet Gateway that routes traffic to an autoscaling group running Snowplow collector VMs.
+**Collection**: Events are sent as JSON payloads to the Snowplow collector at `snowplowprd.trx.gitlab.net`. The endpoint is configured as an AWS Internet Gateway that routes traffic to an autoscaling group running Snowplow collector VMs.
 
 **Validation & Routing**: The collector validates JSON structure and routes events to AWS Kinesis streams - "good events" for valid data and "bad events" for invalid data.
 
