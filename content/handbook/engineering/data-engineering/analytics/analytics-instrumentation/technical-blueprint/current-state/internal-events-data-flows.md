@@ -119,8 +119,6 @@ sequenceDiagram
 
 There are two validation failure points in the internal events pipeline:
 
-**JSON Structure Validation Failure**: The first autoscaling group (collectors) validates the basic JSON structure of incoming payloads. When validation fails, events are routed to a dedicated "bad events" Kinesis stream, then processed by Firehose and stored in the `bad_event` folder in S3. These events are not ingested into Snowflake.
+**JSON Structure Validation Failure**: The first autoscaling group (collectors) validates the basic JSON structure of incoming payloads. When validation fails, events are routed to a dedicated "bad events" Kinesis stream, then processed by Firehose and stored in the `bad_event` folder in S3. Payloads that land in the `bad_event` folder are not ingested into Snowflake.
 
-**Schema Validation Failure**: The second autoscaling group (enrichers) validates events against GitLab's Iglu schema repository. When schema validation fails, events are sent to an "enriched bad events" Kinesis stream, processed by Firehose, and stored in the `enriched_bad_event` folder in S3.
-
-**Enriched Bad Events Processing**: Only enriched bad events follow the downstream processing pipeline - S3 notifications trigger Snowpipe via SQS, which ingests the enriched bad event data into Snowflake for analysis and debugging.
+**Schema Validation Failure**: The second autoscaling group (enrichers) validates events against GitLab's Iglu schema repository. When schema validation fails, events are sent to an "enriched bad events" Kinesis stream, processed by Firehose, and stored in the `enriched_bad_event` folder in S3. These events follow the downstream processing pipeline - S3 notifications trigger Snowpipe via SQS, which ingests the enriched bad event data into Snowflake for analysis and debugging.
