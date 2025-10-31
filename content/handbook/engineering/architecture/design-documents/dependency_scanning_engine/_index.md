@@ -1,6 +1,6 @@
 ---
 title: "Dependency Scanning Engine"
-status: proposed
+status: ongoing
 creation-date: "2025-08-26"
 authors: [ "@gonzoyumo" ]
 coaches: [ "@mbenayoun", "@theoretick" ]
