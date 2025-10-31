@@ -5,7 +5,7 @@ description: "Documentation of service ping data flows across different deployme
 
 ## Overview
 
-This document shows how Service Ping data flows across GitLab's different deployment types and metric sources. Service Ping is GitLab's mechanism for collecting usage analytics and operational metrics from GitLab instances.
+This document shows how Service Ping data flows across GitLab's different deployment types and metric sources. Service Ping is GitLab's mechanism for collecting and aggregating usage analytics and operational metrics from GitLab instances.
 
 The data flows vary across two key dimensions:
 
