@@ -42,7 +42,7 @@ sequenceDiagram
     participant Snowflake as Snowflake
 
     Note over Monolith: User interacts with GitLab features
-    Monolith->>Monolith: Execute track_event() calls<br/>(Ruby) or trackEvent() calls (JS)
+    Monolith->>Monolith: Execute track_internal_event() calls<br/>(Ruby) or trackEvent() calls (JS)
     Monolith->>Gateway: Send JSON payload to<br/>snowplowprd.trx.gitlab.net
     Gateway->>Collector: Route to autoscaling group<br/>running collector VMs
     Collector->>Collector: Validate event payload
