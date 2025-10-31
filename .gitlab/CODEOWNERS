@@ -181,8 +181,8 @@
 ^[Eng-Infrastructure-department]
 /content/handbook/engineering/infrastructure-platforms/ @marin @sabrinafarmer
 /content/handbook/engineering/infrastructure-platforms/tenant-scale/geo/ @luciezhao
-/content/handbook/engineering/infrastructure-platforms/data-access/ @andrashorvath
-/content/handbook/engineering/infrastructure-platforms/data-access/database-operations/ @andrashorvath
+/content/handbook/engineering/infrastructure-platforms/data-access/ @glopezfernandez
+/content/handbook/engineering/infrastructure-platforms/data-access/database-operations/ @glopezfernandez
 /content/handbook/engineering/infrastructure-platforms/data-access/durability/ @jarv
 /content/handbook/engineering/infrastructure-platforms/data-access/gitaly/ @jcaigitlab
 /content/handbook/engineering/infrastructure-platforms/data-access/git/ @pks-gitlab
@@ -223,7 +223,7 @@
 /content/handbook/engineering/infrastructure-platforms/developer-experience/performance-enablement/ @amyphillips
 
 ^[Engineering-READMEs]
-/content/handbook/engineering/readmes/andras-horvath.md @andrashorvath
+/content/handbook/engineering/readmes/andras-horvath.md @glopezfernandez
 /content/handbook/engineering/readmes/ben-king.md @benjaminking
 /content/handbook/engineering/readmes/craig-miskell.md @cmiskell
 /content/handbook/engineering/readmes/emily-chang.md @emchang
@@ -600,7 +600,7 @@
 /content/handbook/support/support-pods/authentication-and-authorization @asmaa.hassan @gerardo @j.castillo @alejguer
 /content/handbook/support/support-pods/ci-cd @manuelgrabowski
 /content/handbook/support/support-pods/code-contributions @anton @manuelgrabowski
-/content/handbook/support/support-pods/database @andrashorvath
+/content/handbook/support/support-pods/database @glopezfernandez
 /content/handbook/support/support-pods/docs @klang @malmendarez @mgibsongl
 /content/handbook/support/support-pods/geo @rvzon @anton
 /content/handbook/support/support-pods/get @lwbrown
@@ -644,7 +644,7 @@
 /content/handbook/company/working-groups/clickhouse-datastore.md @sgoldstein @nhxnguyen @nicolewilliams
 /content/handbook/company/working-groups/cross-functional-prioritization.md @vkarnes @sabrinafarmer @manav-gl
 /content/handbook/company/working-groups/demo-test-data.md @grantyoung @poffey21 @sabrinafarmer @marin
-/content/handbook/company/working-groups/disaster-recovery.md  @mjwood @andrashorvath
+/content/handbook/company/working-groups/disaster-recovery.md @mjwood @glopezfernandez
 /content/handbook/company/working-groups/frontend-observability.md @timzallmann @samdbeckham
 /content/handbook/company/working-groups/multi-large.md @marin @mbursi
 /content/handbook/company/working-groups/software-supply-chain-security.md @sarahwaldner @jeromezng
@@ -702,11 +702,11 @@
 ## Please do not add or remove documents from the Controlled Documents section without checking with Security Governance. The Controlled Documents program is only for documents that are in-scope for Security Compliance's external audits. You can contact Security Governance in the #sec-assurance Slack channel.
 [Controlled-Documents]
 /content/handbook/business-technology/entapps-documentation/policies/gitlab-business-continuity-plan.md @james.shen @mnarayan-gl @ccurato @cynthiamiller @gitlab-com/egroup @gitlab-com/content-sites
-/content/handbook/engineering/gitlab-com/policies/backup/ @marin @andrashorvath @gitlab-com/egroup @gitlab-com/content-sites
-/content/handbook/engineering/gitlab-com/policies/disaster-recovery/ @marin @andrashorvath @gitlab-com/egroup @gitlab-com/content-sites
+/content/handbook/engineering/gitlab-com/policies/backup/ @marin @gitlab-com/egroup @gitlab-com/content-sites @glopezfernandez
+/content/handbook/engineering/gitlab-com/policies/disaster-recovery/ @marin @gitlab-com/egroup @gitlab-com/content-sites @glopezfernandez
 /content/handbook/engineering/gitlab-com/policies/monitoring/ @marin @sabrinafarmer @gitlab-com/egroup @gitlab-com/content-sites
 /content/handbook/engineering/infrastructure-platforms/database/_index.md @marin @sabrinafarmer @gitlab-com/egroup @gitlab-com/content-sites
-/content/handbook/engineering/infrastructure-platforms/database/disaster-recovery.md @marin @andrashorvath @gitlab-com/egroup @gitlab-com/content-sites
+/content/handbook/engineering/infrastructure-platforms/database/disaster-recovery.md @marin @gitlab-com/egroup @gitlab-com/content-sites @glopezfernandez
 /content/handbook/engineering/infrastructure/production/_index.md @marin @sabrinafarmer @gitlab-com/egroup @gitlab-com/content-sites
 /content/handbook/engineering/infrastructure/production/architecture/ @marin @sabrinafarmer @gitlab-com/egroup @gitlab-com/content-sites
 /content/handbook/security/corporate/end-user-services/access-requests/_index.md @ccurato @mnarayan-gl @mbeee @gitlab-com/egroup @gitlab-com/content-sites @smanzuik
