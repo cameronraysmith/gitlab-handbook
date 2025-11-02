@@ -12,7 +12,7 @@ For more details about the vision for this area of the product, see the
 
 ### Team members
 
-{{< team-by-manager-slug manager="midhir" team="Project Management">}}
+{{< team-by-manager-slug manager="midhir" team="Plan:Project Management">}}
 
 ### Stable counterparts
 
