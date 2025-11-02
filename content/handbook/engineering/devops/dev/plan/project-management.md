@@ -16,7 +16,7 @@ For more details about the vision for this area of the product, see the
 
 ### Stable counterparts
 
-{{% engineering/stable-counterparts manager-role="Engineering Manager(.*)Plan:Project Management" role="(.*)Plan:Project Management$|Product Manager(.*)Plan Stage|Security(.*)Plan|Principal(.*)Plan$" %}}
+{{% engineering/stable-counterparts manager="midhir" role="(.*)Plan:Project Management$|Product Manager(.*)Plan Stage|Security(.*)Plan|Principal(.*)Plan$" %}}
 
 ### Hiring chart
 
