@@ -257,7 +257,7 @@ Company-paid International [Group Life and Disability Plans through AXA](https:/
 **Annual Leave**
 
 - **Statutory Entitlement:** 21 days per year
-- [Placeholder; Gitlab policy; runs concurrently with Flexible Time Off]
+- [Placeholder; GitLab policy; runs concurrently with Flexible Time Off]
 
 **Parental Leave**
 
