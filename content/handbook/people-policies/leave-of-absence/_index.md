@@ -13,7 +13,7 @@ This page is designed to educate our team members about the different GitLab-spe
 
 - [GitLab B.V. Netherlands](/handbook/total-rewards/benefits/general-and-entity-benefits/bv-benefits-netherlands/#gitlab-bv-netherlands-leave-policy)
 - [GitLab B.V. Belgium](/handbook/total-rewards/benefits/general-and-entity-benefits/bv-benefits-belgium/#time-off--leave-benefits)
-- [GitLab B.V. Finland](/handbook/total-rewards/benefits/general-and-entity-benefits/bv-benefits-finland/#finland-statutory-leave-policies)
+- [GitLab B.V. Finland](/handbook/total-rewards/benefits/general-and-entity-benefits/bv-benefits-finland/#family--life-transitions)
 - [GitLab Inc (US)](/handbook/people-policies/leave-of-absence/us/)
 - [GitLab Israel Ltd.](/handbook/entity/israel-ltd/#leave-policy)
 - [GitLab LTD (UK)](/handbook/total-rewards/benefits/general-and-entity-benefits/ltd-benefits-uk/)
