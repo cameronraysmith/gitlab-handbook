@@ -15,10 +15,10 @@ The Internal events data flow varies based on the following factors:
 
 **Services:**
 
-- **GitLab Monolith**: Core GitLab application and primary service
-- **AI Gateway**: Service handling AI-powered features and requests
-- **GitLab Language Server**: Language support and code intelligence service
-- **Switchboard**: Service that allows GitLab Dedicated customers to manage their tenant environments
+- **[GitLab Monolith](https://gitlab.com/gitlab-org/gitlab)**: Core GitLab application and primary service
+- **[AI Gateway](https://gitlab.com/gitlab-org/modelops/applied-ml/code-suggestions/ai-assist)**: Service handling AI-powered features and requests
+- **[GitLab Language Server](https://gitlab.com/gitlab-org/editor-extensions/gitlab-lsp)**: Language support and code intelligence service
+- **[Switchboard](https://gitlab.com/gitlab-com/gl-infra/gitlab-dedicated/switchboard)**: Service that allows GitLab Dedicated customers to manage their tenant environments
 
 ## Self-Managed Instance Data Flow (GitLab Monolith)
 
