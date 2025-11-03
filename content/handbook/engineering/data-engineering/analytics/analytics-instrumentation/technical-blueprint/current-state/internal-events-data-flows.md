@@ -5,7 +5,7 @@ description: "Documentation of internal data flows across different deployment t
 
 ## Overview
 
-The data flow varies based on the following factors:
+The Internal events data flow varies based on the following factors:
 
 **Deployment Types:**
 
