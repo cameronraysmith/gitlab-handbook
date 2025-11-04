@@ -92,11 +92,12 @@ Required labels need to be applied to enable prioritization and reporting and me
 
 | Label Category | Options | Usage |
 |----------------|---------|-------|
-| **Workflow Status** | `USRM workflow:Finding Identified`, `USRM workflow:Recommendation Provided`, `USRM workflow:Remediation Plan`, `USRM workflow:Monitoring Active` | Process tracking |
+| **Workflow Status** | `USRM workflow:Finding Identified`, `USRM workflow:Remediation Plan`, `USRM workflow:Monitoring`, `USRM workflow:Closed` | Process tracking |
 | **Department**|`Department:[department-name]`| To identify department that owns the risk |
 | **Priority** | `priority::1`, `priority::2`, `priority::3`, `priority::4` | Aligns with GitLab standard priority framework |
 | **Severity** | `severity::1`, `severity::2`, `severity::3`, `severity::4` | Aligns with GitLab standard severity framework |
 | **STORM Risk** | `STORM RISK:#` | To enable risk mapping reporting |
+| **Finding Coordinator** | `FindingCoordinator:@team member` | To identify the coordinator responsible for monitoring the finding through the USRM process |
 
 #### Optional Labels
 
@@ -246,7 +247,166 @@ The Finding Coordinator is responsible for ensuring findings remain active, curr
 <details>
   <summary>Finding Coordinator Responsibilities</summary>
 
-TBD—This section will be populated with more details in the next iteration.
+#### Overview
+
+This runbook provides instructions for Finding Coordinators to manage finding issues through the USRM lifecycle. Follow these procedures to ensure findings progress through each phase and meet service level commitments.
+
+#### Phase 1: Finding Identified (USRM workflow:Finding Identified)
+
+**When:** A new security finding (issue) is created 
+
+**Actions:**
+
+1. Verify the issue has been created with the finding template
+2. Confirm the Finding Identifier has completed all required fields in the issue template:
+
+   - Issue title providing high level overview of finding
+   - Description of finding (using 4Cs model)
+   - Risk of not remediating
+   - RACI Stakeholders table with specific team members
+   - Recommendation
+   - Priority & Severity checkboxes selected
+3. Apply initial workflow label and verify all [required labels](#required-labels) are present:
+
+   - `USRM workflow:Finding Identified`
+   - `Division:Security`
+   - `Department:[department-name]`
+   - `priority::1-4`
+   - `severity::1-4`
+   - `STORM RISK:#`
+   - `FindingCoordinator:@team member`
+4. Verify all RACI stakeholders are tagged in the issue
+5. Confirm issue is linked to appropriate STORM Risk issue
+6. Verify exit criteria Step 1 is complete
+
+**Escalation triggers:**
+
+- Issue is incomplete or missing critical information after 1 business day
+- Finding Identifier is unresponsive to requests for clarification
+
+---
+
+#### Phase 2: Remediation Plan Documentation (USRM workflow:Remediation Plan)
+
+**When:** Finding has been identified with complete information and stakeholders tagged
+
+**Actions:**
+
+1. Verify Remediation Manager has been assigned (from RACI table)
+2. Monitor for completion of detailed remediation plan (SLC: 4 business days from issue creation)
+3. Verify the remediation plan includes:
+
+   - Remediation step table with owners, due dates, and status OR
+   - Linked epic/issue for tracking remediation elsewhere
+   - Issue due date is set and aligns with priority-based SLOs
+4. Update workflow label to `USRM workflow:Remediation Plan`
+5. Verify exit criteria Step 2 is complete
+
+**Escalation triggers:**
+
+- Remediation plan not documented after 4 business days
+- Remediation Manager not assigned after 2 business days
+- Due date not set or doesn't align with priority SLOs
+- Remediation plan lacks sufficient detail or clear ownership
+
+---
+
+#### Phase 3: Monitoring (USRM workflow:Monitoring)
+
+**When:** Remediation plan is approved and work has begun
+
+**Actions:**
+
+1. Update workflow label to `USRM workflow:Monitoring`
+2. Monitor issue for regular progress updates (at minimum monthly)
+3. Track against due date and priority-based SLOs
+4. Watch for triage bot alerts:
+
+   - `stale` label (no updates for 30 days)
+   - `overdue` label (past due date)
+   - `needs-assignee` label
+   - `missing-label` label
+5. Address triage bot alerts promptly with assignees
+6. Update STORM Risk issue with progress as needed
+
+**Escalation triggers:**
+
+- Issue becomes stale (30+ days without updates)
+- Issue is overdue without extension approval
+- Remediation blocked with no clear path forward
+- Assignee becomes unresponsive
+- Due date will be missed and no communication from Remediation Manager
+
+---
+
+#### Phase 4: Remediation Complete & Closure
+
+**When:** Remediation Manager indicates work is complete
+
+**Actions:**
+
+1. Tag Finding Identifier for validation
+2. Verify Finding Identifier has:
+
+   - Validated remediation is complete
+   - Confirmed remediation mitigates the original finding
+   - Documented remediation evidence in the issue
+3. Confirm all required labels are present
+4. Close the issue
+5. Update related STORM Risk issue to reflect closure
+6. Remove any temporary labels (`stale`, `overdue`, etc.)
+
+**Escalation triggers:**
+
+- Finding Identifier cannot validate remediation
+- Remediation evidence is insufficient
+- Finding Identifier is unresponsive to validation request
+
+---
+
+#### Risk Acceptance Path - Monitoring
+
+**When:** Issue has `risk-acceptance::active` label
+
+**Actions:**
+
+1. Schedule periodic reviews based on priority:
+
+   - Critical: Every 6 months
+   - High: Every 12 months
+   - Medium: Every 18 months
+   - Low: Every 24 months
+2. At each review period:
+
+   - Create comment in issue requesting review
+   - Tag Business Risk Owner and Security Risk Owner
+   - Verify risk conditions, compensating controls still valid
+   - Update risk acceptance documentation
+   - Assess if remediation is now feasible
+3. Issue remains open until remediated or risk no longer exists
+
+**Escalation triggers:**
+
+- Risk conditions have changed significantly
+- Compensating controls are no longer effective
+- Regulatory/compliance requirements now mandate remediation
+- Risk acceptance period exceeds maximum duration (24 months for lowest priority)
+
+---
+
+#### USRM Label Reference
+
+| Label | When to Apply | When to Remove |
+|-------|---------------|----------------|
+| `USRM workflow:Finding Identified` | Security finding has been discovered and documented with all required fields complete (description, recommendation, RACI, priority/severity) | When Remediation Manager begins documenting detailed remediation plan (apply `Remediation Plan` label) |
+| `USRM workflow:Remediation Plan` | Remediation Manager is documenting detailed remediation plan with steps, owners, and due dates | When remediation work begins and issue enters active monitoring (apply `Monitoring Active` label) |
+| `USRM workflow:Monitoring Active` | Remediation work is underway with active progress monitoring - awaiting completion and validation | When Finding Identifier validates remediation complete (apply `Closed` label) |
+| `USRM workflow:Closed` | Security finding has been fully remediated and validated as resolved | N/A - Terminal state |
+| `USRM status:risk-accepted` | Formal business decision made to accept the risk without remediation after following the risk acceptance process | When risk is later remediated or risk condition no longer exists |
+| `USRM status:stalled` | Progress has stopped due to lack of response, resource allocation issues, or other internal factors requiring intervention | When issue resumes progress (remove label) |
+| `USRM status:blocked` | Progress cannot continue due to external dependencies, resource constraints, or technical obstacles beyond the team's control | When blockers are removed (remove label) |
+
+---
 
 </details>
 
