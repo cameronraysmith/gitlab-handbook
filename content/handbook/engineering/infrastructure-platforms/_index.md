@@ -93,7 +93,7 @@ flowchart LR
     DA --> Git
     click Git "/handbook/engineering/infrastructure-platforms/data-access/git/"
     DA --> Gitaly
-    click Gitaly "/handbook/engineering/infrastructure-platforms/data-access/gitaly/"
+    click Gitaly "/handbook/engineering/infrastructure-platforms/tenant-scale/gitaly/"
 
     TS --> RT[Runtime]
     click RT "/handbook/engineering/infrastructure-platforms/tenant-scale/"
