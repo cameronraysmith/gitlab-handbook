@@ -91,7 +91,7 @@ flowchart LR
     DA --> Durability
     click Durability "/handbook/engineering/infrastructure-platforms/data-access/durability/"
     DA --> Git
-    click Git "/handbook/engineering/infrastructure-platforms/data-access/git/"
+    click Git "/handbook/engineering/infrastructure-platforms/tenant-scale/git/"
     DA --> Gitaly
     click Gitaly "/handbook/engineering/infrastructure-platforms/tenant-scale/gitaly/"
 
