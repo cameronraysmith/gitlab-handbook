@@ -63,7 +63,7 @@ To contact the Code Review BE team in GitLab, you can use the `@code-review-be` 
 
 ### Announcement issues
 
-To facilitate the distribution of information across the team and increase transparency, we use announcement issues to share team-wide messages. These issues replace the previous weekly update issues and are sent whenever needed rather than on a fixed cadence.
+To facilitate the distribution of information across the team and increase transparency, we use announcement issues instead of Slack to share team-wide messages. These issues are sent whenever needed rather than on a fixed cadence.
 
 Announcement issues are labeled with `~Announcements` and typically target backend engineers plus the Engineering Manager. The [announcement issue template](https://gitlab.com/gitlab-com/create-stage/code-review-be/-/issues/new?description_template=announcement) provides options to also notify the Product Manager and/or stable counterparts.
 
