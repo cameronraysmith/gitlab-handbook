@@ -61,6 +61,21 @@ Our target is to respond to incoming requests within 2 working days, although we
 
 To contact the Code Review BE team in GitLab, you can use the `@code-review-be` handle.
 
+### Announcement issues
+
+To facilitate the distribution of information across the team and increase transparency, we use announcement issues to share team-wide messages. These issues replace the previous weekly update issues and are sent whenever needed rather than on a fixed cadence.
+
+Announcement issues are labeled with `~Announcements` and typically target backend engineers plus the Engineering Manager. The [announcement issue template](https://gitlab.com/gitlab-com/create-stage/code-review-be/-/issues/new?description_template=announcement) provides options to also notify the Product Manager and/or stable counterparts.
+
+**How to acknowledge an announcement:**
+
+1. Read the announcement issue
+2. Remove yourself from the assignees list to acknowledge you've read it
+3. Feel free to discuss or ask questions using issue comments
+4. Close the issue if you are the last assignee
+
+Anyone on the team can share announcements using this format. Minor or repetitive announcements may still be sent via Slack (e.g., milestone reminders for PTO).
+
 ### Follow-up issues
 
 You will begin to collect follow-up issues when you've worked on something in a release but have tasks leftover, such as technical debt, feature flag rollouts or removals, or non-blocking work for the issue. For these, you can address them in at least 2 ways:
