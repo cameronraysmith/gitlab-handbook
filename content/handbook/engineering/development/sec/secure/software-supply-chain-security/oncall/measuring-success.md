@@ -2,7 +2,7 @@
 title: Measuring Success of the SSCS Tier 2 On-Call Program
 ---
 
-How do we know if the SSCS Tier 2 on-call program is working? We measure it through specific metrics that reflect both operational excellence and engineer well-being. This page explains what we track and why it matters.
+How do we know if the SSCS Tier 2 on-call program is working? We measure it through specific metrics that reflect both operational excellence and engineer well-being. This page explains what we intend to track/implement and why it matters.
 
 ## Core Success Metrics
 
@@ -103,7 +103,7 @@ Beyond incident response metrics, we also measure the health and sustainability 
 
 **What we measure:** How many times does a Tier 2 engineer get paged during their 8-hour shift?
 
-**Target:** 2-5 pages per shift is typical; varies by service
+**Target:** 1-2 pages per shift week is expected; Note that currently this is very rare at around <5 pages per team, per year.
 
 **Why it matters:** Too many pages = alert fatigue. Too few = maybe we're not detecting real issues.
 
@@ -173,9 +173,9 @@ Since SSCS covers three domains, we track metrics by domain:
 
 ### Runbook Usage
 
-**What we measure:** Are engineers actually using runbooks during incidents? Are new runbooks created after incidents?
+**What we measure:**  Are new runbooks created after incidents?
 
-**Target:** 80%+ of incident reports reference a runbook
+**Target:** Overtime 80%+ of incident reports reference a runbook
 
 **Why it matters:** Runbooks save time and reduce errors. If they're not being used, we're missing an opportunity.
 
