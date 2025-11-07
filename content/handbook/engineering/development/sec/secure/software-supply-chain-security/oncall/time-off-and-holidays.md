@@ -9,17 +9,17 @@ title: Time Off and Holidays
 Well before you take time off:
 
 1. Check the on-call schedule in Incident.io
-2. If you're scheduled during that time, tell your rotation leader ASAP
+2. If you're scheduled during that time, tell your rotation leader ASAP. You can do so by reaching out in #sscs-tier2-rotation-coordination to your reporting manager or @adil.farrukh, @ajaythomasinc and @ken.mcdonald as rotation leaders.
 3. The rotation leader will either:
    - Find someone to swap with in your region
    - Create an [override](https://help.incident.io/articles/2815264840-cover-me%2C-overrides-and-schedules) (reassign that slot)
    - Adjust the rotation temporarily
 
-**How much advance notice?** Ideally 2-4 weeks, but at least a week for emergencies.
+**How much advance notice?** Ideally 2-4 weeks, but at least a week for emergencies unless event doesn't allow for advance notice.
 
 ### Using Overrides in Incident.io
 
-An **override** is a way to reassign a shift when someone can't make it. If you need assistance finding someone to take over your shift, ask for swaps in the SSCS rotation swaps Slack channel (to be created for each region).
+An **override** is a way to reassign a shift when someone can't make it. If you need assistance finding someone to take over your shift, ask for swaps in #sscs-tier2-rotation-coordination.
 
 **You can:**
 
