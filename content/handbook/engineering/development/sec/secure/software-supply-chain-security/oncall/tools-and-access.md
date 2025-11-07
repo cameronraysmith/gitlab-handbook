@@ -59,11 +59,11 @@ Your team uses one or more of these:
 You should already have this, but make sure you are in the following Slack channels:
 
 - [tier2-sme-rollout](https://gitlab.enterprise.slack.com/archives/C089VUTQLV6)
-- Your regional rotation swaps channel (to be created)
+- [#sscs-tier2-rotation-coordination](https://gitlab.enterprise.slack.com/archives/C09R509V25V)
 - Your team-specific channels:
-  - Authentication team channel
-  - Authorization team channel
-  - Pipeline Security team channel
+  - Authentication team channel: #g_sscs_authentication/#authentication_lounge
+  - Authorization team channel: #g_sscs_authorization
+  - Pipeline Security team channel:#g_sscs_pipeline-security
 
 Additionally make sure the following is true:
 
