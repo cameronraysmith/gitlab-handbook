@@ -212,6 +212,7 @@ Since SSCS covers three domains, we track metrics by domain:
 **What we measure:** Are incidents distributed across domains, or is one domain carrying more load?
 
 **Why it matters:** If one domain has significantly more incidents, we may need to:
+
 - Add more engineers to that domain's rotation
 - Improve monitoring to reduce false alarms
 - Investigate systemic issues in that domain
