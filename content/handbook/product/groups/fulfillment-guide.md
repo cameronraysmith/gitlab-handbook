@@ -57,7 +57,9 @@ The [team member license process](/handbook/security/customer-support-operations
 
 ## Temporary renewal extensions
 
-Sales Rep can generate a temporary extension via SFDC for one of the approved reasons. Extension can be generated 1-15 days before subscription end date or 1-13 days after subscription end date, with a default expiration date of 21 days after subscription end date (followed by the [grace period of 14 days for SaaS extensions only](https://docs.gitlab.com/subscriptions/self_managed/#subscription-expiry)).
+*On 2025-08-14, GitLab removed external references to the 14-day grace period from Docs, website, renewal banners and emails. However, the grace period still exists in our applications and systems. [Read about it here](https://gitlab.com/groups/gitlab-org/-/epics/18050).*
+
+Sales Rep can generate a temporary extension in SFDC for one of the approved reasons. Extension can be generated 1-15 days before subscription end date or 1-13 days after subscription end date, with a default expiration date of 21 days after subscription end date (followed by the [grace period of 14 days for SaaS extensions only](https://docs.gitlab.com/subscriptions/self_managed/#subscription-expiry)).
 
 Please note for Self Managed extensions:
 
@@ -80,7 +82,7 @@ The process of creating the temporary renewal extension from SFDC is also descri
 1. Temporary Renewal Extension form will load, and display the related OpportunityID and ZuoraSubscriptionID.
 1. Select `Reason` from the drop down, specify number of `Users` for the license, add optional `Notes`, then click `Next`.
    1. If creating a temporary renewal extension for SaaS subscription, the number of `Users` is irrelevant - extension will be created for the same number of users as the current subscription.
-1. Once the extension is created, you will see a success message. Otherwise, you will see an [error message](add-link).
+1. Once the extension is created, you will see a success message. Otherwise, you will see an error message.
 1. Several updates happen for a successfully created temporary extension:
    1. Several fields on the SFDC Renewal Opportunity are updated:
       1. `Temporary License Extension End Date` is updated with a date (equal to subscription end date + 21 days).
