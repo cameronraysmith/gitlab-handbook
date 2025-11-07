@@ -2,7 +2,7 @@
 title: SSCS Tier 2 On-Call Rotation Leader
 ---
 
-Welcome to the Rotation Leader role for the Software Supply Chain Security (SSCS) Tier 2 On-Call program. As a Rotation Leader, you are responsible for the health, fairness, and effectiveness of your team's on-call rotation. This guide outlines your core responsibilities and how to execute them.
+Welcome to the Rotation Leader role for the Software Supply Chain Security (SSCS) Tier 2 On-Call program. The starting rotation leaders for this rotation are @adil.farrukh, @ajaythomasinc and @ken.mcdonald. As a Rotation Leader, you are responsible for the health, fairness, and effectiveness of your team's on-call rotation. This guide outlines your core responsibilities and how to execute them.
 
 ## Your Role and Responsibilities
 
