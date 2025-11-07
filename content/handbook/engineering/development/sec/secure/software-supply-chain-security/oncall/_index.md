@@ -6,7 +6,7 @@ Welcome to the Software Supply Chain Security (SSCS) Tier 2 On-Call program! Thi
 
 ## What is Tier 2 On-Call?
 
-[Tier 2 on-call](/handbook/engineering/development/sec/secure/software-supply-chain-security/oncall/understanding-the-basics) is the second level of incident response here at GitLab. When critical issues affect our services, Tier 2 engineers are the specialists who handle domain-specific problems in Authentication, Authorization, and Pipeline Security that go beyond what our first-line responders can resolve.
+[Tier 2 on-call](/handbook/engineering/development/sec/secure/software-supply-chain-security/oncall/understanding-the-basics) is the second level of incident response here at GitLab. When critical issues affect our services, Tier 2 engineers are the specialists who handle domain-specific problems in Authentication, Authorization, and Pipeline Security that go beyond what our first-line responders (SREs/SIRT) can resolve.
 
 ## Getting Started
 
