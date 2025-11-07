@@ -34,8 +34,11 @@ Who do I contact if I get paged and don't know what to do?
 What Slack channels should I monitor?
    
 - [tier2-sme-rollout](https://gitlab.enterprise.slack.com/archives/C089VUTQLV6)
-- Your regional rotation swaps channel (will be created for SSCS)
-- Your team-specific channels (Authentication, Authorization, Pipeline Security)
+- [#sscs-tier2-rotation-coordination](https://gitlab.enterprise.slack.com/archives/C09R509V25V)
+- Your team-specific channels:
+  - Authentication team channel: #g_sscs_authentication/#authentication_lounge
+  - Authorization team channel: #g_sscs_authorization
+  - Pipeline Security team channel:#g_sscs_pipeline-security
  
 ## The Night Before Your Shift
 
