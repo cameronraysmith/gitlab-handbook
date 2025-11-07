@@ -125,6 +125,21 @@ NOTE: 💡Solving emergency tickets will count towards your AQC
 - If you had to leave something for later while on-call — do it now
 - Ramp up as quickly as you reasonably can to normal AQC
 
+### Handling repeat, long-running emergencies
+
+Use your best judgment to determine if an emergency falls under this category. Examples are emergencies from the same customer, that have been triggered repeatedly across the three main regions and span over multiple days. This process encourages collaboration to reduce repetitive work and improve coordination.
+
+Any engineer can trigger this process.
+In these cases, consider:
+
+- Creating a dedicated, `#support-escalation-<org>` Slack channel that will be used for collaboration.
+- Using Pairify to summarize previous customer emergency Slack thread conversations, and add the summaries to the new, dedicated Slack channel.
+- Adding the Support Engineers involved so far to help focus on the emergency round-the-clock on weekdays.
+- If the emergency is still ongoing on Friday, give a heads-up to the weekend on-call engineers across all regions to familiarize with the summary.
+- Add engineering team members if they have been involved in the emergency.
+- Leave detailed ticket updates and Slack summaries at the end of your shift, and perform warm handovers to the next region's team
+- Continue to update the primary customer ticket with key developments to ensure a single source of truth.
+
 ## Quick Links
 
 ### CEOC Handover Schedules
