@@ -39,15 +39,7 @@ The SSCS rotation provides coverage Monday-Friday, 24 hours each day. Coverage i
 - **AMER**: 18:00-02:00 UTC (aligning with AMER work hours)
 
 You're expected to respond during your assigned 8-hour block, which should align closely with your normal work hours.
-
-### Regional Coverage
-
-You'll be assigned to the region that matches your timezone:
-
-- **APAC engineers** cover the 02:00-10:00 UTC block
-- **EMEA engineers** cover the 10:00-18:00 UTC block
-- **AMER engineers** cover the 18:00-02:00 UTC block
-
+Based on your residence (APAC, EMEA or AMER), you'll be assigned to the region that matches your timezone.
 This ensures someone knowledgeable is always available during their normal working hours.
 
 ## Domain Coverage
@@ -65,7 +57,8 @@ While you may specialize in one domain, you're expected to provide initial triag
 There are multiple types of rotations:
 
 - **Tier 2 On Call** — Tier 2 SME on Call specific to SSCS
-- **IMOC** — Incident Manager On Call
+- **IMOC** — [Incident Manager On Call](https://handbook.gitlab.com/handbook/engineering/infrastructure/incident-management/incident-manager-onboarding/)
+- **Dev OnCall** — [Dev On Call](https://handbook.gitlab.com/handbook/engineering/development/processes/infra-dev-escalation/process/)
 
 These should NOT be **simultaneous**. If you are in the IMOC rotation you should not be in the Tier 2 rotation and the reverse is also true.
 
