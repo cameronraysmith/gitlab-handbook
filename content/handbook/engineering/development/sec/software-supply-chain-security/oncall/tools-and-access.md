@@ -117,6 +117,6 @@ Before going on-call, test:
 
 ### Related Pages
 
-- [Your First Shift](/handbook/engineering/development/sec/secure/software-supply-chain-security/oncall/your-first-shift) — Set up tools before your first shift
-- [Handoffs and Continuity](/handbook/engineering/development/sec/secure/software-supply-chain-security/oncall/handoff-and-continuity) — Use these tools during handoffs
-- [Communication and Culture](/handbook/engineering/development/sec/secure/software-supply-chain-security/oncall/communication-and-culture) — Communicate through tools like Slack
+- [Your First Shift](/handbook/engineering/development/sec/software-supply-chain-security/oncall/your-first-shift) — Set up tools before your first shift
+- [Handoffs and Continuity](/handbook/engineering/development/sec/software-supply-chain-security/oncall/handoff-and-continuity) — Use these tools during handoffs
+- [Communication and Culture](/handbook/engineering/development/sec/software-supply-chain-security/oncall/communication-and-culture) — Communicate through tools like Slack

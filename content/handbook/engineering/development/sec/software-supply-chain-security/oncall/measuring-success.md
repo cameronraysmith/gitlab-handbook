@@ -336,6 +336,6 @@ As an on-call engineer, you contribute by:
  
 ### Related Pages
 
-- [Rotation Leader](/handbook/engineering/development/sec/secure/software-supply-chain-security/oncall/rotation-leader) — Rotation leaders track these metrics
-- [Communication and Culture](/handbook/engineering/development/sec/secure/software-supply-chain-security/oncall/communication-and-culture) — Blameless culture supports these goals
-- [Joining and Leaving the Rotation](/handbook/engineering/development/sec/secure/software-supply-chain-security/oncall/joining-and-leaving-rotation) — Understand fairness metrics in your rotation
+- [Rotation Leader](/handbook/engineering/development/sec/software-supply-chain-security/oncall/rotation-leader) — Rotation leaders track these metrics
+- [Communication and Culture](/handbook/engineering/development/sec/software-supply-chain-security/oncall/communication-and-culture) — Blameless culture supports these goals
+- [Joining and Leaving the Rotation](/handbook/engineering/development/sec/software-supply-chain-security/oncall/joining-and-leaving-rotation) — Understand fairness metrics in your rotation

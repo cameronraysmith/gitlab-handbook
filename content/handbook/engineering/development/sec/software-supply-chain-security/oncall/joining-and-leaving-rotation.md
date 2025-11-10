@@ -19,7 +19,7 @@ These are questions we consider when building out the SSCS Tier 2 On Call rotati
 1. You and your manager agree you're ready
 2. Your rotation leader adds you to Incident.io (our scheduling system)
 3. You'll see your first shift appear in your calendar
-4. You go through the [first shift preparation](/handbook/engineering/development/sec/secure/software-supply-chain-security/oncall/your-first-shift) checklist
+4. You go through the [first shift preparation](/handbook/engineering/development/sec/software-supply-chain-security/oncall/your-first-shift) checklist
 
 ### When You Switch Teams or Domains
 
@@ -180,6 +180,6 @@ We're building runbooks to help with cross-domain triage.
 
 ### Related Pages
 
-- [Coverage and Scheduling](/handbook/engineering/development/sec/secure/software-supply-chain-security/oncall/coverage-and-scheduling) — Understand your rotation frequency
-- [Time Off and Holidays](/handbook/engineering/development/sec/secure/software-supply-chain-security/oncall/time-off-and-holidays) — Plan PTO within your rotation
-- [Rotation Leader](/handbook/engineering/development/sec/secure/software-supply-chain-security/oncall/rotation-leader) — Contact your rotation leader for add/removal
+- [Coverage and Scheduling](/handbook/engineering/development/sec/software-supply-chain-security/oncall/coverage-and-scheduling) — Understand your rotation frequency
+- [Time Off and Holidays](/handbook/engineering/development/sec/software-supply-chain-security/oncall/time-off-and-holidays) — Plan PTO within your rotation
+- [Rotation Leader](/handbook/engineering/development/sec/software-supply-chain-security/oncall/rotation-leader) — Contact your rotation leader for add/removal

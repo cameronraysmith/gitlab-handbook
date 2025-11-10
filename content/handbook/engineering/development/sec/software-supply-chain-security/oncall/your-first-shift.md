@@ -94,6 +94,6 @@ When you get paged, don't panic. Here's what to do:
 
 ### Related Pages
 
-- [Understanding the Basics](/handbook/engineering/development/sec/secure/software-supply-chain-security/oncall/understanding-the-basics) — Start here if you're new to on-call
-- [Tools and Access](/handbook/engineering/development/sec/secure/software-supply-chain-security/oncall/tools-and-access) — Get your tools set up before your shift
-- [Communication and Culture](/handbook/engineering/development/sec/secure/software-supply-chain-security/oncall/communication-and-culture) — Know how to communicate when paged
+- [Understanding the Basics](/handbook/engineering/development/sec/software-supply-chain-security/oncall/understanding-the-basics) — Start here if you're new to on-call
+- [Tools and Access](/handbook/engineering/development/sec/software-supply-chain-security/oncall/tools-and-access) — Get your tools set up before your shift
+- [Communication and Culture](/handbook/engineering/development/sec/software-supply-chain-security/oncall/communication-and-culture) — Know how to communicate when paged

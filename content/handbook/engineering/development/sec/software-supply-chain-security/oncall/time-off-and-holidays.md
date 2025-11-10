@@ -78,6 +78,6 @@ To make holiday coverage easier:
 
 ### Related Pages
 
-- [Coverage and Scheduling](/handbook/engineering/development/sec/secure/software-supply-chain-security/oncall/coverage-and-scheduling) — Check your schedule in Incident.io
-- [Joining and Leaving the Rotation](/handbook/engineering/development/sec/secure/software-supply-chain-security/oncall/joining-and-leaving-rotation) — Understand rotation fairness principles
-- [Rotation Leader](/handbook/engineering/development/sec/secure/software-supply-chain-security/oncall/rotation-leader) — Contact your rotation leader to arrange coverage
+- [Coverage and Scheduling](/handbook/engineering/development/sec/software-supply-chain-security/oncall/coverage-and-scheduling) — Check your schedule in Incident.io
+- [Joining and Leaving the Rotation](/handbook/engineering/development/sec/software-supply-chain-security/oncall/joining-and-leaving-rotation) — Understand rotation fairness principles
+- [Rotation Leader](/handbook/engineering/development/sec/software-supply-chain-security/oncall/rotation-leader) — Contact your rotation leader to arrange coverage

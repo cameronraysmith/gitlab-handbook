@@ -269,6 +269,6 @@ Ways we build it:
 
 ### Related Pages
 
-- [Handoffs and Continuity](/handbook/engineering/development/sec/secure/software-supply-chain-security/oncall/handoff-and-continuity) — Apply blameless culture to handoffs
-- [Your First Shift](/handbook/engineering/development/sec/secure/software-supply-chain-security/oncall/your-first-shift) — Use these principles when you get paged
-- [Measuring Success](/handbook/engineering/development/sec/secure/software-supply-chain-security/oncall/measuring-success) — See how escalation communication impacts metrics
+- [Handoffs and Continuity](/handbook/engineering/development/sec/software-supply-chain-security/oncall/handoff-and-continuity) — Apply blameless culture to handoffs
+- [Your First Shift](/handbook/engineering/development/sec/software-supply-chain-security/oncall/your-first-shift) — Use these principles when you get paged
+- [Measuring Success](/handbook/engineering/development/sec/software-supply-chain-security/oncall/measuring-success) — See how escalation communication impacts metrics

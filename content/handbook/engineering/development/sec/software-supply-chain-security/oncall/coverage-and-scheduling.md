@@ -110,6 +110,6 @@ You can typically see your on-call schedule:
 
 ### Related Pages
 
-- [Joining and Leaving the Rotation](/handbook/engineering/development/sec/secure/software-supply-chain-security/oncall/joining-and-leaving-rotation) — Understand rotation frequency by region
-- [Time Off and Holidays](/handbook/engineering/development/sec/secure/software-supply-chain-security/oncall/time-off-and-holidays) — Manage your scheduled time off
-- [Rotation Leader](/handbook/engineering/development/sec/secure/software-supply-chain-security/oncall/rotation-leader) — Contact your rotation leader about schedule changes
+- [Joining and Leaving the Rotation](/handbook/engineering/development/sec/software-supply-chain-security/oncall/joining-and-leaving-rotation) — Understand rotation frequency by region
+- [Time Off and Holidays](/handbook/engineering/development/sec/software-supply-chain-security/oncall/time-off-and-holidays) — Manage your scheduled time off
+- [Rotation Leader](/handbook/engineering/development/sec/software-supply-chain-security/oncall/rotation-leader) — Contact your rotation leader about schedule changes

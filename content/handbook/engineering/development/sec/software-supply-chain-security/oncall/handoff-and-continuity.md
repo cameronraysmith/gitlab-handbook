@@ -238,6 +238,6 @@ If someone asks questions, answer them clearly. "I didn't debug that far" is fin
 
 ### Related Pages
 
-- [Communication and Culture](/handbook/engineering/development/sec/secure/software-supply-chain-security/oncall/communication-and-culture) — Learn clear communication during handoffs
-- [Your First Shift](/handbook/engineering/development/sec/secure/software-supply-chain-security/oncall/your-first-shift) — Receive good handoffs when you take over
-- [Coverage and Scheduling](/handbook/engineering/development/sec/secure/software-supply-chain-security/oncall/coverage-and-scheduling) — Understand when handoffs occur
+- [Communication and Culture](/handbook/engineering/development/sec/software-supply-chain-security/oncall/communication-and-culture) — Learn clear communication during handoffs
+- [Your First Shift](/handbook/engineering/development/sec/software-supply-chain-security/oncall/your-first-shift) — Receive good handoffs when you take over
+- [Coverage and Scheduling](/handbook/engineering/development/sec/software-supply-chain-security/oncall/coverage-and-scheduling) — Understand when handoffs occur

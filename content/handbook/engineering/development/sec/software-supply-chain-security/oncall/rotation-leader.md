@@ -105,7 +105,7 @@ When adding a new person to your rotation:
 1. Work with the team member and their manager to confirm readiness
 2. Identify their region (APAC, EMEA, AMER) and primary domain
 3. Add them to Incident.io with their contact information (phone number, email)
-4. Ensure they complete the [first shift preparation](/handbook/engineering/development/sec/secure/software-supply-chain-security/oncall/your-first-shift) checklist
+4. Ensure they complete the [first shift preparation](/handbook/engineering/development/sec/software-supply-chain-security/oncall/your-first-shift) checklist
 5. Provide them with access to all necessary tools and documentation
 6. Schedule their first shift and communicate it clearly
 7. Be available to support them during their initial shifts
@@ -358,8 +358,8 @@ You'll know your rotation is healthy when:
 
 ### Related Pages
 
-- [Joining and Leaving the Rotation](/handbook/engineering/development/sec/secure/software-supply-chain-security/oncall/joining-and-leaving-rotation) — Manage team member add/removal
-- [Coverage and Scheduling](/handbook/engineering/development/sec/secure/software-supply-chain-security/oncall/coverage-and-scheduling) — Manage and publish schedules
-- [Time Off and Holidays](/handbook/engineering/development/sec/secure/software-supply-chain-security/oncall/time-off-and-holidays) — Manage holiday coverage for your team
-- [Measuring Success](/handbook/engineering/development/sec/secure/software-supply-chain-security/oncall/measuring-success) — Track rotation health metrics
-- [Communication and Culture](/handbook/engineering/development/sec/secure/software-supply-chain-security/oncall/communication-and-culture) — Foster blameless culture in your rotation
+- [Joining and Leaving the Rotation](/handbook/engineering/development/sec/software-supply-chain-security/oncall/joining-and-leaving-rotation) — Manage team member add/removal
+- [Coverage and Scheduling](/handbook/engineering/development/sec/software-supply-chain-security/oncall/coverage-and-scheduling) — Manage and publish schedules
+- [Time Off and Holidays](/handbook/engineering/development/sec/software-supply-chain-security/oncall/time-off-and-holidays) — Manage holiday coverage for your team
+- [Measuring Success](/handbook/engineering/development/sec/software-supply-chain-security/oncall/measuring-success) — Track rotation health metrics
+- [Communication and Culture](/handbook/engineering/development/sec/software-supply-chain-security/oncall/communication-and-culture) — Foster blameless culture in your rotation
