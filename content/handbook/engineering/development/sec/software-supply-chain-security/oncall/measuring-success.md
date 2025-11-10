@@ -89,6 +89,7 @@ Beyond incident response metrics, we also measure the health and sustainability 
 **What we measure:** How often is each engineer on-call?
 
 **Current state:**
+
 - APAC: ~6-7 weeks per year
 - EMEA: ~5-6 weeks per year
 - AMER: ~4-5 weeks per year
@@ -141,6 +142,7 @@ Since SSCS covers three domains, we track metrics by domain:
 **What we measure:** How often do incidents get escalated from one domain to another?
 
 **Why it matters:** Frequent cross-domain escalations might indicate:
+
 - Need for better initial triage
 - Complex dependencies between services
 - Opportunities for cross-domain training
@@ -192,6 +194,7 @@ Since SSCS covers three domains, we track metrics by domain:
 ### Domain-Specific Runbooks
 
 **What we track:**
+
 - Authentication runbooks: Target 5-7 core scenarios
 - Authorization runbooks: Target 5-7 core scenarios
 - Pipeline Security runbooks: Target 5-7 core scenarios
