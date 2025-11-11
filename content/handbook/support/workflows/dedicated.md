@@ -179,8 +179,9 @@ During the course of the investigation, you may realize that you need to escalat
 
 ### Handling GitLab Dedicated emergencies
 
-GitLab Dedicated customer emergencies follow the same [definitions and exceptions](/handbook/support/workflows/customer_emergencies_workflows#determine-if-the-situation-qualifies-as-an-emergency)
-as regular customer emergencies.
+GitLab Dedicated customer emergencies follow the same process to
+[triage the emergency request](/handbook/support/workflows/customer_emergencies_workflows/#triage-the-emergency-request)
+as all other customer emergencies.
 
 If the customer is reporting an availability or performance issue:
 
