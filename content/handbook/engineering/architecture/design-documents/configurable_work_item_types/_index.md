@@ -69,7 +69,7 @@ When `ticket` is customized, Service Desk will create work items based on the cu
 ### Creating a new work item type
 
 A new custom work item type is represented by a `work_item_custom_types` record with a null `converted_from_system_defined_identifier` value.
-Global IDs for these custom types are in the format: `gid://gitlab/WorkItems::CustomType/<id>`.
+Global IDs for these custom types are in the format: `gid://gitlab/WorkItems::Custom::Type/<id>`.
 
 For the initial iterations, new types behave like the system-defined `issue` type. They will only be allowed at the project-level and their widgets and hierarchy restrictions will be the same with the `issue` type.
 
