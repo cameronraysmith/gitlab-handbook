@@ -333,7 +333,7 @@
 /content/handbook/marketing/developer-relations/technical-marketing/ @johncoghlan @csaavedra1 @fjdiaz @iganbaruch
 /content/handbook/marketing/developer-relations/workflows-tools/ @dnsmichi @johncoghlan @sugaroverflow @waarias
 /content/handbook/marketing/digital-experience/ @fqureshi @de_fraz @Tinaliseng
-/content/handbook/marketing/emergency-response.md @rkohnke @amy.waller @bill_staples
+/content/handbook/marketing/emergency-response.md @amy.waller @bill_staples @degan
 /content/handbook/marketing/events/ @bill_staples
 /content/handbook/marketing/growth/ @gdoud @bill_staples
 /content/handbook/marketing/inbound-marketing/ @bill_staples
@@ -360,7 +360,7 @@
 /content/handbook/marketing/strategy-performance/google-analytics-4.md @dennischarukulvanich
 /content/handbook/marketing/strategy-performance/google-tag-manager.md @dennischarukulvanich
 /content/handbook/marketing/team-member-social-media-policy.md @rchachra @robin @award4
-/content/handbook/marketing/utm-strategy.md @ikryzeviciene @rkohnke @aoetama
+/content/handbook/marketing/utm-strategy.md @ikryzeviciene @aoetama @degan
 /content/job-families/marketing/ @dparsonage @glucchesi @carlierussell @bill_staples @amccrank @rallen3
 # The MR Coach speciality is owned by Contributor Success
 /content/job-families/expert/merge-request-coach.md @esalvadorp @nick_vh @gitlab-org/developer-relations/contributor-success
