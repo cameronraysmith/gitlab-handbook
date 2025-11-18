@@ -3,7 +3,7 @@ owning-stage: "~devops::tenant scale"
 title: 'Organizations ADR 007: Self-managed and Dedicated Single Organization'
 status: accepted
 creation-date: "2025-11-18"
-authors: [ "@gitlab" ]
+authors: [ "@tkuah" ]
 ---
 
 ## Context
@@ -19,7 +19,7 @@ Both deployment models serve a single customer organization, unlike GitLab.com w
 
 ### Current state
 
-Self-managed and Dedicated instances operate with instance-level administration and a flat namespace structure. Customers expect to manage their entire instance as a unified entity.
+Self-managed and Dedicated instances operate with instance-level administration and a flat namespace structure. Customers expect to manage their entire instance as a unified entity. Billing and licensing is applied to the whole instance.
 
 ### What's changing
 
@@ -32,7 +32,6 @@ Self-managed and Dedicated instances will have a single Organization for now. Th
 - Created automatically during instance setup
 - Transparent to end users - the Organization layer will not be exposed in the UI/UX
 - The default container for all Groups, Projects, and Users on the instance
-- Managed by Instance Admins who will also be Organization Owners (though this dual role will be transparent)
 
 No other organization will be allowed to be created on Self-managed and Dedicated instances.
 
@@ -41,8 +40,8 @@ No other organization will be allowed to be created on Self-managed and Dedicate
 - Self-managed and Dedicated instances maintain their current user experience with no visible changes related to Organizations
 - Backend code can be unified across all deployment types, using the same Organization-aware data access patterns
 - Future migration to multiple Organizations (if needed) will be possible since the architecture supports it
-- The Organization context resolution ((ADR 001)[001_organization_context_resolution.md]) applies transparently - all operations occur within the single Organization context
-- Administration and settings ((ADR 006)[006_administration_and_settings.md]) remain at the instance level from the user's perspective, while technically operating at the Organization level in the backend
+- The Organization context resolution ([ADR 001](001_organization_context_resolution.md)) applies transparently - all operations occur within the single Organization context
+- Administration and settings ([ADR 006](006_administration_and_settings.md)) remain at the instance level from the user's perspective, while technically operating at the Organization level in the backend
 
 ## Alternatives
 
