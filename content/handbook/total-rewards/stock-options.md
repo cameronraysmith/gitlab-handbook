@@ -85,7 +85,9 @@ In September 2021, the Company's board of directors and its stockholders approve
    - GitLab UK Limited (United Kingdom)
    - GITLAB PTY LTD (Australia/New Zealand)
    - GITLAB IRELAND LIMITED (Ireland)
-   - GitLab France S.A.S. (France)  - as of 2025-06-01
+   - GitLab France S.A.S. (France) - as of 2025-06-01
+   - GitLab GK (Japan) - as of 2025-12-01
+   - GitLab India Private Limited (India) - as of 2025-12-01
 
 ### Changing Contribution Amounts
 
