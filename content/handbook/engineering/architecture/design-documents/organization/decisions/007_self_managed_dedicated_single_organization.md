@@ -34,16 +34,15 @@ Self-managed and Dedicated instances will have a single Organization for now. Th
 - The default container for all Groups, Projects, and Users on the instance
 - Managed by Instance Admins who will also be Organization Owners (though this dual role will be transparent)
 
-The user experience for Self-managed and Dedicated customers will remain unchanged from their current instance-level experience. The Organization architecture will be implemented in the backend to maintain consistency across all GitLab deployment types, but will not introduce additional complexity for single-tenant use cases.
+No other organization will be allowed to be created on Self-managed and Dedicated instances.
 
 ## Consequences
 
 - Self-managed and Dedicated instances maintain their current user experience with no visible changes related to Organizations
 - Backend code can be unified across all deployment types, using the same Organization-aware data access patterns
-- Instance Admins automatically become Organization Owners of the default Organization without requiring separate role assignment
 - Future migration to multiple Organizations (if needed) will be possible since the architecture supports it
-- The Organization context resolution (ADR 001) applies transparently - all operations occur within the single Organization context
-- Administration and settings (ADR 006) remain at the instance level from the user's perspective, while technically operating at the Organization level in the backend
+- The Organization context resolution ((ADR 001)[001_organization_context_resolution.md]) applies transparently - all operations occur within the single Organization context
+- Administration and settings ((ADR 006)[006_administration_and_settings.md]) remain at the instance level from the user's perspective, while technically operating at the Organization level in the backend
 
 ## Alternatives
 
@@ -51,14 +50,14 @@ The user experience for Self-managed and Dedicated customers will remain unchang
 
 We could maintain separate code paths where Self-managed and Dedicated instances do not use the Organizations architecture at all. This was rejected because:
 
-- It would create significant code divergence between deployment types
-- It would make future migrations more difficult
-- It would increase maintenance burden and testing complexity
+- It risks accidentally bypassing Organizations for GitLab.com, since the codebase and data access pattern is shared.
+- It would create significant code divergence between deployment types.
+- It would increase maintenance burden and testing complexity.
 
 ### Expose multiple Organizations immediately
 
 We could allow Self-managed and Dedicated customers to create multiple Organizations from the start. This was rejected because:
 
-- There is no clear customer demand for this capability in single-tenant environments
-- It would add unnecessary complexity to the Self-managed and Dedicated experience
-- It could be introduced later if customer needs emerge
+- There is no clear customer demand for this capability in single-tenant environments.
+- It would add unnecessary complexity to the Self-managed and Dedicated experience.
+- Implementing cross-Organization access patterns that is coherent with GitLab.com is complex.
