@@ -30,14 +30,13 @@ With the introduction of Organizations, the data model and access patterns are s
 Self-managed and Dedicated instances will have a single Organization for now. This single Organization will be:
 
 - Created automatically during instance setup
-- Transparent to end users - the Organization layer will not be exposed in the UI/UX
 - The default container for all Groups, Projects, and Users on the instance
 
 No other organization will be allowed to be created on Self-managed and Dedicated instances.
 
 ## Consequences
 
-- Self-managed and Dedicated instances maintain their current user experience with no visible changes related to Organizations
+- Self-managed and Dedicated instances only needs a smaller, transparent migration from instance level to a single Organization. In most cases, the current user experience is maintained.
 - Backend code can be unified across all deployment types, using the same Organization-aware data access patterns
 - Future migration to multiple Organizations (if needed) will be possible since the architecture supports it
 - The Organization context resolution ([ADR 001](001_organization_context_resolution.md)) applies transparently - all operations occur within the single Organization context
