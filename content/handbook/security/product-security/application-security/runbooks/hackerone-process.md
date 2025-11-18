@@ -124,6 +124,7 @@ following guidelines as necessary:
   - [Request clarification](#if-a-report-is-unclear), from either the reporter or the triage team
   - Verify the report yourself
 - When a report contains externally-hosted static content for reproduction (for example some HTML file triggering a CSRF or a vulnerability exploiting a `postMessage` issue), follow the instructions in [this project](https://gitlab.com/gitlab-com/gl-security/product-security/appsec/vuln-repro-static-pages) to re-host it internally
+  - Do not use a HackerOne reporter's PoC. Develop an exploit payload that will test the vulnerability while eliminating the risk of a malicious payload.
 - Potential, non-bounty outcomes:
   - Report is out-of-scope. If actionable, issues may still be created.
   - Report is a `~"type::feature"` as defined above and would not need to be
