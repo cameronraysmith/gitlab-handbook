@@ -524,7 +524,7 @@ Fulfillment has implemented a [Tier 2 SME on-call rotation](https://gitlab.com/g
 - The Tier 2 SME rotation follows a [defined escalation path](/handbook/engineering/infrastructure/incident-management/on-call/tier-2/):
   - **Level 1**: Current SME on-call based on schedule rotation (EMEA, AMER, or APAC)
   - **Level 2**: If Level 1 is not acknowledged within 15 minutes, escalation proceeds via round-robin to all team members
-  - Further escalation to DRI/Manager if needed
+  - **Level 3**: Further escalation to [James Lopez](https://gitlab.com/jameslopez)
 
 **Additional automated notifications for outages:**
 
