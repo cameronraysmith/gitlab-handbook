@@ -519,16 +519,19 @@ See this handbook page for more information on [GitLab Monitoring](/handbook/eng
 Fulfillment has implemented a [Tier 2 SME on-call rotation](https://gitlab.com/gitlab-com/gl-infra/production-engineering/-/issues/27741) for incident response. This process provides structured escalation to subject matter experts within the Fulfillment team.
 
 **When Tier 2 gets paged:**
-- During incidents or outages, the Engineer on Call (EOC) can escalate to the Fulfillment Tier 2 SME on-call rotation through [incident.io](https://handbook.gitlab.com/handbook/engineering/infrastructure/incident-management/tier2-oncall/#when-does-tier-2-get-paged)
-- The Tier 2 SME rotation follows a [defined escalation path](https://handbook.gitlab.com/handbook/engineering/infrastructure/incident-management/on-call/tier-2/):
+
+- During incidents or outages, the Engineer on Call (EOC) can escalate to the Fulfillment Tier 2 SME on-call rotation through [incident.io](/handbook/engineering/infrastructure/incident-management/tier2-oncall/#when-does-tier-2-get-paged)
+- The Tier 2 SME rotation follows a [defined escalation path](/handbook/engineering/infrastructure/incident-management/on-call/tier-2/):
   - **Level 1**: Current SME on-call based on schedule rotation (EMEA, AMER, or APAC)
   - **Level 2**: If Level 1 is not acknowledged within 15 minutes, escalation proceeds via round-robin to all team members
   - Further escalation to DRI/Manager if needed
 
 **Additional automated notifications for outages:**
+
 - When an outage occurs, `#s_fulfillment_status` on Slack is notified and [James Lopez](https://gitlab.com/jameslopez) and [Vitaly Slobodin](https://gitlab.com/vitallium) receive automated phone pages
 
 **General incident reporting:**
+
 1. When an outage occurs, the [SRE on-call](/handbook/engineering/on-call/) is notified automatically. Incidents can also be [reported manually](/handbook/engineering/infrastructure/incident-management/#reporting-an-incident).
 1. When required, the SRE on-call or incident reporter can ping `@fulfillment-engineering` on Slack to notify and get help from the team
 
