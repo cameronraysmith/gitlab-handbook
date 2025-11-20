@@ -52,7 +52,7 @@ Let’s introduce some code to test, as well as some unit tests for the code.
     }
     ```
 
-1. Select ++Commit changes**, add an approppriate commit message, and select **Commit changes**.
+1. Select **Commit changes**, add an appropriate commit message, and select **Commit changes**.
 
 1. In your `ArrayUtils` directory, select **+ > New file**.
 
@@ -84,7 +84,7 @@ Let’s introduce some code to test, as well as some unit tests for the code.
     }
     ```
 
-1. Select ++Commit changes**, add an approppriate commit message, and select **Commit changes**.
+1. Select **Commit changes**, add an appropriate commit message, and select **Commit changes**.
 
       To run these tests, you can use the command `go test array/ArrayUtils`. Let’s see how we can integrate these tests into our CI/CD pipeline.
 
