@@ -11,7 +11,7 @@ tags:
 
 ## Purpose
 
-This policy specifies how GitLab ensures continuous monitoring of GitLab.com services, logging and capacity planning defined.
+This policy specifies how GitLab ensures continuous monitoring of GitLab.com services, logging and capacity planning are defined.
 
 GitLab implements these measures to ensure compliance with various policies and agreements within the cloud environment, and to ensure that any potential security issues are quickly identified.
 
