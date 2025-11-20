@@ -347,7 +347,6 @@ The following dates are currently scheduled PCLs. Times for the dates below begi
 | Recurring: Saturday 01:00 UTC -> Sunday 21:00 UTC | Soft       | Weekend                   |
 | Recurring: US Thanksgiving week (Wednesday 22:00 UTC to Monday 02:00 UTC) | Hard | Thanksgiving, Black Friday, and Cyber Monday |
 | Recurring: End of year holidays (December 20 23:00 UTC to January 5 09:00 UTC) | Hard | Year-end holidays (reduced team availability) |
-| 2025-11-26 22:00 UTC to 2025-12-01 02:00 UTC | Hard | Black Friday and Cyber Monday [issue](https://gitlab.com/gitlab-com/gl-infra/production-engineering/-/issues/27732) |
 
 ## Feature Flags and the Change Management Process
 
