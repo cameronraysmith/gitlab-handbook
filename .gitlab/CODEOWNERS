@@ -6,7 +6,7 @@
 # /<directory> <gitlab-user>
 #
 # The file is organized in to named sections generally based on folder structure, or division.
-# 
+#
 # ^ denotes an optional set of CodeOwners. Remove it to make approvals required for all MRs to these pages.
 #    Please make sure that @gitlab-com/content-sites and @gitlab-com/egroup groups are included for all required entries.
 #    If there is an optional and required section for a group of pages, ensure the required one comes after.
@@ -735,6 +735,7 @@ content/handbook/people-group/time-off-and-absence/ @amccrank @dparsonage @vanes
 /content/handbook/engineering/gitlab-com/policies/monitoring/ @marin @sabrinafarmer @gitlab-com/egroup @gitlab-com/content-sites
 /content/handbook/engineering/infrastructure-platforms/database/_index.md @marin @sabrinafarmer @gitlab-com/egroup @gitlab-com/content-sites
 /content/handbook/engineering/infrastructure-platforms/database/disaster-recovery.md @marin @gitlab-com/egroup @gitlab-com/content-sites @glopezfernandez
+/content/handbook/engineering/infrastructure-platforms/service-level-agreement/ @marin @sabrinafarmer @gitlab-com/egroup @gitlab-com/content-sites
 /content/handbook/engineering/infrastructure/production/_index.md @marin @sabrinafarmer @gitlab-com/egroup @gitlab-com/content-sites
 /content/handbook/engineering/infrastructure/production/architecture/ @marin @sabrinafarmer @gitlab-com/egroup @gitlab-com/content-sites
 /content/handbook/legal/gitlab-code-of-business-conduct-and-ethics.md @robin @ktesh @m_taylor @gitlab-com/egroup @gitlab-com/content-sites
