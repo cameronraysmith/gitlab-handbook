@@ -103,6 +103,8 @@ Issues may require input from another team or, upon investigation, be identified
 
 Any decisions about launches or Feature Flag Rollouts need to be approved by both the Product Manager, Product Designer and Engineering Manager.
 
+**Exception:** For [`gitlab_com_derisk` type feature flags](https://docs.gitlab.com/development/feature_flags/#gitlab_com-derisk-type), which are used as a safety net for deploying potentially risky changes to GitLab.com, the assigned engineer should use their best judgment for the sake of stability of GitLab.com and our customers. An FYI to the Engineering Manager and Product Manager is recommended but explicit approval is not required.
+
 **Applies to:** internal team members, [gitlab.com](https://gitlab.com) and defaulting (Self Managed/Dedicated).
 
 **Doesn't apply to:** turning on for specific team members for the purposes of testing and developing the feature.
