@@ -15,7 +15,7 @@ This stage consists of the following group:
 
 The [Database Frameworks](/handbook/engineering/data-engineering/database-excellence/database-frameworks/) group manages the rails application code that interfaces and communicates with our database systems.
 
-{{< group-by-slugs praba.m7n irina.bronipolsky jon_jenkins krasio l.rosa mattkasa morefice stomlinson  >}}
+{{< group-by-slugs praba.m7n irina.bronipolsky jon_jenkins krasio l.rosa mattkasa maximeorefice stomlinson  >}}
 
 ### Database Operations
 
