@@ -34,9 +34,9 @@ A typical schedule shows:
 
 The SSCS rotation provides coverage Monday-Friday, 24 hours each day. Coverage is split into three 8-hour regional blocks:
 
-- **APAC Team**: Best effort basis - Coverage: UTC 23:00 - 07:00
-- **EMEA Team**: Coverage: UTC 07:00 - 15:00
-- **AMER Team**: Coverage: UTC 15:00 - 23:00
+- **APAC** (Best effort basis): UTC 23:00 - 07:00
+- **EMEA**: UTC 07:00 - 15:00
+- **AMER**: UTC 15:00 - 23:00
 
 You're expected to respond during your assigned 8-hour block, which should align closely with your normal work hours.
 Based on your residence (APAC, EMEA or AMER), you'll be assigned to the region that matches your timezone.

@@ -44,21 +44,21 @@ Coverage is Monday-Friday only (no weekends in the initial iteration).
 
 Your rotation targets specific frequency based on team size and regional coverage needs:
 
-**APAC Team (Asia-Pacific)**
+**APAC (Asia-Pacific)**
 
 - Coverage: UTC 23:00 - 07:00 (Best effort basis)
 - Approximately 6-7 weeks per person per year
 - Current team size: 7 engineers
 - Higher frequency due to smallest team size
 
-**EMEA Team (Europe/Middle East/Africa)**
+**EMEA (Europe/Middle East/Africa)**
 
 - Coverage: UTC 07:00 - 15:00
 - Approximately 5-6 weeks per person per year
 - Current team size: 10 engineers
 - Medium frequency
 
-**AMER Team (Americas)**
+**AMER (Americas)**
 
 - Coverage: UTC 15:00 - 23:00
 - Approximately 4-5 weeks per person per year
