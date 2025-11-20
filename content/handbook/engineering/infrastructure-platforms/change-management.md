@@ -303,38 +303,55 @@ If you need something deployed during a PCL:
 
 ### Declaring a PCL
 
-Roles in declaring a Production Change Lock:
+Production Change Locks (PCLs) can be either **planned** (for recurring events like holidays) or **emergency** (for unexpected situations requiring immediate action). For recurring PCLs like Thanksgiving and end-of-year holidays, see the [Recent PCLs table](/handbook/engineering/infrastructure-platforms/change-management/#recent-pcls) which documents the standard dates.
 
-- Production Engineering:
-  - Responsible: Creates the change locks.
-  - Accountable: Ensures adherence to the change locks.
-- Software Delivery:
-  - Consulted: Provides input on dates and feasibility based on release activities
-  - Accountable: Ensures adherence to change locks and enforces them in auto-deploy processes
-- Engineering:
-  - Informed: Keeps track of change locks for development and planning purposes
-- Product:
-  - Informed: Keeps track of change locks for planning purposes
-- Security:
-  - Informed: Keeps track of change locks for security purposes
+#### Roles and responsibilities
 
-Steps to declare a new Production Change Lock (PCL):
+| Team | Role | Responsibilities |
+|------|------|------------------|
+| **Production Engineering** | Responsible & Accountable | Creates change lock issues and entries; ensures adherence to change locks |
+| **Software Delivery** | Consulted & Accountable | Provides input on dates and feasibility based on release activities; ensures adherence and enforces in auto-deploy processes |
+| **Engineering** | Informed | Tracks change locks for development and planning purposes |
+| **Product** | Informed | Tracks change locks for planning purposes |
+| **Security** | Informed | Tracks change locks for security purposes |
 
-1. Create a Change Issue and Change Lock entry
-   - Production Engineering creates a [C1 Change issues](https://gitlab.com/gitlab-com/gl-infra/production/-/issues/new?issuable_template=change_pcl&issue[title]=Production+Change+Lock) that will block deployments and feature flags. Remember to mark this as `~change::in-progress` at the start of the PCL.
-   - Production Engineering creates a corresponding entry in [gl-infra/change-lock](https://gitlab.com/gitlab-com/gl-infra/change-lock)
-2. Review and Approval
-   - Software Delivery Engineering Managers (EMs) are added as reviewers
-   - Software Delivery EMs approves the changes
-3. Inform the Engineering Organization
-   - Software Delivery notifies the Engineering Organization through the #engineering-fyi Slack channel and updates the [internal document](https://docs.google.com/document/d/1JBdCl3MAOSdlgq3kzzRmtzTsFWsTIQ9iQg0RHhMht6E/edit#heading=h.wl5oryd6kv3u)
-   - Software Delivery communicates (via [ChatOps Notify](https://gitlab.com/gitlab-org/release/docs/-/tree/master/release_manager?ref_type=heads#utilities)) the new PCL to relevant Slack channels, providing details on any changes required for deployment and release processes
+#### Declaring a planned PCL
 
-#### If this is an emergency PCL
+For recurring PCLs (such as Thanksgiving or end-of-year holidays), follow these steps:
 
-1. Check with the `@release-managers` in the `#releases` Slack channel to confirm the state of the monthly release or any patch releases.
-2. Check with security in the `#security` Slack channel if there are any imminent security patches that release managers may not be notified of yet.
-3. Check with `@incident-managers` and `@sre-oncall` in the Slack `#production` channel to see if there are any concerns.
+1. **Create tracking issues and entries** (Production Engineering)
+   - Create a [C1 Change issue](https://gitlab.com/gitlab-com/gl-infra/production/-/issues/new?issuable_template=change_pcl&issue[title]=Production+Change+Lock) that will block deployments and feature flags
+   - Create a corresponding entry in [gl-infra/change-lock](https://gitlab.com/gitlab-com/gl-infra/change-lock)
+   - If needed, add specific dates to the [Recent PCLs table](/handbook/engineering/infrastructure-platforms/change-management/#recent-pcls) in this handbook page (recurring entries are already documented)
+   - Mark the issue as `~change::in-progress` at the start of the PCL period
+
+2. **Obtain review and approval** (Software Delivery)
+   - Add Software Delivery Engineering Managers (EMs) as reviewers on the change-lock merge request
+   - Software Delivery EMs review and approve the changes
+
+3. **Communicate to stakeholders** (Software Delivery)
+   - Notify the Engineering Organization through the `#engineering-fyi` Slack channel
+   - Update the [internal PCL tracking document](https://docs.google.com/document/d/1JBdCl3MAOSdlgq3kzzRmtzTsFWsTIQ9iQg0RHhMht6E/edit#heading=h.wl5oryd6kv3u)
+   - Use [ChatOps Notify](https://gitlab.com/gitlab-org/release/docs/-/tree/master/release_manager?ref_type=heads#utilities) to communicate the PCL to relevant Slack channels
+   - Provide details on any changes required for deployment and release processes
+
+4. **Clean up after PCL ends** (Production Engineering)
+   - Close the C1 Change issue
+   - Remove any specific dated entries from the Recent PCLs table (keep recurring entries)
+
+#### Declaring an emergency PCL
+
+For unplanned PCLs (such as during critical incidents or unexpected events):
+
+1. **Assess the situation**
+   - Check with `@release-managers` in the `#releases` Slack channel to confirm the state of the monthly release or any patch releases
+   - Check with security in the `#security` Slack channel if there are any imminent security patches that release managers may not be notified of yet
+   - Check with `@incident-managers` and `@sre-oncall` in the Slack `#production` channel to see if there are any concerns
+
+2. **Follow the planned PCL process with expedited approvals**
+   - Once the need is confirmed, follow steps 1-3 from the planned PCL process above
+   - Expedite approvals and communications given the urgent nature
+   - Clearly document the reason for the emergency PCL in the C1 Change issue
 
 ### Recent PCLs
 
