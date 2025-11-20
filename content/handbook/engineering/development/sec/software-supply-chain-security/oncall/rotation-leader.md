@@ -24,9 +24,9 @@ You are responsible for the overall structure and composition of your rotation:
 
 The SSCS rotation operates on a 24x5 model with three 8-hour regional blocks:
 
-- **APAC**: 02:00-10:00 UTC (aligning with APAC work hours)
-- **EMEA**: 10:00-18:00 UTC (aligning with EMEA work hours)
-- **AMER**: 18:00-02:00 UTC (aligning with AMER work hours)
+- **APAC** (Best effort basis): UTC 23:00 - 07:00
+- **EMEA**: UTC 07:00 - 15:00
+- **AMER**: UTC 15:00 - 23:00
 
 Coverage is Monday-Friday only (no weekends in the initial iteration).
 
