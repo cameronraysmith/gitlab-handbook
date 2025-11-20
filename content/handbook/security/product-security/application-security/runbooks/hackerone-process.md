@@ -309,12 +309,32 @@ Similar to how we handle exposed secrets, we sometimes handle exposed personal d
 
 Sometimes researchers will report a vulnerability in features behind a [feature flag](https://docs.gitlab.com/ee/operations/feature_flags.html). These reports are excellent as they allow us to patch vulnerabilities prior to them affecting our wider audience that utilizes the default settings. These reports are eligible for the full amount of their calculated bounty.
 
+**Note:** Features behind feature flags are often in Experimental or Beta stages. See [Triaging vulnerabilities in Experimental and Beta features](#triaging-vulnerabilities-in-experimental-and-beta-features) for guidance on CVE assignment and blog post inclusion for these features.
+
 Pay attention to the full report to determine the `Attack Complexity`. The word `complex` in the bullet points below is as defined in the section **2.1.2 Attack Complexity** in [CVSS 3.1 Specification](https://www.first.org/cvss/v3.1/specification-document). Keep in mind, the aforementioned section says the following under the **2.1.2 Attack Complexity** section - _**"If a specific reasonable configuration is required for an attack to succeed, the Base metrics should be scored assuming the vulnerable component is in that configuration."**_.
 
 - A vulnerability in a feature behind a feature flag that is not complex will be paid out at `AC:L` (this is after assuming the feature flag is enabled on a vulnerable instance). However we will handle the report as if it's `AC:H` for triage and SLOs.
 - A vulnerability in a feature behind a feature flag that is quite complex will still be `AC:H` (this is after assuming the feature flag is enabled on a vulnerable instance)
 
 Vulnerabilities behind disabled-by-default feature flags do not need a CVE (use `~no-cve` when importing) as they are [patched in regular releases](https://docs.gitlab.com/ee/administration/feature_flags.html#risks-when-enabling-features-still-in-development), not security releases.
+
+### Triaging vulnerabilities in Experimental and Beta features
+
+GitLab does not issue CVE identifiers for vulnerabilities discovered in features that are in Experimental or Beta stages of development. These features are explicitly not ready for production use, require opt-in enablement, and do not follow standard vulnerability remediation SLOs.
+
+**Determining feature maturity stage:** To identify a feature's maturity stage, search for the feature in the [GitLab documentation](https://docs.gitlab.com/). Features in Experimental or Beta stages will display a status banner at the top of their documentation page (for example, see [GitLab Observability](https://docs.gitlab.com/operations/observability/)). If no status banner is present, the feature is considered Generally Available.
+
+When triaging reports affecting Experimental or Beta features:
+
+- Import the report with the `~no-cve` flag: `/h1 import <report> [project] ~no-cve`
+- Follow normal triage processes for severity assessment and remediation
+- The vulnerability will not be included in security release blog posts
+- Standard remediation SLOs do not apply to these features
+- Security fixes may be released in canonical (in the open) for features that are in Experimental or Beta status.
+
+**Rationale:** Experimental and Beta features lack the formal versioning, support commitments, and production-readiness required for CVE Records. Users who opt into these features accept the associated risks as documented in our [feature maturity policy](https://docs.gitlab.com/policy/development_stages_support/).
+
+For more details on maturity stages requirements, including around security, consult the [Development Stages Support policy](https://docs.gitlab.com/policy/development_stages_support/).
 
 ### Triaging issues in lower Ruby versions
 
