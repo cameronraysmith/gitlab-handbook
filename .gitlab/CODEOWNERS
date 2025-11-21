@@ -136,14 +136,14 @@
 /content/handbook/engineering/development/fulfillment/provision.md @rhardarson @ppalanikumar
 /content/handbook/engineering/development/fulfillment/utilization/ @kkolpakova @courtmeddaugh
 /content/handbook/engineering/development/growth/ @jeromezng
-/content/handbook/engineering/devops/ops/ @sgoldstein @cheryl.li @nicolewilliams @crystalpoole
+/content/handbook/engineering/devops/ops/ @m_gill @cheryl.li @nicolewilliams @crystalpoole
 /content/handbook/engineering/devops/ops/deploy/ @cheryl.li
 /content/handbook/engineering/devops/ops/package/ @crystalpoole
 /content/handbook/engineering/devops/ops/verify/ @cheryl.li @nicolewilliams
 /content/handbook/engineering/devops/ops/verify/pipeline-authoring/ @cheryl.li
 /content/handbook/engineering/devops/ops/verify/pipeline-execution/ @cheryl.li
 /content/handbook/engineering/devops/ops/verify/runner/ @nicolewilliams
-/content/handbook/engineering/devops/ops/verify/runner/runner-core/ @adebayo_a
+/content/handbook/engineering/devops/ops/verify/runner/runner-core/ @nicolewilliams @adebayo_a
 /content/handbook/engineering/devops/ops/verify/runner/ci-functions-platform/ @nicolewilliams
 /content/handbook/engineering/devops/ops/verify/ci-platform/ @cheryl.li @drew
 /content/handbook/engineering/development/processes/infra-dev-escalation/ @jameslopez
