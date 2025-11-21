@@ -165,7 +165,7 @@ The list may not be up to date.  If something is missing, please add it.
   * `infrastructure-lounge`
   * `infra-lounge-social`
   * `infra-read-feed`
-  * `g_delivery`
+  * `g_release_and_deploy`
   * `g_scalability`
   * `infra_capacity-planning`
   * `reliability-lounge`
