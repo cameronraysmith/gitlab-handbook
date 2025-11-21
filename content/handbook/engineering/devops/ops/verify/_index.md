@@ -64,7 +64,7 @@ We take ownership of the things we build, with a focus on stability and availabi
 
 ## Who we are
 
-The Verify stage is made up of 5 groups:
+The Verify stage is made up of 4 groups:
 
 1. [Verify:Pipeline Authoring](/handbook/engineering/devops/ops/verify/pipeline-authoring/)
 
