@@ -501,6 +501,7 @@ At the end of each Spotlight session, a zoom survey launches automatically and a
 
 ## Additional Enablement Pages
 
+- [GitLab Duo Agent Platform Release Page](https://gitlab.highspot.com/items/67be29b202a790628c0af3fe)
 - [GitLab CI/CD for GitHub FAQ](/handbook/marketing/brand-and-product-marketing/product-and-solution-marketing/enablement/github-ci-cd-faq/)
 - [Cloud Native Ecosystem](/handbook/marketing/brand-and-product-marketing/product-and-solution-marketing/enablement/cloud-native-ecosystem/)
 - [Enterprise IT Roles](/handbook/marketing/brand-and-product-marketing/product-and-solution-marketing/enterprise-it-roles/)
