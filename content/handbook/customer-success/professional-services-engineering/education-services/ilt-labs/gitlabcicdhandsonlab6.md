@@ -51,75 +51,75 @@ First, let’s make some small adjustments to our code so that it runs as a web 
     To accommodate our new application type, we will modify our CI/CD process by removing the tests to run the application binary. These tests will no longer work, as they will cause the application to pause and wait for connections. Instead, we will deploy this application to a test server to be able to test our application. To start, your CI/CD file should look like this:
 
     ```yaml
-        workflow:
-        rules:
-            - if: $CI_COMMIT_TAG
-              when: never 
-            - when: always
+    workflow:
+    rules:
+        - if: $CI_COMMIT_TAG
+            when: never 
+        - when: always
 
-        default:
-            image: golang
+    default:
+        image: golang
 
-        include:
-            - component: $CI_SERVER_FQDN/training-users/session-0a9ee9b9/iu6t0rjr/example-component/sample-template@v0.36.0
-              inputs:
-                stage: build
-
-        stages:
-            - test
-            - build
-            - run
-            - release
-            - deploy
-
-        test go:
-            stage: test
-            script: go test array/ArrayUtils
-            allow_failure: true
-
-        build go:
+    include:
+        - component: $CI_SERVER_FQDN/training-users/session-0a9ee9b9/iu6t0rjr/example-component/sample-template@v0.36.0
+            inputs:
             stage: build
-            script:
-                - go build
-            artifacts:
-                paths: 
-                - array
-            rules:
-                - if: $CI_PIPELINE_SOURCE == 'merge_request_event'
 
-        run go:
-            stage: run
-            script:
-                - ./array
-            rules:
-                - if: $CI_PIPELINE_SOURCE == 'merge_request_event'
+    stages:
+        - test
+        - build
+        - run
+        - release
+        - deploy
 
-        release job:
-            stage: release
-            image: registry.gitlab.com/gitlab-org/release-cli:latest
-            script:
-                - echo "Generating the latest release!"
-            release: 
-                tag_name: 'v0.$CI_PIPELINE_IID'
-                description: 'The latest release!'
-            rules:
-                - if: $CI_COMMIT_REF_NAME == $CI_DEFAULT_BRANCH
+    test go:
+        stage: test
+        script: go test array/ArrayUtils
+        allow_failure: true
 
-        deploy app:
-            stage: deploy
-            environment:
-                name: prod
-                url: "http://$ip:80"
-            before_script:
-                - 'which ssh-agent || ( apt-get update -y && apt-get install openssh-client git -y )'
-                - eval $(ssh-agent -s)
-                - chmod 400 "$SSH_PRIVATE_KEY"
-                - ssh-add "$SSH_PRIVATE_KEY"
-                - mkdir -p ~/.ssh
-                - chmod 700 ~/.ssh
-            script:
-                - ssh-keyscan -t rsa,ed25519 $ip >> ~/.ssh/known_hosts
-                - ssh root@$ip 'ls /'
+    build go:
+        stage: build
+        script:
+            - go build
+        artifacts:
+            paths: 
+            - array
+        rules:
+            - if: $CI_PIPELINE_SOURCE == 'merge_request_event'
+
+    run go:
+        stage: run
+        script:
+            - ./array
+        rules:
+            - if: $CI_PIPELINE_SOURCE == 'merge_request_event'
+
+    release job:
+        stage: release
+        image: registry.gitlab.com/gitlab-org/release-cli:latest
+        script:
+            - echo "Generating the latest release!"
+        release: 
+            tag_name: 'v0.$CI_PIPELINE_IID'
+            description: 'The latest release!'
+        rules:
+            - if: $CI_COMMIT_REF_NAME == $CI_DEFAULT_BRANCH
+
+    deploy app:
+        stage: deploy
+        environment:
+            name: prod
+            url: "http://$ip:80"
+        before_script:
+            - 'which ssh-agent || ( apt-get update -y && apt-get install openssh-client git -y )'
+            - eval $(ssh-agent -s)
+            - chmod 400 "$SSH_PRIVATE_KEY"
+            - ssh-add "$SSH_PRIVATE_KEY"
+            - mkdir -p ~/.ssh
+            - chmod 700 ~/.ssh
+        script:
+            - ssh-keyscan -t rsa,ed25519 $ip >> ~/.ssh/known_hosts
+            - ssh root@$ip 'ls /'
     ```
 
 1. To ensure we have access to the build artifact in the deploy job, remove the run condition (rules block) from the job:
