@@ -138,7 +138,7 @@ The refinement process is described in the [issue template](https://gitlab.com/g
 In discovery we use the following labels
 
 1. `~workflow::problem validation` (optional) - to signal loosely defined problems where either the user problem or the business value is not yet understood
-1. `~workflow::ready-for-design` - this is our (likely endless) design backlog
+1. `~workflow::ready for design` - this is our (likely endless) design backlog
 1. `~workflow::solution validation` (optional) - used for work with a concrete solution proposal that needs user validation
 1. `~workflow::design` - for ongoing design work
 
@@ -147,11 +147,11 @@ In discovery we use the following labels
 1. `~workflow::refinement` - this is our delivery backlog; it contains all the issues that were not discussed by engineers in depth yet; this has no WIP limits
 1. `~workflow::scheduling` - this is our backlog of already discussed issues; these issues are still waiting to be scheduled or even to be put on the roadmap; issues entering should have a preliminary weight; this has no WIP limits
 1. `~workflow::planning breakdown` - this is the backlog for the upcoming milestone;  it has a WIP limit of 2-months capacity
-1. `~workflow::ready-for-development` - this is the list of issues refined for the current or the upcoming milestone; it has a WIP limit of 2-months capacity; issues here should have a final weight
+1. `~workflow::ready for development` - this is the list of issues refined for the current or the upcoming milestone; it has a WIP limit of 2-months capacity; issues here should have a final weight
 
 The PM is responsible for moving proposed issues from `~workflow::scheduling` to `~workflow::planning breakdown` and to maintain the WIP limits. Everyone is welcome to recommend issues for planning.
 
-The EM is responsible for moving accepted issues from `~workflow::planning breakdown` to `~workflow::ready-for-development` and to maintain the WIP limits. Everyone is welcome to improve issues to make the ready for development.
+The EM is responsible for moving accepted issues from `~workflow::planning breakdown` to `~workflow::ready for development` and to maintain the WIP limits. Everyone is welcome to improve issues to make the ready for development.
 
 #### Special labels
 
