@@ -368,7 +368,7 @@ For recurring PCLs (such as Thanksgiving or end-of-year holidays), follow these 
 
 3. **Communicate to stakeholders** (Software Delivery)
    - Notify the Engineering Organization through the `#engineering-fyi` Slack channel
-   - Update the [internal PCL tracking document](https://docs.google.com/document/d/1JBdCl3MAOSdlgq3kzzRmtzTsFWsTIQ9iQg0RHhMht6E/edit#heading=h.wl5oryd6kv3u)
+   - Add the entry to the [Engineering Week In Review](https://docs.google.com/document/d/1JBdCl3MAOSdlgq3kzzRmtzTsFWsTIQ9iQg0RHhMht6E/edit#heading=h.wl5oryd6kv3u)
    - Use [ChatOps Notify](https://gitlab.com/gitlab-org/release/docs/-/tree/master/release_manager?ref_type=heads#utilities) to communicate the PCL to relevant Slack channels
    - Provide details on any changes required for deployment and release processes
 
@@ -384,6 +384,7 @@ For unplanned PCLs (such as during critical incidents or unexpected events):
    - Check with `@release-managers` in the `#releases` Slack channel to confirm the state of the monthly release or any patch releases
    - Check with security in the `#security` Slack channel if there are any imminent security patches that release managers may not be notified of yet
    - Check with `@incident-managers` and `@sre-oncall` in the Slack `#production` channel to see if there are any concerns
+   - Inform the [Infrastructure Leadership Escalation](/handbook/engineering/infrastructure/incident-management/#infrastructure-leadership-responsibilities)
 
 2. **Follow the planned PCL process with expedited approvals**
    - Once the need is confirmed, follow steps 1-3 from the planned PCL process above
