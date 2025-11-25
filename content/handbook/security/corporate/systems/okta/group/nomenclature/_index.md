@@ -151,7 +151,7 @@ Note: Okta Push Groups can often be renamed in the downstream application so tha
 
 **Abbreviated Group Names**
 
-Group Names may be abbreviated using acronyms if a shorter form is widely understood within the organization. For example, use "app.aws.users" for all users in Amazon Web Services, where "AWS" is often more recognizable than the full form.
+Group Names may be abbreviated using acronyms if a shorter form is widely understood within the organization. For example, you can use "app.aws.users" for all users in Amazon Web Services, where "AWS" is often more recognizable than the full name.
 Add more information in the group description, to ensure consistency across the organization and help new team members understand the naming conventions.
 
 **Vendor-Dictated Requirements**
