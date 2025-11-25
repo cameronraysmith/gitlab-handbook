@@ -29,7 +29,7 @@ To get set up on your new Linux laptop, you will need to have the following:
 
 ## Security Requirements
 
->**Note**: We use Ubuntu as our preferred distribution. While it may be possible to use other distributions, this guide assumes the use of Ubuntu. We may also restrict other distributions depending on our ever-evolving security needs.
+>**Note**: Ubuntu is the standard distribution used on Linux laptops. This is to ensure GitLab meets all regulatory and compliance standards. Ubuntu has proved to be highly reliable for running the "tech stack" of required security products to meet the various industry standards.
 
 Before being able to log into Okta, a number of security requirements must be met
 
@@ -69,7 +69,7 @@ We utilize Fleet to manage all of our Linux devices. Fleet will enable you to ac
 
 Please use [this page](https://internal.gitlab.com/handbook/security/corporate/tooling/fleet/#enrolling-in-fleet) for the installation files and guide.
 
-Enrolling your laptop in Fleet will also automatically install CrowdStrike Falcon, on your machine unless you are based in Germany, the Netherlands, Italy, or Austria.
+Enrolling your laptop in Fleet will also automatically install CrowdStrike Falcon on your machine unless you are based in Germany, the Netherlands, Italy, or Austria.
 
 ### SentinelOne Installation - Germany, the Netherlands, Italy, and Austria Only
 
