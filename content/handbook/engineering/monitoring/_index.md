@@ -4,7 +4,7 @@ title: Monitoring of GitLab.com
 
 ## GitLab.com Service Availability
 
-Starting 2026 the availability of GitLab.com is monitored per customer. The
+The availability of GitLab.com is monitored per customer. The
 methodology for determining downtime for a customer is documented in our
 [Service Level Agreement](/handbook/engineering/infrastructure-platforms/service-level-agreement/).
 The availability recorded on this page is measured using metrics for selected services. It covers both errors and latency for more than just Covered Experiences. This is different from what is in the SLA. These numbers are used internally.
