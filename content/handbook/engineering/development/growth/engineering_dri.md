@@ -40,7 +40,7 @@ Early identification of potential risks and proactive collaboration with the tea
 
 *Retrospective and Continuous Improvement*
 
-Upon conclusion of each epic, a brief retrospective session should be facilitated to gather feedback on successes and areas for improvement. This practice helps refine processes and improves the handling of future epics.
+Upon completion, when an epic exceeds the due date, or when any collaborator requests it, a brief retrospective session should be facilitated to gather feedback on successes and areas for improvement. This practice helps refine processes and improves the handling of future epics.
 
 *Collaboration with Product and Design*
 
@@ -54,14 +54,5 @@ The appointed individual is empowered to identify when additional resources or s
 
 ### Standardized Status Update Template
 
-To ensure consistency and clarity in our communication, we've implemented a standardized comment template for status updates across the Growth team.
-
-**Template Details:**
-
-- **Name:** "Growth - DRI Status Update"
-- **Scope:** Available for the entire GitLab group
-- **Location:** [GitLab.com Comment Templates](https://gitlab.com/groups/gitlab-org/-/comment_templates/1000452)
-
-This template streamlines our reporting process, making it easier for <abbr title="Directly Responsible Individual">DRI</abbr>s to provide comprehensive and uniform updates. By using a consistent format, we enhance readability and facilitate quick information retrieval for all team members.
-
+To ensure consistency and clarity in our communication, we've implemented a standardized comment template for status updates across the Growth team, facilitated by the triage-ops bot on a specific day each week.
 For guidance on using comment templates, please refer to our [Comment Templates Usage Guide](https://docs.gitlab.com/ee/user/project/description_templates.html#use-the-templates).
