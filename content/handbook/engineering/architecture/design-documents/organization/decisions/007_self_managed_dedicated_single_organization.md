@@ -8,7 +8,7 @@ authors: [ "@tkuah" ]
 
 ## Context
 
-The Organizations feature introduces a multi-tenant architecture to GitLab, enabling multiple isolated Organizations within a single GitLab instance. This architecture is designed to support GitLab.com's SaaS model where many customers share the same infrastructure.
+The Organizations feature introduces a multi-tenant architecture to GitLab, enabling multiple isolated Organizations for GitLab.com. This architecture is designed to support GitLab.com's SaaS model where many customers share the same infrastructure.
 
 However, Self-managed and Dedicated GitLab instances have different operational models:
 
