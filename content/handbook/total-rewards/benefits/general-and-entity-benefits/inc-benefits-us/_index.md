@@ -27,7 +27,7 @@ To enroll in an FSA or make changes, [log in to PlanSource](https://www.myworkda
 
 Please see additional information on the 2026 US Benefit Plans
 
-- Need help selecting a plan? Use the [2026 Flimp PlanSelect tool](https://flimpdecisions.net/welcome/633c8d6807f8b) to help you find the plan that best fits you and your family’s needs. 
+- Need help selecting a plan? Use the [2026 Flimp PlanSelect tool](https://flimpdecisions.net/welcome/633c8d6807f8b) to help you find the plan that best fits you and your family’s needs.
 - Review the [2026 Benefits Memo](https://theloop.gitlab.com/site/cdd5f8a8-3cb0-4d48-a561-721e360418c2/page/6179981b-f2de-4afc-a474-051ae1f26d3c) for highlights and updates
 - See the [2026 US Benefits Guide](https://drive.google.com/file/d/1vC3BQ6rorJiu_6e7bO9kzKcD3nIBIEQT/view) for a full review of the GitLab Benefit Plans
 - See the [2026 Cigna Formulary](https://drive.google.com/file/d/1b_YCRHDNsfHlgnc-ls0xwc173krF_RT7/view)

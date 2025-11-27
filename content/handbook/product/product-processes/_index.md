@@ -119,7 +119,7 @@ When conducting [End-of-Line testing](/handbook/engineering/devops/dev/plan/#int
 
 #### End-of-Line Communication Guidelines
 
-- Internal announcement should precede End-of-Line Testing. Some suggested locations for the announcement and for cross-posting are the Slack channels: `#whats-happening-at-gitlab`, `#product`, `#customer-success`, `#solution-architects`. 
+- Internal announcement should precede End-of-Line Testing. Some suggested locations for the announcement and for cross-posting are the Slack channels: `#whats-happening-at-gitlab`, `#product`, `#customer-success`, `#solution-architects`.
 - Coordinate with field teams who may be impacted during customer demonstrations
 - Use appropriate communication channels based on the scope of impact
 

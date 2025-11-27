@@ -109,7 +109,7 @@ We usually trust the HackerOne Triage Team and don't necessarily validate the re
 
 - When beginning work on a report, the security team member should assign the
 report to themselves immediately.
-- Medium/Low reports have their triage automated. PSIRT engineers should refer to [PSIRT Security Engineer Procedures for Medium/Low severity issues](#psirt-security-engineer-procedures-for-mediumlow-severity-issues) for special handling. 
+- Medium/Low reports have their triage automated. PSIRT engineers should refer to [PSIRT Security Engineer Procedures for Medium/Low severity issues](#psirt-security-engineer-procedures-for-mediumlow-severity-issues) for special handling.
 - It is OK to take a report that you will not work on immediately, especially
 if it is a duplicate or related to another report you are familiar with, just
 be sure to get it reassigned if you won't be able to meet the estimated triage time.

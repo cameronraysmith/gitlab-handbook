@@ -34,9 +34,9 @@ GitLab's rapid growth has resulted in a portfolio of three major products deploy
 
 ### The existing Feature Flag solution
 
-GitLab.com currently uses a Flipper-based, feature flag solution. Flags are manually controlled via Slack, with GitLab issues used to track the flag through its lifecycle. 
+GitLab.com currently uses a Flipper-based, feature flag solution. Flags are manually controlled via Slack, with GitLab issues used to track the flag through its lifecycle.
 
-This solution has the following limitations: 
+This solution has the following limitations:
 
 - **Rollout Strategy Limitation**: Without progressive delivery support in GitLab Dedicated, we cannot de-risk feature releases through gradual rollouts, potentially impacting customer experience and our ability to iterate quickly.
 - **Operational Burden**: 700+ manually managed flags consume engineering time while abandoned flags accumulate as technical debt without clear ownership.
@@ -80,7 +80,7 @@ Empower GitLab teams to deliver safe, controlled, and data-driven feature rollou
 
 **Feature Gates** is a framework for feature rollout and access control for GitLab SaaS platforms. Evolving beyond tactical feature flags, it integrates feature management with **governance, automation, and monitoring**.
 
-The framework is designed to meet modern software delivery needs-including multi-cloud, multi-cell architectures, and complex product portfolios. Be it new features or substantial changes, enhancements, or refactorings to existing GA features, the framework is set to manage the rollout progressively -while ensuring **stability, operability, scalability, and compliance**. 
+The framework is designed to meet modern software delivery needs-including multi-cloud, multi-cell architectures, and complex product portfolios. Be it new features or substantial changes, enhancements, or refactorings to existing GA features, the framework is set to manage the rollout progressively -while ensuring **stability, operability, scalability, and compliance**.
 
 ### Key Characteristics
 
@@ -176,7 +176,7 @@ When the **monthly release** is prepared, all code merged behind feature gates i
 
 #### Interaction between Application and Feature Gates
 
-1. A Developer uses the **Gate Management UI** or API to configure the gate of their feature. 
+1. A Developer uses the **Gate Management UI** or API to configure the gate of their feature.
 2. These settings are stored in the **control plane**.
 3. The merged code for the gated feature is deployed as per deployment pipelines to designated environments.
 4. When a user accesses the GitLab application instance, the application's **Feature Gate SDK** makes a call to the **Local Gate Proxy**, fetching the state of the gate given the platform and environment context. The local proxy will fetch from **Control Plane** as required. Note that self-managed instances will fallback to packaged defaults instead.
@@ -203,7 +203,7 @@ With the introduction of automated workflows, feature releases are now managed v
   - **Thresholds and Rollback Rules:** Rules are calibrated to prevent false positives by requiring **sustained breaches** across the composite metrics. These rules are configured by feature engineers in the management UI, but are subject to review and tuning. The system's action is granular based on defined rollback policies: it will automatically **scale down exposure** (e.g., fall back to the last known stable configuration snapshot) or trigger a targeted **Kill Switch** on the specific problematic feature.
 
   - **SRE Governance and Incident Control:** **SRE Teams** play a critical role in defining, tuning, and enforcing the **Platform Guardrails** (Tier 2 HFRS), leveraging their expertise to ensure these non-negotiable thresholds protect system health and reliability against resource-intensive rollouts. The method for normalizing and aggregating these per-cell HFRS signals for global rollback decisions will be a critical area of investigation and monitoring during the implementation phase. To control an incident, an SRE on-call can manually **trigger a targeted Kill Switch** to immediately disable any problematic feature gate, serving as a vital lifeboat to protect system availability during critical incidents, independent of the automated policies.
-    
+
 #### Rollout Across Deployment Environments
 
 The rollout is managed independently of the code deployment schedule, treating each environment (e.g., staging-canary, production-canary, staging, production) as a distinct stage for a controlled feature rollout. This approach ensures the code is deployed first (e.g. gate off by default), and the feature is enabled later in a staged manner.
@@ -235,10 +235,10 @@ The rollout is managed independently of the code deployment schedule, treating e
 
 The Feature Gates framework operates through a federated but centrally governed topology, ensuring consistent control, visibility, and resilience across GitLab SaaS platforms.
 
-The **Control Plane** service is not part of the monolith and operates a seperate Database from the application's under the hood. Each tenant consumes signed configurations and metrics policies through APIs or controlled distribution channels. 
+The **Control Plane** service is not part of the monolith and operates a seperate Database from the application's under the hood. Each tenant consumes signed configurations and metrics policies through APIs or controlled distribution channels.
 
 Each tenant/instance/Cell has a **Local Gate Proxy**. These proxies are included in base deployment templates (e.g. Terraform modules, Helm charts, or cluster bootstrap manifests). When an environment (e.g. Cell, tenant, or instance) is created, the proxy is automatically deployed.
-These **Local Gate Proxies** are a resilience layer, yet all gate definitions, signing, and updates originate from the control plane. 
+These **Local Gate Proxies** are a resilience layer, yet all gate definitions, signing, and updates originate from the control plane.
 
 The control plane itself must run HA (e.g. multi-AZ/region, failover, and tested DR runbooks).
 
@@ -272,7 +272,7 @@ This multi-layered caching and fallback strategy ensures **system resilience**-t
 
 - **Topology:** The central control plane is deployed on **independent GitLab-managed infrastructure**, separate from the main SaaS application clusters. Each **Cell** hosts a **Local Gate Proxy** service. Cell's SDKs (Rails, Gitaly, Workhorse, etc.) interact only with their local proxy for gate lookups and telemetry.
 
-- **Maintenance & Updates:** Co-managed by the **GitLab Infrastructure and DevEx teams**, with continuous delivery of configuration, schema, and rollout updates. 
+- **Maintenance & Updates:** Co-managed by the **GitLab Infrastructure and DevEx teams**, with continuous delivery of configuration, schema, and rollout updates.
 
 ```mermaid
 sequenceDiagram
@@ -288,7 +288,7 @@ sequenceDiagram
 **GitLab Dedicated**
 
 - **Topology:** The central control plane pushes feature gates as **signed configuration bundles** to **Switchboard**, the operational control layer for Dedicated. Switchboard validates tenant eligibility (e.g. version compatibility, maintenance windows, licensing, etc) and distributes tenant-scoped signed bundles to each tenant's **Local Gate Proxy** service. Tenants' SDKs (Rails, Gitaly, Workhorse, etc.) interact only with their local proxy for gate lookups and telemetry. For **GitLab Dedicated - Public Sector**, outbound network access is tightly regulated (e.g. mTLS, IP whitelisting, approval workflow), allowing tenants to securely sync with the central control plane.
- 
+
 - **Maintenance & Updates:** The central control plane and signing infrastructure are maintained by **GitLab Infrastructure**. **Dedicated Ops** manages Switchboard and per-tenant proxies, ensuring controlled rollout, version compatibility, and SLA compliance. **Tenant Admins** are responsible for managing local change approvals, caching policies, and connectivity windows under their compliance framework maintaining regulatory control.
 
 ```mermaid
@@ -420,7 +420,7 @@ The Feature Gates framework would simplify the testing process for features unde
 
 - **Environment Scoping** - Feature gate changes are scoped to individual environments (e.g., staging, CI test environments, pre-production), based on explicit configuration by engineers. When setting up a feature gate, engineers specify which environment the gate should apply to-either through configuration files, environment variables, or management UI. This ensures that enabling or disabling a gate for testing in one environment does not impact production or other parallel environments, providing safe and isolated testing and rollout.
 
-- **Ad-Hoc Test Environments namespaces** - Using the feature gates SDK, engineers can programmatically create dedicated, temporary test environment namespaces (or contexts) for automated tests. Each test or test suite generates a unique namespace, allowing it to define and manipulate feature gate states in complete isolation from production and other tests. These namespaces are managed logically within the feature gate service and do not require any additional physical infrastructure. 
+- **Ad-Hoc Test Environments namespaces** - Using the feature gates SDK, engineers can programmatically create dedicated, temporary test environment namespaces (or contexts) for automated tests. Each test or test suite generates a unique namespace, allowing it to define and manipulate feature gate states in complete isolation from production and other tests. These namespaces are managed logically within the feature gate service and do not require any additional physical infrastructure.
   
   During the test run, only the specific test runner or CI process has access to its ephemeral namespace, ensuring that gate state changes are scoped exclusively to that test and invisible to others. After the test completes, the namespace and its gate state are automatically cleaned up, preventing state leakage or cross-test contamination.
 
@@ -464,14 +464,14 @@ Feature Gates would be created early in the development process (e.g. discovery 
 - New gates start disabled by default
 
 Dashboards and reports in the management UI would provide visibility into gate status, usage, ownership, and lifecycle events.
-    
+
 #### Gate Cleanup
 
 Gates are automatically checked every release cycle for expiration. In the initial implementation, the system will not attempt automated code removal, as automatic cleanup MRs are high-risk and require significant engineering investment. Instead, the system will generate cleanup issues for the owning groups with due dates and best-effort code reference lists. This ensures sustainable hygiene without operational risk. As patterns become more consistent and the Control Plane matures, we can explore assisted cleanup tooling and, eventually, automated cleanup MRs in later iterations.
 
 ##### Process
 
-- Feature teams have 2 weeks to clean up expired gates. 
+- Feature teams have 2 weeks to clean up expired gates.
 - Once MR is approved and merged, the team can delete gate from the system.
 - Escalation: leadership of the stage → department → VP
 - Department leadership can approve extensions due to priority changes or incidents
@@ -557,7 +557,7 @@ Given that Cells in Rings could vary in GitLab versions, the system must treat t
   - Rollout policies can be defined using version predicates (e.g., "Enable feature X for Ring B only if app version is `> V1.0`"), tying feature enablement to proven code stability.
 
 ### Integration with GitLab SaaS
-   
+
 The new [feature development workflow](https://docs.gitlab.com/policy/development_stages_support) would provide a consistent, unified experience for delivering preview functionality on SaaS platforms:
 
 #### GitLab Multi-tenant SaaS (GitLab.com)
@@ -652,7 +652,7 @@ The new [feature development workflow](https://docs.gitlab.com/policy/developmen
     - The rest (e.g., Group Settings /User Settings/Project Settings) would follow a similar approach as with multi-tenant SaaS.
 
 - Customers can opt-in for Beta features via admin panel, but also admins can disable them in case issues arise and auto rollback can also be configured in switchboard incase of exceeding defined SLAs.
-- Feature Rollout will be a collaborative decision between the Feature PM/EM, driving what to experiment with and why, and the Dedicated PM/EM, governing who and how many Dedicated customers are involved, and manage the "opt-in" process. That's because The Dedicated PM/EM have more context regarding customer engagement, risk tolerance, and the overall operational capacity for beta experiments within the Dedicated fleet. 
+- Feature Rollout will be a collaborative decision between the Feature PM/EM, driving what to experiment with and why, and the Dedicated PM/EM, governing who and how many Dedicated customers are involved, and manage the "opt-in" process. That's because The Dedicated PM/EM have more context regarding customer engagement, risk tolerance, and the overall operational capacity for beta experiments within the Dedicated fleet.
 
 #### General Development Guidelines
 
@@ -692,7 +692,7 @@ The new [feature development workflow](https://docs.gitlab.com/policy/developmen
 - **Workflow:**
     1. In the first rollout, the gate will be **OFF**.
     2. When the development team is ready to validate the feature, they will enable it selectively for themselves and their PM.
-    3. The feature may or may not require adjustments. When ready, they will enable it for all GitLab team members. 
+    3. The feature may or may not require adjustments. When ready, they will enable it for all GitLab team members.
     4. As we work on improving the new feature, the development team and their PM will decide when the feature should be moved to the **Experimental stage**.
     5. When the feature is set to **Experimental**, it will show up in the **Feature Preview** panel according to the decision made in the hierarchy of controls (instance admin > organization > group > user).
     6. Customers can opt-in and provide feedback according to the outlined [process](https://docs.gitlab.com/policy/development_stages_support).
