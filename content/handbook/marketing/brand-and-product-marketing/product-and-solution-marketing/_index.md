@@ -97,7 +97,7 @@ All Product and Solution Marketing work is aligned to the overall Marketing OKRs
 - @anair - Product Marketing Manager, Dedicated and Plan
 - @karishmakumar - Senior Product Marketing Manager, AWS Ecosystem
 - @aholland - Senior Product Marketing Manager, Financial Services
-- @lburrows - Senior Product Marketing Manager, Public Sector 
+- @lburrows - Senior Product Marketing Manager, Public Sector
 - @mdelaney - Senior Product Marketing Manager, Embedded Systems/Automotove/Aerospace
 
 ## <i class="fas fa-star fa-fw color-orange font-awesome"></i>Marketing and Sales Enablement

@@ -3,7 +3,7 @@ title: Collaborating with Community Programs
 ---
 
 {{% alert title="Note" color="warning" %}}
-The Community Programs team is now Strategy Programs. The information from the original session has been preserved but links have been updated. 
+The Community Programs team is now Strategy Programs. The information from the original session has been preserved but links have been updated.
 {{% /alert %}}
 
 ## 🌎 Overview

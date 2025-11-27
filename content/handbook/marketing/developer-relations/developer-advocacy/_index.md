@@ -60,11 +60,11 @@ Our team focuses on areas aligning with the company's areas of interest includin
 - DevSecOps: We want our work to speak to not only developers but all team members involved in the DevSecOps lifecycle to deliver working code to production: Product Managers, software engineers, system and DB administrators, designers, test engineers, security engineers, operations engineers, platform engineers, SREs, development managers and executives, etc.
 - Enterprise: Developers and DevSecOps professionals in the enterprise have special constraints and needs.  Often these are glossed over with easy "throw out your architecture and use this new shiny thing" - we won't do that, we'll acknowledge real-world challenges, legacy code, and enterprise constraints and help people solve those problems as well. When applicable, we switch roles into consulting and support.
 
-### KPIs 
+### KPIs
 
 The KPIs metrics we use to measure our impact are:
 
-- Number of developer engagements (i.e. community members who react, post, or respond to our posts) per month vs. goal & Year-over-Year trend 
+- Number of developer engagements (i.e. community members who react, post, or respond to our posts) per month vs. goal & Year-over-Year trend
 - Percentage of positive sentiment per month vs. goal & Year-over-Year trend
 
 ### Other metrics
@@ -72,7 +72,7 @@ The KPIs metrics we use to measure our impact are:
 The metrics we use to measure our impact are:
 
 - views from content published across owned and earned channels
-- Developer Relations influenced pipeline (pipeline influenced by campaigns that are leveraging DevRel's content) 
+- Developer Relations influenced pipeline (pipeline influenced by campaigns that are leveraging DevRel's content)
 
 We recognize these KPIs and metrics don't capture the impact of the diverse range of work that our team does but understand that tradeoffs can be necessary to effectively communicate our impact within GitLab.
 

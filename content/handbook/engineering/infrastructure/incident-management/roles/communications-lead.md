@@ -4,7 +4,7 @@ title: Incident Roles - Communications Lead
  
 
 ## Role Assignment
- 
+
 A separate Communications Lead is assigned based on need, and not automatically paged. Incident Leads may play this role by default.
 
 | Platform | Role |
@@ -18,7 +18,7 @@ The Communications Lead manages three main areas of communication during inciden
 
 ### Customer-Facing Communications
 
-This includes incident status updates, required customer actions, and legal notices when applicable. 
+This includes incident status updates, required customer actions, and legal notices when applicable.
 **Note**: Public RCAs are out of scope for this role and are covered [through our RCA process](https://gitlab.com/gitlab-com/gl-infra/gitlab-dedicated/team/-/blob/main/runbooks/on-call.md?ref_type=heads#external-rcas).
 
 ### Internal Communications
@@ -111,8 +111,8 @@ Customers expect prompt notification of incidents affecting them, so **immediate
 
 ### Coordination Requirements
 
-- **Always coordinate** with Incident Responder(s) and Incident Lead before public communications. 
-- **Avoid premature communication** that could create inaccurate perception of reliability impacts. 
+- **Always coordinate** with Incident Responder(s) and Incident Lead before public communications.
+- **Avoid premature communication** that could create inaccurate perception of reliability impacts.
 - **Remember** that GitLab often declares incidents early and may downgrade severity as impact becomes clearer.
 
 ### Scope Boundaries
