@@ -3,7 +3,6 @@
 
 | Date       | Host                 | Speaker 1              | Speaker 2              | Speaker 3              | Speaker 4\*             |
 |------------|----------------------|------------------------|------------------------|------------------------|------------------------|
-| 2025-11-26 | Gina Doyle (@gdoyle)          | Katie Macoy (@katiemacoy)           | Sascha Eggenberger (@seggenberger)    | Andrew Cummins (@acummins9)        |                        |
 | 2025-12-10 | Jacki Bauer (@jackib)         | Michael Fangman (@mfangman)       | Andrew Bacon (@abacon-gitlab)          | Alyssa Trinh (@alyssatrinh)          |                        |
 | 2025-12-24 | APAC                 | Michael Le  (@mle)           | Alex Fracazo (@afracazo)          | Bonnie Tsang (@bonnie-tsang)          |                        |
 | 2026-01-07 | Marissa Henri (@marissa.henri)       | Dan Mizzi-Harris (@danmh)      | Tim Noah (@timnoah)              | Sam Reiss (@sam_reiss)             |                        |
