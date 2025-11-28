@@ -54,13 +54,13 @@ Generative AI tools can assist with drafting content, but you remain fully accou
 
 2. **Verify before sharing**: AI can generate plausible but incorrect information. Always verify facts, code functionality, and technical details before posting.
 
-3. **Protect confidential information**: Never input [not public](/handbook/communication/confidentiality-levels/#not-public) or [limited access](/handbook/communication/confidentiality-levels/#limited-access) information into external AI tools. Use only approved internal tools for sensitive content.
+3. **Protect confidential information**: Be aware of [Data Classification Standards](/handbook/security/policies_and_standards/data-classification-standard/) for the data and AI tooling you're using. Use only approved internal tools for sensitive content.
 
 4. **Maintain authenticity**: Ensure your communications reflect genuine human judgment and align with our [values](/handbook/values/). This is especially important in customer interactions and when [providing feedback](/handbook/values/#give-feedback-effectively).
 
 5. **Use [inclusive language](/handbook/values/#inclusive-language--pronouns)**: Review AI outputs for bias and ensure they align with our [Diversity, Inclusion & Belonging](/handbook/values/#diversity-inclusion) value.
 
-6. **Be transparent with purpose**: Consider your intent before mentioning AI use. Transparency about using AI tools should add value—such as helping others learn effective approaches or providing relevant context—not serve as a disclaimer to reduce your accountability. If you're mentioning it to hedge against potential errors, reconsider whether your content is ready to share.
+6. **Be transparent with purpose**: Consider your intent before mentioning AI use. Transparency about using AI tools should add value not serve as a disclaimer to reduce your personal accountability. If you're mentioning it to hedge against potential errors, reconsider whether your content is ready to share.
 
 7. **[Keep broadcasts short](/handbook/values/#keep-broadcasts-short)**: AI tools can generate verbose content. Edit for brevity and clarity, especially in one-to-many communications. Optimize for [efficiency for the right group](/handbook/values/#efficiency-for-the-right-group)—consider your audience's time when deciding what to share.
 
