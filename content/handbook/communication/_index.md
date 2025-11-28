@@ -44,6 +44,28 @@ To learn more on when to use asynchronous and synchronous communication, example
 When working on a problem or issue, communicate directly with the people you need support from rather than working through reporting lines. Direct communication with the people you need to collaborate with is more efficient than working through your manager, their manager, or another intermediary.
 Escalate to management if you are not getting the support you need. Remember that everyone is a [manager of one](/handbook/values/#managers-of-one) and they might have to complete their own assignments and inform the reporting lines.
 
+### Communicating When Using Generative AI Tools
+
+Generative AI tools can assist with drafting content, but you remain fully accountable for everything you communicate at GitLab.
+
+**Key principles:**
+
+1. **[Own your output](/handbook/values/#have-ownership--accountability)**: You are responsible for the accuracy, tone, and appropriateness of any content you share, regardless of how it was created. Review and edit AI-generated content to ensure it meets our standards and reflects your judgment.
+
+2. **Verify before sharing**: AI can generate plausible but incorrect information. Always verify facts, code functionality, and technical details before posting.
+
+3. **Protect confidential information**: Never input [not public](/handbook/communication/confidentiality-levels/#not-public) or [limited access](/handbook/communication/confidentiality-levels/#limited-access) information into external AI tools. Use only approved internal tools for sensitive content.
+
+4. **Maintain authenticity**: Ensure your communications reflect genuine human judgment and align with our [values](/handbook/values/). This is especially important in customer interactions and when [providing feedback](/handbook/values/#give-feedback-effectively).
+
+5. **Use [inclusive language](/handbook/values/#inclusive-language--pronouns)**: Review AI outputs for bias and ensure they align with our [Diversity, Inclusion & Belonging](/handbook/values/#diversity-inclusion) value.
+
+6. **Be transparent with purpose**: Consider your intent before mentioning AI use. Transparency about using AI tools should add value—such as helping others learn effective approaches or providing relevant context—not serve as a disclaimer to reduce your accountability. If you're mentioning it to hedge against potential errors, reconsider whether your content is ready to share.
+
+7. **[Keep broadcasts short](/handbook/values/#keep-broadcasts-short)**: AI tools can generate verbose content. Edit for brevity and clarity, especially in one-to-many communications. Optimize for [efficiency for the right group](/handbook/values/#efficiency-for-the-right-group)—consider your audience's time when deciding what to share.
+
+AI tools can enhance [efficiency](/handbook/values/#efficiency), but they don't reduce your responsibility to communicate effectively and professionally.
+
 ## Communicating Potentially GitLab Sensitive Topics
 
 (This guidance supplements and overlaps with [GitLab's SAFE Framework](/handbook/legal/safe-framework/), the guidance on the use of [the internal handbook](/handbook/about/handbook-usage/#the-internal-handbook), and the additional guidance on this page. We ask our team members to consider the factors below in their communication. )
