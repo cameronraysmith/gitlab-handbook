@@ -102,7 +102,7 @@ The Lead Product Marketing Manager is a **P5**.
 
 ### Lead PMM Requirements
 
-- At least 7 years enterprise software marketing experience, including 5 within product marketing
+- At least 7 years enterprise software marketing experience, including 5+ within product marketing
 - Deep understanding of Agile and DevOps methodologies across the entire Software Development Lifecycle, especially in large enterprise environments
 - Extensive experience across multiple domains/areas within DevSecOps (versus single domain expertise)
 - Demonstrated ability to lead complex, cross-functional initiatives and influence senior stakeholders
