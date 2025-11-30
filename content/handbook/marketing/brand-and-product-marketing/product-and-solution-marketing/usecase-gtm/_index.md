@@ -16,7 +16,6 @@ Relevant solutions will differ by audience.
 - **DevSecOps buyers** are tasked with determining HOW to meet the transformational business objectives backed by their C suite. They likely have a budget to buy or replace specific DevSecOps capabilities (like CI) and the more Directors and VPs often look at the bigger picture of how to simplify a complex DevSecOps environment.
 - **DevSecOps users** are tasked with using the tools to make the transformation happen. They care about how a given tool makes their job easier, their time more productive, and their code more secure.
 
-
 ## Connecting solutions to value plays
 
 It's important to guide prospects from broad ideas down to specific actions, budgets, and sales opportunities. We do this via **core DevSecOps GTM solutions** where we articulate a message of how we help customers achieve positive business outcomes, and where we align sales efforts (Value plays and revenue programs) and marketing campaigns (such as digital ads, email campaigns, nurture, events), to focus on opportunities where we have the greatest likelihood of success. By providing a solutions framework and capturing steps in value plays, we expect to achieve repeatable, predictable sales outcomes with metrics that help us optimize marketing spend for greatest impact.
