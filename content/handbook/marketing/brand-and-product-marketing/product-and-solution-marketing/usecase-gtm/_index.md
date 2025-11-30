@@ -68,7 +68,6 @@ The Customer Success Managers (CSMs) are goaled on expanding an existing custome
 | **Analytics & Insights** | Aathira Nair                   | Justin Farris   | link                                                                                                                                                      | link                                                                                                                                                                         | |
 | **Platform Engineering**       | Saumya Upadhyaya | Justin Farris | link                         | link                                  | |
 
-
 ## Buyer's journey and typical collateral
 
 As a prospect is determining that they have a specific problem to solve, they typically go through several stages of a [buyer's journey](/handbook/marketing/brand-and-product-marketing/content/#content-stage--buyers-journey-definitions) which we hope ultimately leads them to selecting GitLab as their solution of choice.
