@@ -27,7 +27,7 @@ In additional to enabling sales, PMMs should partner with sales and actively eng
 1. Improved Messaging - test messaging directly on end customers to gauge their reaction and get feedback. Understand their pain points and values in order to use them to fuel your messaging.
 2. Know the buyers journey end-to-end - understand the stages of the buyer process by actively engaging with them.
 3. Assist sales on key deals - PMM can serve as product and market SMEs who can tell the story of thier solutions in a compelling way to help move key deals forward.
-4. Product managememt (PM) triage/assist/feedback -As part of the PM <> PMM partnership PMMs can recommend customers they've talked to their PMs to enage with and assist in the gathering of product feedback during customer calls to share with the PM. Similarly, PMs can share messaging feedback, buyer persona info, and sales process insights they gather on calls with customers with their PMMs.
+4. Product management (PM) triage/assist/feedback -As part of the PM <> PMM partnership PMMs can recommend customers they've talked to their PMs to enage with and assist in the gathering of product feedback during customer calls to share with the PM. Similarly, PMs can share messaging feedback, buyer persona info, and sales process insights they gather on calls with customers with their PMMs.
 
 ### Metrics and Measures
 
