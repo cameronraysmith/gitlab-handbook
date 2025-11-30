@@ -7,7 +7,7 @@ title: Product Marketing - Solutions Go-to-market
 Solutions are a product or suite or products and services that business purchase to solve business problems. They are typically categorized into 3 buckets that address
 
 1. Market segment requirements (e.g. DevSecOps platform solution).
-1. Industries/verticals requirements (e.g. Publice Sector, Financial Services, Aerospace, etc.)
+1. Industries/verticals requirements (e.g. Public Sector, Financial Services, Aerospace, etc.)
 1. Business segment requirements (e.g. Enterprise vs SMB)
 
 Relevant solutions will differ by audience.
