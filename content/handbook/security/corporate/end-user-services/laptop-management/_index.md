@@ -10,7 +10,7 @@ At GitLab, we use centralized laptop management for company issued devices. If y
 
 ## Laptop Specs
 
-GitLab approves and supports the use of Linux and macOS for team member laptops. To keep GitLab IT Support efficient, Windows is not supported as a laptop OS.
+GitLab approves and supports the use of [Linux](../onboarding101/linux-onboarding101/) and macOS for team member laptops. To keep GitLab IT Support efficient, Windows is not supported as a laptop OS.
 
 Further information on GitLab authorized operating systems, versions, and exception process is available on the internal [Approved Operating Systems for GitLab Team Member Endpoint Systems](https://internal.gitlab.com/handbook/security/corporate/operating-systems/) page.
 
