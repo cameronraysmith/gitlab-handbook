@@ -62,7 +62,7 @@ Generative AI tools can assist with drafting content, but you remain fully accou
 
 6. **Be transparent with purpose**: Consider your intent before mentioning AI use. Transparency about using AI tools should add value not serve as a disclaimer to reduce your personal accountability. If you're mentioning it to hedge against potential errors, reconsider whether your content is ready to share.
 
-7. **[Keep broadcasts short](/handbook/values/#keep-broadcasts-short)**: AI tools can generate verbose content. Edit for brevity and clarity, especially in one-to-many communications. Optimize for [efficiency for the right group](/handbook/values/#efficiency-for-the-right-group)—consider your audience's time when deciding what to share.
+7. **[Keep broadcasts short](/handbook/values/#keep-broadcasts-short)**: AI tools can generate verbose and repetitive content. Edit for brevity and clarity, especially in one-to-many communications. Optimize for [efficiency for the right group](/handbook/values/#efficiency-for-the-right-group)—consider your audience's time when deciding what to share.
 
 AI tools can enhance [efficiency](/handbook/values/#efficiency), but they don't reduce your responsibility to communicate effectively and professionally.
 
