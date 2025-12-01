@@ -48,7 +48,10 @@ Escalate to management if you are not getting the support you need. Remember tha
 
 Generative AI tools can assist with drafting content, but you remain fully accountable for everything you communicate at GitLab.
 
-**Key principles:**
+**Key principle**: 
+
+You are fully accountable for everything you communicate at GitLab, including AI-generated content.
+
 
 1. **[Own your output](/handbook/values/#have-ownership--accountability)**: You are responsible for the accuracy, tone, and appropriateness of any content you share, regardless of how it was created. Review and edit AI-generated content to ensure it meets our standards and reflects your judgment.
 
