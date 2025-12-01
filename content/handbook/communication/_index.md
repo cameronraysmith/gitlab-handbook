@@ -52,7 +52,6 @@ Generative AI tools can assist with drafting content, but you remain fully accou
 
 You are fully accountable for everything you communicate at GitLab, including AI-generated content.
 
-
 1. **[Own your output](/handbook/values/#have-ownership--accountability)**: You are responsible for the accuracy, tone, and appropriateness of any content you share, regardless of how it was created. Review and edit AI-generated content to ensure it meets our standards and reflects your judgment.
 
 2. **Verify before sharing**: AI can generate plausible but incorrect information. Always verify facts, code functionality, and technical details before posting.
