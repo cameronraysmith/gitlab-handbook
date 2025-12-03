@@ -1,8 +1,66 @@
 ---
 title: Talent Assessment
-description: "Overview of three critical pieces of GitLab's talent development program: performance, growth potential, and key talent."
+description: "Our talent assessment process is how we recognize and grow the people who make GitLab successful. By evaluating performance, identifying growth potential, and spotlighting key talent, we create clarity on where you stand, where you're headed, and how we'll support you getting there."
 ---
 <!-- markdownlint-disable MD051 -->
+
+**Looking for something specific? This page is designed to be a comprehensive resource, which means there's a lot here. Rather than reading start to finish, use the navigation below to jump directly to the questions you're asking or the tasks you need to complete. Each link takes you straight to the information that matters to you.**
+
+### Quick Start: What You Need to Know Now
+
+- [What's happening with the FY26 Talent Assessment cycle?](/handbook/people-group/talent-assessment/#fy26-talent-assessment--q2-promotion-cycle)
+
+- [When are the key dates I need to remember?](/handbook/people-group/talent-assessment/#timeline)
+
+- [Who participates in this process?](/handbook/people-group/talent-assessment/#eligibility)
+
+### Understanding How We Evaluate Talent
+
+- [Why does GitLab do talent assessments?](/handbook/people-group/talent-assessment/#purpose)
+
+- [How do we look at performance at GitLab?](/handbook/people-group/talent-assessment/#what-is-performance)
+
+- [What does "growth potential" actually mean?](/handbook/people-group/talent-assessment/#what-is-growth)
+
+- [What is the 9-box?](/handbook/people-group/talent-assessment/#the-performancegrowth-potential-matrix)
+
+- [What if I'm new here or just got promoted?](/handbook/people-group/talent-assessment/#too-new-to-rate)
+
+### Your Role in the Process
+
+- [What do I need to do as a team member?](/handbook/people-group/talent-assessment/#team-member-self-evaluations)
+
+- [What do I need to do as a manager?](/handbook/people-group/talent-assessment/#matrix-assessment-timeline)
+
+- [Can I use Claude or AI tools to help me?](/handbook/people-group/talent-assessment/#information-guide)
+
+### The Calibration Process
+
+- [What happens during calibration and why does it matter?](/handbook/people-group/talent-assessment/#calibration)
+
+- [How do we ensure this process is fair?](/handbook/people-group/talent-assessment/#calibration-session)
+
+### After the Assessment: What Comes Next
+
+- [How will my manager share results with me?](/handbook/people-group/talent-assessment/#best-practices-for-communicating-performancegrowth-potential-factors)
+
+- [What happens next with my development and growth?](/handbook/people-group/talent-assessment/#sample-next-steps)
+
+### Special Topics
+
+- [How does GitLab identify key talent?](/handbook/people-group/talent-assessment/#key-talent)
+
+- [What is a Single Point Of Failure (SPOF)?](/handbook/people-group/talent-assessment/#key-talent-and-single-points-of-failure-spof)
+
+- [What is succession planning and how does it work?](/handbook/people-group/talent-assessment/#succession-planning)
+
+### Manager Resources & Scenarios
+
+- [Sample scripts for delivering assessments](/handbook/people-group/talent-assessment/#sample-script-for-delivering-a-talent-assessment)
+
+- [Common manager scenarios and how to handle them](/handbook/people-group/talent-assessment/#talent-assessment---manager-scenarios)
+
+- [Templates and job aids](/handbook/people-group/talent-assessment/#resources)
 
 ## FY26 Talent Assessment & Q2 Promotion Cycle
 
