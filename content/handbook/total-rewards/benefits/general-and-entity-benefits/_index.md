@@ -300,6 +300,47 @@ When natural disasters or unexpected emergencies create financial hardship, GitL
 
 </details>
 
+#### Bereave Support Benefits
+
+GitLab recognizes that navigating loss and grief are among life's most challenging experiences. We've partnered with [Bereave](https://www.bereave.io/) to provide comprehensive support for team members during these difficult times.
+
+**Effective 2026-01-01**, All GitLab team members have access to [Bereavement Support Benefits](https://drive.google.com/file/d/1cl4KvZ7OVEbPKppZg9unadF6FypuRUDh/view?usp=sharing) through Bereave.
+
+<details markdown="1">
+<summary>Benefit Features</summary>
+
+**For All Team Members**:
+
+- Grief Support Resources: Access to comprehensive guides on navigating various types of loss
+- Practical Checklists: Step-by-step guides for handling logistics during bereavement
+- Support Networks: Resources for supporting colleagues, friends, and family members experiencing loss
+- Family Collaboration: Ability to invite family members to collaborate on platform resources
+- 24/7 Access: Platform available whenever you need support
+- [Getting Started: A Tour of the Bereave Platform](https://www.youtube.com/watch?v=eaGNnMpKrUs)
+
+**For Managers**:
+
+- People Manager Resources: Specialized content on supporting grieving team members
+- Coaching Support: Access to expert guidance during critical situations
+- Communication Tools: Templates and guides for sensitive conversations
+- Team Support Strategies: Best practices for maintaining team cohesion during difficult times
+- [Bereave Tour Walkthrough](https://www.youtube.com/watch?v=NmMhMPfHaJs) for Managers
+
+</details>
+
+<details markdown="1">
+<summary>How to Access</summary>
+
+Enrollment instructions via SSO will be sent in early January.
+
+</details>
+
+<summary>Contact Details</summary>
+
+For support, contact Bereave directly at help@bereave.io or through the platform's messaging feature.
+
+</details>
+
 ## Contractor Benefits
 
 GitLab IT BV contractors are eligible for company-wide benefits but not entity-specific benefits. Contractors are responsible for their own health insurance, social security taxes, and payroll administration.
