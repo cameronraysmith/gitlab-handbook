@@ -10,7 +10,7 @@ description: "Our talent assessment process is how we recognize and grow the peo
 
 - [What's happening with the FY26 Talent Assessment cycle?](/handbook/people-group/talent-assessment/#fy26-talent-assessment--q2-promotion-cycle)
 
-- [When are the key dates I need to remember?](/handbook/people-group/talent-assessment/#timeline)
+- [What are the key dates I need to remember?](/handbook/people-group/talent-assessment/#timeline)
 
 - [Who participates in this process?](/handbook/people-group/talent-assessment/#eligibility)
 
