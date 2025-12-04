@@ -98,7 +98,7 @@ From [their X (Twitter) thread](https://twitter.com/shl/status/12225452124775997
 
 ### 6. Asynchronous work bridges the knowledge gap
 
-Asynchronous companies should implement a [low-context culture](/handbook/company/culture/all-remote/). This means that communication is precise and direct. Team members forecast what questions may be asked about a communique and add in as much context as possible in its delivery. By assuming that the recipient is asleep, or perhaps doesn't even work at the company yet, this added context removes ambiguity and decreases the likelihood of misinterpretation.
+Asynchronous companies should implement a [low-context culture](/handbook/communication/#low-context). This means that communication is precise and direct. Team members forecast what questions may be asked about a communique and add in as much context as possible in its delivery. By assuming that the recipient is asleep, or perhaps doesn't even work at the company yet, this added context removes ambiguity and decreases the likelihood of misinterpretation.
 
 This may feel inefficient, as crafting a message may take longer to compose and edit. However, the long-term benefits are remarkable. At GitLab, we have years of documented decisions — such as [this example of availability over velocity](https://gitlab.com/gitlab-com/www-gitlab-com/merge_requests/30046) — loaded with context. This enables new hires to [self-learn](/handbook/company/culture/all-remote/) as they sift through archives to discover the context that influenced a given decision.
 
