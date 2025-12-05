@@ -116,14 +116,14 @@ The verification phase serves as a quality gate to ensure vulnerabilities are pr
 
 ### PSIRT Engineer Tasks
 
-1. [Validate Fix](/handbook/security/product-security/application-security/runbooks/verifying-security-fixes/) in MR Review
+1. [Validate Fix](/handbook/security/product-security/psirt/runbooks/verifying-security-fixes/) in MR Review
    - If fix is inadequate, reject MR
    - If fix is inadequate, approve MR and confirm affected platforms, versions, severity, CWE and CVSS score
 
 ## PSIRT Release Workflow
 
 Patch releases are a shared engineer and analyst responsibility.
-Refer to the [General process for the application security team in patch releases](/handbook/security/product-security/application-security/runbooks/security-engineer/) for general information and [AppSec Patch Release Duties](https://internal.gitlab.com/handbook/security/product_security/application_security/runbooks/security_release/) for specific steps.
+Refer to the [General process for the application security team in patch releases](/handbook/security/product-security/psirt/runbooks/security-engineer/) for general information and [AppSec Patch Release Duties](https://internal.gitlab.com/handbook/security/product_security/application_security/runbooks/security_release/) for specific steps.
 
 ## PSIRT Post-Release Workflow
 
