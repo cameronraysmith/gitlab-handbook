@@ -281,7 +281,11 @@ If you cannot find the answer to your question in the resources listed above, pl
 
 ### Milestone Doctors
 
-Two Backend Engineers take on the "Milestone Doctor" role at every milestone. Their capacity for Deliverable work is reduced to 60% to allow taking over additional responsibilities as "Milestone Doctors".
+Each milestone, two backend engineers in the team are assigned the role of Milestone Doctor, one as Primary and the other as Secondary. The assignments are in the [Milestone Doctor rotation schedule](https://gitlab.com/groups/gitlab-org/-/epics/19236#milestone-doctor---rotation-schedule). Engineers can freely trade upcoming shifts and update the schedule.
+
+The Secondary doctor steps in when the Primary is OOO or over capacity, assuming the same responsibilities. Otherwise, they work on tasks planned for the milestone. The Primary doctor should let the Secondary know when they're OOO or facing capacity issues.
+
+The milestone capacity for the primary Doctor is 100% assigned to the role responsibilities. If there are none left, the engineer should work on `~type::maintenance` or `~type::bug` issues, and consider increasing their code review capacity.
 
 The current doctors can be tagged with `@gitlab-org/foundations/import-and-integrate/reaction-rotation`.
 
@@ -291,15 +295,9 @@ The current doctors can be tagged with `@gitlab-org/foundations/import-and-integ
 - Follow-up on long-lasting open issues
 - Assist the Support team on customer calls
 - Maintain team runbook documentation on how Milestone Doctors have successfully diagnosed problems
-- Respond to questions in our team Slack channel #g_manage_import_and_integrate
+- Respond to questions in our team Slack channel [`#g_import`](https://gitlab.enterprise.slack.com/archives/C04RDL3MEH5)
 - Update our [FAQ](https://gitlab.com/gitlab-org/foundations/import-and-integrate/team/-/blob/main/importers/faq.md?ref_type=heads) with any learnings from the shift
-
-#### Rotation schedule
-
-- Two Backend Engineers claim shifts themselves on the [Milestone Doctor schedule spreadsheet](https://docs.google.com/spreadsheets/d/1N6ObBcCnliu4uZS-_IbpsjzgrF5f-etcLohYKAzR6KQ/edit?usp=sharing).
-- At the beginning of a new milestone, Milestone Doctors update [membership of `@gitlab-org/foundations/import-and-integrate/reaction-rotation`](https://gitlab.com/groups/gitlab-org/foundations/import-and-integrate/reaction-rotation/-/group_members?with_inherited_permissions=exclude).
-- Given the current team size, every Backend Engineer is expected to sign up as Milestone Doctor once per quarter.
-- At the end of each quarter, the EM assigns unassigned shifts for the upcoming quarter to engineers.
+- Update [membership of `@gitlab-org/foundations/import-and-integrate/reaction-rotation`](https://gitlab.com/groups/gitlab-org/foundations/import-and-integrate/reaction-rotation/-/group_members?with_inherited_permissions=exclude) at the end of the milestone.
 
 ### Working with Security
 
