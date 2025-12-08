@@ -46,25 +46,13 @@ Escalate to management if you are not getting the support you need. Remember tha
 
 ### Communicating When Using Generative AI Tools
 
-Generative AI tools can assist with drafting content, but you remain fully accountable for everything you communicate at GitLab.
-
-**Key principle**: 
-
-You are fully accountable for everything you communicate at GitLab, including AI-generated content.
-
-1. **[Own your output](/handbook/values/#have-ownership--accountability)**: You are responsible for the accuracy, tone, and appropriateness of any content you share, regardless of how it was created. Review and edit AI-generated content to ensure it meets our standards and reflects your judgment.
-
-2. **Verify before sharing**: AI can generate plausible but incorrect information. Always verify facts, code functionality, and technical details before posting.
-
-3. **Protect confidential information**: Be aware of [Data Classification Standards](/handbook/security/policies_and_standards/data-classification-standard/) for the data and AI tooling you're using. Use only approved internal tools for sensitive content.
-
-4. **Maintain authenticity**: Ensure your communications reflect genuine human judgment and align with our [values](/handbook/values/). This is especially important in customer interactions and when [providing feedback](/handbook/values/#give-feedback-effectively).
-
-5. **Use [inclusive language](/handbook/values/#inclusive-language--pronouns)**: Review AI outputs for bias and ensure they align with our [Diversity, Inclusion & Belonging](/handbook/values/#diversity-inclusion) value.
-
-6. **Be transparent with purpose**: Consider your intent before mentioning AI use. Transparency about using AI tools should add value not serve as a disclaimer to reduce your personal accountability. If you're mentioning it to hedge against potential errors, reconsider whether your content is ready to share.
-
-7. **[Keep broadcasts short](/handbook/values/#keep-broadcasts-short)**: AI tools can generate verbose and repetitive content. Edit for brevity and clarity, especially in one-to-many communications. Optimize for [efficiency for the right group](/handbook/values/#efficiency-for-the-right-group)—consider your audience's time when deciding what to share.
+1. **[Own your output](/handbook/values/#have-ownership--accountability)**: You are responsible for the accuracy, appropriateness, and value of any content you share, regardless of how it was created. As the ultimate author, you should read, understand, and refine comments, code or other artifacts before asking others to review.
+   - **Verify before sharing**: AI can generate plausible but incorrect information. Always verify facts, code functionality, and technical details before posting.
+   - **Use [inclusive language](/handbook/values/#inclusive-language--pronouns)**: Review AI outputs for bias and ensure they align with our [Diversity, Inclusion & Belonging](/handbook/values/#diversity-inclusion) value.
+   - **[Keep broadcasts short](/handbook/values/#keep-broadcasts-short)**: AI tools can generate verbose and repetitive content. Edit for brevity and clarity, especially in one-to-many communications. Optimize for [efficiency for the right group](/handbook/values/#efficiency-for-the-right-group). Consider your audience's time when deciding what to share.
+1. **Protect confidential information**: Be aware of [Data Classification Standards](/handbook/security/policies_and_standards/data-classification-standard/) for the data and AI tooling you're using. Use only approved internal tools for sensitive content.
+1. **Maintain authenticity**: Ensure your communications reflect genuine human judgment and align with our [values](/handbook/values/). This is especially important in customer interactions and when [providing feedback](/handbook/values/#give-feedback-effectively).
+1. **Don't use AI disclosure to deflect responsibility**: Consider your intent before mentioning AI use. Transparency should add value, not serve as a disclaimer reducing your accountability. If you're mentioning it to hedge against errors, your content may not be ready to share.
 
 AI tools can enhance [efficiency](/handbook/values/#efficiency), but they don't reduce your responsibility to communicate effectively and professionally.
 
