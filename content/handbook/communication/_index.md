@@ -68,6 +68,8 @@ You are fully accountable for everything you communicate at GitLab, including AI
 
 AI tools can enhance [efficiency](/handbook/values/#efficiency), but they don't reduce your responsibility to communicate effectively and professionally.
 
+If you're a recipient of content you think falls short of this guidance (sometimes called "AI slop"), operate on our principles of ["assume positive intent"](https://handbook.gitlab.com/handbook/values/#assume-positive-intent), ["negative feedback is 1-on-1"](/handbook/values/#negative-feedback-is-1-1"), and ["give feedback effectively"](/handbook/values/#give-feedback-effectively).
+
 ## Communicating Potentially GitLab Sensitive Topics
 
 (This guidance supplements and overlaps with [GitLab's SAFE Framework](/handbook/legal/safe-framework/), the guidance on the use of [the internal handbook](/handbook/about/handbook-usage/#the-internal-handbook), and the additional guidance on this page. We ask our team members to consider the factors below in their communication. )
