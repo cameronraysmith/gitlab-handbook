@@ -19,9 +19,9 @@ We aim to respond to your request within 24 hours. If you raise your request on 
 
 #### Teleport Requests
 
-Teleport is owned by Infrastructure Security team, see [Teleport](/handbook/security/corporate/systems/teleport/) for further details.
+Teleport access requests will appear in the #teleport-requests Slack channel. Engineering and Security division managers approve all read-only teleport requests for team members. SRE or infrastructure managers are responsible for approving any write requests.
 
-Requests will appear in the #teleport-requests channel. Engineering and Security division managers approve all read-only teleport requests for team members. SRE or infrastructure managers are responsible for approving any write requests.
+Teleport is owned by Infrastructure Security team, see [Teleport runbook](https://gitlab.com/gitlab-com/runbooks/-/blob/master/docs/teleport/README.md) for further details on how to get access or assistance.
 
 #### Observability
 
