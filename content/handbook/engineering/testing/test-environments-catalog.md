@@ -267,28 +267,6 @@ Your GitLab account.
 
 ---
 
-### Review Apps
-
-| Type | Status | Platform | URL | Owner/DRI | Project | Cells | Access |
-|------|--------|----------|-----|-----------|---------|-------|--------|
-| Ephemeral | N/A | GitLab.com | N/A (per MR) | Development Teams | [Infrastructure Environments](/handbook/engineering/infrastructure-platforms/environments/) | Not Enabled | Auto-created per MR |
-
-**Purpose:** Per-MR testing environments
-
-Ephemeral app environments created dynamically for each branch push, automatically deleted when branch is deleted.
-
-**Key Features:**
-
-- Automatically provisioned on every commit to a new branch
-- Single container with limited access
-- Fixture database
-- Available to review app owner
-- Deleted automatically when branch is deleted
-
-[More details about Review Apps](/handbook/engineering/infrastructure-platforms/environments/#review-apps)
-
----
-
 ### Dedicated Test Sandbox
 
 | Type | Status | Platform | URL | Owner/DRI | Project | Access |
