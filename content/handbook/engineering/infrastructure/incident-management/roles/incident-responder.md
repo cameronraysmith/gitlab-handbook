@@ -24,5 +24,7 @@ title: Incident Roles - Incident Responder
 8. Keep in mind that a GitLab.com incident is not an "infrastructure problem". It is a company-wide issue, and as Incident Responder, you are leading the response on behalf of the company.
     1. If you need information or assistance, engage with Engineering teams. If you do not get the response you require within a reasonable period, escalate through the IMOC.
     2. As Incident Responder, require that those who may be able to assist to join the Zoom call and ensure that they post their findings in Slack and pin (📌) the message to the incident timeline.
+    3. The EOC is **not expected to join customer calls** during an incident. Your focus should remain on resolving the technical issue.
+    4. The EOC can escalate through the Infrastructure Leadership pathway at any time for any reason without needing to justify the escalation.
 9. By acknowledging an escalation in incident.io, you are implying that you are working on it. To further reinforce this acknowledgement, post a note in Slack that you are joining the incident Zoom as soon as possible.
 10. _Be inquisitive_. _Be vigilant_. If you notice that something doesn't seem right, investigate further.
