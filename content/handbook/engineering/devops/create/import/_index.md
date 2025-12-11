@@ -21,10 +21,6 @@ feel free to ping the relevant Product Manager and/or Engineering Manager.
 
 For more urgent items, feel free to use the Slack Channel (internal): [#g_import](https://gitlab.slack.com/archives/g_import).
 
-Note that while we own the foundations of GitLab's APIs, the behaviour of most individual API endpoints is owned by
-other teams. Please check the [feature categorization page](/handbook/product/categories/features/) to ensure your
-query is being directed to the correct group.
-
 ## Team Members
 
 The following people are permanent members of the group:
@@ -99,7 +95,6 @@ All issues should have:
   - `~"devops::create"`
   - `~"group::import"`
 - One or more of the category labels:
-  - `~"Category:API"`
   - `~"Category:Importers"`
   - `~"Category:Integrations"`
   - `~"Category:Internationalization"`
@@ -269,7 +264,7 @@ from PM or UX.
 
 ### Requesting help
 
-If you are not part of the Support organization, we recommend reaching out to them first, as they have greater availability and can assist with most common issues. There's a dedicated Slack channel [#spt_pod_import_and_integrate](https://gitlab.enterprise.slack.com/archives/C052K0Z1F8T) you can join, follow and ask questions in. However, there are times when in-depth technical knowledge is needed to resolve a customer issue, requiring the involvement of an engineer from the team.
+If you are not part of the Support organization, we recommend reaching out to them first, as they have greater availability and can assist with most common issues. There's a dedicated Slack channel [#spt_pod_import](https://gitlab.enterprise.slack.com/archives/C052K0Z1F8T) you can join, follow and ask questions in. However, there are times when in-depth technical knowledge is needed to resolve a customer issue, requiring the involvement of an engineer from the team.
 
 Before requesting help from the Engineering team, please first review the [GitLab documentation](https://docs.gitlab.com/) for the topic of your interest and the additional resources listed below:
 
@@ -277,7 +272,7 @@ Before requesting help from the Engineering team, please first review the [GitLa
 - [GitLab Log Analysis Tool](https://gitlab.com/gitlab-org/foundations/import-and-integrate/gitlab-logs-analysis)
 - [Jira playlist](https://www.youtube.com/playlist?list=PL05JrBw4t0Koazgli_PmMQCER2pVH7vUT)
 
-If you cannot find the answer to your question in the resources listed above, please open a [Request for Help (RFH) issue](https://gitlab.com/gitlab-com/request-for-help/-/issues/new?issuable_template=SupportRequestTemplate-Import-Integrate) and use the `SupportRequestTemplate-Import-Integrate` template. Please ensure that you provide all the required information before reaching out to the team; otherwise, we will be unable to proceed with your request. New issues will be prioritized according to our internal triage process. Please note that we can only support requests for issues affecting the current and the two most recent minor GitLab versions (N-2). We cannot offer a fix for older versions. This is aligned with our [maintenance policy for backports](https://docs.gitlab.com/ee/policy/maintenance.html#patch-releases).
+If you cannot find the answer to your question in the resources listed above, please open a [Request for Help (RFH) issue](https://gitlab.com/gitlab-com/request-for-help/-/issues/new?issuable_template=SupportRequestTemplate-Import) and use the `SupportRequestTemplate-Import` template. Please ensure that you provide all the required information before reaching out to the team; otherwise, we will be unable to proceed with your request. New issues will be prioritized according to our internal triage process. Please note that we can only support requests for issues affecting the current and the two most recent minor GitLab versions (N-2). We cannot offer a fix for older versions. This is aligned with our [maintenance policy for backports](https://docs.gitlab.com/ee/policy/maintenance.html#patch-releases).
 
 ### Milestone Doctors
 
@@ -588,8 +583,8 @@ You can view data for feature usage in Tableau.
 
 - [Milestone retrospectives](https://gitlab.com/gl-retrospectives/manage-stage/import-and-integrate/-/issues)
 - Our Slack channels
-  - Manage:Import [#g_manage_import_and_integrate](https://gitlab.slack.com/archives/C04RDL3MEH5)
-  - Daily standups [#g_manage_import_and_integrate_daily](https://gitlab.slack.com/archives/C04UYQV7716)
+  - Create:Import [#g_import](https://gitlab.slack.com/archives/C04RDL3MEH5)
+  - Daily standups [#g_import_daily](https://gitlab.slack.com/archives/C04UYQV7716)
 - Issue boards
   - [Current milestone board](https://gitlab.com/groups/gitlab-org/-/boards/1459244?milestone_title=Upcoming&label_name[]=group%3A%3Aimport%20and%20integrate)
 - Contribution guides
