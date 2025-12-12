@@ -895,7 +895,11 @@ In the event that an emergency is raised about a compromised self-managed instan
 
 #### GitLab.com SIRT Emergency
 
-For GitLab.com related SIRT emergencies, you can directly raise a SIRT incident by following this [workflow](/handbook/security/customer-requests).
+For GitLab.com related SIRT emergencies, you can directly raise a SIRT incident by following this [workflow](../../security/customer-requests.md). As part of [this process](../../security/customer-requests.md#process-outline), this will create a issue with SIRT.
+
+Once the SIRT issue has been created, review the [prioritization SLAs](https://internal.gitlab.com/handbook/security/security_operations/sirt/operations/incident_response/customer_incident_response/#prioritisation) and inform the customer on when they can expect the logs.
+
+If the customer urgently requires the logs from SIRT, [engage the Support Manager on call](../on-call.md#engaging-the-on-call-manager) to determine if the issue should be escalated with SIRT.
 
 #### Self-managed SIRT Emergency
 
@@ -912,7 +916,7 @@ For Self-managed SIRT emergencies, ask the customer to follow these steps to mit
 1. If the exploit used to compromise this instance is known, then upgrade **the new instance** to a version that contains a fix for it or apply any known patches/workarounds.
    - In the case that public access is required by the organization, remove network access restrictions once the new instance is appropriately secured.
 1. Retain the compromised instance for forensics and additional data recovery.
-1. Inform the Support Manager on-calll on the potential emergency and evaluate if we should raise a [SIRT incident](https://internal.gitlab.com/handbook/security/cross_functional_runbooks/customer_security_incidents/#runbook) for Log Analysis, Consultancy, Forensic Analysis, Incident Response, Detection Engineering.
+1. [Inform the Support Manager on call](../on-call.md#engaging-the-on-call-manager) on the potential emergency and evaluate if we should raise a [SIRT incident](https://internal.gitlab.com/handbook/security/cross_functional_runbooks/customer_security_incidents/#runbook) for Log Analysis, Consultancy, Forensic Analysis, Incident Response, Detection Engineering.
 
 Do not offer or join a call without engaging the Support Manager on-call to align and set expectations with the customer through the ticket.
 
