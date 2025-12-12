@@ -152,6 +152,10 @@ In VSCode, check for "GitLab Language Server" logs in the output pane and see th
 
 When reviewing MRs in [AI Gateway](https://gitlab.com/gitlab-org/modelops/applied-ml/code-suggestions/ai-assist), instead of following the setup steps in [README.md](https://gitlab.com/gitlab-org/modelops/applied-ml/code-suggestions/ai-assist/-/blob/main/README.md?ref_type=heads), AppSec engineers often times just need to follow these [instructions](https://gitlab.com/gitlab-org/gitlab-development-kit/-/blob/main/doc/howto/gitlab_ai_gateway.md#optional-run-a-different-branch-of-ai-gateway-and-duo-agent-platform-service) to test changes on a specific branch.
 
+## Setting up GDK for AI Catalog Development
+
+Follow the instructions in this [wiki page](https://gitlab.com/gitlab-org/ai-powered/workflow-catalog/team-tasks/-/wikis/Setting-up-GDK-for-Workflow-Catalog-Development) on detailed steps.
+
 ### Step through execution chains
 
 If you want to see the code executed as part of a web or API request, an interactive debugger may be a useful tool. Here's how to [configure Pry & Thin](https://gitlab.com/gitlab-org/gitlab-development-kit/-/blob/main/doc/howto/pry.md#using-thin)
