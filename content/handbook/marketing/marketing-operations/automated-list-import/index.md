@@ -14,6 +14,7 @@ The objective of this process is to reduce the amount of time it takes to import
 1. The process will activate the `Interesting Moments` campaign in the Marketo program so that the Interesting Moment is correctly applied.
 1. Each record is added to the Marketo program according to the program status specified in the import file.
 1. At the end, a slack alert is sent on the #event_list_upload channel with a report containing information regarding created, updated and failed leads.
+1. If you have a list size of over 1000 records, please open an [issue](/handbook/marketing/marketing-operations/list-import/) and assign to the marketing operations team. Please note that you will still need to clean the list, and add the relevant information (campaign member status, LIM) before handing over to Marketing Ops.
 
 #### Video Explanation of list upload process
 
@@ -579,4 +580,4 @@ A: Leads will be added with the requested program status to Marketo, then [score
 
 **Q: Tell me more about the `Follow up Requested` status.**
 
-A: With a record marked as `Follow Up Requested`, this will score the record with 100pts, as [noted here](/handbook/marketing/marketing-operations/marketo/#auto-mql), which will then in turn show up in the [Sales Dev's team S1 (Priority 1) view](/handbook/marketing/sales-development/#sdr-lead-views). The Sales Dev team is happy to have potential irrelevant records routed to them in an effort to speed up the records getting to them.
+A: With a record marked as `Follow Up Requested`, this will score the record with 100pts, as [noted here](/handbook/marketing/marketing-operations/marketo/#auto-mql), which will then in turn show up in the [Sales Dev's team S1 (Priority 1) view](/handbook/marketing/sales-development/#sdr-lead-views). Please only use this status if the lead has specifically requested follow up with sales post the event.
