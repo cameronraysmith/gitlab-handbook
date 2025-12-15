@@ -254,12 +254,12 @@ The Scalability team members often have specialized knowledge that is helpful in
 
 For an on-call SRE:
 
-* follow the [ordinary incident management procedures for EOC](/handbook/engineering/infrastructure/incident-management/#engineer-on-call-eoc-responsibilities)
+* follow the [ordinary incident management procedures for EOC](/handbook/engineering/infrastructure-platforms/incident-management/#engineer-on-call-eoc-responsibilities)
 * at the end of your shift, if there are active incidents or corrective actions in progress, inform the EM who will help you to prioritize the remaining work
 
 For an Incident Manager:
 
-* follow the [ordinary incident management procedures for IM](/handbook/engineering/infrastructure/incident-management/#incident-manager-responsibilities)
+* follow the [ordinary incident management procedures for IM](/handbook/engineering/infrastructure-platforms/incident-management/#incident-manager-on-call-imoc-responsibilities)
 * handover should occur as normal, but inform the EM if there are active incidents you are still working on
 
 If you are not EOC or an Incident Manager when an incident occurs:

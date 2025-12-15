@@ -51,5 +51,5 @@ In addition to incident management responsibilities, the EOC also is responsible
 
 #### Further details
 
-- Incident manager rotation is staffed by certain [team members in the Engineering Group](/handbook/engineering/infrastructure/incident-management/incident-manager-onboarding/).
-- More information regarding the Incident Manager role, including shift schedules, responsibilities can be found in the [Incident Manager on-boarding page](/handbook/engineering/infrastructure/incident-management/incident-manager-onboarding/).
+- Incident manager rotation is staffed by certain [team members in the Engineering Group](/handbook/engineering/infrastructure-platforms/incident-management/incident-manager-onboarding/).
+- More information regarding the Incident Manager role, including shift schedules, responsibilities can be found in the [Incident Manager on-boarding page](/handbook/engineering/infrastructure-platforms/incident-management/incident-manager-onboarding/).

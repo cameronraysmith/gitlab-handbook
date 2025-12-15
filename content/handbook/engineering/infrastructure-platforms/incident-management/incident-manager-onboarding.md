@@ -6,7 +6,7 @@ title: "Incident Manager On Call onboarding"
 
 This page is meant to be the starting point for onboarding as an Incident Managers.
 
-As a means to ensure a healthy [Incident Manager](/handbook/engineering/infrastructure/incident-management/#incident-manager-responsibilities) rotation with sufficient staffing and no significant burden on any single individual we staff this role with Team Members from across Engineering.
+As a means to ensure a healthy [Incident Manager](/handbook/engineering/infrastructure-platforms/incident-management/#incident-manager-on-call-imoc-responsibilities) rotation with sufficient staffing and no significant burden on any single individual we staff this role with Team Members from across Engineering.
 
 An Incident Manager On Call (IMOC) has the following goals during a call:
 
@@ -43,7 +43,7 @@ Shifts are 4 or 6 hours each at these times each day:
 - 15:00 to 19:00 UTC
 - 19:00 to 23:00 UTC
 
-Each Incident Manager On Call assignment is for 4 consecutive days. The Incident Manager On Call shifts are based on individual preferences specified in the [Incident Manager Onboarding issue](/handbook/engineering/infrastructure/incident-management/incident-manager-onboarding/#onboard-as-an-incident-manager). Shifts may include weekends based on this rotating assignment.
+Each Incident Manager On Call assignment is for 4 consecutive days. The Incident Manager On Call shifts are based on individual preferences specified in the [Incident Manager Onboarding issue](/handbook/engineering/infrastructure-platforms/incident-management/incident-manager-onboarding/#onboard-as-an-incident-manager). Shifts may include weekends based on this rotating assignment.
 
 We have two rotations configured as a way to make weekend coverage more equitable and with the updated guidance for public holidays and weekend coverage.
 
@@ -84,7 +84,7 @@ When your on-call shift starts, you will get notification(s) that your shift is 
 You are expected to respond to announcements in the [`#incidents-dotcom` Slack channel](https://gitlab.slack.com/archives/C08FMPK1DDF). Review the [`General guidelines for production incidents`](https://gitlab.com/gitlab-com/runbooks#general-guidelines-for-production-incidents), verify the severity label on the issue, and update it if
 neccesary.
 
-When an S1 or S2 happens during a current incident, decide which incident has the highest customer impact and work on that issue. Reach out to [infrastructure leadership escalation](/handbook/engineering/infrastructure/incident-management/#infrastructure-leadership-responsibilities)
+When an S1 or S2 happens during a current incident, decide which incident has the highest customer impact and work on that issue. Reach out to [infrastructure leadership escalation](/handbook/engineering/infrastructure-platforms/incident-management/#infrastructure-leadership-responsibilities)
 to get help with the lesser customer impact issue.
 
 ### Ending your on-call shift
@@ -93,16 +93,16 @@ Before your shift ends, consider what tasks need to be handed over and make sure
 
 In the case that the next on-call incident manager is not available, consider finding an available team member that can cover that next shift. You can use the channels `#im-general`, `#staff_plus_engineers` and `#eng-managers` for this task.
 If you end your shift and the next shift starts while looking for coverage, create an incident.io override ([example](#can-i-shift-my-incident-manager-on-call-days-around) of how to create an override) to make sure that you're pinged if an incident occurs while doing this.
-If you can't find coverage for the next shift or do not have capacity to do so, use the [infrastructure leadership escalation](/handbook/engineering/infrastructure/incident-management/#infrastructure-leadership-responsibilities) to get help with this.
+If you can't find coverage for the next shift or do not have capacity to do so, use the [infrastructure leadership escalation](/handbook/engineering/infrastructure-platforms/incident-management/#infrastructure-leadership-responsibilities) to get help with this.
 
-[Infrastructure leadership escalation](/handbook/engineering/infrastructure/incident-management/#infrastructure-leadership-responsibilities) will be paged if the ping for the on-call incident manager is not answered. However, if there is an ongoing incident at the end of your shift,
+[Infrastructure leadership escalation](/handbook/engineering/infrastructure-platforms/incident-management/#infrastructure-leadership-responsibilities) will be paged if the ping for the on-call incident manager is not answered. However, if there is an ongoing incident at the end of your shift,
 it is essential that the `Incident lead` role (on incident.io for that incident) is covered and taken over from you at the end of your shift.
 
 ### Additional resources
 
-- [Reporting an incident](/handbook/engineering/infrastructure/incident-management/#reporting-an-incident)
+- [Reporting an incident](/handbook/engineering/infrastructure-platforms/incident-management/#reporting-an-incident)
 - [IMOC Checklist](https://gitlab.com/gitlab-com/runbooks/-/blob/master/incidents/general_incidents.md#imoc-checklist)
-- [IMOC Responsibilities](/handbook/engineering/infrastructure/incident-management/#incident-manager-on-call-imoc-responsibilities)
+- [IMOC Responsibilities](/handbook/engineering/infrastructure-platforms/incident-management/#incident-manager-on-call-imoc-responsibilities)
 - [Runbook IMOC](https://gitlab.com/gitlab-com/runbooks/-/blob/master/on-call/checklists/imoc.md)
 - [Monitoring](/handbook/engineering/monitoring/)
 
@@ -149,7 +149,7 @@ Four day shifts mean that, at the most, a Team Member participating in an Incide
 ### How are Incident Managers scheduled?
 
 Because new incident managers are being added to the rotation on an ongoing basis, schedules for upcoming months are not final and will shift as folks are added or removed from the rotation.
-See [the Incident Manager Coordinator responsibilities](/handbook/engineering/infrastructure/incident-management/#incident-manager-coordinator) for details.
+See [the Incident Manager Coordinator responsibilities](/handbook/engineering/infrastructure-platforms/incident-management/#incident-manager-coordinator) for details.
 
 ### Can I shift my Incident Manager On Call days around?
 
@@ -220,4 +220,4 @@ New schedules are [announced](#how-are-incident-managers-scheduled) in the [#im-
 
 ## Learning about Incident Management
 
-We have a detailed handbook page that covers how we do [Incident Management](/handbook/engineering/infrastructure/incident-management/) at GitLab.
+We have a detailed handbook page that covers how we do [Incident Management](/handbook/engineering/infrastructure-platforms/incident-management/) at GitLab.

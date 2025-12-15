@@ -65,11 +65,11 @@ flowchart TB
         click new_issue "#create-an-issue"
         click existing_issue "#known-failures"
         click investigate "#investigate-the-root-cause"
-        click incident "https://handbook.gitlab.com/handbook/engineering/infrastructure/incident-management/#report-an-incident-via-slack"
+        click incident "https://handbook.gitlab.com/handbook/engineering/infrastructure-platforms/incident-management/#report-an-incident-via-slack"
         click notify_groups "#notify-group-in-all-cases"
         click fix_tests "#fixing-the-test"
         click quarantine_tests "#quarantining-tests"
-        click open_incident "https://handbook.gitlab.com/handbook/engineering/infrastructure/incident-management/#failure-needs-escalation"
+        click open_incident "https://handbook.gitlab.com/handbook/engineering/infrastructure-platforms/incident-management/#failure-needs-escalation"
         click tag_pipeline "#linking-issue"
         click eyes "#emoji-used"
         click fire_engine "#emoji-used"
@@ -344,7 +344,7 @@ Some examples of external dependency failures could include:
 
 If the failure is in a `smoke` test, it will block deployments. Please inform the release managers of the root cause and if a fix is in progress by Quality. On GitLab.com, you can use `@gitlab-org/release/managers`. In Slack, you can use `@release-managers`.
 
-If the failure could affect the performance of `GitLab.com` production, or make it unavailable to a specific group of users, you can [declare an incident](/handbook/engineering/infrastructure/incident-management/#reporting-an-incident) with `/incident declare` in the `#production` Slack channel, this will automatically prevent deployments (if the incident is at least an S2).
+If the failure could affect the performance of `GitLab.com` production, or make it unavailable to a specific group of users, you can [declare an incident](/handbook/engineering/infrastructure-platforms/incident-management/#reporting-an-incident) with `/incident declare` in the `#production` Slack channel, this will automatically prevent deployments (if the incident is at least an S2).
 
 #### Notify group in all cases
 

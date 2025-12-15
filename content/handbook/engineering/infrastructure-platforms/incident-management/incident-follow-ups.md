@@ -108,4 +108,4 @@ Incident Leads should ensure each issue contains:
 
 - [Engineering Workflow - InfraDev](/handbook/engineering/workflow/#infradev)
 - [Product Processes - InfraDev](/handbook/product/product-processes/#infradev)
-- [Incident Management - Corrective Actions](/handbook/engineering/infrastructure/incident-management/#corrective-actions)
+- [Incident Management - Corrective Actions](/handbook/engineering/infrastructure-platforms/incident-management/#corrective-actions)

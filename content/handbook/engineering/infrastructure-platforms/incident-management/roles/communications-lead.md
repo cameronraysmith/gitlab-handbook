@@ -2,7 +2,6 @@
 title: Incident Roles - Communications Lead
 ---
  
-
 ## Role Assignment
 
 A separate Communications Lead is assigned based on need, and not automatically paged. Incident Leads may play this role by default.
@@ -130,7 +129,7 @@ Customers expect prompt notification of incidents affecting them, so **immediate
 
 - [CMOC Workflows](/handbook/support/workflows/cmoc_workflows/) - Support team guidance
 - [Customer Communications Approval Process](https://internal.gitlab.com/handbook/legal-and-corporate-affairs/legal-and-compliance/comms-approval-process/) - For special communications
-- [Infrastructure Leadership Escalation](/handbook/engineering/infrastructure/incident-management/#infrastructure-leadership-responsibilities) - For role delegation
+- [Infrastructure Leadership Escalation](/handbook/engineering/infrastructure-platforms/incident-management/#infrastructure-leadership-responsibilities) - For role delegation
 
 ### Getting Started
 
