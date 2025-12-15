@@ -347,6 +347,14 @@ The following features were developed to enable Hugo to support multilingual con
 13. Automated tech docs [branch maintenance](https://gitlab.com/gitlab-com/localization/pipeline-sync-test/automate-tech-docs-fork)
 14. [Hugo feature flag configuration](https://gitlab.com/gitlab-com/localization/docs-site-localization/-/issues/252) - Enabled controlled rollout of i18n features through config-based feature flags
 
+### Localized tech docs version releases
+
+The localized sites will initially only show the Latest unreleased version. We will continue displaying only the unreleased version until we are close to content parity with the English site. The decision to enable archived versions will be made seprately and it is not a part of the initial language release scope.
+See the following issues for more information:
+
+- [Design versioning and release process for localized product documentation](https://gitlab.com/gitlab-com/localization/docs-site-localization/-/issues/88)
+- [Disable Japanese translations for archived docs versions](https://gitlab.com/gitlab-com/localization/docs-site-localization/-/issues/744)
+
 ### Pipelines for localized product documentation
 
 We've implemented multi-language testing for our documentation to maintain consistent quality across all translated content. These tests use the same quality checks as the English documentation, but target the internationalized content in the /doc-locale/ or /docs-locale/ directories.
