@@ -40,7 +40,7 @@ stateDiagram
 
 ## Technical Implementation
 
-For detailed technical information about how Code Suggestions works, including architecture diagrams and API details, see the [Engineering Overview](/handbook/engineering/ai/code-creation/code_suggestions/engineering_overview/).
+For detailed technical information about how Code Suggestions works, including architecture diagrams and API details, see the [Engineering Overview](/handbook/engineering/ai/ai-coding/code_suggestions/engineering_overview/).
 
 ## Dashboards and Monitoring
 
@@ -52,10 +52,10 @@ For detailed technical information about how Code Suggestions works, including a
 
 ## Documentation
 
-- [Development Guide](/handbook/engineering/ai/code-creation/code_suggestions/development_guide/) - Development guide for engineers
+- [Development Guide](/handbook/engineering/ai/ai-coding/code_suggestions/development_guide/) - Development guide for engineers
 - [Quick Start](https://docs.gitlab.com/ee/user/gitlab_duo/quick_start/) - GitLab Documentation
 - [GitLab Documentation](https://docs.gitlab.com/ee/user/project/repository/code_suggestions/) - GitLab Documentation
 - [Direction](https://about.gitlab.com/direction/create/code_creation/code_suggestions/)
 - [Difference between Code Completion and Code Generation](https://youtu.be/9dsyqMt9yg4) - YouTube
-- [Engineering Overview](/handbook/engineering/ai/code-creation/code_suggestions/engineering_overview/) - Technical overview of Code Suggestions
+- [Engineering Overview](/handbook/engineering/ai/ai-coding/code_suggestions/engineering_overview/) - Technical overview of Code Suggestions
 - [Epic](https://gitlab.com/groups/gitlab-org/-/epics/18077)
