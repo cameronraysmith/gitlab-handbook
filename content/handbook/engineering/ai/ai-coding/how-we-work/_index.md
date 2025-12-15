@@ -32,7 +32,7 @@ Team members should add any [planned time off](/handbook/people-group/time-off-a
 
 ## Milestone Planning
 
-See the [Code Creation Milestone Planning](/handbook/engineering/ai/code-creation/how-we-work/milestone_planning/) for more information on the milestone planning process.
+See the [Code Creation Milestone Planning](/handbook/engineering/ai/ai-coding/how-we-work/milestone_planning/) for more information on the milestone planning process.
 
 ## YouTube Playlist
 
@@ -40,8 +40,8 @@ Team meetings and demos are recorded and uploaded to the [Code Creation YouTube 
 
 ## Weekly Status Updates
 
-See the [Weekly Async Updates](/handbook/engineering/ai/code-creation/how-we-work/async-updates/) page for more information on our practice of posting transparent status updates.
+See the [Weekly Async Updates](/handbook/engineering/ai/ai-coding/how-we-work/async-updates/) page for more information on our practice of posting transparent status updates.
 
 ## AI Prompts
 
-We have a collection of prompts we can use with Duo Chat or Duo Agent Platform to help us work more efficiently. You can find them on the [AI Prompts](/handbook/engineering/ai/code-creation/how-we-work/ai-prompts/) page.
+We have a collection of prompts we can use with Duo Chat or Duo Agent Platform to help us work more efficiently. You can find them on the [AI Prompts](/handbook/engineering/ai/ai-coding/how-we-work/ai-prompts/) page.
