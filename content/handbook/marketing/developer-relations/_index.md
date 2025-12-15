@@ -59,7 +59,7 @@ We use GitLab to plan, collaborate and execute. More information about where and
 ### Emergency contact
 
 - [**Developer Relations emergency contacts**](https://docs.google.com/document/d/16oq7sl6dpI2QbADwY41KjKEjaEj7dJ9LI5owm8lO_iU/edit?usp=sharing)
-- [**Incident management roles**](/handbook/engineering/infrastructure/incident-management/#incident-response-roles)
+- [**Incident management roles**](/handbook/engineering/infrastructure-platforms/incident-management/#incident-response-roles)
 - **Relevant Slack channels for incident/infrastructure:** [`#incidents`](https://gitlab.slack.com/messages/incidents), [`#infrastructure-lounge`](https://gitlab.slack.com/messages/incident-management)
 
 ## <i class="fas fa-tasks" id="biz-tech-icons"></i> How we work

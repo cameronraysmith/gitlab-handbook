@@ -135,7 +135,7 @@ Core DevOps aligns our work with GitLab's [top 5 company objectives](https://git
 
 ### Incident Management
 
-1. [Engineering Managers and Staff+](/handbook/engineering/infrastructure/incident-management/incident-manager-onboarding/#incident-manager-participants) contribute to incident management directly as Tier 1 (product-wide) Incident Leads (also known as Incident Managers).
+1. [Engineering Managers and Staff+](/handbook/engineering/infrastructure-platforms/incident-management/incident-manager-onboarding/#incident-manager-participants) contribute to incident management directly as Tier 1 (product-wide) Incident Leads (also known as Incident Managers).
 1. All engineers who meet eligibility criteria contribute to incident management through the Core DevOps [Tier 2 on-call process](/handbook/engineering/devops/oncall/).
 1. Some Engineering Managers are [Rotation Leaders](/handbook/engineering/devops/oncall/rotation-leader/) for the Core DevOps [Tier 2 on-call process](/handbook/engineering/devops/oncall/).
 

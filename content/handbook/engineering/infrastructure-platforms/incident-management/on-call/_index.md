@@ -149,7 +149,7 @@ Escalations are rare, but it's still important to have a plan to respond to requ
 
 Recognizing that some teams may already have effective communication channels, setting up Slack channels for each rotation is optional.  It is up to the discretion of the rotation owner whether to use an existing channel, or create one channel for the whole schedule, or create one channel per region.
 
-The Slack channel that will be used should be added to the [Tier 2 handbook page](/handbook/engineering/infrastructure/incident-management/on-call/tier-2.md#active-tier-2-rotations).
+The Slack channel that will be used should be added to the [Tier 2 handbook page](/handbook/engineering/infrastructure-platforms/incident-management/on-call/tier-2.md#active-tier-2-rotations).
 
 However, if Slack channels are created, ensure that they follow this format:
 

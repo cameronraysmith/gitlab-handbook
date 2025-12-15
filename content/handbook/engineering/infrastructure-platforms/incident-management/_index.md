@@ -111,7 +111,7 @@ On-Call rotations notified by a human:
 | **Communications Manager On Call (CMOC)** | [Communications Lead](./roles/communications-lead.html) | Staffs the Communications Manager role | All environments | Generally a member of the support team at GitLab. |
 | **Infrastructure Leadership** | n/a | Provides escalation support for high severity incidents | All environments | A Staff+ or EM in the Infrastructure, Platform department. |
 | **Infrastructure Liaison** | n/a | Communicates with executive team for S1 incidents | All environments | A [grade 10+](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades) member of Infrastructure. |
-| **Subject Matter Expert (Tier 2 SME)**| [Incident Responder](./roles/incident-responder.html) |  Engineers with specific knowledge who can be brought in to support during incidents | GitLab.com / Dedicated | [Engineers with specific knowledge](/handbook/engineering/infrastructure/incident-management/tier2-escalations.md) |
+| **Subject Matter Expert (Tier 2 SME)**| [Incident Responder](./roles/incident-responder.html) |  Engineers with specific knowledge who can be brought in to support during incidents | GitLab.com / Dedicated | [Engineers with specific knowledge](/handbook/engineering/infrastructure-platforms/incident-management/tier2-escalations.md) |
 
 ## Role-Team Mapping
 
@@ -159,7 +159,7 @@ The Incident Manager On Call typically serves as the Incident Lead and is respon
 
 IMOCs should review both [incident lead responsibilities](./roles/incident-lead.html) and [communications lead responsibilities](./roles/communications-lead.html) since the Incident Lead may also act as the communications lead in many lower severity incidents.
 
-_For general information about how shifts are scheduled and common scenarios about what to do when you have PTO or need coverage, see the [Incident Manager onboarding documentation](/handbook/engineering/infrastructure/incident-management/incident-manager-onboarding/#frequently-asked-questions)_
+_For general information about how shifts are scheduled and common scenarios about what to do when you have PTO or need coverage, see the [Incident Manager onboarding documentation](/handbook/engineering/infrastructure-platforms/incident-management/incident-manager-onboarding/#frequently-asked-questions)_
 
 ### Infrastructure Leadership Responsibilities
 
@@ -381,11 +381,11 @@ Use the `@sre-oncall` handle to check who the current EOC is
 
 The current EOC can be contacted via the `@sre-oncall` handle in Slack, but please only use this handle in the following scenarios.
 
-1. You need assistance in halting the deployment pipeline. note: this can also be accomplished by [Reporting an Incident](/handbook/engineering/infrastructure/incident-management/#reporting-an-incident) and setting the custom field "Blocks Deployments" to "Yes".
+1. You need assistance in halting the deployment pipeline. note: this can also be accomplished by [Reporting an Incident](/handbook/engineering/infrastructure-platforms/incident-management/#reporting-an-incident) and setting the custom field "Blocks Deployments" to "Yes".
 1. You are conducting a production change via our [Change Management](/handbook/engineering/infrastructure-platforms/change-management/) process and as a required step need to seek the approval of the EOC.
 1. For all other concerns please see the [Getting Assistance](/handbook/engineering/infrastructure-platforms/getting-assistance/) section.
 
-The EOC will respond as soon as they can to the usage of the `@sre-oncall` handle in Slack, but depending on circumstances, may not be immediately available. If it is an emergency and you need an immediate response, please see the [Reporting an Incident](/handbook/engineering/infrastructure/incident-management/#reporting-an-incident) section.
+The EOC will respond as soon as they can to the usage of the `@sre-oncall` handle in Slack, but depending on circumstances, may not be immediately available. If it is an emergency and you need an immediate response, please see the [Reporting an Incident](/handbook/engineering/infrastructure-platforms/incident-management/#reporting-an-incident) section.
 
 ## Reporting an Incident
 
@@ -424,7 +424,7 @@ Outage and Degraded Performance incidents occur when:
 1. `Degraded` as any sustained 5 minute time period where a service is below its documented Apdex SLO or above its documented error ratio SLO.
 1. `Outage` (Status = Disruption) as a 5 minute sustained error rate above the Outage line on the error ratio graph
 
-![degraded and outage](/images/handbook/engineering/infrastructure/incident-management/SLI-degraded-outage.png)
+![degraded and outage](/images/handbook/engineering/infrastructure-platforms/incident-management/SLI-degraded-outage.png)
 
 In both cases of Degraded or Outage, once an event has elapsed the 5 minutes, the Engineer on Call and the Incident Manager should engage the CMOC to help with external communications.  All incidents with a total duration of more than 5 minutes should be publicly communicated as quickly as possible (including "blip" incidents), and within 1 hour of the incident occurring.
 
@@ -460,7 +460,7 @@ A Partial Service Disruption is when only part of the GitLab.com services or inf
 
 ### High Severity Bugs
 
-In the case of high severity bugs, we prefer that an incident is still created via [Reporting an Incident](/handbook/engineering/infrastructure/incident-management/#reporting-an-incident). This will give us an incident issue on which to track the events and response.
+In the case of high severity bugs, we prefer that an incident is still created via [Reporting an Incident](/handbook/engineering/infrastructure-platforms/incident-management/#reporting-an-incident). This will give us an incident issue on which to track the events and response.
 
 In the case of a high severity bug that is in an ongoing, or upcoming deployment please follow the steps to [Block a Deployment](/handbook/engineering/deployments-and-releases/deployments/#deployment-blockers).
 
@@ -519,7 +519,7 @@ Definitions and rules for transitioning state and status are as follows.
 | Active | The incident is in progress and has not yet been mitigated.  **Note:** Incidents should not be left in an `Active` state once the impact has been mitigated |
 | Identified | The cause of the incident is believed to have been identified and **a step to mitigate has been planned and agreed upon**. |
 | Monitoring | The step has been executed and metrics are being watched to ensure that we're operating at a baseline. If there is a clear understanding of the specific mitigation leading to resolution and high confidence in the fact that the impact will not recur it is preferable to skip this state. |
-| Resolved | The impact of the incident has been mitigated and status is again Operational. Once resolved the incident can be [marked for review](/handbook/engineering/infrastructure-platforms/incident-review/#incident-review-process) and [Corrective Actions](/handbook/engineering/infrastructure/incident-management/#corrective-actions) can be defined.|
+| Resolved | The impact of the incident has been mitigated and status is again Operational. Once resolved the incident can be [marked for review](/handbook/engineering/infrastructure-platforms/incident-review/#incident-review-process) and [Corrective Actions](/handbook/engineering/infrastructure-platforms/incident-management/#corrective-actions) can be defined.|
 
 Status can be set independent of state. The only time these must align is when an issues is
 
@@ -568,7 +568,7 @@ If assistance is required follow the [Infrastructure Liaison Escalation process]
 
 The entire incident lifecycle is managed through incident.io. All `S1` and `S2` incidents require a review, other incidents can also be reviewed as [described here](/handbook/engineering/infrastructure-platforms/incident-review/#the-criteria-which-triggers-a-review).
 
-Incidents are [reported](/handbook/engineering/infrastructure/incident-management/#reporting-an-incident) and resolved when the degradation has ended and will not likely re-occur.
+Incidents are [reported](/handbook/engineering/infrastructure-platforms/incident-management/#reporting-an-incident) and resolved when the degradation has ended and will not likely re-occur.
 
 ### Incident Lead
 
@@ -653,6 +653,6 @@ As [John Allspaw states](https://qz.com/504661/why-etsy-engineers-send-company-w
 
 When a near miss occurs, we should treat it in a similar manner to a normal incident.
 
-1. Open an [incident](/handbook/engineering/infrastructure/incident-management/#reporting-an-incident) issue, if one is not already opened. Label it with the severity label appropriate to the incident it would have caused, had the incident actually occurred. Label the incident issue with the `~Near Miss` label.
-1. [corrective actions](/handbook/engineering/infrastructure/incident-management/#corrective-actions) should be treated in the same way as those for an actual incident.
+1. Open an [incident](/handbook/engineering/infrastructure-platforms/incident-management/#reporting-an-incident) issue, if one is not already opened. Label it with the severity label appropriate to the incident it would have caused, had the incident actually occurred. Label the incident issue with the `~Near Miss` label.
+1. [corrective actions](/handbook/engineering/infrastructure-platforms/incident-management/#corrective-actions) should be treated in the same way as those for an actual incident.
 1. Ownership of the incident review should be assigned to the team-member who noticed the near-miss, or, when appropriate, the team-member with the most knowledge of how the near-miss came about.

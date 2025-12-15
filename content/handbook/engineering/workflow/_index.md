@@ -82,7 +82,7 @@ timeline
         : labels incident #1 is escalated
 ```
 
-If an incident becomes a blocker for MRs and deployments before being auto-escalated, the team member being impacted should refer to the [broken `master` escalation](#broken-master-escalation) steps to request help from the current [engineer on-call](/handbook/engineering/infrastructure/incident-management/#who-is-the-current-eoc) as early as needed.
+If an incident becomes a blocker for MRs and deployments before being auto-escalated, the team member being impacted should refer to the [broken `master` escalation](#broken-master-escalation) steps to request help from the current [engineer on-call](/handbook/engineering/infrastructure-platforms/incident-management/#who-is-the-current-eoc) as early as needed.
 
 Additional details about the phases are listed below.
 

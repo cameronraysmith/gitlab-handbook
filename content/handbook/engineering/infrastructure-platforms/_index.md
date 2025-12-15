@@ -13,7 +13,7 @@ Deliver the industry leading SaaS solutions, empowering organizations worldwide 
 
 ## Getting Assistance
 
-If you're a GitLab team member and are looking to alert the Infrastructure Platforms teams about an availability issue with GitLab.com, please find quick instructions to report an incident here: [Reporting an Incident](/handbook/engineering/infrastructure/incident-management/#reporting-an-incident).
+If you're a GitLab team member and are looking to alert the Infrastructure Platforms teams about an availability issue with GitLab.com, please find quick instructions to report an incident here: [Reporting an Incident](/handbook/engineering/infrastructure-platforms/incident-management/#reporting-an-incident).
 
 For all other queries, please see the [getting assistance](/handbook/engineering/infrastructure-platforms/getting-assistance/) page.
 
@@ -373,7 +373,7 @@ All team members are encouraged to schedule time for personal development. The f
 
 ## Common Links
 
-- [How we do Incident Management for GitLab.com](/handbook/engineering/infrastructure/incident-management/)
+- [How we do Incident Management for GitLab.com](/handbook/engineering/infrastructure-platforms/incident-management/)
 - [GitLab.com status information](https://status.gitlab.com)
 
 ### Other Slack Channels

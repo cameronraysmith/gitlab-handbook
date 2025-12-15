@@ -158,5 +158,5 @@ Please do not escalate for general Rails concerns.
 
 ## Related Pages
 
-- [Incident Management](/handbook/engineering/infrastructure/incident-management/)
-- [Tier 2 On-Call](/handbook/engineering/infrastructure/incident-management/on-call/tier-2.md)
+- [Incident Management](/handbook/engineering/infrastructure-platforms/incident-management/)
+- [Tier 2 On-Call](/handbook/engineering/infrastructure-platforms/incident-management/on-call/tier-2.md)
