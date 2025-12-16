@@ -193,6 +193,10 @@ If the customer is reporting an availability or performance issue:
    - Assist the customer and the Dedicated SRE as necessary.
 1. If there isn't an open incident, [raise a Dedicated incident](#raise-a-dedicated-incident).
 
+#### Understanding Tenant Status in Switchboard
+
+The Switchboard Overview page displays real-time status information about each GitLab Dedicated instance. Refer to the Dedicated Switchboard workflows to [Understand Tenant Status Indicators](dedicated_switchboard.md#understanding-tenant-status-indicators).
+
 #### Raise a Dedicated incident
 
 When raising a GitLab Dedicated incident, you must complete all three steps:

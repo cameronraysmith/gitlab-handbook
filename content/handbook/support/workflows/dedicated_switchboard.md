@@ -41,6 +41,38 @@ When launching Switchboard, you should default to the `/tenants` page with a lis
 **Name**, **Identifier**, **Internal reference**, and **External URL** are listed in a table.
 Click on **Manage** to view settings for that customer.
 
+### Understanding Tenant Status Indicators
+
+The Switchboard Overview page displays real-time status information for each GitLab Dedicated instance. When troubleshooting customer-reported incidents, support engineers should refer to the [GitLab documentation](https://docs.gitlab.com/administration/dedicated/tenant_overview/#tenant-status) to understand these status indicators.
+
+#### Support Actions on Customer-reported Incidents
+
+When responding to customer-reported incidents:
+
+1. [Log in to Switchboard](dedicated_switchboard.md#accessing-switchboard)
+1. Select the affected tenant
+1. Check the tenant status and take the appropriate action:
+
+**Normal status:**
+
+- No known internal incidents
+- [Raise a Dedicated incident](dedicated.md#raise-a-dedicated-incident) to engage the Dedicated SRE on-call
+
+**Degraded Performance** or **Service Disruption:**
+
+- Review **Active incidents** to determine if the customer-reported impact matches an internal incident
+
+  - **If a relevant incident exists:** Inform the customer that SREs are actively investigating and they will receive [ongoing incident updates through Switchboard](dedicated_cmoc.md#providing-ongoing-incident-updates-using-switchboard)
+  - **If no relevant incident exists:** [Raise a Dedicated incident](dedicated.md#raise-a-dedicated-incident) to engage the Dedicated SRE on-call
+    
+#### Important Notes for Support
+
+- Status indicators are **informational only** and not factored into SLA calculations
+- Status updates may take 1-2 minutes to appear after incident state changes
+- Severity 3 or 4 incidents aren't displayed (minimal customer impact)
+- Incidents in non-impacting lifecycle stages won't appear
+- If incident occurs during maintenance, both incident and maintenance statuses will be displayed
+
 ### Version information
 
 Check the `Tenant Details` collapsible section.
