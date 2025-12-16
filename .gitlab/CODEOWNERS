@@ -190,7 +190,7 @@
 /content/handbook/engineering/infrastructure/team/cloud-connector/ @pjphillips
 /content/handbook/engineering/infrastructure-platforms/gitlab-delivery/distribution/ @marin @denisra @mbursi
 /content/handbook/engineering/infrastructure-platforms/emergency-change-processes.md @marin @sabrinafarmer
-/content/handbook/engineering/infrastructure-platforms/incident-management/ @dawsmith @rnienaber @marin @sabrams @jtoto-gtl 
+/content/handbook/engineering/infrastructure-platforms/incident-management/ @dawsmith @rnienaber @marin @sabrams @jtoto-gtl
 /content/handbook/engineering/infrastructure/platforms/ @marin @rnienaber @amyphillips
 /content/handbook/engineering/infrastructure-platforms/service-maturity-model.md @rnienaber @marin @sabrinafarmer
 /content/handbook/engineering/infrastructure/team/ @marin
@@ -693,7 +693,7 @@ content/handbook/people-group/time-off-and-absence/ @amccrank @dparsonage @vanes
 /.markdownlint-cli2.jsonc @gitlab-com/content-sites @gitlab-com/content-sites/handbook-tools @gitlab-com/egroup
 /.vale.ini @gitlab-com/content-sites @gitlab-com/content-sites/handbook-tools @gitlab-com/egroup
 /.vale/ @gitlab-com/content-sites @gitlab-com/content-sites/handbook-tools @gitlab-com/egroup
-/.vale/handbook/spelling-*.txt @gitlab-com @gitlab-com/content-sites @gitlab-com/egroup
+!/.vale/handbook/spelling-*.txt
 
 /config/ @gitlab-com/content-sites @gitlab-com/content-sites/handbook-tools @gitlab-com/egroup
 /content/_index.html @gitlab-com/content-sites @gitlab-com/content-sites/handbook-tools @gitlab-com/egroup
