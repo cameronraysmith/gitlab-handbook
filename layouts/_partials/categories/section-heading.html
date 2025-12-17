@@ -286,7 +286,7 @@
 {{- end }}
 {{- with $allEngineers }}
 <tr>
-    <th>Engineering</th>
+    <th>Engineering ({{ len . }})</th>
     <td>{{- range . -}}{{ partial "member/with-team-link" . -}}&nbsp;{{- end -}}</td>
 </tr>
 {{- end }}
