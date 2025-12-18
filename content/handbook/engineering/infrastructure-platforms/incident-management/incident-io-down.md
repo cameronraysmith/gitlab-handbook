@@ -20,7 +20,7 @@ If you cannot access incident.io due to Cloudflare (CF) or Okta authentication i
    - Use this channel as the single source of truth for all incident updates
    - Ensure all relevant stakeholders are invited
 
-2. **Create a Google Doc**: Start a shared Google Doc to track:
+2. **Create a Google Doc**: Start a shared Google Doc using [this template](https://docs.google.com/document/d/1tFcU5tIpUin_3O50QpEMrhB_KA1vU-PgnI1fRT-xlBE/edit?usp=sharing) to track:
 
    - Incident timeline and key events
    - Action items and owners
