@@ -10,7 +10,7 @@ If incident.io becomes unavailable or inaccessible, follow these procedures to m
 
 If you cannot access incident.io due to Cloudflare (CF) or Okta authentication issues:
 
-- Contact an incident.io admin (#g_networking_and_incident_management) to grant the permission "Bypass SAML Login" temporarily to the Standard role
+- Contact an incident.io admin (#g_networking_and_incident_management or infrastructure leadership) to grant the permission "Bypass SAML Login" temporarily to the Standard role in the [incident.io permissions settings](https://app.incident.io/gitlab/settings/permissions/account)
 - This allows temporary access without SAML authentication
 
 ## Actions
@@ -32,6 +32,7 @@ If you cannot access incident.io due to Cloudflare (CF) or Okta authentication i
 ## Return to Normal Operations
 
 Once incident.io is restored:
+
 - Create a "Retrospective incident" from the [incident.io dashboard](https://app.incident.io/gitlab/dashboard)
 - Migrate any critical information from the Google Doc back into incident.io
 - Close the temporary Slack channel or archive it for reference
