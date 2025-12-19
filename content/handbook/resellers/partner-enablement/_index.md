@@ -12,6 +12,8 @@ Remember that some of the links below require you to login to [GitLab's Partner 
 
 For a step-by-step onboarding guide, please refer to the [GitLab POWER page](/handbook/resellers/partner-enablement/power).
 
+To help with searching all this information, consider [using LLMs](/handbook/resellers/partner-enablement/llm-system-prompts).
+
 ## Presales and Technical Enablement Resources
 
 ## Foundational Knowledge
