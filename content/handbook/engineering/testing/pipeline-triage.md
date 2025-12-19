@@ -342,9 +342,32 @@ Some examples of external dependency failures could include:
 
 #### Failure needs escalation
 
-If the failure is in a `smoke` test, it will block deployments. Please inform the release managers of the root cause and if a fix is in progress by Quality. On GitLab.com, you can use `@gitlab-org/release/managers`. In Slack, you can use `@release-managers`.
+Escalate when the following issues are observed in any of the test suites:
 
-If the failure could affect the performance of `GitLab.com` production, or make it unavailable to a specific group of users, you can [declare an incident](/handbook/engineering/infrastructure-platforms/incident-management/#reporting-an-incident) with `/incident declare` in the `#production` Slack channel, this will automatically prevent deployments (if the incident is at least an S2).
+- There are failures in critical workflows; they don't resolve with 3 retries; and the test execution time is increased by 20% compared to previous week's average. Use the [Test Suite Overview dashboard](https://dashboards.devex.gitlab.net/d/b0d9a2c8-57ca-4b20-bece-b938d0b552ce/test-suite-overview?orgId=1&from=now-7d&to=now&timezone=browser&var-project=gitlab-org%2Fgitlab&var-run_type=e2e-test-on-gdk&var-group=$__all&var-pipeline_type=$__all&refresh=15m) for it
+- The failure could affect the performance and/or security of `GitLab.com`
+- The failure could make `GitLab.com` unavailable to a specific group of users/customers
+
+Steps to follow based on the type of problem:
+
+1. **Failing tests that are difficult to debug**
+    - Ask for support in the [#g_developer_experience Slack channel](https://gitlab.enterprise.slack.com/archives/C07TWBRER7H)
+    - Notify release managers about the issue (see [Ways to notify release managers](#ways-to-notify-release-managers))
+
+2. **Environment failures causing tests to fail**
+    - [Declare an incident](../infrastructure-platforms/incident-management/#reporting-an-incident) with `/incident declare` in the `#production` Slack channel. If you need to also block deployments to GitLab.com, set the incident to S2. Otherwise S3
+    - Notify release managers about the root cause and fix progress (see [Ways to notify release managers](#ways-to-notify-release-managers))
+
+3. **Code or feature flag changes causing tests to fail**
+    - If the failure is related to the feature flag it should be [disabled](https://docs.gitlab.com/operations/feature_flags/#disable-a-feature-flag-for-a-specific-environment)
+    - Escalate to the relevant stage groups responsible for the changes
+    - If coordination across multiple teams is needed, consider declaring an incident
+    - Notify release managers about the root cause and fix progress (see [Ways to notify release managers](#ways-to-notify-release-managers))
+
+##### Ways to notify release managers
+
+- On GitLab.com, use `@gitlab-org/release/managers`
+- In Slack, use `@release-managers`
 
 #### Notify group in all cases
 
