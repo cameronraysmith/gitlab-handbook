@@ -79,7 +79,6 @@ Our [design principles](https://design.gitlab.com/get-started/principles/) are o
 
 - [Design Studios](/handbook/product/ux/product-design/design-studios/) - Regional collaboration opportunities
 - [Cross-stage design collaboration](/handbook/product/ux/how-we-work/cross-stage-design-collaboration/) - Working across stage groups
-- [Design Pods](/handbook/product/ux/how-we-work/cross-stage-design-collaboration/design-pod/) - Temporary teams for high-impact projects
 
 ### Tools and resources
 
