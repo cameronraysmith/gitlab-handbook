@@ -410,4 +410,4 @@ All team members are encouraged to schedule time for personal development. The f
 - [SRE Onboarding](/handbook/engineering/infrastructure-platforms/production-engineering/networking-and-incident-management/sre-onboarding/)
 - [SRE Oncall Onboarding Buddies](/handbook/engineering/infrastructure-platforms/production-engineering/networking-and-incident-management/sre-oncall-onboarding-buddy/)
 - [GitLab.com data breach notification policy](https://about.gitlab.com/security/#data-breach-notification-policy)
-- [Coding at scale](/handbook/engineering/infrastructure/team/scalability/#regarding-coding-at-scale)
+- [Coding at scale](/handbook/engineering/infrastructure-platforms/production-engineering/)
