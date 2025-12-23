@@ -118,29 +118,29 @@ Responses are visible only to the Engineering Leadership team (CTO direct report
 
 ### Twice Annual Process
 
-Below is the timeline for FY26:
+Below is the timeline for FY27:
 *Please note that the Calibration timeline for Senior Director+ promotions will differ slightly from the timelines indicated above, as Senior Director+ promotions are calibrated twice per year at the [E-group offsite](/handbook/company/offsite/#schedule).*
-
-### FY26-Q4 (Nov 1)
-
-Below are the dates for the FY26-Q4 promotion cycle:
-
-- Aug 1-15: Team members prepare & submit [promotion document](https://docs.google.com/document/d/1oXH9HzdO8gjqdeosstQRC1Mqt_5lCaN1U2kaF9Av-Ec/edit?usp=sharing)
-- Aug 18-29: Managers review team member promotion document & conducts discussion with team member
-- Sep 1: **DEADLINE** - All manager promotion nominations must be submitted in Workday
-- Sep 2-30: Promotion calibration sessions and promotion approvals
-- Oct 3: Compensation grid opens in Workday (promotion approval required prior to opening process in Workday)
-- Oct 3-10: Dir+ enters compensation amount in grid
-- Oct 13-20:  eGroup / PBP comp approvals
-- Oct 21-27:  Final approvals + statement generation in Workday
-- Oct 28-31: Team member communication window
-- Nov 1: Promotions go live! 🎉
-
-Note: All dates are subject to minor adjustments. Any changes will be communicated in advance.
 
 ### FY27-Q2 (May 1)
 
-Status: Dates are to be determined and posted.  Check back!
+Below is the timeline for the FY26-Q2 promotion cycle:
+
+**PROMOTION NOMINATION PREPARATION & SUBMISSION**
+
+- **Jan 12-30**: Managers and team members meet to discuss promotion readiness; if aligned on business need and individual readiness, collaborate to prepare [promotion document](https://docs.google.com/document/d/1oXH9HzdO8gjqdeosstQRC1Mqt_5lCaN1U2kaF9Av-Ec/edit?usp=sharing) form for manager submission by Jan 30
+- **Jan 30**: DEADLINE - All manager promotion nominations must be submitted in Workday
+- **Feb 2-27**: Promotion calibration sessions and promotion approvals
+
+**COMPENSATION/ ACR PLANNING (tentative schedule)**
+
+- **Week of Mar 23**:  ACR opens to planners (promotion approval required prior to opening process in Workday)
+- **Mar 23 - April 3**: Planners enters compensation amount in grid
+- **April 9-13**: eGroup / PBP comp approvals
+- **April 21**: Statement generation in Workday
+- **April 21-30**: Team member communication window
+- **May 1**: Promotions go live!
+
+*Note: All dates are subject to minor adjustments. Any changes will be communicated in advance.
 
 ### FY27-Q4 (Nov 1)
 
@@ -380,7 +380,7 @@ The steps below outline the process promotion candidates should follow to reques
     - Team members can leverage this as a structure to include in the feedback request if helpful: *Hi [team member name], I am currently under consideration for a promotion to [next level job title]. I would really appreciate your feedback on our work together, specifically on results and our collaboration related to [name business result]. Please complete this feedback form by [insert due date]. You can read more about the feedback process [link this handbook section].*
     - For promotion candidates requesting feedback and for team members providing feedback, we recommend that you review our [Guidance on Feedback](/handbook/people-group/guidance-on-feedback/) ahead of the process kicking off. The [S-B-I model](/handbook/people-group/guidance-on-feedback/#s-b-i-model) can be a helpful framework in ensuring feedback is structured in a clear and digestible way.
     **Feedback will be ongoing from 2025-08-15 through 2025-08-29. If team members are prepared to send out the feedback form to stakeholders prior to 2025-08-15 they may do so. All feedback needs to be obtained by 2025-08-29.** <br>
-    - *Note: Aligned with the company-wide [timeline](/handbook/people-group/promotions-transfers/#fy26-q4-nov-1) all promotion nominations must be submitted in Workday by 2025-09-01. Please submit promotion nominations for your teams during this window despite the fact that the feedback process is still ongoing. Promotion nominations are just nominations, and are not fully approved until after calibration and processing.*
+    - *Note: Aligned with the company-wide [timeline](/handbook/people-group/promotions-transfers/#fy27-q2-may-1) all promotion nominations must be submitted in Workday by 2025-09-01. Please submit promotion nominations for your teams during this window despite the fact that the feedback process is still ongoing. Promotion nominations are just nominations, and are not fully approved until after calibration and processing.*
 6. Team member and manager analyze feedback
     - Team member shares the feedback obtained with their manager and they discuss and analyze themes and trends
     - Team member and manager compile themes to share with CISO direct. Leverage [this template](https://docs.google.com/document/d/11w4fI2iJj0-GRgtQxRGgRMiUyt60Z1Xv1w19UkC2ubE/edit) for theme compilation and analysis to ensure consistency. Analysis should focus on key themes and feedback provided in the Google Form.
@@ -394,7 +394,7 @@ The steps below outline the process promotion candidates should follow to reques
     - Calibration is scheduled for the week of 2025-09-22 where CISO directs calibrate promotion candidates across the division.
     - CISO direct is responsible for following up with the promotion candidate's manager to provide feedback and key takeaways from the calibration session.
 9. Managers communicate promotion status
-    - Promotions are effective 2025-11-01 and the communication window is 2025-10-28 to 2025-10-31 aligned with the [company-wide timeline](/handbook/people-group/promotions-transfers/#fy26-q4-nov-1)
+    - Promotions are effective 2025-11-01 and the communication window is 2025-10-28 to 2025-10-31 aligned with the [company-wide timeline](/handbook/people-group/promotions-transfers/#fy27-q2-may-1)
     - Managers will communicate successful or unsuccessful promotion with team members directly. For unsuccessful promotions, clear feedback should be provided to the team member.
 
 #### Feedback Confidentiality
