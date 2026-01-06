@@ -64,11 +64,11 @@ During period with Special Coverage, indicated in the issue, overrides will be p
 
 ### Onboard as an Incident Manager
 
-To onboard, [create an Incident Manager onboarding issue](https://gitlab.com/gitlab-com/gl-infra/reliability/-/issues/new?issuable_template=onboarding-im).
+To onboard, [create an Incident Manager onboarding issue](https://gitlab.com/gitlab-com/gl-infra/production-engineering/-/work_items/new?issuable_template=onboarding-im).
 
 ### Offboard as an Incident Manager
 
-If your eligibility status changes or you have been exempted from Incident Manager On Call assignment, [create an Incident Manager offboarding issue](https://gitlab.com/gitlab-com/gl-infra/production-engineering/-/issues/new?issuable_template=offboarding-im).
+If your eligibility status changes or you have been exempted from Incident Manager On Call assignment, [create an Incident Manager offboarding issue](https://gitlab.com/gitlab-com/gl-infra/production-engineering/-/work_items/new?issuable_template=offboarding-im).
 
 ## What to expect during your shift
 
