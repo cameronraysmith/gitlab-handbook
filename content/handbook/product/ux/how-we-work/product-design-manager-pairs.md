@@ -27,7 +27,7 @@ This is the rotation schedule for FY26-Q2 and Q3 (2025-05-01 until 2025-10-31).
 
 | Product Design Manager | Product Design Manager |
 |------------------------|------------------------|
-| Jacki Bauer            | Gina Doyle             |
-| Emily Sybrant          | Marissa Henri          |
-| Justin Mandell         | Chris Micek            |
-| Paul Wright            | Rayana Verissimo       |
+| Taurie Davis | Gina Doyle |
+| Emily Sybrant | Jacki Bauer |
+| Rayana Verissimo | Chris Micek | 
+| Paul Wright | Marissa Henri |
