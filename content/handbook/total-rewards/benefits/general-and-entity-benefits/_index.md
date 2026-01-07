@@ -331,10 +331,11 @@ GitLab recognizes that navigating loss and grief are among life's most challengi
 <details markdown="1">
 <summary>How to Access</summary>
 
-Enrollment instructions via SSO will be sent in early January.
+Log into Bereave via [Okta](https://gitlab.okta.com/app/UserHome).
 
 </details>
 
+<details markdown="1">
 <summary>Contact Details</summary>
 
 For support, contact Bereave directly at help@bereave.io or through the platform's messaging feature.
