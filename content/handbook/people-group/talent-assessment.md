@@ -443,20 +443,17 @@ Note that different departments may have additional due dates built into the hig
 
 - **December:** Offline versions of [self-assessment](https://docs.google.com/document/d/1bdGDq85nY3uLRFLrmKV5RDyQpGkPmnvGAI1pN_RRNto/edit?usp=sharing) and [promotion document](https://docs.google.com/document/d/1oXH9HzdO8gjqdeosstQRC1Mqt_5lCaN1U2kaF9Av-Ec/edit?tab=t.0#heading=h.2e6gejn4suka) available for early drafting
 
-- **January 12:** Assessment tool opens in Workday for all team members
-
-- **January 12-30:** Assessment and promotion nomination window
-*Note*: Self-assessments automatically advance to managers upon submission. Managers can begin their reviews and ratings immediately without waiting for the mass-advance on January 23.
+- **January 12:** Self-assessment opens in Workday for all team members (due: January 23).  *Note*: Self-assessments automatically advance to managers upon submission. Managers can begin their reviews and ratings immediately without waiting for the mass-advance on January 23.
 
 - **January 23:** Incomplete self-assessments are mass-advanced to managers
 
-- **January 30:** Manager Talent Assessment ratings and promotion nominations due in Workday (via "Assess My Team")
+- **January 26-30:** Manager Talent Assessment ratings and promotion nominations due in Workday (via "Assess My Team")
 
 - **February 2-27:** Leadership calibration sessions
 
 - **February 27:** Calibration window closes, all ratings and nominations finalized
 
-- **March 13:** Manager finalizes and submits team member assessment form
+- **March 13:** Manager finalizes and submits team member assessment form in Workday
 
 - **March:** Annual Compensation Review (ACR)
 
