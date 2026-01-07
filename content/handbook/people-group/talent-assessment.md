@@ -72,7 +72,9 @@ description: "Our talent assessment process is how we recognize and grow the peo
 
 - **December 2025:** Get ready - [assessment](https://docs.google.com/document/d/1bdGDq85nY3uLRFLrmKV5RDyQpGkPmnvGAI1pN_RRNto/edit?usp=sharing) template and [promotion document](https://docs.google.com/document/d/1oXH9HzdO8gjqdeosstQRC1Mqt_5lCaN1U2kaF9Av-Ec/edit?tab=t.0#heading=h.2e6gejn4suka) available to start drafting
 
-- **January 12-30, 2026:** Assessment and promotion nomination window
+- **January 12-23, 2026:** Team members complete self-assessment in Workday
+
+- **January 26-30, 2026:**  Managers complete "Assess My Team" in Workday including promotion nominations
 
 - **February 2-27, 2026:** Leadership calibration sessions
 
@@ -448,7 +450,7 @@ Note that different departments may have additional due dates built into the hig
 
 - **January 23:** Incomplete self-assessments are mass-advanced to managers
 
-- **January 30:** Manager Talent Assessment ratings and promotion nominations due in Workday
+- **January 30:** Manager Talent Assessment ratings and promotion nominations due in Workday (via "Assess My Team")
 
 - **February 2-27:** Leadership calibration sessions
 
