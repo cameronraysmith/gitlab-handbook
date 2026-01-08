@@ -58,7 +58,38 @@ The [UX Forum](/handbook/product/ux/ux-forum/) is a recurring meeting for UX tea
 
 The [UX Department Google Calendar](/handbook/product/ux/operations/#ux-calendar) is the SSOT for UX team meetings and events.
 
-## Design and technical resources
+We use [Figma](https://www.figma.com/design/) for designing and prototyping. Our [Pajamas UI kit](https://www.figma.com/file/qEddyqCrI7kPSBjGmwkZzQ/Pajamas-UI-Kit) contains design assets, components, and styles for GitLab's design system, [Pajamas](https://design.gitlab.com/). Additionally, there is a [Figma plugin](https://www.figma.com/community/plugin/860845891704482356/GitLab) available that allows designers to upload design files directly into a GitLab issue. Every product designer should receive access to Figma during onboarding. If you don't have the access you need, reach out to your manager. If you are not a product designer but want View access (including the ability to leave comments), create a free Figma account and ask your stage group designer for a link to the relevant files.
+
+Figma admins and their role scope are defined as:
+
+|Admin|Scope|
+|-----|-----|
+|@tauriedavis|Tech stack owner, user management (Provisioning/deprovisioning), billing|
+|@vkarnes|Tech stack owner fall back|
+|@jeldergl|User management (Provisioning/deprovisioning), design ops|
+|@danmh|Design ops|
+
+#### Figjam
+
+We use [Figjam](https://www.figma.com/figjam/) for collecting design feedback, mapping workflows, brainstorming, affinity mapping, and anything else where we need a visual, whiteboard-like workspace.
+
+Everyone in the UX department and all Product Managers can get a Figma account with the ability to create new Figjam boards. If you want to share your Figjam board to get feedback from members of your team who do not have a Figma account, you can send an anonymous link through the Share dialog.
+
+#### AI tools
+
+See [AI usage in UX](/handbook/product/ux/how-we-work/ai-usage/) to learn when to use AI, best practices, what to avoid, and how to keep users at the center while using AI as a helper.
+
+#### Dovetail
+
+We use [Dovetail](https://dovetailapp.com/) to manage and analyze research findings. If you need access, please submit an [Access Request](https://gitlab.com/gitlab-com/team-member-epics/access-requests/-/issues).
+
+#### Gong
+
+A conversation intelligence tool to record sales facing conversations and provide analytics and insights into those conversations. It can help UX team members identify customers to speak with, or search calls for topics of interest. It is available to UX team members upon request. Create an [access request](https://gitlab.com/gitlab-com/team-member-epics/access-requests/-/issues) if you would like to use it. You can request the "Collaborator" role.
+
+#### Highspot
+
+Contains information about Go-to-market including sales enablement and competitor research. Highspot can be accessed through SSO and is available upon request. Create an [access request](https://gitlab.com/gitlab-com/team-member-epics/access-requests/-/issues) if you would like to use it. For more information, see the [Highspot handbook page](/handbook/sales/field-communications/gitlab-highspot/).
 
 ### Tutorials
 
