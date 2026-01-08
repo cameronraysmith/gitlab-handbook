@@ -222,9 +222,9 @@ _Team members must enter all scheduled time off at least 30 days prior to the st
 
 #### Statutory Leave Entitlement
 
-<details markdown="1">
+**Annual Leave**: Team members are entitled to 18 days of Earned Leave per year. Team members accrue 1.5 days (or 12 hours) per month.
 
-Team members are entitled to 18 days of Earned Leave for every twelve months of service after completion of one year in continuous service.
+<details markdown="1">
 
 <summary>Maternity Leave</summary>
 
@@ -266,6 +266,15 @@ To initiate your parental leave, submit your time off by selecting Parental Leav
 </details>
 
 <details markdown="1">
+
+<summary>India Sick and Casual Leave</summary>
+
+- **India Sick Leave**: 12 days annually. The time can be taken intermittently or continuously and will be applied concurrently with [GitLab's Sick Time](/handbook/people-group/time-off-and-absence/time-off-types/#sick-time) policy.
+- **India Casual Leave**: 3 days annually. The time can be taken intermittently or continuously.
+
+You can request either of these leaves by selecting it from the Leaves or Intermittent Leaves drop-down in Workday. The request will route to the Absence Management team for review, and we will follow-up with you with more details.
+
+</details>
 
 <summary>Other Leave Policies</summary>
 
