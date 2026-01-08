@@ -103,9 +103,10 @@
 /content/handbook/engineering/architecture/abstractions/ @stanhu @andrewn @ayufan @shekharpatnaik @grzesiek @gitlab-com/content-sites @gitlab-com/egroup
 
 ^[Eng-Development-department]
-/content/handbook/engineering/devops/ @m_gill
 /content/handbook/engineering/ai/ @timzallmann
 /content/handbook/engineering/development/ @timzallmann @dsatcher @m_gill @jeromezng
+/content/handbook/engineering/devops/ @m_gill
+/content/handbook/engineering/devops/create/import/ @thiagocsf @rodrigo.tomonari
 /content/handbook/engineering/data-engineering/ @nitinsinghal74 @dennis @alexives @jeromezng
 /content/handbook/engineering/data-engineering/analytics/analytics-instrumentation/ @dennis @abilgi
 /content/handbook/engineering/data-engineering/analytics/platform-insights.md @dennis @nicholasklick
@@ -151,7 +152,7 @@
 /content/handbook/engineering/development/sec/secure/dynamic-analysis/ @mikeeddington @maw
 /content/handbook/engineering/development/sec/secure/composition-analysis/ @gonzoyumo @maw
 /content/handbook/engineering/development/sec/secure/vulnerability-research/ @idawson @dabeles
-/content/handbook/engineering/development/sec/secure/static-analysis/ @thiagocsf @adamcohen @julianthome
+/content/handbook/engineering/development/sec/secure/static-analysis/ @adamcohen @julianthome
 /content/handbook/engineering/development/sec/security-risk-management/ @dagron1 @rvider
 /content/handbook/engineering/development/sec/security-risk-management/security-infrastructure/ @ryaanwells
 /content/handbook/engineering/development/sec/security-risk-management/security-insights/ @svedova
