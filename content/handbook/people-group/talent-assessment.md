@@ -24,7 +24,7 @@ description: "Our talent assessment process is how we recognize and grow the peo
 
 - [What is the 9-box?](/handbook/people-group/talent-assessment/#the-performancegrowth-potential-matrix)
 
-- [What if I'm new here or just got promoted?](/handbook/people-group/talent-assessment/#too-new-to-rate)
+- [What if I'm new here or just got promoted (Too New To Rate - TNTR)?](/handbook/people-group/talent-assessment/#too-new-to-rate)
 
 ### Your Role in the Process
 
@@ -500,12 +500,12 @@ Aligned with the [timeline](#timeline), managers can see final assessments for e
 
 ## Promotions or Transfers During Assessment Cycle
 
-The cut-off date to determine whether to assess team members as Too New to Rate based on recent promotion/transfer for the FY25 Talent Assessment cycle is based on their time in role prior to the start of the Talent Assessment cycle, **2025-01-27**. Please note, that a "transfer" constitutes as a change to one or multiple of the following things: job family, department, division, or job grade. A change in job title specialty and manager alone would not constitute as a transfer.
+The cut-off date to determine whether to assess team members as Too New to Rate based on recent promotion/transfer for the FY26 Talent Assessment cycle is based on their time in role prior to the start of the Talent Assessment cycle. Please note, that a "transfer" constitutes as a change to one or multiple of the following things: job family, department, division, or job grade. A change in job title specialty and manager alone would not constitute as a transfer.
 
 Guidelines are as follows:
 
-1. **If a team member interviews and transfers or is promoted to a new role, with an effective date *within* 90 days of the start of the talent assessment cycle or throughout the talent assessment cycle (on or after 2025-10-01), guidance would be that they should be assessed as Too New to Rate.** For example, if a Senior Manager is promoted to Director on 2025-11-02, they would be assessed as `Too New to Rate` for the Talent Assessment cycle.
-1. **If a team member interviews and transfers to a new role or was promoted to a new role more than 90 days before the start of the talent assessment cycle (on or before 2025-10-01) they would be assessed based on the new level/role.** For example, if a Senior Manager is promoted to Director on 2025-09-15, they would be assessed based on the new Director-level role for the Talent Assessment cycle.
+1. **If a team member interviews and transfers or is promoted to a new role, with an effective date *within* 90 days of the start of the talent assessment cycle or throughout the talent assessment cycle (on or after 2025-10-13), guidance would be that they should be assessed as Too New to Rate.** For example, if a Senior Manager is promoted to Director on 2025-11-02, they would be assessed as `Too New to Rate` for the Talent Assessment cycle.
+1. **If a team member interviews and transfers to a new role or was promoted to a new role more than 90 days before the start of the talent assessment cycle (on or before 2025-10-13) they would be assessed based on the new level/role.** For example, if a Senior Manager is promoted to Director on 2025-09-15, they would be assessed based on the new Director-level role for the Talent Assessment cycle.
 
 It is important to note that because being promoted recognizes high performance both in terms of increased scope/responsibility and monetarily through compensation increase therefore a **promotion "resets" the performance factor evaluation**.
 
@@ -613,7 +613,7 @@ The Talent Assessment involves all team members and managers.
 
 - **Does this mean I am automatically getting an X% increase in the upcoming Annual Compensation Review?**
 The Performance/Growth Potential Factor is one of the factors considered in the [Annual Compensation review](/handbook/total-rewards/compensation/compensation-review-cycle/). The recommended increases displayed in the handbook are there to ensure company wide consistency. The factors taken into account for the Annual Compensation Review are:
-  - Your hire date (new hires hired after October 31st are ineligible for compensation review)
+  - Your hire date (new hires hired on/before October 13, 2025 are ineligible for compensation review)
   - Other compensation increases received over the last year
   - Timing of promotion and/or role changes
   - Your current placement within the compensation band
