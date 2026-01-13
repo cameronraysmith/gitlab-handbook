@@ -426,6 +426,6 @@ NOTWITHSTANDING ANYTHING TO THE CONTRARY IN THE AGREEMENT, GITLAB SHALL HAVE NO 
 
 ### 5. SERVICE LEVEL AGREEMENT
 
-**5.1 Monthly Uptime Percentage.** GitLab commits to make the Covered Experiences available with a Monthly Uptime Percentage of at least 99.9% during each calendar month. GitLab's failure to meet the Monthly Uptime Percentage in a calendar month may entitle Customer to Service Credits in accordance with the Documentation found at https://handbook.gitlab.com/handbook/engineering/infrastructure-platforms/service-levelagreement/.
+**5.1 Monthly Uptime Percentage.** GitLab commits to make the Covered Experiences available with a Monthly Uptime Percentage of at least 99.9% during each calendar month. GitLab's failure to meet the Monthly Uptime Percentage in a calendar month may entitle Customer to Service Credits in accordance with the Documentation found at https://handbook.gitlab.com/handbook/engineering/infrastructure-platforms/service-level-agreement/.
 
 **5.2 Remedy.** The Parties agree that this SLA and any applicable Service Credits constitute Customer's sole and exclusive remedy for any failure to meet the Monthly Uptime Percentage.
