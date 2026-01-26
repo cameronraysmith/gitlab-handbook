@@ -710,6 +710,21 @@ VALUES
 The `traversal_path` column is computed automatically by ClickHouse using the `DEFAULT` expression
 that looks up the project's namespace hierarchy from `project_traversal_paths_dict`.
 
+### Multi-source trace coordination
+
+Multiple components (Rails, Job Router, Runner) contribute spans for the same job. To enable unified traces
+across these sources:
+
+1. **Rails initializes trace context**: When a job becomes pending, Rails creates the trace context:
+   - `trace_id`: Derived from job ID (32-char hex encoding)
+   - Root `span_id`: Generated for the `job_lifecycle` span
+
+1. **Trace context passed to Runner**: The trace context is included in the job request payload
+   (`/api/v4/jobs/request` response), allowing the Runner to start its trace with the pre-initialized context.
+
+1. **All sources reference the same trace ID**: Rails, Job Router, and Runner all use the same `trace_id`,
+   enabling observability platforms to join spans from different sources into a unified trace view.
+
 ### GitLab Runner changes
 
 The Runner streams telemetry spans in real-time as each CI Function completes.
@@ -1092,16 +1107,6 @@ The following questions (non-exhaustive) need team discussion before finalizing 
    Note: User authentication is handled by Workhorse before forwarding to DIP, so DIP receives pre-authenticated
    traffic and does not need its own authentication layer for this use case.
 
-1. **Multiple span sources per job**: Multiple components may contribute spans for the same job (for example, Runner
-   and Job Router). With the DIP approach, spans from multiple sources result in multiple ClickHouse rows,
-   which is the desired behavior (one row per span).
-
-   **Trace context coordination**: Rails could initialize the trace context (trace ID, root span ID) when the job
-   becomes pending, then pass it to the Runner in the job request payload. This would allow:
-   - All sources (Rails, Job Router, Runner) to reference the same trace ID
-   - Observability platforms to join spans from different sources
-   - The Runner to start its trace with the pre-initialized span ID
-
 1. **Resource usage metrics**: Should we capture resource consumption (CPU, memory, disk I/O) at the job level
    and/or per span? This would enable answering questions like:
    - Which jobs are CPU-bound vs. I/O-bound?
@@ -1226,5 +1231,14 @@ The following questions (non-exhaustive) need team discussion before finalizing 
    - Clarified Workhorse auth: user authentication handled by Workhorse before forwarding to DIP
    - Added Workhorse implementation scope section
    - Simplified Self-Managed and Dedicated section (to be expanded by Platform Insights team)
+
+1. **Trace context coordination as design decision**:
+   - Added "Multi-source trace coordination" subsection under Design and implementation details
+   - Rails initializes trace context when job becomes pending, passes to Runner in job request payload
+   - Enables all sources to reference the same trace ID for unified traces
+   - Removed from Open Questions (now a firm design decision)
+
+1. **Document structure improvements**:
+   - Promoted "Scope and Phases" and "Cross-Team Dependencies" to top-level sections
 
 </details>
