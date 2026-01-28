@@ -2,9 +2,7 @@
 title: Global Knowledge Base
 description: GitLab Global  Knowledge Base
 ---
-
-The knowledge base (KB) is a repository of solutions to commonly-encountered problems, created and maintained by Support Engineers (SE).
-The knowledge base turns the effort used to solve a single ticket for one customer into a public resource for all GitLab users.
+The Global Knowledge Base is a searchable repository of Solutions to customer problems, designed to help users quickly find answers to their questions without having to contact support.
 
 **Knowledge base articles can be found here**
 
@@ -64,7 +62,7 @@ Knowledge Articles answer: "How do I fix this?"
 
 Knowledge articles help users to do tasks, get answers to questions and fix issues they may encounter while using our products.
 
-Creating a clear, well-written knowledge article empowers customers to solve issues on their own and helps Support Engineers quickly access accurate, consistent information. Knowledge articles build trust and ensure reliable, repeatable support experiences.
+Did you know that Knowledge can be **INTERNAL** or **EXTERNAL**?!  Knowledge articles arent just for Customers. They are for Internal users as well. Within a knowledge base we offer internal only knowledge that assists our internal team members. 
 
 We use *types* of knowledge to efficiently provide the information for our end users. This includes:
 
@@ -72,6 +70,7 @@ We use *types* of knowledge to efficiently provide the information for our end u
 - Break/Fix
 - FAQ (Question and answer)
 - Troubleshooting
+- Process 
 
 ## When to create a knowledge article
 
@@ -100,45 +99,81 @@ A list of available training can be found in [Knowledge Base Training Resources]
 
 ## Implementation
 
-We use **ZenDesk** to create, modify, and  publish knowledge base articles.
+Starting February 2, 2025  we will use a [Sync Repo](https://gitlab.com/gitlab-com/support/articles) to create, modify, and  publish knowledge base articles.
 
-You can follow [training to create a knowledge article](https://docs.google.com/document/d/1zEJHhkIxdhYFnOEJrzw3uinXhrvKtvA17Gn7AmZR9yg/edit?tab=t.0#heading=h.4d11fzkgmi1w).
+**Here's what you need to know**
 
- **Note**: Knowledge Articles for US Gov | Federal are created in the **US Gov Zendesk Instance**. Follow the same process as Global
+- We are still aligned with Zendesk. THe sync repo will 'sync' knowledge articles iwth Zendesk to present to customers.
+- The Create article button in Zendesk will still be present, however it will direct you to the sync repo (a note will be displayed).
+- The knowledge articles will still be present on the knowledge base of our Support Portal. 
+- Support Engineers will still be able to link knowledge articles and/or documentation to a support ticket by using the search feature. 
 
-If you are a **Support Engineer**, you will automatically have access to Knowledge Articles (in Zendesk). **You will not need to request access.**
+**What's NOT changing**
 
-If you are **NOT** a Support Engineer, but have access to Zendesk as a **Light Agent**, Follow the process here:
+- Zendesk remains our tool for support tickets
+- Customers see no difference
+- Internal article visibility stays the same (look for the 🔒 icon for internal-only content)
+- How you view articles is unchanged
 
-- Fill out an [Access Request Form](https://gitlab.com/gitlab-com/team-member-epics/access-requests/-/issues/new?description_template=Individual_Bulk_Access_Request)
-- Request Access to have your Light Agent Role elevated to "create knowledge"
-- Request should include Request Reason:  **Write access for articles**
-- Request should include if this is for **Global, US Gov, or Both**
-- Assign to your Manager for Approval.  **Manager Approval is Required!**
+- **TL;DR**: Same reading experience, new writing process.
 
-If you are **NOT** a ZenDesk User, and want to create a knowledge article, you can do so externally!  Choose one of the following Options:
+## How to create a knowledge article in the Sync Repo  
 
-**Option 1:**
+The following process is creating a knowledge article using a WebIDE and Knowledge article temmplate. A [video](https://drive.google.com/file/d/1oxcPg4IA3yRDAshab31yO8Yf24XqmvY8/view?usp=sharing) has been created to Guide you as a visual. 
+
+1. Go to the Sync Repo Project [Articles](https://gitlab.com/gitlab-com/support/articles)
+2. Open a WebIDE (use the period on your keyboard to open the WebIDE)
+3. Drop down the arrow next to the Knowledge Articles (Right side) and choose the Templates folder. 
+4. Drop the arrow next to the Templates folder and choose one (Breakfix, FAQ, How-To, Process).
+5. COPY the entire File Information 
+6. Go to one of the SECTIONS under Knowledge Articles (Administrative, CI_CD Pipeline, Errors, how To, Kubernetes, Licensing and subscription, Migrations, Other articles, performance, Security, Upgrades, Troubleshooting)  
+7. Right Click on the Name and choose “FILE”
+8. Name the File (Your Article Title) and add .md after the title: Example - TitleOfYourKnowledgeArticle.md 
+9. Paste the template details you copied into the right side panel.
+
+Update the Top Metadata Fields FIRST:
+
+- **Title**: Change the TITLE (to the title of your knowledge article)
+- **Previous Title** (should match the Title)
+- **Category**- Knowledge Articles (Leave as is)
+- **Section** - Add the section that the article should be in (Administrative, CI/CD Pipeline, Errors, How To, Kubernetes, Licensing and Subscription, Migrations, Other articles, Performance, Security, Upgrades, Troubleshooting).  
+- **Author** (will be you)
+- **Tags** - add as needed
+- **Labels** - Add as needed
+- **Instances** - the article will be shown in both Global and Gov knowledgebase. If the article is to only go to Gov, remove the Global. If hte article is to only go to Global remove the Gov line.
+- **Public** - is set to TRUE. This indicates the article is PUBLIC VISIBLE. If the article is to be INTERNAL ONLY set to FALSE.
+- **Convert_markdown** - True - this is set to convert your article body from markdown to Zendesk language.  only set to false if you want a "raw" dump of your article body. into a Zendesk article.
+
+Enter the details of the article
+
+Save and commit  - Create the MR
+
+**Note**: The Workflow will then be started - MR Created, Approvers will validate (review), article will be approved and added to the Sync Repo and then visible on our Knowledge base.
+
+## Other ways to Create Knowledge Articles
+
+**Option 1- External Template Request**
 
 1. Go to the [Folder and choose a template](https://drive.google.com/drive/folders/1hpHAB51x49bRS1tfUqxiQ56UnlITtFHR)
 2. Create the article using the template and Save the document.
 3. Use the Knowledge Slack Channel [#spt_knowledge-base](https://gitlab.enterprise.slack.com/archives/C07QDCG4AGH) to request the article to be created. Please tag {{< member-by-name "Kirsty Allen" >}} . 
-4. Your Article will be created in ZenDesk and assigned to a Reviewer & then Published. You will be notified of Publication.
+4. Your Article will be created in the sync repo and assigned to a Reviewer & then Published. 
+5. Roels and Permissions remain. The same "Reviweers" today will have access to Approve an MR to publish an article.
 
-**Option 2:**
+**Option 2.-Template Support Team Meta**
 
-1. Use the template under [Support Team Meta](https://gitlab.com/gitlab-com/support/support-team-meta/-/issues) . The Template is named `knowledge-base-article-request`. Make sure to tag {{< member-by-name "Kirsty Allen" >}}
-2. Your Article will be created in ZenDesk and assigned to a Reviewer & then Published. You will be notified of Publication.
+1. Use the **template** under [Support Team Meta](https://gitlab.com/gitlab-com/support/support-team-meta/-/issues) . The Template is named `knowledge-base-article-request`. Make sure to tag {{< member-by-name "Kirsty Allen" >}}
+2. Your Article will be created in the synnc repo and assigned to a Reviewer & then Published. You will be notified of Publication.
 
-### Integrating with Zendesk offers the following benefits
+**Option 3-Create through Slack**
 
-- Centralized Knowledge Base
-- Scalable and Customizable
-- Seamless Integration with Ticket
-- Improved Support Engineer Productivity
-- Streamlined Analytics and Reporting
-- Streamline "Knowledge Centered Service" (KCS), adopting knowledge into the workflow
-Note: Knowledge base articles are dynamically suggested to a user while submitting a ticket.
+To create a NEW issue to Knowledge use the following Command in Slack 
+
+- /gitlab gitlab-com/support/articles issue new  
+
+To UPDATE an existing issue in Slack, use this command in Slack
+
+- /gitlab gitlab-com/support/articles issue comment  Work item number (shift + Enter) Add the comment
 
 ### Roles and Permissions
 
@@ -148,8 +183,6 @@ There are three roles: Support Engineer, Knowledge Champions and Knowledge Admin
 - **Technical Reviewers**: Will review an article for technical accuracy before its published.
 - **Knowledge Champions (Coaches)**: Create, Modify, Review, publish, as well as Mentor Junior Members (knowledge), identify opportunities for knowledge.
 - **Knowledge Admins**:  Ensure processes are followed, assist with archive, restore.
-
-Most Knowledge Base tasks are performed within the Zendesk platform (Support and Knowledge Portal). However, some tasks by Knowledge Admins will require manual work outside of Zendesk.
 
 Please see the  [Knowledge Roles Permissions, and Responsibilities](/handbook/support/knowledge-base/knowledge-roles/) page for more information.
 
@@ -162,15 +195,13 @@ The review process will ensure the content is technically accurate and clear.
 
 There will be Support Engineers and Support Managers trained as technical reviewers for knowledge articles across the globe.
 
-[Available Technical Reviewers (by region and subject)](https://docs.google.com/spreadsheets/d/14CIIVup-tS5HdLyl0wInf-2m50AptauyhG-ZW5uhs-I/edit?gid=0#gid=0)
-
-Technical Reviewers can now also be found under Column 4 (Looking to Help others) on the [Skills by Subject Page](https://gitlab-com.gitlab.io/support/team-pages/skills-by-subject.html) Technical Reviewers should be Subject Matter Experts (SMEs) in certain areas (Such as Runner, Authentication, Migrations, etc.). The Technical Reviewers are tasked with **reviewing knowledge articles** based on their knowledge of features.
+Technical Reviewers can be found under Column 4 (Looking to Help others) on the [Skills by Subject Page](https://gitlab-com.gitlab.io/support/team-pages/skills-by-subject.html) Technical Reviewers should be Subject Matter Experts (SMEs) in certain areas (Such as Runner, Authentication, Migrations, etc.). The Technical Reviewers are tasked with **reviewing knowledge articles** based on their knowledge of features.
 
 **Technical Reviewer Responsibilities**
 
 Technical Reviewers are expected to:
 
-- Prioritize and Normalize checking the **Manage Articles list** as part of their daily workflow and routine.
+- Prioritize and Normalize Reviewing articles 
 - Collaborate with Knowledge article contributors on the technical accuracy of the content, prioritizing having updates published as soon as possible.
 - Technically review knowledge articles and determines if the article can be Published for customers (or should remain internal).
 - Understands the material and requirements for the article being published.
@@ -194,11 +225,6 @@ A knowledge champion is someone who will advocate for knowledge, promote KCS and
 Questions can be asked in the dedicated [#spt_knowledge-base](https://gitlab.enterprise.slack.com/archives/C07QDCG4AGH) Slack channel.
 
 For any issues with permissions, please use the knowledge dedicated Slack channel:  [#spt_knowledge-base](https://gitlab.enterprise.slack.com/archives/C07QDCG4AGH) - and  tag  or open an [Issue](https://gitlab.com/gitlab-com/support/support-team-meta) and tag {{< member-by-name "Kirsty Allen" >}}.
-
-### Using AI to generate content
-
-- **ZenDuo** can assist with generating a *first pass* of an article. **Always** review generated data by Duo for technical accuracy. You are still the subject matter expert (SME) of the article and original customer issue.
-- Only use ZenDuo or Duo chat when providing customer data. Other LLM services, such as Claude, are not approved for [Red data](/handbook/security/policies_and_standards/data-classification-standard/#red).
 
 ### Linking knowledge and other Content to Support Tickets
 
