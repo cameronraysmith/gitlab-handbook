@@ -492,6 +492,10 @@ Notes:
   We follow this convention for consistency. The `resource_*` columns handle the most common query patterns;
   `metadata` is for less-frequently-queried fields.
 - The ORDER BY columns `(traversal_path, build_id, span_name, start_time)` also serve as the PRIMARY KEY for deduplication in ReplacingMergeTree.
+- **Span ordering**: Spans can arrive out of order. Child spans reference their parent through `parent_span_id`, and the
+  hierarchy is reconstructed at query time by joining on `span_id = parent_span_id`.
+  This follows standard OTLP behavior for distributed tracing.
+  Parent spans (for example, `job_execution`) are streamed when they complete, after their child spans.
 - `traversal_path` is first in ORDER BY to optimize queries filtering by project or namespace hierarchy.
 - End time can be computed as `start_time + duration_ms` when needed; storing only `start_time` reduces storage.
 - `duration_ms` is materialized for efficient filtering and aggregation without computing from timestamps.
@@ -724,6 +728,37 @@ across these sources:
 
 1. **All sources reference the same trace ID**: Rails, Job Router, and Runner all use the same `trace_id`,
    enabling observability platforms to join spans from different sources into a unified trace view.
+
+```mermaid
+sequenceDiagram
+    participant Rails as GitLab Rails
+    participant Runner as GitLab Runner
+    participant DIP as DIP (via Workhorse)
+
+    Note over Rails: Job becomes pending
+    Rails->>Rails: Initialize trace context<br/>(trace_id from job_id, root span_id)
+
+    Runner->>Rails: Request job
+    Rails->>Rails: Set job status to running
+    Rails-->>Runner: Job payload + trace context<br/>(trace_id, parent_span_id)
+
+    Note over Runner: Runner executes job, streams spans as they complete
+    Runner->>DIP: Stream prepare_executor span
+    Runner->>DIP: Stream pull_image span
+    Runner->>DIP: Stream get_sources span
+    Runner->>DIP: Stream step_script span
+    Runner->>DIP: Stream upload_artifacts span
+    Runner->>DIP: Stream root job_execution span
+
+    Runner->>Rails: Update job status (success/failed)
+```
+
+NOTE:
+Spans are streamed when they **complete** (with full duration), not at start and end.
+This diagram shows the MVC scenario (Runner telemetry only). Post-MVC phases will add:
+
+- **Phase 2**: Job Router (KAS) spans (`job_pending`, `job_routing`, `job_admitted`, `job_assigned`, `job_running`)
+- **Phase 3**: Rails `job_lifecycle` span wrapping the entire job duration
 
 ### GitLab Runner changes
 
