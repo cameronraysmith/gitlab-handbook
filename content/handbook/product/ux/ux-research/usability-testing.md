@@ -52,7 +52,7 @@ Summative usability tests tend to be larger in scope and are run with the live p
 1. Define what success looks like.
     - Before testing with users, reach agreement among your stakeholders about what success looks like, such as the target completion rate you are aiming for. This article from [MeasuringU](https://measuringu.com/task-completion/) suggests using 78% as a baseline, whereas a minimum of 92% would satisfy a completion rate in the top quartile. However, it's not unreasonable to aim for even 100%; it's up to each team to determine the success criteria required for each study and each feature.
 1. [Identify your target audience and initiate recruiting](/handbook/product/ux/ux-research/recruiting-participants/).
-1. [Prepare your prototype or demo environment](/handbook/product/ux/category-maturity/category-maturity-scorecards/#step-2-prepare-your-testing-environment).
+1. Prepare your prototype or demo environment.
    - Consider which mode to test in: Use light mode by default for usability testing to help maintain testing efficiency while ensuring consistency across studies. Testing in dark mode should be a deliberate methodological choice and only be considered when the mode is the primary focus of your research, when mode variations might significantly influence your study's results, or when catering to specific user preferences or accessibility requirements. Examples of when dark mode testing should be considered: Investigating visual hierarchy's impact across modes; examining task performance variations in different modes; analyzing mode adaptation to environmental contexts such as lighting; exploring user engagement patterns across modes; examining mode compatibility and technical integration within digital ecosystems.
 1. [Write your test script, including tasks and metrics to collect](https://docs.google.com/document/d/135OtPVzguF8ZmbtfVL9hqVeehcN48IxWceWr5g070T8/copy).
     - Set up your test to measure these [usability factors](/handbook/product/ux/ux-research/usability-testing/#usability-factors-to-measure), as this will help to measure improvements consistently over time and to assess their impact on [system usability](/handbook/product/ux/performance-indicators/system-usability-scale/). There are many other metrics that you can measure to understand usability problems, such as error rates or number of times a user needed help. If you find them helpful for your research topic, feel free to use them.
@@ -89,7 +89,7 @@ To learn more about these factors, see [our definition of usability](#usability-
 - What's being measured?
   - Efficiency can be measured by understanding the participants perception of how easy a task is.
 - How is it measured?
-  - After each task, ask the [Single Ease Question](/handbook/product/ux/category-maturity/category-maturity-scorecards/#the-3-questions-we-ask).
+  - After each task, ask the Single Ease Question.
     - *"Overall, this task was…"* <br> *- Extremely difficult* <br> *- Difficult* <br> *- Neither easy nor difficult* <br> *- Easy* <br> *- Extremely easy* <br> *"Why?"*
   - Ensure that you are asking *why* participants rated it this way right after they reply.
 - Why are we measuring it?
@@ -100,7 +100,7 @@ To learn more about these factors, see [our definition of usability](#usability-
 - What's being measured?
   - Satisfaction can be determined by understanding the participants' perception of how the experience is.
 - How is it measured?
-  - After all tasks are completed, ask the [Satisfaction rating question](/handbook/product/ux/category-maturity/category-maturity-scorecards/#the-3-questions-we-ask).
+  - After all tasks are completed, ask the Satisfaction rating question.
     - *"How would you rate the quality of this experience?"* <br> *- Extremely good* <br> *- Good* <br> *- Neither good nor bad* <br> *- Bad* <br> *- Extremely bad*
   - Ensure that you are asking *why* participants rated it this way right after they reply.
 - Why are we measuring it?
@@ -111,7 +111,7 @@ To learn more about these factors, see [our definition of usability](#usability-
 - What's being measured?
   - Usefulness can be determined by understanding the participants perception of how much the tested features would enable them to achieve their goals.
 - How is it measured?
-  - After all tasks are completed, ask our [adjusted UMUX Lite question](/handbook/product/ux/category-maturity/category-maturity-scorecards/#the-3-questions-we-ask).
+  - After all tasks are completed, ask our adjusted UMUX Lite question.
     - *"You just experienced our implementation of <Feature/Scenario>. How would you agree or disagree with the following statement: <Feature/Scenario> has the capabilities I need for what I need to do in my own work."* <br> *- Strongly agree* <br> *- Agree* <br> *- Neither agree nor disagree* <br> *- Disagree* <br> *- Strongly disagree*
   - Ensure that you are asking *why* participants rated it this way right after they reply.
 - Why are we measuring it?
