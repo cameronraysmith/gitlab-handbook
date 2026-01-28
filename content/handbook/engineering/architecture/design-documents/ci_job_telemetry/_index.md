@@ -883,19 +883,21 @@ for monitoring applications and infrastructure. This CI job telemetry work is **
 
 | Aspect              | GitLab Observability                          | CI Job Telemetry                                   |
 | ------------------- | --------------------------------------------- | -------------------------------------------------- |
-| **Focus**           | Application and infrastructure monitoring     | CI/CD pipeline performance                         |
-| **Data source**     | User applications, deployed services          | GitLab Runner internals                            |
-| **Instrumentation** | User-configured (OpenTelemetry SDKs, agents)  | Automatic (Runner reports without user action)     |
-| **Scope**           | Production runtime behavior                   | Build-time operations                              |
+| **Focus**           | Pipeline and job traces/metrics               | End-to-end job lifecycle telemetry                 |
+| **Data source**     | Rails (post-completion export)                | Multi-source: Runner, Job Router (KAS), Rails      |
+| **Instrumentation** | Opt-in via `GITLAB_OBSERVABILITY_EXPORT` var  | Automatic (built into GitLab components)           |
+| **Granularity**     | Job-level timing from Rails perspective       | Sub-job spans (cache, artifacts, git, scripts)     |
 | **Data access**     | SigNoz UI (embedded iframe)                   | Direct ClickHouse queries, GitLab APIs             |
 
 ### Complementary value
 
-This work **enables** GitLab Observability to gain deeper CI/CD insights by:
+GitLab Observability exports pipeline and job spans from Rails when pipelines complete (job names, durations, status,
+runner info). CI Job Telemetry complements this with:
 
-1. **Providing Runner-level data**: Telemetry from inside the Runner (image pulls, cache operations, Git fetches) is not accessible to user-space instrumentation
-2. **Automatic collection**: No user configuration required - data flows automatically once the feature is enabled
-3. **Correlation potential**: Future integration could correlate CI job telemetry with deployment traces
+1. **Sub-job granularity**: Telemetry from inside the Runner (image pulls, cache operations, Git fetches) that Rails cannot observe
+2. **Real-time streaming**: Data flows during job execution, not just at completion
+3. **Multi-source spans**: Combines telemetry from Runner, Job Router (KAS), and Rails for end-to-end visibility
+4. **Correlation potential**: Both use OTLP format, enabling future correlation between the two systems
 
 ### Architecture differences
 
@@ -917,8 +919,8 @@ To mitigate remaining risks:
 2. **Data bridging**: Evaluate whether CI telemetry could be exported to SigNoz for unified observability views
    (OTLP format makes this straightforward)
 
-Regardless of these considerations, Runner job telemetry addresses an immediate need that cannot wait for
-broader Observability platform alignment - teams need CI/CD performance data today.
+Regardless of these considerations, CI job telemetry addresses an immediate need that cannot wait for
+broader Observability platform alignment - teams need sub-job performance data today.
 
 ## Alternative Solutions
 
@@ -1225,6 +1227,19 @@ The following questions (non-exhaustive) need team discussion before finalizing 
 
    For Self-Managed and Dedicated deployment approach, see [Phase 4](#phase-4-self-managed-and-dedicated-deployment).
 
+### Observability
+
+1. **Trace ID coordination with GitLab Observability** (post-MVC): GitLab Observability's
+   [pipeline export](https://docs.gitlab.com/operations/observability/#automatic-cicd-pipeline-instrumentation)
+   generates its own `trace_id` using `SecureRandom.hex(16)`. CI Job Telemetry derives `trace_id` from the job ID.
+   For true correlation between the two systems, they would need to use the same trace ID. Should GitLab Observability
+   adopt the job-derived trace ID, or should both systems coordinate on a shared trace context?
+
+1. **Overlap with GitLab Observability pipeline export** (post-MVC): GitLab Observability already exports pipeline
+   and job spans when pipelines complete (via `GITLAB_OBSERVABILITY_EXPORT`). Once CI Job Telemetry includes
+   Rails `job_lifecycle` spans (Phase 3), there may be redundant data. Should GitLab Observability continue
+   exporting pipeline/job spans independently, or should it rely on CI Job Telemetry for this data?
+
 ## References
 
 - Epic: [Build scalable CI job telemetry reporting](https://gitlab.com/groups/gitlab-org/quality/analytics/-/epics/22)
@@ -1232,6 +1247,7 @@ The following questions (non-exhaustive) need team discussion before finalizing 
 - [GitLab Runner Job Router](/handbook/engineering/architecture/design-documents/runner_job_router/) - KAS-based intelligent job routing with capability fingerprinting
 - [Data Insights Platform](/handbook/engineering/architecture/design-documents/data_insights_platform/)
 - [Self-Managed Segmentation (OAK)](/handbook/engineering/architecture/design-documents/selfmanaged_segmentation/) - Omnibus Alternative Kit for self-managed deployment
+- [GitLab Observability](https://docs.gitlab.com/operations/observability/) - Automatic CI/CD pipeline instrumentation via `GITLAB_OBSERVABILITY_EXPORT`
 - [OTEL Ingester](https://gitlab.com/gitlab-org/opstrace/opstrace/-/tree/main/go/cmd/tracing) (GitLab Observability)
 - [ClickHouse Exporter](https://gitlab.com/gitlab-org/opstrace/opstrace/-/blob/main/go/pkg/otel/exporter/gitlabobservabilityexporter/exporter_traces.go) (GitLab Observability)
 
