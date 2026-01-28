@@ -3,12 +3,14 @@ title: "User Satisfaction Plus (USAT+) Survey"
 description: "The User Satisfaction (USAT+) survey is a unified survey of metrics we use within the Product and Marketing division on a bi-yearly basis for tracking product health across key dimensions."
 ---
 
-## **USAT+ Data Collection Schedules**
+### USAT+ data collection schedules
 
 | USAT+ Survey (FY27) | Send Date | Close Date |
 | :---- | :---- | :---- |
 | Q1 Send (February-April) |  February 3, 2026 | March 13, 2026 |
 | Q3 Send (August-October) |  TBD | TBD |
+
+### USAT+ overview
 
 USAT+ is GitLab's research method for periodically measuring overall product perception and user experience health across key UX dimensions. Grounded in [GitLab's UX Quality Metrics Framework](https://docs.google.com/document/d/14EUaiiJaYV27NtkugeTs48u_tqsQvs2EHjXXTJxBQf0/edit?usp=sharing) (internal only), USAT+ delivers an overarching view of user experience health across GitLab through a unified survey designed to run twice a year.
 
