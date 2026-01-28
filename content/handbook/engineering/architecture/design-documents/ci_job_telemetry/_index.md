@@ -227,16 +227,16 @@ The MVC focuses on establishing the core telemetry pipeline for GitLab.com:
 
 This initiative requires coordination across multiple teams. MVC work items can proceed in parallel once the design is approved:
 
-| Team/Domain | Responsibility | Blocking | Status |
-|-------------|----------------|----------|--------|
-| **Runner Core** (Verify) | [Instrument Runner to collect and stream telemetry spans](https://gitlab.com/gitlab-com/content-sites/handbook/-/merge_requests/17980#note_3022842795) | Yes (MVC) | Design phase |
-| **Platform Insights** | [DIP instance setup and integration](https://gitlab.com/gitlab-com/content-sites/handbook/-/merge_requests/17980#note_3024525358) (OTEL Ingester, ClickHouse Exporter) | Yes (MVC) | Needs timeline alignment |
-| **CI Platform** (Verify) | gRPC streaming endpoint implementation (Workhorse) | Yes (MVC) | Not started |
-| **CI Platform** (Verify) | Enricher configuration (transforming OTLP spans into the `ci_finished_builds_telemetry` schema)  | Yes (MVC) | Not started |
-| **Runner Core** (Verify) | Job Router telemetry integration | No (Phase 2) | Future |
-| **Pipeline Execution** (Verify) | Rails job lifecycle telemetry | No (Phase 3) | Future |
-| **Distribution** | [Self-Managed and Dedicated packaging and deployment](https://gitlab.com/gitlab-com/content-sites/handbook/-/merge_requests/17980#note_3024525358) | No (Phase 4) | Future |
-| **Observability** | Potential integration with GitLab Observability (SigNoz) | No | Coordination only |
+| Team/Domain                      | Responsibility                                                                                                                                                          | Blocking     | Status                   |
+| -------------------------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ------------ | ------------------------ |
+| **Runner Core** (Verify)         | [Instrument Runner to collect and stream telemetry spans](https://gitlab.com/gitlab-com/content-sites/handbook/-/merge_requests/17980#note_3022842795)                  | Yes (MVC)    | Design phase             |
+| **Platform Insights**            | [DIP instance setup and integration](https://gitlab.com/gitlab-com/content-sites/handbook/-/merge_requests/17980#note_3024525358) (OTEL Ingester, ClickHouse Exporter)  | Yes (MVC)    | Needs timeline alignment |
+| **CI Platform** (Verify)         | gRPC streaming endpoint implementation (Workhorse)                                                                                                                      | Yes (MVC)    | Not started              |
+| **CI Platform** (Verify)         | Enricher configuration (transforming OTLP spans into the `ci_finished_builds_telemetry` schema)                                                                         | Yes (MVC)    | Not started              |
+| **Runner Core** (Verify)         | Job Router telemetry integration                                                                                                                                        | No (Phase 2) | Future                   |
+| **Pipeline Execution** (Verify)  | Rails job lifecycle telemetry                                                                                                                                           | No (Phase 3) | Future                   |
+| **Distribution**                 | [Self-Managed and Dedicated packaging and deployment](https://gitlab.com/gitlab-com/content-sites/handbook/-/merge_requests/17980#note_3024525358)                      | No (Phase 4) | Future                   |
+| **Observability**                | Potential integration with GitLab Observability (SigNoz)                                                                                                                | No           | Coordination only        |
 
 **Notes**:
 
@@ -348,14 +348,14 @@ Note: `parentSpanId` references the `job_execution` span (`DDD19B7EC3C1B173`), w
 
 Example spans for a complete job (simplified, showing key attributes):
 
-| Span name | Resource type | Resource key | Operation | Hit |
-|-----------|---------------|--------------|-----------|-----|
-| `pull_image` | `image` | `registry.gitlab.com/.../ci-image:v2.3.1` | `pull` | `false` |
-| `get_sources` | `repository` | `https://gitlab.com/.../project.git` | `fetch` | - |
-| `restore_cache` | `cache` | `ruby-gems-a1b2c3d4e5f6` | `restore` | `true` |
-| `step_script` | - | - | - | - |
-| `upload_artifacts` | `artifact` | `junit-report` | `upload` | - |
-| `upload_artifacts` | `artifact` | `coverage-html` | `upload` | - |
+| Span name          | Resource type | Resource key                              | Operation | Hit     |
+| ------------------ | ------------- | ----------------------------------------- | --------- | ------- |
+| `pull_image`       | `image`       | `registry.gitlab.com/.../ci-image:v2.3.1` | `pull`    | `false` |
+| `get_sources`      | `repository`  | `https://gitlab.com/.../project.git`      | `fetch`   | -       |
+| `restore_cache`    | `cache`       | `ruby-gems-a1b2c3d4e5f6`                  | `restore` | `true`  |
+| `step_script`      | -             | -                                         | -         | -       |
+| `upload_artifacts` | `artifact`    | `junit-report`                            | `upload`  | -       |
+| `upload_artifacts` | `artifact`    | `coverage-html`                           | `upload`  | -       |
 
 Note: Multiple artifacts result in multiple `upload_artifacts` spans, each with its own timing and resource key.
 
@@ -365,18 +365,18 @@ The telemetry system captures timing and metadata for CI Functions. Initially, t
 Runner job stages, but the schema is designed to accommodate the evolving CI Functions architecture
 and user-defined functions.
 
-| Function | Description | Resource type | Resource operation | Resource key example |
-|----------|-------------|---------------|-------------------|----------------------|
-| `pull_image` | Docker image pull | `image` | `pull` | `registry.gitlab.com/group/project:tag` |
-| `prepare_executor` | Executor preparation | - | - | - |
-| `prepare_script` | Script preparation | - | - | - |
-| `get_sources` | Source repository retrieval | `repository` | `fetch`, `clone`, or `none` | `https://gitlab.com/group/project.git` |
-| `restore_cache` | Cache download | `cache` | `restore` | `ruby-gems-a1b2c3d4` |
-| `download_artifacts` | Artifact download | `artifact` | `download` | `rspec-junit-report` |
-| `step_script` | Main script execution | - | - | - |
-| `after_script` | After script execution | - | - | - |
-| `archive_cache` | Cache upload | `cache` | `archive` | `ruby-gems-a1b2c3d4` |
-| `upload_artifacts` | Artifact upload | `artifact` | `upload` | `rspec-junit-report` |
+| Function             | Description                 | Resource type | Resource operation          | Resource key example                    |
+| -------------------- | --------------------------- | ------------- | --------------------------- | --------------------------------------- |
+| `pull_image`         | Docker image pull           | `image`       | `pull`                      | `registry.gitlab.com/group/project:tag` |
+| `prepare_executor`   | Executor preparation        | -             | -                           | -                                       |
+| `prepare_script`     | Script preparation          | -             | -                           | -                                       |
+| `get_sources`        | Source repository retrieval | `repository`  | `fetch`, `clone`, or `none` | `https://gitlab.com/group/project.git`  |
+| `restore_cache`      | Cache download              | `cache`       | `restore`                   | `ruby-gems-a1b2c3d4`                    |
+| `download_artifacts` | Artifact download           | `artifact`    | `download`                  | `rspec-junit-report`                    |
+| `step_script`        | Main script execution       | -             | -                           | -                                       |
+| `after_script`       | After script execution      | -             | -                           | -                                       |
+| `archive_cache`      | Cache upload                | `cache`       | `archive`                   | `ruby-gems-a1b2c3d4`                    |
+| `upload_artifacts`   | Artifact upload             | `artifact`    | `upload`                    | `rspec-junit-report`                    |
 
 As CI Functions adoption grows, additional types will be added (for example, `step_run`, `step_action`)
 with their corresponding attributes.
@@ -389,14 +389,14 @@ If function authors want to emit custom metrics, the step-runner will provide a 
 
 In addition to the core columns, functions report extended attributes stored in the `metadata` JSON field:
 
-| Function | Transfer columns | Metadata attributes |
-|----------|------------------|---------------------|
-| `pull_image` | `rx_bytes` = image size | - |
-| `get_sources` | `rx_bytes` = data pulled | `ci.git.depth`, `ci.git.filter`, `ci.git.strategy` |
-| `restore_cache` | `rx_bytes` = cache size | - |
-| `archive_cache` | `tx_bytes` = cache size | - |
-| `download_artifacts` | `rx_bytes` = artifact size | `ci.artifact.type` |
-| `upload_artifacts` | `tx_bytes` = artifact size | `ci.artifact.type` |
+| Function             | Transfer columns            | Metadata attributes                                |
+| -------------------- | --------------------------- | -------------------------------------------------- |
+| `pull_image`         | `rx_bytes` = image size     | -                                                  |
+| `get_sources`        | `rx_bytes` = data pulled    | `ci.git.depth`, `ci.git.filter`, `ci.git.strategy` |
+| `restore_cache`      | `rx_bytes` = cache size     | -                                                  |
+| `archive_cache`      | `tx_bytes` = cache size     | -                                                  |
+| `download_artifacts` | `rx_bytes` = artifact size  | `ci.artifact.type`                                 |
+| `upload_artifacts`   | `tx_bytes` = artifact size  | `ci.artifact.type`                                 |
 
 Attribute descriptions:
 
@@ -413,12 +413,12 @@ Attribute descriptions:
 Many CI Functions interact with external resources (caches, artifacts, images, repositories). To enable efficient
 aggregation queries across function types without parsing JSON, we extract common resource patterns into dedicated columns:
 
-| Column | Type | Description |
-|--------|------|-------------|
-| `resource_type` | `LowCardinality(String)` | Category: `cache`, `artifact`, `image`, `repository` |
-| `resource_key` | `String` | Identifier: cache key, artifact name, image URI, repo URL |
-| `resource_operation` | `LowCardinality(String)` | Action: `pull`, `fetch`, `clone`, `none`, `restore`, `archive`, `upload`, `download` |
-| `resource_hit` | `LowCardinality(String)` | Whether resource was found/cached (`'true'`), missing/pulled (`'false'`), or N/A (`''`) |
+| Column               | Type                     | Description                                                                             |
+| -------------------- | ------------------------ | --------------------------------------------------------------------------------------- |
+| `resource_type`      | `LowCardinality(String)` | Category: `cache`, `artifact`, `image`, `repository`                                    |
+| `resource_key`       | `String`                 | Identifier: cache key, artifact name, image URI, repo URL                               |
+| `resource_operation` | `LowCardinality(String)` | Action: `pull`, `fetch`, `clone`, `none`, `restore`, `archive`, `upload`, `download`    |
+| `resource_hit`       | `LowCardinality(String)` | Whether resource was found/cached (`'true'`), missing/pulled (`'false'`), or N/A (`''`) |
 
 This enables queries like:
 
@@ -648,12 +648,12 @@ Each streamed span results in a ClickHouse row.
 
 The enricher parses the OTLP structure and produces one record per span:
 
-| `build_id` | `span_name` | `status` | `duration_ms` | `retry_count` | `resource_type` | `resource_key` | `resource_hit` |
-|------------|-------------|----------|---------------|---------------|-----------------|----------------|----------------|
-| 12345 | `restore_cache` | `success` | 3200 | 0 | `cache` | `ruby-gems-a1b2c3d4` | `true` |
-| 12345 | `step_script` | `success` | 120000 | 0 | | | |
-| 12345 | `upload_artifacts` | `success` | 3500 | 0 | `artifact` | `junit-report` | |
-| 12345 | `upload_artifacts` | `failed` | 2600 | 2 | `artifact` | `coverage-html` | |
+| `build_id` | `span_name`        | `status`  | `duration_ms` | `retry_count` | `resource_type` | `resource_key`       | `resource_hit` |
+| ---------- | ------------------ | --------- | ------------- | ------------- | --------------- | -------------------- | -------------- |
+| 12345      | `restore_cache`    | `success` | 3200          | 0             | `cache`         | `ruby-gems-a1b2c3d4` | `true`         |
+| 12345      | `step_script`      | `success` | 120000        | 0             |                 |                      |                |
+| 12345      | `upload_artifacts` | `success` | 3500          | 0             | `artifact`      | `junit-report`       |                |
+| 12345      | `upload_artifacts` | `failed`  | 2600          | 2             | `artifact`      | `coverage-html`      |                |
 
 Field mapping:
 
@@ -756,19 +756,19 @@ This section analyzes security considerations for the telemetry endpoint.
 
 ### Assets
 
-| Asset | Description | Sensitivity |
-|-------|-------------|-------------|
-| Telemetry data | Timing and metadata for CI Functions | Low - operational metrics, no secrets |
-| Job tokens | Authentication tokens for Runner-to-GitLab communication | High - grants job-scoped API access |
-| ClickHouse data | Aggregated telemetry across projects | Medium - could reveal usage patterns |
+| Asset           | Description                                              | Sensitivity                           |
+| --------------- | -------------------------------------------------------- | ------------------------------------- |
+| Telemetry data  | Timing and metadata for CI Functions                     | Low - operational metrics, no secrets |
+| Job tokens      | Authentication tokens for Runner-to-GitLab communication | High - grants job-scoped API access   |
+| ClickHouse data | Aggregated telemetry across projects                     | Medium - could reveal usage patterns  |
 
 ### Threat actors
 
-| Actor | Capability | Motivation |
-|-------|------------|------------|
-| Malicious Runner operator | Controls Runner infrastructure | Data exfiltration, resource abuse |
-| Compromised job | Code execution within job container | Lateral movement, data injection |
-| External attacker | Network access to GitLab API | DoS, data manipulation |
+| Actor                     | Capability                          | Motivation                         |
+| ------------------------- | ----------------------------------- | ---------------------------------- |
+| Malicious Runner operator | Controls Runner infrastructure      | Data exfiltration, resource abuse  |
+| Compromised job           | Code execution within job container | Lateral movement, data injection   |
+| External attacker         | Network access to GitLab API        | DoS, data manipulation             |
 
 ### Threats and mitigations
 
@@ -803,7 +803,7 @@ This section analyzes security considerations for the telemetry endpoint.
 - Maximum spans per job: 1000
 - Rate limiting: Maximum spans per second per stream
 - gRPC flow control provides natural backpressure
-- Stream terminated if job completes or is cancelled
+- Stream terminated if job completes or is canceled
 
 #### T4: Information disclosure through metadata
 
@@ -830,14 +830,14 @@ This section analyzes security considerations for the telemetry endpoint.
 
 ### Security controls summary
 
-| Control | Implementation |
-|---------|----------------|
-| Authentication | CI job and runner token |
-| Authorization | Runner-to-job assignment verification |
-| Input validation | Schema validation, allowlists |
-| Rate limiting | Per-stream rate limit, max spans per job |
-| Size limiting | 4 KB per span, 1000 spans max per job |
-| Data isolation | Project-scoped queries in ClickHouse |
+| Control          | Implementation                           |
+| ---------------- | ---------------------------------------- |
+| Authentication   | CI job and runner token                  |
+| Authorization    | Runner-to-job assignment verification    |
+| Input validation | Schema validation, allowlists            |
+| Rate limiting    | Per-stream rate limit, max spans per job |
+| Size limiting    | 4 KB per span, 1000 spans max per job    |
+| Data isolation   | Project-scoped queries in ClickHouse     |
 
 ## Relationship to GitLab Observability
 
@@ -846,13 +846,13 @@ for monitoring applications and infrastructure. This CI job telemetry work is **
 
 ### How they relate
 
-| Aspect | GitLab Observability | CI Job Telemetry |
-|--------|---------------------|------------------|
-| **Focus** | Application and infrastructure monitoring | CI/CD pipeline performance |
-| **Data source** | User applications, deployed services | GitLab Runner internals |
-| **Instrumentation** | User-configured (OpenTelemetry SDKs, agents) | Automatic (Runner reports without user action) |
-| **Scope** | Production runtime behavior | Build-time operations |
-| **Data access** | SigNoz UI (embedded iframe) | Direct ClickHouse queries, GitLab APIs |
+| Aspect              | GitLab Observability                          | CI Job Telemetry                                   |
+| ------------------- | --------------------------------------------- | -------------------------------------------------- |
+| **Focus**           | Application and infrastructure monitoring     | CI/CD pipeline performance                         |
+| **Data source**     | User applications, deployed services          | GitLab Runner internals                            |
+| **Instrumentation** | User-configured (OpenTelemetry SDKs, agents)  | Automatic (Runner reports without user action)     |
+| **Scope**           | Production runtime behavior                   | Build-time operations                              |
+| **Data access**     | SigNoz UI (embedded iframe)                   | Direct ClickHouse queries, GitLab APIs             |
 
 ### Complementary value
 
