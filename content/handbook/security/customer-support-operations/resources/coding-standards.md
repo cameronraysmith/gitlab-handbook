@@ -297,7 +297,7 @@ def request_with_retry(client, method, url, params = {}, allow404: false)
   begin
     attempt += 1
     response = execute_request(client, method, url, params, allow404)
-  rescue ApiRateLimitError, ApiServerError, Faraday::TimeoutError, Faraday::ConnectionFailed => e
+  rescue ApiRateLimitError, ApiServerError, Faraday::TimeoutError, Faraday::ConnectionFailed, Faraday::SSLError => e
     handle_retryable_error(e, attempt) && retry
   rescue StandardError => e
     handle_fatal_error(e, response)
@@ -317,6 +317,7 @@ def handle_retryable_error(error, attempt)
   return retry_request(attempt, error.message) if error.is_a? ApiServerError
   return retry_request(attempt, "Timeout: #{error.message}") if error.is_a? Faraday::TimeoutError
   return retry_request(attempt, "Connection failed: #{error.message}") if error.is_a? Faraday::ConnectionFailed
+  return retry_request(attempt, "SSL error: #{error.message}") if error.is_a? Faraday::SSLError
 
   true
 end
