@@ -218,7 +218,7 @@ The MVC focuses on establishing the core telemetry pipeline for GitLab.com:
 
 1. **Phase 2 - Job Router integration**: Add telemetry from KAS Job Router (scheduling spans: `job_pending`, `job_routing`, `job_admitted`, `job_assigned`, `job_running`)
 1. **Phase 3 - Rails integration**: Add job lifecycle spans from Rails (created→pending duration, wrap-up processing)
-1. **Phase 4 - Self-Managed and Dedicated**: Deploy DIP components for self-managed instances
+1. **Phase 4 - Self-Managed and Dedicated**: Deploy DIP components (Dedicated via GET/Instrumentor; Self-Managed depends on [OAK](/handbook/engineering/architecture/design-documents/selfmanaged_segmentation/))
 1. **Phase 5 - Alerting**: Implement aggregated metrics and baseline alerting
 1. **Phase 6 - CI Functions DAG**: Support nested spans for CI Functions calling other functions
 1. **Phase 7 - In-product visualization**: Build GitLab UI dashboards for pipeline performance insights
@@ -233,9 +233,9 @@ This initiative requires coordination across multiple teams. MVC work items can 
 | **Platform Insights**            | [DIP instance setup and integration](https://gitlab.com/gitlab-com/content-sites/handbook/-/merge_requests/17980#note_3024525358) (OTEL Ingester, ClickHouse Exporter)  | Yes (MVC)    | Needs timeline alignment |
 | **CI Platform** (Verify)         | gRPC streaming endpoint implementation (Workhorse)                                                                                                                      | Yes (MVC)    | Not started              |
 | **CI Platform** (Verify)         | Enricher configuration (transforming OTLP spans into the `ci_finished_builds_telemetry` schema)                                                                         | Yes (MVC)    | Not started              |
-| **Runner Core** (Verify)         | Job Router telemetry integration                                                                                                                                        | No (Phase 2) | Future                   |
-| **Pipeline Execution** (Verify)  | Rails job lifecycle telemetry                                                                                                                                           | No (Phase 3) | Future                   |
-| **Distribution**                 | [Self-Managed and Dedicated packaging and deployment](https://gitlab.com/gitlab-com/content-sites/handbook/-/merge_requests/17980#note_3024525358)                      | No (Phase 4) | Future                   |
+| **Runner Core** (Verify)         | [Job Router telemetry integration](#phase-2-job-router-telemetry)                                                                                                       | No (Phase 2) | Future                   |
+| **Pipeline Execution** (Verify)  | [Rails job lifecycle telemetry](#phase-3-rails-integration)                                                                                                             | No (Phase 3) | Future                   |
+| **Distribution**                 | [Self-Managed/Dedicated DIP packaging](#phase-4-self-managed-and-dedicated-deployment)                                                                                  | No (Phase 4) | Future                   |
 | **Observability**                | Potential integration with GitLab Observability (SigNoz)                                                                                                                | No           | Coordination only        |
 
 **Notes**:
@@ -1046,7 +1046,58 @@ are already available in both Rails and Go.
 
 ## Future Considerations
 
-### Aggregated metrics for alerting
+This section details the post-MVC phases outlined in [Scope and Phases](#post-mvc-phases).
+
+### Phase 2: Job Router telemetry
+
+The [Job Router](/handbook/engineering/architecture/design-documents/runner_job_router/) (KAS Job Router Module)
+will stream its own spans directly to Workhorse, using the same pattern as Runner.
+
+Job Router spans would capture the [job state transitions](/handbook/engineering/architecture/design-documents/runner_job_router/#phase-3-full-job-orchestration):
+
+- `job_pending`: Time waiting in queue
+- `job_routing`: Capability fingerprint matching and runner selection
+- `job_admitted`: Admission controller processing (instance → group → project)
+- `job_assigned`: Final assignment to specific runner
+- `job_running`: Duration of Runner execution phase
+
+The architecture supports KAS streaming spans directly to Workhorse → DIP.
+
+**Open question**: Should the `job_running` KAS span be the parent of the Runner's `job_execution` span? This would
+create a clear hierarchy where Job Router spans wrap Runner spans, but requires KAS to pass its `span_id` to the
+Runner as the `parent_span_id`.
+
+### Phase 3: Rails integration
+
+Rails will emit a `job_lifecycle` span that wraps the job from pending state to completion. This becomes the true
+root span, with Job Router and Runner spans as children.
+
+**Rails spans**:
+
+- `job_lifecycle`: Job duration from `pending` to final state (`success`, `failed`, `canceled`)
+- `job_wrap_up`: Post-execution processing (status updates, downstream triggers)
+
+**Implementation approach**:
+
+Rails already has OpenTelemetry instrumentation. The `job_lifecycle` span would be created when the job becomes
+pending (when trace context is initialized) and completed when the job reaches a terminal state. The `trace_id`
+is passed to the Runner in the job payload, ensuring all spans share the same trace.
+
+### Phase 4: Self-Managed and Dedicated deployment
+
+The MVC targets GitLab.com using the existing company-wide DIP instance. Extending to Dedicated and Self-Managed
+requires deploying DIP components (ingesters, NATS, enrichers, exporters) in those environments:
+
+- **Dedicated**: Requires adding DIP components into
+  [GET](https://gitlab.com/gitlab-com/gl-infra/gitlab-environment-toolkit)/[Instrumentor](https://gitlab.com/gitlab-com/gl-infra/gitlab-dedicated/instrumentor)
+  to spin up DIP for each Dedicated instance.
+- **Self-Managed**: DIP components will not be shipped into Omnibus. Self-managed deployment depends on
+  [OAK (Omnibus Alternative Kit) delivery](/handbook/engineering/architecture/design-documents/selfmanaged_segmentation/)
+  which enables faster shipping of these components and/or reuse of existing deployment tooling from GitLab.com.
+
+Related work is tracked under the [PREP work item](https://gitlab.com/gitlab-org/architecture/readiness/-/work_items/13).
+
+### Phase 5: Aggregated metrics for alerting
 
 To enable automated alerting on metric deviations (a stated goal), we'll need pre-aggregated data in ClickHouse.
 The MVC stores raw telemetry rows, which works for ad-hoc queries but doesn't scale for continuous alert evaluation.
@@ -1072,7 +1123,9 @@ for reference patterns if this becomes a requirement.
 
 This aggregation strategy will be designed in detail when we implement the alerting goal post-MVC.
 
-### CI job log correlation
+### Other future enhancements
+
+#### CI job log correlation
 
 The trace context (`trace_id`, `span_id`) included in telemetry spans enables future correlation with CI job logs.
 OTLP defines three observability signals: **traces** (what we're building), **logs**, and **metrics**.
@@ -1100,50 +1153,41 @@ This correlation is a natural extension once CI job logs are ingested into an OT
 
 ## Open Questions
 
-The following questions (non-exhaustive) need team discussion before finalizing the design:
+The following questions (non-exhaustive) need team discussion before finalizing the design.
 
-1. **CI Function limit per job**: Is there an existing limit on the number of CI Functions that can be executed as
-   part of a job? If not, should we introduce one?
+### Runner Core
 
-1. **Clock synchronization**: CI Functions can be delegated to step runners executing on different hosts with
-   potentially different system clocks.
-   This affects absolute timestamps (start/finish times), so we should define a way to synchronize the clocks -
-   for example clock skew estimation at request time (simplest),
+1. **CI Function limit per job** (MVC): Is there an existing limit on the number of CI Functions that can be
+   executed as part of a job? If not, should we introduce one?
+
+1. **Clock synchronization** (MVC): CI Functions can be delegated to step runners executing on different hosts with
+   potentially different system clocks. This affects absolute timestamps (start/finish times), so we should define a
+   way to synchronize the clocks - for example clock skew estimation at request time (simplest),
    or [Hybrid Logical Clocks](https://sergeiturukin.com/2017/06/26/hybrid-logical-clocks.html) (more robust).
 
-1. **Runner implementation approach**: How should telemetry collection integrate with existing Runner code?
+1. **Runner implementation approach** (MVC): How should telemetry collection integrate with existing Runner code?
    The Runner already tracks section timing for trace output (`common/build_section.go`). Key decisions:
    - Extend existing section tracking vs. separate telemetry collection
    - Which OpenTelemetry Go packages to use (`go.opentelemetry.io/otel` vs. manual span construction)
-   - Memory management for span accumulation during long-running jobs (non-issue
-     if using gRPC streaming)
+   - Memory management for span accumulation during long-running jobs (non-issue if using gRPC streaming)
    - Custom executor support: Where should telemetry submission code live to prevent custom executors
      from pushing arbitrary data? (The code should be in the Runner core, not executor-controlled)
 
-1. **Job Router telemetry**: The [Job Router](/handbook/engineering/architecture/design-documents/runner_job_router/)
-   (KAS Job Router Module) streams its own spans directly to Workhorse (same pattern as Runner).
+1. **Capability fingerprint as telemetry metadata** (Phase 2): The
+   [Job Router](/handbook/engineering/architecture/design-documents/runner_job_router/#capability-fingerprinting)
+   uses capability fingerprinting - a stable hash identifying job-runner compatibility factors (tags, runner type,
+   protected status, project access).
 
-   Job Router spans would capture the [job state transitions](/handbook/engineering/architecture/design-documents/runner_job_router/#phase-3-full-job-orchestration):
-   - `job_pending`: Time waiting in queue
-   - `job_routing`: Capability fingerprint matching and runner selection
-   - `job_admitted`: Admission controller processing (instance → group → project)
-   - `job_assigned`: Final assignment to specific runner
-   - `job_running`: Duration of Runner execution phase
+   Should we capture `capability_fingerprint` as a span attribute? This would enable queries like:
+   - "Which capability groups have slow cache restores?"
+   - "What's the average queue time per capability fingerprint?"
+   - "Are certain runner configurations consistently slower?"
 
-   While detailed Job Router telemetry is out of scope for the initial design, the architecture supports
-   KAS streaming spans directly to Workhorse → DIP.
+   The fingerprint is available from GitLab's runner check endpoint and GraphQL APIs, so it could be included
+   in the job payload passed to the Runner.
 
-1. **Data Insights Platform deployment**: The design uses DIP for telemetry ingestion. Open considerations:
-   - Self-Managed and Dedicated deployment approach still being finalized
-   - Will require setting up and/or productionizing a new DIP instance for this effort
-   - **Timeline commitment needed**: DIP is on the critical path for this feature. We need to align with the
-     Platform Insights team on timeline and capacity for supporting this use case.
-
-   Note: User authentication is handled by Workhorse before forwarding to DIP, so DIP receives pre-authenticated
-   traffic and does not need its own authentication layer for this use case.
-
-1. **Resource usage metrics**: Should we capture resource consumption (CPU, memory, disk I/O) at the job level
-   and/or per span? This would enable answering questions like:
+1. **Resource usage metrics** (post-MVC): Should we capture resource consumption (CPU, memory, disk I/O) at the job
+   level and/or per span? This would enable answering questions like:
    - Which jobs are CPU-bound vs. I/O-bound?
    - Which jobs would benefit from larger instance types?
    - Are there resource-intensive spans that could be optimized?
@@ -1170,16 +1214,16 @@ The following questions (non-exhaustive) need team discussion before finalizing 
    - Not all executors can easily measure these (Docker executor vs. shell executor)
    - Impact on payload size and storage costs
 
-1. **Capability fingerprint as telemetry metadata**: The [Job Router](/handbook/engineering/architecture/design-documents/runner_job_router/#capability-fingerprinting)
-   uses capability fingerprinting - a stable hash identifying job-runner compatibility factors (tags, runner type, protected status, project access).
+### Platform Insights
 
-   Should we capture `capability_fingerprint` as a span attribute? This would enable queries like:
-   - "Which capability groups have slow cache restores?"
-   - "What's the average queue time per capability fingerprint?"
-   - "Are certain runner configurations consistently slower?"
+1. **Data Insights Platform timeline** (MVC): DIP is on the critical path for this feature. The MVC uses the existing
+   company-wide DIP instance with OTEL Ingester and ClickHouse Exporter. We need to align with the Platform Insights
+   team on timeline and capacity for supporting this use case.
 
-   The fingerprint is available from GitLab's runner check endpoint and GraphQL APIs, so it could be included
-   in the job payload passed to the Runner.
+   Note: User authentication is handled by Workhorse before forwarding to DIP, so DIP receives pre-authenticated
+   traffic and does not need its own authentication layer for this use case.
+
+   For Self-Managed and Dedicated deployment approach, see [Phase 4](#phase-4-self-managed-and-dedicated-deployment).
 
 ## References
 
@@ -1187,6 +1231,7 @@ The following questions (non-exhaustive) need team discussion before finalizing 
 - Related: [Pipeline Insights epic #11835](https://gitlab.com/groups/gitlab-org/-/epics/11835)
 - [GitLab Runner Job Router](/handbook/engineering/architecture/design-documents/runner_job_router/) - KAS-based intelligent job routing with capability fingerprinting
 - [Data Insights Platform](/handbook/engineering/architecture/design-documents/data_insights_platform/)
+- [Self-Managed Segmentation (OAK)](/handbook/engineering/architecture/design-documents/selfmanaged_segmentation/) - Omnibus Alternative Kit for self-managed deployment
 - [OTEL Ingester](https://gitlab.com/gitlab-org/opstrace/opstrace/-/tree/main/go/cmd/tracing) (GitLab Observability)
 - [ClickHouse Exporter](https://gitlab.com/gitlab-org/opstrace/opstrace/-/blob/main/go/pkg/otel/exporter/gitlabobservabilityexporter/exporter_traces.go) (GitLab Observability)
 
