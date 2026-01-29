@@ -163,7 +163,7 @@ sequenceDiagram
     Enricher->>Enricher: Denormalize spans to rows
     Enricher->>NATS: Publish enriched events
     NATS->>Exporter: Consume enriched events
-    Exporter->>CH: Insert into ci_finished_builds_telemetry
+    Exporter->>CH: Insert into ci_job_telemetry_spans
 ```
 
 **Why gRPC streaming**:
@@ -201,7 +201,7 @@ The MVC focuses on establishing the core telemetry pipeline for GitLab.com:
 1. **gRPC streaming endpoint**: Implement the Workhorse endpoint for receiving OTLP spans from Runner
 1. **DIP pipeline**: Set up and configure a new Data Insights Platform instance to ingest, enrich,
    and store spans in ClickHouse
-1. **ClickHouse schema**: Create `ci_finished_builds_telemetry` table with core columns
+1. **ClickHouse schema**: Create `ci_job_telemetry_spans` table with core columns
 1. **Internal dashboards**: Enable the DevExp team (Customer 0) to build Grafana dashboards for GitLab.com CI/CD performance
 
 **MVC explicitly excludes**:
@@ -232,7 +232,7 @@ This initiative requires coordination across multiple teams. MVC work items can 
 | **Runner Core** (Verify)         | [Instrument Runner to collect and stream telemetry spans](https://gitlab.com/gitlab-com/content-sites/handbook/-/merge_requests/17980#note_3022842795)                  | Yes (MVC)    | Design phase             |
 | **Platform Insights**            | [DIP instance setup and integration](https://gitlab.com/gitlab-com/content-sites/handbook/-/merge_requests/17980#note_3024525358) (OTEL Ingester, ClickHouse Exporter)  | Yes (MVC)    | Needs timeline alignment |
 | **CI Platform** (Verify)         | gRPC streaming endpoint implementation (Workhorse)                                                                                                                      | Yes (MVC)    | Not started              |
-| **CI Platform** (Verify)         | Enricher configuration (transforming OTLP spans into the `ci_finished_builds_telemetry` schema)                                                                         | Yes (MVC)    | Not started              |
+| **CI Platform** (Verify)         | Enricher configuration (transforming OTLP spans into the `ci_job_telemetry_spans` schema)                                                                         | Yes (MVC)    | Not started              |
 | **Runner Core** (Verify)         | [Job Router telemetry integration](#phase-2-job-router-telemetry)                                                                                                       | No (Phase 2) | Future                   |
 | **Pipeline Execution** (Verify)  | [Rails job lifecycle telemetry](#phase-3-rails-integration)                                                                                                             | No (Phase 3) | Future                   |
 | **Distribution**                 | [Self-Managed/Dedicated DIP packaging](#phase-4-self-managed-and-dedicated-deployment)                                                                                  | No (Phase 4) | Future                   |
@@ -435,7 +435,7 @@ and keeps the schema simple (one row = one resource operation).
 ### ClickHouse schema
 
 ```sql
-CREATE TABLE ci_finished_builds_telemetry
+CREATE TABLE ci_job_telemetry_spans
 (
     build_id UInt64 CODEC(DoubleDelta, LZ4) DEFAULT 0,
     project_id UInt64 CODEC(DoubleDelta, LZ4) DEFAULT 0,
@@ -557,7 +557,7 @@ components, reusing existing infrastructure from GitLab Observability:
 
    Enriched events are published back to NATS.
 
-1. **ClickHouse Exporter**: Consumes enriched events from NATS and inserts into the `ci_finished_builds_telemetry` table.
+1. **ClickHouse Exporter**: Consumes enriched events from NATS and inserts into the `ci_job_telemetry_spans` table.
    Based on the existing [GitLab Observability exporter](https://gitlab.com/gitlab-org/opstrace/opstrace/-/blob/main/go/pkg/otel/exporter/gitlabobservabilityexporter/exporter_traces.go).
 
 **Benefits of this approach**:
@@ -682,7 +682,7 @@ Field mapping:
 **3. ClickHouse Exporter inserts multiple rows:**
 
 ```sql
-INSERT INTO ci_finished_builds_telemetry
+INSERT INTO ci_job_telemetry_spans
   (build_id, project_id, runner_id, runner_manager_system_xid,
    trace_id, span_id, parent_span_id, span_name, status,
    start_time, duration_ms, retry_count,
