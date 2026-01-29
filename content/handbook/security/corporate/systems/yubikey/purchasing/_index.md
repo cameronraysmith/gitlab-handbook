@@ -11,8 +11,6 @@ Any team member (any division) can request a YubiKey as an alternative to using 
 
 ### Self Service Order
 
->**IMPORTANT**: As of 11/2025, we are experiencing procurement issues for YubiKeys across all regions. If you urgently require a Yubikey, please self-procure one via official resellers and expense it via Navan. If you have any questions or concerns, reach out via #it_help.
-
 You can self service order a primary YubiKey using the following process. We will be iterating on ordering backup keys in the near future.
 
 If you would like a replacement YubiKey or a new YubiKey for the first time, verify that your country is the list of [supported countries](#countries). If your country in the list of [Unsupported Countries](#unsupported-countries) or you have questions, please ask in `#it_help` for guidance.
@@ -82,7 +80,7 @@ This simply provides versatility. Since the authenticator is registered on the s
 - Recommended as backup key due to its versatility.
 - Can be put on a keychain and inserted or removed as needed.
 - Can be left in your monitor port or docking station if your laptop is not reachable at your desk. You may need a USB-A key if you have an older monitor without USB-C ports. A small docking station or adapter may be better in some cases.
-- NFC supports wireless authentication with recent [iPhone](/handbook/security/guides/yubikey/2fa/ios) and many [Android](/handbook/security/guides/yubikey/2fa/android) devices (if it supports tap payments, it should support YubiKey NFC).
+- NFC supports wireless authentication with recent [iPhone](/handbook/security/corporate/systems/yubikey/2fa/ios/) and many [Android](/handbook/security/corporate/systems/yubikey/2fa/android) devices (if it supports tap payments, it should support YubiKey NFC).
 
 <img src="/images/security/corporate/systems/yubikey/yubikey-nfc-port.jpg" alt="YubiKey NFC Port" style="border: 1px #888 solid; padding: 3px;" /><br />
 
@@ -136,6 +134,7 @@ The following countries have standard shipping rates and will arrive in 1-2 week
 - Hungary (HU)
 - Ireland (IE)
 - Israel (IL)
+- India (IN)
 - Italy (IT)
 - Lithuania (LT)
 - Luxembourg (LU)
@@ -164,6 +163,10 @@ The following countries have higher shipping costs due to regional logistics fac
 - Singapore (SG)
 - Taiwan (TW)
 
+##### Note on India
+
+Although shipping to India (IN) is supported, expect longer shipping times and delays in shipping notifications.
+
 #### Unsupported Countries
 
 Due to shipping provider support, we do not have standard processes to ship to the following countries. This list of countries represents a very small percentage of team members.
@@ -178,7 +181,6 @@ For some countries, we may ask team members if they use a proxy package/parcel s
 - Costa Rica (CR)
 - Ecuador (EC)
 - Egypt (EG)
-- India (IN)
 - Kenya (KE)
 - Morocco (MA)
 - Moldova (MD)
