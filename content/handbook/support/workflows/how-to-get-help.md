@@ -158,6 +158,45 @@ Use the following repositories and resources for identifying similar issues or r
    - Use Duo Chat on the issue to identify any further details/context you should share additionally. You can use a prompt like this:
      > This issue is a request for help from the customer support team to Engineering. Identify any context that has not been shared, but that would be useful for Engineering to help provide a solution for this issue.
 
+#### Preventing Auto-Closure While Awaiting Customer Response
+
+If you are waiting on a response from the customer and need to prevent the RFH issue from auto-closing due to inactivity, manually apply the following label: **`RFH::Awaiting Customer Response`**
+
+**When to use this label:**
+
+- You have asked the customer for additional information or clarification
+- You are waiting for the customer to test a proposed solution or workaround
+- You need customer input before you can proceed with the investigation
+- The issue cannot progress without customer action
+
+#### Closing: Document and Knowledge Share
+
+When closing an RFH issue, ensure you complete the following required actions:
+
+##### 1. Add Closure Comment and Label
+
+Add a comment explaining why the issue is being closed, and apply the appropriate closure reason label:
+
+- `Closed::Bug Fixed` – The issue was resolved with a bug fix
+- `Closed::Workaround` – A workaround was provided to resolve the issue
+- `Closed::Other Request` – A related feature request or bug report was created in a public tracker, and tracking continues there
+- `Closed::Moved to Public Issue` – The issue was moved to a public tracker for continued tracking
+- `Closed::No Solution` – No workaround or resolution was found
+- `Closed::Insufficient Information` – The RFH could not be acted on due to missing details, or the customer did not respond
+- `Closed::Documentation` – Existing documentation was not followed
+- `Closed::Out of Scope` – The request was determined to be out of scope for support
+
+##### 2. Update Documentation (If Applicable)
+
+Consider whether the solution or information contained within the issue can be used to update the GitLab documentation:
+
+- If you **have updated** the GitLab documentation, add the label `documentation::created` and link the merge request
+- If documentation **should be updated** but you haven't done so, add the label `documentation::candidate` and create a GitLab issue to update the relevant documentation
+
+##### 3. Complete Retrospective (If Applicable)
+
+If the RFH requires a retrospective, ensure it is completed as noted in the [RFH ReadMe](https://gitlab.com/gitlab-com/request-for-help/-/tree/main#retrospectives) before closing the issue.
+
 #### Tips on getting timely responses
 
 1. Review the Opening a request for help to ensure all steps were covered.
