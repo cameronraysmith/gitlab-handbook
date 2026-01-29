@@ -50,8 +50,8 @@ Regional Champions are available to provide expert guidance on positioning Succe
 
 ##### Regional contacts
 
-- **EMEA**: {{< member-by-gitlab "jesswang_gitlab" >}}, {{< member-by-gitlab "pmeresanu" >}}, {{< member-by-gitlab "pzapf" >}}, {{< member-by-gitlab "KBilsborough" >}}, {{< member-by-gitlab "jaycooney" >}}, {{< member-by-gitlab "mkuswaya" >}}, {{< member-by-gitlab "amycwalker" >}}, {{< member-by-gitlab "kgoossens" >}}
-- **AMER**: {{< member-by-gitlab "sophie" >}}
+- **EMEA**: {{< member-by-gitlab "pmeresanu" >}}, {{< member-by-gitlab "pzapf" >}}, {{< member-by-gitlab "jaycooney" >}}, {{< member-by-gitlab "mkuswaya" >}}, {{< member-by-gitlab "amycwalker" >}}, {{< member-by-gitlab "kgoossens" >}}
+- **AMER**: {{< member-by-gitlab "sophie" >}}, {{< member-by-gitlab "conleyr" >}}, {{< member-by-gitlab "adam.jensen.gitlab" >}}, {{< member-by-gitlab "guillene" >}}
 - **APJ**: {{< member-by-gitlab "Jianchengwudavid" >}}
 
 ### Success Tier Customer Onboarding
