@@ -37,12 +37,12 @@ The process for a handover is:
 
      ```plaintext
      :ticket: TICKET(S):
-       - Tickets currently in queue: NUM?BER_OF_TICKETS
+       - Tickets currently in queue: NUMBER_OF_TICKETS
        - Tickets needing assistance:
          - List
          - Of
          - Tickets
-     :red_circle: OTHER ITEM(S) NEEDING ASSISTANCE, ATTENTION OR FOLLOW-UP
+     :red_circle: OTHER ITEM(S) NEEDING ASSISTANCE, ATTENTION, OR FOLLOW-UP
        - List
        - If
        - Items
