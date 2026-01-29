@@ -59,8 +59,6 @@ Based on Strategic investment:
 | **5-10** | Fix - Schedule for appropriate milestone based on score (higher = sooner) |
 | **0-4** | Close - Close as "Won't Do" with explanation |
 
-We can adjust this to be more aggressive after a first round of triage and trying it out with bugs open in the current milestone.
-
 ---
 
 ## Scenario
