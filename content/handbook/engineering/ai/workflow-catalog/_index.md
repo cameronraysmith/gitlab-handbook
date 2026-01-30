@@ -51,6 +51,19 @@ DRI responsibilities:
 5. Keep delivery dates and issue statuses current
 6. Coordinate with other DRIs when work spans multiple epics
 
+### How we handle requests for help
+
+When a customer is experiencing an issue with the catalog, our support team will
+raise a [request for help](https://gitlab.com/gitlab-com/request-for-help).
+If you wish to raise a request for help please read [this readme](https://gitlab.com/gitlab-com/request-for-help#please-read-the-following-before-submiting-a-request-for-help-to-the-gitlab-development-team-sections) for instructions on how and when to do so.
+
+To handle requests for help in a timely manner without distracting the whole team, we nominate a goalkeeper for each milestone.
+The goalkeeper is responsible for ensuring that incoming requests, questions, and issues are triaged and directed to the appropriate people or teams.
+
+Each milestone, we assign a new goalkeeper and open a goalkeeping issue.
+
+You can find more information in the [issue template](https://gitlab.com/gitlab-org/ai-powered/workflow-catalog/team-tasks/-/blob/main/.gitlab/issue_templates/goalkeeper.md).
+
 ### Communication
 
 The Workflow Catalog Team communicates based on the following guidelines:
