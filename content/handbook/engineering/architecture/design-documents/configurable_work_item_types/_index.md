@@ -255,6 +255,10 @@ In future iterations, we may introduce additional restrictions between Premium a
 
    See the [Frontend metadata provider pattern](#frontend-metadata-provider-pattern) section for details on how this pattern works and its benefits.
 
+1. [Remove all link restrictions between work item types](https://gitlab.com/gitlab-org/gitlab/-/issues/581932#note_3019673313).
+
+   Any work item type should be able to link to any other type with relationships like "Blocked by / Blocks" and "Related to". This decision applies to linked items only, not child items (hierarchy).
+
 ## Resources
 
 1. [Top level epic for this initiative](https://gitlab.com/groups/gitlab-org/-/epics/9365)
