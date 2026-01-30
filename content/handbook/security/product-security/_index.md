@@ -63,6 +63,8 @@ Each team uses a standardized naming convention :
 - **Data Security**: ~"Data Security Team"
 - **Vulnerability Management**: ~"Vulnerability Management Team"
 - **Product Security Engineering**: ~"Product Security Engineering"
-- **Security Platforms & Architecturee**: ~"Security-Platforms-Architecture Team"
+- **Security Platforms & Architecture**: ~"Security-Platforms-Architecture Team"
+- **Security Research**: ~"Security Research Team"
+- **Security Architecture**: ~"Security Architecture Team"
 
 Multiple team labels can be applied to issues requiring collaboration
