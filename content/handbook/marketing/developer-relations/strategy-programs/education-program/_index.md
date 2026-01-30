@@ -5,8 +5,7 @@ description: "Learn about the GitLab for Education program from GitLab's Strateg
 
 ## Overview
 
-The GitLab for Education program provides complimentary GitLab Ultimate licenses with unlimited seats to qualifying educational institutions around the globe.
-This program enables institutions to equip their educators, researchers, and students with GitLab's best offering to teach, learn, and research using modern industry-standard DevSecOps practices.
+The GitLab for Education program enables institutions to equip their educators, researchers, and students with GitLab's best offering to teach, learn, and research using modern industry-standard DevSecOps practices. The program provides complimentary GitLab Ultimate licenses with unlimited seats to qualifying educational institutions around the globe.
 
 ## Program goals
 
@@ -40,7 +39,7 @@ Qualifying institutions must be:
 * Grant degrees, diplomas, or certificates
 * Primary purpose of teaching
 
-Note: We approve exceptions for notable educational programs on a case-by-case basis. Contact us at education@gitlab.com.
+Note: We approve exceptions for other educational programs on a case-by-case basis. Contact us at education@gitlab.com.
 
 ### Applicant criteria
 
@@ -86,9 +85,9 @@ GitLab does not issue licenses to institutions in China. Contact [JiHu](https://
 
 ### Team
 
-Strategy Programs team led by [@ihuerga](https://gitlab.com/ihuerga)
+Strategy Programs team lead: [@ihuerga](https://gitlab.com/ihuerga)
 
-GitLab for Education program DRI: [@daniel-murphy](https://gitlab.com/daniel-murphy)
+GitLab for Education program DRI: [@rburns](https://gitlab.com/rodburns-gitlab)
 
 ### Program manager responsibilities
 
@@ -132,7 +131,7 @@ GitLab for Education program DRI: [@daniel-murphy](https://gitlab.com/daniel-mur
 **For program-related questions** (eligibility, application status, program policies):
 
 * Email: `education@gitlab.com`
-  * Automatically opens a new confidential issue via GitLab Service Desk
+  * Automatically opens a new confidential issue in GitLab Service Desk
   * Issues are triaged by the Strategy Programs team
   * Response time SLO: 3 business days
 
@@ -142,7 +141,7 @@ GitLab for Education program DRI: [@daniel-murphy](https://gitlab.com/daniel-mur
 
 **For GitLab internal inquiries** (supporting GitLab for Education program customers and program work):
 
-* Slack: `#community-programs`
+* Slack: `#strategy-programs`
 * GitLab: [GitLab for Education Program project](https://gitlab.com/gitlab-org/developer-relations/strategy-programs/education/gitlab-for-education-program) on `gitlab-org`
 
 ### Links
@@ -161,7 +160,7 @@ GitLab for Education program DRI: [@daniel-murphy](https://gitlab.com/daniel-mur
 
 ### General workflows
 
-[Link to general workflows of Strategy Programs for things like outreach, emails, social media, etc. - page TBD]
+See [Program Resources and Workflows](/handbook/marketing/developer-relations/strategy-programs/program-resources/)
 
 ### Support
 
@@ -175,11 +174,11 @@ The Strategy Programs team uses GitLab issues and labels to manage all education
 
 **Note:** When GitLab team members email `education@gitlab.com` to open issue tickets on behalf of members, replies to the issue will go to the team member and not to the program member.
 
-### Add-ons and upsells
+### Add-ons
 
-* Inquiries on add-ons (including GitLab Duo and Support) are handled by the program DRI
-* Program DRI searches SFDC for an existing Sales team member on the customer account or connects with the PubSec team
-* All discounts and add-ons are sales-assisted and are at the discretion of the Sales team
+* Inquiries on add-ons (including GitLab Duo and Support) are handled by the program PMs.
+* EDU members can request DAP self-hosted for free to members using GitLab self-managed. PMs will process this quote (100% discount) directly.
+* All other discounts and add-ons are sales-assisted and are at the discretion of the Sales team. Program DRI should contact the "Account Owner" assigned in the customer account in SFDC (if not assigned, connect with the PubSec team).
 * Once a purchased add-on is attached to the customer account their next renewal must be a manual quote. The customer cannot self-service their renewal with a GitLab for Education program coupon code.
 
 ## FAQ
