@@ -44,6 +44,7 @@ We currently manage all sections within Zendesk itself.
   - Under the [About GitLab Support](https://support.gitlab.com/hc/en-us/categories/19831379587100-About-GitLab-Support) category:
     - [Support Pages](https://support.gitlab.com/hc/en-us/sections/360004459140)
   - Under the [Knowledge articles](https://support.gitlab.com/hc/en-us/categories/360002276159-Knowledge-Articles) category:
+    - [R&D RPM](https://support.gitlab.com/hc/en-us/sections/25192479183388-R-D-TPM)
     - [CI/CD Pipeline & Runner](https://support.gitlab.com/hc/en-us/sections/19926474845852-CI-CD-Pipeline-Runner)
     - [Migrations](https://support.gitlab.com/hc/en-us/sections/19926477110044-Migrations)
     - [Support Pages](https://support.gitlab.com/hc/en-us/sections/360004459140-Support-Pages)
@@ -62,6 +63,7 @@ We currently manage all sections within Zendesk itself.
   - Under the [About GitLab Support](https://federal-support.gitlab.com/hc/en-us/categories/37060125978004-About-GitLab-Support)
     - [Support Pages](https://federal-support.gitlab.com/hc/en-us/sections/10593044624020)
   - Under the [Knowledge articles](https://support.gitlab.com/hc/en-us/categories/360002276159-Knowledge-Articles)
+    - [R&D RPM](https://federal-support.gitlab.com/hc/en-us/sections/45829936967700-R-D-TPM)
     - [Upgrades](https://federal-support.gitlab.com/hc/en-us/sections/37233572862356-Upgrades)
     - [Support Pages](https://federal-support.gitlab.com/hc/en-us/sections/10593044624020-Support-Pages)
     - [CI/CD Pipeline & Runner](https://federal-support.gitlab.com/hc/en-us/sections/37233605456788-CI-CD-Pipeline-Runner)
