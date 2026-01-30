@@ -1209,6 +1209,34 @@ This would enable:
 This correlation is a natural extension once CI job logs are ingested into an OTLP-compatible system.
 
 #### AI agent integration
+
+The MVC establishes the data foundation for AI-powered CI/CD optimization. The telemetry stored in ClickHouse
+enables several integration paths for AI agents:
+
+**MVC capabilities**:
+
+- Direct ClickHouse queries via SQL-capable agents
+- Grafana dashboard data as context for analysis
+- Raw telemetry data for pattern detection and anomaly identification
+
+**Post-MVC integration options**:
+
+1. **GLQL integration**: Extend [GitLab Query Language](https://docs.gitlab.com/ee/api/graphql/custom_emoji.html) to
+   support ClickHouse CI telemetry queries. This would enable the Duo Analytics agent to answer questions like
+   "Which pipelines have the slowest cache restore times?" using natural language.
+
+2. **Dedicated API**: Build a REST/GraphQL API for CI telemetry that AI agents can call directly,
+   with pre-built query patterns for common optimization questions.
+
+3. **Specialized CI optimization agent**: A purpose-built agent that understands the telemetry schema and can:
+   - Identify pipeline bottlenecks and suggest parallelization
+   - Detect cache configuration issues (low hit rates, oversized caches)
+   - Recommend runner sizing based on resource usage patterns
+   - Alert on performance regressions with root cause analysis
+
+The path to GLQL integration depends on extending GLQL to query ClickHouse data sources (currently GLQL queries PostgreSQL).
+This architectural decision should be coordinated with the Analytics and AI teams.
+
 ## Open Questions
 
 The following questions (non-exhaustive) need team discussion before finalizing the design.
