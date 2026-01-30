@@ -39,8 +39,29 @@ CI Functions are the unified abstraction for all timed operations within a job, 
 This telemetry system captures timing and metadata for any CI Function type,
 providing a foundation for comprehensive CI/CD observability regardless of how jobs are defined.
 
-GitLab stores this data and syncs it to ClickHouse through the existing `ClickHouse::CiFinishedBuildsSyncWorker`.
-This enables teams to analyze CI/CD performance trends and identify bottlenecks without manually parsing job logs.
+## Key Dependencies
+
+This section summarizes the components required for CI Job Telemetry and their current status.
+
+### Component availability
+
+| Component | Owner | Status | Timeline | Notes |
+|-----------|-------|--------|----------|-------|
+| Data Insights Platform (DIP) | Platform Insights | Production-ready | Available | Powering Usage Billing for DAP |
+| OTEL Ingester | Platform Insights | Exists | Available | From [GitLab Observability](https://gitlab.com/gitlab-org/opstrace/opstrace/-/tree/main/go/cmd/tracing) |
+| ClickHouse Exporter | Platform Insights | Exists | Available | From [GitLab Observability](https://gitlab.com/gitlab-org/opstrace/opstrace/-/blob/main/go/pkg/otel/exporter/gitlabobservabilityexporter/exporter_traces.go) |
+| Company-wide DIP instance | Platform Insights | Needs setup | TBD | [Proposal MR](https://gitlab.com/gitlab-com/gl-infra/readiness/-/merge_requests/248) |
+| Workhorse gRPC endpoint | CI Platform | Not started | ~3 weeks | New development |
+| Runner instrumentation | Runner Core | Design phase | TBD | New development |
+| Enricher | CI Platform | Not started | ~2 weeks | Configure existing DIP component for OTLP→ClickHouse mapping |
+
+### MVC timeline constraints
+
+- **Target**: GitLab.com only (no Self-Managed or Dedicated)
+- **Blocking dependency**: Platform Insights capacity for DIP instance setup and integration
+- **Post-MVC**: Self-Managed depends on [OAK](/handbook/engineering/architecture/design-documents/selfmanaged_segmentation/) delivery; Dedicated requires GET/Instrumentor integration
+
+See [Cross-Team Dependencies](#cross-team-dependencies-todo) for detailed breakdown and [Phase 4](#phase-4-self-managed-and-dedicated-deployment) for Self-Managed/Dedicated deployment approach.
 
 ## Motivation
 
@@ -253,6 +274,40 @@ This initiative requires coordination across multiple teams. MVC work items can 
 - Platform Insights team capacity and timeline for DIP setup and integration
 - Workhorse team guidance for CI Platform's gRPC endpoint implementation
 - Runner Core team coordination for telemetry instrumentation implementation
+
+## Cost Estimation (GitLab.com)
+
+### Assumptions
+
+| Parameter | Value | Notes |
+|-----------|-------|-------|
+| Jobs per day | 7,200,000 | GitLab.com estimate |
+| Spans per job | 8 | Average (not all jobs have all stages) |
+| Bytes per span (uncompressed) | ~500 | Fixed columns + variable metadata |
+| Compression ratio | ~3x | LZ4 compression |
+| Bytes per span (compressed) | ~170 | After compression |
+| Retention period | 180 days | 6 months |
+
+### Storage calculation
+
+| Metric | Calculation | Result |
+|--------|-------------|--------|
+| Daily spans | 7.2M jobs × 8 spans | 57.6M spans/day |
+| Daily storage | 57.6M × 170 bytes | ~9.8 GB/day |
+| Total storage | 9.8 GB × 180 days | **~1.8 TB** |
+
+### Cost breakdown
+
+| Component | Estimate | Notes |
+|-----------|----------|-------|
+| ClickHouse storage | ~$40/month | 1.8 TB at $22/TB/month |
+| Ingestion compute | Shared | Existing DIP instance |
+| Query compute | Shared | Existing DIP instance |
+| Data ingress | Free | Runners, Workhorse, and DIP all on GCP |
+| Data egress | ~$1/month | 30 GB inter-region at $0.036/GB (dashboard queries) |
+
+Cost assumes CI telemetry shares the existing company-wide DIP ClickHouse instance, so incremental cost is storage and egress only.
+See [pricing calculator](https://clickhouse.com/pricing?plan=enterprise&provider=gcp&region=gcp-us-east1&useCase=observability&hours=24&computeMinSize=8&computeMaxSize=8&replicas=3&storage=1800GB&storageCompressed=true&backupFrequency=24&backupRetention=30&estimateBackup=true&fullBackup=1.8TB&incrementalBackup=18GB&transfers[0][type]=inter-region&transfers[0][value]=30GB&transfers[0][region]=gcp-us-central1) for detailed assumptions (ClickHouse Cloud Enterprise, GCP).
 
 ## Design and implementation details
 
@@ -1153,6 +1208,7 @@ This would enable:
 
 This correlation is a natural extension once CI job logs are ingested into an OTLP-compatible system.
 
+#### AI agent integration
 ## Open Questions
 
 The following questions (non-exhaustive) need team discussion before finalizing the design.
