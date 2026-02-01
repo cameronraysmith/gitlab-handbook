@@ -11,6 +11,8 @@ to keep team aligned.
 They are version controlled documents that are constantly updated with new insights and knowledge,
 after every iteration, to become even more useful with time.
 
+For internal design documents and additional resources, see the [internal design documents](https://internal.gitlab.com/handbook/engineering/architecture/).
+
 ## Contributing
 
 At GitLab, everyone can contribute, including to our design documents. If you would like to contribute to any of these documents, feel free to:
