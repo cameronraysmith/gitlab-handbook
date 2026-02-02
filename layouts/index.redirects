@@ -316,3 +316,8 @@ handbook/company/culture/inclusion/tmrg-gitlab-women/ /handbook/company/culture/
 
 # Andrew Newdigate DE page moved to infrastructure-platforms - remove 2026-07-22
 /handbook/engineering/infrastructure/team/dei/ /handbook/engineering/infrastructure-platforms/andrew-newdigate/ 301
+
+# Runway team page moved to gitlab-delivery - remove 2026-07-26
+/handbook/engineering/infrastructure/team/runway/ /handbook/engineering/infrastructure-platforms/gitlab-delivery/runway/ 301
+/handbook/engineering/infrastructure/team/runway/* /handbook/engineering/infrastructure-platforms/gitlab-delivery/runway/:splat 301
+
