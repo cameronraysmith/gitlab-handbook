@@ -48,17 +48,16 @@ This section summarizes the components required for CI Job Telemetry and their c
 | Component | Owner | Status | Timeline | Notes |
 |-----------|-------|--------|----------|-------|
 | Data Insights Platform (DIP) | Platform Insights | Production-ready | Available | Powering Usage Billing for DAP |
-| OTEL Ingester | Platform Insights | [Needs development](https://gitlab.com/gitlab-org/analytics-section/platform-insights/core/-/issues/124) | ~3 weeks | Extend for CI telemetry ingestion |
-| ClickHouse Exporter | Platform Insights | [Needs development](https://gitlab.com/gitlab-org/analytics-section/platform-insights/core/-/issues/124) | ~3 weeks | Extend for CI telemetry export |
-| Company-wide DIP instance | Platform Insights | Needs enablement | ~3 weeks | Enable for CI telemetry (can be done in parallel with development) ([Proposal MR](https://gitlab.com/gitlab-com/gl-infra/readiness/-/merge_requests/248)) |
+| OTEL Ingester | Platform Insights | [Needs development](https://gitlab.com/gitlab-org/analytics-section/platform-insights/core/-/issues/124) | ~3 weeks from prioritization | Extend for CI telemetry ingestion |
+| CI Telemetry Exporter | Platform Insights | Not started | ~3 weeks from prioritization | New exporter in [PI core](https://gitlab.com/gitlab-org/analytics-section/platform-insights/core) following [billing exporter pattern](https://gitlab.com/gitlab-org/analytics-section/platform-insights/core/-/tree/main/pkg/snowplow/exporter/billing) |
+| Company-wide DIP instance | Platform Insights | Needs enablement | ~3 weeks from prioritization | Enable for CI telemetry (can be done in parallel with development) ([Proposal MR](https://gitlab.com/gitlab-com/gl-infra/readiness/-/merge_requests/248)) |
 | Workhorse gRPC endpoint | CI Platform | Deferred | Phase 4 | For firewall-constrained runners (post-MVC) |
 | Runner instrumentation | Runner Core | Design phase | TBD | New development |
-| Enricher | CI Platform | Not started | ~2 weeks | Configure existing DIP component for OTLP→ClickHouse mapping |
 
 ### MVC timeline constraints
 
 - **Target**: GitLab.com only (no Self-Managed or Dedicated)
-- **Blocking dependency**: [Platform Insights DIP development](https://gitlab.com/gitlab-org/analytics-section/platform-insights/core/-/issues/124) (~3 weeks)
+- **Blocking dependency**: [Platform Insights DIP development](https://gitlab.com/gitlab-org/analytics-section/platform-insights/core/-/issues/124) (~3 weeks from prioritization)
 - **Post-MVC**: Self-Managed depends on [OAK](/handbook/engineering/architecture/design-documents/selfmanaged_segmentation/) delivery; Dedicated requires GET/Instrumentor integration
 
 See [Cross-Team Dependencies](#cross-team-dependencies) for detailed breakdown and [Phase 4](#phase-4-self-managed-and-dedicated-deployment) for Self-Managed/Dedicated deployment approach.
@@ -154,8 +153,7 @@ sequenceDiagram
     box rgba(130, 200, 200, 0.5) Data Insights Platform
         participant Ingester as OTEL Ingester
         participant NATS as NATS
-        participant Enricher as Enricher
-        participant Exporter as ClickHouse Exporter
+        participant Exporter as CI Telemetry Exporter
     end
     box rgba(130, 180, 255, 0.5) Storage
         participant CH as ClickHouse
@@ -182,10 +180,8 @@ sequenceDiagram
     Workhorse-->>Ingester: Forward OTLP
 
     Note over NATS,CH: Async processing (continuous)
-    NATS->>Enricher: Consume events
-    Enricher->>Enricher: Denormalize spans to rows
-    Enricher->>NATS: Publish enriched events
-    NATS->>Exporter: Consume enriched events
+    NATS->>Exporter: Consume OTLP events
+    Exporter->>Exporter: Transform to denormalized rows
     Exporter->>CH: Insert into ci_job_telemetry_spans
 ```
 
@@ -267,8 +263,8 @@ This initiative requires coordination across multiple teams. MVC work items can 
 | Team/Domain                      | Responsibility                                                                                                                                                          | Blocking     | Status                   |
 | -------------------------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ------------ | ------------------------ |
 | **Runner Core** (Verify)         | [Instrument Runner to collect and stream telemetry spans](https://gitlab.com/gitlab-com/content-sites/handbook/-/merge_requests/17980#note_3022842795)                  | Yes (MVC)    | Design phase             |
-| **Platform Insights**            | [DIP instance setup and integration](https://gitlab.com/gitlab-com/content-sites/handbook/-/merge_requests/17980#note_3024525358) (OTEL Ingester, ClickHouse Exporter, authentication) | Yes (MVC)    | [Needs development](https://gitlab.com/gitlab-org/analytics-section/platform-insights/core/-/issues/124) (~3 weeks) |
-| **CI Platform** (Verify)         | Enricher configuration (transforming OTLP spans into the `ci_job_telemetry_spans` schema)                                                                               | Yes (MVC)    | Not started              |
+| **Platform Insights**            | [DIP instance setup and integration](https://gitlab.com/gitlab-com/content-sites/handbook/-/merge_requests/17980#note_3024525358) (OTEL Ingester, authentication, instance enablement) | Yes (MVC)    | [Needs development](https://gitlab.com/gitlab-org/analytics-section/platform-insights/core/-/issues/124) (~3 weeks) |
+| **Platform Insights**            | CI Telemetry Exporter (OTLP→ClickHouse transformation, following [billing exporter pattern](https://gitlab.com/gitlab-org/analytics-section/platform-insights/core/-/tree/main/pkg/snowplow/exporter/billing)) | Yes (MVC)    | Not started              |
 | **Runner Core** (Verify)         | [Job Router telemetry integration](#phase-2-job-router-telemetry)                                                                                                       | No (Phase 2) | Future                   |
 | **Pipeline Execution** (Verify)  | [Rails job lifecycle telemetry](#phase-3-rails-integration)                                                                                                             | No (Phase 3) | Future                   |
 | **Workhorse**                    | Review [Workhorse gRPC proxy endpoint](#phase-4-self-managed-and-dedicated-deployment) implementation for firewall-constrained runners (CI Platform implements)         | No (Phase 4) | Future                   |
@@ -278,16 +274,17 @@ This initiative requires coordination across multiple teams. MVC work items can 
 **Notes**:
 
 - **Platform Insights scope** ([discussion](https://gitlab.com/gitlab-com/content-sites/handbook/-/merge_requests/17980#note_3024525358)):
-  The [OTEL Ingester](https://gitlab.com/gitlab-org/opstrace/opstrace/-/tree/main/go/cmd/tracing) and
-  [ClickHouse Exporter](https://gitlab.com/gitlab-org/opstrace/opstrace/-/blob/main/go/pkg/otel/exporter/gitlabobservabilityexporter/exporter_traces.go)
-  already exist from GitLab Observability work. DIP is production-ready (powering Usage Billing for DAP).
-  What's needed is a [company-wide DIP instance](https://gitlab.com/gitlab-com/gl-infra/readiness/-/merge_requests/248/diffs#77e394cdb92268108e369aaad1cd4146dbdaa9b3_0_26) to ingest telemetry from all environments (GitLab.com, Dedicated, Self-Managed), and
-  integrating these existing components for CI telemetry ingestion.
+  The [OTEL Ingester](https://gitlab.com/gitlab-org/opstrace/opstrace/-/tree/main/go/cmd/tracing)
+  already exists from GitLab Observability work. DIP is production-ready (powering Usage Billing for DAP).
+  What's needed is a [company-wide DIP instance](https://gitlab.com/gitlab-com/gl-infra/readiness/-/merge_requests/248/diffs#77e394cdb92268108e369aaad1cd4146dbdaa9b3_0_26) to ingest telemetry from all environments (GitLab.com, Dedicated, Self-Managed).
+- **CI Telemetry Exporter**: Platform Insights will develop a new exporter following the
+  [billing exporter pattern](https://gitlab.com/gitlab-org/analytics-section/platform-insights/core/-/tree/main/pkg/snowplow/exporter/billing).
+  This exporter handles both OTLP→ClickHouse transformation and export in a single component (no separate Enricher roundtrip through NATS).
 - For MVC (GitLab.com), authentication approach is an [open question](#platform-insights) - options include network-level security or Ingester-level token validation.
 
 **Key coordination points for MVC**:
 
-- [Platform Insights DIP development](https://gitlab.com/gitlab-org/analytics-section/platform-insights/core/-/issues/124) (~3 weeks for OTEL Ingester, ClickHouse Exporter; instance enablement can proceed in parallel)
+- [Platform Insights DIP development](https://gitlab.com/gitlab-org/analytics-section/platform-insights/core/-/issues/124) (~3 weeks from prioritization for OTEL Ingester, CI Telemetry Exporter; instance enablement can proceed in parallel)
 - Runner Core team coordination for telemetry instrumentation implementation
 
 ## Cost Estimation (GitLab.com)
@@ -619,7 +616,12 @@ components, reusing existing infrastructure from GitLab Observability:
 1. **OTEL Ingester**: Receives OTLP telemetry from Runner, validates authentication, and publishes to NATS.
    Based on the existing [tracing ingester](https://gitlab.com/gitlab-org/opstrace/opstrace/-/tree/main/go/cmd/tracing).
 
-1. **Enricher**: Consumes events from NATS and transforms OTLP spans into denormalized rows:
+1. **CI Telemetry Exporter**: Consumes OTLP events from NATS, transforms them into denormalized rows, and inserts
+   into the `ci_job_telemetry_spans` ClickHouse table. This follows the
+   [billing exporter pattern](https://gitlab.com/gitlab-org/analytics-section/platform-insights/core/-/tree/main/pkg/snowplow/exporter/billing)
+   where transformation and export happen in a single component (no separate Enricher roundtrip through NATS).
+
+   **Transformation logic**:
    - `span_name` ← OTLP span name
    - `start_time` ← OTLP span start timestamp
    - `duration_ms` ← computed from OTLP span timestamps
@@ -627,17 +629,14 @@ components, reusing existing infrastructure from GitLab Observability:
    - `metadata` ← all span attributes serialized as JSON string
    - `project_id` ← extracted from OTLP resource attributes (used by ClickHouse to compute `traversal_path`)
 
-   Enriched events are published back to NATS.
-
-1. **ClickHouse Exporter**: Consumes enriched events from NATS and inserts into the `ci_job_telemetry_spans` table.
-   Based on the existing [GitLab Observability exporter](https://gitlab.com/gitlab-org/opstrace/opstrace/-/blob/main/go/pkg/otel/exporter/gitlabobservabilityexporter/exporter_traces.go).
-
 **Benefits of this approach**:
 
 - No PostgreSQL staging table - reduces database load and complexity
 - NATS provides backpressure handling for high-volume telemetry
+- Single NATS hop (no Enricher→NATS→Exporter roundtrip) reduces latency
 - Decoupled ingestion and persistence enables independent scaling
 - Reuses battle-tested components from GitLab Observability
+- Follows established pattern from billing exporter
 
 #### Data transformation example
 
@@ -720,9 +719,9 @@ Each streamed span results in a ClickHouse row.
 }
 ```
 
-**2. Enricher extracts and denormalizes into multiple records:**
+**2. CI Telemetry Exporter extracts and denormalizes into multiple records:**
 
-The enricher parses the OTLP structure and produces one record per span:
+The exporter parses the OTLP structure and produces one record per span:
 
 | `build_id` | `span_name`        | `status`  | `duration_ms` | `retry_count` | `resource_type` | `resource_key`       | `resource_hit` |
 | ---------- | ------------------ | --------- | ------------- | ------------- | --------------- | -------------------- | -------------- |
