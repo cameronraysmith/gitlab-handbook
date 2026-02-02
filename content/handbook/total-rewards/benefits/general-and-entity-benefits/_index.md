@@ -251,6 +251,8 @@ GitLab recognizes that navigating a leave of absence–whether expected or unexp
 
 [Tilt Walkthrough Video](https://www.loom.com/share/5752ba41afc1414eb87c94a1781f6b67?sid=03be40ff-272c-413a-999a-82b68607fa33)
 
+**More Questions?** Please read this [FAQ article](https://theloop.gitlab.com/site/5ea8f77b-a0c3-4983-ba40-1463a96d8e21/page/93dba3b8-1035-404a-9102-40e34f330147) on the Loop!
+
 </details>
 
 <details markdown="1">
