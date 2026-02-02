@@ -9,6 +9,10 @@ Glean is GitLab's AI Knowledge Platform, used to find people, documents, issues,
 
 This page is for all GitLab team members as a quick reference for why Glean exists, what it does, how to use it, and how to get help or request changes.
 
+{{< alert title="<i class='fa-regular fa-triangle-exclamation'></i> Warning" color="warning" >}}
+**Known Limitation:** GitLab epics are not yet searchable in Glean but will be available soon. We'll announce in [**#glean-community**](https://gitlab.enterprise.slack.com/archives/C0A897TSKNG) once epic indexing is live. All other GitLab content (issues, merge requests, projects, etc.) is fully searchable.
+{{< /alert >}}
+
 ## Why Glean
 
 GitLab's knowledge is spread across many systems (external and internal handbooks, GitLab.com, Highspot, Slack, StackOverflow for Teams, Zendesk, Salesforce, Snowflake, Google Workspace, Workday, Gong, etc.).
@@ -45,6 +49,27 @@ At a high level, Glean:
 **Is not a performance-monitoring tool**
 
 - Glean is a search and knowledge discovery platform; it is not used to introduce new employee performance monitoring or evaluation signals.
+
+### Connected Systems
+
+Glean searches across the below applications (you only see what you're authorized to access):
+
+- **GitLab.com Namespaces** (Projects, Issues, Merge Requests):
+  - `gitlab-com`
+  - `gitlab-org`
+  - `gitlab-data`
+  - _**Note:** GitLab epics are not yet searchable in Glean but will be available soon_
+- **Websites:**
+  - Marketing site (about.gitlab.com)
+  - GitLab Docs (docs.gitlab.com)
+  - Public Handbook (handbook.gitlab.com)
+  - Internal Handbook(internal.gitlab.com/handbook/)
+- **Communication:** Slack, Gmail, Google Calendar, The Loop
+- **Sales & Customer:** Salesforce, Gong, Highspot
+- **Files & Docs:** Google Drive
+- **Other:** Okta People Data
+
+_Additional systems will be connected over time._
 
 ## How to use Glean
 
@@ -174,6 +199,10 @@ Found a great way to use Glean? Help other team member by sharing your use case!
 Your examples may help others discover new and interesting ways to use Glean.
 
 ## Frequently Asked Questions (FAQ)
+
+**I can't find GitLab epics in Glean. Why?**
+
+- Epic indexing is in progress and will be available soon. We'll announce in [**#glean-community**](https://gitlab.enterprise.slack.com/archives/C0A897TSKNG) once epics are searchable. In the meantime, you can search GitLab issues, merge requests, projects, and all other content.
 
 **Can people see what I'm searching**
 
