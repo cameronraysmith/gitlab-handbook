@@ -125,6 +125,14 @@ Recommended workflow for anyone running a Mac system.
 #### Using dbt
 
 - Ensure you have the `DBT_PROFILE_PATH` environment variable set. This should be set if you've used the [onboarding_script.zsh](https://gitlab.com/gitlab-data/analytics/-/blob/master/admin/onboarding_script.zsh) (recommened to use this as this latest and updated regularly), but if not, you can set it in your `.bashrc` or `.zshrc` by adding `export DBT_PROFILE_PATH="/<your_root_dir/.dbt/"` to the file or simply running the same command in your local terminal session
+- Add the following snippet to your `.bashrc` or `.zshrc` to set up pyenv. This defines where pyenv is installed (through the onboarding script), adds it to your path, and runs pyenv's initialization script to set up shell integration to calls to python and route them to the correct pyenv-managed version.
+ 
+ ```bash
+export PYENV_ROOT="$HOME/.pyenv"
+[[ -d $PYENV_ROOT/bin ]] && export PATH="$PYENV_ROOT/bin:$PATH"
+eval "$(pyenv init -)"
+ ```
+
 - Ensure that you have updated your `.dbt/profiles.yml` with your specific user configuration
 - Ensure your SSH configuration is setup according to the [GitLab directions](https://docs.gitlab.com/user/ssh/). Your keys should be in `~/.ssh/` and the keys should have been generated with no password.
   - You will also need access to [this project](https://gitlab.com/gitlab-data/data-tests) to run `dbt deps` for our main project.
