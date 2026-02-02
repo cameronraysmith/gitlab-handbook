@@ -229,7 +229,7 @@ In order to get data off the Legacy Cell and onto the ProtoCell we must:
 1. Deem a top-level group as being in an isolated state.
 2. Enforce isolation on that top-level group to maintain state integrity.
     1. Unsupported Organization actions will invalidate the isolation state.
-3. Promote that top-level group to an Organization.
+3. Transfer that top-level group to an Organization.
     1. Create an Organization.
     2. Transfer the top-level group to the new Organization.
 4. Enforce isolation on that Organization.
