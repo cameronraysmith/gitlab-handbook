@@ -28,7 +28,7 @@ Some teams have slight tactical differences, you can see distinctive of regional
 
 ### Epics
 
-The Support Team uses [Epics](https://gitlab.com/groups/gitlab-com/support/-/epics/) to track and coordinate ongoing projects. [For the master epics](https://gitlab.com/groups/gitlab-com/support/-/epics?scope=all&utf8=%E2%9C%93&state=opened&search=area%3A), a Support manager will be assigned as a Directly Responsible Individual (DRI) you will see their name in parentheses after the Epic title.
+The Support Team uses [Epics](https://gitlab.com/groups/gitlab-com/support/-/epics/) to track and coordinate ongoing projects. [For the master epics](https://gitlab.com/groups/gitlab-com/support/-/epics?scope=all&utf8=%E2%9C%93&state=opened), a Support manager will be assigned as a Directly Responsible Individual (DRI) you will see their name in parentheses after the Epic title.
 
 ## Support Leadership Meetings
 
