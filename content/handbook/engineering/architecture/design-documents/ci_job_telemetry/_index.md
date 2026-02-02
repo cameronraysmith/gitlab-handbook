@@ -23,7 +23,7 @@ and cannot capture operations that happen after the `after_script` block.
 
 The proposed solution introduces a telemetry infrastructure where multiple sources can contribute spans for the same job:
 
-1. **Rails**: Job lifecycle transitions (created→pending duration, wrap-up processing)
+1. **Rails**: Job lifecycle spans (full lifecycle from created, queue time, wrap-up processing)
 1. **Job Router**: Scheduling and routing metrics (pending→accepted, admission control)
 1. **Runner**: Execution-level metrics (CI Functions, resource operations)
 
@@ -61,7 +61,7 @@ This section summarizes the components required for CI Job Telemetry and their c
 - **Blocking dependency**: [Platform Insights DIP development](https://gitlab.com/gitlab-org/analytics-section/platform-insights/core/-/issues/124) (~3 weeks)
 - **Post-MVC**: Self-Managed depends on [OAK](/handbook/engineering/architecture/design-documents/selfmanaged_segmentation/) delivery; Dedicated requires GET/Instrumentor integration
 
-See [Cross-Team Dependencies](#cross-team-dependencies-todo) for detailed breakdown and [Phase 4](#phase-4-self-managed-and-dedicated-deployment) for Self-Managed/Dedicated deployment approach.
+See [Cross-Team Dependencies](#cross-team-dependencies) for detailed breakdown and [Phase 4](#phase-4-self-managed-and-dedicated-deployment) for Self-Managed/Dedicated deployment approach.
 
 ## Motivation
 
@@ -254,13 +254,13 @@ The MVC focuses on establishing the core telemetry pipeline for GitLab.com:
 ### Post-MVC phases
 
 1. **Phase 2 - Job Router integration**: Add telemetry from KAS Job Router (scheduling spans: `job_pending`, `job_routing`, `job_admitted`, `job_assigned`, `job_running`)
-1. **Phase 3 - Rails integration**: Add job lifecycle spans from Rails (created→pending duration, wrap-up processing)
+1. **Phase 3 - Rails integration**: Add job lifecycle spans from Rails (`job_lifecycle` root span, `job_queued` for queue time, wrap-up processing)
 1. **Phase 4 - Self-Managed and Dedicated**: Deploy DIP components and Workhorse proxy endpoint for firewall-constrained runners (Dedicated via GET/Instrumentor; Self-Managed depends on [OAK](/handbook/engineering/architecture/design-documents/selfmanaged_segmentation/))
 1. **Phase 5 - Alerting**: Implement aggregated metrics and baseline alerting
 1. **Phase 6 - CI Functions DAG**: Support nested spans for CI Functions calling other functions
 1. **Phase 7 - In-product visualization**: Build GitLab UI dashboards for pipeline performance insights
 
-## Cross-Team Dependencies (TODO)
+## Cross-Team Dependencies
 
 This initiative requires coordination across multiple teams. MVC work items can proceed in parallel once the design is approved:
 
@@ -1143,19 +1143,21 @@ Runner as the `parent_span_id`.
 
 ### Phase 3: Rails integration
 
-Rails will emit a `job_lifecycle` span that wraps the job from pending state to completion. This becomes the true
-root span, with Job Router and Runner spans as children.
+Rails will emit spans that capture the full job lifecycle from creation to completion. The `job_lifecycle` span
+becomes the true root span, with Job Router and Runner spans as children.
 
 **Rails spans**:
 
-- `job_lifecycle`: Job duration from `pending` to final state (`success`, `failed`, `canceled`)
+- `job_lifecycle`: Full job duration from `created` to final state (`success`, `failed`, `canceled`) - the root span
+- `job_queued`: Duration from `created` to `pending` (time waiting to be picked up by the scheduler)
 - `job_wrap_up`: Post-execution processing (status updates, downstream triggers)
 
 **Implementation approach**:
 
-Rails already has OpenTelemetry instrumentation. The `job_lifecycle` span would be created when the job becomes
-pending (when trace context is initialized) and completed when the job reaches a terminal state. The `trace_id`
-is passed to the Runner in the job payload, ensuring all spans share the same trace.
+Rails already has OpenTelemetry instrumentation. The `job_lifecycle` span would be created when the job is created
+and completed when the job reaches a terminal state. The `job_queued` span captures the initial queue time before
+the job becomes pending. The `trace_id` is passed to the Runner in the job payload, ensuring all spans share the
+same trace.
 
 ### Phase 4: Self-Managed and Dedicated deployment
 
