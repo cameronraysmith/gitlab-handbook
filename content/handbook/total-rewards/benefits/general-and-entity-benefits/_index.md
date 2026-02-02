@@ -238,7 +238,7 @@ GitLab recognizes that navigating a leave of absence–whether expected or unexp
 **For US & Canada Team Members:**
 
 - **Resources:** Access to comprehensive guides on navigating various types of leaves (FMLA, state disability, parental leave, etc.).
-  - **:flag-ca::** Tilt will administer **parental leaves only**. The Absence Management team will continue to be your administrator for medical or caregiving leaves.
+  - **:canada::** Tilt will administer **parental leaves only**. The Absence Management team will continue to be your administrator for medical or caregiving leaves.
 - **Practical Checklists:** Step-by-step guides.
 - **24/7 Access:** Platform available whenever you need support.
 - **Direct Support:** Leave specialists available to answer your questions.
@@ -264,7 +264,7 @@ GitLab recognizes that navigating a leave of absence–whether expected or unexp
 <details markdown="1">
 <summary>Contact Details</summary>
 
-For support, contact Tilt directly at help@Tilt.io or through the platform's messaging feature.
+For support, contact Tilt directly at leavesupport@ourtilt.com or through the platform's messaging feature.
 
 </details>
 
