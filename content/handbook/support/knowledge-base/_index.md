@@ -99,13 +99,13 @@ A list of available training can be found in [Knowledge Base Training Resources]
 
 ## Implementation
 
-Starting February 2, 2025  we will use a [Sync Repo](https://gitlab.com/gitlab-com/support/articles) to create, modify, and  publish knowledge base articles.
+We now use a [Sync Repo](https://gitlab.com/gitlab-com/support/articles) to create, modify, and  publish knowledge base articles.
 
 Want to see how to create a knowledge article in the Sync repo? Check out our [LevelUp video](https://levelup.edcast.com/insights/creating-an-knowledge-article-in-the-sync-repo-mp)
 
 **Here's what you need to know**
 
-- We are still aligned with Zendesk. THe sync repo will 'sync' knowledge articles iwth Zendesk to present to customers.
+- We are still aligned with Zendesk. THe sync repo will 'sync' knowledge articles with Zendesk to present to customers.
 - The Create article button in Zendesk will still be present, however it will direct you to the sync repo (a note will be displayed).
 - The knowledge articles will still be present on the knowledge base of our Support Portal. 
 - Support Engineers will still be able to link knowledge articles and/or documentation to a support ticket by using the search feature. 
@@ -128,7 +128,7 @@ The following process is creating a knowledge article using a WebIDE and Knowled
 3. Drop down the arrow next to the Knowledge Articles (Right side) and choose the Templates folder. 
 4. Drop the arrow next to the Templates folder and choose one (Breakfix, FAQ, How-To, Process).
 5. COPY the entire File Information 
-6. Go to one of the SECTIONS under Knowledge Articles (Administrative, CI_CD Pipeline, Errors, how To, Kubernetes, Licensing and subscription, Migrations, Other articles, performance, Security, Upgrades, Troubleshooting) . If you do not see a section that needs to be added we have a way to do that!  See the Section details here: https://handbook.gitlab.com/handbook/security/customer-support-operations/zendesk/knowledge-center/sections/#current-sections-in-use 
+6. Go to one of the SECTIONS under Knowledge Articles (Administrative, CI_CD Pipeline, Errors, how To, Kubernetes, Licensing and subscription, Migrations, Other articles, performance, Security, Upgrades, Troubleshooting) . **Note**: If you do not see a section that needs to be added we have a way to do that!  See the Section details here: https://handbook.gitlab.com/handbook/security/customer-support-operations/zendesk/knowledge-center/sections/#current-sections-in-use 
 7. Right Click on the Name and choose “FILE”
 8. Name the File (Your Article Title) and add .md after the title: Example - TitleOfYourKnowledgeArticle.md 
 9. Paste the template details you copied into the right side panel.
@@ -165,7 +165,12 @@ Update the Top Metadata Fields FIRST:
 1. Use the **template** under [Support Team Meta](https://gitlab.com/gitlab-com/support/support-team-meta/-/issues) . The Template is named `knowledge-base-article-request`. Make sure to tag {{< member-by-name "Kirsty Allen" >}}
 2. Your Article will be created in the synnc repo and assigned to a Reviewer & then Published. You will be notified of Publication.
 
-**Option 3-Create through Slack**
+**Option 3. -Template in Articles Repo**
+
+1. Use teh **template** under [Articles](https://gitlab.com/gitlab-com/support/articles/-/work_items). The Template is named `knowledge-base-article-request`. Make sure to tag {{< member-by-name "Kirsty Allen" >}}
+2. Your Article will be created in the synnc repo and assigned to a Reviewer & then Published. You will be notified of Publication.
+
+**Option 4-Create through Slack**
 
 To create a NEW issue to Knowledge use the following Command in Slack 
 
