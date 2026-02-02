@@ -27,8 +27,8 @@ The proposed solution introduces a telemetry infrastructure where multiple sourc
 1. **Job Router**: Scheduling and routing metrics (pending→accepted, admission control)
 1. **Runner**: Execution-level metrics (CI Functions, resource operations)
 
-Telemetry is streamed in real-time through gRPC to Workhorse, then to the Data Insights Platform.
-Both Runner and KAS (Job Router) stream spans directly to Workhorse - the same pattern used for job logging.
+Telemetry is streamed in real-time through gRPC to the Data Insights Platform.
+Runners with direct network access to DIP stream to the OTEL Ingester directly; others use Workhorse as a proxy.
 See [Open Question: Job Router telemetry](#open-questions) for Job Router integration details.
 CI Functions are the unified abstraction for all timed operations within a job, encompassing:
 
@@ -48,17 +48,17 @@ This section summarizes the components required for CI Job Telemetry and their c
 | Component | Owner | Status | Timeline | Notes |
 |-----------|-------|--------|----------|-------|
 | Data Insights Platform (DIP) | Platform Insights | Production-ready | Available | Powering Usage Billing for DAP |
-| OTEL Ingester | Platform Insights | Exists | Available | From [GitLab Observability](https://gitlab.com/gitlab-org/opstrace/opstrace/-/tree/main/go/cmd/tracing) |
-| ClickHouse Exporter | Platform Insights | Exists | Available | From [GitLab Observability](https://gitlab.com/gitlab-org/opstrace/opstrace/-/blob/main/go/pkg/otel/exporter/gitlabobservabilityexporter/exporter_traces.go) |
-| Company-wide DIP instance | Platform Insights | Needs setup | TBD | [Proposal MR](https://gitlab.com/gitlab-com/gl-infra/readiness/-/merge_requests/248) |
-| Workhorse gRPC endpoint | CI Platform | Not started | ~3 weeks | New development |
+| OTEL Ingester | Platform Insights | [Needs development](https://gitlab.com/gitlab-org/analytics-section/platform-insights/core/-/issues/124) | ~3 weeks | Extend for CI telemetry ingestion |
+| ClickHouse Exporter | Platform Insights | [Needs development](https://gitlab.com/gitlab-org/analytics-section/platform-insights/core/-/issues/124) | ~3 weeks | Extend for CI telemetry export |
+| Company-wide DIP instance | Platform Insights | Needs enablement | ~3 weeks | Enable for CI telemetry (can be done in parallel with development) ([Proposal MR](https://gitlab.com/gitlab-com/gl-infra/readiness/-/merge_requests/248)) |
+| Workhorse gRPC endpoint | CI Platform | Deferred | Phase 4 | For firewall-constrained runners (post-MVC) |
 | Runner instrumentation | Runner Core | Design phase | TBD | New development |
 | Enricher | CI Platform | Not started | ~2 weeks | Configure existing DIP component for OTLP→ClickHouse mapping |
 
 ### MVC timeline constraints
 
 - **Target**: GitLab.com only (no Self-Managed or Dedicated)
-- **Blocking dependency**: Platform Insights capacity for DIP instance setup and integration
+- **Blocking dependency**: [Platform Insights DIP development](https://gitlab.com/gitlab-org/analytics-section/platform-insights/core/-/issues/124) (~3 weeks)
 - **Post-MVC**: Self-Managed depends on [OAK](/handbook/engineering/architecture/design-documents/selfmanaged_segmentation/) delivery; Dedicated requires GET/Instrumentor integration
 
 See [Cross-Team Dependencies](#cross-team-dependencies-todo) for detailed breakdown and [Phase 4](#phase-4-self-managed-and-dedicated-deployment) for Self-Managed/Dedicated deployment approach.
@@ -119,7 +119,7 @@ Spans are streamed as state transitions occur, enabling:
 
 - **Real-time visibility**: See job progress as it happens, not just after completion
 - **Long-running job support**: No need to wait for job completion to analyze performance
-- **Multi-source telemetry**: Job Router (KAS) and Runner stream spans independently through Workhorse
+- **Multi-source telemetry**: Job Router (KAS) and Runner stream spans independently to DIP
 
 **Why a dedicated endpoint** (vs. parsing trace logs):
 
@@ -161,23 +161,25 @@ sequenceDiagram
         participant CH as ClickHouse
     end
 
-    Note over KAS,Workhorse: Job Router streams its own spans during scheduling
-    KAS->>Workhorse: gRPC stream: job_pending span
-    Workhorse->>Ingester: Forward OTLP
+    Note over KAS,Ingester: Job Router streams directly to DIP
+    KAS->>Ingester: gRPC stream: job_pending span
     Ingester->>NATS: Publish event
-    KAS->>Workhorse: gRPC stream: job_routing span
-    KAS->>Workhorse: gRPC stream: job_admitted span
-    KAS->>Workhorse: gRPC stream: job_assigned span
-    KAS->>Workhorse: gRPC stream: job_running span
+    KAS->>Ingester: gRPC stream: job_routing span
+    KAS->>Ingester: gRPC stream: job_admitted span
+    KAS->>Ingester: gRPC stream: job_assigned span
+    KAS->>Ingester: gRPC stream: job_running span
 
-    Note over Runner,Workhorse: Runner streams directly to Workhorse (like logging)
-    Runner->>Workhorse: gRPC stream: job_execution span (start)
-    Workhorse->>Ingester: Forward OTLP
-    Runner->>Workhorse: gRPC stream: prepare_executor span
-    Runner->>Workhorse: gRPC stream: pull_image span
-    Runner->>Workhorse: gRPC stream: get_sources span
-    Runner->>Workhorse: gRPC stream: ... more spans
-    Runner->>Workhorse: gRPC stream: job_execution span (end)
+    Note over Runner,Ingester: Runner streams directly to DIP (preferred)
+    Runner->>Ingester: gRPC stream: job_execution span (start)
+    Runner->>Ingester: gRPC stream: prepare_executor span
+    Runner->>Ingester: gRPC stream: pull_image span
+    Runner->>Ingester: gRPC stream: get_sources span
+    Runner->>Ingester: gRPC stream: ... more spans
+    Runner->>Ingester: gRPC stream: job_execution span (end)
+
+    Note over Runner,Workhorse: Or via Workhorse proxy (firewall fallback)
+    Runner-->>Workhorse: gRPC stream (if no direct DIP access)
+    Workhorse-->>Ingester: Forward OTLP
 
     Note over NATS,CH: Async processing (continuous)
     NATS->>Enricher: Consume events
@@ -194,13 +196,26 @@ sequenceDiagram
 - **Long-running jobs**: No need to accumulate spans in memory for hours-long jobs
 - **Efficient**: Persistent connection avoids per-request overhead
 
-**Why Workhorse as entry point**:
+**Telemetry routing options**:
+
+Runners can stream telemetry either directly to DIP or through Workhorse as a proxy:
+
+- **Direct to DIP** (preferred for GitLab.com): GitLab.com SaaS runners and any runners with network access to DIP
+  should stream directly to the OTEL Ingester for lower latency and reduced load on Workhorse. For MVC, this
+  approach also benefits from network isolation - DIP is only accessible from within GitLab.com infrastructure,
+  reducing authentication scope.
+- **Via Workhorse** (fallback): Self-managed runners behind firewalls that cannot reach DIP directly can use
+  Workhorse as a proxy, leveraging existing Runner-to-GitLab connectivity.
+
+The Runner determines routing based on configuration and feature flags returned in the job payload.
+Both paths use the same authentication (job token + runner token) and OTLP format - authentication is handled
+at the OTEL Ingester level regardless of path, avoiding duplication of auth logic.
+
+**Why Workhorse as optional proxy**:
 
 - No firewall changes needed for self-managed runners (existing Workhorse connectivity)
-- Runner streams telemetry directly to Workhorse (same pattern as job logging - bypasses KAS)
-- KAS streams its own scheduling spans directly to Workhorse
-- Authentication (job token + runner token) handled at the Workhorse layer using existing validation logic
-- Workhorse forwards validated spans to the OTEL Ingester without Rails involvement
+- Same pattern as job logging - familiar operational model
+- Workhorse acts as a pure forwarder - authentication is handled by the OTEL Ingester
 
 **Why Data Insights Platform**:
 
@@ -219,7 +234,7 @@ The MVC focuses on establishing the core telemetry pipeline for GitLab.com:
 
 1. **Runner telemetry collection**: Instrument GitLab Runner to collect timing and metadata for built-in build stages
    (`prepare_executor`, `pull_image`, `get_sources`, `restore_cache`, `step_script`, `after_script`, `archive_cache`, `upload_artifacts`)
-1. **gRPC streaming endpoint**: Implement the Workhorse endpoint for receiving OTLP spans from Runner
+1. **Telemetry streaming**: Configure DIP to receive OTLP spans directly from Runner (Workhorse proxy deferred to Phase 4)
 1. **DIP pipeline**: Set up and configure a new Data Insights Platform instance to ingest, enrich,
    and store spans in ClickHouse
 1. **ClickHouse schema**: Create `ci_job_telemetry_spans` table with core columns
@@ -227,6 +242,7 @@ The MVC focuses on establishing the core telemetry pipeline for GitLab.com:
 
 **MVC explicitly excludes**:
 
+- Workhorse proxy endpoint (deferred to Phase 4 for self-managed runner support)
 - Job Router telemetry (KAS spans)
 - Rails job lifecycle spans
 - Self-Managed and Dedicated deployment
@@ -239,7 +255,7 @@ The MVC focuses on establishing the core telemetry pipeline for GitLab.com:
 
 1. **Phase 2 - Job Router integration**: Add telemetry from KAS Job Router (scheduling spans: `job_pending`, `job_routing`, `job_admitted`, `job_assigned`, `job_running`)
 1. **Phase 3 - Rails integration**: Add job lifecycle spans from Rails (created→pending duration, wrap-up processing)
-1. **Phase 4 - Self-Managed and Dedicated**: Deploy DIP components (Dedicated via GET/Instrumentor; Self-Managed depends on [OAK](/handbook/engineering/architecture/design-documents/selfmanaged_segmentation/))
+1. **Phase 4 - Self-Managed and Dedicated**: Deploy DIP components and Workhorse proxy endpoint for firewall-constrained runners (Dedicated via GET/Instrumentor; Self-Managed depends on [OAK](/handbook/engineering/architecture/design-documents/selfmanaged_segmentation/))
 1. **Phase 5 - Alerting**: Implement aggregated metrics and baseline alerting
 1. **Phase 6 - CI Functions DAG**: Support nested spans for CI Functions calling other functions
 1. **Phase 7 - In-product visualization**: Build GitLab UI dashboards for pipeline performance insights
@@ -251,11 +267,11 @@ This initiative requires coordination across multiple teams. MVC work items can 
 | Team/Domain                      | Responsibility                                                                                                                                                          | Blocking     | Status                   |
 | -------------------------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ------------ | ------------------------ |
 | **Runner Core** (Verify)         | [Instrument Runner to collect and stream telemetry spans](https://gitlab.com/gitlab-com/content-sites/handbook/-/merge_requests/17980#note_3022842795)                  | Yes (MVC)    | Design phase             |
-| **Platform Insights**            | [DIP instance setup and integration](https://gitlab.com/gitlab-com/content-sites/handbook/-/merge_requests/17980#note_3024525358) (OTEL Ingester, ClickHouse Exporter)  | Yes (MVC)    | Needs timeline alignment |
-| **CI Platform** (Verify)         | gRPC streaming endpoint implementation (Workhorse)                                                                                                                      | Yes (MVC)    | Not started              |
-| **CI Platform** (Verify)         | Enricher configuration (transforming OTLP spans into the `ci_job_telemetry_spans` schema)                                                                         | Yes (MVC)    | Not started              |
+| **Platform Insights**            | [DIP instance setup and integration](https://gitlab.com/gitlab-com/content-sites/handbook/-/merge_requests/17980#note_3024525358) (OTEL Ingester, ClickHouse Exporter, authentication) | Yes (MVC)    | [Needs development](https://gitlab.com/gitlab-org/analytics-section/platform-insights/core/-/issues/124) (~3 weeks) |
+| **CI Platform** (Verify)         | Enricher configuration (transforming OTLP spans into the `ci_job_telemetry_spans` schema)                                                                               | Yes (MVC)    | Not started              |
 | **Runner Core** (Verify)         | [Job Router telemetry integration](#phase-2-job-router-telemetry)                                                                                                       | No (Phase 2) | Future                   |
 | **Pipeline Execution** (Verify)  | [Rails job lifecycle telemetry](#phase-3-rails-integration)                                                                                                             | No (Phase 3) | Future                   |
+| **Workhorse**                    | Review [Workhorse gRPC proxy endpoint](#phase-4-self-managed-and-dedicated-deployment) implementation for firewall-constrained runners (CI Platform implements)         | No (Phase 4) | Future                   |
 | **Distribution**                 | [Self-Managed/Dedicated DIP packaging](#phase-4-self-managed-and-dedicated-deployment)                                                                                  | No (Phase 4) | Future                   |
 | **Observability**                | Potential integration with GitLab Observability (SigNoz)                                                                                                                | No           | Coordination only        |
 
@@ -267,12 +283,11 @@ This initiative requires coordination across multiple teams. MVC work items can 
   already exist from GitLab Observability work. DIP is production-ready (powering Usage Billing for DAP).
   What's needed is a [company-wide DIP instance](https://gitlab.com/gitlab-com/gl-infra/readiness/-/merge_requests/248/diffs#77e394cdb92268108e369aaad1cd4146dbdaa9b3_0_26) to ingest telemetry from all environments (GitLab.com, Dedicated, Self-Managed), and
   integrating these existing components for CI telemetry ingestion.
-- User authentication is handled by Workhorse before forwarding to DIP, so DIP receives pre-authenticated traffic.
+- For MVC (GitLab.com), authentication approach is an [open question](#platform-insights) - options include network-level security or Ingester-level token validation.
 
 **Key coordination points for MVC**:
 
-- Platform Insights team capacity and timeline for DIP setup and integration
-- Workhorse team guidance for CI Platform's gRPC endpoint implementation
+- [Platform Insights DIP development](https://gitlab.com/gitlab-org/analytics-section/platform-insights/core/-/issues/124) (~3 weeks for OTEL Ingester, ClickHouse Exporter; instance enablement can proceed in parallel)
 - Runner Core team coordination for telemetry instrumentation implementation
 
 ## Cost Estimation (GitLab.com)
@@ -313,7 +328,8 @@ See [pricing calculator](https://clickhouse.com/pricing?plan=enterprise&provider
 
 ### Telemetry ingestion endpoint
 
-Telemetry sources (Runner, Job Router) stream spans through gRPC to Workhorse, which forwards to the OTEL Ingester.
+Telemetry sources stream spans through gRPC to the OTEL Ingester (directly or via Workhorse proxy).
+For MVC, only Runner telemetry is in scope; Job Router telemetry is Phase 2.
 
 ```protobuf
 service CITelemetry {
@@ -344,8 +360,9 @@ The Runner uses the OpenTelemetry Go SDK (`go.opentelemetry.io/otel`) to create 
 - No memory accumulation for long-running jobs
 - Graceful handling of job cancellation (partial telemetry preserved)
 
-Workhorse validates authentication tokens (job token + runner token) using existing Runner authentication logic,
-then forwards spans to the Data Insights Platform OTEL Ingester. Rails is not involved in the telemetry path.
+Authentication (job token + runner token) is handled at the OTEL Ingester level for both direct and proxy paths.
+When using the Workhorse proxy path, Workhorse forwards spans without performing authentication, avoiding duplication
+of auth logic. Rails is not involved in the telemetry path.
 
 **gRPC status codes**:
 
@@ -788,7 +805,7 @@ across these sources:
 sequenceDiagram
     participant Rails as GitLab Rails
     participant Runner as GitLab Runner
-    participant DIP as DIP (via Workhorse)
+    participant DIP as OTEL Ingester (DIP)
 
     Note over Rails: Job becomes pending
     Rails->>Rails: Initialize trace context<br/>(trace_id from job_id, root span_id)
@@ -818,7 +835,7 @@ This diagram shows the MVC scenario (Runner telemetry only). Post-MVC phases wil
 ### GitLab Runner changes
 
 The Runner streams telemetry spans in real-time as each CI Function completes.
-A persistent gRPC connection to Workhorse is established at job start and used throughout execution.
+A persistent gRPC connection to DIP (or Workhorse proxy for firewall-constrained runners) is established at job start and used throughout execution.
 Key implementation points:
 
 1. **gRPC streaming**: Open a `StreamSpans` connection at job start, stream spans as CI Functions complete
@@ -957,8 +974,8 @@ runner info). CI Job Telemetry complements this with:
 ### Architecture differences
 
 GitLab Observability embeds [SigNoz](https://signoz.io/) in an iframe, with SigNoz managing its own ClickHouse instance
-for trace and metrics storage. This proposal uses GitLab's existing ClickHouse infrastructure (through `CiFinishedBuildsSyncWorker`),
-keeping CI telemetry data within GitLab's direct control and existing data pipelines.
+for trace and metrics storage. This proposal uses GitLab's Data Insights Platform (DIP) with direct ClickHouse storage,
+keeping CI telemetry data within GitLab's direct control.
 
 ### Managing overlap risk
 
@@ -1108,7 +1125,7 @@ This section details the post-MVC phases outlined in [Scope and Phases](#post-mv
 ### Phase 2: Job Router telemetry
 
 The [Job Router](/handbook/engineering/architecture/design-documents/runner_job_router/) (KAS Job Router Module)
-will stream its own spans directly to Workhorse, using the same pattern as Runner.
+will stream its own spans directly to DIP, using the same pattern as Runner.
 
 Job Router spans would capture the [job state transitions](/handbook/engineering/architecture/design-documents/runner_job_router/#phase-3-full-job-orchestration):
 
@@ -1118,7 +1135,7 @@ Job Router spans would capture the [job state transitions](/handbook/engineering
 - `job_assigned`: Final assignment to specific runner
 - `job_running`: Duration of Runner execution phase
 
-The architecture supports KAS streaming spans directly to Workhorse → DIP.
+The architecture supports KAS streaming spans directly to DIP (KAS runs in the same infrastructure as DIP, so direct access is always available).
 
 **Open question**: Should the `job_running` KAS span be the parent of the Runner's `job_execution` span? This would
 create a clear hierarchy where Job Router spans wrap Runner spans, but requires KAS to pass its `span_id` to the
@@ -1151,6 +1168,10 @@ requires deploying DIP components (ingesters, NATS, enrichers, exporters) in tho
 - **Self-Managed**: DIP components will not be shipped into Omnibus. Self-managed deployment depends on
   [OAK (Omnibus Alternative Kit) delivery](/handbook/engineering/architecture/design-documents/selfmanaged_segmentation/)
   which enables faster shipping of these components and/or reuse of existing deployment tooling from GitLab.com.
+
+**Workhorse proxy endpoint**: This phase also includes implementing the Workhorse gRPC proxy endpoint for
+firewall-constrained runners that cannot reach DIP directly. The CI Platform team owns this implementation,
+with the Workhorse team as reviewers.
 
 Related work is tracked under the [PREP work item](https://gitlab.com/gitlab-org/architecture/readiness/-/work_items/13).
 
@@ -1306,10 +1327,29 @@ The following questions (non-exhaustive) need team discussion before finalizing 
    company-wide DIP instance with OTEL Ingester and ClickHouse Exporter. We need to align with the Platform Insights
    team on timeline and capacity for supporting this use case.
 
-   Note: User authentication is handled by Workhorse before forwarding to DIP, so DIP receives pre-authenticated
-   traffic and does not need its own authentication layer for this use case.
-
    For Self-Managed and Dedicated deployment approach, see [Phase 4](#phase-4-self-managed-and-dedicated-deployment).
+
+1. **Authentication for DIP access** (MVC): Authentication needs to be handled at the OTEL Ingester layer
+   (not Workhorse) to avoid duplicating auth logic when the Workhorse proxy is added in Phase 4. Options:
+
+   - **Network-level security**: For MVC (GitLab.com only, GitLab-hosted runners), rely on infrastructure-level
+     access controls (DIP only accessible from GitLab.com network) and validate that the `job_id` in the
+     telemetry payload corresponds to a valid running job.
+   - **Ingester authentication**: Implement job token + runner token validation in the OTEL Ingester.
+
+   This decision impacts MVC scope and implementation complexity. Implementing auth at the Ingester level
+   now means Workhorse can be a simple forwarder in Phase 4.
+
+   **Future direction**: The [Runner Identity architecture](https://gitlab.com/gitlab-org/architecture/gitlab-runner-identity/design-doc)
+   proposes JWT-based runner identity tokens that would provide a robust long-term authentication solution.
+   This aligns with [Platform Insights issue #98](https://gitlab.com/gitlab-org/analytics-section/platform-insights/core/-/issues/98).
+   However, Runner Identity won't be available for this MVC.
+
+1. **Telemetry coverage measurement** (MVC): How do we measure the percentage of jobs that have telemetry
+   at the instance level? This is important for tracking rollout progress and identifying gaps.
+
+   **Suggested approach**: Use Service Ping to report the ratio of jobs with telemetry spans vs total jobs
+   completed in a given period.
 
 ### Observability
 
