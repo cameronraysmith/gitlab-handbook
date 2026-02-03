@@ -336,11 +336,9 @@ service CITelemetry {
 }
 
 message StreamSpansRequest {
-  string job_token = 1;
-  string runner_token = 2;
-  int64 job_id = 3;
+  int64 job_id = 1;
   // OTLP-encoded span (one span per message)
-  opentelemetry.proto.trace.v1.Span span = 4;
+  opentelemetry.proto.trace.v1.Span span = 2;
 }
 
 message StreamSpansResponse {
@@ -358,9 +356,15 @@ The Runner uses the OpenTelemetry Go SDK (`go.opentelemetry.io/otel`) to create 
 - No memory accumulation for long-running jobs
 - Graceful handling of job cancellation (partial telemetry preserved)
 
-Authentication (job token + runner token) is handled at the OTEL Ingester level for both direct and proxy paths.
-When using the Workhorse proxy path, Workhorse forwards spans without performing authentication, avoiding duplication
-of auth logic. Rails is not involved in the telemetry path.
+Authentication tokens are passed via gRPC metadata (HTTP headers), following standard gRPC conventions:
+
+- `x-runner-token`: Runner authentication token (long-lived)
+- `x-job-token`: Job token for job-runner association validation
+
+This allows authentication to be handled by interceptors without parsing the message body. Authentication is
+handled at the OTEL Ingester level for both direct and proxy paths. When using the Workhorse proxy path,
+Workhorse forwards spans (including headers) without performing authentication, avoiding duplication of auth
+logic. Rails is not involved in the telemetry path.
 
 **gRPC status codes**:
 
