@@ -57,7 +57,7 @@ For guidance on quarantining tests, see the [Quarantine Process (Handbook)](../q
 
 Flaky tests are categorized by urgency based on their impact on pipeline stability:
 
-- 🔴 **Critical**: 48 hours - Tests blocking critical workflows or affecting multiple teams
+- 🔴 **Critical**: 48 hours - Tests blocking critical workflows, deployment pipelines or affecting multiple teams
 - 🟠 **High**: 1 week - Tests with significant pipeline impact
 - 🟡 **Medium**: 2 weeks - Tests with moderate impact
 
