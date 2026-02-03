@@ -183,6 +183,14 @@ sequenceDiagram
     Exporter->>CH: Insert into ci_job_telemetry_spans
 ```
 
+**Note on KAS roles**: KAS (Kubernetes Agent Server) serves two distinct roles in this architecture:
+
+- **Job Router module**: A component within KAS that emits telemetry spans about job routing
+  (pending → routing → admitted → assigned → running). Job Router has direct network access to DIP
+  since it runs within GitLab infrastructure.
+- **Telemetry proxy**: KAS can also forward telemetry from Runners that cannot reach DIP directly
+  (firewall fallback path). This leverages KAS's existing WebSocket encapsulation for gRPC traffic.
+
 **Why gRPC streaming**:
 
 - **Real-time collection**: Spans submitted as they complete, not batched at job end
@@ -1312,6 +1320,11 @@ The following questions (non-exhaustive) need team discussion before finalizing 
    - Memory management for span accumulation during long-running jobs (non-issue if using gRPC streaming)
    - Custom executor support: Where should telemetry submission code live to prevent custom executors
      from pushing arbitrary data? (The code should be in the Runner core, not executor-controlled)
+
+1. **KAS availability for self-managed** (Phase 4): KAS is enabled by default on self-managed GitLab but can be
+   disabled. The KAS telemetry proxy requires KAS to be enabled. For fully self-managed deployments where KAS
+   is disabled, should telemetry be unavailable, or do we need an alternative path (e.g., direct submission
+   if DIP is network-accessible, or a degraded mode without telemetry)?
 
 1. **Capability fingerprint as telemetry metadata** (Phase 2): The
    [Job Router](/handbook/engineering/architecture/design-documents/runner_job_router/#capability-fingerprinting)
