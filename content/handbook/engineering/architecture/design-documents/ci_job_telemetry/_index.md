@@ -56,9 +56,10 @@ This section summarizes the components required for CI Job Telemetry and their c
 
 ### MVC timeline constraints
 
-- **Target**: GitLab.com only (no Self-Managed or Dedicated)
+- **Target**: GitLab.com private runners building `gitlab-org` projects only (Customer 0 use case)
+- **Rationale**: Limits attack surface since MVC relies on network isolation for authentication
 - **Blocking dependency**: [Platform Insights DIP development](https://gitlab.com/gitlab-org/analytics-section/platform-insights/core/-/issues/124) (~3 weeks from prioritization)
-- **Post-MVC**: Self-Managed depends on [OAK](/handbook/engineering/architecture/design-documents/selfmanaged_segmentation/) delivery; Dedicated requires GET/Instrumentor integration
+- **Post-MVC**: Expand to all GitLab.com runners, then self-managed runners on GitLab.com, then Self-Managed (depends on [OAK](/handbook/engineering/architecture/design-documents/selfmanaged_segmentation/)) and Dedicated (requires GET/Instrumentor integration)
 
 See [Cross-Team Dependencies](#cross-team-dependencies) for detailed breakdown and [Phase 4](#phase-4-self-managed-and-dedicated-deployment) for Self-Managed/Dedicated deployment approach.
 
@@ -196,10 +197,10 @@ sequenceDiagram
 
 Runners can stream telemetry either directly to DIP or through Workhorse as a proxy:
 
-- **Direct to DIP** (preferred for GitLab.com): GitLab.com SaaS runners and any runners with network access to DIP
-  should stream directly to the OTEL Ingester for lower latency and reduced load on Workhorse. For MVC, this
-  approach also benefits from network isolation - DIP is only accessible from within GitLab.com infrastructure,
-  reducing authentication scope.
+- **Direct to DIP** (preferred for GitLab.com): GitLab.com runners with network access to DIP should stream
+  directly to the OTEL Ingester for lower latency and reduced load on Workhorse. For MVC, this is scoped to
+  private runners building `gitlab-org` projects, benefiting from network isolation - DIP is only accessible
+  from within GitLab.com infrastructure, limiting the attack surface.
 - **Via Workhorse** (fallback): Self-managed runners behind firewalls that cannot reach DIP directly can use
   Workhorse as a proxy, leveraging existing Runner-to-GitLab connectivity.
 
@@ -1333,9 +1334,10 @@ The following questions (non-exhaustive) need team discussion before finalizing 
 1. **Authentication for DIP access** (MVC): Authentication needs to be handled at the OTEL Ingester layer
    (not Workhorse) to avoid duplicating auth logic when the Workhorse proxy is added in Phase 4. Options:
 
-   - **Network-level security**: For MVC (GitLab.com only, GitLab-hosted runners), rely on infrastructure-level
-     access controls (DIP only accessible from GitLab.com network) and validate that the `job_id` in the
-     telemetry payload corresponds to a valid running job.
+   - **Network-level security**: For MVC (private runners building `gitlab-org` projects only), rely on
+     infrastructure-level access controls (DIP only accessible from GitLab.com network) and validate that
+     the `job_id` in the telemetry payload corresponds to a valid running job. This limited scope reduces
+     the attack surface while we validate the architecture.
    - **Ingester authentication**: Implement job token + runner token validation in the OTEL Ingester.
 
    This decision impacts MVC scope and implementation complexity. Implementing auth at the Ingester level
