@@ -191,12 +191,12 @@ There are three roles: Support Engineer, Knowledge Champions and Knowledge Admin
 
 Please see the  [Knowledge Roles Permissions, and Responsibilities](/handbook/support/knowledge-base/knowledge-roles/) page for more information.
 
-### Knowledge Contributors
+## Knowledge Contributors
 
 Everyone can contribute to knowledge! The most important thing is to capture the knowledge you've created while solving a problem.
 The review process will ensure the content is technically accurate and clear.
 
-### Technical Reviewers
+## Technical Reviewers
 
 There will be Support Engineers and Support Managers trained as technical reviewers for knowledge articles across the globe.
 
@@ -213,7 +213,7 @@ Technical Reviewers are expected to:
 - Identify trends and opportunities from reporting.
 - Provides feedback for knowledge articles.
 
-### Knowledge Champion
+## Knowledge Champion
 
 A knowledge champion is someone who will advocate for knowledge, promote KCS and knowledge articles, as well as assist with  driving knowledge management for the product/features. The knowledge champion will help bridge the gap between knowledge and support engineers.
 
