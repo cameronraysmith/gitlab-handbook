@@ -293,7 +293,8 @@ This initiative requires coordination across multiple teams. MVC work items can 
 - **CI Telemetry Exporter**: Platform Insights will develop a new exporter following the
   [billing exporter pattern](https://gitlab.com/gitlab-org/analytics-section/platform-insights/core/-/tree/main/pkg/snowplow/exporter/billing).
   This exporter handles both OTLP→ClickHouse transformation and export in a single component (no separate Enricher roundtrip through NATS).
-- For MVC (GitLab.com), authentication approach is an [open question](#platform-insights) - options include network-level security or Ingester-level token validation.
+- For MVC (GitLab.com), authentication relies on network isolation (DIP only accessible from GitLab.com infrastructure).
+  For Phase 4 (KAS proxy), KAS handles authentication to keep DIP decoupled from CI/CD domain - see [authentication open question](#platform-insights).
 
 **Key coordination points for MVC**:
 
@@ -373,10 +374,20 @@ Authentication tokens are passed via gRPC metadata (HTTP headers), following sta
 - `x-runner-token`: Runner authentication token (long-lived)
 - `x-job-token`: Job token for job-runner association validation
 
-This allows authentication to be handled by interceptors without parsing the message body. Authentication is
-handled at the OTEL Ingester level for both direct and proxy paths. When using the KAS proxy path,
-KAS forwards spans (including headers) without performing authentication, avoiding duplication of auth
-logic. Rails is not involved in the telemetry path.
+This allows authentication to be handled by interceptors without parsing the message body.
+
+**Authentication responsibility by path**:
+
+| Path | Auth Handler | DIP Coupling | Notes |
+|------|--------------|--------------|-------|
+| Runner → DIP (MVC) | Network isolation | None | Private runners within GitLab.com infrastructure; DIP only accessible internally |
+| Runner → KAS → DIP | KAS | None | KAS validates runner/job tokens, forwards to DIP as trusted source |
+| Job Router → DIP | Internal trust | None | Job Router runs within GitLab infrastructure |
+
+This design keeps DIP decoupled from the CI/CD domain - DIP doesn't need to understand Runner tokens or job
+tokens. For the MVC, network isolation provides security (DIP is only accessible from GitLab.com infrastructure).
+For the KAS proxy path (Phase 4), KAS handles authentication since it already understands Runner/job tokens,
+then forwards validated telemetry to DIP. Rails is not involved in the telemetry path.
 
 **gRPC status codes**:
 
@@ -1375,21 +1386,24 @@ The following questions (non-exhaustive) need team discussion before finalizing 
 
    For Self-Managed and Dedicated deployment approach, see [Phase 4](#phase-4-self-managed-and-dedicated-deployment).
 
-1. **Authentication for DIP access** (MVC): Authentication needs to be handled at the OTEL Ingester layer
-   (not KAS) to avoid duplicating auth logic when the KAS proxy is added in Phase 4. Options:
+1. **Authentication for DIP access** (MVC): DIP should remain decoupled from the CI/CD domain and not need to
+   understand Runner or job tokens. Authentication responsibility varies by path:
 
-   - **Network-level security**: For MVC (private runners building `gitlab-org` projects only), rely on
-     infrastructure-level access controls (DIP only accessible from GitLab.com network) and validate that
-     the `job_id` in the telemetry payload corresponds to a valid running job. This limited scope reduces
-     the attack surface while we validate the architecture.
-   - **Ingester authentication**: Implement runner token + job token validation in the OTEL Ingester.
-     - Runner token validates the runner is authorized (long-lived)
-     - Job token validates the job was recently executed by this runner (allows a grace period after
-       job completion, e.g., 60 seconds, for buffered spans to be flushed)
+   - **MVC (direct to DIP)**: Network-level security. For MVC (private runners building `gitlab-org` projects only),
+     rely on infrastructure-level access controls (DIP only accessible from GitLab.com network). This limited scope
+     reduces the attack surface while we validate the architecture.
+   - **Phase 4 (KAS proxy)**: KAS handles authentication. KAS already understands Runner tokens and job tokens,
+     so it validates the runner/job association and forwards telemetry to DIP as a trusted source. This keeps
+     DIP decoupled from CI/CD domain knowledge.
+   - **Job Router**: Internal trust. Job Router runs within GitLab infrastructure and streams directly to DIP.
+
+   For the KAS proxy path, authentication uses:
+   - Runner token validates the runner is authorized (long-lived)
+   - Job token validates the job was recently executed by this runner (allows a grace period after
+     job completion, e.g., 60 seconds, for buffered spans to be flushed)
 
    This approach allows telemetry to be submitted shortly after job completion without relying on job
-   token validity (which expires when the job finishes). The runner token provides the primary authentication,
-   while the job token/ID confirms the job-runner association.
+   token validity (which expires when the job finishes).
 
    **Future direction**: The [Runner Identity architecture](https://gitlab.com/gitlab-org/architecture/gitlab-runner-identity/design-doc)
    proposes JWT-based runner identity tokens that would provide a robust long-term authentication solution.
