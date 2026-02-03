@@ -179,7 +179,7 @@ sequenceDiagram
 
     Note over NATS,CH: Async processing (continuous)
     NATS->>Exporter: Consume OTLP events
-    Exporter->>Exporter: Transform OTLP spans to flat rows
+    Exporter->>Exporter: Transform OTLP spans to ClickHouse rows
     Exporter->>CH: Insert into ci_job_telemetry_spans
 ```
 
@@ -646,7 +646,7 @@ components, reusing existing infrastructure from GitLab Observability:
 1. **OTEL Ingester**: Receives OTLP telemetry from Runner, validates authentication, and publishes to NATS.
    Based on the existing [tracing ingester](https://gitlab.com/gitlab-org/opstrace/opstrace/-/tree/main/go/cmd/tracing).
 
-1. **CI Telemetry Exporter**: Consumes OTLP events from NATS, transforms them into flat ClickHouse rows, and inserts
+1. **CI Telemetry Exporter**: Consumes OTLP events from NATS, transforms them into ClickHouse rows, and inserts
    into the `ci_job_telemetry_spans` ClickHouse table. This follows the
    [billing exporter pattern](https://gitlab.com/gitlab-org/analytics-section/platform-insights/core/-/tree/main/pkg/snowplow/exporter/billing)
    where transformation and export happen in a single component (no separate Enricher roundtrip through NATS).
@@ -749,9 +749,9 @@ Each streamed span results in a ClickHouse row.
 }
 ```
 
-**2. CI Telemetry Exporter flattens OTLP spans into ClickHouse rows:**
+**2. CI Telemetry Exporter transforms OTLP spans into ClickHouse rows:**
 
-Each OTLP span maps 1:1 to a ClickHouse row. The exporter extracts nested OTLP attributes into top-level columns:
+Each OTLP span maps 1:1 to a ClickHouse row. The exporter extracts span attributes into columns:
 
 | `build_id` | `span_name`        | `status`  | `duration_ms` | `retry_count` | `resource_type` | `resource_key`       | `resource_hit` |
 | ---------- | ------------------ | --------- | ------------- | ------------- | --------------- | -------------------- | -------------- |
