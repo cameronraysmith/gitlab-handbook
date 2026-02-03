@@ -182,7 +182,7 @@ sequenceDiagram
 
     Note over NATS,CH: Async processing (continuous)
     NATS->>Exporter: Consume OTLP events
-    Exporter->>Exporter: Transform to denormalized rows
+    Exporter->>Exporter: Transform OTLP spans to flat rows
     Exporter->>CH: Insert into ci_job_telemetry_spans
 ```
 
@@ -337,13 +337,13 @@ service CITelemetry {
 
 message StreamSpansRequest {
   int64 job_id = 1;
-  // OTLP-encoded span (one span per message)
-  opentelemetry.proto.trace.v1.Span span = 2;
+  // OTLP spans (each maps 1:1 to a ClickHouse row)
+  // Repeated field enables batching (e.g., 1 second or 100 spans) to reduce overhead
+  repeated opentelemetry.proto.trace.v1.Span spans = 2;
 }
 
 message StreamSpansResponse {
-  // Number of spans successfully processed
-  int32 accepted_count = 1;
+  // Empty response - success indicated by gRPC status
 }
 ```
 
@@ -623,7 +623,7 @@ components, reusing existing infrastructure from GitLab Observability:
 1. **OTEL Ingester**: Receives OTLP telemetry from Runner, validates authentication, and publishes to NATS.
    Based on the existing [tracing ingester](https://gitlab.com/gitlab-org/opstrace/opstrace/-/tree/main/go/cmd/tracing).
 
-1. **CI Telemetry Exporter**: Consumes OTLP events from NATS, transforms them into denormalized rows, and inserts
+1. **CI Telemetry Exporter**: Consumes OTLP events from NATS, transforms them into flat ClickHouse rows, and inserts
    into the `ci_job_telemetry_spans` ClickHouse table. This follows the
    [billing exporter pattern](https://gitlab.com/gitlab-org/analytics-section/platform-insights/core/-/tree/main/pkg/snowplow/exporter/billing)
    where transformation and export happen in a single component (no separate Enricher roundtrip through NATS).
@@ -726,9 +726,9 @@ Each streamed span results in a ClickHouse row.
 }
 ```
 
-**2. CI Telemetry Exporter extracts and denormalizes into multiple records:**
+**2. CI Telemetry Exporter flattens OTLP spans into ClickHouse rows:**
 
-The exporter parses the OTLP structure and produces one record per span:
+Each OTLP span maps 1:1 to a ClickHouse row. The exporter extracts nested OTLP attributes into top-level columns:
 
 | `build_id` | `span_name`        | `status`  | `duration_ms` | `retry_count` | `resource_type` | `resource_key`       | `resource_hit` |
 | ---------- | ------------------ | --------- | ------------- | ------------- | --------------- | -------------------- | -------------- |
@@ -1192,6 +1192,11 @@ cross deployment boundaries:
 **Workhorse proxy endpoint**: This phase also includes implementing the Workhorse gRPC proxy endpoint for
 firewall-constrained runners that cannot reach DIP directly. The CI Platform team owns this implementation,
 with the Workhorse team as reviewers.
+
+**Performance consideration**: When implementing the Workhorse proxy, avoid unmarshaling the protobuf message
+body. Workhorse should forward the raw bytes to DIP without parsing the span data - this avoids significant
+CPU overhead and memory allocations. Authentication tokens are in gRPC metadata (headers), so Workhorse can
+validate authentication without touching the message body.
 
 Related work is tracked under the [PREP work item](https://gitlab.com/gitlab-org/architecture/readiness/-/work_items/13).
 
