@@ -277,7 +277,7 @@ This initiative requires coordination across multiple teams. MVC work items can 
 - **Platform Insights scope** ([discussion](https://gitlab.com/gitlab-com/content-sites/handbook/-/merge_requests/17980#note_3024525358)):
   The [OTEL Ingester](https://gitlab.com/gitlab-org/opstrace/opstrace/-/tree/main/go/cmd/tracing)
   already exists from GitLab Observability work. DIP is production-ready (powering Usage Billing for DAP).
-  What's needed is a [company-wide DIP instance](https://gitlab.com/gitlab-com/gl-infra/readiness/-/merge_requests/248/diffs#77e394cdb92268108e369aaad1cd4146dbdaa9b3_0_26) to ingest telemetry from all environments (GitLab.com, Dedicated, Self-Managed).
+  What's needed is enabling the [company-wide DIP instance](https://gitlab.com/gitlab-com/gl-infra/readiness/-/merge_requests/248/diffs#77e394cdb92268108e369aaad1cd4146dbdaa9b3_0_26) for CI telemetry on GitLab.com.
 - **CI Telemetry Exporter**: Platform Insights will develop a new exporter following the
   [billing exporter pattern](https://gitlab.com/gitlab-org/analytics-section/platform-insights/core/-/tree/main/pkg/snowplow/exporter/billing).
   This exporter handles both OTLP→ClickHouse transformation and export in a single component (no separate Enricher roundtrip through NATS).
@@ -1162,7 +1162,18 @@ same trace.
 ### Phase 4: Self-Managed and Dedicated deployment
 
 The MVC targets GitLab.com using the existing company-wide DIP instance. Extending to Dedicated and Self-Managed
-requires deploying DIP components (ingesters, NATS, enrichers, exporters) in those environments:
+requires deploying DIP components (ingesters, NATS, exporters) in those environments.
+
+**Data topology**: Each deployment type has its own isolated DIP and ClickHouse instance - telemetry data does not
+cross deployment boundaries:
+
+| Deployment | DIP Instance | ClickHouse | Data Isolation |
+|------------|--------------|------------|----------------|
+| GitLab.com | Company-wide shared instance | Shared (PRD) | Per-organization via `traversal_path` |
+| Dedicated | Per-tenant instance | Per-tenant | Full tenant isolation |
+| Self-Managed | Customer-deployed | Customer-deployed | Full instance isolation |
+
+**Deployment approach**:
 
 - **Dedicated**: Requires adding DIP components into
   [GET](https://gitlab.com/gitlab-com/gl-infra/gitlab-environment-toolkit)/[Instrumentor](https://gitlab.com/gitlab-com/gl-infra/gitlab-dedicated/instrumentor)
