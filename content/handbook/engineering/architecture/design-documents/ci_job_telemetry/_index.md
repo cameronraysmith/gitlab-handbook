@@ -372,7 +372,9 @@ of auth logic. Rails is not involved in the telemetry path.
 - `RESOURCE_EXHAUSTED`: Rate limit exceeded or span too large
 
 **Error handling**: Validation failures return gRPC errors with details. The Runner logs errors but does not
-fail the job, as telemetry is non-critical. Transient errors (for example, `UNAVAILABLE`) may be retried with backoff.
+fail the job, as telemetry is non-critical. Transient errors (for example, `UNAVAILABLE`) may be retried with
+backoff during job execution, but spans are dropped if they cannot be sent before job completion (job tokens
+expire when the job finishes).
 
 #### Span format
 
@@ -841,7 +843,7 @@ Key implementation points:
 1. **gRPC streaming**: Open a `StreamSpans` connection at job start, stream spans as CI Functions complete
 1. **Timing collection**: Runner already tracks section start/end for trace log output; extend this to stream structured span data. The trace context (`trace_id`, `span_id`) enables future [correlation with CI job logs](#ci-job-log-correlation).
 1. **Metadata enrichment**: Add relevant context (image names, cache keys, Git parameters) from the job configuration
-1. **Graceful degradation**: If the stream fails, buffer spans locally and retry; do not fail the job for telemetry issues
+1. **Graceful degradation**: Telemetry is best-effort during job execution. If the stream fails, log the error but do not fail the job. Spans that cannot be sent are dropped (no local buffering) since job tokens expire when the job completes, preventing delayed submission.
 1. **Feature negotiation**: Runner uses feature negotiation to determine GitLab capabilities. Add a new feature `job_telemetry` to `GitlabFeatures` that GitLab returns when the endpoint is available through the `/api/v4/jobs/:id/request` response under the `features` object. Runner checks this before attempting to open the telemetry stream.
 1. **CI Functions support**: As the Runner adopts CI Functions, each function becomes a streamed span
 1. **Connection lifecycle**: Stream closes gracefully after `job_execution` span is sent (after `after_script` and artifact upload)
