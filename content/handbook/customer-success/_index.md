@@ -1,17 +1,17 @@
 ---
-title: Customer Success
-description: Customer Success & Renewals at GitLab
+title: Customer Experience
+description: Customer Experience at GitLab
 ---
 
-The Customer Success department is part of the [GitLab Sales](/handbook/sales/) function who partners with our customers to deliver value and positive business outcomes throughout their journey with GitLab.
+The Customer Experience department is part of the [GitLab Sales](/handbook/sales/) function who partners with our customers to deliver value and positive business outcomes throughout their journey with GitLab.
 
-The team can be reached in [Slack channel](https://gitlab.slack.com/archives/customer-success) (internal only).
+The team can be reached in [Slack channel](https://gitlab.slack.com/archives/customer-experience) (internal only).
 
 ## Mission Statement
 
 To deliver value to all customers by engaging in a consistent, repeatable, and scalable way across defined segments so that customers see the value in their investment with GitLab, and we retain and drive growth within our enterprise customers.
 
-The mission of the Customer Success Department is to provide these customers with experience in order to:
+The mission of the Customer Experience Department is to provide these customers with experience in order to:
 
 - Accelerate initial customer value
 - Maximize long-term, sustainable customer value
@@ -26,7 +26,7 @@ Our top-level metrics are:
 1. Growth ARR
 1. Customer Outcomes Realized
 
-### Customer Success Teams
+### Customer Experience Teams
 
 - [Customer Success Manager handbook](/handbook/customer-success/csm/)
 - [Customer Success Engineer handbook](/handbook/customer-success/csm/segment/cse/)
@@ -61,9 +61,9 @@ SA owns 1) pre-sales technical evaluation and relationships prior to the initial
 
 ### Education and Enablement
 
-As a Customer Success team member, it is important to be continuously learning more about our product and related industry topics. The [education and enablement handbook page](/handbook/customer-success/education-enablement/) provides a dashboard of aggregated resources that we encourage you to use to get up to speed.
+As a Customer Experience team member, it is important to be continuously learning more about our product and related industry topics. The [education and enablement handbook page](/handbook/customer-success/education-enablement/) provides a dashboard of aggregated resources that we encourage you to use to get up to speed.
 
-## Customer Success Playbooks
+## Customer Experience Playbooks
 
 See the [Playbooks Page](/handbook/customer-success/playbooks/)
 
@@ -87,9 +87,9 @@ Visit [this page](/handbook/customer-success/csm/gainsight/) for more informatio
 
 ### Dogfooding
 
-Outside of Engineering the Customer Success team has the largest concentration of tooling development capability. The team has unique needs that can't always be solved by GitLab's single [DevOps platform](https://about.gitlab.com/solutions/devops-platform/). However, it is important to [dogfood](/handbook/values/#dogfooding) and avoid [dogfooding anti-patterns](/handbook/engineering/development/principles/#dogfooding-antipatterns). As a result the [Product organization heavily weights internal customers](/handbook/values/#dogfooding) when considering prioritization. If you are considering building tooling in support of Customer Success priorities outside of GitLab, please follow the [dogfooding process](/handbook/values/#dogfooding).
+Outside of Engineering the Customer Experience team has the largest concentration of tooling development capability. The team has unique needs that can't always be solved by GitLab's single [DevOps platform](https://about.gitlab.com/solutions/devops-platform/). However, it is important to [dogfood](/handbook/values/#dogfooding) and avoid [dogfooding anti-patterns](/handbook/engineering/development/principles/#dogfooding-antipatterns). As a result the [Product organization heavily weights internal customers](/handbook/values/#dogfooding) when considering prioritization. If you are considering building tooling in support of Customer Experience priorities outside of GitLab, please follow the [dogfooding process](/handbook/values/#dogfooding).
 
-### Customer Success AWS Test Account
+### Customer Experience AWS Test Account
 
 In an effort to keep AWS spend down, initiatives are being taken to automatically clean up our AWS account. This account is primarily used as a proof of concept for IaC and creating demos for GitLab customers. An automated cleanup script is currently being tested that will tag, shutdown and delete old resources as they are no longer needed. The automation will:
 
@@ -101,14 +101,14 @@ In an effort to keep AWS spend down, initiatives are being taken to automaticall
 - In 7 days if the instance is still off a snapshot will be taken and it will be terminated
 - If the instance is still on but the expiration has not been changed it will be terminated
 
-### Customer Success Tools and Scripts
+### Customer Experience Tools and Scripts
 
 By customer or internal request, we sometimes develop tools to automate certain GitLab tasks using the API. The resulting tools and scripts are publicly available for everyone to use and contribute to in the [GitLab CS Tools group](https://gitlab.com/gitlab-cs-tools).
 **Note:** Those tools are not supported by GitLab Support.
 
 ### Communities of Practice
 
-[Community of Practice](initiatives/communities-of-practice.html) are cross-functional groups of SME's (or aspiring to be!) within the CS organization dedicated to a topic within GitLab or the broader DevOps space. The goal is to build assets, best practices, demonstrations, and share experiences we learn from prospects and customers. In turn, CoP will build broader technical depth within our CS organization to better advise our customers and influence our product roadmap.
+[Community of Practice](initiatives/communities-of-practice.html) are cross-functional groups of SME's (or aspiring to be!) within the CX organization dedicated to a topic within GitLab or the broader DevOps space. The goal is to build assets, best practices, demonstrations, and share experiences we learn from prospects and customers. In turn, CoP will build broader technical depth within our CX organization to better advise our customers and influence our product roadmap.
 
 ## Customer Terrain Mapping Engagements
 
@@ -118,9 +118,9 @@ See the [Terrain Mapping Engagements Page](/handbook/customer-success/customer-t
 
 ### Frequently Asked Questions
 
-Customer Success team members maintain a [FAQ](/handbook/customer-success/faq/) to keep questions customers ask documented in a place where everyone can view and contribute to.
+Customer Experience team members maintain a [FAQ](/handbook/customer-success/faq/) to keep questions customers ask documented in a place where everyone can view and contribute to.
 
-### Customer Success resource links outside handbook
+### Customer Experience resource links outside handbook
 
 - [Customer Reference Sheet](https://docs.google.com/a/gitlab.com/spreadsheets/d/1Off9pVkc2krT90TyOEevmr4ZtTEmutMj8dLgCnIbhRs/edit?usp=sharing)
 - [Sales Collateral](https://drive.google.com/open?id=0B-ytP5bMib9TaUZQeDRzcE9idVk)
@@ -147,11 +147,11 @@ Customer Success team members maintain a [FAQ](/handbook/customer-success/faq/) 
 - [Sales Development Group Handbook](/handbook/marketing/sales-development/)
 - [With Whom to Talk to Ask Questions or Give Feedback on a GitLab feature](/handbook/product/categories/#devops-stages)
 
-### Customer Success Meetings
+### Customer Experience Meetings
 
-Customer Success has a few standing meetings:
+Customer Experience has a few standing meetings:
 
-- CS Team Monthly All-Hands - Monthly on the second Wednesday
-- CS Skills Exchange - once or twice Monthly
+- CX Team Monthly All-Hands - Monthly on the second Wednesday
+- Technical Skills Exchange (TSX) - Twice Monthly
 
-The different groups within CS also have standing meetings, including meetings for the Customer Success teams and Renewal Managers, regional groups, and social calls.
+The different groups within CX also have standing meetings, including meetings for the Customer Success teams and Renewal Managers, regional groups, and social calls.
