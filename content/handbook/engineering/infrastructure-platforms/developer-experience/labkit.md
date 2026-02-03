@@ -15,8 +15,14 @@ LabKit is a set of libraries that are intended to provide core-development funct
 
 ## LabKit Libraries
 
+Development Tooling currently supports the following libraries:
+
 - [Go Library](https://gitlab.com/gitlab-org/labkit)
 - [Ruby Library](https://gitlab.com/gitlab-org/ruby/gems/labkit-ruby)
+
+**New language adoption** - engineering teams that adopt new languages will be asked to establish a new LabKit
+library for said language. This is to ensure that we retain that level of consistency across all
+language runtimes.
 
 ## LabKit Roadmap
 
