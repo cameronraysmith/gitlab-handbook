@@ -6,7 +6,7 @@ authors: [ "@pedropombeiro" ]
 coaches: [ "@fabiopitino" ]
 dris: [ "@rutshah", "@golnazs" ]
 owning-stage: "~devops::verify"
-participating-stages: [ ~"devops::developer experience" ]
+participating-stages: [ ~"devops::developer experience", ~"devops::analytics" ]
 toc_hide: true
 ---
 
@@ -28,7 +28,7 @@ The proposed solution introduces a telemetry infrastructure where multiple sourc
 1. **Runner**: Execution-level metrics (CI Functions, resource operations)
 
 Telemetry is streamed in real-time through gRPC to the Data Insights Platform.
-Runners with direct network access to DIP stream to the OTEL Ingester directly; others use Workhorse as a proxy.
+Runners with direct network access to DIP stream to the OTEL Ingester directly; others use KAS as a proxy.
 See [Open Question: Job Router telemetry](#open-questions) for Job Router integration details.
 CI Functions are the unified abstraction for all timed operations within a job, encompassing:
 
@@ -51,7 +51,7 @@ This section summarizes the components required for CI Job Telemetry and their c
 | OTEL Ingester | Platform Insights | [Needs development](https://gitlab.com/gitlab-org/analytics-section/platform-insights/core/-/issues/124) | ~3 weeks from prioritization | Extend for CI telemetry ingestion |
 | CI Telemetry Exporter | Platform Insights | Not started | ~3 weeks from prioritization | New exporter in [PI core](https://gitlab.com/gitlab-org/analytics-section/platform-insights/core) following [billing exporter pattern](https://gitlab.com/gitlab-org/analytics-section/platform-insights/core/-/tree/main/pkg/snowplow/exporter/billing) |
 | Company-wide DIP instance | Platform Insights | Needs enablement | ~3 weeks from prioritization | Enable for CI telemetry (can be done in parallel with development) ([Proposal MR](https://gitlab.com/gitlab-com/gl-infra/readiness/-/merge_requests/248)) |
-| Workhorse gRPC endpoint | CI Platform | Deferred | Phase 4 | For firewall-constrained runners (post-MVC) |
+| KAS telemetry proxy | Runner Core | Deferred | Phase 4 | For firewall-constrained runners (post-MVC) |
 | Runner instrumentation | Runner Core | Design phase | TBD | New development |
 
 ### MVC timeline constraints
@@ -148,9 +148,6 @@ sequenceDiagram
         participant Runner as GitLab Runner
         participant KAS as Job Router (KAS)
     end
-    box rgba(180, 150, 220, 0.5) GitLab
-        participant Workhorse as GitLab Workhorse
-    end
     box rgba(130, 200, 200, 0.5) Data Insights Platform
         participant Ingester as OTEL Ingester
         participant NATS as NATS
@@ -168,7 +165,7 @@ sequenceDiagram
     KAS->>Ingester: gRPC stream: job_assigned span
     KAS->>Ingester: gRPC stream: job_running span
 
-    Note over Runner,Ingester: Runner streams directly to DIP (preferred)
+    Note over Runner,Ingester: Runner streams directly to DIP (MVC)
     Runner->>Ingester: gRPC stream: job_execution span (start)
     Runner->>Ingester: gRPC stream: prepare_executor span
     Runner->>Ingester: gRPC stream: pull_image span
@@ -176,9 +173,9 @@ sequenceDiagram
     Runner->>Ingester: gRPC stream: ... more spans
     Runner->>Ingester: gRPC stream: job_execution span (end)
 
-    Note over Runner,Workhorse: Or via Workhorse proxy (firewall fallback)
-    Runner-->>Workhorse: gRPC stream (if no direct DIP access)
-    Workhorse-->>Ingester: Forward OTLP
+    Note over Runner,KAS: Or via KAS proxy (firewall fallback)
+    Runner-->>KAS: gRPC stream (if no direct DIP access)
+    KAS-->>Ingester: Forward OTLP
 
     Note over NATS,CH: Async processing (continuous)
     NATS->>Exporter: Consume OTLP events
@@ -195,24 +192,31 @@ sequenceDiagram
 
 **Telemetry routing options**:
 
-Runners can stream telemetry either directly to DIP or through Workhorse as a proxy:
+Runners can stream telemetry either directly to DIP or through KAS as a proxy:
 
-- **Direct to DIP** (preferred for GitLab.com): GitLab.com runners with network access to DIP should stream
-  directly to the OTEL Ingester for lower latency and reduced load on Workhorse. For MVC, this is scoped to
-  private runners building `gitlab-org` projects, benefiting from network isolation - DIP is only accessible
-  from within GitLab.com infrastructure, limiting the attack surface.
-- **Via Workhorse** (fallback): Self-managed runners behind firewalls that cannot reach DIP directly can use
-  Workhorse as a proxy, leveraging existing Runner-to-GitLab connectivity.
+- **Direct to DIP** (MVC): For MVC, GitLab.com runners with direct network access to DIP stream to the
+  OTEL Ingester directly. This is scoped to private runners building `gitlab-org` projects, benefiting
+  from network isolation - DIP is only accessible from within GitLab.com infrastructure, limiting the
+  attack surface. This path is a shortcut until KAS proxy support is implemented.
+- **Via KAS** (future default): The long-term path for all runners. Handles gRPC subpath installations,
+  firewall-constrained runners, and keeps DIP decoupled from CI/CD domain. Required for self-managed
+  runners that cannot reach DIP directly, or when KAS is not enabled on self-managed instances.
 
 The Runner determines routing based on configuration and feature flags returned in the job payload.
 Both paths use the same authentication (job token + runner token) and OTLP format - authentication is handled
 at the OTEL Ingester level regardless of path, avoiding duplication of auth logic.
 
-**Why Workhorse as optional proxy**:
+**Why KAS as optional proxy** (vs. Workhorse):
 
-- No firewall changes needed for self-managed runners (existing Workhorse connectivity)
-- Same pattern as job logging - familiar operational model
-- Workhorse acts as a pure forwarder - authentication is handled by the OTEL Ingester
+- **gRPC subpath compatibility**: gRPC clients cannot prepend a subpath to the service path (e.g., `/gitlab/a.b.c.Service/Method`
+  is not supported). KAS already solves this by supporting [WebSocket encapsulation](https://gitlab.com/gitlab-org/cluster-integration/gitlab-agent/-/blob/master/doc/kas_request_routing.md)
+  for gRPC traffic when GitLab is installed on a subpath - production-proven with agentk and Runner.
+- **Architectural simplicity**: Runner already communicates with KAS for job routing; telemetry follows the same path.
+- **Future multiplexer support**: KAS will [act as a multiplexer](https://gitlab.com/gitlab-com/content-sites/handbook/-/merge_requests/18194)
+  routing runners across GitLab instances - telemetry routing can leverage this.
+- **Server-side enrichment**: KAS can enrich or filter telemetry data without requiring Runner updates.
+- **DIP decoupling**: DIP remains decoupled from CI/CD domain - no Runner token validation needed in DIP.
+- **Team ownership**: Runner Core team owns both Runner and KAS, simplifying maintenance and coordination.
 
 **Why Data Insights Platform**:
 
@@ -231,7 +235,7 @@ The MVC focuses on establishing the core telemetry pipeline for GitLab.com:
 
 1. **Runner telemetry collection**: Instrument GitLab Runner to collect timing and metadata for built-in build stages
    (`prepare_executor`, `pull_image`, `get_sources`, `restore_cache`, `step_script`, `after_script`, `archive_cache`, `upload_artifacts`)
-1. **Telemetry streaming**: Configure DIP to receive OTLP spans directly from Runner (Workhorse proxy deferred to Phase 4)
+1. **Telemetry streaming**: Configure DIP to receive OTLP spans directly from Runner (KAS proxy deferred to Phase 4)
 1. **DIP pipeline**: Set up and configure a new Data Insights Platform instance to ingest, enrich,
    and store spans in ClickHouse
 1. **ClickHouse schema**: Create `ci_job_telemetry_spans` table with core columns
@@ -239,7 +243,7 @@ The MVC focuses on establishing the core telemetry pipeline for GitLab.com:
 
 **MVC explicitly excludes**:
 
-- Workhorse proxy endpoint (deferred to Phase 4 for self-managed runner support)
+- KAS telemetry proxy (deferred to Phase 4 for self-managed runner support)
 - Job Router telemetry (KAS spans)
 - Rails job lifecycle spans
 - Self-Managed and Dedicated deployment
@@ -252,7 +256,7 @@ The MVC focuses on establishing the core telemetry pipeline for GitLab.com:
 
 1. **Phase 2 - Job Router integration**: Add telemetry from KAS Job Router (scheduling spans: `job_pending`, `job_routing`, `job_admitted`, `job_assigned`, `job_running`)
 1. **Phase 3 - Rails integration**: Add job lifecycle spans from Rails (`job_lifecycle` root span, `job_queued` for queue time, wrap-up processing)
-1. **Phase 4 - Self-Managed and Dedicated**: Deploy DIP components and Workhorse proxy endpoint for firewall-constrained runners (Dedicated via GET/Instrumentor; Self-Managed depends on [OAK](/handbook/engineering/architecture/design-documents/selfmanaged_segmentation/))
+1. **Phase 4 - Self-Managed and Dedicated**: Deploy DIP components and KAS telemetry proxy for firewall-constrained runners (Dedicated via GET/Instrumentor; Self-Managed depends on [OAK](/handbook/engineering/architecture/design-documents/selfmanaged_segmentation/))
 1. **Phase 5 - Alerting**: Implement aggregated metrics and baseline alerting
 1. **Phase 6 - CI Functions DAG**: Support nested spans for CI Functions calling other functions
 1. **Phase 7 - In-product visualization**: Build GitLab UI dashboards for pipeline performance insights
@@ -268,7 +272,7 @@ This initiative requires coordination across multiple teams. MVC work items can 
 | **Platform Insights**            | CI Telemetry Exporter (OTLP→ClickHouse transformation, following [billing exporter pattern](https://gitlab.com/gitlab-org/analytics-section/platform-insights/core/-/tree/main/pkg/snowplow/exporter/billing)) | Yes (MVC)    | Not started              |
 | **Runner Core** (Verify)         | [Job Router telemetry integration](#phase-2-job-router-telemetry)                                                                                                       | No (Phase 2) | Future                   |
 | **Pipeline Execution** (Verify)  | [Rails job lifecycle telemetry](#phase-3-rails-integration)                                                                                                             | No (Phase 3) | Future                   |
-| **Workhorse**                    | Review [Workhorse gRPC proxy endpoint](#phase-4-self-managed-and-dedicated-deployment) implementation for firewall-constrained runners (CI Platform implements)         | No (Phase 4) | Future                   |
+| **Runner Core** (Verify)         | [KAS telemetry proxy](#phase-4-self-managed-and-dedicated-deployment) for firewall-constrained runners                                                                  | No (Phase 4) | Future                   |
 | **Distribution**                 | [Self-Managed/Dedicated DIP packaging](#phase-4-self-managed-and-dedicated-deployment)                                                                                  | No (Phase 4) | Future                   |
 | **Observability**                | Potential integration with GitLab Observability (SigNoz)                                                                                                                | No           | Coordination only        |
 
@@ -316,7 +320,7 @@ This initiative requires coordination across multiple teams. MVC work items can 
 | ClickHouse storage | ~$40/month | 1.8 TB at $22/TB/month |
 | Ingestion compute | Shared | Existing DIP instance |
 | Query compute | Shared | Existing DIP instance |
-| Data ingress | Free | Runners, Workhorse, and DIP all on GCP |
+| Data ingress | Free | Runners, KAS, and DIP all on GCP |
 | Data egress | ~$1/month | 30 GB inter-region at $0.036/GB (dashboard queries) |
 
 Cost assumes CI telemetry shares the existing company-wide DIP ClickHouse instance, so incremental cost is storage and egress only.
@@ -326,7 +330,7 @@ See [pricing calculator](https://clickhouse.com/pricing?plan=enterprise&provider
 
 ### Telemetry ingestion endpoint
 
-Telemetry sources stream spans through gRPC to the OTEL Ingester (directly or via Workhorse proxy).
+Telemetry sources stream spans through gRPC to the OTEL Ingester (directly or via KAS proxy).
 For MVC, only Runner telemetry is in scope; Job Router telemetry is Phase 2.
 
 ```protobuf
@@ -362,8 +366,8 @@ Authentication tokens are passed via gRPC metadata (HTTP headers), following sta
 - `x-job-token`: Job token for job-runner association validation
 
 This allows authentication to be handled by interceptors without parsing the message body. Authentication is
-handled at the OTEL Ingester level for both direct and proxy paths. When using the Workhorse proxy path,
-Workhorse forwards spans (including headers) without performing authentication, avoiding duplication of auth
+handled at the OTEL Ingester level for both direct and proxy paths. When using the KAS proxy path,
+KAS forwards spans (including headers) without performing authentication, avoiding duplication of auth
 logic. Rails is not involved in the telemetry path.
 
 **gRPC status codes**:
@@ -841,7 +845,7 @@ This diagram shows the MVC scenario (Runner telemetry only). Post-MVC phases wil
 ### GitLab Runner changes
 
 The Runner streams telemetry spans in real-time as each CI Function completes.
-A persistent gRPC connection to DIP (or Workhorse proxy for firewall-constrained runners) is established at job start and used throughout execution.
+A persistent gRPC connection to DIP (or KAS proxy for firewall-constrained runners) is established at job start and used throughout execution.
 Key implementation points:
 
 1. **gRPC streaming**: Open a `StreamSpans` connection at job start, stream spans as CI Functions complete
@@ -1189,13 +1193,17 @@ cross deployment boundaries:
   [OAK (Omnibus Alternative Kit) delivery](/handbook/engineering/architecture/design-documents/selfmanaged_segmentation/)
   which enables faster shipping of these components and/or reuse of existing deployment tooling from GitLab.com.
 
-**Workhorse proxy endpoint**: This phase also includes implementing the Workhorse gRPC proxy endpoint for
-firewall-constrained runners that cannot reach DIP directly. The CI Platform team owns this implementation,
-with the Workhorse team as reviewers.
+**KAS telemetry proxy**: This phase also includes implementing the KAS telemetry proxy for firewall-constrained
+runners that cannot reach DIP directly. KAS is preferred over Workhorse because:
 
-**Performance consideration**: When implementing the Workhorse proxy, avoid unmarshaling the protobuf message
-body. Workhorse should forward the raw bytes to DIP without parsing the span data - this avoids significant
-CPU overhead and memory allocations. Authentication tokens are in gRPC metadata (headers), so Workhorse can
+- **gRPC subpath support**: gRPC clients cannot prepend a subpath to service paths. KAS solves this with
+  WebSocket encapsulation - production-proven with agentk and Runner.
+- **Existing connectivity**: Runner already communicates with KAS for job routing.
+- **Team ownership**: Runner Core team owns both Runner and KAS, simplifying maintenance.
+
+**Performance consideration**: When implementing the KAS proxy, avoid unmarshaling the protobuf message
+body. KAS should forward the raw bytes to DIP without parsing the span data - this avoids significant
+CPU overhead and memory allocations. Authentication tokens are in gRPC metadata (headers), so KAS can
 validate authentication without touching the message body.
 
 Related work is tracked under the [PREP work item](https://gitlab.com/gitlab-org/architecture/readiness/-/work_items/13).
@@ -1355,7 +1363,7 @@ The following questions (non-exhaustive) need team discussion before finalizing 
    For Self-Managed and Dedicated deployment approach, see [Phase 4](#phase-4-self-managed-and-dedicated-deployment).
 
 1. **Authentication for DIP access** (MVC): Authentication needs to be handled at the OTEL Ingester layer
-   (not Workhorse) to avoid duplicating auth logic when the Workhorse proxy is added in Phase 4. Options:
+   (not KAS) to avoid duplicating auth logic when the KAS proxy is added in Phase 4. Options:
 
    - **Network-level security**: For MVC (private runners building `gitlab-org` projects only), rely on
      infrastructure-level access controls (DIP only accessible from GitLab.com network) and validate that
@@ -1489,6 +1497,12 @@ The following questions (non-exhaustive) need team discussion before finalizing 
    - Removed from Open Questions (now a firm design decision)
 
 1. **Document structure improvements**:
-   - Promoted "Scope and Phases" and "Cross-Team Dependencies" to top-level sections
+    - Promoted "Scope and Phases" and "Cross-Team Dependencies" to top-level sections
+
+1. **Replace Workhorse with KAS as telemetry proxy**:
+   Address gRPC subpath routing limitation - gRPC clients cannot prepend a subpath to service paths
+   (e.g., `/gitlab/a.b.c.Service/Method`).
+   KAS provides WebSocket encapsulation for subpath installations (production-proven with agentk).
+   Additional benefits: Runner Core team owns both Runner and KAS, and KAS supports future multiplexer architecture.
 
 </details>
