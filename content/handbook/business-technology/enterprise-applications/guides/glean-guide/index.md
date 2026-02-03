@@ -15,7 +15,7 @@ This page is for all GitLab team members as a quick reference for why Glean exis
 
 ## Why Glean
 
-GitLab's knowledge is spread across many systems (external and internal handbooks, GitLab.com, Highspot, Slack, StackOverflow for Teams, Zendesk, Salesforce, Snowflake, Google Workspace, Workday, Gong, etc.).
+GitLab's knowledge is spread across many systems (external and internal handbooks, GitLab.com, Highspot, Slack, Salesforce, Snowflake, Google Workspace, Gong, etc.).
 
 This creates a few consistent problems:
 
@@ -32,7 +32,7 @@ At a high level, Glean:
 
 **Unifies search across tools**
 
-- Connects to high-value systems (for example: GitLab handbooks, GitLab.com, Salesforce, Gmail, Google Drive, Slack, Highspot, Workday, Gong, Zendesk, and others over time).
+- Connects to high-value systems (for example: GitLab handbooks, GitLab.com, Salesforce, Gmail, Google Drive, Slack, Highspot, Gong, and others over time).
 
 **Uses AI to answer questions**
 
@@ -170,6 +170,40 @@ For obvious bugs or outages:
 - Post in [**#glean-community**](https://gitlab.enterprise.slack.com/archives/C0A897TSKNG) with a short description and (where possible) a screenshot and URL.
 - Tag `@glean-admin` team in the slack message
 
+### Share Your Best Practices
+
+Found a great way to use Glean? Help other team member by sharing your use case!
+
+**How to share:**
+
+1. In [**#glean-community**](https://gitlab.enterprise.slack.com/archives/C0A897TSKNG), type `/share` in the message box
+2. Select "Glean - Share Glean Use Case"
+3. Fill out the quick form (2-3 minutes)
+4. Submit!
+
+Your examples may help others discover new and interesting ways to use Glean.
+
+### Request a Glean Agent
+
+Have an idea for a Glean agent that could automate a workflow or solve a recurring problem for your team? Submit a request!
+
+**How to request:**
+
+1. In [**#glean-community**](https://gitlab.enterprise.slack.com/archives/C0A897TSKNG), type `/agent` in the message box (or look for the agent request workflow)
+2. Select "Glean Agent Request" from the options
+3. Fill out the form with details about:
+   - What problem the agent would solve
+   - Expected business value
+   - Who would use it
+   - What data sources it needs
+4. Submit!
+
+The Glean admin team will review your request, assess feasibility and prioritize based on business impact.
+
+{{% alert color="info" %}}
+Both use case submissions and agent requests are shared publicly in #glean-community so all team members can see requests, learn from examples, and avoid duplicate submissions.
+{{% /alert %}}
+
 ## Requesting new data connectors
 
 If you need Glean to index a new system (or make a major change to an existing connector), please request it in [**#glean-community**](https://gitlab.enterprise.slack.com/archives/C0A897TSKNG) so Enterprise Applications and AI Engineering can review security, privacy, and licensing.
@@ -184,19 +218,6 @@ If you need Glean to index a new system (or make a major change to an existing c
    - Any timelines or dependencies (for example, specific customers or projects)
 
 The owning teams will review, prioritize, and respond.
-
-### Share Your Best Practices
-
-Found a great way to use Glean? Help other team member by sharing your use case!
-
-**How to share:**
-
-1. In [**#glean-community**](https://gitlab.enterprise.slack.com/archives/C0A897TSKNG), type `/share` in the message box
-2. Select "Glean - Share Glean Use Case"
-3. Fill out the quick form (2-3 minutes)
-4. Submit!
-
-Your examples may help others discover new and interesting ways to use Glean.
 
 ## Frequently Asked Questions (FAQ)
 
