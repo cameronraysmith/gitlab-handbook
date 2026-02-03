@@ -373,8 +373,8 @@ of auth logic. Rails is not involved in the telemetry path.
 
 **Error handling**: Validation failures return gRPC errors with details. The Runner logs errors but does not
 fail the job, as telemetry is non-critical. Transient errors (for example, `UNAVAILABLE`) may be retried with
-backoff during job execution, but spans are dropped if they cannot be sent before job completion (job tokens
-expire when the job finishes).
+backoff. Buffered spans can be flushed after job completion within a grace period (e.g., 60 seconds) since
+authentication uses runner token + job association rather than job token validity.
 
 #### Span format
 
@@ -843,7 +843,7 @@ Key implementation points:
 1. **gRPC streaming**: Open a `StreamSpans` connection at job start, stream spans as CI Functions complete
 1. **Timing collection**: Runner already tracks section start/end for trace log output; extend this to stream structured span data. The trace context (`trace_id`, `span_id`) enables future [correlation with CI job logs](#ci-job-log-correlation).
 1. **Metadata enrichment**: Add relevant context (image names, cache keys, Git parameters) from the job configuration
-1. **Graceful degradation**: Telemetry is best-effort during job execution. If the stream fails, log the error but do not fail the job. Spans that cannot be sent are dropped (no local buffering) since job tokens expire when the job completes, preventing delayed submission.
+1. **Graceful degradation**: Telemetry is best-effort. If the stream fails, buffer spans locally and retry with backoff. Spans that cannot be sent before a timeout (e.g., 60 seconds after job completion) are dropped. Do not fail the job for telemetry issues.
 1. **Feature negotiation**: Runner uses feature negotiation to determine GitLab capabilities. Add a new feature `job_telemetry` to `GitlabFeatures` that GitLab returns when the endpoint is available through the `/api/v4/jobs/:id/request` response under the `features` object. Runner checks this before attempting to open the telemetry stream.
 1. **CI Functions support**: As the Runner adopts CI Functions, each function becomes a streamed span
 1. **Connection lifecycle**: Stream closes gracefully after `job_execution` span is sent (after `after_script` and artifact upload)
@@ -852,9 +852,10 @@ NOTE: See [Open Question: Runner implementation approach](#open-questions) for a
 
 ### Rate limiting and security
 
-- gRPC stream authenticated by both job token and runner token (dual authentication)
-  - Job token validates the job exists and is in a valid state
-  - Runner token validates the runner is authorized and is the one executing the job
+- gRPC stream authenticated by both runner token and job token (dual authentication)
+  - Runner token validates the runner is authorized (long-lived token)
+  - Job token validates the job was recently executed by this runner (allows a grace period after job
+    completion for buffered spans to be flushed, e.g., 60 seconds)
 - Rate limited per stream: maximum spans per second per job (protects against runaway telemetry)
 - Individual span size limited to 4 KB (sufficient for metadata, prevents abuse)
 - Maximum spans per job: 1000 (covers complex jobs with many CI Functions)
@@ -1351,10 +1352,14 @@ The following questions (non-exhaustive) need team discussion before finalizing 
      infrastructure-level access controls (DIP only accessible from GitLab.com network) and validate that
      the `job_id` in the telemetry payload corresponds to a valid running job. This limited scope reduces
      the attack surface while we validate the architecture.
-   - **Ingester authentication**: Implement job token + runner token validation in the OTEL Ingester.
+   - **Ingester authentication**: Implement runner token + job token validation in the OTEL Ingester.
+     - Runner token validates the runner is authorized (long-lived)
+     - Job token validates the job was recently executed by this runner (allows a grace period after
+       job completion, e.g., 60 seconds, for buffered spans to be flushed)
 
-   This decision impacts MVC scope and implementation complexity. Implementing auth at the Ingester level
-   now means Workhorse can be a simple forwarder in Phase 4.
+   This approach allows telemetry to be submitted shortly after job completion without relying on job
+   token validity (which expires when the job finishes). The runner token provides the primary authentication,
+   while the job token/ID confirms the job-runner association.
 
    **Future direction**: The [Runner Identity architecture](https://gitlab.com/gitlab-org/architecture/gitlab-runner-identity/design-doc)
    proposes JWT-based runner identity tokens that would provide a robust long-term authentication solution.
