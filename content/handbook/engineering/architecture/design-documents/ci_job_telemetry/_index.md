@@ -294,7 +294,7 @@ This initiative requires coordination across multiple teams. MVC work items can 
   [billing exporter pattern](https://gitlab.com/gitlab-org/analytics-section/platform-insights/core/-/tree/main/pkg/snowplow/exporter/billing).
   This exporter handles both OTLP→ClickHouse transformation and export in a single component (no separate Enricher roundtrip through NATS).
 - For MVC (GitLab.com), authentication relies on network isolation (DIP only accessible from GitLab.com infrastructure).
-  For Phase 4 (KAS proxy), KAS handles authentication to keep DIP decoupled from CI/CD domain - see [authentication open question](#platform-insights).
+  For Phase 4 (KAS proxy), KAS handles authentication to keep DIP decoupled from CI/CD domain - see [authentication open question](#runner-core).
 
 **Key coordination points for MVC**:
 
@@ -1337,6 +1337,30 @@ The following questions (non-exhaustive) need team discussion before finalizing 
    is disabled, should telemetry be unavailable, or do we need an alternative path (e.g., direct submission
    if DIP is network-accessible, or a degraded mode without telemetry)?
 
+1. **Authentication for telemetry submission** (MVC/Phase 4): DIP should remain decoupled from the CI/CD domain
+   and not need to understand Runner or job tokens. Authentication responsibility varies by path:
+
+   - **MVC (direct to DIP)**: Network-level security. For MVC (private runners building `gitlab-org` projects only),
+     rely on infrastructure-level access controls (DIP only accessible from GitLab.com network). This limited scope
+     reduces the attack surface while we validate the architecture.
+   - **Phase 4 (KAS proxy)**: KAS handles authentication. KAS already understands Runner tokens and job tokens,
+     so it validates the runner/job association and forwards telemetry to DIP as a trusted source. This keeps
+     DIP decoupled from CI/CD domain knowledge.
+   - **Job Router**: Internal trust. Job Router runs within GitLab infrastructure and streams directly to DIP.
+
+   For the KAS proxy path, authentication uses:
+   - Runner token validates the runner is authorized (long-lived)
+   - Job token validates the job was recently executed by this runner (allows a grace period after
+     job completion, e.g., 60 seconds, for buffered spans to be flushed)
+
+   This approach allows telemetry to be submitted shortly after job completion without relying on job
+   token validity (which expires when the job finishes).
+
+   **Future direction**: The [Runner Identity architecture](https://gitlab.com/gitlab-org/architecture/gitlab-runner-identity/design-doc)
+   proposes JWT-based runner identity tokens that would provide a robust long-term authentication solution.
+   This aligns with [Platform Insights issue #98](https://gitlab.com/gitlab-org/analytics-section/platform-insights/core/-/issues/98).
+   However, Runner Identity won't be available for this MVC.
+
 1. **Capability fingerprint as telemetry metadata** (Phase 2): The
    [Job Router](/handbook/engineering/architecture/design-documents/runner_job_router/#capability-fingerprinting)
    uses capability fingerprinting - a stable hash identifying job-runner compatibility factors (tags, runner type,
@@ -1385,30 +1409,6 @@ The following questions (non-exhaustive) need team discussion before finalizing 
    team on timeline and capacity for supporting this use case.
 
    For Self-Managed and Dedicated deployment approach, see [Phase 4](#phase-4-self-managed-and-dedicated-deployment).
-
-1. **Authentication for DIP access** (MVC): DIP should remain decoupled from the CI/CD domain and not need to
-   understand Runner or job tokens. Authentication responsibility varies by path:
-
-   - **MVC (direct to DIP)**: Network-level security. For MVC (private runners building `gitlab-org` projects only),
-     rely on infrastructure-level access controls (DIP only accessible from GitLab.com network). This limited scope
-     reduces the attack surface while we validate the architecture.
-   - **Phase 4 (KAS proxy)**: KAS handles authentication. KAS already understands Runner tokens and job tokens,
-     so it validates the runner/job association and forwards telemetry to DIP as a trusted source. This keeps
-     DIP decoupled from CI/CD domain knowledge.
-   - **Job Router**: Internal trust. Job Router runs within GitLab infrastructure and streams directly to DIP.
-
-   For the KAS proxy path, authentication uses:
-   - Runner token validates the runner is authorized (long-lived)
-   - Job token validates the job was recently executed by this runner (allows a grace period after
-     job completion, e.g., 60 seconds, for buffered spans to be flushed)
-
-   This approach allows telemetry to be submitted shortly after job completion without relying on job
-   token validity (which expires when the job finishes).
-
-   **Future direction**: The [Runner Identity architecture](https://gitlab.com/gitlab-org/architecture/gitlab-runner-identity/design-doc)
-   proposes JWT-based runner identity tokens that would provide a robust long-term authentication solution.
-   This aligns with [Platform Insights issue #98](https://gitlab.com/gitlab-org/analytics-section/platform-insights/core/-/issues/98).
-   However, Runner Identity won't be available for this MVC.
 
 1. **Telemetry coverage measurement** (MVC): How do we measure the percentage of jobs that have telemetry
    at the instance level? This is important for tracking rollout progress and identifying gaps.
