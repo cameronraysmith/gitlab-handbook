@@ -23,6 +23,4 @@ The Review will check for:
 - Is the article being used (viewed)
 - Is the article linked to support tickets for resolution
 
-**Note**: More information will be provided as we work with Knowledge Champions to outline this process.  
-
 **Questions** can be asked in the dedicated [#spt_knowledge-base](https://gitlab.enterprise.slack.com/archives/C07QDCG4AGH) Slack channel.
