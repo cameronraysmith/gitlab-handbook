@@ -11,8 +11,10 @@ This guide covers how to create, edit, and manage Zendesk schedules at GitLab. A
 
 {{% alert title="Technical Details" color="primary" %}}
 
-- Deployment type: `Ad-hoc`
-  - **Note:** Schedules are currently managed manually in Zendesk (no sync repo yet)
+- Deployment type: `Standard`
+- Sync repos
+  - [Zendesk Global](https://gitlab.com/gitlab-support-readiness/zendesk-global/schedules)
+  - [Zendesk US Government](https://gitlab.com/gitlab-support-readiness/zendesk-us-government/schedules)
 
 {{% /alert %}}
 
@@ -42,7 +44,9 @@ We do not currently use this feature in Zendesk (as decided by our legal team). 
 
 ### How we manage schedules
 
-We currently manage all schedules within Zendesk itself.
+While Zendesk offers a full way to manage schedules via the UI, we turn to a more version controlled methodology. This allows for a set review process, the ability to perform rollbacks as needed, etc.
+
+That being the case, we utilize sync repos.
 
 ### Current schedules in use
 
@@ -189,27 +193,46 @@ You can click on the schedule's name if you need to see the actual schedule's ti
 
 {{% /alert %}}
 
-To create a schedule in Zendesk:
+for the creation of a schedule, you will need to create a MR in the sync repo. The exact changes being made will depend on the request itself. A starting template you can use would be:
 
-1. Navigate to the admin dashboard for the Zendesk instance
-   - [Zendesk Global (production)](https://gitlab.zendesk.com/admin/home)
-   - [Zendesk Global (sandbox)](https://gitlab1707170878.zendesk.com/admin/home)
-   - [Zendesk US Government (production)](https://gitlab-federal-support.zendesk.com/admin/home)
-   - [Zendesk US Government (sandbox)](https://gitlabfederalsupport1585318082.zendesk.com/admin/home)
-1. Go to `Objects and rules > Business rules > Schedules`
-   - [Zendesk Global](https://gitlab.zendesk.com/admin/objects-rules/rules/schedules)
-   - [Zendesk Global (sandbox)](https://gitlab1707170878.zendesk.com/admin/objects-rules/rules/schedules)
-   - [Zendesk US Government](https://gitlab-federal-support.zendesk.com/admin/objects-rules/rules/schedules)
-   - [Zendesk US Government (sandbox)](https://gitlabfederalsupport1585318082.zendesk.com/admin/objects-rules/rules/schedules)
-1. Click the `Add schedule` button
-1. Enter a name for the new schedule
-1. Select the timezone for the new schedule to use
-1. Add the weekly schedule timeslots for the schedule
-   - You can drag/drop already existing made boxes to move them around
-   - You can click the bottom or top edge of an already existing box to modify the time range it covers
-   - You can click in an area without any box to create one
-1. Enter any holidays for the schedule (optional)
-1. Click the `Save` button at the bottom-right of the page
+```yaml
+---
+name: 'Schedule name here'
+previous_name: 'Schedule name here'
+time_zone: 'Timezone to use here'
+sunday: []
+monday:
+- START-END
+tuesday:
+- START-END
+wednesday:
+- START-END
+thursday:
+- START-END
+friday:
+- START-END
+saturday: []
+```
+
+For the `time_zone` attribute, it should be one of the approved time zones we use:
+
+- Zendesk Global
+  - For `AMER` schedules: `Pacific Time (US & Canada)`
+  - For `APAC` schedules: `Brisbane`
+  - For `EMEA` schedules: `Amsterdam`
+  - For anything else: `Pacific Time (US & Canada)`
+- Zendesk US Government
+  - `Pacific Time (US & Canada)`
+
+For the array items under the `sunday`, `monday`, ..., `saturday` attributes, it should be an array of time slots to use (written in 24 hour code format). For the very end of the day (midnight), use `2400`. As an example, if you wanted to have a schedule apply the timeslots of 0700 to 1200 and 1500-2300 on Mondays, you would do:
+
+```yaml
+monday:
+- 0700-1200
+- 1500-2300
+```
+
+After a peer reviews and approves your MR, you can merge the MR. When the next deployment occurs, it will be synced to Zendesk.
 
 ### Editing a schedule
 
@@ -220,21 +243,13 @@ To create a schedule in Zendesk:
 
 {{% /alert %}}
 
-To modify a schedule in Zendesk:
+To edit a schedule, you will need to create a MR in the sync repo. The exact changes being made will depend on the request itself.
 
-1. Navigate to the admin dashboard for the Zendesk instance
-   - [Zendesk Global (production)](https://gitlab.zendesk.com/admin/home)
-   - [Zendesk Global (sandbox)](https://gitlab1707170878.zendesk.com/admin/home)
-   - [Zendesk US Government (production)](https://gitlab-federal-support.zendesk.com/admin/home)
-   - [Zendesk US Government (sandbox)](https://gitlabfederalsupport1585318082.zendesk.com/admin/home)
-1. Go to `Objects and rules > Business rules > Schedules`
-   - [Zendesk Global](https://gitlab.zendesk.com/admin/objects-rules/rules/schedules)
-   - [Zendesk Global (sandbox)](https://gitlab1707170878.zendesk.com/admin/objects-rules/rules/schedules)
-   - [Zendesk US Government](https://gitlab-federal-support.zendesk.com/admin/objects-rules/rules/schedules)
-   - [Zendesk US Government (sandbox)](https://gitlabfederalsupport1585318082.zendesk.com/admin/objects-rules/rules/schedules)
-1. Click the name of the schedule you wish to modify
-1. Make the changes you need to make
-1. Click the `Save` button at the bottom-right of the page
+After a peer reviews and approves your MR, you can merge the MR. When the next deployment occurs, it will be synced to Zendesk.
+
+#### Changing the name of a schedule
+
+If you need to change the name of a schedule, copy the current value into the `previous_name` attribute and then change the `name` attribute. This allows the sync to still locate the SLA policy in question to update.
 
 ### Deleting a schedule
 
@@ -244,6 +259,12 @@ To modify a schedule in Zendesk:
 - This can have many severe downstream impacts on tickets and their SLAs. Exercise caution when doing this.
 
 {{% /alert %}}
+
+As the sync repos do not perform deletions, you will have to do 2 actions to delete a schedule.
+
+First, you must delete the corresponding file from the sync repo. After a peer reviews and approves your MR, you can merge the MR.
+
+After that is done, you then must delete it from Zendesk itself.
 
 To delete a schedule in Zendesk:
 
@@ -261,6 +282,14 @@ To delete a schedule in Zendesk:
 1. Click `Delete`
 1. Click `Delete` to confirm the deletion
 
+### Performing an exception deployment
+
+To perform an exception deployment for schedules, navigate to the schedules sync project in question, go to the scheduled pipelines page, and click the play button for the sync item. This will trigger a sync job for the schedules.
+
 ## Common issues and troubleshooting
 
 This is a living section that will have items added to it as needed.
+
+### Not seeing schedule changes after a merge
+
+As schedules follow the `Standard` deployment type, they would only be deployed during a normal deployment cycle (or when an exception deployment has been done)
