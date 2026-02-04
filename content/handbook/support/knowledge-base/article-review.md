@@ -11,7 +11,7 @@ An Article Review is where we review knowledge articles for accuracy, relevancy 
 
 ## How will it work?
 
-- Each Month a report will be run of all articles
+- Each Month a report will be run of all articles that need to be reviwed (based on timeline)
 - Subject matter Experts (SMEs) will be asked to review any number of articles for their respective areas.
 - Knowledge Champions will be asked to work with the SMEs to help facilitate the reviews.
 
