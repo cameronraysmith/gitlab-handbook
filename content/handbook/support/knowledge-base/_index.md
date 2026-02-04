@@ -198,17 +198,13 @@ The review process will ensure the content is technically accurate and clear.
 
 ## Technical Reviewers
 
-There will be Support Engineers and Support Managers trained as technical reviewers for knowledge articles across the globe.
-
 Technical Reviewers can be found under Column 4 (Looking to Help others) on the [Skills by Subject Page](https://gitlab-com.gitlab.io/support/team-pages/skills-by-subject.html) Technical Reviewers should be Subject Matter Experts (SMEs) in certain areas (Such as Runner, Authentication, Migrations, etc.). The Technical Reviewers are tasked with **reviewing knowledge articles** based on their knowledge of features.
-
-**Technical Reviewer Responsibilities**
 
 Technical Reviewers are expected to:
 
 - Prioritize and Normalize Reviewing articles 
 - Collaborate with Knowledge article contributors on the technical accuracy of the content, prioritizing having updates published as soon as possible.
-- Technically review knowledge articles and determines if the article can be Published for customers (or should remain internal).
+- Technically review knowledge articles and determine if the article can be Published for customers (or should remain internal).
 - Understands the material and requirements for the article being published.
 - Identify trends and opportunities from reporting.
 - Provides feedback for knowledge articles.
@@ -217,7 +213,7 @@ Technical Reviewers are expected to:
 
 A knowledge champion is someone who will advocate for knowledge, promote KCS and knowledge articles, as well as assist with  driving knowledge management for the product/features. The knowledge champion will help bridge the gap between knowledge and support engineers.
 
-**Knowledge Champions will**:
+Knowledge Champions will: 
 
 - Help Mentor Junior Support team members around knowledge
 - Find areas where we have opportunities for knowledge, gaps, risks.
@@ -231,11 +227,11 @@ Questions can be asked in the dedicated [#spt_knowledge-base](https://gitlab.ent
 
 For any issues with permissions, please use the knowledge dedicated Slack channel:  [#spt_knowledge-base](https://gitlab.enterprise.slack.com/archives/C07QDCG4AGH) - and  tag  or open an [Issue](https://gitlab.com/gitlab-com/support/support-team-meta) and tag {{< member-by-name "Kirsty Allen" >}}.
 
-### Linking knowledge and other Content to Support Tickets
+## Linking knowledge and other Content to Support Tickets
 
 **Are you Linking Content to a Support Ticket?**
 
-Did you know that it can be a document, an issue or a knowledge article?   Linking ‘any’ knowledge to a support ticket creates a critical feedback loop for us. It provides valuable insights into opportunities, as well as measurements.  We have not yet made it a  mandatory process yet.  HOWEVER, We need and want this to become the norm’ for you during your support workflow. Try it!
+Did you know that it can be a document or a knowledge article?   Linking ‘any’ knowledge to a support ticket creates a critical feedback loop for us. It provides valuable insights into opportunities, as well as measurements.  We have not yet made it a  mandatory process yet.  HOWEVER, We need and want this to become the norm’ for you during your support workflow. Try it!
 
 **How can YOU help?**
 
