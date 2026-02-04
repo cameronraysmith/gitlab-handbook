@@ -469,7 +469,7 @@ GitLab completes talent assessment annually, with a recommended informal mid-yea
 
 ### Eligibility
 
-Anyone hired on or before January 31st should receive a Performance and Growth Potential assessment, as they are eligible for Annual Compensation Review. However, if the team member being assessed has been with GitLab for a period of 3 months or less or recently transferred roles or was promoted, please see the [Too New To Rate description](/handbook/people-group/talent-assessment/#too-new-to-rate).
+Anyone hired before October 13, 2025 should receive a Performance and Growth Potential assessment, as they are eligible for Annual Compensation Review. Also refer to the [Too New To Rate description](/handbook/people-group/talent-assessment/#too-new-to-rate).
 
 ### Team Member Self-Evaluations
 
