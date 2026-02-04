@@ -5,25 +5,14 @@ description: This section provides the features requested or being worked on, al
 
 ### This table provides an overview of what we are working on **IN PROGRESS**
 
-See the [Tracking Sheet](https://docs.google.com/spreadsheets/d/1NvUNHK4fRL_KUt_Tgf2WU38DJ-DDTPhvj9ldnUlWeCw/edit?gid=1780747831#gid=1780747831) for more Information and Issues (Internal to GitLab Employees)
-
 | Feature                                                                | Status          | Notes    |
 |:---------------------------------------------------------------------- |:----------------|:-------------------------------------------------------------------------------------------------|
-|Local Repository using Markdown. Sync Repository                        | BLOCKED-Future  | [364](https://gitlab.com/gitlab-com/gl-security/corp/cust-support-ops/issue-tracker/-/issues/364)                                                                          |
-|Add Internal comments to articles.  Investigating workaround.           | Active          | [Issue 6883](https://gitlab.com/gitlab-com/support/support-team-meta/-/issues/6883)              |
-|Article suggestions in articles (aligned with comments. Need process)   | Active          | [Issue 6886](https://gitlab.com/gitlab-com/support/support-team-meta/-/issues/6886)              |
-|Flag or Fix it - aligns with Comments and suggestions                   | Active          | [Issue 7172](https://gitlab.com/gitlab-com/support/support-team-meta/-/work_items/7172)          |
-|Article Review process for relevancy. Ensures articles are up to date   | Active          | [6888](https://gitlab.com/gitlab-com/support/support-team-meta/-/issues/6888)                    |
 |Draft article created automatically using AI/Resolved ticket            | Active          | [6926](https://gitlab.com/gitlab-com/support/support-team-meta/-/issues/6926)                    |
 |Add Troubleshooting information to Knowledge articles                   | In Discussion   | in discussion with Arty Chan                                                                     |
 |Additional layout changes for second layer of knowledge articles.       | Active          | [6936](https://gitlab.com/gitlab-com/support/support-team-meta/-/issues/6936)                    |
 |Knowledge Articles added as a source to DuoChat                        | November 2025   | aligned November Timeframe                                                                       |
-|Ticket Deflection Page Updates - Doc First/KB First changes             | Investigating   | TBD                                                                                              |
 |Update Search Filters - streamline. Default to Knowledge articles.      | Investigating   | Future Request                                                                                   |
-|Knowledge Champions - Planning and Process                              | Ongoing         | [7181](https://gitlab.com/gitlab-com/support/support-team-meta/-/issues/7181)                    |
-|Add Published articles to Slack. Provides notification of published     | BLOCKED         | [6885](https://gitlab.com/gitlab-com/support/support-team-meta/-/issues/6885)                    |
 |Signed in Users for Knowledge Articles                                  | Investigating   | [7183](https://gitlab.com/gitlab-com/support/support-team-meta/-/issues/7183)                                                                 |
-|Linking Knowledge Articles to Support Tickets.                          | Active.         | [6858](https://gitlab.com/gitlab-com/support/support-team-meta/-/issues/6858).                   |
 |Article Feedback with comment box                                       | Active.         | [8184](https://gitlab.com/gitlab-com/support/support-team-meta/-/issues/7184).                   |
 
 ### This table provides an overview of what has been **COMPLETED**
@@ -46,6 +35,7 @@ See the [Tracking Sheet](https://docs.google.com/spreadsheets/d/1NvUNHK4fRL_KUt_
 |Add Knowledge base link to Community Resources                          | Completed August 2025      |
 |Level Up Training to be built around knowledge creation/Review/Etc.     | Completed August 2025      |
 |Promoting NEW Knowledge articles weekly  - IN THE SWIR                  | Completed August 2025.     |
+|Sync Repo                                                               | Completed February 2026    |
 
 **Additional Resources**
 
