@@ -5,6 +5,20 @@ title: "Searching GitLab like a pro"
 There are a few tricks you can do to make searching GitLab and the web faster than usual.
 This page lists a few of these tricks.
 
+## Searching using Glean
+
+All GitLab team members have access to [Glean](/handbook/business-technology/enterprise-applications/guides/glean-guide/), GitLab’s AI Knowledge Platform, used to find people, documents, issues, tickets, and conversations across our internal tools in one place.
+
+**When to use Glean:**
+
+* You need to search across multiple systems (Public and Internal Handbook + Slack + Google Drive + Salesforce + GitLab.com)
+* You want to ask a question in natural language: "How do I submit expenses?" or "Who handles customer escalations?"
+* You're looking for customer information, meeting notes, or documents scattered across multiple systems
+
+Go to [app.glean.com](https://app.glean.com) or access via Okta, and search. Glean respects your existing permissions: you only see information you're authorized to access. Use filters to narrow results by source (Handbook only, Slack only, etc.) or search across everything at once.
+
+For detailed instructions on using Glean at GitLab, see the [Glean guide](/handbook/business-technology/enterprise-applications/guides/glean-guide/) in the handbook.
+
 ## Searching the handbook using Claude by Anthropic
 
 As a part of our enterprise agreement with Anthropic, all GitLab team members have access to use [Claude.ai](/handbook/tools-and-tips/ai/claude/).
@@ -137,12 +151,12 @@ Click on each of the below URLs to add them to Alfred.
 
 Link to add keyword search to Alfred
 
-- [gl](alfred://customsearch/gitlab%20handbook/gl/utf8/nospace/https%3A%2F%2Fhandbook.gitlab.com%2Fhandbook%2F%3Fsearch%3D%7Bquery%7D)
-- [gd](alfred://customsearch/gitlab%20docs/gd/utf8/nospace/https%3A%2F%2Fdocs.gitlab.com%2Fsearch%2F%3Fq%3D%7Bquery%7D)
-- [gg](alfred://customsearch/GitLab%20issues%20search/gg/utf8/nospace/https%3A%2F%2Fgitlab.com%2Fsearch%3Fsearch%3D%7Bquery%7D%26project_id%3D%26group_id%3D6543%26scope%3Dissues)
-- [mr](alfred://customsearch/MR%20Author%20GitLab/mr/utf8/nospace/https%3A%2F%2Fgitlab.com%2Fdashboard%2Fmerge_requests%3Fscope%3Dall%26utf8%3D%25E2%259C%2593%26state%3Dopened%26author_username%3D%7Bquery%7D)
-- [author](alfred://customsearch/GitLab%20Issues%20Author/author/utf8/nospace/https%3A%2F%2Fgitlab.com%2Fdashboard%2Fissues%3Fscope%3Dall%26utf8%3D%25E2%259C%2593%26state%3Dopened%26author_username%3D%7Bquery%7D)
-- [issue](alfred://customsearch/GitLab%20issue/issue/utf8/nospace/https%3A%2F%2Fgitlab.com%2Fgitlab-org%2Fgitlab%2Fissues%2F%7Bquery%7D)
+* [gl](alfred://customsearch/gitlab%20handbook/gl/utf8/nospace/https%3A%2F%2Fhandbook.gitlab.com%2Fhandbook%2F%3Fsearch%3D%7Bquery%7D)
+* [gd](alfred://customsearch/gitlab%20docs/gd/utf8/nospace/https%3A%2F%2Fdocs.gitlab.com%2Fsearch%2F%3Fq%3D%7Bquery%7D)
+* [gg](alfred://customsearch/GitLab%20issues%20search/gg/utf8/nospace/https%3A%2F%2Fgitlab.com%2Fsearch%3Fsearch%3D%7Bquery%7D%26project_id%3D%26group_id%3D6543%26scope%3Dissues)
+* [mr](alfred://customsearch/MR%20Author%20GitLab/mr/utf8/nospace/https%3A%2F%2Fgitlab.com%2Fdashboard%2Fmerge_requests%3Fscope%3Dall%26utf8%3D%25E2%259C%2593%26state%3Dopened%26author_username%3D%7Bquery%7D)
+* [author](alfred://customsearch/GitLab%20Issues%20Author/author/utf8/nospace/https%3A%2F%2Fgitlab.com%2Fdashboard%2Fissues%3Fscope%3Dall%26utf8%3D%25E2%259C%2593%26state%3Dopened%26author_username%3D%7Bquery%7D)
+* [issue](alfred://customsearch/GitLab%20issue/issue/utf8/nospace/https%3A%2F%2Fgitlab.com%2Fgitlab-org%2Fgitlab%2Fissues%2F%7Bquery%7D)
 
 You can add a favicon by dragging and dropping the GitLab favicon ![favicon](/images/ico/favicon-32x32.png) to the Alfred custom search:
 ![Alfred favicon](/images/tools-and-tips/AF_add_icon.png)
@@ -186,14 +200,14 @@ Your search will open in your chosen browser.
 
 To search for recorded events in [GitLab Unfiltered via our YouTube Channel](https://www.youtube.com/channel/UCMtZ0sc1HHNtGGWZFDRTh5A/featured) here are the steps you can follow:
 
-- Open [GitLab Unfiltered](https://www.youtube.com/channel/UCMtZ0sc1HHNtGGWZFDRTh5A/featured)
-- Click on the magnifying icon on the top bar indicating "Search."
-- Type in the event you would like to locate a recording for (i.e. AMA, Group Conversation, Product Kickoff Review, Key Reviews, etc).
-- Scroll through the search page to find recorded videos.
-- You can also click on the "[Videos](https://www.youtube.com/channel/UCMtZ0sc1HHNtGGWZFDRTh5A/videos)" tab.
-- Sort by "Date Added (newest)" or "Date Added (oldest)."
-- Locate the recording you need.
-- You can also search recordings grouped in "[Playlists](https://www.youtube.com/channel/UCMtZ0sc1HHNtGGWZFDRTh5A/playlists)" that are organized by Departments, teams, or topics.
+* Open [GitLab Unfiltered](https://www.youtube.com/channel/UCMtZ0sc1HHNtGGWZFDRTh5A/featured)
+* Click on the magnifying icon on the top bar indicating "Search."
+* Type in the event you would like to locate a recording for (i.e. AMA, Group Conversation, Product Kickoff Review, Key Reviews, etc).
+* Scroll through the search page to find recorded videos.
+* You can also click on the "[Videos](https://www.youtube.com/channel/UCMtZ0sc1HHNtGGWZFDRTh5A/videos)" tab.
+* Sort by "Date Added (newest)" or "Date Added (oldest)."
+* Locate the recording you need.
+* You can also search recordings grouped in "[Playlists](https://www.youtube.com/channel/UCMtZ0sc1HHNtGGWZFDRTh5A/playlists)" that are organized by Departments, teams, or topics.
 
 ## Searching for changes using Git history and Git blame
 
