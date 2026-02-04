@@ -47,7 +47,7 @@ This section summarizes the components required for CI Job Telemetry and their c
 
 | Component | Owner | Status | Timeline | Notes |
 |-----------|-------|--------|----------|-------|
-| Data Insights Platform (DIP) | Platform Insights | Production-ready | Available | Powering Usage Billing for DAP |
+| Data Insights Platform (DIP) | Platform Insights | Production-ready | <ul><li>GitLab.com: Available</li><li>SM: TBD (tentatively FY27)</li></ul> | Powering Usage Billing for DAP |
 | OTEL Ingester | Platform Insights | [Needs development](https://gitlab.com/gitlab-org/analytics-section/platform-insights/core/-/issues/124) | ~3 weeks from prioritization | Extend for CI telemetry ingestion |
 | CI Telemetry Exporter | Platform Insights | Not started | ~3 weeks from prioritization | New exporter in [PI core](https://gitlab.com/gitlab-org/analytics-section/platform-insights/core) following [billing exporter pattern](https://gitlab.com/gitlab-org/analytics-section/platform-insights/core/-/tree/main/pkg/snowplow/exporter/billing) |
 | Company-wide DIP instance | Platform Insights | Needs enablement | ~3 weeks from prioritization | Enable for CI telemetry (can be done in parallel with development) ([Proposal MR](https://gitlab.com/gitlab-com/gl-infra/readiness/-/merge_requests/248)) |
@@ -1220,10 +1220,27 @@ runners that cannot reach DIP directly. KAS is preferred over Workhorse because:
 - **Existing connectivity**: Runner already communicates with KAS for job routing.
 - **Team ownership**: Runner Core team owns both Runner and KAS, simplifying maintenance.
 
+**Firewall consideration**: For GitLab.com customers with self-managed runners behind firewalls, using the
+KAS telemetry proxy may require firewall adjustments. `kas.gitlab.com` and `gitlab.com` resolve to different
+IP addresses, so runners that can reach `gitlab.com` may not automatically be able to reach `kas.gitlab.com`.
+
 **Performance consideration**: When implementing the KAS proxy, avoid unmarshaling the protobuf message
 body. KAS should forward the raw bytes to DIP without parsing the span data - this avoids significant
 CPU overhead and memory allocations. Authentication tokens are in gRPC metadata (headers), so KAS can
 validate authentication without touching the message body.
+
+**KAS telemetry module implementation** ([discussion](https://gitlab.com/gitlab-com/content-sites/handbook/-/merge_requests/17980#note_3056411358)):
+
+The KAS telemetry proxy requires a new module with three components:
+
+1. **gRPC endpoint**: Expose a gRPC endpoint to accept OTLP telemetry from Runner. This is straightforward
+   given KAS's existing gRPC infrastructure.
+1. **Authentication**: Validate runner token and job token. KAS already has authentication for runner tokens.
+   May require a new API endpoint in the Rails monolith to validate dual tokens (runner + job), or extend
+   an existing endpoint.
+1. **DIP forwarding**: Setup gRPC client to forward OTLP spans to DIP. Requires new config fields to read
+   credentials from a file. DIP already accepts gRPC+proto OTEL format via the existing
+   [OTEL Ingester](https://gitlab.com/gitlab-org/opstrace/opstrace/-/tree/main/go/cmd/tracing).
 
 Related work is tracked under the [PREP work item](https://gitlab.com/gitlab-org/architecture/readiness/-/work_items/13).
 
