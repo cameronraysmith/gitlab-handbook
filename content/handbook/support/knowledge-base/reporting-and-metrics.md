@@ -7,11 +7,13 @@ description: This section will provide reporting and metrics for knowledge manag
 
 Reporting and Measurement is important because it helps us understand how our efforts are driving value for GitLab Customers and internal Support . By having knowledge we know it helps improve support efficiency. We have faster resolution times, reduced tickets, and increase customer self service.  We drive consistency with answers and it helps us identify gaps and risks.
 
-With a Knowledge Dashboard, We will show trends over time.
+With a Knowledge Dashboard, We show trends over time.
     Are we creating knowledge, is that knowledge being consumed?  
     How often are we updating that knowledge, and are customers finding it?
 
 **What will we measure?**
+
+For More information about all metrics see our Issue: https://gitlab.com/gitlab-com/support/support-team-meta/-/work_items/7157 
 
 - Article Views
 - Article Drafts, Published Modifications
@@ -39,5 +41,5 @@ With a Knowledge Dashboard, We will show trends over time.
 We are currently working with our metrics team members to build a Dashboard for KCS and Knowledge Management. *This is a work in progress*.
 
 - **ZenDesk Guide** provides an over view of create/publish/etc. This level of information will be shared at our Support Monthly Business Review as well as SLACK Channels.
-- **SWIR** - we will begin to add metrics to the SWIR on a monthly basis (First week of the month)
+- **SWIR** - Metrics are added to the SWIR on a monthly basis 
 - **#spt_knowledge-base SLACK CHANNEL** -the metrics will be added along with RECOGNITION of our knowledge contributors!
