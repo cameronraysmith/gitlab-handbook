@@ -86,13 +86,29 @@ Lead and Contact objects are being worked by Marketing Operations while the Acco
 
 Increasing the database cleanliness through deduplication is important and there are good ways and bad ways to go about it. Organizations need to make sure they follow the correct order of operations in order to achieve a clean database. In the current process, MOps and SOps are using the Ringlead's guidance for proper deduplication of our database.
 
+## ⚠️ Before You Execute: RingLead Merge Timing & False MQL Stamps
+
+When RingLead merges duplicate records in Salesforce, a timing-dependent race condition in Marketo can result in false MQL stamps. 
+
+**Critical configuration requirement**: The `RingLead Merge Date/Time` field must be set to populate with datetime on merge to support the [Rescoring Automation](https://experience.adobe.com/#/@gitlab/so:194-VVC-221/marketo-engage/classic/SC22871A1ZN19).
+
+The issue occurs because when activities from both records merge, the Person Score inflates and may trigger the [MQL Stamp campaign](https://experience.adobe.com/#/@gitlab/so:194-VVC-221/marketo-engage/classic/SC13588C3ZN19) before the `RingLead Merge Date/Time` field syncs from SFDC to Marketo. Due to SFDC-to-Marketo sync latency (typically 5 minutes, longer during backlogs), the merge field may not populate within the campaign's 2-minute wait step. This means the MQL stamp fires before the Rescoring Automation can properly recalculate the score, resulting in false MQLs that need to be manually reversed.
+
+### Dedupe Guidance
+
+Marketing Operations should monitor `RingLead Merge Date/Time` field reliability and for MQL volume spikes during merge periods. When building score-based campaigns, always include `RingLead Merge Date/Time` removal logic in triggers with minimum 2-minute wait steps, and consider additional filters like recent activity or "not merged" status for extra protection. 
+
+For deduplication projects, plan merges during low-traffic hours in smaller batches of 100-500 records, run a test batch of 50 records first to validate timing, monitor the sync queue throughout execution, and communicate with Sales Dev and Analytics about potential false MQLs. Build in time for post-project MQL audit and cleanup, and for large-scale projects (10,000+ records), consider temporarily pausing/excluding the record so they aren't picked up by the MQL Stamp campaign during execution. 
+
+**Note:** There's no way to remove SLA data from affected leads. Managers can exclude specific lead IDs from reporting if they're skewing team averages.
+
 ### Recommended order of operations
 
 1. Lead Deduplication (Completed & Automated - runs weekly on Saturdays)
 2. Account Deduplication (Taking place using Openprise as the tool of choice and is run by Sales Operations)
 3. Converting Leads to New Contacts (This step is skipped in our case since it would impact sales workflow considerably. We will re-evaluate if the sales team is not as heavily focused on leads as we are now.)
 4. Contact Deduplication (Completed & Automated - runs weekly on Saturdays)
-5. Lead to Contact Deduplication (Final Testing is worked on as we speak with go live date scheduled for end of Q3 FY25)
+5. Lead to Contact Deduplication (Completed and working on Scheduled Task)
 6. Deduplication of Custom Objects (only if needed)
 
 ### Account Deduplication
@@ -103,7 +119,7 @@ Account deduplication is currently being managed by Sales Ops. The deduplication
 
 Lead to Lead deduplication is managed by Marketing Ops and is taking place on a weekly basis on Saturdays. From the deduplication job certain lead records are excluded, as follows:
 
-- Records that have a value in the Vartopia Partner Account field;
+- Records that have a value in the Impartner Partner Account field;
 - Records that are actively being sequenced;
 - Records which status is Qualifying or Qualified;
 - Records for which either the Last Name or Company Name is `[[unknown]]`
@@ -121,7 +137,26 @@ Contact to Contact deduplicaion, as the lead to lead deduplication, is managed b
 
 ### Lead to Contact Deduplication
 
-Lead to Contact Deduplication is in it's final testing phase and is expected to go live in Q3 FY25. For the lead to contact deduplication, the same filtering criteria will be followed.
+Lead to Contact deduplicaion is managed by Marketing Ops and the first batch of deduplication is completed for FY25Q4. Marketing Ops is looking into resolving the MQL stamp/Rescoring automation to turn on the scheduled job. From the deduplication job certain Leads and contacts records are excluded, as follows:
+
+**Lead Record Filters**
+
+- Records that have a value in the Impartner Partner Account field;
+- Records that are actively being sequenced;
+- Records which status is Qualifying or Qualified;
+- Records for which either the Last Name or Company Name is `[[unknown]]`;
+- Records which Lead Source doesn't start with UserGems
+
+**Contact Record Filters**
+
+- Records that have a value in the Impartner Partner Account field;
+- Records that have Account Type = `Partner`;
+- Records that are actively being sequenced;
+- Records which status is Qualifying or Qualified;
+- Records for which either the Last Name or Account Name is `[[unknown]]`
+- Records that are flagged as being on an open quote using the **On Open Quote** checkbox;
+- Records that are marked as current customers with the **Current Customer** checkbox;
+- Records which Lead Source doesn't start with UserGems
 
 ### Custom Object Deduplication
 
