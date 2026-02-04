@@ -42,6 +42,12 @@ For an understanding of how these components work together, take a look at the [
 
 ## 📦 Team Processes
 
+### Goalkeeper Rotation
+
+The Agent Foundations team uses a goalkeeper rotation to ensure incoming Request-for-Help, questions, and issues are triaged and directed to the appropriate people or teams. The goalkeeper acts as the first line of support, keeping work flowing smoothly and preventing bottlenecks. Every milestone 2 engineers are assigned to this to ensure appropriate coverage.
+
+The responsibilities and further process are in the [Goalkeeper issue template](https://gitlab.com/gitlab-org/ai-engineering/agent-foundations/tasks/-/blob/main/.gitlab/issue_templates/goalkeeper.md).
+
 ### Retrospective
 
 We believe that continuously evolving and improving the way we work is crucial to delivering good outcomes. Traditionally, retrospectives are used to facilitate this improvement.
