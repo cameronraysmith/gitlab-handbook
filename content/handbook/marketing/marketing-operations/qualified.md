@@ -129,9 +129,74 @@ Have questions about the GitLab AI Rep on the website? Please reach out to us in
 
 To request a new feature or change please use [this issue template](https://gitlab.com/gitlab-com/marketing/marketing-operations/-/issues/new#) in the Marketing Operations project.
 
-### Other Qualified Features
+## Other Qualified Features
 
-#### Smart Forms
+### Qualified Offers
+
+Qualified Offers (also referred to as AI Offers) is a lead generation and content distribution tool within the Qualified PipelineAI platform. It automatically surfaces relevant marketing promotions, content assets, and calls-to-action to website visitors based on their buyer signals, account profile, and engagement context. The feature is designed to streamline lead capture and increase conversion rates by presenting personalized offers at the right moment in the buyer journey.
+
+#### Core Offers Functionality
+
+Automated Content Delivery
+
+- Dynamically presents marketing offers to website visitors based on their characteristics, behavior, and intent signals
+- Integrates with Piper the AI SDR to automatically serve relevant content during conversations
+- Adapts offer selection based on buying stage, account attributes, and real-time visitor behavior
+
+Offer Builder
+
+- Point-and-click interface for creating and designing offers without development resources
+- Multiple placement options: notification banners, sidebar pop-ups, and modal overlays
+- Customizable styling, copy, and CTAs (buttons, links, or embedded forms)
+- Preview functionality to review offers on target landing pages before activation
+
+Lead Capture & Enrichment
+
+- Embedded single-field forms within offers for frictionless lead collection
+- Automatic data enrichment (company, title, location, etc.)
+- Direct push to connected platforms including Salesforce, Marketo
+
+Custom Triggers
+
+- Exit intent detection to retain departing visitors
+- Content gating for premium assets
+- Time-on-page or scroll-depth triggers
+- Custom conditions based on audience segments and visitor attributes
+
+Analytics & Reporting
+
+- Performance dashboards tracking impressions, click-throughs, and conversions
+- Offer-level metrics to identify top-performing content
+- Integration with broader Qualified analytics for holistic pipeline visibility
+
+### Primary Use Cases
+
+**Event & Webinar Promotion**
+Drive registrations for sponsored events, webinars, and virtual sessions by targeting high-intent visitors or specific account segments with relevant event offers.
+
+**Content Distribution & Nurture**
+Promote gated content assets (whitepapers, case studies, guides) to visitors based on their industry, role, or demonstrated interests. Move prospects through the funnel by serving stage-appropriate content.
+
+**Account-Based Marketing (ABM)**
+Create tailored offer experiences for target accounts, presenting customized content, demos, or trial offers to key stakeholders within priority organizations.
+
+**Exit Intent Engagement**
+Capture visitors showing exit behavior by presenting compelling last-chance offers, keeping them engaged and providing one more conversion opportunity before they leave.
+
+**Trial & Demo Promotion**
+Accelerate pipeline generation by promoting product trials or demo bookings to qualified visitors, with immediate scheduling options integrated into the offer flow.
+
+**Lead Re-engagement**
+Target returning visitors who haven't yet converted with personalized follow-up content or alternative CTAs based on their previous site interactions.
+
+### Best Practices
+
+- Define clear audience segments to ensure offer relevance. Too many filters can greatly limit visibility.
+- Align offer content with visitor intent signals and account attributes
+- Monitor performance analytics regularly and iterate based on conversion data
+- Coordinate offer strategy with broader demand generation campaigns
+
+### Smart Forms
 
 Using smart forms with Qualified allows your existing lead capture form to qualify leads on-the-fly and route your most qualified visitors to your sales reps in real-time.
 
@@ -139,7 +204,7 @@ Traditional lead forms often come with the expectation that visitors coming to y
 
 To request a new smart form please use [this issue template](https://gitlab.com/gitlab-com/marketing/marketing-operations/-/issues/new#) in the Marketing Operations project.
 
-#### Smart Buttons
+### Smart Buttons
 
 The Smart Button changes CTAs from a static one-size-fits-all form to a bespoke buying experience. When visitors meet your ideal customer profile, trigger a real-time sales conversation with your sales team to open the door to a dynamic two-way conversation. This gets buyer questions answered in real-time and helps your sales teams instantly capture more pipeline.
 

@@ -296,7 +296,7 @@ Behavior scoring is based on the actions that person has taken. The cadence of h
 |**Behavior**|Campaign Description|**Points Assigned**|**Schedule/Flow Limit**|
 |:--------:|:-------:|:-----:|:--------:|
 |Registered |Registered, <br> Conference > Meeting Requested|    +20    |Everytime|
-|* Program High| Executive Roundtables, <br> Owned Event, Live Event, <br> <br> Speaking Session,<br> Vendor Arranged Meetings,<br> Webcast <br> Live Event  |    +40    |Everytime|
+|* Program High| Executive Roundtables, <br> Owned Event, <br> Live Event,  <br> Speaking Session,<br> Vendor Arranged Meetings,<br> Webcast  |    +40    |Everytime|
 |* Program Med|Conference > Visited Booth, <br> Sponsored Webcast <br> Visited Booth, <br> Workshop / Demo   |+20    |Everytime|
 |* Program Low | Conference > Attended, <br> Paid Social  |+10| Everytime|
 |* Content - High|Analyst Reports| +35|Everytime|
@@ -304,7 +304,7 @@ Behavior scoring is based on the actions that person has taken. The cadence of h
 |* Content -  Low|Content Syndication|+10| 1/30 days|
 | Integrate Content Syndication - Double Tap|Integrate lead downloaded two content syndication assets (additional to regular CS score)|+10|1/30 days|
 |* Survey - Med|(None Defined)    |+30| Everytime|
-|* Survey - Low|Googleforms, <br> Default    |+15|  Everytime|
+|* Survey - Low| Default    |+15|  Everytime|
 |* PathFactory |Consumes PF content|+10| Everytime|
 |Subscription|Fills out Subscription Form    |+5|1/week    |
 |* Trial - Default | SaaS  |    +20| 1/day    |
@@ -352,6 +352,7 @@ Please note that score decay also applies to scores frozen by the lead being in 
 |Web: Visits Low Value|`/jobs`, `/careers`, `/unsubscribe`|    -10    |1/day|
 |Email:  Bounce    |Email Hard Bounces|    -20|1/month|
 |Email: Unsubscribed|Unsubscribed from Email|    Score Reset based on Demographic score    |1/month|
+
 | **Demographic Decay** |**Campaign Description**|**Points Removed**|**Schedule/Flow Limit**|
 |Generic Domain|[Contains generic email domain](https://docs.google.com/spreadsheets/d/1IO7DAIvhAhvIydkvLjwP-X_g97Zharf8JpkSVIsmiSs/edit?usp=sharing)|    -10    |Once|
 |Seniority - Negative|[Find descriptions here](https://docs.google.com/spreadsheets/d/1EztHU53vE9Y_mmxlb4taQJ5_oo7CatdFvZNxbMklJf4/edit?usp=sharing)|    -10    |    Once|
