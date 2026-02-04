@@ -1,326 +1,180 @@
 ---
 title: "Product Security Engineering"
-description: "The Product Security Engineering team's mission is to create proactive and preventative controls which will scale with the organization and result in improved product security."
+description: "Product Security Engineering Team Charter"
 aliases:
   - "/handbook/security/product-security/product-security-engineering/"
 ---
 
-## Product Security Engineering Mission
+## Mission Statement
 
-As part of the Product Security department, and sibling to the Application Security sub-department, our mission [since September 2023](https://gitlab.com/gitlab-com/content-sites/handbook/-/merge_requests/627) is to:
+The Product Security Engineering (ProdSecEng) team's mission is to create proactive and preventative controls which will scale with the organization and result in improved product security. We build ["paved roads"](https://netflixtechblog.com/scaling-appsec-at-netflix-part-2-c9e0f1488bc5) through product-first code contributions and automation that enables secure software development while maintaining Engineering's velocity.
 
-- Enhance security along the software development lifecycle by creating ["paved roads"](https://netflixtechblog.com/scaling-appsec-at-netflix-part-2-c9e0f1488bc5)
-- Contribute product-first code that enhances the security of GitLab's software assets
-- Reduce the manual burden of the Application Security team by building automation and product improvements
+## Value Proposition
 
-### What we do
+We provide hands-on engineering expertise, scalable automation solutions, and product contributions to enable the Product Security (ProdSec) department to focus on high-value security initiatives than manual work, and GitLab's product teams can rapidly deliver security capabilities that solve real customer problems.
 
-Product Security Engineering will take potential work from several areas:
+## FY27 Primary Focus Areas
 
-- Existing security enhancement issues in GitLab
-- Automation requirements from AppSec
-- Previously uncaptured efforts identified by Product Security Engineering as being high impact security improvement work
-- Product needs identified by other teams (ex SIRT, Trust & Safety, Security leadership)
-- The Key risks/areas ("Security Focus" areas)
+Bottom line up front: In order to make progress on this mission, the ProdSecEng team's FY27 key focus areas are:
 
-## ProdSecEng for short
+- Vulnerability management product features and automation
+- Active maintenance, sunsetting, and integration of tools into the product
 
-For efficiency, we often refer to our team as ProdSecEng and avoid using the PSE
-acronym as it causes confusion with the [Professional Services Engineer](/job-families/sales/professional-services-engineer/)
-role.
+## Scope and Responsibilities
 
-## Contacting us
+### Primary Areas of Ownership
 
-To reach the Product Security Engineering team, team members can:
+ProdSecEng owns the management and delivery of security engineering work across the following areas:
+
+1. **Security Enhancement Features**: We design and develop security features and improvements that reduce GitLab's product risk and enhance the product's security capabilities for customers.
+2. **ProdSec Automation**: We collaborate with other ProdSec teams on automation opportunities that reduce their manual burden and improve security capabilities and efficiency.
+3. **"Paved Roads" for Security**: We create product-first solutions and standards that make it easy for development teams to implement security best practices without friction.
+4. **ProdSec Tooling Integration**: We identify custom ProdSec tooling that should be integrated into GitLab and manage the implementation, rollout, and handover to appropriate product teams.
+5. **Security Requirements Implementation**: We work with the teams in the wider Security Division to translate their security requirements and use cases into product features and capabilities.
+6. **Proof of Concepts and Validation**: We develop proofs-of-concept and validate that proposed security solutions meet real-world needs before broader implementation or team handoff.
+7. **Maintainers of existing ProdSec tooling**: We maintain multiple projects and custom tooling on behalf of the Security Division (the [full list is confidential](https://internal.gitlab.com/handbook/security/product_security/product_security_engineering/) and available to GitLab Team Members only). This is our primary source of candidates for GitLab product integration.
+8. **Documentation and Knowledge Transfer**: We create and maintain documentation, runbooks, and guides that enable other teams to understand and leverage our contributions.
+
+### Interface Points
+
+ProdSecEng sources work from several key areas and interfaces with teams that provide input to our backlog:
+
+- **ProdSec Automation Requests**:
+  - ProdSec teams identify automation candidates that would reduce manual security work burden.
+  - We evaluate requests against our automation request template criteria and integrate high-impact items into our backlog.
+  - **What this interface looks like**: Regular engagement to identify priorities, review completed automation, and discuss opportunities.
+
+- **Existing GitLab Security Enhancement Issues**:
+  - This includes issues within the custom tooling projects we maintain, or security-related issues across GitLab projects that require security engineering.
+  - We assess fit against our mission and capacity, then either commit to the work or identify the appropriate owning team.
+  - **What this interface looks like**: Issues are labeled as `~ProdSecEng Candidate` for our evaluation. Issues may be initiated by any team or team member. We triage and prioritize async through issue discussions.
+
+- **Cross-functional Security Requests**:
+  - Other security teams (Vulnerability Management, Security Compliance, Security Risk, Trust & Safety, SIRT) may identify product or automation needs.
+  - We evaluate these requests and integrate high-impact items into our backlog.
+  - **What this interface looks like**: The ProdSecEng team is mentioned in issues or work items, or async discussion in shared channels.
+
+- **Product Security Risk Register (PSRR)**:
+  - Security Platforms & Architecture (SPA) and the other ProdSec teams identify systemic risks in the PSRR that require product engineering solutions.
+  - We translate these risks into product features, tooling integrations, or automation that mitigates identified risks.
+  - **What this interface looks like**: Regular alignment with SPA on PSRR priorities, and ongoing collaboration on risk mitigation strategies.
+
+- **Security Interlock and Product Validation**:
+  - ProdSec teams validate that new and existing GitLab security features meet real-world use cases through Customer Zero initiatives.
+  - **What this interface looks like**: Participation in Security Interlock epics and feedback collection from ProdSec teams.
+
+### Out of Scope
+
+Below are areas outside of ProdSecEng's scope (and the DRI you can refer to instead):
+
+- Application security standards, reviews, or testing [DRI: AppSec]
+- Infrastructure, cloud, or data security tooling or architecture [DRI: InfraSec]
+- Vulnerability management operations [DRI: VulnMgmt]
+- Vulnerability disclosure, disclosure, and triage [DRI: PSIRT]
+
+## Communication Channels
+
+To reach ProdSecEng, you can go to:
 
 - Ask in [`#security_help`](https://gitlab.enterprise.slack.com/archives/C094L6F5D2A) on Slack and @ mention the `@product-security-engineering` handle
 - Mention `@gitlab-com/gl-security/product-security/product-security-engineering` on GitLab
 - Submit an issue in the [Product Security Engineering Team repository](https://gitlab.com/gitlab-com/gl-security/product-security/product-security-engineering/product-security-engineering-team/-/issues/new)
 
-Our team has a private channel that we use: [`#prod-sec-eng-team-internal`](https://gitlab.enterprise.slack.com/archives/C08KDNCTRBJ)
+In the event of an emergency, GitLab Team Members should page the Security Incident Response Team in any channel using the command `/security`
 
-## Runbooks
+For internal team communications, our team has a private channel that we use: [`#prod-sec-eng-team-internal`](https://gitlab.enterprise.slack.com/archives/C08KDNCTRBJ)
 
-Please see our [Runbooks page](runbooks/).
+### ProdSecEng for short
 
-## Workflow
+For efficiency, we often refer to our team as ProdSecEng and avoid using the PSE
+acronym as it causes confusion with the [Professional Services Engineer](/job-families/sales/professional-services-engineer/)
+role.
 
-### Backlog building / requests
+## Operating Model
 
-The `~ProdSecEng Candidate` label identifies a particular issue as potentially being work that the Product Security Engineering team can take on. This label can be added by anyone, the issue will be reviewed and potentially pulled into the backlog by the Product Security Engineering team members.
+ProdSecEng operates through a lightweight, iterative development process that emphasizes collaboration, clear ownership, and rapid delivery of security solutions. The following describes our core processes and how teams engage with us.
 
-Depending on the nature of the work it is added either to:
+### High-level Processes and Workflows
 
-- [Internal Issue Board (gitlab-com)](https://gitlab.com/groups/gitlab-com/-/boards/7098644) (AppSec Automation needs)
-- [Product Issue Board (gitlab-org)](https://gitlab.com/groups/gitlab-org/-/boards/7098625) (Product Security enhancements, paved roads, etc)
+- **Backlog Management**: Issues are identified as `~ProdSecEng Candidate` and triaged by the team to prioritize high-impact work.
+- **Refinement and Planning**: Each milestone, team members perform ongoing refinement on candidate issues to ensure clarity, design, and readiness for development. The Security Engineering Manager is the DRI for prioritization decisions.
+- **Development**: Team members follow a lightweight development process with workflow labels (`~workflow::validation backlog`, `~workflow::ready for development`, `~workflow::in dev`, `~workflow::in review`, `~workflow::complete`). Each issue has a defined weight and acceptance criteria.
+- **Handoff and Ownership**: When work is complete, we transition ownership to the appropriate product team, providing documentation and support needed for long-term maintenance.
+- **Tooling Integration**: For custom ProdSec tooling, we follow a structured process: create integration epics, identify discrete functionality, develop solution architecture, coordinate with eventual owning teams, and establish sunsetting roadmaps.
 
-When we take on work:
+For a more detailed breakdown of these processes, jump to [Detailed Processes Workflows](/handbook/security/product-security/security-platforms-architecture/product-security-engineering/detailed-workflow.md).
 
-1. Add the `~"Product Security Engineering Team"` label
-1. For internal issues: ensure it meets the criteria defined in [Automation Request template](https://gitlab.com/gitlab-com/gl-security/product-security/product-security-engineering/product-security-engineering-team/-/blob/main/.gitlab/issue_templates/automation_request.md) for automation work, or
-1. For product issues:
-    1. Identify the relevant PM/EM are based on `group::` labels. If there are no `group::` labels, make a best effort to figure out what group it would be relevant to.
-    1. Ping the group's PM/EMs. Say that we're working on this issue, do your best to align with any existing efforts, and highlight that after release it will belong to their team (similar to a community contribution).
-    1. If we can't figure it out an owner, don't ping anybody.
-1. Apply the appropriate `ProdSecEngMetric::` label based on the definitions listed in the [Metrics labels table](/handbook/security/product-security/security-platforms-architecture/product-security-engineering/metrics/)
-    1. If unsure what the appropriate label is at this point, add the `~ProdSecEngMetric::Pending` label
+### Engagement Models
 
-### Removing work items from the backlog
+- **ProdSec Collaboration**: Regular or as-needed synchronization to identify automation candidates, review completed automation, and discuss current workload priorities.
+- **Product Team Coordination**: Early engagement with product and engineering managers to align on proposed work, discuss existing initiatives, and establish clear ownership transitions.
+- **Cross-team Requests**: We respond to requests from other security and company teams through the standard intake process, evaluating fit against our mission and capacity.
+- **Peer Review**: Team members review each other's merge requests to encourage collaboration, knowledge sharing, and maintain quality standards.
 
-If at any point during the refinement process it is determined that something is not work the Product Security Engineering team will take on, a member of the Product Security Engineering team will:
+## Operational Runbooks
 
-- Remove the `~"Product Security Engineering Team"` or `~ProdSecEng Candidate` label
-- Make a comment explaining the reasoning as to why the Product Security Engineering team has decided not to commit to this work
-- Make a best-effort to `@-mention` the appropriate Engineering Manager, Product Manager, or teams and apply the relevant group labels
-- Consider applying the `~Seeking community contributions` label, if the issue is public and a potential fit for a community contribution
+For step-by-step procedures that ProdSecEng are responsible for, refer to our Please see our [Runbooks page](runbooks/).
 
-### Refinement, Design, and Build
+## Success Metrics
 
-Like [Single Engineer Groups](/handbook/company/structure/#single-engineer-groups), each Product Security Engineer will *"encompass all of product development (product management, engineering, design, and quality) at the smallest scale. They are free to learn from, and collaborate with, those larger departments at GitLab but not at the expense of slowing down unnecessarily".*
+ProdSecEng tracks metrics through labeled merge requests and issues. The following metric labels drive our tracking and reporting:
 
-- Our build boards are organized into workflow columns
-- We use the labels, outcomes, and activities described [Product Development Flow](/handbook/product-development/how-we-work/product-development-flow/), but have the flexibility to skip the process where it's not needed
-- All Product Security Engineering team members can contribute to validation, refinement, and solution design
-- All Product Security Engineering team members can contribute to the prioritization, but the Security Engineering Manager is DRI
-- New projects should follow the ["Creating a new project"](/handbook/engineering/gitlab-repositories/#creating-a-new-project) engineering guidance
-- Unless the effort is AppSec automation, the workflow ends by handing over the feature to a Product team
+### Metric Labels and Categories
 
-#### Refinement Cadence
+| **Category** | **Label** | **Description** | **Why It Matters** | **Where to Apply** |
+| --- | --- | --- | --- | --- |
+| **Product Security Requirements** | `~ProdSecEngMetric::ProdSecRequirement` | Functionality within the product required by GitLab Product Security teams | Demonstrates our effectiveness at delivering capabilities that enable Product Security teams to secure GitLab using the product itself | Issues and Merge Requests, sometimes Epics |
+| **Defense in Depth** | `~ProdSecEngMetric::Defense in Depth` | Modifications to existing non-vulnerable functionality to be more robust if an "earlier" security control fails | Shows our commitment to layered security approaches that reduce risk even when primary controls are compromised | Issues and Merge Requests, sometimes Epics |
+| **Paved Roads** | `~ProdSecEngMetric::Paved Road` | New tools, methods, or checks that give GitLab's contributors an easier way to perform an activity securely | Measures our success at creating scalable, developer-friendly security solutions | Issues and Merge Requests, sometimes Epics |
+| **Tooling Integration** | `~ProdSecEngMetric::Tooling Integration` | Work done as part of integrating functionality from custom in-house tooling into GitLab products | Tracks progress on reducing external dependencies and bringing Product Security tooling into the platform | Issues and Merge Requests, sometimes Epics |
+| **Custom Tooling** | `~ProdSecEngMetric::Custom Tooling` | Work performed to build, maintain, or augment outside-of-the-product custom tooling needed to satisfy Product Security requirements | Reflects necessary investments in tooling to support Product Security operations | Issues and Merge Requests, sometimes Epics |
+| **Sunsetting** | `~ProdSecEngMetric::Sunsetting` | Issues representing specific features or functionality required to deprecate a custom tool | Demonstrates progress toward consolidating tooling into GitLab products | Issues in the [product-security-engineering-team repo](https://gitlab.com/gitlab-com/gl-security/product-security/product-security-engineering/product-security-engineering-team/-/issues) |
+| **Pending** | `~ProdSecEngMetric::Pending` | Work type isn't entirely clear yet, but we don't want to block progress | Allows us to track work that needs categorization without delaying momentum | Issues, Merge Requests, and Epics |
+| **Internal** | `~ProdSecEngMetric::Internal` | Team tasks, for example processes & planning | Separates internal team operations from external-facing work | Issues and Merge Requests, Epics |
 
-Product Security Engineering team members are responsible for performing refinement on issues that we may potentially take on. We aim to do refinement on a regular basis, which helps to ensure our Milestone Planning process is smooth and efficient.
+Refer to [our Tableau dashboard](https://10az.online.tableau.com/#/site/gitlab/views/ProductSecurityEngineering/ProdSecEngValueDeliveryMetrics?:iid=6) for metric data based on these labels.
 
-It is expected that Product Security Engineering team members will do refinement tasks throughout the milestone. It is up to the individual to decide how they want to accomplish this, some ideas include:
+### Strategic KPI
 
-- Setting aside a specific amount of time per week on the calendar to perform refinement
-- Refining issues in-between major context switches, for example after submitting a merge request for review but before picking up the next piece of work
+Based off the metrics we collect, below are the strategic Key Performance Indicators (KPI) we track to tell how we are doing on our mission.
 
-#### Refinement Labels
+| **Metric** | **Why It Matters** | **How it's Calculated** | **Measurement Frequency** | **Reporting Mechanism** |
+| --- | --- | --- | --- | --- |
+| **Product Security Team Requirements Delivered** | Demonstrates our effectiveness at delivering capabilities that enable Product Security teams to secure GitLab using our product | Count of merged MRs with `~ProdSecEngMetric::ProdSecRequirement` label | TBD | TBD |
+| **Security Enhancements and Paved Roads Delivered** | Demonstrates our contribution to improving GitLab's security posture and enabling secure development practices across the organization | Count of merged MRs with `~ProdSecEngMetric::Defense in Depth` or `~ProdSecEngMetric::Paved Road` labels | TBD | TBD |
+| **Custom Tool Value Integrated Into Product** | Measures our success at reducing external dependencies and consolidating Product Security tooling into GitLab | Percentage of distinct value propositions in current in-house custom tools that have been contributed to the product (tracked using `~ProdSecEngMetric::Tooling Integration` and `~ProdSecEngMetric::Sunsetting` labels) | TBD | TBD |
 
-| Label | Description |
-|-------|-------------|
-| `~ProdSecEng Candidate` | Candidate issues for the Product Security Engineering team https://handbook.gitlab.com/handbook/security/security-engineering/product-security-engineering/ |
-| `~workflow::validation backlog` | Issues in a backlog of potential validation opportunities. This label is part of the product development flow https://handbook.gitlab.com/handbook/product-development-flow/#workflow-summary |
-| `~workflow::solution validation` | Workflow label for validating that the proposed solution meets user needs  https://handbook.gitlab.com/handbook/product-development-flow/#validation-phase-4-solution-validation |
-| `~workflow::ready for development` | Issue has a clear technical proposal and a weight https://handbook.gitlab.com/handbook/product-development-flow/#description-4 |
-| `~workflow::in dev` | Issues that are actively being worked on by a developer |
-| `~workflow::in review` | Issues that are undergoing code review by the development team and/or undergoing design review by the UX team |
-| `~workflow::blocked` | Issues that are blocked until another issue has been completed |
-| `~workflow::complete` | Applied when the [definition of done](/handbook/security/product-security/security-platforms-architecture/product-security-engineering/#definition-of-done) has been met |
+### Operational Metrics
 
-#### Step-by-step refinement process
+To track team efficiency, below are operational KPI we track.
 
-Below is a step-by-step process for team members to walk through when refining backlog issues. We try our best to adhere to [existing GitLab development team standards](/handbook/product-development/how-we-work/product-development-flow/), so that the work can be picked up by anyone.
+| **Metric** | **Why It Matters** | **How it's Calculated** | **Measurement Frequency** | **Reporting Mechanism** |
+| --- | --- | --- | --- | --- |
+| **Backlog Health and Refinement** | Ensures we have a well-maintained, prioritized backlog of work ready for development | Count of candidate issues refined, issues in `~workflow::ready for development` state, participation in refinement across milestones | Monthly | TBD |
+| **Milestone Predictability** | Tracks our ability to complete committed work within planned milestones | Actual vs. planned work completed in each milestone (measured by weight and metric labels applied) | Monthly | TBD |
+| **Metric Label Coverage** | Ensures all work is properly categorized for tracking and reporting | Percentage of merged MRs and closed issues with appropriate `~ProdSecEngMetric::*` labels applied | Monthly | TBD |
 
-1. Choose an issue to refine
-    1. Unrefined issues are labeled `~workflow::validation backlog` (or perhaps have no `~workflow::` label)
-    1. You may also consider refining an issue labeled `~ProdSecEng Candidate`
-    1. If possible, timebox refinement to at most 1 hour per issue
-1. Get an understanding of what the issue is trying to accomplish
-    1. You may need to ask questions of the person who created the issue or the relevant teams
-    1. Consider breaking the issue down into separate pieces or, if needed, making an epic
-1. Add additional details to the appropriate sections such that someone can easily understand how to meet the [definition of done](/handbook/security/product-security/security-platforms-architecture/product-security-engineering/#definition-of-done), the acceptance criteria, the goals, and requirements
-1. Investigate what an ideal solution might look like and add potential solution information to that issue
-    1. Consider timeboxing this effort
-    1. If needed, consider applying the `~workflow::solution validation` label and engaging with the relevant product, engineering, or security teams to determine if the proposed solution addresses the requirements
-1. Update the issue until it meets the Definition of Ready below
+## Team Composition
 
-### Definition of Ready
+### Current Roles
 
-Some projects will use Issue Templates to guide how we describe work to be done.
-In the absence of more specific guidance, an Issue or Work Item can be considered ready for development using the criteria below.
+The ProdSecEng team consists of:
 
-When we notice patterns in our Definitions of Ready for specific projects, we should create an Issue Template to codify that.
+- Security Engineering Manager: Leads team prioritization, roadmap planning, and milestone planning; manages cross-functional relationships
+- Product Security Engineers: Design, develop, and validate security features, automation solutions, and tooling integrations
 
-#### For simple tasks
+### Development Goals
 
-1. The description contains Context, a Proposal, and if applicable, a Technical Implementation Plan
-    1. Answer: "why?", "why now?" or "when?", and "who needs to be involved?"
-1. A set of checkboxes under an Acceptance Criteria that need to be be checked to consider the work complete
-1. A [weight](/handbook/security/product-security/security-platforms-architecture/product-security-engineering/#weights) has been assigned
-1. (Optional) A [priority](/handbook/security/product-security/security-platforms-architecture/product-security-engineering/#priorities) label has been assigned to indicate the relative importance of the issue within our backlog
-1. The `~workflow::ready for development` label has been added
+Our team is a mix of software and security engineers. Our plans for internal team growth and development are:
 
-#### For more complex tasks
+- Expand expertise in scalable security architecture and design patterns
+- Develop hands-on experience with GitLab's codebase and development practices
+- Build capabilities in AI security integration and implementation
+- Enhance product management skills to better translate security requirements into user-centric solutions
+- Strengthen cross-team collaboration and communication skills
 
-As a rule of thumb, if you expect the weight to be >= 3, it is "more complex".
+## Review and Updates
 
-1. Everything from "For simple tasks"
-1. Risks relating to the team, project timeline, implementation plan, stability, security, etc., have been discussed and, where needed, planned for
-1. If present, the Technical Implementation Plan includes:
-    1. Include development steps, from design through to deployment. Consider whether any of these should be their own Issues or Work Items.
-    1. Include updating any relevant documentation
-    1. Consider if the change introduces functionality requiring ongoing monitoring or alerting. If so, how will that be achieved?
-1. The Acceptance Criteria includes checkboxes for:
-    1. Deploying the change to appropriate environments (if needed)
-    1. Include notifying relevant stakeholders
-1. The description has been peer reviewed by a manager or teammate
+This charter will be reviewed and updated quarterly to ensure alignment with company and divisional priorities, and the team's actual way of working.
 
-#### Definition of Done
-
-1. Acceptance criteria met
-1. Code changes:
-    1. Code produced, commented, and checked in
-    1. Peer reviewed and meeting development standards with a passing CI
-    1. Passed any non-CI Acceptance Testing
-    1. Merged & deployed to all applicable environments
-1. Performance and error monitoring is setup and verified as working where relevant
-1. Relevant documentation / diagrams produced and or updated
-1. Any inter-organizational communication has been completed
-
-### Weights
-
-We use a lightweight system of issue weighting with the knowledge that [things take longer than you think](https://erikbern.com/2019/04/15/why-software-projects-take-longer-than-you-think-a-statistical-model.html).
-It's OK if an issue takes longer than the weight indicates. The weights are intended to be used in aggregate, and what takes one person a day might take another person a week, depending on their level of background knowledge about the issue. That's explicitly OK and expected.
-
-These weights we use are:
-
-| Weight | Meaning |
-| --- | --- |
-| 1 | Trivial, does not need any testing |
-| 2 | Small, needs some testing but nothing involved |
-| 3 | Medium, will take some time and collaboration |
-| 4 | Substantial, will take significant time and collaboration to finish |
-| 5 | Large, will take a major portion of the milestone to finish |
-
-Anything larger than 5 should be broken down if possible.
-
-### Priorities
-
-We use priority labels to provide the team and other contributors with an approximate timeline for when we intend to address issues.
-
-| Label | Meaning |
-| --- | --- |
-| ~"ProdSecEngPriority::1" | This issue requires immediate attention and should be worked on as soon as possible. Typically, it is added to the next milestone or addressed during the current one if a team member has extra capacity. |
-| ~"ProdSecEngPriority::2" | This issue is essential but can wait for a few milestones. |
-| ~"ProdSecEngPriority::3" | This issue is a nice-to-have, but we do not commit to a specific timeline. |
-
-### Choosing what to work on
-
-Product Security Engineering should always have at least one AppSec-related issue in flight. This rule's intention is to make sure we achieve our mission of reducing AppSec's manual work burden.
-
-If a Product Security Engineer completes all their work in a Milestone, they should take an item from the top of the backlog and assign themselves to it. If they need to stop working on something they should unassign themselves, @ mention the team, and apply the correct workflow label (e.g. `~workflow::blocked`).
-
-### Merge Request Reviews
-
-When contributing to a project that is owned or maintained by another team or an official GitLab asset, we follow that project's established review conventions, rules, and requirements.
-
-When contributing to a project owned and primarily maintained by Product Security Engineering:
-
-- We default to asking for other Product Security Engineering team members to review our merge requests
-  - We strive to review eachother's contributions in order to encourage collaboration, facilitate knowledge sharing, and reduce silos
-  - We must acknowledge that we are a small team and that sometimes a thorough review isn't going to happen in a timely manner, impacting velocity
-  - We evaluate the tradeoff between knowledge sharing and velocity on a case-by-case basis, with each team member empowered to make decisions on foregoing a review
-- We can skip a formal review if something is blocking, time-sensitive, and/or resolving an urgent high-impact need
-- We try to pick up issues in tooling other team members have written
-
-### Project namespaces
-
-The Product Security Engineering team defaults to using the namespaces of the stakeholder that we're performing the work for:
-
-- For contributions to GitLab assets, we contribute to the relevant repositories where other work is performed
-- For AppSec related work, we use the [AppSec tooling namespace](https://gitlab.com/gitlab-com/gl-security/product-security/appsec/tooling) unless there is a compelling reason not to
-- For our team's repositories, we use the [Product Security Engineering tooling namespace](https://gitlab.com/gitlab-com/gl-security/product-security/product-security-engineering/tooling)
-
-## Tooling Integration work
-
-One of the key focuses of our team is integrating custom out-of-product tooling that Product Security teams use into GitLab.
-
-### Identification and Planning
-
-[This epic](https://gitlab.com/groups/gitlab-com/gl-security/-/epics/291) is used to organize, plan, and track the work needed to implement custom Product Security tooling into GitLab.
-
-For each custom tool:
-
-- A tooling integration epic is created and made a child of the [Product Security Tooling Integration Epic](https://gitlab.com/groups/gitlab-com/gl-security/-/epics/291)
-- An entry is also added to the appropriate table in the [List of Tools](https://gitlab.com/groups/gitlab-com/gl-security/-/epics/291#list-of-tools) for the Product Security Tooling Integration Epic, if it does not already exist
-- An epic is created for each piece of discrete functionality of that tool and added as a child to that tool's integration epic
-  - In some cases, we may need separate epics for specific components, modules, or other foundational work that doesn't fit specifically into a particular bit of functionality
-  - Any other work required to implement, roll out, or handover that functionality should be tracked as children of these epics
-  - Each of these epics must be labeled with `~ProdSecEngMetric::Tooling Integration`
-- A tooling handover epic must be created so that conversations with development teams can begin as soon as possible
-- A [sunset roadmap](/handbook/security/product-security/security-platforms-architecture/product-security-engineering/product-security-requirements/#sunset-roadmaps) is created, along with sunsetting issues
-
-### Discrete Pieces of Functionality
-
-As best we can, we try to break these tools down into discrete pieces of functionality. The purpose of doing so is to:
-
-- Ensure understanding of the actual functionality and value proposition the tool is bringing
-- Break the work down into smaller, actionable chunks of work
-- Enable parallelization of work, cross-team collaboration, and decrease organizational friction
-
-We define discrete pieces of functionality as a piece of functionality that is a distinct, separate thing that the application does. This functionality may be user facing or a necessary part that enables the rest of the application -- although it is not a component. One or more components in the codebase may work together to deliver a discrete piece of functionality.
-
-Taking a basic todo list as an example, we might break it down into at least a few pieces of discrete functionality:
-
-- Creation of todo list items
-- Viewing of todo list items
-- Editing of todo list items
-- Removal of todo list items
-- Rearranging of todo list items
-- Tagging or categorization of todo list items
-
-We do this on a best-effort basis, and acknowledge that not every tool may fit nicely into separate buckets of functionality. Product Security Engineering team members should feel empowered to be flexible in how we plan, chunk, and deliver work in an efficient and effective manner.
-
-### Tooling Handover Epics
-
-For any functionality being built into the product, we need to communicate and collaborate with the development teams that will own and maintain it going forward. In order to accomplish this, we create tooling handover epics and add them as children to the appropriate tooling integration epics.
-
-These tooling handover epics will:
-
-- Be created as early in the process as possible
-- Establish a single source of truth for all handover coordination and decisions
-- Help us identify what teams would own each specific piece of functionality or component
-  - The appropriate product and engineering managers for the teams should be directly pinged
-- Enable us to collaborate on a definition of done, feature flags, rollout, and eventual handover
-
-### Sunsetting Issues
-
-In order to keep track of the high-level requirements to fully deprecate a custom tool, we create issues specifically to track the sunsetting of that tool. This is done using the [sunsetting template](https://gitlab.com/gitlab-com/gl-security/product-security/product-security-engineering/product-security-engineering-team/-/issues/new?issuable_template=sunsetting) in the Product Security Engineering team repository.
-
-Once a particular sunsetting requirement has been fulfilled, the Product Security Engineering team needs to close the relevant sunsetting issue in the Product Security Engineering team repository.
-
-### Step-by-step processs
-
-When beginning work to implement custom tooling into the product, we take the following actions:
-
-- Create a tooling integration epic and make it a child of the [Product Security Tooling Integration Epic](https://gitlab.com/groups/gitlab-com/gl-security/-/epics/291)
-- Create a tooling handover epic and make it a child of the newly created tooling integration epic
-
-As we begin to build context on the tool, as part of our planning phase we will:
-
-- Create and document an appropriately sized [Architecture Design Workflow](/handbook/engineering/architecture/workflow/) for the tool, if one does not yet exist
-- Identify and create an epic for each piece of discrete functionality or required component
-  - Make these epics children of the tooling integration epic
-  - Be sure each of these have the `~ProdSecEngMetric::Tooling Integration` label
-- Make a quick, best-guess recommendation as to what pieces of functionality or components we should start working on first
-- Create a [sunset roadmap](/handbook/security/product-security/security-platforms-architecture/product-security-engineering/product-security-requirements/#sunset-roadmaps) and sunsetting issues
-
-Once we have identified the functionality and components for this tool, we:
-
-- Create issues under each functionality or component epic that push us towards integrating that functionality
-- Reach out to Product and Engineering managers in the tooling handover epic to give them visibility, discuss any overlap with in-flight or planned work, and discuss eventual handover details
-  - Does the functionality described in the epics/issues align with work their group does? If not, do they have suggestions as to who we should follow up with?
-  - Do they have any concerns about the functionality, from a product/engineering/maintenance perspective?
-  - What is the agreed upon definition of done, and at what point would it make sense to hand this work over to their team?
-  - What would they like to see from us in order to ensure a smooth handover?
-
-After we have finished a contribution related to a custom tooling integration, we need to:
-
-- Update the sunsetting roadmap to indicate that a particular task or phase has been completed
-- If appropriate, close the relevant sunsetting issue
-
-## Milestone Planning
-
-Please visit the [Product Security Engineering Milestone Planning page](/handbook/security/product-security/security-platforms-architecture/product-security-engineering/milestone-planning/) for information about how we plan our work.
-
-## Metrics
-
-Please refer to the [Product Security Engineering Metrics page](/handbook/security/product-security/security-platforms-architecture/product-security-engineering/metrics/) for information on our metrics.
-
-## Integrating Product Security Team Requirements Into GitLab
-
-Information on how the Product Security Engineering team plans, develops, and maintains functionality required by the GitLab Product Security sub-department can [be found here](/handbook/security/product-security/security-platforms-architecture/product-security-engineering/product-security-requirements/).
-
-### Open Source Contributions
-
-When possible, we contribute new features or security improvements directly to the dependencies that GitLab relies on so that everyone can benefit from those enhancements. Since those contributions happen in external repositories, they can't be tracked with our labels. In those cases, we should apply the appropriate labels to the merge requests we create for updating the dependency version to the one that includes our contributed changes.
+Next scheduled review: May 1, 2026

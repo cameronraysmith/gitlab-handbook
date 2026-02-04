@@ -31,7 +31,7 @@ The following are some examples where Pilot Engineering work would tend to be le
 - API, identity, and role based access control compatibility
 - Product vision and roadmap alignment
 
-In building in-house tools that exist outside of the GitLab product, some Product Security teams have already delivered work that can be considered Pilot Engineering. These tools are actively used by the Security division to perform certain responsibilities and deliver on commitments. The incorporation of those existing tools into the GitLab product is considered Integration Engineering, and is being tracked [in this epic](https://gitlab.com/groups/gitlab-com/gl-security/-/epics/291) following [the process described here](/handbook/security/product-security/security-platforms-architecture/product-security-engineering/#tooling-integration-work).
+In building in-house tools that exist outside of the GitLab product, some Product Security teams have already delivered work that can be considered Pilot Engineering. These tools are actively used by the Security division to perform certain responsibilities and deliver on commitments. The incorporation of those existing tools into the GitLab product is considered Integration Engineering, and is being tracked [in this epic](https://gitlab.com/groups/gitlab-com/gl-security/-/epics/291) following [the process described here](/handbook/security/product-security/security-platforms-architecture/product-security-engineering/detailed-workflow#tooling-integration).
 
 ### Integration Engineering
 
@@ -73,7 +73,7 @@ This section describes the ownership, maintenance, and transition of product con
     - The requirement needs to incubated by the GitLab Product Security team for other reasons
   - The Planning process will require that stakeholders from the requesting Product Security team, the Product Security Engineering team, and the relevant Product and Engineering teams discuss and collectively make a decision with regards to the need to put the feature or functionality behind a Product Security specific feature flag
 - As features and functionality become enabled for and available to users outside of the GitLab Product Security team, an agreed-upon transition will happen to handover ownership and maintenance
-  - Standard GitLab processes and expectations around [support for expertiment, beta, and generally available features](https://docs.gitlab.com/ee/policy/development_stages_support.html) will be followed
+  - Standard GitLab processes and expectations around [support for experiment, beta, and generally available features](https://docs.gitlab.com/ee/policy/development_stages_support.html) will be followed
   - General availability will constitute a complete transfer of ownership responsibilities, although handovers may occur earlier
 
 ## Build vs. Wait vs. Buy
@@ -116,7 +116,7 @@ Below is a list of considerations for each potential action, with an inexhaustiv
 - The Product Security Engineering team can focus on making other contributions
 - Product Security can be an early adopter, provide shorter feedback loops, participate in usability studies, or otherwise offer insights that help development teams deliver better results for customers
 - Enables dogfooding of Product features within the Product Security sub-department
-- Promotes cross-team collaboration and interaction via discussions and feedback
+- Promotes cross-team collaboration and interaction through discussions and feedback
 
 ##### Drawbacks
 
@@ -128,7 +128,7 @@ Below is a list of considerations for each potential action, with an inexhaustiv
 
 ##### Benefits
 
-- The requirement may not fit into the GitLab product, conflict with the product vision, or not be capable within the product (resulting in build being an unviable action, and buying being the only option)
+- The requirement may not fit into the GitLab product, conflict with the product vision, or not be capable within the product (resulting in build being an nonviable action, and buying being the only option)
 - It may be a more robust, feature-rich solution compared to something that gets built into the product or created as an in-house tool
 - Depending on functionality and requirements, procurement may be faster than building internally
 - Vendor-provided services and support may be more efficient, enabling teams to focus on other efforts
@@ -138,13 +138,13 @@ Below is a list of considerations for each potential action, with an inexhaustiv
 - A valid third party solution may or may not exist (or may be excessive in scope)
 - Recurring financial commitment to procure and support the tool
 - We may find ourselves reliant on the tool and unable to easily change solutions or switch to an eventual in-house offering
-- Does not result in product contributions or deliver results for customers via product improvements
+- Does not result in product contributions or deliver results for customers through product improvements
 - Does not enable Product Security teams to dogfood the product
 - Likely reduces the amount of time Product Security teams spend in GitLab products, reducing cross-collaboration and feedback opportunities
 
-## Team Responsiblities
+## Team Responsibilities
 
-The table below describes the responsibilities for each stakeholding team that may be involved in this process.
+The table below describes the responsibilities for each stakeholder team that may be involved in this process.
 
 | Team | Responsibility |
 | --- | --- |
@@ -159,17 +159,17 @@ The table below describes the responsibilities for each stakeholding team that m
 A sunset roadmap describes the phases and steps needed to move functionality from custom tooling into GitLab. It provides a high-level overview to leadership that answers "what needs to happen so we can secure GitLab _with_ GitLab, instead of with this custom tooling". These steps are optional guidance, not prescriptive.
 
 1. Create a "Sunset Roadmap" issue in the tool's issue tracker when you create the project.
-    1. As functionality is added to the tool, update the sunset roadmap. Remember to keep it high level. Technical detail can live elsewhere, like the README.
+   1. As functionality is added to the tool, update the sunset roadmap. Remember to keep it high level. Technical detail can live elsewhere, like the README.
 1. If the tool has no existing sunset issue, or the existing one is out of date, perform a gap analysis of functionality between GitLab and the custom tooling
-    1. Identify the stakeholders that use the tool and involve them early - they can point you to relevant context quickly, and might need to remain informed of sunsetting efforts.
-    1. The gap analysis might identify requirements that neither the tooling nor GitLab currently meet. These don't need to be added to the Sunset Roadmap.
+   1. Identify the stakeholders that use the tool and involve them early - they can point you to relevant context quickly, and might need to remain informed of sunsetting efforts.
+   1. The gap analysis might identify requirements that neither the tooling nor GitLab currently meet. These don't need to be added to the Sunset Roadmap.
 1. Identify any GitLab issues and/or architectural blueprints that describe plans the product team might have for GitLab functionality
 1. Segment the work into "phases".
-    1. Each phase has the steps needed to move a piece of functionality into GitLab. It will include at least two steps: adding to GitLab, and removing from the custom tooling
-    1. Link to existing issues, epics, blueprints
-    1. Each phase should state "This phase is complete when ...".
-    1. Consider any process changes that might be required.
-1. Open [sunsetting issues](/handbook/security/product-security/security-platforms-architecture/product-security-engineering/#sunsetting-issues) as needed. Each issue is intended to describe a piece of functionality required to deprecate the custom tool, which may align with a particular sunsetting roadmap phase or a culmination of phases.
+   1. Each phase has the steps needed to move a piece of functionality into GitLab. It will include at least two steps: adding to GitLab, and removing from the custom tooling
+   1. Link to existing issues, epics, blueprints
+   1. Each phase should state "This phase is complete when ...".
+   1. Consider any process changes that might be required.
+1. Open [sunsetting issues](/handbook/security/product-security/security-platforms-architecture/product-security-engineering/detailed-workflow#sunsetting-issues) as needed. Each issue is intended to describe a piece of functionality required to deprecate the custom tool, which may align with a particular sunsetting roadmap phase or a culmination of phases.
 1. Have the Sunset Roadmap peer reviewed
 1. Inform a Product Security Manager that the Roadmap is ready for prioritization. This too can follow the same "Build vs. Wait vs. Buy" process documented above.
 
