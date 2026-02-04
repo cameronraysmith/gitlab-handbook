@@ -101,9 +101,7 @@ We operate as an internal customer-focused and customer-driven team within secur
 
 **Primary Contact Methods:**
 
-- Slack: `#security-logging` channel (primary)
-- Slack: `#security_help` channel (secondary)
-- Team mention: `@security-logging-team`
+- Slack: `#security_help` and tag `@security-logging-team`
 - GitLab issues: [Security Logging issue tracker](https://gitlab.com/gitlab-com/gl-security/engineering-and-research/security-logging/security-logging/-/issues)
 
 **Project Coordination:**
