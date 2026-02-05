@@ -6,20 +6,20 @@ description: "Contributor Stats Banner"
 Add a dynamic stats banner to your GitLab profile README, personal website, or anywhere else you can embed an SVG.
 See the below example:
 
-![Lee's Contributor Stats](https://contributors.gitlab.com/users/leetickett-gitlab/banner.svg)
+[![Lee's Contributor Stats](https://contributors.gitlab.com/users/leetickett-gitlab/banner.svg)](https://contributors.gitlab.com/users/leetickett-gitlab)
 
 ## How to use
 
 Add the following line to your README or any markdown file, replacing `USERNAME` with your GitLab username:
 
 ```markdown
-![GitLab Contributor Stats](https://contributors.gitlab.com/users/USERNAME/banner.svg)
+[![GitLab Contributor Stats](https://contributors.gitlab.com/users/USERNAME/banner.svg)](https://contributors.gitlab.com/users/USERNAME)
 ```
 
 For example, if your GitLab username is `awesome-tanuki`, you would use:
 
 ```markdown
-![GitLab Contributor Stats](https://contributors.gitlab.com/users/awesome-tanuki/banner.svg)
+[![GitLab Contributor Stats](https://contributors.gitlab.com/users/awesome-tanuki/banner.svg)](https://contributors.gitlab.com/users/awesome-tanuki)
 ```
 
 If you haven't set up a profile README yet, follow these docs to learn [how to add a README to your GitLab profile](https://docs.gitlab.com/user/profile/#add-details-to-your-profile-with-a-readme).
