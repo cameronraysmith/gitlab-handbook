@@ -280,41 +280,49 @@ Based on certain criteria, a lead may auto-MQL. Note that any auto-MQL is consid
 - SaaS Trial - Signed Up + Business email domain
 - SaaS Trial Signed Up + `Setup for Company/Use = TRUE`-->
 
-| Auto-MQL Behavior | Campaign Description | Points Assigned | Schedule/Flow Limit |
+| **Auto-MQL Behavior** | **Campaign Description / Program Status** | **Points Assigned** | **Schedule/Flow Limit** |
 | ------ | ------ | ------ | ------|
-| Follow Up Requested  | Follow Up Requested, <br> Conference > Meeting Attended   | +100 | Everytime |
-| Inbound - High  | Contact Request, <br> Renewals, <br> [Hand Raise PQL](/handbook/product/product-principles/#a-pql-can-be-further-broken-down-into-two-types-usage-and-hand-raise), <br> In-app Health Check, <br> Duo Requests <br> | +100 | 1/day |
+| Follow Up Requested  | Workshop > Follow Up Requested, <br> Vendor Arranged Meetings > Follow Up Requested, <br> Sponsored Webcast > Follow Up Requested, <br> Survey > Follow up Requested, <br> Owned Event > Follow Up Requested, <br> Webcast > Follow Up Requested, <br> Field Event > Follow Up Requested, <br> Conference > Follow Up Requested, <br> Executive Roundtables > Follow Up Requested| +100 | Everytime |
+| Meeting Requested, <br> Meeting Attended  | Conference > Meeting Attended, <br> Vendor Arranged Meeting > Meeting Requested   | +100 | Everytime |
+| Inbound - High  | Contact Request, <br> Renewals, <br> In-app Health Check, <br> Duo Requests <br> | +100 | 1/day |
+| Inbound - Hand Raise  | [Hand Raise PQL](/handbook/product/product-principles/#a-pql-can-be-further-broken-down-into-two-types-usage-and-hand-raise) | +100 | 1/day |
 | [PTP Score](https://internal.gitlab.com/handbook/sales/propensity_models/)  |Newly assigned a 4 or 5 score via the Propensity Model alongside being assigned an `A` or `B` ranking via Lead Score Classification.<br> See [Educational deck](https://docs.google.com/presentation/d/1dxSXekzw-SIF1g4pjNf6QGNBUY1L6euggsqqr9BTHUY/edit#slide=id.g1d24c3e4ddd_5_252) or handbook for details <br>  | +100 | 1/90 days |
 | Web Chat - <br>Qualified  |Web chat interaction or meeting scheduled | +100 | 1/day |
 |* Inbound - Med|Inbound form, not above and excluding Startup applicants |    +100|1/day|
-|MM+ Valuable Trials | MM+ and Valuable Trials (SaaS & Self-Managed) |+100 |1/6 months|
+|MM+ Valuable Trials | MM+ and Valuable Trials w/ EDU exclusion (SaaS & Self-Managed)  |+100 |1/6 months|
 
 #### Behavior Scoring
 
 Behavior scoring is based on the actions that person has taken. The cadence of how often they can be scored is listed below. Behavior scoring is nulled after `Person Score` exceeds `300 pts`. For campaign scoring, there must be a success in order to capture the score, those below are marked with a *. Refer to the [programs page and progression statuses](/handbook/marketing/marketing-operations/campaigns-and-programs) to see what constitutes a `success`.
 
-|**Behavior**|Campaign Description|**Points Assigned**|**Schedule/Flow Limit**|
+|**Behavior**|**Campaign Description** / Program Status**|**Points Assigned**|**Schedule/Flow Limit**|
 |:--------:|:-------:|:-----:|:--------:|
-|Registered |Registered, <br> Conference > Meeting Requested|    +20    |Everytime|
-|* Program High| Executive Roundtables, <br> Owned Event, <br> Live Event,  <br> Speaking Session,<br> Vendor Arranged Meetings,<br> Webcast  |    +40    |Everytime|
-|* Program Med|Conference > Visited Booth, <br> Sponsored Webcast <br> Visited Booth, <br> Workshop / Demo   |+20    |Everytime|
-|* Program Low | Conference > Attended, <br> Paid Social  |+10| Everytime|
-|* Content - High|Analyst Reports| +35|Everytime|
-|* Content - Med|Gated Content|+15|  Everytime|
-|* Content -  Low|Content Syndication|+10| 1/30 days|
-| Integrate Content Syndication - Double Tap|Integrate lead downloaded two content syndication assets (additional to regular CS score)|+10|1/30 days|
-|* Survey - Med|(None Defined)    |+30| Everytime|
-|* Survey - Low| Default    |+15|  Everytime|
-|* PathFactory |Consumes PF content|+10| Everytime|
+
+|*Attended Conference | Conference > Attended, <br> Conference > Attended On-Demand | +10 | Every time| 
+|*Attended In Person | Executive Roundtables > Attended, <br> Owned Event > Attended, <br> Owned Event > Attended On-demand, <br> Speaking Session > Attended, <br> Vendor Arranged Meetings > Attended, <br> Vendor Arranged Meetings > Meeting Attended, <br> Live Event > Attended | +40 | Every time|
+|*Attended Online| Sponsored Webcast > Attended, <br> Sponsored Webcast > Attended On-demand, <br> Workshop > Attended, <br> Workshop > Attended On-demand, <br> Webcast > Attended (techdemo only), <br> Webcast > Attended On-demand (techdemo only)| +20| Every time | 
+|*Attended Webcast | Webcast > Attended, <br> Webcast > Attended On-demand | +40 | Every time|
+|*Conference Booth | Conference > Visited Booth| +20 | Every time| 
+|*Content Syndication downloaded| Content Syndication > Downloaded| +10| 1/30 days|
+|*Content Syndication - Double Tap (currently inactive)| Gated Content > Downloaded (second asset download detected) |+20|1/30 days|
+|*Gated Content - High|Gated Content > Downloaded (must contain Forrester or Gartner)| +35|Everytime|
+|*Gated Content - Med|Gated Content > Downloaded|+15|  Everytime|
+|*Paid Social | Paid Social > Responded  |+10| Everytime|
+|*PathFactory |Consumes PF content|+10| Everytime|
+|Registered In Person |Owned Event > Registered, <br> Field Event > Registered, <br> Speaking Session > Registered, <br> Conference > Meeting Requested, <br> Live Event > Registered|    +20    |Every time|
+|Registered Online |Workshop > Registered, <br> Sponsored Webcast > Registered, <br> Webcast > Registered, <br> Executive Roundtables > Registered, <br> Vendor Arranged Meetings > Registered|    +20    |Every time|
 |Subscription|Fills out Subscription Form    |+5|1/week    |
-|* Trial - Default | SaaS  |    +20| 1/day    |
-|* Trial - Personal | Signed up with generic email domain: <br> SaaS,<br>Self-Managed|    +10|1/day    |
-|* Trial | SaaS,<br>Self-Managed  |    +30| 1/day    |
+|*Survey - High|(None Defined)    |+45| Everytime|
+|*Survey - Med|(None Defined)    |+30| Everytime|
+|*Survey - Low|Googleforms, <br> Default    |+15|  Everytime|
+|*Trial - Default | SaaS  |    +20| 1/day    |
+|*Trial - Personal | Signed up with generic email domain: <br> SaaS,<br>Self-Managed|    +10|1/day    |
+|*Trial | SaaS,<br>Self-Managed  |    +30| 1/day    |
 |Visits Key Webpage|`/pricing/`,<br> `/sales`,<br> `/install`,<br> `/features`,<br> `/direction`,<br> `/solutions/startups/`,<br> `/releases/gitlab-com/`    |+25    |1/week    |
 
-##### Interaction Boosters
+##### Automated Boosters
 
-Boosts to scores occur when a special action takes place above the traditional action above.
+Boosts to scores occur when automated action takes place above the traditional action above.
 
 |**Interaction Boosters**|Campaign Description|**Points Assigned**|**Schedule/Flow Limit**|
 |:-------------:|:-------:|:-----:|:--------:|
