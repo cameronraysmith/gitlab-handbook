@@ -3,7 +3,7 @@ title: "Linux tools and tips"
 description: " Various tools and tips related to Linux laptop usage in GitLab"
 ---
 
-Linux is allowed as an alternative to an Apple Mac running macOS. Historically this was only allowed for the engineering team, but anyone in GitLab can use Linux. Just bear in mind it is assumed you are capable of self-support when running Linux - there is a #linux channel in Slack where one can exchange tips and tricks, but it is not intended as an official helpdesk resource.
+Linux is available as an alternative to macOS, but is not encouraged due to limited support. By choosing Linux, you accept full responsibility for maintaining your environment and understand that IT does not provide support. There is a #linux channel in Slack for exchanging tips and tricks, but it is not an official helpdesk resource.
 
 The following is a guide to go over the basics of what is recommended for installation to get you up and running as quickly as possible.
 
@@ -14,7 +14,7 @@ The following is a guide to go over the basics of what is recommended for instal
 
 ## Basic Setup
 
-Outside of the basics listed [here](/handbook/security/corporate/end-user-services/laptop-management/laptop-security) for all laptop and desktop systems, there are a few additional steps required for Linux. The corporate standard for a Linux laptop is a company-provided Dell running the latest Ubuntu LTS version, and the installation is discussed in detail in the [Linux onboarding guide](/handbook/security/corporate/end-user-services/onboarding101/linux-onboarding101/). Follow those onboarding installation instructions to ensure your laptop is properly installed and running the required security "tech stack" needed for various compliance requirements.
+Outside of the basics listed [here](/handbook/security/corporate/end-user-services/laptop-management/laptop-security) for all laptop and desktop systems, there are additional steps required for Linux. The corporate standard is a Dell laptop running **Ubuntu LTS (latest version)** - the only approved Linux distribution. See the [Linux onboarding guide](/handbook/security/corporate/end-user-services/onboarding101/linux-onboarding101/) for detailed installation instructions and required security tools.
 
 ## General Applications
 
