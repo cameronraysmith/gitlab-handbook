@@ -106,9 +106,9 @@ These metrics help identify problems early and assess impact without manually di
 
 ### Non-Goals
 
-- **User-level telemetry**: Custom metrics from user scripts (test coverage, custom timings) are partially addressed by
-  the existing [`metrics_reports` feature](https://docs.gitlab.com/ci/testing/metrics_reports/). The suggested solution
-  can also accommodate capturing test coverage metrics through a compliant CI Function reporting the relevant metadata.
+- **User-level telemetry**: Custom metrics from arbitrary user scripts (test coverage, custom timings) are out of scope
+  and partially addressed by the existing [`metrics_reports` feature](https://docs.gitlab.com/ci/testing/metrics_reports/).
+  This is distinct from CI Function telemetry, which uses structured APIs provided by the step-runner.
 - **In-product visualization**: Initial delivery focuses on data collection; UI dashboards in GitLab are post-MVC scope
 
 ## Proposal
@@ -482,7 +482,7 @@ with their corresponding attributes.
 
 CI Functions execute as a directed acyclic graph (DAG). The step-runner will represent each function as a separate OTLP span. When a function calls another function, those calls will become child spans in the trace hierarchy.
 
-If function authors want to emit custom metrics, the step-runner will provide a built-in mechanism. This will automatically handle telemetry context propagation, so function authors won't need to manually pass telemetry data between functions.
+If function authors want to emit custom metrics, the step-runner will provide a built-in mechanism (distinct from arbitrary user script metrics, which remain a [non-goal](#non-goals)). This will automatically handle telemetry context propagation, so function authors won't need to manually pass telemetry data between functions.
 
 #### Metadata attributes by function type
 
