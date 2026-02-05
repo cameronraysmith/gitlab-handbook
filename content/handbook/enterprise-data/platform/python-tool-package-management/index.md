@@ -56,16 +56,17 @@ There are several images we are using 🐍`Python`. Various versions are in use 
 
 > **Table 1:** List of images we are using
 
-| Image                                                                                                             | Version in use | Image version                                                      | DRI       | User                  |
-|-------------------------------------------------------------------------------------------------------------------|----------------|--------------------------------------------------------------------|-----------|-----------------------|
-| [analytics](https://gitlab.com/gitlab-data/analytics/-/blob/master)                                               | `3.10`         | `N\A`                                                              | `TBA`     | `Data Platform`       |
-| [airflow-image](https://gitlab.com/gitlab-data/airflow-image/-/blob/main/src/Dockerfile?ref_type=heads)           | `3.8`          | `python:3.8`                                                       | `TBA`     | `Data Platform`       |
-| [ci-pyhton-image](https://gitlab.com/gitlab-data/ci-python-image/-/blob/main/src/Dockerfile) | `3.8`          | `python:3.8-slim-buster`                                           | `TBA`     | `Data Platform`       |
-| [data-image](https://gitlab.com/gitlab-data/data-image/-/blob/master/data_image/Dockerfile?ref_type=heads)        | `3.10.3`          | `python:3.10.3`                                                       | `TBA`     | `Data Platform`       |
-| [dbt-image](https://gitlab.com/gitlab-data/dbt-image/-/blob/main/src/Dockerfile)             | `3.10.3`       | `python:3.10.3`                                                    | `TBA`     | `Data Platform`       |
-| [gitlab-data-meltano](https://gitlab.com/gitlab-data/gitlab-data-meltano/-/blob/main/Dockerfile?ref_type=heads)   | `3.8`          | `meltano/meltano:v2.16.1-python3.8`                                | `TBA`     | `Data Platform`       |
-| [mlfow-infra](https://gitlab.com/gitlab-data/mlflow-infra/-/blob/main/mlflow_image/Dockerfile?ref_type=heads)     | `3.8`          | `python:3.8`                                                       | `TBA`     | `Data Scientists`     |
-| [ci-streamlit-image](https://gitlab.com/gitlab-data/ci-streamlit-image)     | `3.12`          | `python:3.12-slim`                                                       | `@rbacovic`     | `Data Platform`     |
+| Image                                                                                                              | Version in use | Image version                       | DRI       | User                  |
+|--------------------------------------------------------------------------------------------------------------------|----------------|-------------------------------------|-----------|-----------------------|
+| [analytics](https://gitlab.com/gitlab-data/analytics/-/blob/master)                                                | `3.10`         | `N\A`                               | `TBA`     | `Data Platform`       |
+| [airflow-image](https://gitlab.com/gitlab-data/airflow-image/-/blob/main/src/Dockerfile?ref_type=heads)            | `3.10.3`       | `python:3.10.3`                     | `TBA`     | `Data Platform`       |
+| [ci-python-image](https://gitlab.com/gitlab-data/ci-python-image/-/blob/main/src/Dockerfile)                       | `3.8.3`        | `python:3.8.3-slim-buster`          | `TBA`     | `Data Platform`       |
+| [data-image](https://gitlab.com/gitlab-data/data-image/-/blob/master/data_image/Dockerfile?ref_type=heads)         | `3.10.3`       | `python:3.10.3`                     | `TBA`     | `Data Platform`       |
+| [dbt-image](https://gitlab.com/gitlab-data/dbt-image/-/blob/main/src/Dockerfile)                                   | `3.10.3`       | `python:3.10.3`                     | `TBA`     | `Data Platform`       |
+| [gitlab-data-meltano](https://gitlab.com/gitlab-data/gitlab-data-meltano/-/blob/main/Dockerfile?ref_type=heads)    | `3.8`          | `meltano/meltano:v2.16.1-python3.8` | `TBA`     | `Data Platform`       |
+| [mlfow-infra](https://gitlab.com/gitlab-data/mlflow-infra/-/blob/main/mlflow_image/Dockerfile?ref_type=heads)      | `3.8`          | `python:3.8`                        | `TBA`     | `Data Scientists`     |
+| [ci-streamlit-image](https://gitlab.com/gitlab-data/ci-streamlit-image/-/blob/main/src/Dockerfile?ref_type=heads)  | `3.12`         | `python:3.12-slim`                  | `@rbacovic`     | `Data Platform`     |
+| [ci-accountiq-image](https://gitlab.com/gitlab-data/ci-accountiq-image/-/blob/main/src/Dockerfile?ref_type=heads)  | `3.12`         | `python:3.12-slim`                  | `@rbacovic`     | `Data Platform`     |
 
 <details><summary>Dependency graph (Click to expand)</summary>
 
@@ -75,9 +76,9 @@ title: Dependency graph for images and Python versions
 ---
 flowchart LR
     P38  --> pip
-    P388 --> pip
     P310 --> pip
     P312 --> poetry
+    P312 --> pip
     pip --> airflow-image
     pip --> ci-python-image
     pip --> data-image
@@ -85,7 +86,9 @@ flowchart LR
     pip --> mlfow-infra
     pip --> gitlab-data-meltano
     pip --> permifrost
+    pip --> ci-accountiq-image
     poetry --> ci-streamlit-image
+
 
     data-image      --Inherit--> gitlab-data-utils
     data-image      --Inherit--> analytics
@@ -93,9 +96,8 @@ flowchart LR
 
 
     subgraph Python
-        P38[Python 3.8]
-        P388[Python 3.8.8]
-        P310[Python 3.10.3]
+        P38[Python 3.8.3]
+        P310[Python 3.10/3.10.3]
         P312[Python 3.12]
     end
 
@@ -115,6 +117,7 @@ flowchart LR
         gitlab-data-meltano
         permifrost
         ci-streamlit-image
+        ci-accountiq-image
     end
 
     subgraph DEV [Development environment]
@@ -155,7 +158,7 @@ This is because anything becomes deprecated usually no longer receives any bug f
 | Tool name                                                                                                   | Version in use | Version supported timeline                                                                                                                                                                                                                                                                         | How to upgrade   | DRI       | Users                                                               | Upgrade Policy |
 |-------------------------------------------------------------------------------------------------------------|----------------|----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|------------------|-----------|---------------------------------------------------------------------| ------------ |
 | [dbt](/handbook/enterprise-data/platform/dbt-guide/)                  | `1.9.2`        | [link](https://docs.getdbt.com/docs/dbt-versions/core#latest-releases)| - [dbt best practices for upgrading](https://docs.getdbt.com/docs/dbt-versions/core#best-practices-for-upgrading)<br>- [Upgrading dbt version](https://gitlab.com/gitlab-data/runbooks/-/blob/main/infrastructure/upgrading_dbt_version.md)  | `TBA`     | - `Data Platform`<br>- `Analytics Engineers`<br>- `Data Scientists` | Not more than 2 versions behind (beta release excluded) and minimum support level `critical` |
-| [airflow](/handbook/enterprise-data/platform/infrastructure/#airflow) | `2.5.3`        | [link](https://airflow.apache.org/docs/apache-airflow/stable/installation/supported-versions.html#version-life-cycle) | [Upgrade Plan for Airflow](https://gitlab.com/gitlab-data/analytics/-/issues/11804)                                                                                                                                                          | `TBA`     | `Data Platform`                                                     | Current version released > 1 year |
+| [airflow](/handbook/enterprise-data/platform/infrastructure/#airflow) | `2.10.5`       | [link](https://airflow.apache.org/docs/apache-airflow/stable/installation/supported-versions.html#version-life-cycle) | [Upgrade Plan for Airflow](https://gitlab.com/gitlab-data/analytics/-/work_items/26008)                                                                                                                                                          | `TBA`     | `Data Platform`                                                     | Current version released > 1 year |
 | [permifrost](/handbook/enterprise-data/platform/permifrost/)          | `0.15.4`       | [link](https://gitlab.com/gitlab-data/permifrost)                                                                     | [Upgrading permifrost version](https://gitlab.com/gitlab-data/permifrost/-/blob/master/RELEASE.md?ref_type=heads)                                                                                                                            | @rbacovic | `Data Platform`                                                     | Not more than 2 versions behind (beta release excluded) |
 | [meltano](/handbook/enterprise-data/platform/Meltano-Gitlab/)         | `2.16.1`       | [link](https://github.com/meltano/meltano/releases)                                                                   | [Upgrade Meltano version](https://gitlab.com/gitlab-data/gitlab-data-meltano/-/merge_requests/34)                                                                                                                                            | `TBA`     | `Data Platform`                                                     | Current version released > 1 year |
 
