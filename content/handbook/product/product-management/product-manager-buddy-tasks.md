@@ -56,7 +56,7 @@ draft: true
         - Hold a call with your Designer talking about the issues the team will work on that milestone with preference to issues that are `~direction` AND `~Deliverable`.
     - During the milestone
         - Keep an eye on your TODOs if you use them for pings/questions from your development team or customers/users asking about progress on issues to keep them moving.
-    - [Release posts](/handbook/product/product-processes/#writing-release-blog-posts)
+    - [Release posts](/handbook/marketing/blog/release-posts/#pm-contributors)
         - Important deadlines are having them in review by Technical Writing and PMM two weeks prior to the release and merged 7 days prior to the release.
     - Moving issues that do not finish in the milestone
         - This is an [https://handbook.gitlab.com/handbook/engineering/infrastructure/engineering-productivity/triage-operations/#milestone-reschedule] to move issues that do not finish in amilestone but it's good to review issues that were not closed in a milestone as it does not move confidential issues.

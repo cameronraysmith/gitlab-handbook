@@ -8,7 +8,7 @@ On this page, you'll find an overview as well as links to helpful resources for 
 
 <kbd class="required">Required 🔎</kbd><br>
 <br>
-We track progress through the skills required to be a product manager at all levels via the Product Management Career Development Framework (CDF). The single source of truth for that framework is the table below but you can use this [CDF template](https://docs.google.com/document/d/1MT_Xks-oF-D-2R_N380h4Phg_9s7BbO0U8k0eP-u8EI/edit) to track your career development with your manager. We are transitioning the CDF to include the company-wide standard of evaluating performance per the [Performance/Growth Matrix](/handbook/people-group/talent-assessment/#the-performancegrowth-potential-matrix). In this model, performance will be considered in categories of Developing, Performing, and Exceeding, alongside evaluation of Developing, Growing, and Exceeding in [Growth Output](/handbook/people-group/talent-assessment/#growth-output) instead of using Growing, Learning, Thriving, and Expert categories of the [compa-ratio](/handbook/total-rewards/compensation/compensation-calculator/#compa-ratio).
+We track progress through the skills required to be a product manager at all levels via the Product Management Career Development Framework (CDF). The single source of truth for that framework is the table below but you can use this [CDF template](https://docs.google.com/document/d/1MT_Xks-oF-D-2R_N380h4Phg_9s7BbO0U8k0eP-u8EI/edit) to track your career development with your manager. We are transitioning the CDF to include the company-wide standard of evaluating performance per the [Performance/Growth Matrix](/handbook/people-group/talent-assessment/#the-performancegrowth-potential-matrix). In this model, performance will be considered in categories of Developing, Performing, and Exceeding, alongside evaluation of Developing, Growing, and Exceeding in [Growth Output](/handbook/people-group/talent-assessment/#growth-potential-output) instead of using Growing, Learning, Thriving, and Expert categories of the [compa-ratio](/handbook/total-rewards/compensation/compensation-calculator/#compa-ratio).
 
 ---
 
@@ -48,7 +48,7 @@ _Example outcomes: MAU Attainment, Dogfooding Implementation %, Use of Growth Ex
 - [Lean Product Development](/handbook/product/product-management/learning-and-development/#-lean-product-development)
 - [User Stories](/handbook/product/product-management/learning-and-development/#-user-stories)
 - [Backlog Management](/handbook/product/product-management/learning-and-development/#-backlog-management)
-- [KPIs and Metrics](/handbook/product/product-management/learning-and-development/#-kpis-and-metrics)
+- [KPIs and Metrics](/handbook/product/product-management/learning-and-development/#-kpis-metrics-and-okrs)
 - [Product Strategy](/handbook/product/product-management/learning-and-development/#-product-strategy)
 - [Growth, Product-led Growth, and Experimentation](/handbook/product/product-management/learning-and-development/#-growth-product-led-growth-and-experimentation)
 
@@ -277,7 +277,7 @@ Responsibilities outlined in the [Group Manager of Product Job Family page](/job
 
 ## Evaluating Product Manager's potential
 
-When evaluating a product manager's potential, in addition to the [generic information](/handbook/people-group/talent-assessment/#what-is-potential) outlined, we also want to evaluate potential based on the unique and outsized impact PMs can have. We acknowledge that the evaluation will remain more qualitative than quantitative, but rather than shy away from making an evaluation, we will lean in using the information below.
+When evaluating a product manager's potential, in addition to the [generic information](/handbook/people-group/talent-assessment/#what-is-growth) outlined, we also want to evaluate potential based on the unique and outsized impact PMs can have. We acknowledge that the evaluation will remain more qualitative than quantitative, but rather than shy away from making an evaluation, we will lean in using the information below.
 
 We can think about the Product Manager's potential primarily on two axis: value creation and leadership.
 
