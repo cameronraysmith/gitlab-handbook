@@ -3,9 +3,18 @@ title: "LabKit"
 description: "LabKit is GitLab's internal tooling library which aims to bring consistency and improved developer velocity to internal teams."
 ---
 
+<!-- This document is intended to surface at a high level the LabKit project and the ongoing work.
+  Discussions around software governance, and some of the in-depth goals for LabKit should be
+  added to the North Star decision record.
+-->
+
 ## What is LabKit?
 
 LabKit is a set of libraries that are intended to provide core-development functionalities such as logging, metrics, tracing, and more.
+
+## Pre-Reads
+
+- [LabKit North Star Strategy](../../architecture/design-documents/labkit_north_star_strategy/)
 
 ## Vision
 
@@ -38,9 +47,7 @@ Development Tooling currently supports the following libraries:
 - [Go Library](https://gitlab.com/gitlab-org/labkit)
 - [Ruby Library](https://gitlab.com/gitlab-org/ruby/gems/labkit-ruby)
 
-**New language adoption** - engineering teams that adopt new languages will be asked to establish a new LabKit
-library for said language. This is to ensure that we retain that level of consistency across all
-language runtimes.
+**New language adoption** - please adhere to the - [LabKit North Star Strategy](../../architecture/design-documents/labkit_north_star_strategy/) to understand what is expected of teams adopting new languages.
 
 ## LabKit Roadmap
 
