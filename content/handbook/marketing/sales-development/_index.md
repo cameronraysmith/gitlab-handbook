@@ -170,7 +170,7 @@ The list of dashboards below are templates that can be cloned and customized for
 
 ## Our How-Tos for the Inbound and Outbound processes
 
-### Where to find your leads and accounts
+### Where to find your leads, contacts and accounts
 
 Inbound leads get automatically imported to SFDC by the Sales Operations team, you can find links to their handbook pages on our [main page](/handbook/marketing/sales-development).
 
@@ -186,7 +186,7 @@ You will find the lead views below. These views are split per use-case for your 
 | View   | Description                                                                                                        |
 |--------|--------------------------------------------------------------------------------------------------------------------|
 | S1 - High Priority View | These are leads that are marked as High Priority because of some high Propensity To Purchase indication. |
-| S1 View | These are your net new leads that have scored high enough to reach MQL status.                                            |
+| S1 View | These are your net new leads that have scored high enough to reach MQL status. MQLs have a 2 hr SLA which means they need to be added to a sequence with their first action taken or they need to be properly dispositioned within that timeframe.                                         |
 | S2 View | This is a view of your existing leads that also have an associated phone call so you can easily reference your callable pipeline. |
 | S3 View | Qualifying leads. These are leads that you are actively qualifying in a back and forth conversation either by email or through phone calls. Each lead needs to either be active in a follow-up Sequence, have an active task, or have a future meeting scheduled which can be seen in a future "last activity" date. |
 
@@ -194,7 +194,7 @@ You will find the lead views below. These views are split per use-case for your 
 
 | View                           | Description|
 |-----------------------------------------|-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| FY26 B1 - My Leads, Action Needed       | Includes any leads that we have committed to follow up on ASAP. These are our highest converting leads and are a mix between High Priority and MQL's PTP is now part of our scoring so there may be leads in there that have MQLd due to PTP so you'll have to click into the lead to see more. High Priority leads belong to a High Priority campaign - you can find which one at the bottom of the page in the campaigns section.                                                                   |
+| FY26 B1 - My Leads, Action Needed       | Includes MQLs which have a 2 hr SLA which means they need to be added to a sequence with their first action taken or they need to be properly dispositioned within that timeframe. This view also holds High Priority leads. High Priority leads belong to a High Priority campaign - you can find which one at the bottom of the page in the campaigns section.                                                                   |
 | FY26 B2 - AWA leads w/ LIM             | Includes leads in your name and that match to your Actively Working Accounts. It's best to sort these by Last Interesting Moment Date and consider the Lead Classification Score when deciding which one to add to an Outreach Sequence. We do not surface leads that were added to sequences in the last 14 days.                                                                                                                        |
 | FY26 B3 - Change Owner AWA's (Clone)   |  This view however allows you to see leads that may not have been moved into your name because at the time, they did not meet criteria. These could be bc: the leads were in lead statuses of: Accepted, MQL, or Qualifying when you moved the account into Actively Working since leads with those statuses should stay with the owner currently working them.   |
 | FY26 B4 - My HT Leads W/ Phone         | This view should be used when either you do not have enough daily call tasks in Outreach to hit your daily KPI or when your team wants to do a call blitz etc. It allows you to easily pull into Outreach and create additional call tasks for your leads currently in high touch sequences.                                                                                                                             |
@@ -207,7 +207,7 @@ You will find the lead views below. These views are split per use-case for your 
 
 | View    | Description                                                                                                                                                                                                       |
 |---------|-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| B1 View | Includes MQL's, Hot contacts that require quick follow up. NOTE: Not all of these contacts will be in your Actively Working Accounts list as all contacts where you are BDR Assigned on account are in your ownership, so please ensure that you set the account BDR Prospecting Status to Actively Working if you engage in discussions with the contact so that you can continue working the account and expand your outreach, otherwise any new lead MQLs for the account will route to the SDRs .                                                                                                                                                        |
+| B1 View | Includes MQLs, Hot contacts where immediate action is needed. MQLs have a 2 hr SLA which means they need to be added to a sequence with their first action taken or they need to be properly dispositioned within that timeframe. Also note: You may want to consider moving an account into Actively Working Status if you're going to work the whole account.                                                                                                                                                     |
 | B2 View | Contacts related to Actively working accounts that you can choose to add to sequence                                                                                                                    |
 | B3 View | Active leads in HT sequences that have a phone number - to help with call downs                                                                                                                                      |
 | B4 View | Qualifying leads. Contacts that you are actively qualifying in a back and forth conversation either on email or through phone calls. Each contact in this status needs to either be active in a follow up  Outreach Sequence, have an active task or have a future meeting scheduled which can be seen in a future "last activity" date. |
@@ -1952,7 +1952,7 @@ After a  formal warning is issued if the team member falls short of targets agai
 
 ### Inbound Lead Management
 
-The below apply for all inbound-related leads for both the SDR and BDR teams. Please note that, other than SFDC lead views, inbound MQLs will also be flagged to you in a dedicated Slack alert channel. The official tracking of SLA times is done on SFDC, but you will also find an 'Acknowledge' button on the Slack notification that you can press so that it helps with daily check-ins with your Manager.
+The below apply for all inbound-related leads for both the SDR and BDR teams. Please note that, other than [SFDC lead views](/handbook/marketing/sales-development/#where-to-find-your-leads-contacts-and-accounts), inbound MQLs will also be flagged to you in a dedicated Slack alert channel. The official tracking of SLA times is done on SFDC, but you will also find an 'Acknowledge' button on the Slack notification that you can press so that it helps with daily check-ins with your Manager.
 
 | Metric                      | Description                                                            |
 |-----------------------------|------------------------------------------------------------------------|
