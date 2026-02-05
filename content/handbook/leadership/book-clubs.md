@@ -6,7 +6,6 @@ From time to time, we run internal book clubs on a book from one of our resource
 each club has a suggested audience to indicate roles to which the content is tailored.
 
 - [Leadership](/handbook/leadership/#books)
-- [Development](/handbook/engineering/development/#books)
 
 To propose a new book club, [create an issue](https://gitlab.com/gitlab-com/books-clubs/combined-book-clubs/-/issues/new) in the [book clubs project](https://gitlab.com/gitlab-com/books-clubs/combined-book-clubs/). Individual book clubs which need a dedicated project can create on in the [book-clubs group](https://gitlab.com/gitlab-com/books-clubs) ([example](https://gitlab.com/gitlab-com/books-clubs/bookclub-hands-on-machine-learning)).
 
