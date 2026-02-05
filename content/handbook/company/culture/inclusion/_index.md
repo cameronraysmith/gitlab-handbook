@@ -15,6 +15,8 @@ And diversity in our leadership [supports innovation](https://www.bcg.com/public
 
 ## GitLab's Diversity Inclusion and Belonging Mission
 
+**Mission**:We create spaces where everyone belongs and deliver programs so that everyone can contribute.
+
 At GitLab, Diversity, Inclusion & Belonging (DIB) is fundamental to our success. We are building an environment where everyone can thrive and contribute through three strategic pillars:
 
 **Pillar 1: Empowering our people**
@@ -40,7 +42,7 @@ At GitLab, Diversity, Inclusion & Belonging (DIB) is fundamental to our success.
 
 ## GitLab's Diversity, Inclusion & Belonging Vision**
 
-**Vision**: To create a global culture where everyone belongs, can contribute, and thrives—making GitLab the top organization for remote learning, development, and inclusive excellence.
+**Vision**: To foster a global culture where inclusion thrives, everyone belongs and all can contribute to co-creating our shared future.
 
 **Our ARISE Framework**:
 
