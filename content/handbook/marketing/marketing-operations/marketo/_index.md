@@ -295,8 +295,8 @@ Based on certain criteria, a lead may auto-MQL. Note that any auto-MQL is consid
 
 Behavior scoring is based on the actions that person has taken. The cadence of how often they can be scored is listed below. Behavior scoring is nulled after `Person Score` exceeds `300 pts`. For campaign scoring, there must be a success in order to capture the score, those below are marked with a *. Refer to the [programs page and progression statuses](/handbook/marketing/marketing-operations/campaigns-and-programs) to see what constitutes a `success`.
 
-|**Behavior**|**Campaign Description** / Program Status**|**Points Assigned**|**Schedule/Flow Limit**|
-|:--------:|:-------:|:-----:|:--------:|
+|**Behavior**|**Campaign Description / Program Status**|**Points Assigned**|**Schedule/Flow Limit**|
+|:------:|:------:|:------:|:------:|
 
 |*Attended Conference | Conference > Attended, <br> Conference > Attended On-Demand | +10 | Every time| 
 |*Attended In Person | Executive Roundtables > Attended, <br> Owned Event > Attended, <br> Owned Event > Attended On-demand, <br> Speaking Session > Attended, <br> Vendor Arranged Meetings > Attended, <br> Vendor Arranged Meetings > Meeting Attended, <br> Live Event > Attended | +40 | Every time|
