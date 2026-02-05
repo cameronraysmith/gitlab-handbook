@@ -98,7 +98,7 @@ The team will use this form to determine whether the entity applying for renewal
 Whether applying to the program for the first time or renewing a pre-existing membership, applicants complete the same form.
 
 The person claiming the renewal for the subscription must be the same person who created the subscription for this open source project or organization in the GitLab Customer Portal.
-If a different person wishes to initiate the renewal, the existing owner needs to [transfer ownership of the Customers Portal account](https://docs.gitlab.com/ee/subscriptions/customers_portal.html#change-account-owner-information).
+If a different person wishes to initiate the renewal, the existing owner needs to [transfer ownership of the Customers Portal account](https://docs.gitlab.com/subscriptions/billing_account/#transfer-subscription-ownership).
 If the existing owner is no longer able to transfer ownership or renew, the project should [open a support ticket](https://support.gitlab.com/hc/en-us/requests/new?ticket_form_id=360000071293) to change the owner of the subscription before initiating renewal.
 
 After completing application form, verified applicants receive a verification email with instructions for activating their subscriptions.

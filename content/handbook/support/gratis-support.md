@@ -19,7 +19,7 @@ Gratis support for prospects and former/expired customers includes the following
 
 1. Does not include [emergency support](https://about.gitlab.com/support/#how-to-engage-emergency-support).
 1. Does not include [upgrade assistance support](https://about.gitlab.com/support/scheduling-upgrade-assistance/).
-1. Does not include [namesquatting requests](https://about.gitlab.com/support/gitlab-com-policies/#name-squatting-policy).
+1. Does not include [namesquatting requests](https://support.gitlab.com/hc/en-us/articles/11626493890844-GitLab-com-Specific-Support-Policies#name-squatting-policy).
 1. All response times are reasonable effort and will be given an internal SLO of 24 hours.
 
 Further restrictions may exist depending on the type of Gratis Support you select below, and/or on the particular customer/prospect situation.
