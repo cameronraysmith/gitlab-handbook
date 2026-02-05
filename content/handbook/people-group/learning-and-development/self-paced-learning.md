@@ -11,7 +11,9 @@ The O'Reilly Learning library, contains thousands of books, videos and live lear
 
 ### How to get an O'Reilly license
 
-If you would like a seat for Google Cloud Skills Boost, please request it via [Lumos](/handbook/security/corporate/systems/lumos/ar/).
+O'Reilly is funded by Engineering, so is currently only available for Engineering team members please request access via [Lumos](/handbook/security/corporate/systems/lumos/ar/). Please note, seats are very limited, so you may need to wait until one becomes available.
+
+If you're outside of Engineering and would like an O'Reilly license, you can purchase one using the [G&D Fund](/handbook/people-group/learning-and-development/growth-and-development/).
 
 ### Accessing O'Reilly content
 
@@ -25,7 +27,7 @@ As a GCP Partner, GitLab has a number of seats to Google Cloud's [Skills Boost P
 
 This is a completely self-paced learning platform with a variety of learning formats, including video content and hands-on labs style engagement.
 
-If you would like a seat for O'Reilly, please request it via [Lumos](/handbook/security/corporate/systems/lumos/ar/).
+If you would like a seat for Google Cloud Skills Boost, please request it via [Lumos](/handbook/security/corporate/systems/lumos/ar/).
 
 ## Hone Learning
 
