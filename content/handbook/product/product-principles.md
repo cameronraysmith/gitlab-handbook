@@ -217,7 +217,7 @@ For functionality where implementation may be especially challenging without clo
 
 **Exception to this product principle requires CEO approval. Work with VP, Product Management to add your request to the Product Scale agenda describing the situation and request for exception to gain CEO approval.**
 
-Our [simplicity](/handbook/product/product-principles/#simplicity) and [SaaS/Self-Managed Parity](/handbook/product/product-principles/#design-for-self-managed-for-feature-parity-between-deployments) principles require that we adhere to our established knowledge architecture. Our established architecture is [Organization](https://gitlab.com/groups/gitlab-org/-/epics/4257#proposal), [Group](https://docs.gitlab.com/user/group/) and [Project](https://docs.gitlab.com/user/project/).
+Our [simplicity](#user-experience) and [SaaS/Self-Managed Parity](/handbook/product/product-principles/#design-for-self-managed-for-feature-parity-between-deployments) principles require that we adhere to our established knowledge architecture. Our established architecture is [Organization](https://gitlab.com/groups/gitlab-org/-/epics/4257#proposal), [Group](https://docs.gitlab.com/user/group/) and [Project](https://docs.gitlab.com/user/project/).
 
 - When we need to add capabilities that an admin needs to apply across the entire organization, then we provide them at the organization level.
 - When we need to add capabilities that need to apply across all projects in a group, but not applicable to all groups in an organization, then we provide them at a group level.
@@ -243,7 +243,7 @@ There are factors that may justify an instance-level feature, like [engineering 
 
 ##### For a GitLab instance in `gitlab.yml`
 
-Product Managers at GitLab are frequently confronted with the choice of whether to add new configurations or not. These can frequently be times where an outside perspective is important. That's why we've created the option to request a [New Config Review](/handbook/product/product-processes/#mvc-and-new-config-reviews).
+Product Managers at GitLab are frequently confronted with the choice of whether to add new configurations or not.
 
 Here's an example of how to consider whether to add new configuration. Let's say you are proposing we add a checkbox or two radio boxes in a feature dialog box. Think carefully about what users really want. Most of the time, you'll find you really only need one solution, so remove the other option. When two possible choices really are necessary, the best or most common one should be the default, and the other one
 should be available. If the non-default choices are significantly less common, then consider taking them out of the main workflow for making decisions, by putting them behind an Advanced configuration tab, for example.
@@ -268,7 +268,7 @@ When you have to add a new configuration, make sure that the features and servic
 
 ##### For a GitLab CI configuration in `.gitlab-ci.yml`
 
-If the decision to add a configuration follows the [principles above](/handbook/product/#principles), add it to the repository-specific CI configuration options and be sure to default it to the option that results in the best user experience. We are much more liberal with additions to CI configurations than Instance configurations.
+If the decision to add a configuration follows the principles above, add it to the repository-specific CI configuration options and be sure to default it to the option that results in the best user experience. We are much more liberal with additions to CI configurations than Instance configurations.
 
 #### Every feature is owned by a group
 
@@ -287,7 +287,7 @@ Keep in mind these general user experience principles.
 - **Better than before:** Our [MVC principle](/handbook/product/product-principles/#the-minimal-valuable-change-mvc) pushes back against the notion that something must be better than nothing. Instead, we assess if the user experience is better than before by considering its value. Work with a Product Designer to evaluate tradeoffs and minimize [deferred UX](/handbook/engineering/workflow/#deferred-ux).
 - **Timeless design:** The user experience should be relevant both today and years from now, so each release should encapsulate the best experience possible. Ask yourself, "How would we build something if we knew this was the last time a team could touch it?"
 
-Additionally, you can familiarize yourself with the [UX team mission](/handbook/product/ux/how-we-work/#ux-team-mission) and [GitLab's Pajamas design system principles](https://design.gitlab.com/get-started/principles/).
+Additionally, you can familiarize yourself with [GitLab's Pajamas design system principles](https://design.gitlab.com/get-started/principles/).
 
 ### Be Ambitious
 
@@ -308,10 +308,10 @@ we're able to compete.
 Here at GitLab, we are an [ambitious](#be-ambitious) company and this means we
 aim for big things with every release. The reality of taking chances and
 planning aspirationally means that we won't always be able to deliver everything
-that we wanted to try in every release, and similar to our [OKRs](/handbook/ceo/#three-levels-of-performance),
+that we wanted to try in every release, and
 we believe this is a good thing. We don't want to shy away from challenging
 ourselves and always want to keep a sense of urgency, and aiming for more helps
-us do that. Also see [the importance of velocity](/handbook/engineering/development/principles/#the-importance-of-velocity)
+us do that. Also see [the importance of velocity](/handbook/engineering/development/principles/#velocity)
 
 We arrived at our preference for ambitious planning after measuring our velocity and finding that our velocity was unchanged whether we scheduled ambitiously or scheduled for providing slack.
 
@@ -620,7 +620,7 @@ And for **developers of GitLab** including the third parties, this has significa
 1. Their work isn't limited in functionality, because they're changing the code of the product itself.
 1. Their code will be tested along with the rest of the product as things change refactoring is easier, reducing the likelihood that it suffers from [software atrophy](https://vijay.tech/articles/wiki/SoftwareEngineering/SoftwareAtrophyAnExample) because something is hard to change.
 1. Community effort is not wasted on developing multiple plugins that all ultimately do the same thing and compete with each other for usage.
-1. Developers don't have to sacrifice [velocity in favor of predictability](/handbook/engineering/development/principles/#velocity-over-predictability), since they don't have to worry about breaking the plugin API.
+1. Developers don't have to sacrifice [velocity in favor of predictability](/handbook/engineering/development/principles/#velocity), since they don't have to worry about breaking the plugin API.
 
 Overall, we believe that this approach creates the best possible experience for both the users of and the contributors to GitLab, and to that end we encourage people to [contribute functionality to GitLab directly](https://about.gitlab.com/community/contribute/).
 

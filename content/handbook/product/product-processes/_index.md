@@ -23,7 +23,7 @@ Documenting a Section, Stage, Group and Category direction is critical to commun
 
 ### Understanding Milestones and Releases
 
-- [Interpreting release dates](/handbook/product/interpreting-release-dates/) clarifies how product teams use milestones and labels to indicate the likelihood of feature delivery within certain time frames.
+- [Interpreting release dates](/handbook/engineering/releases/monthly-releases/) clarifies how product teams use milestones and labels to indicate the likelihood of feature delivery within certain time frames.
 - The [release definitions](/handbook/engineering/releases/) are maintained by the Engineering Team and we run the end of each Milestone on the [release date](/handbook/engineering/releases/).
 
 ### Relevant links
@@ -147,7 +147,7 @@ Let's highlight the messaging guidelines mentioned above with a concrete example
 that [we shipped in 8.12](https://about.gitlab.com/releases/2016/09/22/gitlab-8-12-released/#preventing-secrets-in-your-repositories-ee).
 
 - Start with the context. Explain what the current situation is without the
-feature. Describe the pain points and connect back to our [Value Drivers](/handbook/marketing/#go-to-market-value-drivers-and-customer-use-cases) (in this case `Reduce Security and Compliance Risk`).
+feature. Describe the pain points and connect back to our [Value Drivers](/handbook/sales/command-of-the-message/#customer-value-drivers) (in this case `Reduce Security and Compliance Risk`).
 
 > It's a bad idea to commit secrets (such as keys and certificates) to your
 > repositories: they'll be cloned to the machines of anyone that has access to the
@@ -481,7 +481,7 @@ Downtime of GitLab.com has a material impact on our customers. From a 2014 repor
 
 - Make sure each new feature that gets built has full end-to-end test coverage.
 - Before rolling out a new service to support a major new feature launch, ensure that your team has gone through the [readiness review process](/handbook/engineering/infrastructure-platforms/production/readiness.md#process). The effort and timing for a readiness review will vary depending on the complexity of the feature. It is recommended to start this process as early as practical when a significant number of the questions can be answered but not too late to further develop the feature based on learnings from the review.
-- Ensure there are [application limits](/handbook/product/product-processes/#introducing-application-limits) for your product areas enabled on GitLab.com to reduce [abuse vectors](/handbook/security/security-operations/trustandsafety/#examples-of-common-forms-of-abuse-include-but-are-not-limited-to).
+- Ensure there are [application limits](/handbook/product/product-processes/#introducing-application-limits) for your product areas enabled on GitLab.com to reduce [abuse vectors](/handbook/security/security-operations/trustandsafety/abuse-on-gitlab-com/#abuse-categories).
 
 #### Infradev
 
@@ -507,7 +507,7 @@ There are a few special considerations when it comes to delivering features for 
 
 ### Working with Your Group
 
-As a product manager, you will be assigned as the [stable counterpart](/handbook/company/structure/#specialists-experts-and-mentors) to a single [group](/handbook/company/structure/#groups). At GitLab we abide by
+As a product manager, you will be assigned as the [stable counterpart](/handbook/company/structure/#specialist) to a single [group](/handbook/company/structure/#product-groups). At GitLab we abide by
 unique, and extremely beneficial guidelines when interacting with our groups. These include:
 
 1. Product managers are the [DRIs](/handbook/people-group/directly-responsible-individuals/) for overall work prioritization but work collaboratively with their EM, UX, and QEM stable counterparts to ensure the right priorities from each [work type](/handbook/product/groups/product-analysis/engineering/metrics/#work-type-classification) are considered as each has a different DRI. Product Managers are responsible for communicating overall priority.
@@ -548,7 +548,7 @@ Together with your Engineering Manager, you will have an important role in ensur
 
 #### Prioritizing for Predictability {#prioritize-predictability}
 
-As a company we emphasize [velocity over predictability](/handbook/engineering/development/principles/#velocity-over-predictability). As a product manager this means
+As a company we emphasize [velocity over predictability](/handbook/engineering/development/principles/#velocity). As a product manager this means
 you focus on prioritizing, not scheduling issues. Your engineering [stable counterparts](/handbook/leadership/#stable-counterparts) are
 responsible for velocity and delivery. However, there are instances when there is desire for predictability, including:
 
@@ -575,7 +575,7 @@ These information sources may be useful to help you prioritize.
 
 Individual product managers must consider, and advocate for [global optimizations](/handbook/values/#results)
 within the teams they are assigned to. If your assigned team requires expertise
-(remember [everyone can](/handbook/engineering/development/principles/#collaboration)
+(remember [everyone can](/handbook/company/mission/#mission)
 contribute)
 outside the team you should make all reasonable efforts to proceed forward
 without the hard dependency while advocating within the product management team
@@ -586,7 +586,7 @@ Execution of a Global prioritization can take many forms.  This is worked with b
 - [Strategic Priority Codes](/handbook/engineering/strategic-priority-codes/) - use when critical situations require immediate attention from various stakeholders across the Engineering Division
 - [Borrow](/handbook/product/product-processes/pm-procedures/#borrow) - use when a temporary assignment (less than 6 months) to a team is required to help resolve an issue/epic
 - [Scope Reassignment](/handbook/product/product-processes/pm-procedures/#scope-reassignment) - use when scope that will take longer than 6 months to deliver is a high priority and the team member reporting structure does not need to change to accomplish the effort.
-- [Realignment](/handbook/people-group/promotions-transfers/#realignment-of-team-members-impacting-multiple-teams) - use when a permanent assignment to a team is required to resolve ongoing challenges. This has the highest impact to team members and should be considered if other options cannot achieve the desired goal. We strive to hire team members in the groups that will need them most.
+- [Realignment](/handbook/people-group/promotions-transfers/#department-transfers-manager-initiated) - use when a permanent assignment to a team is required to resolve ongoing challenges. This has the highest impact to team members and should be considered if other options cannot achieve the desired goal. We strive to hire team members in the groups that will need them most.
 
 We have found the following methods less successful in ensuring completion of work that warrants global prioritization:
 

@@ -153,7 +153,7 @@ While any team can contribute features to any stage, it is recommended to loop i
 
 Below is a guide to help other product groups understand how to work on these areas and quickly locate the best parties who may assist on the subject matter.
 
-This section is modeled after the engineering handbook version of [ownership of shared services and components](/handbook/engineering/development/#ownership-of-shared-services-and-components).
+This section is modeled after the engineering handbook version of [ownership of shared services and components](/handbook/company/infrastructure-standards/realms/infra-shared-services/).
 
 ### Existing Cross-Stage Capabilities
 

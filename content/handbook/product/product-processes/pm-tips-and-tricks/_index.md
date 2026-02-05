@@ -71,7 +71,7 @@ Let's highlight the messaging guidelines mentioned above with a concrete example
 that [we shipped in 8.12](https://about.gitlab.com/releases/2016/09/22/gitlab-8-12-released/#preventing-secrets-in-your-repositories-ee).
 
 - Start with the context. Explain what the current situation is without the
-feature. Describe the pain points and connect back to our [Value Drivers](/handbook/marketing/#go-to-market-value-drivers-and-customer-use-cases) (in this case `Reduce Security and Compliance Risk`).
+feature. Describe the pain points and connect back to our [Value Drivers](/handbook/sales/command-of-the-message/#customer-value-drivers) (in this case `Reduce Security and Compliance Risk`).
 
 > It's a bad idea to commit secrets (such as keys and certificates) to your
 > repositories: they'll be cloned to the machines of anyone that has access to the
