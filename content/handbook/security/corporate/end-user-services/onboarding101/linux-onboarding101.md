@@ -4,9 +4,11 @@ title: "GitLab Linux Onboarding 101"
 
 ## Welcome to the GitLab Linux Community
 
-While MacBooks are the primary device choice for most of our members, we do offer the option for technical team members to use Linux. We expect all of our Linux users to be familiar with the platform and to be self-sufficient in setting up their work environments, while also staying compliant with our security policies. However, we also want to make sure that everyone who joins our team is able to get set-up with the basic tools needed to get started without any issues. As such, this guide is designed to address common issues that users encountered when setting up their new machines.
+Linux is available as an alternative to macOS, but is not encouraged due to limited support. By choosing Linux, you accept full responsibility for maintaining your environment and understand that IT does not provide support.
 
->**NOTE**: We generally do not provide in-depth technical support for Linux, but we can assist with making sure that users can log into Okta.
+We expect Linux users to be familiar with the platform and self-sufficient in setting up their work environments while staying compliant with our security policies. This guide addresses common issues encountered when setting up new machines.
+
+>**NOTE**: We do not provide in-depth technical support for Linux, but we can assist with Okta login issues. The #linux Slack channel is available for exchanging tips and tricks, but it is not an official helpdesk resource.
 
 ## Table of Contents
 
@@ -29,18 +31,18 @@ To get set up on your new Linux laptop, you will need to have the following:
 
 ## Security Requirements
 
->**Note**: Ubuntu is the standard distribution used on Linux laptops. This is to ensure GitLab meets all regulatory and compliance standards. Ubuntu has proved to be highly reliable for running the "tech stack" of required security products to meet the various industry standards.
+>**Note**: Ubuntu LTS (latest version) is the only approved Linux distribution. This ensures GitLab meets all regulatory and compliance standards, and Ubuntu has proven highly reliable for running the required security tools.
 
-Before being able to log into Okta, a number of security requirements must be met
+Before being able to log into Okta, the following security requirements must be met:
 
-1. Disk encryption must be enabled
-1. The laptop's hostname must match our standard naming convention
-1. Fleet Device Management must be installed
-1. Endpoint Security (CrowdStrike Falcon OR SentinelOne (Germany,the Netherlands, Italy, and Austria only)) must be installed
+1. **Full-Disk Encryption:** LUKS encryption must be enabled
+1. **Hostname:** The laptop's hostname must match our standard naming convention
+1. **Fleet:** Device management must be installed
+1. **EDR:** CrowdStrike Falcon or SentinelOne (Germany, the Netherlands, Italy, and Austria only) must be installed
 
 ## Initial Installation and Disk Encryption
 
-The default version of Ubuntu that ships on Linux does not have disc encryption enabled. While it may be possible to encrypt a disk after an OS has been set up, it is not recommended and will likely result in further issues. As such, you will need to reinstall the OS before continuing.
+The default version of Ubuntu that ships on Dell laptops does not have disk encryption enabled. Encrypting a disk after OS installation is not recommended and may cause issues. You will need to reinstall the OS with encryption enabled.
 
 1. Download the latest Ubuntu LTS release [here](https://ubuntu.com/download/desktop)
 1. Create a bootable USB drive using [balenaEtcher](https://etcher.balena.io/) or similar

@@ -20,7 +20,7 @@ The main need centers around processing power and the operating system support f
 
 #### Security needs
 
-GitLab needs the ability to ensure a secure and stable platform. From an operating system perspective, macOS and Linux meet these needs. The Security team has found a slight advantage in Ubuntu as a Linux distribution due to their rapid response time when it comes to patching security flaws, and we recommend this distribution. It is necessary to use an [approved Linux distribution](https://internal.gitlab.com/handbook/it/it-self-service/operating-systems/).
+GitLab needs the ability to ensure a secure and stable platform. From an operating system perspective, macOS and Linux meet these needs. Ubuntu LTS is the only approved Linux distribution due to its stability and rapid response time when it comes to patching security flaws. See the [Approved Operating Systems](https://internal.gitlab.com/handbook/security/corporate/operating-systems/) page for details.
 
 #### Compliance needs
 

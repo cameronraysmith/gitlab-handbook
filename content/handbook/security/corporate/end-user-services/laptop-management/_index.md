@@ -18,11 +18,11 @@ We order laptops in bulk through our global vendors to ensure on time and consis
 
 ## Laptop Specs
 
-GitLab approves and supports the use of [Linux](../onboarding101/linux-onboarding101/) and macOS for team member laptops. To keep GitLab IT Support efficient, Windows is not supported as a laptop OS.
+GitLab approves and supports the use of macOS and Linux for team member laptops. To keep GitLab IT Support efficient, Windows is not supported as a laptop OS.
 
 Further information on GitLab authorized operating systems, versions, and exception process is available on the internal [Approved Operating Systems for GitLab Team Member Endpoint Systems](https://internal.gitlab.com/handbook/security/corporate/operating-systems/) page.
 
-Apple hardware is the recommended choice for GitLab team members. Team members may select a Dell Linux laptop if they are familiar with Linux and are capable of self-support.
+Apple hardware is the standard choice for GitLab team members. Linux is available as an alternative for team members who prefer it, but is not encouraged due to limited support. Team members choosing Linux must be fully self-sufficient.
 
 ### Apple Hardware
 
@@ -37,27 +37,25 @@ Most roles that require higher performance machines are approved for a 14" or 16
 ### Linux Hardware
 
 {{% alert color="warning" %}}
-IT strongly encourages team members to select Macs; please only request a Linux laptop if you are experienced in Linux and capable of self-support.
+Linux is available as an alternative to macOS, but is not encouraged due to limited support. By choosing Linux, you accept full responsibility for maintaining your environment and understand that IT does not provide support. There is a #linux channel in Slack for exchanging tips and tricks, but it is not an official helpdesk resource.
 {{% /alert %}}
 
-We have standardized on the [Dell](https://www.dell.com/en-us/shop/dell-laptops/scr/laptops/appref=ubuntu-linux-os) laptop for Linux users. Due to supply constraints, specific models available from these lines may vary.
+**Dell is the only approved Linux laptop vendor.** These laptops generally come pre-loaded with Ubuntu Linux. Dell does not sell laptops pre-installed with Linux in some countries; team members will need to install Linux themselves in those cases.
 
-Dell does not currently sell laptops pre-installed with Linux in some countries; team members will need to install Linux themselves in those cases.
+> The maximum price of Linux laptops is not to exceed **the price of the equivalent [16" MacBook Pro laptop](#apple-hardware)**.
 
->The maximum price of Linux laptops is not to exceed **the price of the equivalent [16" MacBook Pro laptop](#apple-hardware)**.
+**Ubuntu LTS (latest version) is the only approved Linux distribution.**
 
-Our **only approved Linux laptop vendor is Dell**. These laptops generally come pre-loaded with Ubuntu Linux in order to save money on unused Windows licenses.
+#### Requirements
 
-Dell is GitLab's exclusive Linux vendor for the following reasons:
+* **Fleet Enrollment:** All Linux endpoints must have [Fleet](#fleet) installed.
+* **EDR Agent:** CrowdStrike or SentinelOne is required (installed automatically via Fleet).
+  * **SentinelOne:** Netherlands, Germany, Italy, Austria.
+  * **CrowdStrike:** All other regions.
+* **Full-Disk Encryption:** LUKS encryption is required.
+* **Self-Managed:** You are responsible for maintaining your Linux environment, including security patching and version upgrades.
 
-* Dell has the longest history of shipping laptops with Linux pre-installed among major manufacturers.
-* Dell is able to ship laptops to most countries in which GitLab team members live.
-* As we move forward with Zero Trust networking solutions, we need to have a stable and unified platform for deployment of software components in the GitLab environment.
-    Standardization on a single platform for Linux simplifies this.
-* Current Ubuntu LTS is the **only approved Linux distribution**; Ubuntu LTS has a record of stability and quick patching.
-* Purchasing laptops from a single vendor opens the possibility of corporate discounts.
-* [Dell is a certified Ubuntu vendor](https://certification.ubuntu.com/desktop/models?query=&category=Desktop&category=Laptop&level=&release=18.04+LTS&vendors=Dell) They even have their own Ubuntu OEM release of Ubuntu they maintain, and as a result of their effort, the standard Ubuntu Linux LTS image natively supports Dell hardware and even firmware updates.
-* To date, all of Dell's major security issues have not been related to their hardware.
+EDR deployment is required on all team member endpoint systems, including [virtual machines](/handbook/security/corporate/systems/sentinelone/#virtual-machines). Docker containers are excluded from MDM/EDR enrollment requirements.
 
 ### Windows for Customer Support and Product Development
 
