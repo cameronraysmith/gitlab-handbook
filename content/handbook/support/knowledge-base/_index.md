@@ -142,13 +142,13 @@ Update the Top Metadata Fields FIRST:
 - **Category**- Knowledge Articles (Leave as is)
 - **Section** - Add the section that the article should be in (Administrative, CI/CD Pipeline, Errors, How To, Kubernetes, Licensing and Subscription, Migrations, Other articles, Performance, Security, Upgrades, Troubleshooting).  
 - **Author** (will be you)
-- **Tags** - add version specific details. Example ;17.10'
+- **Tags** - Add version specific details.  Example '17.10'
 - **Labels** - Specifics to reporting, Product detials. Example 'Runner', 'Duo'
 - **Instances** - the article will be shown in both Global and Gov knowledgebase. If the article is to only go to Gov, remove the Global. If hte article is to only go to Global remove the Gov line.
 - **Public** - is set to TRUE. This indicates the article is PUBLIC VISIBLE. If the article is to be INTERNAL ONLY set to FALSE.
 - **Convert_markdown** - True - this is set to convert your article body from markdown to Zendesk language.  only set to false if you want a "raw" dump of your article body. into a Zendesk article.
 
-**Note**: The Workflow will then be started - MR Created, Approvers will validate (review), article will be approved and added to the Sync Repo and then visible on our Knowledge base.
+**Note**: The Workflow will then be started - MR Created, Reviewers must review,  article will be approved and added to the Sync Repo and then visible on our Knowledge base.
 
 ## Other ways to Create Knowledge Articles
 
