@@ -13,13 +13,12 @@ This page serves as both an onboarding resource for new team members and a refer
 
 ## Commonly Monitored Issue Lists
 
-- [Planning Issues](https://gitlab.com/gitlab-org/create-stage/-/issues/?sort=due_date&state=opened&label_name%5B%5D=group%3A%3Acode%20creation&label_name%5B%5D=Planning%20Issue&first_page_size=20)
-- [Issue board - by workflow](https://gitlab.com/groups/gitlab-org/-/boards/5998095)
-- [Issue board - by project](https://gitlab.com/groups/gitlab-org/-/boards/9406346)
-- [Issue board - by iteration](https://gitlab.com/groups/gitlab-org/-/boards/9413038)
-- [Reliability](https://gitlab.com/gitlab-org/gitlab/-/boards/4227439?label_name[]=group%3A%3Acode%20creation)
-- [Security](https://gitlab.com/gitlab-org/gitlab/-/issues/?sort=due_date&state=opened&label_name%5B%5D=security&label_name%5B%5D=group%3A%3Acode%20creation&first_page_size=20)
-- [InfraDev Issues](https://gitlab.com/gitlab-org/gitlab/-/issues/?sort=due_date&state=opened&label_name%5B%5D=devops%3A%3Acreate&label_name%5B%5D=infradev&label_name%5B%5D=group%3A%3Acode%20creation&amp;not%5Blabel_name%5D%5B%5D=type%3A%3Afeature&amp;not%5Blabel_name%5D%5B%5D=severity%3A%3A4&first_page_size=200)
+- [Planning Issues](https://gitlab.com/gitlab-com/ai-engineering/ai-coding/team-ops/-/work_items?sort=created_date&state=opened&label_name%5B%5D=Planning%20Issue&first_page_size=10)
+- [Issue board - Workflow](https://gitlab.com/groups/gitlab-org/-/boards/10081212)
+- [Issue board - Engineering Roadmap](https://gitlab.com/groups/gitlab-org/-/boards/10086551)
+- [Issue board - Projects](https://gitlab.com/groups/gitlab-org/-/boards/9406346)
+- [Security Issues](https://gitlab.com/gitlab-org/gitlab/-/work_items?sort=due_date&state=opened&label_name%5B%5D=security&label_name%5B%5D=group%3A%3Aai%20coding&first_page_size=20)
+- [InfraDev Issues](https://gitlab.com/gitlab-org/gitlab/-/work_items?sort=due_date&state=opened&label_name%5B%5D=infradev&label_name%5B%5D=group%3A%3Aai%20coding&first_page_size=100)
 
 ## Engineering Onboarding
 
