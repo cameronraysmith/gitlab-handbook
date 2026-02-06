@@ -72,7 +72,7 @@ security gaps, and potential vulnerabilities.
 
 ### Goals
 
-- Establish unified token(s) as the foundational building block for all token
+- Establish a unified token as the foundational building block for all token
   types
 - Standardize authentication and authorization model around tokens
 - Enhance security by enabling consistent features across all token types
@@ -85,232 +85,92 @@ security gaps, and potential vulnerabilities.
 
 ## Proposal
 
-To move forward, we need to make decisions in 3 critical, interconnected areas:
+Token consolidation integrates with the new auth architecture, which introduces
+a layered model: L0 (realm), L1 (region), and L2 (deployment unit). The unified
+token is a signed JWT minted by the L2 Secure Token Service (STS).
 
-- where token metadata is stored
-- how token metadata is encoded and structured
-- what interface provides access to token-related functionality
+### Token Format
 
-Each decision will be documented as a separate ADR.
+Benefits of using a signed JWT:
 
-It's important to acknowledge that a single unified token may not be practical
-across all systems:
-
-- STS might issue an JWT, while `gitlab-rails` might consolidate around the
-  existing, random string-based tokens.
-- Different token purposes may require different formats: an ID token might
-  require a different schema than an access token with fine-grained scopes.
-- Encoding fine-grained scopes in a JWT might push the token size above the
-  limits that are acceptable for request headers or parameters.
+- Built-in support for claims and other metadata
+- Digital signature ensures authenticity and prevents tampering
+- Self-contained authentication and authorization data
+- Routing metadata can be embedded directly in the token
 
 ### Storage
 
-Defines where token metadata is stored:
+Token data is stored across two database systems:
 
-#### Single consolidated table
+- IAM database (L1 and L2): Token hashes for authentication and validation,
+  replicated to L1 via L0.
+- `gitlab-rails` database (L2): Token metadata including resource
+  associations, name, and usage tracking.
+- L2 is the authoritative data source.
 
-Pros:
+### Service Integration
 
-- unified schema simplifies token management
-- single source of truth for all tokens
-- standardized implementation of token-related features
+Within GATE, the IAM service delegates to STS for:
 
-Cons:
+- Minting tokens
+- Token revocation
 
-- potential database performance concerns with a very large table
-- complex migration for existing tokens
+### Revocation
 
-#### Multiple tables
+Revocation lists are maintained at L1/L2, with OAuth service coordination at L0:
 
-Pros:
+- L2: Immediate revocation in the authoritative deployment unit database
+- L1: Revocation list replicated to the regional distributed database
+- L0: OAuth service handles realm-wide coordination
 
-- smaller, easier-to-manage tables
-- independent schema evolution for each token type
-- reduced impact of table-level operations
-- easier to implement features specific to a single token type
+### Expiration
 
-Cons:
+Non-expiring tokens will be deprecated. The unified token will support a range
+of expiration options:
 
-- easier to implement features specific to a single token type as it's easier to
-  diverge from the consolidation goal
-- possibility of independent schema evolution for each token type
-- inconsistent implementations of token-related features
-- duplicate implementations of features
-- increased maintenance overhead
-- harder to enforce standards
+- Short-lived tokens like OAuth access tokens (2-hour expiry)
+- Long-lived tokens like Personal access tokens (up to 1 year)
 
-#### No storage / minimal storage (JWT-based)
+Existing non-expiring tokens will require migration to use expiration. This
+enhances security by ensuring all tokens have a bounded lifetime.
 
-Pros:
+### Permissions
 
-- eliminates / minimizes database storage requirements dependent on token
-  revocation support
-- self-contained authentication and authorization mechanism
-- potential performance gains
-
-Cons:
-
-- incompatible with many existing features
-- limited revocation capabilities
-- long-lived tokens pose security risks
-- token size may exceed request header limits
-- no ability to track token usage
-
-### Token format
-
-Defines how token metadata is encoded and structured:
-
-#### Random string
-
-Example: PAT - 20-byte random string with metadata (like scopes) stored in the database.
-
-Pros:
-
-- small token size
-- opaque to users (no readable metadata)
-
-Cons:
-
-- database lookup required
-- no built-in mechanism for routing, or authorization (like fine-grained scopes)
-- size could still be significant. Routable tokens increases the size to a
-  maximum of 333 bytes (plus prefix)
-- relies on secrecy for security
-
-#### JWT (signed)
-
-Pros:
-
-- built-in support for claims and other metadata
-- digital signature ensure authenticity
-- self-contained authentication and authorization data
-
-Cons:
-
-- readable metadata might not be desirable in all use-cases
-- larger token size. It might not fit within the request header limits
-- revocation requires additional infrastructure
-
-#### Unsigned JWT
-
-Pros:
-
-- maintains all the flexibility of JWT
-- lower computational overhead
-- slightly smaller token size compared to signed JWT
-
-Cons:
-
-- token size could still be problematic for request header limits
-- susceptible to tampering
-- long-lived tokens could be a security concern
-- relies on secrecy for security
-
-### Code abstraction
-
-Defines an interface for accessing token-related functionality:
-
-#### Modular monolith
-
-Pros:
-
-- aligns with our current architectural approach
-- familiar to engineers
-- easier implementation in the short term
-- lower implementation overhead
-- fully integrated with `gitlab-rails`
-
-Cons:
-
-- more difficult to enforce strict service boundaries
-- potential for tight coupling
-
-#### Separate service with gRPC interface
-
-Pros:
-
-- accelerates evolution toward having token service as a separate service
-- service boundaries are enforced
-
-Cons:
-
-- overhead of creating a new service and integrating it into our infrastructure
-  and delivery pipelines
-- additional infrastructure requirements
-- latency caused by network overhead
-
-## Alternative Solutions
-
-- Do nothing
-  - Pros: requires no effort
-  - Cons: existing issues remain unresolved
-
-### Single, JWT-based unified token
-
-The unified token will be a JWT-based token, similar to low-privilege CI job
-token, with:
-
-- custom claims that support flexible authorization
-- digital signature to ensure authenticity and prevent tampering
-
-By using a single standardized token format, security policies can be
-consolidated, implementation simplified, redundant token management reduced.
-
-#### Permissions
-
-The token's permissions will be set based on its `scope` claim, ensuring
-flexibility while maintaining least-privilege access when required.
-Scopes can be generic, similar to the current `api` scope, or it can be
-fine-grained for a specific use cases (eg. project-level access):
+The token's permissions are set based on its `scope` claim, ensuring flexibility
+while maintaining least-privilege access when required. Scopes can be generic,
+similar to the current `api` scope, or fine-grained for specific use cases
+(e.g., project-level access):
 
 ```json
 "scope": {
-  "read_project": ["gid://gitlab/Project/42"],
+  "read_project": ["gid://gitlab/Project/42"]
 }
 ```
 
-#### Expiration
+### Cells Compatibility
 
-The token must support wide range of expiration options to accommodate different
-use cases, such as:
+The unified token includes routing metadata to enable efficient routing to the
+owning Cell without additional lookup overhead. This metadata is embedded
+directly in the JWT claims, allowing the routing layer to direct requests to the
+correct Cell without requiring a database lookup.
 
-- short-lived tokens like OAuth access tokens (2-hour expiry)
-- long-lived tokens like Personal access tokens (up to 1 year)
-- non-expiring tokens, available as an optional Ultimate-tier feature, allowing
-expiration enforcement to be disabled for service accounts
-
-This flexibility ensures compatibility with existing token types, and allows a
-broader range of expiry to be supported. Eg. Personal access tokens currently
-cannot have an expiry shorter than a day.
-
-#### Storage
-
-To improve security and maintainability, the unified token will be stored
-encrypted, enabling:
-
-- portability - to support Org Mover, allowing organizations to be moved across
-Cells
-- encryption key rotation support - unlike current implementations, which do not
-support key rotation, the unified token framework will enable key rotation to
-enhance security.
-
-#### Cells compatibility
-
-The unified token will include routing metadata to enable efficient routing to
-the owning Cell without additional lookup overhead.
-
-#### Consolidation of existing tokens
+### Consolidation of Existing Tokens
 
 A centralized interface for managing tokens will be introduced, providing a
-unified way to create, monitor, and control token usage.
+unified way to create, manage, and monitor tokens.
 
 Existing tokens will be migrated to use the unified token as their backend,
-standardizing their implementation.
-The migration path for each token type will be evaluated independently, taking
-into account feature parity, security implications, and user impact.
-Once migrated, their management will be available through the unified interface.
+standardizing their implementation. The migration path for each token type will
+be evaluated independently, taking into account feature parity, security
+implications, and user impact. Once migrated, their management will be available
+through the unified token management interface.
 
 As user workflows transition to the unified token model, original tokens and
-legacy token flows can be deprecated and removed from the UI.
-This phased approach will minimize disruption while ensuring seamless transition
-to the new token framework.
+legacy token flows can be deprecated and removed from the UI. This phased
+approach will minimize disruption while ensuring seamless transition to the new
+token framework.
+
+## Alternative Solutions
+
+- Do nothing: Existing issues remain unresolved; fragmented token landscape
+  persists.
