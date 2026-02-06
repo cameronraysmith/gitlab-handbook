@@ -274,6 +274,7 @@ The GitLab Not-for-Resale (NFR) Program offers qualified GitLab partners with fr
 - Credits must be attached to an NFR subscription (SaaS or Self-Managed)
 - Partners with both SaaS and Self-Managed subscriptions may split the 1,000 credits (e.g., 500 each)
 - NFRs for GitLab Duo Agent Platform Self-Hosted are not available at this time
+- Partners will be required to pay overages if they go over their allotted monthly credits. In the coming weeks, Duo Agent Platform users will be able to turn off their ability to go into overages on a monthly basis. Until this feature is released, we encourage Partners to monitor their Credit usage closely.
 
 #### Eligibility Requirements
 
