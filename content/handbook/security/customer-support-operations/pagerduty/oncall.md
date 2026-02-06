@@ -8,6 +8,17 @@ aliases:
 
 The Customer Support Operations team maintains an on-call rotation for those members focused on Support Operations. This rotation ensures that the support team is always able to deliver support.
 
+{{% alert title="If you do not have Pagerduty access" color="warning" %}}
+
+If you need to page the Customer Support Operations team (or a specific person on the Customer Support Operations team) but do not have Pagerduty access, please speak with your coworkers for assistance in getting a page sent out! If you are unsure who to ask for assistance, a good general recommendation would be one of these Slack channels:
+
+- [#it_help](https://gitlab.enterprise.slack.com/archives/CK4EQH50E)
+- [#support_leadership](https://gitlab.enterprise.slack.com/archives/C01F9S37AKT)
+
+If Pagerduty access is required for your role, please ensure you speak with your manager for assistance in obtaining it.
+
+{{% /alert %}}
+
 ## Paging Customer Support Operations
 
 To page the Customer Support Operations team, you will need to manually trigger it via Pagerduty. To do this:
