@@ -30,8 +30,6 @@ Start by having a [growth conversation](/handbook/people-group/learning-and-deve
 
 - All Growth and Development applications need manager approval, so applications from team members should not come as a surprise to you when they are created, but should come about as a result of ongoing Career Development conversations with your team. If you don’t already have regular career development conversations planned in with your team members, we recommend scheduling these in so that you can better understand your team members’ career goals.
 
-- Take a look at the [Support your team with Career Conversations](https://levelup.gitlab.com/access/saml/login/internal-team-members?returnTo=https://levelup.gitlab.com/learn/course/support-your-team-with-career-conversations) course in Level Up for best practice on how to handle these conversations effectively.
-
 - As a result of these career conversations, you may identify an opportunity that could be suitable for a Growth and Development Fund application that aligns with the team member’s career goals. As a manager, you should try to look out for such opportunities to encourage this usage, it can make team members feel that they are valued and that you show an understanding and appreciation of their career goals, and want to play an active role in helping them achieve them.
 
 - Individual OKRs and business goals should not be tied to GD opportunities, unless the individual team member thinks it’s appropriate.
