@@ -31,9 +31,18 @@ Note you technically start at a "level 0" when you begin working an incident (an
 
 If at any point you are escalating to a higher level and find the target unavailable, you should move to the next highest level.
 
+{{% alert title="Paging" color="primary" %}}
+
+For information on paging the Customer Support Operations team or a specific person on the Customer Support Operations team, please see:
+
+- [Paging Customer Support Operations](/handbook/security/customer-support-operations/pagerduty/oncall/#paging-customer-support-operations)
+- [Paging a specific person](/handbook/security/customer-support-operations/pagerduty/oncall/#paging-a-specific-person)
+
+{{% /alert %}}
+
 ## Severity
 
-The severity of an incident is dependent on the highest criticality level and highest impact level. Using these, you can determine the severity level from the table below:
+The severity of an incident is dependent on the highest [criticality level](/handbook/security/customer-support-operations/criticalities/) and highest impact level. Using these, you can determine the severity level from the table below:
 
 |   | Impacts customers | Breaks workflows | Impaired workflows | Inconvenience |
 |---|:-----------------:|:----------------:|:------------------:|:-------------:|
@@ -178,7 +187,7 @@ graph TD;
 
 ### Stage 1 - Determine severity
 
-When an incident occurs and you begin working it, the first thing you need to do is determine the highest severity level. This is done by reviewing all the systems and items impacted, reviewing their individual criticality levels and impact levels, and using the highest [severity value](#severity). The highest severity level is always used, regardless of scope or quantity of items in lower levels.
+When an incident occurs and you begin working it, the first thing you need to do is determine the highest severity level. This is done by reviewing all the systems and items impacted, reviewing their individual [criticality levels](/handbook/security/customer-support-operations/criticalities/) and impact levels, and using the highest [severity value](#severity). The highest severity level is always used, regardless of scope or quantity of items in lower levels.
 
 As a reminder, the levels hierarchy is:
 
