@@ -448,9 +448,9 @@ If the FM DRI for an event needs to reach out to someone prior to the event, the
 
 The sales nominated process allows for records to be added to the campaign in order for the record to receive an invite to the event
 
-- SAEs/SDRs should add members to campaign to be invited to event, using the appropriate `Campaign Status`:
+- The sales team should add members to campaign to be invited to event, using the appropriate `Campaign Status`:
   - `Sales Invited` = You have personally invited the person to the event.
-  - `Sales Nominated` = Marketing will invite the person on your behalf. They will receive invitation email pre-event plus any confirmations/reminders if they register. [Video training on how add is also available.](https://drive.google.com/open?id=1QNB3DXXWtnmMBvzeHPkT7cRmigJdIWq5)
+  - `Sales Nominated` = Marketing will invite the person on your behalf. They will receive invitation email pre-event plus any confirmations/reminders if they register. [Video training on how add is also available.](https://drive.google.com/open?id=1QNB3DXXWtnmMBvzeHPkT7cRmigJdIWq5). Note that emails will only send if the person is opted-in to receiving marketing emails and they have not already received a marketing email for this event. People who meet this criteria will receive an invite once every 8 days, unless they register. 
   - **Any other Status** = Do not assign any other status to records. The campaign members will be updated by FMC/Marketing Ops or automated through registration.
 
 #### Employee Booth Guidelines
