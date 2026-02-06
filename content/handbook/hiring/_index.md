@@ -9,7 +9,7 @@ As a Talent Acquisition team, we have an outsized impact on GitLab's ability to 
 
 ### Talent Acquisition Mission Statement
 
-It is the Talent Acquisition Team's mission to predictably build distributed, representative teams that enable team members to **co-create** the future of software.
+Through exceptional partnership and experiences, we attract and hire results-driven talent to build high-performing distributed teams that accelerate GitLab's growth.
 
 ### Our Guiding Principles
 
