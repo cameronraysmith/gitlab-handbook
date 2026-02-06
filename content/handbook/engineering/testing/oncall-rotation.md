@@ -46,8 +46,7 @@ Or use `chatops` in Slack with command `/chatops run quality dri schedule`
 - The DRI does the [triage](/handbook/engineering/testing/pipeline-triage/). They should solicit help in the `#s_developer_experience` slack channel if they need further assistance.
 - The DRI makes the call whether to fix or quarantine the test.
 - All fixes or quarnatines should be applied to all release branches to avoid release delays.
-- The DRI reviews any [automated quarantine MRs](https://gitlab.com/gitlab-org/gitlab/-/merge_requests?scope=all&state=opened&label_name[]=QA&search=%5BQUARANTINE%5D) and [automated dequarantine MRs](https://gitlab.com/gitlab-org/gitlab/-/merge_requests?scope=all&state=opened&label_name[]=QA&search=%5BDEQUARANTINE%5D) and decides whether to merge or close.
-- The fix/quarantine MR should be reviewed by the counterpart SET. If the counterpart SET is not available immediately or if there is no counterpart SET, then any other SET can review the MR. In any case, the counterpart SET is always CC-ed in all communications.
+- The DRI reviews any [auto-generated quarantine MRs](https://gitlab.com/gitlab-org/gitlab/-/merge_requests/?sort=merged_at_desc&state=opened&label_name%5B%5D=automation%3Abot-authored&label_name%5B%5D=quarantine&label_name%5B%5D=group%3A%3Aunknown) for the tests with shared ownership (MRs labeled with `group::unknown`) and decides whether to merge or close.
 - The DRI should periodically take a look at [the list of unassigned quarantined issues](https://gitlab.com/gitlab-org/gitlab/issues?state=opened&label_name%5B%5D=QA&label_name[]=type::bug) and work on them.
 - If the DRI is not available during their scheduled dates (for more than 2 days), they can swap their schedule with another team member. If the DRI's unavailability during schedule is less than 2 days, the DRI in the same timezone the following week can cover.
 
