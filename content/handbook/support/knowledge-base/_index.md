@@ -146,7 +146,7 @@ Update the Top Metadata Fields FIRST:
 - **Labels** - Specifics to reporting, Product detials. Example 'Runner', 'Duo'
 - **Instances** - the article will be shown in both Global and Gov knowledgebase. If the article is to only go to Gov, remove the Global. If hte article is to only go to Global remove the Gov line.
 - **Public** - is set to TRUE. This indicates the article is PUBLIC VISIBLE. If the article is to be INTERNAL ONLY set to FALSE.
-- **Convert_markdown** - True - this is set to convert your article body from markdown to Zendesk language.  only set to false if you want a "raw" dump of your article body. into a Zendesk article.
+- **convert_markdown** - If the article is in HTML and you convert it to markdown, you must change `convert_markdown` to `true`. If the article is going to stay in HTML format, leave the `convert_markdown` to `false`.
 
 **Note**: The Workflow will then be started - MR Created, Reviewers must review,  article will be approved and added to the Sync Repo and then visible on our Knowledge base.
 
