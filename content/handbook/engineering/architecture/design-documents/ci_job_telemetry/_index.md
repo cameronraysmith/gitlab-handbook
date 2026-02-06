@@ -882,7 +882,9 @@ NOTE: See [Open Question: Runner implementation approach](#open-questions) for a
 - gRPC stream authenticated by both runner token and job token (dual authentication)
   - Runner token validates the runner is authorized (long-lived token)
   - Job token validates the job was recently executed by this runner (allows a grace period after job
-    completion for buffered spans to be flushed, e.g., 60 seconds)
+    completion for buffered spans to be flushed, for example 60 seconds). One implementation option: when the
+    job completes, store the token in a Redis key with a short TTL (~60s). The telemetry endpoint checks
+    Redis for validity, avoiding changes to job token lifecycle semantics.
 - Rate limited per stream: maximum spans per second per job (protects against runaway telemetry)
 - Individual span size limited to 4 KB (sufficient for metadata, prevents abuse)
 - Maximum spans per job: 1000 (covers complex jobs with many CI Functions)
@@ -1236,8 +1238,24 @@ The KAS telemetry proxy requires a new module with three components:
 1. **gRPC endpoint**: Expose a gRPC endpoint to accept OTLP telemetry from Runner. This is straightforward
    given KAS's existing gRPC infrastructure.
 1. **Authentication**: Validate runner token and job token. KAS already has authentication for runner tokens.
-   May require a new API endpoint in the Rails monolith to validate dual tokens (runner + job), or extend
-   an existing endpoint.
+   Requires a new internal REST endpoint in the Rails monolith:
+
+   **Endpoint specification:**
+   - **Route**: `POST /api/v4/internal/jobs/verify_telemetry_auth`
+   - **Request headers**:
+     - `JOB-TOKEN`: The job token
+     - `RUNNER-TOKEN`: The runner token (system or instance runner token)
+   - **Response**:
+     - `204 No Content` on success, with `Cache-Control: private, max-age=<seconds>` header
+       indicating how long KAS can cache the authentication result for this token pair
+     - `401 Unauthorized` if tokens are invalid or job was not executed by this runner
+   - **Grace period**: For jobs in a terminal state, the endpoint checks a Redis key (set when the job
+     completes with a short TTL, for example 60 seconds) to allow buffered spans to be flushed after job completion
+   - **Rate limiting**: New rate limit key `ci_telemetry_auth` scoped per runner, following the pattern in
+     [`Gitlab::ApplicationRateLimiter`](https://gitlab.com/gitlab-org/gitlab/-/blob/master/lib/gitlab/application_rate_limiter.rb)
+
+   KAS caches successful auth results per token pair using the `max-age` directive from the `Cache-Control`
+   header, avoiding repeated requests during a telemetry stream.
 1. **DIP forwarding**: Setup gRPC client to forward OTLP spans to DIP. Requires new config fields to read
    credentials from a file. DIP already accepts gRPC+proto OTEL format via the existing
    [OTEL Ingester](https://gitlab.com/gitlab-org/opstrace/opstrace/-/tree/main/go/cmd/tracing).
@@ -1368,10 +1386,9 @@ The following questions (non-exhaustive) need team discussion before finalizing 
    For the KAS proxy path, authentication uses:
    - Runner token validates the runner is authorized (long-lived)
    - Job token validates the job was recently executed by this runner (allows a grace period after
-     job completion, e.g., 60 seconds, for buffered spans to be flushed)
-
-   This approach allows telemetry to be submitted shortly after job completion without relying on job
-   token validity (which expires when the job finishes).
+     job completion, e.g., 60 seconds, for buffered spans to be flushed). One implementation option:
+     when the job completes, store the token in a Redis key with a short TTL. The telemetry endpoint
+     checks Redis for validity, avoiding changes to job token lifecycle semantics.
 
    **Future direction**: The [Runner Identity architecture](https://gitlab.com/gitlab-org/architecture/gitlab-runner-identity/design-doc)
    proposes JWT-based runner identity tokens that would provide a robust long-term authentication solution.
