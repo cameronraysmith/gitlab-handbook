@@ -239,7 +239,6 @@ Because we have a wide range of domains to cover, it requires a lot of different
 | GraphQL           | *Various*            |
 | SQL (PostgreSQL)  | *Various*            |
 | Docker/Kubernetes | Threat Detection     |
-| [New Auth Architecture (GATE) Learning Hub](https://levelup.gitlab.com/courses/new-auth-architecture-learning-hub) | New Auth/CYCP |
 | [New Auth Claude Expert](https://claude.ai/project/019a0ff4-0efe-7373-af96-82a23aaac734) | New Auth Design |
 
 ## Everyone can contribute

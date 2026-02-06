@@ -7,7 +7,7 @@ View the [CSM Handbook homepage](/handbook/customer-success/csm/) for additional
 ---
 **Overview**
 
-As a Customer Success Engineer (CSE), your onboarding experience will be a blended learning experience that includes virtual synchronous meetings, a [self-paced role-based learning path](https://levelup.gitlab.com/access/saml/login/internal-team-members?returnTo=https://university.gitlab.com/learn/learning-path/scale-customer-success-engineer-cse-onboarding) on GitLab University, and a hands-on virtual workshop called [Sales Quick Start](/handbook/sales/onboarding/) (SQS).
+As a Customer Success Engineer (CSE), your onboarding experience will be a blended learning experience that includes virtual synchronous meetings, a [self-paced role-based learning path](https://university.gitlab.com/access/saml/login/internal-team-members?returnTo=https://university.gitlab.com/learn/learning-path/scale-customer-success-engineer-cse-onboarding) on GitLab University, and a hands-on virtual workshop called [Sales Quick Start](/handbook/sales/onboarding/) (SQS).
 
 Your role based learning path is highlighted in this [role-specific onboarding guide](https://docs.google.com/document/d/1jY0YnL7whNVVK_VeoxRPjn-Iloj8_Su_3YOx0X1bKtw/edit?usp=sharing). Please make a copy of this document and check off items as you complete them.
 
