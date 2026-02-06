@@ -16,16 +16,17 @@ If you require further assistance outside of the contents of this handbook page 
 
 ## Access
 
-Outreach access is dependent on your role. Below is a list of roles that will receive access within the first week of onboarding.
-Role-Based Entitlement
+Outreach access is dependent on your role. Below is a list of roles that will receive access automatically during onboarding.
+
+### Role-Based Entitlement
 
 - Sales Development
 - Business Development Representatives
 - Managers, SDR or BDR
 - Account Executives
-- Area Sales Managers
+- Regional Directors
 - SMB Advocates
-- Managers, SMB Advocates
+- SMB Managers
 - Renewals Managers
 - Managers, Renewals Managers
 
