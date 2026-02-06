@@ -139,11 +139,13 @@ For definitions of this, please see [Designating Critical System Tiers](/handboo
 | | Zendesk Global Audit Events Analyzer | Yellow |
 | | Zendesk Global Contact Management Projects | Orange |
 | | Zendesk Global Groups | Green |
+| | Zendesk Global Knowledge Center (articles, sections, categories) | Green |
 | | Zendesk Global Ticket Processor | Red |
 | | Zendesk Global User Fields | Green |
 | | Zendesk US Government Applications | Red |
 | | Zendesk US Government Audit Events Analyzer | Yellow |
 | | Zendesk US Government Groups | Green |
+| | Zendesk US Government Knowledge Center (articles, sections, categories) | Green |
 | | Zendesk US Government Ticket Processor | Red |
 | | Zendesk US Government User Fields | Green |
 | Administrative | Calendly Events to gCal Events | Yellow |
