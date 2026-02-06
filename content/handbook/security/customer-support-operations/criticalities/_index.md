@@ -87,6 +87,7 @@ For definitions of this, please see [Designating Critical System Tiers](/handboo
 | | Zendesk Global Provisioning | Yellow  |
 | | Zendesk Global Roles | Green |
 | | Zendesk Global Salesforce Sync | Orange |
+| | Zendesk Global Schedules | Green |
 | | Zendesk Global SLA Policies | Green |
 | | Zendesk Global Theme | Green |
 | | Zendesk Global Ticket Forms and Fields | Green |
@@ -95,6 +96,7 @@ For definitions of this, please see [Designating Critical System Tiers](/handboo
 | | Zendesk US Government Provisioning | Yellow |
 | | Zendesk US Government Roles | Green |
 | | Zendesk US Government Salesforce Sync | Orange |
+| | Zendesk US Government Schedules | Green |
 | | Zendesk US Government SLA Policies | Green |
 | | Zendesk US Government Theme | Green |
 | | Zendesk US Government Ticket Forms and Fields | Green |
@@ -136,12 +138,14 @@ For definitions of this, please see [Designating Critical System Tiers](/handboo
 | | Unbabel | Red |
 | | US Government Customer Feedback Form | Green |
 | | Zendesk Global Applications | Green |
+| | Zendesk Global Articles sync | Green |
 | | Zendesk Global Audit Events Analyzer | Yellow |
 | | Zendesk Global Contact Management Projects | Orange |
 | | Zendesk Global Groups | Green |
 | | Zendesk Global Ticket Processor | Red |
 | | Zendesk Global User Fields | Green |
 | | Zendesk US Government Applications | Red |
+| | Zendesk US Government Articles sync | Green |
 | | Zendesk US Government Audit Events Analyzer | Yellow |
 | | Zendesk US Government Groups | Green |
 | | Zendesk US Government Ticket Processor | Red |
