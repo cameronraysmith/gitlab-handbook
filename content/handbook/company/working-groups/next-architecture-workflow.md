@@ -44,8 +44,8 @@ great results by using it.
 - Lower the entry barrier for creating a proposal in a blueprint.
 - Establish criteria for when a blueprint should be used.
 - Identify cross-functional touchpoints and consolidate upstream processes like
-  [production readiness](/handbook/engineering/infrastructure-platforms/production/readiness.md),
-  [AppSec reviews](/handbook/security/product-security/application-security/runbooks/review-process),
+  [production readiness](/handbook/engineering/infrastructure-platforms/production/readiness/),
+  [AppSec reviews](/handbook/security/product-security/security-platforms-architecture/application-security/runbooks/review-process),
   and [creation of release posts](/handbook/marketing/blog/release-posts/).
 - Develop strategy for incorporating this process and the Engineering roadmap into Product planning
   and prioritization via the [Cross-functional Prioritization](/handbook/product/product-processes/cross-functional-prioritization/) framework.
