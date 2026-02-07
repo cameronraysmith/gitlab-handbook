@@ -190,13 +190,210 @@ After the workshop
 - Ask the customer POV lead about the feedback they had internally
 - Give feedback about the workshop, in the appropriate GitLab project or Slack channel
 
-### Reporting issues during trials
+### DAP Customer Trial
 
-When you discover bugs or customer-blocking issues during a DAP trial, follow the [DAP Rapid field reporting process](/handbook/solutions-architects/tools-and-resources/dap-issue-reporting/). SAs can file bugs directly in GitLab issues with severity labels — no Zendesk ticket required. For issues that meet the [definition](/handbook/engineering/infrastructure-platforms/incident-management/#incident-management) of an incident, [declare an incident using incident.io](/handbook/engineering/infrastructure-platforms/incident-management/#reporting-an-incident) and ensure the "Affects Duo Agentic Platform (DAP)" field is set to YES.
+{{% alert title="Credit-based trials are different" color="warning" %}}
+DAP customer trials use **evaluation credits**, not seat-based licenses like Duo Pro/Enterprise POVs. Every credit represents real dollars GitLab is investing in the customer relationship. There is no "free" trial — be strategic, disciplined, and highly engaged to maximize ROI for both GitLab and the customer.
+{{% /alert %}}
+
+**Before starting any DAP trial, every SA must:**
+
+1. Review this playbook in full
+2. Conduct thorough [discovery](#dap-trial-discovery-questions) to identify high-value use cases
+3. Complete the DAP Trial Evaluation Plan with the customer (required for credit approval)
+
+DAP customer trials are only available to **existing customers** with an active subscription. Prospects cannot leverage trial credits ([see tracking work item](https://gitlab.com/groups/gitlab-org/-/work_items/20168)).
+
+#### Key constraints
+
+| Constraint | Limit | Rationale |
+|------------|-------|-----------|
+| Trial duration | 30 days | Enough to demonstrate value, short enough to maintain momentum |
+| Maximum users | 100 | More than this is unmanageable and risks "unused credits" perception |
+| Credits per user | 100 | Sufficient to demonstrate value without overcommitment |
+
+#### 8-step trial process
+
+1. Deliver an [AI Strategy Workshop](https://docs.google.com/presentation/d/11rZCDA7BZaiSA9tEvblpRdYSYZVRmdwiriVlsEdqd-A/edit?slide=id.g3b4cfe06b69_7_1642#slide=id.g3b4cfe06b69_7_1642) pre-trial (as needed). Use output (value stream bottlenecks, identified use cases, sizing, adoption plan) as input to the trial.
+2. [Set clear expectations](https://docs.google.com/presentation/d/1VW2xdRVoW-KkIBRFLqIhMccARKVtSpvew7n_tJZvc9Y/edit?slide=id.g3c30e1fb620_0_114#slide=id.g3c30e1fb620_0_114) with the customer and draft an engagement plan incorporating the ingredients below. Send the [evaluation plan template](#dap-trial-evaluation-plan) along with your trial request.
+3. Complete the [DAP Trial Evaluation Plan](#dap-trial-evaluation-plan) with your customer.
+4. Work with your AE to [submit a fulfillment trial request](https://gitlab.com/gitlab-org/fulfillment/meta/-/issues/new?description_template=trial_credit_requests&issue%5Btitle%5D=%5BA-XXXXXX%5D%20%5BSubscription%20Name%5D,%20%5BCustomer%20Name%5D,%20%5BTotal%20Credits%20Requested%5D,%20%5BDate%20Requested%20For%5D). If an AI Strategy Workshop was conducted, include it with your request.
+5. Lead [four 60-minute weekly working sessions](https://docs.google.com/presentation/d/1VW2xdRVoW-KkIBRFLqIhMccARKVtSpvew7n_tJZvc9Y/edit?slide=id.g3bccdb4fbbe_0_0#slide=id.g3bccdb4fbbe_0_0) with all trial participants. Dedicate high-energy time to evangelize, train, and support the customer throughout the 30-day trial.
+6. Conduct cadenced status checks outside the working sessions to maintain urgency (as needed). Provide hands-on support via a dedicated Slack channel.
+7. Send the [DAP Trial Survey](#dap-trial-survey) at the midpoint and conclusion of the trial.
+8. Submit the [DAP Evaluation Form](https://docs.google.com/forms/d/e/1FAIpQLSfbJeY_dDVsFz2F8cmww3VlHtzVWEymIueXEDQcY3qabaxEDg/viewform) at the conclusion. Assist the customer in sizing and securing budget for company-wide adoption.
+
+**Your mission** is to help the customer:
+
+1. Understand DAP and the use cases that translate to real value
+2. Model costs and budget for DAP adoption enterprise-wide
+3. Make a purchase decision within 30 days of ending the trial
+
+#### Ingredients for success
+
+- **Start small** — Identify the most likely-to-succeed teams to engage first. If you try to conduct a trial across too many users, the customer is unlikely to build strong momentum. Educate and plan which proven DAP use cases will benefit them most.
+- **Define success criteria** — Know how the customer will judge success before beginning the trial.
+- **Draft an engagement plan** — Map resources on both sides for the full 30 days. Ensure you have the time and resources to be in front of the customer evangelizing, training, answering questions, and responding to issues every week. The customer must commit to devoting resources and incorporating DAP into their daily work.
+
+#### DAP Trial Evaluation Plan
+
+{#dap-trial-evaluation-plan}
+
+Share this template with the customer to align on scope, teams, use cases, and success metrics before requesting evaluation credits.
+
+##### Focused Teams
+
+Limit trials to a maximum of 100 engineers to ensure sufficient training and support. Participating teams need active support in training, experimenting, and adopting DAP as part of their daily routines. Conduct one 60-minute training session each week for all active participants (attendance required). Open a Slack channel for questions and provide rapid response throughout the 30-day period. With up to 100 engineers' active usage, you will have sufficient data to help the customer plan and budget for usage across their entire organization.
+
+Work with the customer to identify and document the participating feature/project teams.
+
+##### Valuable Use Cases
+
+From beta testing and customer engagements, the following use cases have demonstrated considerable time savings and productivity benefits:
+
+- **Contextual Agentic Chat** — Developer productivity
+- **Agentic Code Review** — Reduce MR review time
+- **Issue, Code, and MR Analysis and Summary** — Developer productivity
+- **Security Agent: Vulnerability Explanation/Resolution** — Lower security and compliance risk
+- **Fixing Broken Pipelines** — Reduced time to resolution
+- **Speeding Up Developer Onboarding** — Time to first MR
+
+These are a few of the [hundreds of possible use cases](https://about.gitlab.com/gitlab-duo/prompt-library/) available with DAP. Work with the customer to identify which use cases are most valuable for their organization.
+
+##### Success Metrics
+
+Define what success looks like from both a quantitative and qualitative perspective. Document specific metrics the customer will use to evaluate the trial outcome and inform their adoption decision.
+
+#### Key resources
+
+| Resource | Description | Link |
+|----------|-------------|------|
+| AI Strategy Workshop deck | Pre-trial workshop slides | [Google Slides](https://docs.google.com/presentation/d/11rZCDA7BZaiSA9tEvblpRdYSYZVRmdwiriVlsEdqd-A/edit?slide=id.g3b4cfe06b69_7_1642#slide=id.g3b4cfe06b69_7_1642) |
+| Setting Expectations deck | Customer-facing trial overview | [Google Slides](https://docs.google.com/presentation/d/1VW2xdRVoW-KkIBRFLqIhMccARKVtSpvew7n_tJZvc9Y/edit?slide=id.g3c30e1fb620_0_114#slide=id.g3c30e1fb620_0_114) |
+| Working Sessions deck | Weekly session materials | [Google Slides](https://docs.google.com/presentation/d/1VW2xdRVoW-KkIBRFLqIhMccARKVtSpvew7n_tJZvc9Y/edit?slide=id.g3bccdb4fbbe_0_0#slide=id.g3bccdb4fbbe_0_0) |
+| Fulfillment Request template | Credit request issue template | [GitLab Issue Template](https://gitlab.com/gitlab-org/fulfillment/meta/-/issues/new?description_template=trial_credit_requests&issue%5Btitle%5D=%5BA-XXXXXX%5D%20%5BSubscription%20Name%5D,%20%5BCustomer%20Name%5D,%20%5BTotal%20Credits%20Requested%5D,%20%5BDate%20Requested%20For%5D) |
+| Customer Checklist | Customer-facing trial checklist | [Google Doc](https://docs.google.com/document/d/1T1VSBj4c205ot1AXFxX1uKnsGotjlZPiA-oYxUbwCqs/edit?tab=t.0) |
+| Fulfillment Playbook | Internal fulfillment process doc | [Google Doc](https://docs.google.com/document/d/1Jk8uve7OdlslwR1yG19IC5Ch7H1DsUENkTs78SEBdYg/edit?tab=t.0#heading=h.1htgeb1lsl53) |
+| DAP Evaluation Form | Post-trial evaluation submission | [Google Form](https://docs.google.com/forms/d/e/1FAIpQLSfbJeY_dDVsFz2F8cmww3VlHtzVWEymIueXEDQcY3qabaxEDg/viewform) |
+| Prompt Library | Use case examples and prompts | [about.gitlab.com](https://about.gitlab.com/gitlab-duo/prompt-library/) |
+| SA Initiatives tracking issue | Program tracking and questions | [Issue #693](https://gitlab.com/gitlab-com/customer-success/solutions-architecture-leaders/sa-initiatives/-/issues/693) |
+| Usage Billing demo video | 5-min staging walkthrough of credit consumption | [Google Drive](https://drive.google.com/file/d/1xU_Pdh3TOWy_fZG_TkULSwJ_mtY02v6p/view?usp=drive_link) |
+
+#### Demoing credit consumption on staging
+
+Production environments don't support credit cutoff for GitLab team members, so use **staging.gitlab.com** to demo billing, credits, and usage tracking to customers.
+
+##### Getting staging access
+
+You have three options:
+
+1. Try the [password reset form](https://staging.gitlab.com/users/password/new) — if you already have an account, this sends a reset link to your GitLab email
+2. Sign in at [staging.gitlab.com](https://staging.gitlab.com/users/sign_in) with your email and password (only GitLab email addresses are allowed)
+3. If no account exists, create an [access request issue](https://gitlab.com/gitlab-com/team-member-epics/access-requests) and assign it to your manager
+
+##### Setting up the demo environment
+
+1. Create a new namespace on staging
+2. Purchase an Ultimate subscription
+3. Sign in to [customers.staging.gitlab.com](https://customers.staging.gitlab.com/subscriptions) using GitLab sign-in
+4. Purchase GitLab Credits — **note: you only get one shot at this step**
+
+Use the following **test credit card** (from [Stripe testing docs](https://docs.stripe.com/testing)):
+
+- Card number: `4242 4242 4242 4242`
+- Expiry: any future date
+- CVC: any 3 digits
+
+##### What to demo
+
+- **Credit purchase flow** — show on-demand vs pre-committed pricing
+- **Usage data** — demonstrate how consumption is tracked over time
+- **Per-user consumption visibility** — enable "Display user data" under group settings > GitLab Credits dashboard to show per-user breakdown
+
+**Tip:** Enable the per-user display setting *before* the demo so the data is ready to present.
+
+For a complete walkthrough, see Alex Dess's [5-minute demo video](https://drive.google.com/file/d/1xU_Pdh3TOWy_fZG_TkULSwJ_mtY02v6p/view?usp=drive_link).
+
+**Reference:** [Staging environments handbook page](/handbook/engineering/infrastructure-platforms/environments/#staging)
 
 ### Results
 
+#### DAP Trial Survey
+
+{#dap-trial-survey}
+
+{{% alert title="Survey platform under evaluation" color="info" %}}
+The survey delivery platform is being finalized — details coming soon. In the meantime, use the questions below as your survey framework.
+{{% /alert %}}
+
+Send the following survey to all trial participants at the **midpoint** and at the **conclusion** of the trial to collect quantitative and qualitative feedback:
+
+1. How likely are you to recommend Duo Agent Platform to other teams in your company? (Scale of 1–10)
+2. How much time did Duo Agent Platform save you each week?
+3. Which use cases are most valuable to you?
+4. What are the next features or enhancements GitLab should add?
+
+Each question should allow for verbatim comments in addition to structured responses.
+
 ### Tracking
+
+#### Duo Agent Platform (DAP) Metrics Dashboards
+
+Use these Tableau dashboards to track DAP adoption, engagement, and credit consumption during and after POVs and customer deployments. See also the [SA Visibility Dashboards](/handbook/solutions-architects/sa-practices/subject-matter-experts/sme-collateral/#ai--duo-agent-platform-dap--sa-visibility-dashboards) for the full reference.
+
+##### Usage Billing Analytics
+
+{{% alert title="Draft dashboard" color="info" %}}This workbook is under active development by the Product Data Insights team. Views and metrics may change. See [gitlab-data/product-analytics#3227](https://gitlab.com/gitlab-data/product-analytics/-/issues/3227) for status.{{% /alert %}}
+
+Workbook: [Usage Billing Analytics](https://10az.online.tableau.com/#/site/gitlab/workbooks/3888582/views)
+
+| Dashboard | Purpose | Link |
+|-----------|---------|------|
+| Duo KPI Dashboard | Key performance indicators for Duo adoption | [Duo KPI Dashboard](https://10az.online.tableau.com/#/site/gitlab/views/UsageBillingAnalytics_17685202519710/DuoKPIDashboard?:iid=2) |
+| Consumption Deep Dive Metrics | Detailed credit consumption breakdown | [Consumption Deep Dive Metrics](https://10az.online.tableau.com/#/site/gitlab/views/UsageBillingAnalytics_17685202519710/ConsumptionDeepDiveMetrics?:iid=3) |
+| Customer Report Dashboard | Per-customer consumption reporting | [Customer Report Dashboard](https://10az.online.tableau.com/#/site/gitlab/views/UsageBillingAnalytics_17685202519710/CustomerReportDashboard?:iid=4) |
+
+##### DAP Usage & Engagement
+
+| Dashboard | Purpose | Link |
+|-----------|---------|------|
+| Duo Daily Usage | Daily DAP usage trends | [Duo Daily Usage](https://10az.online.tableau.com/#/site/gitlab/views/DAPUsage/DuoDailyUsage?:iid=1) |
+| Agent Success Metrics | Agent task completion rates, success/failure breakdown | [Agent Success Metrics](https://10az.online.tableau.com/#/site/gitlab/views/AgentUsageEngagement/AgentSuccessMetrics?:iid=2) |
+| Agent Engagement Trends | Usage trends, adoption curves, engagement patterns | [Agent Engagement Trends](https://10az.online.tableau.com/#/site/gitlab/views/AgentUsageEngagement/AgentEngagementTrends?:iid=1) |
+
+##### DAP Monetization Metrics
+
+Workbook: [DAP Monetization Metrics](https://10az.online.tableau.com/#/site/gitlab/workbooks/3489989/views)
+
+| Dashboard | Purpose | Link |
+|-----------|---------|------|
+| DAP Monetization Insights | Credit consumption per agent type, cost trends | [DAP Monetization Insights](https://10az.online.tableau.com/#/site/gitlab/views/DuoAgentPlatformMonetizationMetrics/DuoAgentPlatformMonetizationInsights?:iid=2) |
+| Full Report Dashboard | Comprehensive DAP monetization report | [Full Report Dashboard](https://10az.online.tableau.com/#/site/gitlab/views/DuoAgentPlatformMonetizationMetrics/FullReportDashboard?:iid=2) |
+| Token Consumption Metrics | Token-level consumption analysis | [Token Consumption Metrics](https://10az.online.tableau.com/#/site/gitlab/views/DuoAgentPlatformMonetizationMetrics/TokenConsumptionMetrics?:iid=1) |
+
+##### AI Gateway Reporting
+
+| Dashboard | Purpose | Link |
+|-----------|---------|------|
+| AI Gateway Overview | AI Gateway request volume, latency, error rates | [AI Gateway Overview](https://10az.online.tableau.com/#/site/gitlab/views/AIGatewayReporting/Overview?:iid=1) |
+
+##### Duo Subscription Utilization
+
+Workbook: [Duo Subscription Utilization](https://10az.online.tableau.com/#/site/gitlab/workbooks/2484649/views)
+
+| Dashboard | Purpose | Link |
+|-----------|---------|------|
+| Duo Subscription Utilization | Seat usage, activation rates, subscription health | [Duo Subscription Utilization](https://10az.online.tableau.com/#/site/gitlab/views/DuoProSubscriptionUtilization/DuoSubscriptionUtilization?:iid=2) |
+| Tier Enabled Duo Core Utilization | Duo Core feature utilization by tier | [Tier Enabled Duo Core Utilization](https://10az.online.tableau.com/#/site/gitlab/views/DuoProSubscriptionUtilization/TierEnabledDuoCoreUtilization?:iid=3) |
+| Duo Subscription Account Report | Per-account subscription report | [Duo Subscription Account Report](https://10az.online.tableau.com/#/site/gitlab/views/DuoProSubscriptionUtilization/DuoProSubscriptionUtilizationReport?:iid=1) |
+
+##### Duo Feedback
+
+| Dashboard | Purpose | Link |
+|-----------|---------|------|
+| Duo Feedback Dashboard | User feedback, satisfaction signals, feature requests | [Duo Feedback Dashboard](https://10az.online.tableau.com/#/site/gitlab/views/DuoFeedbackDashboard/DuoFeedbackDashboard?:iid=1) |
+
+**Product Roadmap:** [DAP Product Roadmap Q1 FY27](https://gitlab.com/groups/gitlab-operating-model/-/work_items/41) — Key results include pooled credits NARR attainment, LLM request targets across agentic chat (400K), custom agents (250K), and external agents (200K).
 
 ### Other POV Scope and Acceptance
 
@@ -235,6 +432,56 @@ Examples of customer inputs that had a significant influence on the technical ev
 
 - "Code suggestions are not useful for us, we don't want to activate that feature. Instead, we're looking to leverage GitLab Duo to make the most out of our existing applications: documenting, refactoring, adding tests, innersourcing, etc."
 - "We only want to use AI features if they're connected to self-hosted, custom AI models, without any data leaving our network"
+
+#### DAP Trial Discovery Questions
+
+{#dap-trial-discovery-questions}
+
+The following questions supplement the [general discovery guidance above](#discovery---adapt-to-the-customers-context) and are specific to DAP credit-based trials. Use them to identify high-value use cases, understand pain points, and build the case for adoption.
+
+##### Preliminary DevOps / Platform Team Discovery
+
+For DAP trials, the most likely-to-succeed teams will be moving fast, doing greenfield development with high business impact. When working with DevOps or Platform teams, use these questions to identify which teams fit that criteria.
+
+1. What is the typical mix of feature development versus maintenance work for the key teams you support?
+2. Which teams are leveraging GitLab and looking to continue to innovate?
+3. Which teams are working on new projects or greenfield development versus maintaining legacy systems?
+4. Are there any teams building new services, microservices, or net-new applications?
+
+##### Development Bottlenecks
+
+1. Where does development slow down most significantly in your process?
+1. How much time do your developers spend writing boilerplate code versus differentiating work?
+1. What is the average time spent on code reviews per developer per week, and what is the quality/satisfaction level?
+1. How long does it take for a new developer to become productive on your codebase?
+1. What percentage of developer time is spent on undifferentiated toil versus new feature development?
+
+##### CI/CD and Testing
+
+1. What is your current pipeline failure rate, and how long does it take to diagnose failures?
+1. What are your most common pipeline failure causes and their frequency?
+1. What is your current test coverage (unit/integration/E2E), and where are the gaps?
+1. How much time do developers spend maintaining pipelines versus building features?
+
+##### Security and Compliance
+
+1. What is your false positive rate from security scans, and how much time is spent triaging them?
+1. What is your mean time to remediate (MTTR) security vulnerabilities?
+1. Where do security requirements create the biggest bottlenecks in your development process?
+1. How strong is your developers' security knowledge — can they fix vulnerabilities independently?
+
+##### Use Case Validation
+
+1. For your top 3 pain points, what would "good" look like, and how would you measure success?
+1. What is the minimum improvement threshold you need to see to justify moving forward?
+1. What would prove that an AI solution actually solves your specific problems?
+1. Is this pain point a deal-breaker if not solved, or nice to have?
+
+##### Business Impact
+
+1. If you could quantify the annual cost of your current approach to a specific pain point, what would it be?
+1. What realistic productivity gain percentage would make this initiative worthwhile?
+1. Who needs to see value from this solution for it to be considered successful?
 
 ### Elements of perspective and communication on Gen-AI features
 
@@ -284,3 +531,7 @@ While this could typically be interpreted as "failing" in a regular context, it 
   - Re-try with the same prompt, or with a very slight change
   - Have alternative prompts or use cases ready
 - If you are presenting in a high-stakes setting where "nothing should go wrong" use video recordings as a backup
+
+### Reporting issues during trials
+
+When you discover bugs or customer-blocking issues during a DAP trial, follow the [DAP Rapid field reporting process](/handbook/solutions-architects/tools-and-resources/dap-issue-reporting/). SAs can file bugs directly in GitLab issues with severity labels — no Zendesk ticket required. For issues that meet the [definition](/handbook/engineering/infrastructure-platforms/incident-management/#incident-management) of an incident, [declare an incident using incident.io](/handbook/engineering/infrastructure-platforms/incident-management/#reporting-an-incident) and ensure the "Affects Duo Agentic Platform (DAP)" field is set to YES.
