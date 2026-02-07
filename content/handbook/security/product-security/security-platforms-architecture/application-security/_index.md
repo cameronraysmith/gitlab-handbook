@@ -31,19 +31,19 @@ The Application Security team partners with several other teams across the Secur
 
 #### Supply Chain Security
 
-Application Security's accountability is shared by both [SD&D](appsec-operations/sdd-services.md) and [PSIRT](appsec-operations/psirt-services.md). Additional Product Security teams involved in Supply Chain Security include [Security Platforms & Architecture](../security-platforms-architecture/), [Vulnerability Management](vulnerability-management.md), and [Infrastructure Security](../infrastructure-security/).
+Application Security's accountability is shared by both [SD&D](appsec-operations/sdd-services.md) and [PSIRT](appsec-operations/psirt-services.md). Additional Product Security teams involved in Supply Chain Security include [Security Platforms & Architecture](../../security-platforms-architecture/), [Vulnerability Management](vulnerability-management.md), and [Infrastructure Security](../../infrastructure-security/).
 
 #### Dogfooding
 
-Application Security's accountability is to use GitLab security products in our work and be participants in providing actionable Customer Zero feedback through the [Security Platforms & Architecture team](../security-platforms-architecture/), who is the Dogfooding DRI for Product Security.
+Application Security's accountability is to use GitLab security products in our work and be participants in providing actionable Customer Zero feedback through the [Security Platforms & Architecture team](../../security-platforms-architecture/), who is the Dogfooding DRI for Product Security.
 
 #### Vulnerability Management
 
-The Application Security Team's accountability is shared by both [SD&D](appsec-operations/sdd-services.md) and [PSIRT](appsec-operations/psirt-services.md). The [Vulnerability Management](../vulnerability-management/) is DRI for Vuln Management tooling development and implementation.
+The Application Security Team's accountability is shared by both [SD&D](appsec-operations/sdd-services.md) and [PSIRT](appsec-operations/psirt-services.md). The [Vulnerability Management](../../vulnerability-management/) is DRI for Vuln Management tooling development and implementation.
 
 #### Secure by design
 
-The Secure Design and Development Team's accountability is feature focused, assessing threats through [Threat Modeling](threat-modeling/_index.md) and [feature design reviews](appsec-reviews.md). (SDX: Design). The [Security Platforms & Architecture team](../security-platforms-architecture/) is DRI for Threat Modeling strategy company-wide, while AppSec is a critical stakeholder in this strategy.
+The Secure Design and Development Team's accountability is feature focused, assessing threats through [Threat Modeling](threat-modeling/_index.md) and [feature design reviews](appsec-reviews.md). (SDX: Design). The [Security Platforms & Architecture team](../../security-platforms-architecture/) is DRI for Threat Modeling strategy company-wide, while AppSec is a critical stakeholder in this strategy.
 
 #### Security Response
 
@@ -91,7 +91,7 @@ In FY26, our key focus areas are:
 - Authorization & Authentication
 - AI Security & Safety
 - Supply Chain security
-- [Security Interlock](../security-platforms-architecture/security-interlock/)
+- [Security Interlock](../../security-platforms-architecture/security-interlock/)
 
 ## FY26 Metrics
 
@@ -132,11 +132,11 @@ The list above is not exhaustive and is subject to be modified as our processes 
 
 ## Stable Counterparts
 
-Please see the [Application Security Stable Counterparts page](/handbook/security/product-security/application-security/stable-counterparts/).
+Please see the [Application Security Stable Counterparts page](/handbook/security/product-security/security-platforms-architecture/application-security/stable-counterparts/).
 
 ## Application Security Reviews
 
-Please see the [Application Security Reviews page](/handbook/security/product-security/application-security/appsec-reviews/).
+Please see the [Application Security Reviews page](/handbook/security/product-security/security-platforms-architecture/application-security/appsec-reviews/).
 
 ## RCAs for Critical Vulnerabilities
 
@@ -155,12 +155,12 @@ The following recordings are available internally only:
 
 ## Backlog reviews
 
-When necessary a backlog review can be initiated, please see the [Vulnerability Management Page](/handbook/security/product-security/application-security/vulnerability-management/) for more details.
+When necessary a backlog review can be initiated, please see the [Vulnerability Management Page](/handbook/security/product-security/security-platforms-architecture/application-security/vulnerability-management/) for more details.
 
 ## GitLab Secure Tools coverage
 
 As part of our [dogfooding effort](/handbook/product/product-processes/dogfooding-for-r-d/),
-the [Secure Tools](https://docs.gitlab.com/ee/user/application_security/) are set up on many different GitLab projects (see our [policies](/handbook/security/product-security/application-security/inventory/#policies)).
+the [Secure Tools](https://docs.gitlab.com/ee/user/application_security/) are set up on many different GitLab projects (see our [policies](/handbook/security/product-security/security-platforms-architecture/application-security/inventory/#policies)).
 This list is too dynamic to be included in this page, and is now maintained in the [GitLab AppSec Inventory](/handbook/product/ux/navigation/inventory/).
 
 Projects without the expected configurations can be found in the [inventory violations list](https://gitlab.com/gitlab-com/gl-security/product-security/inventory/-/issues) (internal link).
@@ -175,15 +175,15 @@ Responsibility for responding to customer scan review requests has been moved to
 
 ## Reproducible Vulnerabilities
 
-Learn how to identify or remediate security issues using real examples with GitLab's [Reproducible Vulnerabilities](/handbook/security/product-security/application-security/reproducible-vulnerabilities/).
+Learn how to identify or remediate security issues using real examples with GitLab's [Reproducible Vulnerabilities](/handbook/security/product-security/security-platforms-architecture/application-security/reproducible-vulnerabilities/).
 
 ## Reproducible Builds
 
-Learn how GitLab is implementing [Reproducible Builds](/handbook/security/product-security/application-security/reproducible-builds/) for our build processes.
+Learn how GitLab is implementing [Reproducible Builds](/handbook/security/product-security/security-platforms-architecture/application-security/reproducible-builds/) for our build processes.
 
 ## Application Security Automation and Monitoring
 
-Learn more about the automation initiatives that the Application Security team uses on the [Application Security Automation and Monitoring page](/handbook/security/product-security/application-security/application-security-automation-monitoring/)
+Learn more about the automation initiatives that the Application Security team uses on the [Application Security Automation and Monitoring page](/handbook/security/product-security/security-platforms-architecture/application-security/application-security-automation-monitoring/)
 
 ## Content Review and Updates
 

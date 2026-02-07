@@ -20,6 +20,56 @@ the latter two stages being performed based on the risk profile. Features
 already in development or production can receive an appsec review as
 well. The testing done is dependent on the circumstances.
 
+### Process overview
+
+```plantuml
+@startuml AppSec_VSM_Horizontal
+
+title AppSec Value Stream Mapping: AppSec reviews
+
+left to right direction
+skinparam backgroundColor #FFFFFF
+skinparam rectangle {
+    BackgroundColor #FFDAB9
+    BorderColor #CD853F
+}
+
+' Main flow boxes
+rectangle "Triage request\n---\nAppSec Engineers" as S1
+
+rectangle "Scope review\n---\nEngineering +\nAppSec Engineers" as S2
+
+rectangle "Documentation\n---\nAppSec +\nEngineering" as S3
+
+rectangle "Code Review\n---\nEngineering +\nAppSec Engineers" as S4
+
+rectangle "Security\nTesting\n---\nAppSec" as S5
+
+rectangle "Findings review\nand fix assessment\n---\nEngineering +\nAppSec" as S6
+
+rectangle "Findings/Issue\ncreation\n---\nAppSec" as S7
+
+rectangle "Review\nFinalization\n---\nAppSec" as S8
+
+' Threat Modeling - no input, feeds into Documentation
+rectangle "Threat Modeling\n---\nEngineering Team\n+ AppSec" as TM
+
+' Main flow
+S1 --> S2
+S2 --> S3
+S3 --> S4
+S4 --> S5
+S5 --> S6
+S6 --> S7
+S7 --> S8
+
+' Threat Modeling feeds into Documentation
+S3 --> TM
+TM --> S4
+
+@enduml
+```
+
 ### What does an application security review mean for the team owning the feature?
 
 A security review conducted by the application security team is non-blocking.
@@ -27,7 +77,7 @@ This means that the team owning the feature should continue with their developme
 and the expected time investment should be limited to the time necessary to answer
 questions asynchronously.
 
-Security issues found, if any, will be triaged following [the standard process](/handbook/security/product-security/application-security/runbooks/).
+Security issues found, if any, will be triaged following [the standard process](/handbook/security/product-security/security-platforms-architecture/application-security/runbooks/).
 Application security reviews allow us to discover vulnerabilities that exist in GitLab
 before they're discovered by a third party and, if the review is done for new features,
 we might catch the vulnerabilities even before they make it into a release. It reduces
@@ -177,13 +227,13 @@ These reviews are intended to be faster, more lightweight, and have a lower barr
 
 #### Larger scale initiatives
 
-To get started, create an issue in the [internal application security reviews repository](https://gitlab.com/gitlab-com/gl-security/product-security/appsec/appsec-reviews/issues) using the [Appsec Review template](https://gitlab.com/gitlab-com/gl-security/product-security/appsec/appsec-reviews/-/issues/new?issueable_tempalte=AppSec%20Review). The complete process can be found at [here](/handbook/security/product-security/application-security/appsec-reviews/).
+To get started, create an issue in the [internal application security reviews repository](https://gitlab.com/gitlab-com/gl-security/product-security/appsec/appsec-reviews/issues) using the [Appsec Review template](https://gitlab.com/gitlab-com/gl-security/product-security/appsec/appsec-reviews/-/issues/new?issueable_tempalte=AppSec%20Review). The complete process can be found at [here](/handbook/security/product-security/security-platforms-architecture/application-security/appsec-reviews/).
 
 Some use cases of this are for epics, milestones, reviewing for a common security weakness in the entire codebase, or larger features.
 
 ### Is security approval required to progress?
 
-No, code changes do *not* require security approval to progress. Non-blocking reviews enables the freedom for our code to [keep shipping](/handbook/ceo/#how-do-we-keep-shipping) fast, and it closer aligns with our values of [iteration and efficiency](/handbook/values/#iteration). They operate more as guardrails instead of a gate.
+No, code changes do *not* require security approval to progress. Non-blocking reviews enables the freedom for our code to keep shipping fast, and it closer aligns with our values of [iteration and efficiency](/handbook/values/#iteration). They operate more as guardrails instead of a gate.
 
 ### What should I provide when requesting a security review?
 
@@ -198,7 +248,7 @@ To help speed up a review, it's recommended to provide any or all of the followi
 
 ### What does the security process look like?
 
-The current process for larger scale internal application security reviews be found [here](/handbook/security/product-security/application-security/appsec-reviews/)
+The current process for larger scale internal application security reviews be found [here](/handbook/security/product-security/security-platforms-architecture/application-security/appsec-reviews/)
 
 ### My changes have been reviewed by security, so is my project now secure?
 
