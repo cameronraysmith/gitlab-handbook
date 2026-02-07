@@ -23,6 +23,10 @@ For all other situations with existing customers, Solutions Architects should ad
 
 If a ticket later becomes a priority, the assigned Support Engineer can escalate it to the responsible backend engineering team through a [GitLab Request for Help](https://gitlab.com/gitlab-com/request-for-help/) (RFH) issue. In exceptional circumstances such as a blocker that could prevent closing business, Solutions Architects may raise an RFH issue directly. If doing so, please ensure you carefully follow the documented process in the [RFH README](https://gitlab.com/gitlab-com/request-for-help/-/blob/main/README.md) and, when closing the issue, apply the correct [closure label](https://gitlab.com/gitlab-com/request-for-help/-/blob/main/README.md#applying-the-correct-closure-labels) to align with reporting requirements.
 
+### DAP Rapid — Reporting Customer-Blocking Issues
+
+When SAs discover bugs or customer-blocking issues during DAP trials, POVs, or customer deployments, use the [DAP Rapid field reporting process](/handbook/solutions-architects/tools-and-resources/dap-issue-reporting/) to route them to engineering with appropriate severity and tracking labels. SAs can file bugs directly — no Zendesk ticket required.
+
 ### SaaS Trials for Existing Customers
 
 Paid customers must set up a new namespace on SaaS when trialing Ultimate.  There are two primary reasons for this:
@@ -72,13 +76,14 @@ Solutions Architects frequently interact with customers for demos, presentations
 - [Rectangle](https://rectangleapp.com/) to quickly move and resize windows in macOS using keyboard shortcuts or snap areas
 - [Dark Reader](https://darkreader.org/) enables browser dark mode to better fit room lighting
 - [Postman](https://www.postman.com/) for API interaction
-- [Visual Studio Code](https://code.visualstudio.com/) lightweight IDE text editor
+- [VSCodium](https://vscodium.com/) open-source IDE preferred by some SAs for demos and development
+- [Visual Studio Code](https://code.visualstudio.com/) lightweight IDE text editor
 
 #### Related macOS tips
 
 - [Switch between full screen applications](https://www.intego.com/mac-security-blog/how-to-enter-and-exit-full-screen-mode-in-macos/) using the trackpad, Command keys or other options
 - Use the [Zoom Accessibility Features](https://www.imore.com/how-use-zoom-mac) to zoom in on targeted screen locations
-- [Work in multiple spaces on a single monitor](https://support.apple.com/en-gb/guide/mac-help/mh14112/mac) to keep multiple app windows or browser tabs open in fullscreen mode
+- [Work in multiple spaces on a single monitor](https://support.apple.com/en-gb/guide/mac-help/mh14112/mac) to keep multiple app windows or browser tabs open in fullscreen mode
   - Enables switching between windows or tabs with trackpad gestures, keeping display screen clean and uncluttered
 
 ### Useful Customer Facing Presentations
