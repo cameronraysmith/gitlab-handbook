@@ -39,13 +39,13 @@ We need to proactively identify languages, testing questions and teams with them
     - Invitation to Office Hours
 - Bias for guided, hands-on activities. See POV activities for inspiration
 - When POV goals are to surface quantitative indicators of improvements brought by AI-powered features, it is tempting to adopt a comparative study approach for the workshops or hackathons described above.
-- It consists of assigning the same task to two groups of developers. One group works “as usual,” while the other is allowed to use AI-powered features. Optionally, a second assignment is given, and the two groups are switched around.
-- A drawback of this approach is that working without AI-powered features isn’t very fun. Considering how precious it is in enterprise settings to have time dedicated to this kind of initiative, spending it on “working as usual” may not be ideal.
+- It consists of assigning the same task to two groups of developers. One group works "as usual," while the other is allowed to use AI-powered features. Optionally, a second assignment is given, and the two groups are switched around.
+- A drawback of this approach is that working without AI-powered features isn't very fun. Considering how precious it is in enterprise settings to have time dedicated to this kind of initiative, spending it on "working as usual" may not be ideal.
 - As an alternative, ask participants to log, for each task
   - Before: a time estimate if they were working as usual
   - After: the time it actually took, with the help of AI-powered features.
   - After: include qualitative feedback about the comfort of working, quality of software, etc.
-- Familiarize yourself with [Duo Chat best practices](https://about.gitlab.com/blog/2024/04/02/10-best-practices-for-using-ai-powered-gitlab-duo-chat/) and [Duo Code Suggestions top tips](https://about.gitlab.com/blog/2024/06/11/top-tips-for-efficient-ai-powered-code-suggestions-with-gitlab-duo/). There are some great tips and tricks in this blog to assist with integrating Duo Chat and Code Suggestions into a customer’s workflow. Check the documentation for more practical [GitLab Duo uses case](https://docs.gitlab.com/ee/user/gitlab_duo/use_cases.html).
+- Familiarize yourself with [Duo Chat best practices](https://about.gitlab.com/blog/2024/04/02/10-best-practices-for-using-ai-powered-gitlab-duo-chat/) and [Duo Code Suggestions top tips](https://about.gitlab.com/blog/2024/06/11/top-tips-for-efficient-ai-powered-code-suggestions-with-gitlab-duo/). There are some great tips and tricks in this blog to assist with integrating Duo Chat and Code Suggestions into a customer's workflow. Check the documentation for more practical [GitLab Duo uses case](https://docs.gitlab.com/ee/user/gitlab_duo/use_cases.html).
 
 ## Pre-requisites
 
@@ -190,6 +190,10 @@ After the workshop
 - Ask the customer POV lead about the feedback they had internally
 - Give feedback about the workshop, in the appropriate GitLab project or Slack channel
 
+### Reporting issues during trials
+
+When you discover bugs or customer-blocking issues during a DAP trial, follow the [DAP Rapid field reporting process](/handbook/solutions-architects/tools-and-resources/dap-issue-reporting/). SAs can file bugs directly in GitLab issues with severity labels — no Zendesk ticket required. For issues that meet the [definition](/handbook/engineering/infrastructure-platforms/incident-management/#incident-management) of an incident, [declare an incident using incident.io](/handbook/engineering/infrastructure-platforms/incident-management/#reporting-an-incident) and ensure the "Affects Duo Agentic Platform (DAP)" field is set to YES.
+
 ### Results
 
 ### Tracking
@@ -272,7 +276,7 @@ While this could typically be interpreted as "failing" in a regular context, it 
   - Mention that this is expected, and inherent to Gen-AI. It is neither a bug that will be fixed nor something specific to GitLab's Gen-AI features.
 - As a presenter, be prepared for these "happy incidents"
   - Be prepared to brush it off of laugh it off. One wrong suggestion is not a big deal. After all, it's not a true demo until something goes wrong.
-  - Use them as opportunities to adopt [pioneer/learning/playful mindset](https://gitlab.com/gitlab-com/content-sites/handbook/-/edit/pdumaitre-main-patch-06406/content/handbook/solutions-architects/tools-and-resources/pov/ai.md?from_merge_request_iid=3693#elements-of-perspective-and-communication-on-gen-ai-features), or convey the messaging that AI is meant as an assistant to development teams.
+  - Use them as opportunities to adopt pioneer/learning/playful mindset, or convey the messaging that AI is meant as an assistant to development teams.
     > "If you want to dig into this later, I'm sure we'll be able to find the right prompt to make this work"
     > "Good thing I'm following best practices and reviewing AI suggestions"
     > "Glad to see I'm not obsolete just yet!"
