@@ -7,7 +7,7 @@ description: "Describes the exception process for emergencies with some examples
 ## Introduction
 
 Support Engineers and Managers coordinate operational emergencies from GitLab customers. However, not all tickets raised as emergencies
-fit our [definitions of support impact for a severity 1 case](https://about.gitlab.com/support/definitions/#severity-1). This workflow
+fit our [definitions of support impact for a severity 1 case](https://support.gitlab.com/hc/en-us/articles/11626416629660-Definitions#severity-1--urgent). This workflow
 describes what to do if you encounter a case that is of high business impact, but doesn't strictly match the definition of emergency.
 
 ### Exception Criteria

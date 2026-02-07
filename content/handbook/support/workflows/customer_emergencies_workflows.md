@@ -276,7 +276,7 @@ prioritize [results for customers](/handbook/values/#results)**
 To make this determination, evaluate these questions:
 
 1. Does the request line up so well with our
-   [definition of Severity 1](https://about.gitlab.com/support/definitions/#severity-1)
+   [definition of Severity 1](https://support.gitlab.com/hc/en-us/articles/11626416629660-Definitions#severity-1--urgent)
    that it is clearly an emergency?
    - The heart of that definition is the statement that a "GitLab server or
      cluster in production is not available, or is otherwise unusable"
@@ -301,7 +301,7 @@ how to use the emergency service more appropriately.
 
 | When you decide the request... | Then apply the Zendesk macro... | and communicate to the customer... |
 | ------------------------------ | ------------------------------- | ---------------------------------- |
-| ...meets the [definition of Severity 1](https://about.gitlab.com/support/definitions/#severity-1), | `General::Emergency::Strict Definition` | ...your plan to work the emergency. |
+| ...meets the [definition of Severity 1](https://support.gitlab.com/hc/en-us/articles/11626416629660-Definitions#severity-1--urgent), | `General::Emergency::Strict Definition` | ...your plan to work the emergency. |
 | ...aligns with one of our [exception criteria](/handbook/support/workflows/emergency_exception_workflow#exception-criteria), | `General::Emergency::Exception` | ...your plan to work the emergency. |
 | ...needs more information to allow us to determine the right path forward | `General::Emergency::Needs more info` | ...that you [will proceed asynchronously](#communicating-that-you-need-more-info) for the moment. |
 | ...clearly does not need an emergency response, | `General::Emergency::Not an Emergency` and `Downgrade emergency ticket` | ...that their situation does not qualify for emergency service. Follow the section [Handling an emergency downgrade](#handling-an-emergency-downgrade). |
@@ -349,7 +349,7 @@ are encouraged to do so. If you prefer to have a manager's assistance, please
 
 The important details to include in the message are:
 
-1. How we define an [emergency situation](https://about.gitlab.com/support/definitions/#severity-1)
+1. How we define an [emergency situation](https://support.gitlab.com/hc/en-us/articles/11626416629660-Definitions#severity-1--urgent)
 1. To what severity level we will be resetting their ticket, and why (see
    [Definitions of support impact](https://about.gitlab.com/support/definitions/#definitions-of-support-impact))
 1. If there is an existing ticket, indicate that you will close the emergency
@@ -800,7 +800,7 @@ You can bulk edit tickets by:
 
 ### US Government On-call
 
-US Government on-call support is provided 7 days a week between the hours of 0500 and 1700 Pacific Time for [severity one](https://about.gitlab.com/support/definitions/#severity-1) issues that arise with premium and ultimate customers who have purchased 12x5 US Gov support. Customers who have opted for the 24x7 ultimate for high and emergency coverage can page at any time.
+US Government on-call support is provided 7 days a week between the hours of 0500 and 1700 Pacific Time for [severity one](https://support.gitlab.com/hc/en-us/articles/11626416629660-Definitions#severity-1--urgent) issues that arise with premium and ultimate customers who have purchased 12x5 US Gov support. Customers who have opted for the 24x7 ultimate for high and emergency coverage can page at any time.
 
 The current on-call schedule can be viewed in [PagerDuty](https://gitlab.pagerduty.com/schedules#P89ZYHZ)(Internal Link). The schedule is currently split into three, 8 hour shifts which roughly correlate with the dayshift, evening, and overnight team member hours:
 
