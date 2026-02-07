@@ -1,5 +1,5 @@
 ---
-title: SME Collateral and Resources 
+title: SME Collateral and Resources
 
 description: Maintaining Collateral for each SME Area
 
@@ -64,6 +64,67 @@ How can SAs help:  We need to also have a process to scale the SME knowledge bey
 How can Enablement Help: We can approach enablement to structure the content so that if someone wants to become a SME there is a path. This is a long term outcome.
 
 The  [Technical Skills Exchange initiative](/handbook/solutions-architects/sa-practices/subject-matter-experts/sme-cadences/#sme-tech-skills) can be utilized to that effect
+
+### AI / Duo Agent Platform (DAP) — SA Visibility Dashboards
+
+These dashboards provide SAs with visibility into customer Duo and DAP usage, adoption, and engagement. Use them for customer health checks, POV tracking, success plans, and QBR preparation.
+
+#### Usage Billing Analytics
+
+{{% alert title="Draft dashboard" color="info" %}}This workbook is under active development by the Product Data Insights team. Views and metrics may change. See [gitlab-data/product-analytics#3227](https://gitlab.com/gitlab-data/product-analytics/-/issues/3227) for status.{{% /alert %}}
+
+Workbook: [Usage Billing Analytics](https://10az.online.tableau.com/#/site/gitlab/workbooks/3888582/views)
+
+| Dashboard | Purpose | Link |
+|-----------|---------|------|
+| Duo KPI Dashboard | Key performance indicators for Duo adoption | [Duo KPI Dashboard](https://10az.online.tableau.com/#/site/gitlab/views/UsageBillingAnalytics_17685202519710/DuoKPIDashboard?:iid=2) |
+| Consumption Deep Dive Metrics | Detailed credit consumption breakdown | [Consumption Deep Dive Metrics](https://10az.online.tableau.com/#/site/gitlab/views/UsageBillingAnalytics_17685202519710/ConsumptionDeepDiveMetrics?:iid=3) |
+| Customer Report Dashboard | Per-customer consumption reporting | [Customer Report Dashboard](https://10az.online.tableau.com/#/site/gitlab/views/UsageBillingAnalytics_17685202519710/CustomerReportDashboard?:iid=4) |
+
+#### DAP Usage & Engagement
+
+| Dashboard | Purpose | Link |
+|-----------|---------|------|
+| Duo Daily Usage | Daily DAP usage trends | [Duo Daily Usage](https://10az.online.tableau.com/#/site/gitlab/views/DAPUsage/DuoDailyUsage?:iid=1) |
+| Agent Success Metrics | Agent task completion rates, success/failure breakdown | [Agent Success Metrics](https://10az.online.tableau.com/#/site/gitlab/views/AgentUsageEngagement/AgentSuccessMetrics?:iid=2) |
+| Agent Engagement Trends | Usage trends, adoption curves, engagement patterns | [Agent Engagement Trends](https://10az.online.tableau.com/#/site/gitlab/views/AgentUsageEngagement/AgentEngagementTrends?:iid=1) |
+
+#### DAP Monetization Metrics
+
+Workbook: [DAP Monetization Metrics](https://10az.online.tableau.com/#/site/gitlab/workbooks/3489989/views)
+
+| Dashboard | Purpose | Link |
+|-----------|---------|------|
+| DAP Monetization Insights | Credit consumption per agent type, cost trends | [DAP Monetization Insights](https://10az.online.tableau.com/#/site/gitlab/views/DuoAgentPlatformMonetizationMetrics/DuoAgentPlatformMonetizationInsights?:iid=2) |
+| Full Report Dashboard | Comprehensive DAP monetization report | [Full Report Dashboard](https://10az.online.tableau.com/#/site/gitlab/views/DuoAgentPlatformMonetizationMetrics/FullReportDashboard?:iid=2) |
+| Token Consumption Metrics | Token-level consumption analysis | [Token Consumption Metrics](https://10az.online.tableau.com/#/site/gitlab/views/DuoAgentPlatformMonetizationMetrics/TokenConsumptionMetrics?:iid=1) |
+
+#### AI Gateway Reporting
+
+| Dashboard | Purpose | Link |
+|-----------|---------|------|
+| AI Gateway Overview | AI Gateway request volume, latency, error rates | [AI Gateway Overview](https://10az.online.tableau.com/#/site/gitlab/views/AIGatewayReporting/Overview?:iid=1) |
+
+#### Duo Subscription Utilization
+
+Workbook: [Duo Subscription Utilization](https://10az.online.tableau.com/#/site/gitlab/workbooks/2484649/views)
+
+| Dashboard | Purpose | Link |
+|-----------|---------|------|
+| Duo Subscription Utilization | Seat usage, activation rates, subscription health | [Duo Subscription Utilization](https://10az.online.tableau.com/#/site/gitlab/views/DuoProSubscriptionUtilization/DuoSubscriptionUtilization?:iid=2) |
+| Tier Enabled Duo Core Utilization | Duo Core feature utilization by tier | [Tier Enabled Duo Core Utilization](https://10az.online.tableau.com/#/site/gitlab/views/DuoProSubscriptionUtilization/TierEnabledDuoCoreUtilization?:iid=3) |
+| Duo Subscription Account Report | Per-account subscription report | [Duo Subscription Account Report](https://10az.online.tableau.com/#/site/gitlab/views/DuoProSubscriptionUtilization/DuoProSubscriptionUtilizationReport?:iid=1) |
+
+#### Duo Feedback
+
+| Dashboard | Purpose | Link |
+|-----------|---------|------|
+| Duo Feedback Dashboard | User feedback, satisfaction signals, feature requests | [Duo Feedback Dashboard](https://10az.online.tableau.com/#/site/gitlab/views/DuoFeedbackDashboard/DuoFeedbackDashboard?:iid=1) |
+
+#### Product Roadmap Reference
+
+- [DAP Product Roadmap Q1 FY27](https://gitlab.com/groups/gitlab-operating-model/-/work_items/41) — Company Priority 3: AI Modernization Journey. Key results: pooled credits NARR, 400K agentic chat LLM requests, 250K custom agent requests, 200K external agent requests, governance implementation.
+- **DAP Trial Playbook:** See the [DAP Customer Trial process](/handbook/solutions-architects/tools-and-resources/pov/ai/#dap-customer-trial) for the full 8-step evaluation workflow.
 
 ### StackOverflow (TBD)
 
