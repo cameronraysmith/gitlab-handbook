@@ -1444,6 +1444,22 @@ The following questions (non-exhaustive) need team discussion before finalizing 
 
    For Self-Managed and Dedicated deployment approach, see [Phase 4](#phase-4-self-managed-and-dedicated-deployment).
 
+1. **ClickStack as alternative backend** (MVC/Phase 4): [ClickStack](https://clickhouse.com/docs/use-cases/observability/clickstack/overview)
+   is ClickHouse's observability solution with native OpenTelemetry ingestion. It provides:
+   - Built-in OTLP endpoints (gRPC/HTTP) through OpenTelemetry Collector
+   - Pre-built schemas optimized for traces
+   - Open source version available for self-managed deployments
+   - Managed option through ClickHouse Cloud
+
+   **Questions to explore with Platform Insights:**
+   - Could ClickStack simplify the architecture by providing out-of-box OTEL ingestion, avoiding the need to build
+     a custom OTEL Ingester for DIP?
+   - How does ClickStack's trace schema compare to DIP's? Can CI-specific attributes (job_id, project_id, etc.)
+     be properly indexed for our query patterns?
+   - What are the implications for Self-Managed deployment? ClickStack OSS is available today vs DIP's TBD timeline.
+   - Would using ClickStack create an external dependency that conflicts with GitLab's architecture principles?
+   - How would GitLab UI components query ClickStack data? Is there an existing integration path?
+
 1. **Telemetry coverage measurement** (MVC): How do we measure the percentage of jobs that have telemetry
    at the instance level? This is important for tracking rollout progress and identifying gaps.
 
