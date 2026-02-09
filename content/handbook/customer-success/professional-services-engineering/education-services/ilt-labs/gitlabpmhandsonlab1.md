@@ -37,8 +37,6 @@ In GitLab, projects and subgroups help you organize your codebases and effective
 
 1. The **Subgroup URL** shows which namespace hierarchy that this group will be created in.
 
-   - **Do not change the Subgroup URL in this class. You will always create projects under `https://ilt.gitlabtraining.cloud/training-users/session-<INVITATION_CODE>/<USERNAME>` since this is your top-level organization group for these steps.**
-
 1. The **Subgroup slug** will automatically populate based on the name. Rename `awesome-inc` to `awesome`.
 
    - **Best Practice:** This slug is what will appear as the **project path**, which means that it is both the URL path and the folder name when you run `git clone`. It is a best practice to shorten this when appropriate.
