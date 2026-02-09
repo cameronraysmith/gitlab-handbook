@@ -35,7 +35,7 @@ See the [AI Coding Milestone Planning](/handbook/engineering/ai/ai-coding/how-we
 
 ## YouTube Playlist
 
-Team meetings and demos are recorded and uploaded to the [Code Creation YouTube Playlist](https://www.youtube.com/playlist?list=PL05JrBw4t0KoZOUC-DfaJOzFb6w6hG198). Some meetings are marked as private, so internal team members will need to switch to use the [Unfiltered YouTube account](/handbook/marketing/marketing-operations/youtube/#unable-to-view-a-video-on-youtube).
+Team meetings and demos are recorded and uploaded to the [AI Coding YouTube Playlist](https://www.youtube.com/playlist?list=PL05JrBw4t0KoZOUC-DfaJOzFb6w6hG198). Some meetings are marked as private, so internal team members will need to switch to use the [Unfiltered YouTube account](/handbook/marketing/marketing-operations/youtube/#unable-to-view-a-video-on-youtube).
 
 ## Weekly Status Updates
 
