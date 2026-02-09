@@ -59,7 +59,7 @@ For detailed technical information about how Code Suggestions works, including a
 ## Documentation
 
 - [Development Guide](/handbook/engineering/ai/ai-coding/code_suggestions/development_guide/) - Development guide for engineers
-- [Quick Start](https://docs.gitlab.com/ee/user/gitlab_duo/quick_start/) - GitLab Documentation
+- [GitLab Duo](https://docs.gitlab.com/user/gitlab_duo/) - GitLab Documentation
 - [GitLab Documentation](https://docs.gitlab.com/ee/user/project/repository/code_suggestions/) - GitLab Documentation
 - [Direction](https://about.gitlab.com/direction/create/code_creation/code_suggestions/)
 - [Difference between Code Completion and Code Generation](https://youtu.be/9dsyqMt9yg4) - YouTube
