@@ -200,7 +200,7 @@ PLease take note of the following naming convention. Your sequences should be ea
 - Director Approval & Activation – The Director double-checks, launches the sequence, and sets a 60-day review date.
 - Performance Review – After 60 days, the Director, Ops, and/or the Manager review results to decide whether to keep, expand, or retire the sequence.
 
-Full Process Details → [BDR Sequence Creation Request Issue Template](https://gitlab.com/gitlab-com/marketing/sales-development/-/blob/main/.gitlab/issue_templates/BDR_Sequence_Creation_Request.md?ref_type=heads) 
+Full Process Details → [BDR Sequence Creation Request Issue Template](https://gitlab.com/gitlab-com/marketing/sales-development/-/blob/main/.gitlab/issue_templates/BDR_Sequence_Creation_Request.md?ref_type=heads)
 
 ## Signature
 
@@ -484,7 +484,7 @@ The table below shows calls placed in the last 7 days, per Sales Development tea
 
 ### Sales Development Kaia Playlists
 
-The playlists below showcase calls that are showing great potential. We use our [Claude call rank prompt on our outbound prospecting project](/handbook/marketing/sales-development/#claude-sales-dev-bdrsdr-user-guide) to sort through all calls that have more than 2' duration on Outreach, and then manually screen as a second step. 
+The playlists below showcase calls that are showing great potential. We use our [Claude call rank prompt on our outbound prospecting project](/handbook/marketing/sales-development/#claude-sales-dev-bdrsdr-user-guide) to sort through all calls that have more than 2' duration on Outreach, and then manually screen as a second step.
 
 Please find the full list on [Outreach Kaia here](https://web.outreach.io/kaia/playlists/101), and a quick description of their ranking below.
 

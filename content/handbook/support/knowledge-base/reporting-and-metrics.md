@@ -13,7 +13,7 @@ With a Knowledge Dashboard, We show trends over time.
 
 **What will we measure?**
 
-For More information about all metrics see our Issue: https://gitlab.com/gitlab-com/support/support-team-meta/-/work_items/7157 
+For More information about all metrics see our Issue: https://gitlab.com/gitlab-com/support/support-team-meta/-/work_items/7157
 
 - Article Views
 - Article Drafts, Published Modifications
@@ -41,5 +41,5 @@ For More information about all metrics see our Issue: https://gitlab.com/gitlab-
 We are currently working with our metrics team members to build a Dashboard for KCS and Knowledge Management. *This is a work in progress*.
 
 - **ZenDesk Guide** provides an over view of create/publish/etc. This level of information will be shared at our Support Monthly Business Review as well as SLACK Channels.
-- **SWIR** - Metrics are added to the SWIR on a monthly basis 
+- **SWIR** - Metrics are added to the SWIR on a monthly basis
 - **#spt_knowledge-base SLACK CHANNEL** -the metrics will be added along with RECOGNITION of our knowledge contributors!

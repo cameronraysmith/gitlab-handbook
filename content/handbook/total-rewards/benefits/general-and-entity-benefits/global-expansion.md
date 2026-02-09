@@ -238,7 +238,7 @@ In addition to your comprehensive coverage through [Denmark's public healthcare 
 - Up to $250 USD reimbursement for eye examination and corrective eyewear.
 - Please submit an expense reimbursement request through Navan.
 
-</details> 
+</details>
 
 <details markdown="1"> <summary>Denmark Pension</summary>
 
@@ -262,7 +262,7 @@ Team Members in Denmark have access to Life, Disability and Critical Illness ins
 - Critical Illness insurance: up to DKK 800,000
 - TopDanmark will reach out to each team member to discuss their options and confirm their elected benefit limits.
 
-</details> 
+</details>
 
 <details markdown="1"> <summary>Denmark Statutory Leave Policies</summary>
 
@@ -322,7 +322,7 @@ If eligible, [GitLab's Parental leave](/handbook/people-group/time-off-and-absen
 
 The application process for maternity and paternity benefits is the same for both parents.
 
-1. Notify Your Employer (GitLab & GX) that you will be taking leave. Your employer must notify Udbetaling Danmark via virk.dk/barselsdagpenge on your first day of leave or later. Enter your Parental Leave into Workday by selecting the “GitLab Parental Leave” option under the Leaves dropdown menu. This request will route to the Absence Management team who will contact you with more information. 
+1. Notify Your Employer (GitLab & GX) that you will be taking leave. Your employer must notify Udbetaling Danmark via virk.dk/barselsdagpenge on your first day of leave or later. Enter your Parental Leave into Workday by selecting the “GitLab Parental Leave” option under the Leaves dropdown menu. This request will route to the Absence Management team who will contact you with more information.
 2. If you are eligible for [GitLab's Parental leave](/handbook/people-group/time-off-and-absence/leave-types/#gitlab-parental-leave): If you receive pay during the leave, reimbursement will be sought by your employer. You can only apply for maternity/paternity benefit yourself when the salary stops. Your employer must notify Udbetaling Danmark when the salary stops. They can do this at the earliest on your first day without pay. As soon as your employer has given notice, you will automatically receive a letter via Digital Post with access to apply for maternity/paternity benefits.
 3. If you are not eligible for GitLab’s Parental Leave: You must apply for maternity/paternity benefit yourself from the start of the leave. Your employer or unemployment insurance fund must first notify Udbetaling Danmark that you are going on leave. They can do this your first day on leave at the earliest. As soon as they have given notice, you will receive a letter via Digital Post with a link to apply for maternity/paternity benefits. It also says when you last applied.
 
@@ -331,7 +331,7 @@ Application Deadlines: You must apply for maternity/paternity benefits no later 
 - 8 weeks after childbirth (if not receiving pay)
 - 8 weeks after your salary stops (if receiving partial pay)
 - 8 weeks after your leave starts (e.g., unpaid paternity leave)
-For detailed information regarding statutory/maternity benefits, review the Danish government [website](https://lifeindenmark.borger.dk/family-and-children/family-benefits/maternity-paternity-benefits?frm1=micro-articles-list-e4b24037-c8b4-4132-b97b-90e39d1d895b&frm2=micro-articles-list-a9dba0b7-ac1d-4f9f-9911-c66cf0eedb45). 
+For detailed information regarding statutory/maternity benefits, review the Danish government [website](https://lifeindenmark.borger.dk/family-and-children/family-benefits/maternity-paternity-benefits?frm1=micro-articles-list-e4b24037-c8b4-4132-b97b-90e39d1d895b&frm2=micro-articles-list-a9dba0b7-ac1d-4f9f-9911-c66cf0eedb45).
 
 **Denmark Other Leave Policies**
 

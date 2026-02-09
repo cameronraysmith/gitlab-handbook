@@ -320,7 +320,7 @@ When compliance training is assigned to you, you'll receive:
 - Overdue reminders at 2, 5, and 10 days after due date
 - Manager notification at 14 days overdue
 
-These notifications may be customized for individual training courses and assignments, depending on the nature of the course, and reasons for the assignment. 
+These notifications may be customized for individual training courses and assignments, depending on the nature of the course, and reasons for the assignment.
 
 ### Completing Compliance Training
 

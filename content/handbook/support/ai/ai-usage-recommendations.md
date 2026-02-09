@@ -25,12 +25,12 @@ Good:
 
 - "Show me where authentication is handled in the API controllers"
 - "This GitLab CI job fails with 'executor not found'. Here's the .gitlab-ci.yml and the runner config. What's misconfigured?" [paste configs]
-- "Show me where this error is thrown in Sidekiq [paste error]" 
+- "Show me where this error is thrown in Sidekiq [paste error]"
 
 Bad:
 
 - "Is this error caused by SSL or DNS? [paste error]"
-- "This exception was thrown while a pipeline was running. Why did the pipeline cause the exception? [paste error]" 
+- "This exception was thrown while a pipeline was running. Why did the pipeline cause the exception? [paste error]"
 - "Was this issue caused by a misconfiguration or a bug? [paste error]"
 
 ## Don't count on LLMs

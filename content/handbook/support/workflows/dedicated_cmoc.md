@@ -6,7 +6,7 @@ description: "Describes the role and responsibilities for the GitLab Dedicated C
 
 ## Introduction
 
-The GitLab Dedicated Communications Manager on Call (GDCMOC) is an async role with the purpose of keeping GitLab Dedicated customers up-to-date about their environments. It involves liaising with Dedicated infrastructure team members on Slack or GitLab issues, and then relaying the information to the customer. 
+The GitLab Dedicated Communications Manager on Call (GDCMOC) is an async role with the purpose of keeping GitLab Dedicated customers up-to-date about their environments. It involves liaising with Dedicated infrastructure team members on Slack or GitLab issues, and then relaying the information to the customer.
 
 The GDCMOC rotation currently uses the GitLab.com CMOC rotation to determine who is oncall. When you go oncall as a GitLab.com CMOC, you will also be the GDCMOC. The [Communications Lead](/handbook/engineering/infrastructure-platforms/incident-management/roles/communications-lead) is currently staffed by CMOC and GDCMOC, with plans to evolve this structure in the future.
 

@@ -32,8 +32,8 @@ This is true from an integration implementation perspective, as well as from a p
 
 For example, [the GDK package registry](https://gitlab.com/gitlab-org/gitlab-development-kit/-/packages),
 currently hosts MacOS native binaries for [Gitaly and other services](https://gitlab-org.gitlab.io/gitlab-development-kit/configuration/#skip-compile),
-which are built within the GDK pipelines. The ownership of these jobs lies with Development Tooling and requires maintenance effort. 
-Secondly, as it stands, we are faced with a choice related to which deployment option to support, 
+which are built within the GDK pipelines. The ownership of these jobs lies with Development Tooling and requires maintenance effort.
+Secondly, as it stands, we are faced with a choice related to which deployment option to support,
 whenever a new service is integrated with GDK.
 
 <table>
@@ -70,7 +70,7 @@ We conducted a comparison between the [different deployment modes](https://gitla
 as well as a [service-based feasibility analysis](https://gitlab.com/gitlab-org/gitlab-development-kit/-/issues/3084#note_2864373908) to identify a
 suitable approach for the hybrid development environment as well as ideal candidate components for the first iteration.
 
-Additionally, the GDK core has no standard interface with the services it manages. Therefore, we can't delegate the integration with GDK to the teams owning a service. Similarly, users have no consistent way to switch between binary-, container-, and source-based deployments across all services, due to the iterative and ad-hoc nature these services were integrated. 
+Additionally, the GDK core has no standard interface with the services it manages. Therefore, we can't delegate the integration with GDK to the teams owning a service. Similarly, users have no consistent way to switch between binary-, container-, and source-based deployments across all services, due to the iterative and ad-hoc nature these services were integrated.
 
 As an example, the default configuration in GDK today looks like this:
 
@@ -203,17 +203,17 @@ gdk config set gitaly.editable true
 gdk reconfigure
 ```
 
-The same would eventually apply for all other GitLab-developed services supported by the GDK. 
+The same would eventually apply for all other GitLab-developed services supported by the GDK.
 
 ### Switching from working on Gitaly to working on the monolith
 
-When a developer has finished working on Gitaly they would need update the version of Gitaly to use. 
+When a developer has finished working on Gitaly they would need update the version of Gitaly to use.
 
 Depending on the [outcome on the GitLab Release Platform](https://gitlab.com/gitlab-com/content-sites/internal-handbook/-/merge_requests/7674) there a few options here:
 
 #### The relevant change is released
 
-As noted in [the proposal for the Release Manifest](https://gitlab.com/gitlab-com/content-sites/internal-handbook/-/merge_requests/7674/diffs#de7f639f645587dc201411c8c0d5a385112b83d2_0_191), 
+As noted in [the proposal for the Release Manifest](https://gitlab.com/gitlab-com/content-sites/internal-handbook/-/merge_requests/7674/diffs#de7f639f645587dc201411c8c0d5a385112b83d2_0_191),
 the upcoming (monolith) release would then have a release manifest, which would have been [propagated to CNG](https://gitlab.com/gitlab-com/content-sites/internal-handbook/-/merge_requests/7674/diffs#de7f639f645587dc201411c8c0d5a385112b83d2_0_199)
 
 If the above mentioned proposal is delivered upon,
@@ -227,6 +227,6 @@ gdk reconfigure
 
 #### The relevant change is not in the Release Manifest or not yet released
 
-In the event that the satellite service in question is [not covered by the Release Manifest](https://gitlab.com/gitlab-com/content-sites/internal-handbook/-/merge_requests/7674/diffs#de7f639f645587dc201411c8c0d5a385112b83d2_0_203), 
+In the event that the satellite service in question is [not covered by the Release Manifest](https://gitlab.com/gitlab-com/content-sites/internal-handbook/-/merge_requests/7674/diffs#de7f639f645587dc201411c8c0d5a385112b83d2_0_203),
 the developer will have to keep the satellite service `editable` and will not be able to use it in a containerized fashion.
-This is consistent with today's behaviour. Efforts to enable local building of CNG-like images are not planned at the moment. 
+This is consistent with today's behaviour. Efforts to enable local building of CNG-like images are not planned at the moment.

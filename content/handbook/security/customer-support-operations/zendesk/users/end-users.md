@@ -287,9 +287,9 @@ Once you have all the details, you would then:
 
 1. [Modify the end-user's notes](#managing-the-user-note) to add information on the ban (the statement they are being banned, the reason, who to speak to if more details are needed). Something along the lines of this works well:
    > This user has been banned from the support portal as of YYYY-MM-DD by request of TEAM_NAME team.
-   > 
+   >
    > This was due to REASON.
-   > 
+   >
    > If more details are needed, please reach out to the Customer Support Operations team via the #support_operations Slack channel.
    - Replacing:
      - `YYYY-MM-DD` with the current date (in ISO format)

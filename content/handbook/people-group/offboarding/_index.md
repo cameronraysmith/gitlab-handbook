@@ -70,17 +70,17 @@ Team members the the PEO/EOR on UAE work visa's who resign, completes their cont
 
 ### Offboarding
 
-1. **People Ops:** On the Last Day of Work as indicated in the Workday Termination Report at the [pre-determined time](/handbook/people-group/offboarding/offboarding_standards/#notice-of-offboarding) the Offboarding Parent and Child Cases will be created in HelpLab. All system owners will receive an email notifying them of the Child Case creation that team member access can be revoked. 
+1. **People Ops:** On the Last Day of Work as indicated in the Workday Termination Report at the [pre-determined time](/handbook/people-group/offboarding/offboarding_standards/#notice-of-offboarding) the Offboarding Parent and Child Cases will be created in HelpLab. All system owners will receive an email notifying them of the Child Case creation that team member access can be revoked.
 1. **Deprovisioners (Systems):** You will receive a Child Case in HelpLab to indicate that the team members access has been offboarded and you will need to remove them from your applications.
     - Access to SOX Systems must be attended to with urgency
     - All tasks should be completed within the 5 day SLA
-    - Action the task in the Child Case, and then close the case once completed signaling the completion of the access removal. 
-    - Your Child Case will close automatically in 5 days. 
+    - Action the task in the Child Case, and then close the case once completed signaling the completion of the access removal.
+    - Your Child Case will close automatically in 5 days.
 
 ## Involuntary Terminations
 
 **Note:** Involuntary terminations are **only** facilitated by Team Member Relations (TMR) who will initiate the process in Workday.
-Involuntary offboarding of any team member is never easy. We've created guidelines and information to make this process as humane as we can. Beyond the points outlined below, make sure to refer to our guidelines on [underperformance](/handbook/leadership/underperformance/). 
+Involuntary offboarding of any team member is never easy. We've created guidelines and information to make this process as humane as we can. Beyond the points outlined below, make sure to refer to our guidelines on [underperformance](/handbook/leadership/underperformance/).
 
 ### Involuntary Process
 

@@ -70,7 +70,7 @@ The current plugins are:
 This checks the organization for a collaboration project ID. If one exists, it then provides a link to said project.
 - Email Suppressions
   > This searches mailgun for suppressions from bounces (note it does not do it on complaints or unsubscribes). It will display the results (with the message for the suppression).
-  > 
+  >
   > It also gives the option of removing the suppression (if one if found). Doing so deletes it from mailgun and adds an intenral comment on the ticket with the results of the suppression deletion.
 - Fieldnotes
   > This app checks the [Fieldnotes project](https://gitlab.com/gitlab-com/support/fieldnotes/-/issues) for any existing Issues which reference the current Zendesk ticket ID. If no existing Issues are found, then agents are able to create a new Fieldnotes Issue from directly within the Zendesk ticket.
@@ -342,7 +342,7 @@ A plugin controlled app that can do several things Zendesk related
   > Allows an agent to create a new ticket using the same user as the ticket they are currently on.
 - Due date picker
   > This allows you to customize what the Due Date for a Task ticket is set for. By default, Zendesk only allows setting the date. This enables you to set the date, time, and timezone.
-  > 
+  >
   > You can also set the Due Date Note and disable (or enable) task notifications using this app.
 - Escalated tickets
   > This searches for tickets under the organization that have been escalated within the last 6 months.

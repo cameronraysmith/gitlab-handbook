@@ -1233,7 +1233,7 @@ Goldcast supplies guidelines for creative assets on two different pages:
 - [Image and Video Specifications for Goldcast Events](https://help.goldcast.io/design/4406894301979-goldcast-design-specifications)
 - [Event Look & Feel: Branding your event](https://help.goldcast.io/design/16695909382427-event-look-feel-branding-your-event-#list-of-specs-and-assets-30)
 
-## Analytics and Reporting 
+## Analytics and Reporting
 
 ### Overview
 
@@ -1251,7 +1251,7 @@ Goldcast report URLs are added to the `Last Event Notes` field in Salesforce, wh
 - Navigate to your completed event in the Goldcast dashboard
 - Generate the Engagement Report
 
-1. Go to the event's Analytics tab 
+1. Go to the event's Analytics tab
 2. Choose the dashboard you want to share (summary, engagement, clips, pre event, session or emails)
 3. On the left side click on "Share" button > Share to web > Set up your password > Set > Copy your Report URL
 

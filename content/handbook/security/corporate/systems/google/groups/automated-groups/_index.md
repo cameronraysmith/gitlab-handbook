@@ -26,7 +26,7 @@ _Note: We can not create memberships based on reporting structure, teams (superv
 
 ### How Often Membership Updates
 
-Changes in Okta typically sync to Google Groups within minutes, but may take up to a few hours or longer. 
+Changes in Okta typically sync to Google Groups within minutes, but may take up to a few hours or longer.
 This means:
 
 - **New team members:** Employees are automatically added on their first day, as long as their Workday data is accurate.

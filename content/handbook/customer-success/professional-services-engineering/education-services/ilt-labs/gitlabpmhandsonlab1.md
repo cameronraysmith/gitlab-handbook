@@ -27,9 +27,9 @@ In GitLab, projects and subgroups help you organize your codebases and effective
 
 ## Task B. Create organizational subgroups
 
-1. Navigate to your personal top-level group by going to `ilt.gitlabtraining.cloud`, and click on **Groups**. In your group section, click on the Arrow next to **Events**, and then click on the arrow next to **Session XXXXXXXX apm**, with the X's replaced with random letters and numbers. There should be a group called **Group YYYYY**, with the Y's replaced with random letters and numbers. 
+1. Navigate to your personal top-level group by going to `ilt.gitlabtraining.cloud`, and click on **Groups**. In your group section, click on the Arrow next to **Events**, and then click on the arrow next to **Session XXXXXXXX apm**, with the X's replaced with random letters and numbers. There should be a group called **Group YYYYY**, with the Y's replaced with random letters and numbers.
 
-1. Click on the group titled **Group YYYYYY**. This will take you to that group. 
+1. Click on the group titled **Group YYYYYY**. This will take you to that group.
 
 1. Click the **New Subgroup** button in the top right corner.
 

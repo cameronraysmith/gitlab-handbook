@@ -189,7 +189,7 @@ Please note that any high-visibility, business-critical, or external-facing work
 
 #### Stock photography
 
-Our team has gathered approved, ready-to-use stock images in our [photo library](https://drive.google.com/drive/folders/1VHErs-KSNX1FIIVgXJR3OmIzwU7M4E1M?usp=sharing). 
+Our team has gathered approved, ready-to-use stock images in our [photo library](https://drive.google.com/drive/folders/1VHErs-KSNX1FIIVgXJR3OmIzwU7M4E1M?usp=sharing).
 
 If you need images beyond what are in that library, the Brand Design team has a license to download unlimited images from [Adobe Stock](https://stock.adobe.com/) (Note: Standard media only; Premium and Editorial content is not included in our license).
 

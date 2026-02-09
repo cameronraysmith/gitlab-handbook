@@ -149,7 +149,7 @@ An example with fake numbers:
 - Population percentage for Ultimate = 73%
 - Percentage of Ultimate plan types after sending wave 1 = 65%
 - Wave 2 percentage for Ultimate: (73% - 65%) + 73% = 81%
-    
+
 In this example, the sample is under the population, hence the next wave percentage is higher than the population to try to get within 3% of the population percentage for Ultimate.
 
 1. Waves should be ~5,000 users each. Mark the desired number of users out of that 5,000 that fit your percentages for each plan type with the name of the wave you are sending.
@@ -264,8 +264,8 @@ For questions about USAT+ methodology, administration, or results, reach out to 
 - [FY24 Q4 SUS Report](https://docs.google.com/presentation/d/1vhlgxitGWp-jX9FJ3BIwWwypBlrDNnhDP-EwL0ApUAM/edit?usp=drive_link)
 - [FY24 Q2 SUS Report](https://docs.google.com/presentation/d/1Dkq2cueFHJIxQQkalk-aYM40Vh27OeWjfzmfdRmerO8/edit?usp=drive_link0)
 - [FY24 Q1 SUS Report](https://docs.google.com/presentation/d/1o_m3h1be3pVYVROLgNbPZn6SYNtjRugLf_X1t-2Nmsg/edit?usp=drive_link)
-- [FY23 Q4 SUS Report](https://docs.google.com/presentation/d/1fJnEgCl_M2jkTzn6Z-qx_bP-9t4_cAYPg8o3P9Lad7s/edit?usp=drive_link) 
-- [FY23 Q3 SUS Report](https://docs.google.com/presentation/d/1Ib1Iz3fstGUA8TvjyuaSjTpuO1zjTawo4UZkdg_0YG4/edit?usp=drive_link) 
+- [FY23 Q4 SUS Report](https://docs.google.com/presentation/d/1fJnEgCl_M2jkTzn6Z-qx_bP-9t4_cAYPg8o3P9Lad7s/edit?usp=drive_link)
+- [FY23 Q3 SUS Report](https://docs.google.com/presentation/d/1Ib1Iz3fstGUA8TvjyuaSjTpuO1zjTawo4UZkdg_0YG4/edit?usp=drive_link)
 - [FY23 Q2 SUS Report](https://docs.google.com/presentation/d/13dARNmJMxizpOVh48rg3_0HARJLF-rvj-M8iWVk94OE/edit?usp=drive_link)
 - [FY23 Q1 SUS Report - SM](https://docs.google.com/presentation/d/13YsmwRYC--hJgIJNp7tGIwQbUw2kMDCgdZ6s9pB680k/edit?usp=drive_link); [FY23 Q1 SUS Report - SaaS](https://docs.google.com/presentation/d/1hlhyL5Ox30R9oTe3_huDwjG3X0WakFigvjiF3t81Gx4/edit?usp=drive_link)
 - [FY22 Q4 SUS Report](https://docs.google.com/presentation/d/1Op9-3pW3HcHfYb1A52dMMjLoqTDXg9V8ig13z2IBiFY/edit?usp=drive_link)

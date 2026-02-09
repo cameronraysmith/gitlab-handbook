@@ -53,7 +53,7 @@ To enable a shared organization:
 1. Select `Can view all org tickets`
 1. On the drop-down below, select the correct option depending on the type they requested
 1. Add a new item in the `Details` field containing the following:
-   
+
    > Shared organization (TYPE) enabled DATE as per TICKET
 
    - Replace `TYPE` with either `Read only` or `Read+write`

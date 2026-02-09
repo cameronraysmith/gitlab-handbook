@@ -67,7 +67,7 @@ A: This is expected and acknowledged in the rotation design. Follow this escalat
 
 1. **Acknowledge the page** within 15 minutes to establish ownership
 2. **Perform initial triage** using available runbooks and playbooks, and codebase investigation
-3. **Loop in domain experts** by posting in the relevant team Slack channel 
+3. **Loop in domain experts** by posting in the relevant team Slack channel
 4. **Escalate to the EM layer** if you don't see a response to your slack reqeust in 5 mins
 5. **Remain the DRI** (Directly Responsible Individual) for coordination, even if a domain expert takes over technical resolution
 

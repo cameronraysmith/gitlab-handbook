@@ -97,7 +97,7 @@ Enhancement proposals are carefully reviewed and approved as part of our annual 
 #### 6. We Keep You Informed
 
 - **For major changes:** For country specific changes, we create Team Member issues to gather your specific feedback before implementation. We consult and/or inform Works Councils as required.
-- **For smaller changes:** The Total Rewards team may not create an issue for minor adjustments (such as deductible amounts or contribution increases) or legal/required changes for the business. 
+- **For smaller changes:** The Total Rewards team may not create an issue for minor adjustments (such as deductible amounts or contribution increases) or legal/required changes for the business.
 - **For all changes:** We track progress and consider your input in our final decisions
 - **Always:** We balance your feedback with market data, budget considerations, and administrative scalability and feasibility
 

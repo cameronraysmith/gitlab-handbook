@@ -57,7 +57,7 @@ would impact our security posture. Our security posture is defined by:
 - software architecture
 - reference architectures
 
-As of December 2025, we have decentralized Security Architecture across Product Security to reduce unnecessary cross-team dependencies. 
+As of December 2025, we have decentralized Security Architecture across Product Security to reduce unnecessary cross-team dependencies.
 
 - Application Security Architecture (previously "Security Architecture") sits within [Security Platforms and Architecture](../../security-platforms-architecture/_index.md) and focuses on application-layer concerns
 - Infrastructure Security Architecture is a new function that sits within [Infrastructure Security](../../infrastructure-security/_index.md)

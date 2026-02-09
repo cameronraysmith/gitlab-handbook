@@ -54,7 +54,7 @@ At a high level, these are the typical steps for introducing a new rule for a se
     - Develop an appropriate regex pattern matching the credential type
     - Verify the pattern's correctness in the public source code repositories
     - Identify false positive matches and take steps to reduce them
-3. **Additional Rule Properties:** 
+3. **Additional Rule Properties:**
     - Identify unique keywords in the regex pattern to set as rule keywords
     - Pull up to five matching samples from public sources to use as rule examples
     - Identify relevant keywords like company/product names associated with the rule to use in validation regex
@@ -83,7 +83,7 @@ This is the most crucial step in the entire process. A well-crafted regex patter
 - **Negative Lookaheads/Lookbehinds**: The use of lookaheads/lookbehinds is not allowed. Though these can be powerful for excluding specific patterns or contexts, they're not supported by our regex engine.
 - **Common Secret Formats**: Many secrets follow common patterns (e.g., `prefix_alphanumeric_base64string`). Familiarize yourself with these to build robust patterns.
 
-**Note**: Ensure your regex is compatible with the Hyperscan engine's [regex constraints](https://rbuckton.github.io/regexp-features/engines/hyperscan.html). 
+**Note**: Ensure your regex is compatible with the Hyperscan engine's [regex constraints](https://rbuckton.github.io/regexp-features/engines/hyperscan.html).
 
 #### Tools for Regex Generation and Testing
 
@@ -111,8 +111,8 @@ Let's take the example of a `DataDog API Key` credential type. The regex pattern
 
 While `dd_api_key` or `datadog_api_key` cover only languages that adhere to this particular naming convention (i.e., lower snake case), several questions arise:
 
-- What about naming conventions for other languages and configuration file formats? 
-- What about casing variants supporting other languages and configuration file formats? 
+- What about naming conventions for other languages and configuration file formats?
+- What about casing variants supporting other languages and configuration file formats?
 - What if we want to improve the assignment pattern across all rules with minimal effort?
 
 To simplify this process, we introduced a utility that auto-generates assignment-like regex patterns for a given set of inputs.

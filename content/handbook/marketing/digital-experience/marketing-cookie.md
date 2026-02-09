@@ -14,7 +14,7 @@ This implementation is on the [GitLab product project](https://gitlab.com/gitlab
 
 For more information, read the [docs on that](https://docs.gitlab.com/ee/user/profile/#cookies-used-for-sign-in).
 
-Note that this cookie can sometimes not show up for GitLab team members. This is because the GitLab org uses the previous `Gold` tier in the product codebase. We made the decision to exclude `Silver` and `Gold` as most customers are not using these legacy plans. You can verify this behavior by creating a new namespace with a different tier plan. 
+Note that this cookie can sometimes not show up for GitLab team members. This is because the GitLab org uses the previous `Gold` tier in the product codebase. We made the decision to exclude `Silver` and `Gold` as most customers are not using these legacy plans. You can verify this behavior by creating a new namespace with a different tier plan.
 
 ## Related MRs
 
@@ -22,7 +22,7 @@ Note that this cookie can sometimes not show up for GitLab team members. This is
 * Setting marketing cookie for logged in users `about_gitlab_active_user`: <https://gitlab.com/gitlab-org/gitlab/-/merge_requests/113761>
 * Add gitlab_tier cookie for marketing use: <https://gitlab.com/gitlab-org/gitlab/-/merge_requests/151323>
 
-This contains an older video, but still holds some relevance in a simplier but previous `gitlab_user` cookie: 
+This contains an older video, but still holds some relevance in a simplier but previous `gitlab_user` cookie:
 
  <figure class="video_container">
    <iframe src="https://www.youtube.com/embed/Nm8wWtoBCTc" frameborder="0" allowfullscreen="true"> </iframe>

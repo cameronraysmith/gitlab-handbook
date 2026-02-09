@@ -143,7 +143,7 @@ An array of languages the team member knows
 
 ### pagerduty
 
-A hash containing Pagerduty information. It contains a single attribute: 
+A hash containing Pagerduty information. It contains a single attribute:
 
 - `id`, which is the team member’s Pagerduty user ID
 

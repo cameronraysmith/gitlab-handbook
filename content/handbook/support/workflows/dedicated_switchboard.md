@@ -94,7 +94,7 @@ Watch this [overview on YouTube](https://www.youtube.com/watch?v=e2ZRD8csjow) of
   The following is an example of a notification about an incident. It is from the test environment but formatting will be the same.
 
   ![Example email screenshot](/images/support/switchboard_comms_email_example.png)
-    
+
 - **Sender's email address**
 
   The sender's email address will depend on the Switchboard environment. Here are the two email addresses used for customer tenants:

@@ -79,11 +79,11 @@ Visit the [GitLab Team page](/handbook/company/team/) and search for 'Parental L
 - Consider reaching out to a [Parental Leave Reentry Buddy](#parental-leave-reentry-buddies)
 - Read [GitLab's guide to parenting as a remote worker](/handbook/company/culture/all-remote/parenting/)
 - Consider support from [Parentaly](https://www.parentaly.com/join/coaching-program/gitlab) to help you build a strong coverage plan, transition your work effectively and return to work with confidence after leave
-- Watch the videos below from Parentaly: 
+- Watch the videos below from Parentaly:
 
 1. [Creating a strong career vision through parental leave](https://www.youtube.com/watch?v=HlmubbY64QU)
-1. [When to start the coverage planning process](https://www.youtube.com/watch?v=Dpdh-QLlz_4) 
-1. [Why it's hard for employees to return to work after parental leave](https://www.youtube.com/watch?v=h8vLKiMPBV8) 
+1. [When to start the coverage planning process](https://www.youtube.com/watch?v=Dpdh-QLlz_4)
+1. [Why it's hard for employees to return to work after parental leave](https://www.youtube.com/watch?v=h8vLKiMPBV8)
 
 ## Parental Leave Policy Feedback
 

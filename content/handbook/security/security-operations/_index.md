@@ -23,7 +23,7 @@ Our department consists of:
 
 ## Contacting Security Operations
 
-- Slack channel to interact with the Security Operations Department [#security-help](https://gitlab.enterprise.slack.com/archives/C094L6F5D2A) and tag @security-operations 
+- Slack channel to interact with the Security Operations Department [#security-help](https://gitlab.enterprise.slack.com/archives/C094L6F5D2A) and tag @security-operations
 - The Security Operations department follows the [Security Team On-Call Rotation](/handbook/engineering/on-call/#security-team-on-call-rotation) with more details available in [Security Operations On-Call](/handbook/security/security-operations/secops-oncall/)
 - [How to Engage the Security Engineer On-Call](/handbook/security/security-operations/sirt/engaging-security-on-call/)
 

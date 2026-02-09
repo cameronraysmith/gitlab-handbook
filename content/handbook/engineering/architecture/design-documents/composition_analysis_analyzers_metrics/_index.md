@@ -14,14 +14,14 @@ toc_hide: true
 
 ## Summary
 
-This document describes the architectural design for implementing comprehensive end-to-end metrics collection for GitLab's Composition Analysis (CA) feature area. 
+This document describes the architectural design for implementing comprehensive end-to-end metrics collection for GitLab's Composition Analysis (CA) feature area.
 The goal is to gather better data on how customers use CA tools to inform product decisions and measure feature adoption across different deployment types (GitLab.com, self-managed, and dedicated instances).
 
 **Epic**: [Create end-to-end metrics for CA (#18116)](https://gitlab.com/groups/gitlab-org/-/work_items/18116)
 
 ## Motivation
 
-Currently, GitLab lacks comprehensive metrics on Composition Analysis usage. 
+Currently, GitLab lacks comprehensive metrics on Composition Analysis usage.
 [Legacy metrics](https://10az.online.tableau.com/#/site/gitlab/views/PDSecureScanMetrics_17090087673440/SecureScanMetrics) may be incomplete or inaccurate.
 The team needs better observability into:
 
@@ -49,12 +49,12 @@ This data is essential for:
 
 ## Proposal
 
-We maintain an event-registry project that defines all analyzer events. 
-Each analyzer collects events and includes them in the observability section of the Vulnerability Report. 
-When the dependency-scanning job completes, GitLab ingests the generated report and stores the events in Snowflake. 
+We maintain an event-registry project that defines all analyzer events.
+Each analyzer collects events and includes them in the observability section of the Vulnerability Report.
+When the dependency-scanning job completes, GitLab ingests the generated report and stores the events in Snowflake.
 A Tableau dashboard provides visualization by querying the Snowflake data.
 
-Note that most data comes from gitlab.com. 
+Note that most data comes from gitlab.com.
 Self-managed instances only contribute data if users opt in to sending telemetry to GitLab.
 
 ```mermaid
@@ -106,7 +106,7 @@ Analyzers embed observability data directly in the security report JSON under th
 - **Static Reachability metrics**: Coverage, execution time, in_use components
 - **Performance metrics**: Execution time for different phases
 
-Below you can see an example of an SBOM event: 
+Below you can see an example of an SBOM event:
 
 ```json
 {
@@ -166,7 +166,7 @@ A centralized Go package manages all CA analyzer events:
 
 **Pros**:
 
-- Reduces fields per event, improving query efficiency in Snowflake. We try to avoid using custom event fields. 
+- Reduces fields per event, improving query efficiency in Snowflake. We try to avoid using custom event fields.
 - Allows independent scaling of different event types
 - Easier to add new event types without modifying existing ones
 - Better separation of concerns
@@ -180,7 +180,7 @@ A centralized Go package manages all CA analyzer events:
 
 **Decision**: Store important filtering/joining data in property/label/value columns; Avoid as much as possible storing additional data in the extra JSON field
 
-**Fast Columns** Every event is based on a base event class that contains three fields: 
+**Fast Columns** Every event is based on a base event class that contains three fields:
 
 - `property`: CA uses this field always for the scan_uuid (for joining related events)
 - `label`: CA uses it for data like analyzer version, PURL type
@@ -224,7 +224,7 @@ A centralized Go package manages all CA analyzer events:
 
 - `gemnasium`
 - `gemnasium-maven`
-- `gemnasium-python` 
+- `gemnasium-python`
 
 **Implementation**: Store flavor information in event name
 
@@ -236,7 +236,7 @@ A centralized Go package manages all CA analyzer events:
 
 - Requires tracking multiple analyzer variants
 
-## Future work 
+## Future work
 
 Future work includes:
 

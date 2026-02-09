@@ -42,7 +42,7 @@ When a request is received through Zendesk as a support ticket, do one the follo
 
 - If the ticket is regarding a **Data Access** request, redirect the user to submit their request on the GitLab [Privacy Center](https://privacy.gitlab.com), and mark the ticket as solved.
 
-- If the ticket is regarding a **Data Portability** request, further clarify with the user. A portability request applies only when the user wants to migrate from GitLab to another platform; in which case GitLab provides instructions for self-service via the Project Import and Export functionality; the destination platform will typically provide the migration documentation a user needs to migrate or port from one platform to another. 
+- If the ticket is regarding a **Data Portability** request, further clarify with the user. A portability request applies only when the user wants to migrate from GitLab to another platform; in which case GitLab provides instructions for self-service via the Project Import and Export functionality; the destination platform will typically provide the migration documentation a user needs to migrate or port from one platform to another.
 
 - If the ticket is regarding a **Data Export** request, this should be treated as an Access Request. Redirect the user to submit their request on the GitLab [Privacy Center](https://privacy.gitlab.com), and mark the ticket as solved.
 
@@ -73,7 +73,7 @@ Currently, only deletions by an individual user or an enterprise user are valida
 This workflow applies to deletion requests where the data subject identifies themself as an individual user. The following form field entries are verified using built-in automated checks:
 
 - Email address (must exist)
-- Username (must exist) 
+- Username (must exist)
 - Username and email must match for the same account
 - Account is not an [Enterprise User](https://docs.gitlab.com/user/enterprise_user/).
 
@@ -109,7 +109,7 @@ If the user account is not blocked or banned, skip this section.
 
 If the user is blocked due to a user deleting their own account, send the `Blocked Account Deletion Request` message, then mark the `Support Engineer (GitLab Deletion)` task as Complete.
 
-If the account is blocked or banned and additional verification questions are needed, once passing responses are validated, proceed to follow the [reinstating a blocked account](/handbook/support/workflows/reinstating-blocked-accounts/#blocked-accounts) workflow. Generally a Trust and Safety issue will be required for evaluation. The `Support Engineer (GitLab Deletion)` task will need to remain open until a determination is made. You should add a note to the task to indicate that a security review has been requested. Send the `Security Review Requested` message to the data subject. 
+If the account is blocked or banned and additional verification questions are needed, once passing responses are validated, proceed to follow the [reinstating a blocked account](/handbook/support/workflows/reinstating-blocked-accounts/#blocked-accounts) workflow. Generally a Trust and Safety issue will be required for evaluation. The `Support Engineer (GitLab Deletion)` task will need to remain open until a determination is made. You should add a note to the task to indicate that a security review has been requested. Send the `Security Review Requested` message to the data subject.
 
 If the account is unblocked or unbanned, send the `Security Review Complete` message to the data subject, then follow the rest of the process as normal.
 
@@ -151,7 +151,7 @@ The system will automatically send the user a message to inform them that their 
 This workflow applies to deletion requests where the data subject identifies themself as an enterprise user. The following form entries are verified using built-in automated checks:
 
 - Email address (must exist)
-- Username (must exist) 
+- Username (must exist)
 - Username and email must match for the same account
 - Account is an Enterprise User
 
@@ -226,7 +226,7 @@ Please Note: On the form we ask for the email address in a specific order of pre
 2) Account Success email address (used when the authorized agent was added as a Designated Account Successor)
 3) Email of the authorized agent (used when the authorized agent does not know what email was included when they were added as a Designated Account Successor, or if they do not know the email address connected to the account).
 
-After submission, the automated checks will return a risk rating if a GitLab account is found. Support Engineers can review the method by which the risk rating is calculated in the [Support Workflow page](https://internal.gitlab.com/handbook/support/workflows/data-subject-requests/) *(internal only)*, however this risk calculation should only be considered AFTER the authority of the individual submitting the request has been validated by the Privacy Team. 
+After submission, the automated checks will return a risk rating if a GitLab account is found. Support Engineers can review the method by which the risk rating is calculated in the [Support Workflow page](https://internal.gitlab.com/handbook/support/workflows/data-subject-requests/) *(internal only)*, however this risk calculation should only be considered AFTER the authority of the individual submitting the request has been validated by the Privacy Team.
 
 If the automated checks do not find a user account, the requestor will be notified via email message generated from the system once all system tasks are completed.
 
@@ -274,7 +274,7 @@ Verify that the user's region is not one of the embargoed countries listed above
 Send the user the `Project Export Self-Serve` message. The user has 7 days to respond with any issues using the self-service steps. The `Support Engineer (Access)` task should remain open during this time.
 
 - If the user does not respond after 7 days, add a note to the `Support Engineer (Access)` task that no response was received and mark as an exception.
-- If the user does seek further assistance AND the request has a medium or high risk rating, send either the `Medium Risk GitLab Account Verification Question` message (ONLY if the user has any private projects) or the `High Risk GitLab Account Verification Question` message to the data subject. Users have 7 calendar days to respond to those questions. The `Support Engineer (Access)` task should remain open during this time. 
+- If the user does seek further assistance AND the request has a medium or high risk rating, send either the `Medium Risk GitLab Account Verification Question` message (ONLY if the user has any private projects) or the `High Risk GitLab Account Verification Question` message to the data subject. Users have 7 calendar days to respond to those questions. The `Support Engineer (Access)` task should remain open during this time.
 
 Please Note:  We cannot deny support to free users for exporting their data if they encounter problems exporting their data. However, all assistance and communication should be done within the privacy request and not through a Zendesk Support Ticket.
 

@@ -74,7 +74,7 @@ Review eligible products on the [National Labor Council website](https://cnt-nar
 Effective 2026-03-01, all Belgium-based team members are entitled to meal vouchers. This tax-advantaged benefit helps cover daily meal expenses and can be used at restaurants, food stores, and food delivery services throughout Belgium.
 
 <details markdown="1">
-<summary>Eligibility Requirements</summary> 
+<summary>Eligibility Requirements</summary>
 
 - All GitLab Belgium Team Members
 - Prorated based on actual worked days (excludes weekends, public holidays, vacation days, sick leave and unpaid leave)

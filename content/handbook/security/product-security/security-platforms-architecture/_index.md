@@ -66,13 +66,13 @@ In the event of an emergency, GitLab Team Members should page the Security Incid
 ## FY27 Primary Focus Areas
 
 - Merge Security Architecture, Application Security, and Security Research into one team
-- Deliver operational excellence for security reviews of new features 
+- Deliver operational excellence for security reviews of new features
 - Implement scaling investments to maximize security coverage and support and reduce risk
 - Key Risk Areas: AI Security, Software Supply Chain Security, and AuthN/Z
 
 ## FY27 Metrics
 
-SPA maintains metrics at many levels. The following are SPA-level strategic and operational metrics we intend to build and report on in FY27. These metrics are _in addition_ to Key Risk Indicators, project-level metrics, or sub-team specific metrics. For many of these, metrics instrumentation and reporting mechanisms are still forthcoming. 
+SPA maintains metrics at many levels. The following are SPA-level strategic and operational metrics we intend to build and report on in FY27. These metrics are _in addition_ to Key Risk Indicators, project-level metrics, or sub-team specific metrics. For many of these, metrics instrumentation and reporting mechanisms are still forthcoming.
 
 Note: These tables require horizontal scrolling to see completely.
 

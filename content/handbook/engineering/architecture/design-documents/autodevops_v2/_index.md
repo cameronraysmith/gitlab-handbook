@@ -106,7 +106,7 @@ The current AutoDevOps implementation (see [AutoDevOps documentation](https://do
   Users cannot easily opt into specific features without either including the entire template or manually copying and maintaining
   individual job templates, creating a maintenance burden.
 - **Limited language and framework detection**: While AutoDevOps claims to "automatically detect your language and framework,"
-  the detection is relatively basic and relies on buildpacks which were source of breaking changes in the past. 
+  the detection is relatively basic and relies on buildpacks which were source of breaking changes in the past.
   It struggles with polyglot projects, modern frameworks,
   and non-standard project structures, requiring extensive variable configuration to work correctly.
 - **Configuration through environment variables**: Customization relies heavily on CI/CD variables rather than declarative configuration.

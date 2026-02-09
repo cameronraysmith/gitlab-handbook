@@ -70,7 +70,7 @@ As part of continuous roadmapping, we'll review our roadmap quarterly, updating 
 
 **Focus:** Build foundations for improved feature stability (FY27Q3+)
 
-- Build production-aligned Development Environments to improve team's confidence in shipped-changes 
+- Build production-aligned Development Environments to improve team's confidence in shipped-changes
 - Provision tracing capabilities within LabKit to improve production debugging and incident resolution
 - Build Feature Gates system to improve rollout health on SaaS
 
@@ -99,8 +99,8 @@ We're geographically distributed across AMER, APAC & EMEA regions and work async
 
 ### Meetings
 
-We meet synchronously once a week to plan our iterations, align on priorities and discuss any ongoing topics. Currently the schedule alternates biweekly to accomdate members of all involved timezones. 
-To facilitate a productive discussion, topics should be entered into the agenda by the beginning of the week. 
+We meet synchronously once a week to plan our iterations, align on priorities and discuss any ongoing topics. Currently the schedule alternates biweekly to accomdate members of all involved timezones.
+To facilitate a productive discussion, topics should be entered into the agenda by the beginning of the week.
 
 ### Project Management
 

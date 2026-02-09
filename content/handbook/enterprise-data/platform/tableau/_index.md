@@ -689,7 +689,7 @@ Watch a demonstration of how to use the Tableau add-on. Internal link [here](htt
 3. Click **Insert** to embed the image
 4. Images are hyperlinked to the live Tableau view
 
-*Note: To embed only a specific chart from a Tableau dashboard into a Google Doc, you must first publish the individual worksheet separately, not as part of the full dashboard. Then, you can publish the individual worksheet to Tableau Server or Tableau Cloud and use the "Share" option to get a link for embedding, which can then be inserted into Google Docs or Slides. The original prompt also had a spelling error: "separaetly" should be "separately" and "specicic" should be "specific". 
+*Note: To embed only a specific chart from a Tableau dashboard into a Google Doc, you must first publish the individual worksheet separately, not as part of the full dashboard. Then, you can publish the individual worksheet to Tableau Server or Tableau Cloud and use the "Share" option to get a link for embedding, which can then be inserted into Google Docs or Slides. The original prompt also had a spelling error: "separaetly" should be "separately" and "specicic" should be "specific".
 
 **Smart Features:**
 

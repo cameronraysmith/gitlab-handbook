@@ -20,7 +20,7 @@ This guide covers how we manage Zendesk organizations at GitLab. Administrators 
 
 As per [Zendesk](https://support.zendesk.com/hc/en-us/articles/4408882246298-Creating-organizations):
 
-> Organizations are typically collections of your end users, but they can also include agents. 
+> Organizations are typically collections of your end users, but they can also include agents.
 
 In other words, organizations are simply a collection of users in Zendesk (much like groups). They contain a list of users (both end-users and agents can be in an organization).
 

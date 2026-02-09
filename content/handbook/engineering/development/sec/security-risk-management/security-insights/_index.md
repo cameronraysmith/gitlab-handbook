@@ -369,13 +369,13 @@ When a feature needs to check the current license tier, it's important to make s
 
 To emulate this locally, follow these steps:
 
-1. Set up an environment variable in `gdk.yml`: 
+1. Set up an environment variable in `gdk.yml`:
 
     ```yaml
     env:
       GITLAB_SIMULATE_SAAS: "1"
     ```
-    
+
    * Please refer to the [Environment variables](https://gitlab-org.gitlab.io/gitlab-development-kit/configuration/#environment-variables) section in the GitLab Development Kit (GDK) configuration page for the steps to set up environment variables.
 1. Within the same shell session run `gdk restart`
 1. Admin > Settings > General > "Account and limit", enable "Allow use of licensed EE features"

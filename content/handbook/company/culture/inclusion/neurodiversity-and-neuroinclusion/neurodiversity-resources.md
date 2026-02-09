@@ -10,7 +10,7 @@ This page provides support pathways, accommodation processes, and resources for 
 
 ---
 
-> **Quick Links:** 
+> **Quick Links:**
 >
 > - [Request accommodations via HelpLab](https://helplab.gitlab.systems/)  
 > - [Global Accessibility and Accommodations Policy](/handbook/people-policies/#global-accessibility-and-accommodations-policy)

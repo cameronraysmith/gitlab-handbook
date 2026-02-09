@@ -286,7 +286,7 @@ During this limited period, referral bonuses for Account Executive positions wil
 
 - $7,000 for referrals hired to Commercial or New Business Account Executive roles
 - $10,000 for referrals hired to Strategic or Major Account Executive roles
-These enhanced bonuses apply to any Account Executive referral with a hire date between **December 8, 2025, and February 23, 2026**, and will follow all company referral and payout policies. 
+These enhanced bonuses apply to any Account Executive referral with a hire date between **December 8, 2025, and February 23, 2026**, and will follow all company referral and payout policies.
 
 We encourage and support [diversity](/handbook/values/#diversity-inclusion) on our team and in our hiring practices and encourage team members to consider whether there are potential candidates in their networks who identify as members of underrepresented groups in tech.
 

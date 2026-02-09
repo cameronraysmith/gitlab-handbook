@@ -465,7 +465,7 @@ For full details on our Annual Compensation Review (ACR) timeline and cycle, ple
 
 ### Cadence
 
-GitLab completes talent assessment annually, with a recommended informal mid-year check-in. 
+GitLab completes talent assessment annually, with a recommended informal mid-year check-in.
 
 ### Eligibility
 

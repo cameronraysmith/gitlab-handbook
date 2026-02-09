@@ -4,7 +4,7 @@ title: "Education Growth Strategy"
 
 ## Education Growth Strategy
 
-This strategy creates a funnel that transforms educational outreach into industry influence, in alignment with our [Marketing's customer journey](/handbook/marketing/#marketing-alignment): our efforts drive awareness and generate evangelism, and as students move to the workforce, accelerate consideration and facilitate conversion. We Expand Education Outreach across four parallel strategic areas: Establishing Preference with institutions, Accelerating Enablement by educators, Generating Advocacy among students, and Nurturing Growth towards Influenced Professionals. 
+This strategy creates a funnel that transforms educational outreach into industry influence, in alignment with our [Marketing's customer journey](/handbook/marketing/#marketing-alignment): our efforts drive awareness and generate evangelism, and as students move to the workforce, accelerate consideration and facilitate conversion. We Expand Education Outreach across four parallel strategic areas: Establishing Preference with institutions, Accelerating Enablement by educators, Generating Advocacy among students, and Nurturing Growth towards Influenced Professionals.
 
 The model allows us to grow each segment of the ecosystem through two complementary pathways: expanding the upstream segment (institutions enable educators, educators enable students) and expanding through targeted programs for that specific audience. Students ultimately become Influenced Professionals entering the workforce, carrying forward the skills, tools, and methodologies they learned, creating long-term market impact through the natural education-to-career pipeline.
 

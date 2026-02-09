@@ -29,8 +29,8 @@ The following resources are available.
 - Video: 5 minutes
 - Link:  https://university.gitlab.com/courses/gitlab-support-portal-redesign-00
 
-**KCS (Knowledge Centered Service)** 
+**KCS (Knowledge Centered Service)**
 
 - Consortium for Service Innovation Videos
 - Video: Multiple videos
-- Link: https://www.youtube.com/c/ConsortiumforServiceInnovation 
+- Link: https://www.youtube.com/c/ConsortiumforServiceInnovation

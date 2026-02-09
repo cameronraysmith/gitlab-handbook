@@ -148,7 +148,7 @@ The rails console is typically used when we are unable to retrieve information o
 - Bulk actions that are not available in the UI/API
 - Debugging issues that cannot be replicated
 
-Rarely, console escalations can be used to work around missing features where Support can complete actions that would be unavailable or onerously time-consuming to customers. When actions cannot be done via the UI or API, engineers should ensure that a feature request exists to have it in the product. Consider tagging the appropriate Product Manager for prioritization. 
+Rarely, console escalations can be used to work around missing features where Support can complete actions that would be unavailable or onerously time-consuming to customers. When actions cannot be done via the UI or API, engineers should ensure that a feature request exists to have it in the product. Consider tagging the appropriate Product Manager for prioritization.
 
 We should always prioritize bug fixes and product improvements over manual and potentially risky console interventions.
 

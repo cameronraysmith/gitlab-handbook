@@ -71,9 +71,9 @@ sequenceDiagram
     Adapter-->>Agent: Response (Cypher-like SQL string + rows)
 ```
 
-This design gives LLMs a stable vocabulary—“find_nodes”, “traverse_relationships”, “find_paths”, etc.—while 
-allowing the backend to enforce hop limits, relationship allow-lists, sanitization, and projection logic. The same schema 
-surfaces through the CLI and HTTP API, so manual consumers can provide JSON bodies that map 1:1 to the tool 
+This design gives LLMs a stable vocabulary—“find_nodes”, “traverse_relationships”, “find_paths”, etc.—while
+allowing the backend to enforce hop limits, relationship allow-lists, sanitization, and projection logic. The same schema
+surfaces through the CLI and HTTP API, so manual consumers can provide JSON bodies that map 1:1 to the tool
 contracts.
 
 ## Available Knowledge Graph LLM Tools
@@ -82,9 +82,9 @@ The Knowledge Graph provides eight primary tools for querying the graph. Each to
 
 ### 1. `get_graph_schema`
 
-Retrieves the complete schema of the knowledge graph including all node types, their properties, and all relationship types with their directionality. This tool helps agents and users discover what data exists and how entities connect. 
+Retrieves the complete schema of the knowledge graph including all node types, their properties, and all relationship types with their directionality. This tool helps agents and users discover what data exists and how entities connect.
 
-This tool will not return the underlying ClickHouse or Postgres schema. 
+This tool will not return the underlying ClickHouse or Postgres schema.
 
 To reduce context window size, we will only return node types and relationship types, with the ability to expand the schema's nodes and relationship properties via a parameter (example):
 

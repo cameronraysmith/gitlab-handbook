@@ -8,7 +8,7 @@ twitter_image_alt: GitLab Social Media Policy
 
 ## Introduction
 
-Social media is integral to how GitLab Inc. and its subsidiaries (collectively, **“GitLab”**, **“we”**, or **“our”** or **“Company”**) and GitLab team members communicate and engage with on social media. The Team Member Social Media Policy (**“Policy”**) provides guidelines for GitLab team members when participating in social media discussions about GitLab Inc. or work-related topics. 
+Social media is integral to how GitLab Inc. and its subsidiaries (collectively, **“GitLab”**, **“we”**, or **“our”** or **“Company”**) and GitLab team members communicate and engage with on social media. The Team Member Social Media Policy (**“Policy”**) provides guidelines for GitLab team members when participating in social media discussions about GitLab Inc. or work-related topics.
 
 Team members are personally responsible for their social media presence. Their social media activity reflects on GitLab whether they’re on or off duty, using company or personal devices, or posting under their name or anonymously. Everything published online is public and permanent, even if later deleted or edited. When in doubt about posting something, pause and reflect. Your words represent both yourself and GitLab, so focus on constructive engagement rather than arguments.
 
@@ -42,9 +42,9 @@ All Team members must review and acknowledge this Policy during onboarding and m
 
 ## Scope
 
-Our definition of social media covers all forms of interactive online communication and extends to any current or future online technology that enables information sharing and interactive communication. Simply put: if you can post content or comment on others' posts, it falls under this Policy. This Policy covers, for example: 
+Our definition of social media covers all forms of interactive online communication and extends to any current or future online technology that enables information sharing and interactive communication. Simply put: if you can post content or comment on others' posts, it falls under this Policy. This Policy covers, for example:
 
-  **Traditional Social Platforms** 
+  **Traditional Social Platforms**
 
   Established platforms like LinkedIn, X (Twitter), Facebook, and Instagram, along with content-sharing sites such as YouTube, as well as professional forums like HackerNews and Reddit.
 
@@ -91,13 +91,13 @@ Our company values extend to all online interactions about or relating to GitLab
 
 **DO share GitLab content using our team member advocacy platform**
 
-Our team member advocacy tool, [EveryoneSocial](http://gitlab.everyonesocial.com), serves as your primary resource for regularly updated, SAFE content (links, images, copy) pre-approved for external sharing, relating to product updates, blog content, thought leadership, press mentions, videos, customer stories, and more. 
+Our team member advocacy tool, [EveryoneSocial](http://gitlab.everyonesocial.com), serves as your primary resource for regularly updated, SAFE content (links, images, copy) pre-approved for external sharing, relating to product updates, blog content, thought leadership, press mentions, videos, customer stories, and more.
 
 Please ping `#social-media-action` on Slack if you have any questions about our team member advocacy platform or questions about content you would like to share.
 
 ## Protecting GitLab: What to Avoid
 
-It’s your job to protect GitLab, our customers, and our team members. Whether you’re an intern or our CEO, protecting the GitLab brand, the Company, and our entire team is a part of your job description. 
+It’s your job to protect GitLab, our customers, and our team members. Whether you’re an intern or our CEO, protecting the GitLab brand, the Company, and our entire team is a part of your job description.
 
 **DON’T speculate or add forward-looking statements**
 
@@ -113,7 +113,7 @@ Some language indicators that you're talking about forward-looking statements wo
 
 **DON’T bash competitors**
 
-When discussing competitors or their products, maintain professional engagement by highlighting GitLab’s strengths rather than criticizing our competitors’ weaknesses. Avoid negative commentary or provocative responses to competitor posts. 
+When discussing competitors or their products, maintain professional engagement by highlighting GitLab’s strengths rather than criticizing our competitors’ weaknesses. Avoid negative commentary or provocative responses to competitor posts.
 
 Remember that constructive engagement builds our reputation as a thoughtful industry leader. Inflammatory comments, trolling, or deliberately antagonistic responses damage both your professional credibility and GitLab's standing in the community.
 
@@ -130,7 +130,7 @@ Responding to journalists or news outlets without proper coordination can lead t
 Never share confidential information about GitLab or individuals on social media, including but not limited to:
 
 * Personal Confidential Information: Identifiable information that could enable identity theft, including Social Security numbers, financial accounts, driver's licenses, and medical information (including family history).
-* Company Confidential Information includes 
+* Company Confidential Information includes
   * non-public (i.e., GitLab Internal Only):
   * Financial data
   * Business performance metrics
@@ -183,7 +183,7 @@ Your profile should immediately identify you as an individual who works at GitLa
 
 **Unauthorized GitLab Brand Social Media Accounts**
 
-As a team member of GitLab, you are not authorized to create Company/brand social media profiles. If the GitLab corporate social media team encounters unauthorized profiles, they will be treated as external threats and reported for impersonation. 
+As a team member of GitLab, you are not authorized to create Company/brand social media profiles. If the GitLab corporate social media team encounters unauthorized profiles, they will be treated as external threats and reported for impersonation.
 
 **Contests or Sweepstakes on Your Social Media Profiles**
 

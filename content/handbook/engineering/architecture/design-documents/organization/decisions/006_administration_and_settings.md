@@ -39,7 +39,7 @@ With a single Organization the Organization experience is a transparent one and
 their experience will remain the same as today.
 
 The Admins within SM and Dedicated will also be the Organization Owners of this
-single Organization, though both the Organization Owner role and the 
+single Organization, though both the Organization Owner role and the
 Organization will remain transparent to customers.
 
 ### How this affects GitLab.com

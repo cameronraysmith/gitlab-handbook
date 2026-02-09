@@ -42,7 +42,7 @@ You may not extend paid parental leave through the use of Paid [Caregiver Sick T
 ### How to Initiate Your Leave
 
 1. **Share when comfortable**: You can share your news with your manager whenever you feel ready, but we recommend communicating 2-3 months before your leave starts for workload planning.
-1. **30-45 days prior to leave**: *remember to review your [location's reporting requirements](/handbook/total-rewards/benefits/general-and-entity-benefits/#entity-specific-benefits)!* 
+1. **30-45 days prior to leave**: *remember to review your [location's reporting requirements](/handbook/total-rewards/benefits/general-and-entity-benefits/#entity-specific-benefits)!*
 
 **USA and Canada:** Please submit your Parental Leave request to Tilt (accessed through Okta).
 

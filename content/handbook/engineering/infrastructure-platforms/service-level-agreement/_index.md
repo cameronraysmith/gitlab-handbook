@@ -101,12 +101,12 @@ Where:
 
 If the Monthly Uptime Percentage falls below 99.9%, GitLab Ultimate tier Customers may request (defined below) Service Credits according to:
 
-| Monthly Uptime Percentage | Service Credit | 
-| ---- | ---- | 
+| Monthly Uptime Percentage | Service Credit |
+| ---- | ---- |
 | 99.5% - <99.9% | 5% of monthly fees |
 | < 99.5% | 10% of monthly fees |
 
-### Credit Request Process 
+### Credit Request Process
 
 To receive a Service Credit, an eligible customer must:
 

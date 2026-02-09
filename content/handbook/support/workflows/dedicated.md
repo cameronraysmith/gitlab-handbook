@@ -210,7 +210,7 @@ You are now done raising the incident!
 
 #### Escalate to GitLab Dedicated Engineer On-Call
 
-Sometimes, you may need to escalate to the GitLab Dedicated Engineer On-Call (GDEOC), which is a GitLab Dedicated SRE, to get their immediate attention on an urgent Dedicated issue or an incident. 
+Sometimes, you may need to escalate to the GitLab Dedicated Engineer On-Call (GDEOC), which is a GitLab Dedicated SRE, to get their immediate attention on an urgent Dedicated issue or an incident.
 
 Escalate to the GDEOC by paging them. Select **dedicated EOC** as the **On-Call Teams** when you:
 

@@ -101,7 +101,7 @@ A plugin controlled app that can do several things Zendesk related
   > Allows an agent to create a new ticket using the same user as the ticket they are currently on.
 - Due date picker
   > This allows you to customize what the Due Date for a Task ticket is set for. By default, Zendesk only allows setting the date. This enables you to set the date, time, and timezone.
-  > 
+  >
   > You can also set the Due Date Note and disable (or enable) task notifications using this app.
 - Escalated tickets
   > This searches for tickets under the organization that have been escalated within the last 6 months.

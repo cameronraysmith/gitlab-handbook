@@ -10,7 +10,7 @@ PSIRT identifies, assesses, and responds to security vulnerabilities in GitLab's
 
 ## Value Proposition
 
-We provide vulnerability lifecycle management (triage, coordination, remediation, and disclosure) for production features so that Engineering teams can respond to security issues with appropriate urgency aligned to actual risk while maintaining coordinated disclosure practices, customer trust, and compliance requirements. Additionally, we provide insight in lessons learned from vulnerabilities to help inform proactive mitigation. 
+We provide vulnerability lifecycle management (triage, coordination, remediation, and disclosure) for production features so that Engineering teams can respond to security issues with appropriate urgency aligned to actual risk while maintaining coordinated disclosure practices, customer trust, and compliance requirements. Additionally, we provide insight in lessons learned from vulnerabilities to help inform proactive mitigation.
 
 ## Scope and Responsibilities
 
@@ -43,7 +43,7 @@ Our accountability is to triage and technically assess critical and exploitable 
   - **Security Platforms and Architecture (SPA) team**
     - PSIRT seeks assistance from SPA for exploitability POC development
 
-- **Security Team Escalations:** We respond to requests for support in areas including: 
+- **Security Team Escalations:** We respond to requests for support in areas including:
   - Support for vulnerability mitigation when a 3rd party vulnerability identified by Vulnerability Management is being actively exploited, is high profile, or requires a response to multiple customers [Requestor: Vulnerability Management]
   - Incident support by acting as  DRIs for coordinating engineering fixes, patch development, and customer communications around vulnerabilities and by providing POC/IOC development (supported when required by SPA) to use in threat detection \[Requestor: SecOps\]
   - Knowledge sharing for pre-GA → post-GA transition \[AppSec\]
@@ -92,16 +92,16 @@ tbd
 
 The team meets every other week for a team sync. The [agenda is available](https://docs.google.com/document/d/1MzKzRDNJBm4P1Ww8ieZtr4vtXmbmqYI80NSD8x55WTM/edit?usp=drive_link) to Security Division members.  
 
-Team decisions should be discussed in the project issue tracker; currently PSIRT uses the AppSec issue tracker due to legacy processes but is discussing creating its own. 
+Team decisions should be discussed in the project issue tracker; currently PSIRT uses the AppSec issue tracker due to legacy processes but is discussing creating its own.
 
 ### Communication Channels
 
-Routine communications with the PSIRT team happen through the following 
+Routine communications with the PSIRT team happen through the following
 
-- GitLab: Mention @gitlab-com/gl-security/product-security/psirt-group   
-- Slack: Use \#security-help or \#security-discuss and mention @psirt-team 
+- GitLab: Mention @gitlab-com/gl-security/product-security/psirt-group
+- Slack: Use \#security-help or \#security-discuss and mention @psirt-team
 
-For critical product vulnerabilities that are being actively exploited or have public exposure (press, customers, 0-day by researcher), engage the Security Engineer on-call by using `/security` in Slack; SecOps will engage PSIRT to collaborate on the incident. 
+For critical product vulnerabilities that are being actively exploited or have public exposure (press, customers, 0-day by researcher), engage the Security Engineer on-call by using `/security` in Slack; SecOps will engage PSIRT to collaborate on the incident.
 
 ### External Outreach
 
@@ -117,13 +117,13 @@ PSIRT is building our operational business health metrics in FY26. For many of t
 
 ### Current Roles
 
-PSIRT consists of Security Engineers and Security Analysts. 
+PSIRT consists of Security Engineers and Security Analysts.
 
-Security Engineers are responsible for: 
+Security Engineers are responsible for:
 
 - Technical assessment of security vulnerabilities
 - Support for engineering teams in reproducing, triaging, and addressing security vulnerabilities
-- Vulnerability validation and patch review 
+- Vulnerability validation and patch review
 - Support for security releases through checklist task preparation and tooling automation.
 - Development and validation of security mitigations and temporary workarounds for vulnerabilities prior to patch availability
 - Variant hunting and proactive searches for similar vulnerabilities to ensure complete remediation and prevent security bypasses

@@ -115,7 +115,7 @@ Some of these benefits such as financial impacts aren't directly related to the 
 
 ### **Misconception 2: Data Stewards are a Separate Job Title**
 
-**Reality:** Stewardship is a role or relationship to data, and many employees are already stewards because they define, produce, or use data. Stewardship is often an aspect of their existing job rather than a new hire. 
+**Reality:** Stewardship is a role or relationship to data, and many employees are already stewards because they define, produce, or use data. Stewardship is often an aspect of their existing job rather than a new hire.
 
 ### **Misconception 3: Data Stewardship is Only About Data Quality**
 
@@ -183,24 +183,24 @@ With the future of building trusted data products for the organization, modern d
 
 Measuring the effectiveness of data stewardship practices requires a multi-dimensional approach that captures both quantitative metrics and qualitative outcomes. As we are at the very initial phase of the adoption of data stewardship practices we will measure its effectiveness with some preliminary improvements. Overtime, success measurement should align with organizational objectives and demonstrate both operational improvements and strategic value creation.
 
-- **Issue Resolution Time:** 
-    Days to resolve data quality problems (Target: <7 days). 
+- **Issue Resolution Time:**
+    Days to resolve data quality problems (Target: <7 days).
     Expectation: Downward trend in issue resolution time for issues of similar complexity.
     Source of Data: GitLab Issues having "Data Quality" labels.
-- **Data Documentation Coverage:** 
-    Percentage of key datasets with basic documentation (Target: 80%). 
+- **Data Documentation Coverage:**
+    Percentage of key datasets with basic documentation (Target: 80%).
     Expectation: Increased documentation coverage with up to date information.
     Source of Data: Atlan metadata coverage by data domain.
-- **Support Ticket Volume:** 
-    Number of data-related help requests (Track monthly trends). 
+- **Support Ticket Volume:**
+    Number of data-related help requests (Track monthly trends).
     Expectation: Downward trend, demonstrating improved data literacy and self-serve.
-    Source of Data: Slack queries to #data channel and GitLab issues. 
-- **Data Discovery Efficiency:** 
-    Time users spend finding required data. 
+    Source of Data: Slack queries to #data channel and GitLab issues.
+- **Data Discovery Efficiency:**
+    Time users spend finding required data.
     Expectation: Downward trend demonstrating improved metadata coverage.
-    Source of Data: Feedback from data consumers. 
-- **Documentation Usage:** 
-    Frequency of access to data dictionaries and metadata. 
+    Source of Data: Feedback from data consumers.
+- **Documentation Usage:**
+    Frequency of access to data dictionaries and metadata.
     Expectation: Upward trend indicated by improved Weekly and Monthly active users for Atlan.
     Source of Data: Atlan usage data.
 

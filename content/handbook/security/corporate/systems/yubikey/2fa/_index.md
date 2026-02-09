@@ -83,7 +83,7 @@ You can insert it into *any* port. It is recommended to choose one that you do n
 
 ### WebAuthn Authentication
 
-When you are prompted for your passkey/2FA/Touch ID, you simply rest your finger on the gold contacts for a split second (similar to touching the fingerprint reader of TouchID sensor), and the YubiKey activates itself and sends a cryptographic response that is recognized by the 2FA technology (FIDO2/WebAuthn) on your computer and the server side. 
+When you are prompted for your passkey/2FA/Touch ID, you simply rest your finger on the gold contacts for a split second (similar to touching the fingerprint reader of TouchID sensor), and the YubiKey activates itself and sends a cryptographic response that is recognized by the 2FA technology (FIDO2/WebAuthn) on your computer and the server side.
 
 Simpler explanation? The oversimplified analogy is that it's similar in concept to SSH key public and private key pairs that are used when you authenticate via SSH (or Git).
 

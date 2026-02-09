@@ -95,7 +95,7 @@ Do note that this is not an exhaustive list of the fields available, that the ``
 
 #### Use Cases
 
-##### Detailed infrastructure and features report 
+##### Detailed infrastructure and features report
 
 You can use Snowflake data with GitLab Duo to create a draft of a report about their architecture and features used. This might be useful when you are onboarding a new customer. Give Duo the exported ticket data as a context with this prompt:
 

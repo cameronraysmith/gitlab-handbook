@@ -39,7 +39,7 @@ There are four teams in the Security Assurance department.
         <i class="fas fa-shield-alt i-bt"></i>
         <h5>Security Risk</h5>
     </th>
-    
+
   </tr>
   <tr>
       <td>
@@ -58,7 +58,7 @@ There are four teams in the Security Assurance department.
             <li><a href="/handbook/security/security-assurance/security-risk/"> Security Risk Team Page </a></li>
         </ul>
       </td>
-    
+
   </tr>
 </table>
 
