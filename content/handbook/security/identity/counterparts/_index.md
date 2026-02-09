@@ -133,7 +133,7 @@ Please tag `@jeffersonmartin` for any architecture, decisions, discussions, guid
     - aphillips
   gitlab_saas_tag: '@aphillips'
   slack_channel: '#g_dedicated-team'
-  handbook_page: 'https://handbook.gitlab.com/handbook/engineering/infrastructure/team/gitlab-dedicated/'
+  handbook_page: 'https://handbook.gitlab.com/handbook/engineering/infrastructure-platforms/gitlab-dedicated/'
   issue_tracker: 'https://gitlab.com/gitlab-com/gl-infra/gitlab-dedicated/team/-/issues'
 - infra_dedicated_env_automation:
   team_name: 'Dedicated Environment Automation'
@@ -144,7 +144,7 @@ Please tag `@jeffersonmartin` for any architecture, decisions, discussions, guid
     - olluch
   gitlab_saas_tag: '@o-lluch @gitlab-dedicated/environment-automation'
   slack_channel: '#g_dedicated-team'
-  handbook_page: 'https://handbook.gitlab.com/handbook/engineering/infrastructure/team/gitlab-dedicated/'
+  handbook_page: 'https://handbook.gitlab.com/handbook/engineering/infrastructure-platforms/gitlab-dedicated/'
   issue_tracker: 'https://gitlab.com/gitlab-com/gl-infra/gitlab-dedicated/team/-/issues'
 - infra_dedicated_switchboard:
   team_name: 'Dedicated Switchboard'
@@ -155,7 +155,7 @@ Please tag `@jeffersonmartin` for any architecture, decisions, discussions, guid
     - ashiel
   gitlab_saas_tag: '@ashiel'
   slack_channel: '#g_dedicated-switchboard-team'
-  handbook_page: 'https://handbook.gitlab.com/handbook/engineering/infrastructure/team/gitlab-dedicated/switchboard/'
+  handbook_page: 'https://handbook.gitlab.com/handbook/engineering/infrastructure-platforms/gitlab-dedicated/switchboard/'
   issue_tracker: 'https://gitlab.com/gitlab-com/gl-infra/gitlab-dedicated/team/-/issues'
 - infra_dedicated_switchboard:
   team_name: 'Dedicated US Public Sector Services'
@@ -165,7 +165,7 @@ Please tag `@jeffersonmartin` for any architecture, decisions, discussions, guid
   counterpart: sdumesnil
   gitlab_saas_tag: '@sdumesnil'
   slack_channel: '#g_dedicated-us-pubsec'
-  handbook_page: 'https://handbook.gitlab.com/handbook/engineering/infrastructure/team/gitlab-dedicated/us-public-sector-services/'
+  handbook_page: 'https://handbook.gitlab.com/handbook/engineering/infrastructure-platforms/gitlab-dedicated/us-public-sector-services/'
   issue_tracker: 'https://gitlab.com/gitlab-com/gl-infra/gitlab-dedicated/team/-/issues'
 - people_ops_technology:
   team_name: 'People Ops Technology and Tools'
