@@ -1,7 +1,7 @@
 ---
 title: 'US Government apps'
 description: 'Documentation on Zendesk US Government apps'
-date: 2025-12-23
+date: 2026-02-09
 ---
 
 This guide covers the Zendesk apps currently used in the US Government Zendesk instance.
@@ -75,6 +75,19 @@ This uses the ticket subject to search for other tickets with a similar subject.
 
 - Location: Ticket sidebar
 - This application was developed by [Zendesk](https://www.zendesk.com/marketplace/partners/zendesk/) and is available in the [Zendesk Marketplace](https://www.zendesk.com/marketplace/apps/support/5131/show-related-tickets/).
+
+{{% /alert %}}
+
+## STAR
+
+<sup>*Introduced via [support-team-meta#4694](https://gitlab.com/gitlab-com/support/support-team-meta/-/work_items/4694)*</sup>
+
+Support Ticket Attention Requests (STAR) are the mechanism by which GitLab Team Members can request additional attention be placed on tickets. This is the app agents use in Zendesk to start a STAR process.
+
+{{% alert title="Technical Details" color="primary" %}}
+
+- Location: Ticket sidebar
+- This application was developed in-house and can be found [STAR project](https://gitlab.com/gitlab-support-readiness/zendesk-us-government/apps/star).
 
 {{% /alert %}}
 
