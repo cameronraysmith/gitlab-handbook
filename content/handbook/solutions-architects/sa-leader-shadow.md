@@ -44,7 +44,7 @@ Candidates must:
 | FY26 Q2 | [Ted Gieschen](https://gitlab.com/tgieschen) | EMEA |  |
 | FY26 Q3 | [Hossam Hamdy](https://gitlab.com/HossamHamdy) | EMEA |  |
 | FY26 Q4 |  |  |  |
-| FY27 Q1 |  |  |  |
+| FY27 Q1 | [Bojan Puskarevic](https://gitlab.com/b-puskarevic) | EMEA |  |
 | FY27 Q2 |  |  |  |
 
 ## Program Preparation
