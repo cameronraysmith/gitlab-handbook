@@ -877,6 +877,58 @@ Key implementation points:
 
 NOTE: See [Open Question: Runner implementation approach](#open-questions) for additional implementation details to be decided.
 
+#### Step-runner telemetry integration
+
+When using the step-runner for CI Functions execution, telemetry flows through a `FollowSpan()` streaming API
+(similar to the existing `FollowLogs()` pattern for log streaming):
+
+```mermaid
+sequenceDiagram
+    box rgba(255, 180, 130, 0.5) Job Execution
+        participant Step as CI Function (Step)
+        participant SR as Step Runner
+        participant Runner as GitLab Runner
+    end
+    box rgba(130, 200, 200, 0.5) Telemetry Path
+        participant KAS as KAS (Job Router)
+        participant DIP as Data Insights Platform
+    end
+
+    Note over Step,SR: Step emits spans during execution
+    Step->>SR: Emit span (via SDK)
+    SR->>SR: Apply span filter (enrich with resource metrics)
+    SR->>Runner: FollowSpan() stream
+    Runner->>KAS: gRPC stream (OTLP)
+    KAS->>DIP: Forward to OTEL Ingester
+```
+
+**Key architectural points**:
+
+1. **`FollowSpan()` API**: Step-runner streams spans to Runner using an API pattern consistent with `FollowLogs()`.
+   This keeps the telemetry data flow aligned with other Runner-to-step-runner communication patterns.
+
+1. **Span filters (Platform Services)**: The step-runner can apply "span filters" to enrich spans with additional
+   context before streaming to Runner. These filters are loaded as [Platform Services](https://gitlab.com/gitlab-org/gitlab-runner/-/work_items/39216)
+   (OCI images pulled using the same mechanism as CI Functions). Use cases include:
+   - Adding resource consumption metrics (CPU, memory) from the execution environment
+   - Enriching spans with container metadata (image digests, versions)
+   - Environment-specific instrumentation (Kubernetes pod metrics, VM stats)
+
+1. **Resource metrics collection**: Resource usage metrics (CPU, RAM, disk I/O) are collected through
+   environment-specific plugins rather than being built into the step-runner. This allows:
+   - Docker executor: Container stats via Docker API
+   - Kubernetes executor: Metrics Server or async metrics channel (resource metrics are outside the Pod)
+   - Shell executor: `/proc` parsing or cgroup metrics
+
+1. **`FollowResults` replacement**: OTLP spans can capture CI Function inputs/outputs through span attributes,
+   potentially replacing the need for a separate `FollowResults` API. Span metadata can include:
+   - Function inputs (with appropriate masking for sensitive values)
+   - Function outputs and return codes
+   - Container versions and image hashes for debugging and version locking
+
+This architecture is aligned with the [Runner Technical Vision](https://gitlab.com/gitlab-com/content-sites/handbook/-/merge_requests/18194)
+and enables extensible telemetry collection without coupling the step-runner to specific execution environments.
+
 ### Rate limiting and security
 
 - gRPC stream authenticated by both runner token and job token (dual authentication)
@@ -1489,6 +1541,9 @@ The following questions (non-exhaustive) need team discussion before finalizing 
 - [GitLab Observability](https://docs.gitlab.com/operations/observability/) - Automatic CI/CD pipeline instrumentation via `GITLAB_OBSERVABILITY_EXPORT`
 - [OTEL Ingester](https://gitlab.com/gitlab-org/opstrace/opstrace/-/tree/main/go/cmd/tracing) (GitLab Observability)
 - [ClickHouse Exporter](https://gitlab.com/gitlab-org/opstrace/opstrace/-/blob/main/go/pkg/otel/exporter/gitlabobservabilityexporter/exporter_traces.go) (GitLab Observability)
+- [Platform Services spike](https://gitlab.com/gitlab-org/gitlab-runner/-/work_items/39216) - Plugin-based services for step-runner
+- [Runner Technical Vision](https://gitlab.com/gitlab-com/content-sites/handbook/-/merge_requests/18194) - Long-term Runner architecture direction
+- [Fleeting metrics](https://gitlab.com/gitlab-org/fleeting/fleeting/-/merge_requests/16) - Resource metrics collection for autoscaling
 
 ---
 
@@ -1581,5 +1636,11 @@ The following questions (non-exhaustive) need team discussion before finalizing 
    (e.g., `/gitlab/a.b.c.Service/Method`).
    KAS provides WebSocket encapsulation for subpath installations (production-proven with agentk).
    Additional benefits: Runner Core team owns both Runner and KAS, and KAS supports future multiplexer architecture.
+
+1. **Step-runner telemetry integration** (based on @josephburnett feedback):
+   - Added `FollowSpan()` API pattern for step-runner to Runner span streaming
+   - Added span filters via Platform Services for resource metrics enrichment
+   - Documented plugin-based approach for environment-specific metrics (Docker, Kubernetes, shell)
+   - Added references to Platform Services spike, Runner Technical Vision, and Fleeting metrics MR
 
 </details>
