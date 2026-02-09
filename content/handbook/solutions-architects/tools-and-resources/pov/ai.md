@@ -393,7 +393,7 @@ Workbook: [Duo Subscription Utilization](https://10az.online.tableau.com/#/site/
 |-----------|---------|------|
 | Duo Feedback Dashboard | User feedback, satisfaction signals, feature requests | [Duo Feedback Dashboard](https://10az.online.tableau.com/#/site/gitlab/views/DuoFeedbackDashboard/DuoFeedbackDashboard?:iid=1) |
 
-**Product Roadmap:** [DAP Product Roadmap Q1 FY27](https://gitlab.com/groups/gitlab-operating-model/-/work_items/41) — Key results include pooled credits NARR attainment, LLM request targets across agentic chat (400K), custom agents (250K), and external agents (200K).
+**Product Roadmap:** [DAP Product Roadmap Q1 FY27](https://gitlab.com/groups/gitlab-operating-model/-/work_items/41)
 
 ### Other POV Scope and Acceptance
 
