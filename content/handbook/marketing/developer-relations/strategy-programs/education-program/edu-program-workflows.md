@@ -155,7 +155,7 @@ When students apply to the program, explain the available options:
 1. Join the [GitLab Contributors program](https://contributors.gitlab.com/)
 1. Start an open source project and apply for the [GitLab for Open Source Program](https://about.gitlab.com/solutions/open-source/)
 
-Use the "Student Application Response" comment template to reply to this type of inquiry. 
+Use the "Student Application Response" comment template to reply to this type of inquiry.
 
 #### Wrong license type selected
 

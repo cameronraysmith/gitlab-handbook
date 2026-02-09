@@ -229,6 +229,6 @@ What if we're running out of time?
 - Consider reducing scope to test core flows only in Designs stage
 - Never skip instrumentation---you'll need it to validate post-launch
 
-### Questions or feedback on this framework? 
+### Questions or feedback on this framework?
 
 [Link to feedback issue](https://gitlab.com/gitlab-org/ux-research/-/issues/3728)

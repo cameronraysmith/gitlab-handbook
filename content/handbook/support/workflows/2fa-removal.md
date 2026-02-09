@@ -223,7 +223,7 @@ Requests initiated by an Owner (Non-Enterprise User) will be prompted by an auto
 
 **Note:** The target user has to be CC'd to the ticket and the challenge questions should be answered directly by the target user. The owner must **NOT** answer the questions on behalf of the target user.
 
-The initial validation and subsequent steps are same as the [request for 2FA removal initiated by the account holder](#request-for-2fa-removal-initiated-by-the-account-holder). 
+The initial validation and subsequent steps are same as the [request for 2FA removal initiated by the account holder](#request-for-2fa-removal-initiated-by-the-account-holder).
 
 ##### Backup methods for authenticating an owner
 
@@ -331,10 +331,10 @@ Support can use ElasticSearch logs to find which endpoints and/or user(s) are at
 1. Gather the customer's top level path(s) and/or username(s)
 1. Visit https://log.gprd.gitlab.net/ and search the `pubsub-rails-inf-gprd-*` index, or use the below searches:
    - View Git over HTTPs operations with password authentication for projects in a customer's namespace - [link](https://log.gprd.gitlab.net/app/r/s/mRCq0)
-      - Replace `json.path`'s value with the customer's namespace, such as `/gitlab-org/*`. 
+      - Replace `json.path`'s value with the customer's namespace, such as `/gitlab-org/*`.
    - View Git over HTTPs operations with password authentication for a single user - [link](https://log.gprd.gitlab.net/app/r/s/XPMwu)
       - Replace `json.username`'s value with the username you wish to check for.
-   - View all password authentication events for a single user - [link](https://log.gprd.gitlab.net/app/r/s/ZKEYX) 
+   - View all password authentication events for a single user - [link](https://log.gprd.gitlab.net/app/r/s/ZKEYX)
       - Replace `json.username`'s value with the username you wish to check for.  
 1. Increase the search window's lookback period if required.
 

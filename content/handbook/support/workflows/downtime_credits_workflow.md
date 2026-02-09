@@ -140,7 +140,7 @@ Complete the following checks in order:
 
     - Verify customer has a **new or renewed Ultimate** subscription with a start date after 2025-12-01 on GitLab.com or GitLab Dedicated, or has a documented exception in their org notes.
     - If not eligible: Use the `Support::Downtime Credits::Claim Rejected` macro providing the reason for rejection
- 
+
 1. **Timing Validation**
 
     - Confirm submission is within 30-day window after month end

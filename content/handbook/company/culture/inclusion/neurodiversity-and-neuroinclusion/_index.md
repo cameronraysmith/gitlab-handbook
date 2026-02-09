@@ -59,7 +59,7 @@ Our learning programme for team members, managers, and leaders. Includes courses
 ---
 
 ### ➡️ Support, Accommodations & Resources
- 
+
 How to connect with community, access support resources, request workplace accommodations, and find tools for neuroinclusive work.
 
 *Information on accommodations, Modern Health, team member profiles, disclosure considerations, TMRGs, and external resources.*

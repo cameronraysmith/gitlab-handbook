@@ -292,7 +292,7 @@ Actions:
    - Any unexpected findings
    - Recommendations for future changes
 
-Issue Labels: Update to MktgOps::08: Completed and close issue. 
+Issue Labels: Update to MktgOps::08: Completed and close issue.
 
 #### 7. One-Off Campaign Reversion (When Applicable)
 

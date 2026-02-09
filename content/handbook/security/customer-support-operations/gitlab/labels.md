@@ -47,7 +47,7 @@ Note: These are scoped labels, meaning only one of them can ever be present on a
 
 These are used to indicate the status of validation on an issue (which occurs in the Development stage).
 
-| Label | Meaning | 
+| Label | Meaning |
 |-------|---------|
 | `Validation::Skipped` | This means no validation was done for an issue |
 | `Validation::Awaiting` | This means Customer Support Operations is waiting on validation to be completed |

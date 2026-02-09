@@ -743,7 +743,7 @@ A Service Attached Registration is classified as Closed Won and is rolled into t
 - `Service Attach Approval Date` > 0
 - `Service Attach Registration Status` = Approved
 - `Opportunity Stage` = Closed Won
-- `PSP Engaged` = True 
+- `PSP Engaged` = True
 
 #### Most Likely
 
@@ -762,7 +762,7 @@ Open Pipeline follows the same criteria as Most Likely, with the exclusion of Cl
 - `PSP Engaged` = True
 - `Opportunity Stage` ≠ Closed Won
 
-Please review the links below in Additional Resources for a demo on how to utilize Clari and review Saleforce reporting in regards to Service Attached Registrations. 
+Please review the links below in Additional Resources for a demo on how to utilize Clari and review Saleforce reporting in regards to Service Attached Registrations.
 
 ### Additional Resources
 
@@ -1015,7 +1015,7 @@ The GitLab Ecosystem Operations team is responsible for compiling the reports ou
 
 ## Partner SWAG Requests
 
-Please reference the following [guide](https://docs.google.com/document/d/1GqDsvpVjCRRr8RZNG2oRKNNZFX_FyJSv-SqlY166Ecc/edit?tab=t.0) to request non-MDF related SWAG for your partners. 
+Please reference the following [guide](https://docs.google.com/document/d/1GqDsvpVjCRRr8RZNG2oRKNNZFX_FyJSv-SqlY166Ecc/edit?tab=t.0) to request non-MDF related SWAG for your partners.
 
 ## Ecosystem Forecast and MBO Salesforce Dashboards
 

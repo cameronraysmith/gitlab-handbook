@@ -353,7 +353,7 @@ Sandboxes which are managed as part of our team's SDLC process will follow a reg
 - [ ] 3\. \[Business Program Owner\] Business Process Owner sign-off
 - [ ] 4\. \[Systems Owner\] System Owner Sign-off
 - [ ] 5\. \[Change Implementor\] Verify components to be changed is documented by the builder in the change issue
-- [ ] 6\. \[Change Implementor\] Add the correct `entapps-` deployment type GitLab Label 
+- [ ] 6\. \[Change Implementor\] Add the correct `entapps-` deployment type GitLab Label
 - [ ] 7\. \[Change Implementor or Secondary Reviewer\] Complete PIR with evidence.
     1. Screenshot of deployment status and components deployed in Salesforce production
     2. Gearset deployment screenshot showing who deployed the change

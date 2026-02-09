@@ -68,7 +68,7 @@ SA Managers can also add comments (e.g., recognition, pattern matching, assists,
 1. **SA Alignment**: Review SA Territory and/or Opportunity mapping alignments. Review Strategic Pools, for High velocity Teams
 2. [**Executive Business Reviews**](/handbook/solutions-architects/sa-manager/#executive-business-reviews)
 3. [**Quarterly Business Reviews**](/handbook/solutions-architects/sa-manager/#quarterly-business-reviews)
-4. **SA Discovery and Demo Skills Calibration**: Review multiple (3-5) sample Gong (or otherwise recorded) calls as a management team at the Geo level. SA Managers score independently and discuss results. Report results in SA Leadership QBR. The goal is to improve consistency in skills evaluation across SA leader peer groups and metrics for SA senior leadership review. 
+4. **SA Discovery and Demo Skills Calibration**: Review multiple (3-5) sample Gong (or otherwise recorded) calls as a management team at the Geo level. SA Managers score independently and discuss results. Report results in SA Leadership QBR. The goal is to improve consistency in skills evaluation across SA leader peer groups and metrics for SA senior leadership review.
 5. **SA Clearances**:  For PubSec, review the team's clearances and meeting with FSO contractors.
 6. **Promotion Candidate Review**:  Review your promotion forecast and any promotion documents for your team.  Ensure you are following the [promotion process](/handbook/solutions-architects/sa-career-development/#promotion-process) for SA.
 7. **Capture Quarterly Achiever Nominations**:  Add nominations for the quarterly achievers award in the [Google Doc](https://docs.google.com/document/d/1U4Ezp16RF15TKgVsDOW9xz1t3WzHPYzjOKm008m1s80/edit?tab=t.0)

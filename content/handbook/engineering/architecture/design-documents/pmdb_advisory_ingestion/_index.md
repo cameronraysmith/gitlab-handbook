@@ -33,15 +33,15 @@ GitLab needs to keep the Rails backend's `vulnerability_advisories` table in syn
 4. **Normalize data:** Convert different advisory formats into a unified export format
 5. **Scale efficiently:** Handle thousands of advisories and affected packages without excessive resource consumption
 
-### Non-Goals 
+### Non-Goals
 
 1. **Delete advisories**: PMDB can add or update advisories but cannot delete
 
 ## Proposal
 
-The PMDB advisory ingestion system consists of two independent data flows that synchronize security advisories across GitLab instances. 
+The PMDB advisory ingestion system consists of two independent data flows that synchronize security advisories across GitLab instances.
 
-* In Flow 1 (Ingestion), two separate scheduled pipelines trigger the Advisory-Feeder: one pipeline fetches advisories from GLAD for application layer advisories, while another pipeline fetches from Trivy-db for OS layer advisories. Both sources are published to PubSub where the Advisory-Processor consumes them and stores the data in Cloud SQL. 
+* In Flow 1 (Ingestion), two separate scheduled pipelines trigger the Advisory-Feeder: one pipeline fetches advisories from GLAD for application layer advisories, while another pipeline fetches from Trivy-db for OS layer advisories. Both sources are published to PubSub where the Advisory-Processor consumes them and stores the data in Cloud SQL.
 
 * In Flow 2 (Export), another scheduled pipeline triggers the Advisory-Exporter to read advisories from Cloud SQL, transform them into a unified format, and write them to a GCP Bucket. Finally, GitLab instances (both SaaS and self-managed) connect to the advisory bucket on a scheduled interval to check whether the instance advisory data is up to date for continuous scanning.
 

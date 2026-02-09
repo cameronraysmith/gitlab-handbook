@@ -15,7 +15,7 @@ In the last lab, you introduced the SAST and Secret Detection scanners into your
 
 1. In the security report, select **Severity** to change the sort order. Ensure that the arrow is pointing down so that severity is sorted from highest to lowest.
 
-1. Select the vulnerability **Active debug code**. 
+1. Select the vulnerability **Active debug code**.
 
 1. Review the vulnerability. You will see that the finding is valid, as the `main.py`'s HTTP debug code is set to 'True'.
 

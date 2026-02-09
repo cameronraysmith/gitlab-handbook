@@ -76,7 +76,7 @@ Team members and their dependents are covered through GitLab’s Group Health In
 
 #### Annual Health Check Ups
 
-GitLab provides all GitLab India team members with an annual Health Screening (Premium Scan) through Connect and Heal. This comprehensive screening helps you stay on top of your health with preventive care. See the [Connect and Heal Handbook](https://drive.google.com/file/d/11cQaIjfByusKfPI2f0o6JhUF3Z4QgAzU/view?usp=sharing) for more details. 
+GitLab provides all GitLab India team members with an annual Health Screening (Premium Scan) through Connect and Heal. This comprehensive screening helps you stay on top of your health with preventive care. See the [Connect and Heal Handbook](https://drive.google.com/file/d/11cQaIjfByusKfPI2f0o6JhUF3Z4QgAzU/view?usp=sharing) for more details.
 
 <details markdown="1">
 
@@ -96,7 +96,7 @@ GitLab provides all GitLab India team members with an annual Health Screening (P
 4. Booking confirmation within 48 hours, post health check reports available inapp under order summary
 5. See full instructions on slides 31-35 of the [India Benefit Deck](https://drive.google.com/file/d/1sqHJEL28ZFwDYq3Y5B5TIqTLIGkf7Z8Z/view)
 
-See the [Connect and Heal Handbook](https://drive.google.com/file/d/11cQaIjfByusKfPI2f0o6JhUF3Z4QgAzU/view?usp=sharing) for more details. 
+See the [Connect and Heal Handbook](https://drive.google.com/file/d/11cQaIjfByusKfPI2f0o6JhUF3Z4QgAzU/view?usp=sharing) for more details.
 
 </details>
 
@@ -108,7 +108,7 @@ See the [Connect and Heal Handbook](https://drive.google.com/file/d/11cQaIjfByus
 - Dr Mansi Pandit:  `mansi.pandit@connectandheal.com`
 - Escalations: Vijay Gupta - `Vijay.Gupta@wtwco.com`
 
-See the [Connect and Heal Handbook](https://drive.google.com/file/d/11cQaIjfByusKfPI2f0o6JhUF3Z4QgAzU/view?usp=sharing) for more details. 
+See the [Connect and Heal Handbook](https://drive.google.com/file/d/11cQaIjfByusKfPI2f0o6JhUF3Z4QgAzU/view?usp=sharing) for more details.
 
 </details>
 
@@ -218,7 +218,7 @@ Please refer to the [Internal handbook Payroll Page](https://internal.gitlab.com
 
 #### Compensation Structure Details
 
-Your compensation structure consists of Basic Salary, Leave Travel Allowance, House Rent Allowance, and Conveyance Allowance. For those under the old tax regime, please see the [Tax-Savings Details Document](https://docs.google.com/document/d/1Vg2vT4cMZze0nLa-asyoQxb1AYHM2aZcPBoGrbTH-gY/edit?tab=t.0) on how to avail the LTA, HRA, and conveyance allowance pieces. 
+Your compensation structure consists of Basic Salary, Leave Travel Allowance, House Rent Allowance, and Conveyance Allowance. For those under the old tax regime, please see the [Tax-Savings Details Document](https://docs.google.com/document/d/1Vg2vT4cMZze0nLa-asyoQxb1AYHM2aZcPBoGrbTH-gY/edit?tab=t.0) on how to avail the LTA, HRA, and conveyance allowance pieces.
 
 ### Working hours
 

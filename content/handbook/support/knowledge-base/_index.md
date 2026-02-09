@@ -62,7 +62,7 @@ Knowledge Articles answer: "How do I fix this?"
 
 Knowledge articles help users to do tasks, get answers to questions and fix issues they may encounter while using our products.
 
-Did you know that Knowledge can be **INTERNAL** or **EXTERNAL**?!  Knowledge articles arent just for Customers. They are for Internal users as well. Within a knowledge base we offer internal only knowledge that assists our internal team members. 
+Did you know that Knowledge can be **INTERNAL** or **EXTERNAL**?!  Knowledge articles arent just for Customers. They are for Internal users as well. Within a knowledge base we offer internal only knowledge that assists our internal team members.
 
 We use *types* of knowledge to efficiently provide the information for our end users. This includes:
 
@@ -70,7 +70,7 @@ We use *types* of knowledge to efficiently provide the information for our end u
 - Break/Fix
 - FAQ (Question and answer)
 - Troubleshooting
-- Process 
+- Process
 
 ## When to create a knowledge article
 
@@ -107,8 +107,8 @@ Want to see how to create a knowledge article in the Sync repo? Check out our [L
 
 - We are still aligned with Zendesk. THe sync repo will 'sync' knowledge articles with Zendesk to present to customers.
 - The Create article button in Zendesk will still be present, however it will direct you to the sync repo (a note will be displayed).
-- The knowledge articles will still be present on the knowledge base of our Support Portal. 
-- Support Engineers will still be able to link knowledge articles and/or documentation to a support ticket by using the search feature. 
+- The knowledge articles will still be present on the knowledge base of our Support Portal.
+- Support Engineers will still be able to link knowledge articles and/or documentation to a support ticket by using the search feature.
 
 **What's NOT changing**
 
@@ -121,16 +121,16 @@ Want to see how to create a knowledge article in the Sync repo? Check out our [L
 
 ## How to create a knowledge article in the Sync Repo  
 
-The following process is creating a knowledge article using a WebIDE and Knowledge article temmplate. A [video](https://drive.google.com/file/d/1oxcPg4IA3yRDAshab31yO8Yf24XqmvY8/view?usp=sharing) has been created to Guide you as a visual. 
+The following process is creating a knowledge article using a WebIDE and Knowledge article temmplate. A [video](https://drive.google.com/file/d/1oxcPg4IA3yRDAshab31yO8Yf24XqmvY8/view?usp=sharing) has been created to Guide you as a visual.
 
 1. Go to the Sync Repo Project [Articles](https://gitlab.com/gitlab-com/support/articles)
 2. Open a WebIDE (use the period on your keyboard to open the WebIDE)
-3. Drop down the arrow next to the Knowledge Articles (Right side) and choose the Templates folder. 
+3. Drop down the arrow next to the Knowledge Articles (Right side) and choose the Templates folder.
 4. Drop the arrow next to the Templates folder and choose one (Breakfix, FAQ, How-To, Process).
-5. COPY the entire File Information 
-6. Go to one of the SECTIONS under Knowledge Articles (Administrative, CI_CD Pipeline, Errors, how To, Kubernetes, Licensing and subscription, Migrations, Other articles, performance, Security, Upgrades, Troubleshooting) . **Note**: If you do not see a section that needs to be added we have a way to do that!  See the Section details here: https://handbook.gitlab.com/handbook/security/customer-support-operations/zendesk/knowledge-center/sections/#current-sections-in-use 
+5. COPY the entire File Information
+6. Go to one of the SECTIONS under Knowledge Articles (Administrative, CI_CD Pipeline, Errors, how To, Kubernetes, Licensing and subscription, Migrations, Other articles, performance, Security, Upgrades, Troubleshooting) . **Note**: If you do not see a section that needs to be added we have a way to do that!  See the Section details here: https://handbook.gitlab.com/handbook/security/customer-support-operations/zendesk/knowledge-center/sections/#current-sections-in-use
 7. Right Click on the Name and choose “FILE”
-8. Name the File (Your Article Title) and add .md after the title: Example - TitleOfYourKnowledgeArticle.md 
+8. Name the File (Your Article Title) and add .md after the title: Example - TitleOfYourKnowledgeArticle.md
 9. Paste the template details you copied into the right side panel.
 10. Enter the body (details) of the knowledge articles (remove or add information as needed).
 11. Save, Commit and Create the Merge Request (MR)
@@ -156,8 +156,8 @@ Update the Top Metadata Fields FIRST:
 
 1. Go to the [Folder and choose a template](https://drive.google.com/drive/folders/1hpHAB51x49bRS1tfUqxiQ56UnlITtFHR)
 2. Create the article using the template and Save the document.
-3. Use the Knowledge Slack Channel [#spt_knowledge-base](https://gitlab.enterprise.slack.com/archives/C07QDCG4AGH) to request the article to be created. Please tag {{< member-by-name "Kirsty Allen" >}} . 
-4. Your Article will be created in the sync repo and assigned to a Reviewer & then Published. 
+3. Use the Knowledge Slack Channel [#spt_knowledge-base](https://gitlab.enterprise.slack.com/archives/C07QDCG4AGH) to request the article to be created. Please tag {{< member-by-name "Kirsty Allen" >}} .
+4. Your Article will be created in the sync repo and assigned to a Reviewer & then Published.
 5. Roels and Permissions remain. The same "Reviweers" today will have access to Approve an MR to publish an article.
 
 **Option 2.-Template Support Team Meta**
@@ -172,7 +172,7 @@ Update the Top Metadata Fields FIRST:
 
 **Option 4-Create through Slack**
 
-To create a NEW issue to Knowledge use the following Command in Slack 
+To create a NEW issue to Knowledge use the following Command in Slack
 
 - /gitlab gitlab-com/support/articles issue new  
 

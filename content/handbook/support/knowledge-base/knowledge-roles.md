@@ -14,7 +14,7 @@ Technical Reviewers can be found under Column 4 (Looking to Help others) on the 
 
 Technical Reviewers are expected to:
 
-- Prioritize and Normalize Reviewing articles 
+- Prioritize and Normalize Reviewing articles
 - Collaborate with Knowledge article contributors on the technical accuracy of the content, prioritizing having updates published as soon as possible.
 - Technically review knowledge articles and determine if the article can be Published for customers (or should remain internal).
 - Understands the material and requirements for the article being published.
@@ -25,7 +25,7 @@ Technical Reviewers are expected to:
 
 A knowledge champion is someone who will advocate for knowledge, promote KCS and knowledge articles, as well as assist with  driving knowledge management for the product/features. The knowledge champion will help bridge the gap between knowledge and support engineers.
 
-Knowledge Champions will: 
+Knowledge Champions will:
 
 - Help Mentor Junior Support team members around knowledge
 - Find areas where we have opportunities for knowledge, gaps, risks.

@@ -62,7 +62,7 @@ RACI: A framework for clarifying roles and responsibilities
 
 This framework helps avoid confusion and ensures that everyone understands their role and level of involvement. It's a way to distribute responsibility and keep the project moving forward efficiently.
 
-## RACI Framework Template 
+## RACI Framework Template
 
 To implement a RACI matrix as part of a new project or workstream, this [Google Sheet RACI template](https://drive.google.com/drive/folders/1YPEMwXWcNkKGWGPhKUlWEYgwZfd4xAHp?usp=sharing) provides a simple structure to follow.
 

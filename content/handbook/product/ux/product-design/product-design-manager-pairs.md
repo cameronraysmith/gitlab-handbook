@@ -29,5 +29,5 @@ This is the rotation schedule for FY27-Q1 and Q2 (2026-02-01 until 2026-07-31).
 |------------------------|------------------------|
 | Taurie Davis | Gina Doyle |
 | Emily Sybrant | Jacki Bauer |
-| Rayana Verissimo | Chris Micek | 
+| Rayana Verissimo | Chris Micek |
 | Paul Wright | Marissa Henri |

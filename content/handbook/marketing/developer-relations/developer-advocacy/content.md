@@ -227,11 +227,11 @@ Source code, demo projects, workshops, tutorials, research, etc. are documented 
 
 For your video recordings:
 
-1. Video Equipment 
+1. Video Equipment
    - Microphone: [Logitech Blue Yeti](https://www.logitechg.com/en-us/shop/p/yeti-premium-usb-microphone)
-   - Camera: [Logitech MX Brio Ultra HD 4k](https://www.logitech.com/en-us/shop/p/mx-brio-4k-webcam) 
+   - Camera: [Logitech MX Brio Ultra HD 4k](https://www.logitech.com/en-us/shop/p/mx-brio-4k-webcam)
    - Lighting: [Elgato Key Light](https://www.elgato.com/us/en/p/key-light)
-1. Software: 
+1. Software:
    - Screen recording software: We recommend Quicktime, [OBS](#recording-with-obs), or [Screen Studio](#recording-with-screen-studio).
    - Post-editing software: Adobe Premiere Pro (video cuts, audio gain boost, etc)
    - Access Requests: Ask @johncoghlan for tool access and create [Access Requests](/handbook/security/corporate/end-user-services/access-requests/).
@@ -242,15 +242,15 @@ For your video recordings:
        - If recording for social, consider square (1:1) for multi-platform compatibility or vertical (9:16).
    - When using Screen Studio to record videos that will be used in videos edited by the Brand team, please follow this guidance:
        - Remove all Zooms in Screen Studio, the brand team will add Zooms as needed.
-       - Do not record webcam / user view. 
+       - Do not record webcam / user view.
        - Set rounded corners and padding to 0% to maximize screen size.
        - Turn on `Always use pointer cursor`.
        - Set cursor size to 1.2x, use the left-most `Cursor style` option.
        - Export as follows: Format - MP4, Resolution - 1080p, and Compression - Web.
-   - For other content types (social, direct to YouTube, webinars, etc): 
+   - For other content types (social, direct to YouTube, webinars, etc):
        - Use of Zooms should be discussed with the DRI for the content but their use should be reviewed to ensure Screen Studio has correctly identified the right content to focus on.
        - Use of webcam is encouraged. Seeing actual users helps build trust and connection with the audience. NOTE: if you would like to hide your webcam video post recording, you can export a version of your recording without the webcam by clicking on the **Camera** icon and toggling the **Hide camera** slider.
-       - Use of a border or frame can be helpful but please ensure that their use doesn't impact readability of the content. 
+       - Use of a border or frame can be helpful but please ensure that their use doesn't impact readability of the content.
        - Turn on `Always use pointer cursor`.
        - Set cursor size to 1.2x, use the left-most `Cursor style` option.
        - Export as follows: Format - MP4, Resolution - 1080p, and Compression - Web.

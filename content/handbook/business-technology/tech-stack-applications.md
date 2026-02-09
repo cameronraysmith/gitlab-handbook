@@ -30,7 +30,7 @@ The Tech Stack is a list of all the technology that GitLab currently uses to sup
 The **[Tech Stack in HelpLab](https://helplab.gitlab.systems/esc?id=gitlab_cmdb_applications)** is now the official single source of truth for all system information and changes. You can access it through:
 
 - **Okta → HelpLab → IT → Tech Stack Update**  
-- By searching for the **“Application Tech Stack”** app in Okta Dashboard. 
+- By searching for the **“Application Tech Stack”** app in Okta Dashboard.
 - Direct link: **[Tech Stack on HelpLab](https://helplab.gitlab.systems/esc?id=gitlab_cmdb_applications)**
 
 Many applications have a **[Tech Stack Guide](/handbook/business-technology/tech-stack-guide/)** to help you understand how each app is used and implemented.

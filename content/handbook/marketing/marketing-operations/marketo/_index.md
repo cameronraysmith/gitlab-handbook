@@ -297,11 +297,11 @@ Behavior scoring is based on the actions that person has taken. The cadence of h
 
 |**Behavior**|**Campaign Description / Program Status**|**Points Assigned**|**Schedule/Flow Limit**|
 |:------:|:------:|:------:|:------:|
-|*Attended Conference | Conference > Attended, <br> Conference > Attended On-Demand | +10 | Every time| 
+|*Attended Conference | Conference > Attended, <br> Conference > Attended On-Demand | +10 | Every time|
 |*Attended In Person | Executive Roundtables > Attended, <br> Owned Event > Attended, <br> Owned Event > Attended On-demand, <br> Speaking Session > Attended, <br> Vendor Arranged Meetings > Attended, <br> Vendor Arranged Meetings > Meeting Attended, <br> Live Event > Attended | +40 | Every time|
-|*Attended Online| Sponsored Webcast > Attended, <br> Sponsored Webcast > Attended On-demand, <br> Workshop > Attended, <br> Workshop > Attended On-demand, <br> Webcast > Attended (techdemo only), <br> Webcast > Attended On-demand (techdemo only)| +20| Every time | 
+|*Attended Online| Sponsored Webcast > Attended, <br> Sponsored Webcast > Attended On-demand, <br> Workshop > Attended, <br> Workshop > Attended On-demand, <br> Webcast > Attended (techdemo only), <br> Webcast > Attended On-demand (techdemo only)| +20| Every time |
 |*Attended Webcast | Webcast > Attended, <br> Webcast > Attended On-demand | +40 | Every time|
-|*Conference Booth | Conference > Visited Booth| +20 | Every time| 
+|*Conference Booth | Conference > Visited Booth| +20 | Every time|
 |*Content Syndication downloaded| Content Syndication > Downloaded| +10| 1/30 days|
 |*Content Syndication - Double Tap (currently inactive)| Gated Content > Downloaded (second asset download detected) |+20|1/30 days|
 |*Gated Content - High|Gated Content > Downloaded (must contain Forrester or Gartner)| +35|Everytime|

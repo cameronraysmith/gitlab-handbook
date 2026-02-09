@@ -35,14 +35,14 @@ anything over $50. Receipts must be uploaded into Navan within 30 days of the tr
 - Purchases on your card should not exceed $5,000 USD for each transaction annually.
 - If your purchase will be over $5,000 USD, you will need to enter a Purchase Requisition in Zip.
 - If a charge is made in error, please reach out to the Expense admin team by raising a HelpLab ticket. We ask to avoid making charges in error at all cost.
- 
+
 ## 3. Permissible Items
 
 **Team Building Activities/Off Site/Event costs**
 
 - Examples of permissible costs under $5,000 USD include fees related to the registration of team building and off site event activities, dinners, deposits for team building activities, and room rentals.
 - Team meals of up to 20 people which should not exceed $100 per person
- 
+
 **Gifts for Significant Life Events**
 
 - Gifts can be purchased for significant life events up to $125 USD.

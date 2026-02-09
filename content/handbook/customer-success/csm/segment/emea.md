@@ -38,7 +38,7 @@ Compared to AMER or APJ, the EMEA CSMs are further divided into four different r
 
 ##### Overview
 
-Issue: https://gitlab.com/gitlab-com/customer-success/csmerm/emea-cs/csm/-/work_items/152 
+Issue: https://gitlab.com/gitlab-com/customer-success/csmerm/emea-cs/csm/-/work_items/152
 
 To address the challenge of maintaining deep product knowledge amid rapid product evolution (especially AI/Agentic capabilities), EMEA CS has implemented a structured Protected Learning Time initiative. This program ensures all CSM and CSA team members have dedicated time for hands-on learning, skill development, and knowledge sharing.
 

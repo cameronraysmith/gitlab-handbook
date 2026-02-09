@@ -19,11 +19,11 @@ toc_hide: true
 
 ## Summary
 
-Static Reachability is a feature within GitLab's Dependency Scanning that determines whether a dependency is actively used (imported) by the application code. 
-This contextual information enriches vulnerability findings, enabling users to prioritize remediation efforts by focusing on vulnerabilities in dependencies that are actually reachable from their codebase, 
+Static Reachability is a feature within GitLab's Dependency Scanning that determines whether a dependency is actively used (imported) by the application code.
+This contextual information enriches vulnerability findings, enabling users to prioritize remediation efforts by focusing on vulnerabilities in dependencies that are actually reachable from their codebase,
 rather than treating all vulnerabilities equally regardless of their actual impact.
 
-The feature supports Java, JavaScript/TypeScript, and Python projects, integrating seamlessly into the existing Dependency Scanning pipeline workflow. 
+The feature supports Java, JavaScript/TypeScript, and Python projects, integrating seamlessly into the existing Dependency Scanning pipeline workflow.
 Reachability data is surfaced in the Vulnerability Report and Vulnerability Details pages, with filtering capabilities to help security teams triage findings more effectively.
 
 ## Motivation
@@ -57,10 +57,10 @@ Reachability analysis is increasingly expected in modern security tools. By impl
 
 ## Proposal
 
-Static Reachability requires package metadata to function correctly across different programming languages. 
-For instance, in Python, the package name listed in an SBOM may differ from the name used in import statements. 
-In Java, imports reference specific paths within a library rather than the library name itself. 
-To perform Static Reachability analysis, we need mappings that connect package names to their corresponding import identifiers—whether that's the actual import name in Python or the internal import paths in Java. 
+Static Reachability requires package metadata to function correctly across different programming languages.
+For instance, in Python, the package name listed in an SBOM may differ from the name used in import statements.
+In Java, imports reference specific paths within a library rather than the library name itself.
+To perform Static Reachability analysis, we need mappings that connect package names to their corresponding import identifiers—whether that's the actual import name in Python or the internal import paths in Java.
 JavaScript and TypeScript do not require this metadata because package names in npm registries match the import names used in code, eliminating the need for translation mappings.
 
 The [SR-metadata](https://gitlab.com/gitlab-org/security-products/static-reachability-metadata/-/tree/v1?ref_type=heads) repository maintains up-to-date PyPI and Maven package metadata, refreshed weekly through language-specific scrapers. **This metadata is bundled into the DS analyzer's Docker image** to support offline usage.
@@ -69,9 +69,9 @@ Static Reachability runs as part of Dependency Scanning within CI/CD pipelines a
 
 ## Design and implementation details
 
-### High Level Design 
+### High Level Design
 
-Below you can see a diagram on how Static Reachability Analysis works and integrates with the GitLab Platform. 
+Below you can see a diagram on how Static Reachability Analysis works and integrates with the GitLab Platform.
 
 ```mermaid
 graph TB
@@ -241,19 +241,19 @@ graph TB
     style Offline fill:#27ae60
 ```
 
-Python metadata is scraped weekly from pypi.org through a GitLab pipeline job that: 
+Python metadata is scraped weekly from pypi.org through a GitLab pipeline job that:
 
-- Retrieves all PyPI package names from PMDB 
+- Retrieves all PyPI package names from PMDB
 - Downloads the latest distribution for each package from pypi.org
 - Extracts the mapping between library names and module (import) names
-- Commits the data to the SR-metadata git repository 
+- Commits the data to the SR-metadata git repository
 
 We intentionally scope this process to the latest version only, as the library-to-module name mapping rarely changes across versions.
 
-Java metadata follows a similar weekly scraping schedule. However, Java Static Reachability requires mappings between library names and import paths, which presents a unique challenge: import paths can vary significantly between package versions, and collecting exhaustive data for all versions creates prohibitive storage requirements. To address this, we focus on two key subsets: 
+Java metadata follows a similar weekly scraping schedule. However, Java Static Reachability requires mappings between library names and import paths, which presents a unique challenge: import paths can vary significantly between package versions, and collecting exhaustive data for all versions creates prohibitive storage requirements. To address this, we focus on two key subsets:
 
 - Vulnerable packages with known security advisories. Source is the GitLab Advisory DB.
-- The most popular Java packages 
+- The most popular Java packages
 
 This targeted approach covers the majority of customer packages while keeping data manageable. Additionally, we employ a Radix tree structure to optimize storage efficiency, as Java import paths share long common prefixes that compress well with this data structure.
 
@@ -275,14 +275,14 @@ Reachability data are stored in the SBOM report using the  `gitlab:dependency_sc
 }
 ```
 
-The reachability property supports two values: `in_use` and `not_found`. 
-During SBOM report ingestion, these values are mapped to `Yes` and `Not Found` respectively in the reachability field. 
+The reachability property supports two values: `in_use` and `not_found`.
+During SBOM report ingestion, these values are mapped to `Yes` and `Not Found` respectively in the reachability field.
 If the property is absent, it indicates that Static Reachability analysis did not run, and the field displays `Not Available`.
 This can happen if static reachability analysis is not enabled or failed to execute or if the language is not supported.
 
 ## Alternative Solutions
 
-### 1. Import + Usage Analysis 
+### 1. Import + Usage Analysis
 
 **Approach**: Initially, the design included not just detecting if a dependency was **imported**, but also verifying that the imported library was **actually called/used** in the application code .
 
@@ -399,7 +399,7 @@ This eliminated job orchestration complexity and provided a cleaner user experie
 **Benefits**:
 
 - **Precision**: Eliminates false positives from unused functions within imported libraries
-- **Risk accuracy**: Provides the most accurate risk assessment possible. A vulnerable libray doesn't automatically means that the application code is affected. 
+- **Risk accuracy**: Provides the most accurate risk assessment possible. A vulnerable libray doesn't automatically means that the application code is affected.
 - **Remediation prioritization**: Enables even more granular prioritization of security work
 
 **Scope Limitations**:

@@ -88,7 +88,7 @@ Increasing the database cleanliness through deduplication is important and there
 
 ## ⚠️ Before You Execute: RingLead Merge Timing & False MQL Stamps
 
-When RingLead merges duplicate records in Salesforce, a timing-dependent race condition in Marketo can result in false MQL stamps. 
+When RingLead merges duplicate records in Salesforce, a timing-dependent race condition in Marketo can result in false MQL stamps.
 
 **Critical configuration requirement**: The `RingLead Merge Date/Time` field must be set to populate with datetime on merge to support the [Rescoring Automation](https://experience.adobe.com/#/@gitlab/so:194-VVC-221/marketo-engage/classic/SC22871A1ZN19).
 
@@ -96,9 +96,9 @@ The issue occurs because when activities from both records merge, the Person Sco
 
 ### Dedupe Guidance
 
-Marketing Operations should monitor `RingLead Merge Date/Time` field reliability and for MQL volume spikes during merge periods. When building score-based campaigns, always include `RingLead Merge Date/Time` removal logic in triggers with minimum 2-minute wait steps, and consider additional filters like recent activity or "not merged" status for extra protection. 
+Marketing Operations should monitor `RingLead Merge Date/Time` field reliability and for MQL volume spikes during merge periods. When building score-based campaigns, always include `RingLead Merge Date/Time` removal logic in triggers with minimum 2-minute wait steps, and consider additional filters like recent activity or "not merged" status for extra protection.
 
-For deduplication projects, plan merges during low-traffic hours in smaller batches of 100-500 records, run a test batch of 50 records first to validate timing, monitor the sync queue throughout execution, and communicate with Sales Dev and Analytics about potential false MQLs. Build in time for post-project MQL audit and cleanup, and for large-scale projects (10,000+ records), consider temporarily pausing/excluding the record so they aren't picked up by the MQL Stamp campaign during execution. 
+For deduplication projects, plan merges during low-traffic hours in smaller batches of 100-500 records, run a test batch of 50 records first to validate timing, monitor the sync queue throughout execution, and communicate with Sales Dev and Analytics about potential false MQLs. Build in time for post-project MQL audit and cleanup, and for large-scale projects (10,000+ records), consider temporarily pausing/excluding the record so they aren't picked up by the MQL Stamp campaign during execution.
 
 **Note:** There's no way to remove SLA data from affected leads. Managers can exclude specific lead IDs from reporting if they're skewing team averages.
 

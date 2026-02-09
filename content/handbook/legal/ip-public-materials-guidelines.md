@@ -14,11 +14,11 @@ These guidelines apply to the use of creative assets and third-party content in 
 
 "Creative assets" means videos, GIFs, photographs, illustrations, diagrams, graphics, and other artwork.
 
-"Third-party content" means any content, including trademarks, creative assets, and written content, created or owned by a third party. 
+"Third-party content" means any content, including trademarks, creative assets, and written content, created or owned by a third party.
 These guidelines do not apply to the use of trademarks in the GitLab product itself. Refer to the [Use of Third-party Trademarks in GitLab](/handbook/legal/policies/product-third-party-trademarks-guidelines/#dos--donts-for-use-of-third-party-trademarks-in-gitlab) instead.
 
-Refer to the [Materials Legal Review Process](/handbook/legal/materials-legal-review-process/#external-vs-internal-use) for information on the materials that require mandatory legal review and the materials that are excluded from legal review. 
-For any questions regarding these guidelines, contact [#legal](https://app.slack.com/client/E03N1RJJX7C/C78E74A6L). 
+Refer to the [Materials Legal Review Process](/handbook/legal/materials-legal-review-process/#external-vs-internal-use) for information on the materials that require mandatory legal review and the materials that are excluded from legal review.
+For any questions regarding these guidelines, contact [#legal](https://app.slack.com/client/E03N1RJJX7C/C78E74A6L).
 
 ## Note about use of content obtained from the internet
 
@@ -44,22 +44,22 @@ Just because something is available for free on the internet (including on Googl
 - Use a **logo** or **wordmark** in any way that denigrates or discredits the owner or their products or services.
 - Use a well-known wordmark in a general manner. For example, use `photo` rather than `Polaroid` unless refering to an actual Polaroid.
 
-## Creative assets 
+## Creative assets
 
 Creative assets must be sourced following the Brand team's [Sourcing creative assets](/handbook/marketing/brand-and-product-marketing/design/#sourcing-creative-assets) guidelines, starting with existing Brand-approved assets and only progressing to the next option after confirming the previous option cannot provide suitable assets.
 
 ## AI-generated images
 
-AI-generated images should be used only when existing Brand-approved assets, stock photography, and net new designs are not viable options. Refer to the Brand team's [Sourcing creative assets guidance](/handbook/marketing/brand-and-product-marketing/design/#sourcing-creative-assets) first. 
+AI-generated images should be used only when existing Brand-approved assets, stock photography, and net new designs are not viable options. Refer to the Brand team's [Sourcing creative assets guidance](/handbook/marketing/brand-and-product-marketing/design/#sourcing-creative-assets) first.
 
 ### **General Requirements for AI-generated images:**
 
-- All AI-generated images must be reviewed and approved by Brand before use. [Contact the Brand team](/handbook/marketing/brand-and-product-marketing/design/#contacting-the-team) to request approval. 
+- All AI-generated images must be reviewed and approved by Brand before use. [Contact the Brand team](/handbook/marketing/brand-and-product-marketing/design/#contacting-the-team) to request approval.
 - Follow Brand's [photography guidelines](https://design.gitlab.com/brand-design/photography/) and the [General Purpose AI Tool Usage Requirements](https://internal.gitlab.com/handbook/ai-security-at-gitlab/ai-tool-usage-requirements/).
 - Use only the following tools for generating images:
   - Google Gemini
   - Canva
-- Don't use images as prompts. Use written prompts instead. 
+- Don't use images as prompts. Use written prompts instead.
 - Don't generate images of known figures, brand names, or logos.
 - Don't generate images that include copyrighted materials, e.g., characters from films, recognizable buildings, a recognizable artist's style.
 - Don't remove watermarks or other indicators applied by the tool you're using.
