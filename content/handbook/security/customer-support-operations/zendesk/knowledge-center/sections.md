@@ -59,6 +59,12 @@ We currently manage all sections within Zendesk itself.
     - [Kubernetes](https://support.gitlab.com/hc/en-us/sections/19926440992668-Kubernetes)
     - [Other Articles](https://support.gitlab.com/hc/en-us/sections/15215649512604-Other-Articles)
     - [Templates](https://support.gitlab.com/hc/en-us/sections/20197250020508-Templates)
+    - [AI](https://support.gitlab.com/hc/en-us/sections/25409833616540-AI)
+    - [Infrastructure](https://support.gitlab.com/hc/en-us/sections/25409833204508-Infrastructure)
+    - [CoreDevOps](https://support.gitlab.com/hc/en-us/sections/25409846247964-CoreDevOps)
+    - [Security and Compliance](https://support.gitlab.com/hc/en-us/sections/25409832587932-Security-and-Compliance)
+    - [Agile Planning](https://support.gitlab.com/hc/en-us/sections/25409845632540-Agile-Planning)
+    - [Observability](https://support.gitlab.com/hc/en-us/sections/25409828080540-Observability)
 - Zendesk US Government
   - Under the [About GitLab Support](https://federal-support.gitlab.com/hc/en-us/categories/37060125978004-About-GitLab-Support)
     - [Support Pages](https://federal-support.gitlab.com/hc/en-us/sections/10593044624020)
@@ -78,6 +84,12 @@ We currently manage all sections within Zendesk itself.
     - [Licensing & Subscription](https://federal-support.gitlab.com/hc/en-us/sections/37233526841364-Licensing-Subscription)
     - [All Other Articles](https://federal-support.gitlab.com/hc/en-us/sections/29015014994068-All-Other-Articles)
     - [Templates](https://federal-support.gitlab.com/hc/en-us/sections/37233549693332-Templates)
+    - [AI](https://federal-support.gitlab.com/hc/en-us/sections/46141244316564-AI)
+    - [Infrastructure](https://federal-support.gitlab.com/hc/en-us/sections/46141282089236-Infrastructure)
+    - [CoreDevOps](https://federal-support.gitlab.com/hc/en-us/sections/46141281147668-CoreDevOps)
+    - [Security and Compliance](https://federal-support.gitlab.com/hc/en-us/sections/46141257746452-Security-and-Compliance)
+    - [Agile Planning](https://federal-support.gitlab.com/hc/en-us/sections/46141240478612-Agile-Planning)
+    - [Observability](https://federal-support.gitlab.com/hc/en-us/sections/46141255714068-Observability)
 
 ## Creating a section as a non-admin
 
