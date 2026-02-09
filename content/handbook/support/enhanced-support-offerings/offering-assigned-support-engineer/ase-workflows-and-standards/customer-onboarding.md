@@ -148,10 +148,6 @@ notes: |
 
 ### Set up notification alerts
 
-#### Using SupportLogic to be notified of newly created tickets
-
-You can use [SupportLogic](../../../tools/supportlogic.md) to be notified of newly created tickets from the assigned customer through Slack and email. For the setup, see the section **Notification when a new ticket is submitted by specific customers** under [Use cases](../../../tools/supportlogic.md#use-cases).
-
 #### Using Incident.io to be notified of updates on Dedicated incidents
 
 NOTE: This is applicable only for customers on GitLab Dedicated.
