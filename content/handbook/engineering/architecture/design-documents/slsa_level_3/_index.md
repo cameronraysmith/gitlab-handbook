@@ -160,10 +160,17 @@ sequenceDiagram
 #### Phase 4: Attestation Publishing & Verification
 
 - Make attestations discoverable via an Attestations API.
-- Become a Trusted Publisher with external package registries.
 - Make attestations discoverable with an Attestations API and UI.
 - Become a Trusted Publisher with external package registries.
 - Add verification capabilities to the `glab` CLI.
+
+#### Phase 5: Attestation of OCI container images
+
+- Add the ability to attest OCI container images in the control plane.
+- Allow for the verification of these images with `glab`
+- Improve documentation to ensure usability for integrators.
+- Address bugs and feedback from previous phases, specifically error reporting
+  and file size limits.
 
 #### Follow-up Work: Enhanced Data Collection
 
@@ -537,3 +544,4 @@ verify_provenance:
 - ~~[003: Attestation Generation & Signing Location](decisions/003_attest_sign_location.md) - Generate and sign SLSA attestation in glgo.~~
 - [004: Change location of attestation generation to Sidekiq](decisions/004_attestation_in_sidekiq.md) - Bundle cosign with GitLab Rails, perform attestation in GitLab Rails backend.
 - [005: Perform SHA-256 calculation in PublishProvenanceService](decisions/005_perform_sha256_in_service.md) - Perform calculation of the SHA-256 hash of artifacts within PublishProvenanceService.
+- [006: Signing with SBOM and Provenance in OCI registries](decisions/006_signing_with_sbom_and_provenance_in_oci.md) - Provenance attestation and SBOM signing for OCI images
