@@ -27,8 +27,8 @@ The proposed solution introduces a telemetry infrastructure where multiple sourc
 1. **Job Router**: Scheduling and routing metrics (pending→accepted, admission control)
 1. **Runner**: Execution-level metrics (CI Functions, resource operations)
 
-Telemetry is streamed in real-time through gRPC to the Data Insights Platform.
-Runners with direct network access to DIP stream to the OTEL Ingester directly; others use KAS as a proxy.
+Telemetry is streamed in real-time through gRPC to the Data Insights Platform via KAS,
+which acts as a proxy to the OTEL Ingester.
 See [Open Question: Job Router telemetry](#open-questions) for Job Router integration details.
 CI Functions are the unified abstraction for all timed operations within a job, encompassing:
 
@@ -51,14 +51,15 @@ This section summarizes the components required for CI Job Telemetry and their c
 | OTEL Ingester | Platform Insights | [Needs development](https://gitlab.com/gitlab-org/analytics-section/platform-insights/core/-/issues/124) | ~3 weeks from prioritization | Extend for CI telemetry ingestion |
 | CI Telemetry Exporter | Platform Insights | Not started | ~3 weeks from prioritization | New exporter in [PI core](https://gitlab.com/gitlab-org/analytics-section/platform-insights/core) following [billing exporter pattern](https://gitlab.com/gitlab-org/analytics-section/platform-insights/core/-/tree/main/pkg/snowplow/exporter/billing) |
 | Company-wide DIP instance | Platform Insights | Needs enablement | ~3 weeks from prioritization | Enable for CI telemetry (can be done in parallel with development) ([Proposal MR](https://gitlab.com/gitlab-com/gl-infra/readiness/-/merge_requests/248)) |
-| KAS telemetry proxy | Runner Core | Deferred | Phase 4 | For firewall-constrained runners (post-MVC) |
-| Runner instrumentation | Runner Core | Design phase | TBD | New development |
+| KAS telemetry proxy | Runner Core | [Needs development](https://gitlab.com/gitlab-org/gitlab/-/issues/XXXXX) | TBD (MVC blocker) | Proxy for Runner telemetry to DIP |
+| Runner instrumentation | Runner Core | Design phase | TBD (MVC blocker) | New development |
 
 ### MVC timeline constraints
 
 - **Target**: GitLab.com private runners building `gitlab-org` projects only (Customer 0 use case)
-- **Rationale**: Limits attack surface since MVC relies on network isolation for authentication
-- **Blocking dependency**: [Platform Insights DIP development](https://gitlab.com/gitlab-org/analytics-section/platform-insights/core/-/issues/124) (~3 weeks from prioritization)
+- **Blocking dependencies**:
+  - [Platform Insights DIP development](https://gitlab.com/gitlab-org/analytics-section/platform-insights/core/-/issues/124) (~3 weeks from prioritization)
+  - KAS telemetry proxy implementation (Runner Core team)
 - **Post-MVC**: Expand to all GitLab.com runners, then self-managed runners on GitLab.com, then Self-Managed (depends on [OAK](/handbook/engineering/architecture/design-documents/selfmanaged_segmentation/)) and Dedicated (requires GET/Instrumentor integration)
 
 See [Cross-Team Dependencies](#cross-team-dependencies) for detailed breakdown and [Phase 4](#phase-4-self-managed-and-dedicated-deployment) for Self-Managed/Dedicated deployment approach.
@@ -146,7 +147,7 @@ to ingest OTLP data and write directly to ClickHouse, bypassing PostgreSQL stagi
 sequenceDiagram
     box rgba(255, 180, 130, 0.5) Telemetry Sources
         participant Runner as GitLab Runner
-        participant KAS as Job Router (KAS)
+        participant KAS as KAS (Job Router + Telemetry Proxy)
     end
     box rgba(130, 200, 200, 0.5) Data Insights Platform
         participant Ingester as OTEL Ingester
@@ -157,7 +158,7 @@ sequenceDiagram
         participant CH as ClickHouse
     end
 
-    Note over KAS,Ingester: Job Router streams directly to DIP
+    Note over KAS,Ingester: Job Router streams directly to DIP (Phase 2)
     KAS->>Ingester: gRPC stream: job_pending span
     Ingester->>NATS: Publish event
     KAS->>Ingester: gRPC stream: job_routing span
@@ -165,17 +166,15 @@ sequenceDiagram
     KAS->>Ingester: gRPC stream: job_assigned span
     KAS->>Ingester: gRPC stream: job_running span
 
-    Note over Runner,Ingester: Runner streams directly to DIP (MVC)
-    Runner->>Ingester: gRPC stream: job_execution span (start)
-    Runner->>Ingester: gRPC stream: prepare_executor span
-    Runner->>Ingester: gRPC stream: pull_image span
-    Runner->>Ingester: gRPC stream: get_sources span
-    Runner->>Ingester: gRPC stream: ... more spans
-    Runner->>Ingester: gRPC stream: job_execution span (end)
-
-    Note over Runner,KAS: Or via KAS proxy (firewall fallback)
-    Runner-->>KAS: gRPC stream (if no direct DIP access)
-    KAS-->>Ingester: Forward OTLP
+    Note over Runner,KAS: Runner streams via KAS proxy (MVC)
+    Runner->>KAS: gRPC stream: job_execution span (start)
+    KAS->>Ingester: Forward OTLP
+    Runner->>KAS: gRPC stream: prepare_executor span
+    Runner->>KAS: gRPC stream: pull_image span
+    Runner->>KAS: gRPC stream: get_sources span
+    Runner->>KAS: gRPC stream: ... more spans
+    Runner->>KAS: gRPC stream: job_execution span (end)
+    KAS->>Ingester: Forward OTLP
 
     Note over NATS,CH: Async processing (continuous)
     NATS->>Exporter: Consume OTLP events
@@ -185,11 +184,12 @@ sequenceDiagram
 
 **Note on KAS roles**: KAS (Kubernetes Agent Server) serves two distinct roles in this architecture:
 
-- **Job Router module**: A component within KAS that emits telemetry spans about job routing
+- **Telemetry proxy** (MVC): KAS proxies telemetry from Runners to DIP, handling authentication
+  and forwarding OTLP spans. This leverages KAS's existing WebSocket encapsulation for gRPC traffic
+  and keeps DIP decoupled from the CI/CD domain.
+- **Job Router module** (Phase 2): A component within KAS that emits telemetry spans about job routing
   (pending → routing → admitted → assigned → running). Job Router has direct network access to DIP
   since it runs within GitLab infrastructure.
-- **Telemetry proxy**: KAS can also forward telemetry from Runners that cannot reach DIP directly
-  (firewall fallback path). This leverages KAS's existing WebSocket encapsulation for gRPC traffic.
 
 **Why gRPC streaming**:
 
@@ -198,23 +198,19 @@ sequenceDiagram
 - **Long-running jobs**: No need to accumulate spans in memory for hours-long jobs
 - **Efficient**: Persistent connection avoids per-request overhead
 
-**Telemetry routing options**:
+**Telemetry routing**:
 
-Runners can stream telemetry either directly to DIP or through KAS as a proxy:
+All Runner telemetry flows through KAS as a proxy to DIP. This design provides:
 
-- **Direct to DIP** (MVC): For MVC, GitLab.com runners with direct network access to DIP stream to the
-  OTEL Ingester directly. This is scoped to private runners building `gitlab-org` projects, benefiting
-  from network isolation - DIP is only accessible from within GitLab.com infrastructure, limiting the
-  attack surface. This path is a shortcut until KAS proxy support is implemented.
-- **Via KAS** (future default): The long-term path for all runners. Handles gRPC subpath installations,
-  firewall-constrained runners, and keeps DIP decoupled from CI/CD domain. Required for self-managed
-  runners that cannot reach DIP directly, or when KAS is not enabled on self-managed instances.
+- **Single integration point**: Runner already communicates with KAS for job routing; telemetry follows the same path
+- **gRPC subpath compatibility**: KAS handles WebSocket encapsulation for subpath installations
+- **Authentication centralization**: KAS validates runner/job tokens, forwarding to DIP as a trusted source
+- **DIP decoupling**: DIP remains decoupled from the CI/CD domain - no Runner token validation needed in DIP
 
-The Runner determines routing based on configuration and feature flags returned in the job payload.
-Both paths use the same authentication (job token + runner token) and OTLP format - authentication is handled
-at the OTEL Ingester level regardless of path, avoiding duplication of auth logic.
+The Runner determines whether telemetry is enabled based on feature flags returned in the job payload.
+KAS handles authentication (job token + runner token validation) and forwards authenticated OTLP spans to DIP.
 
-**Why KAS as optional proxy** (vs. Workhorse):
+**Why KAS as proxy** (vs. Workhorse or direct to DIP):
 
 - **gRPC subpath compatibility**: gRPC clients cannot prepend a subpath to the service path (e.g., `/gitlab/a.b.c.Service/Method`
   is not supported). KAS already solves this by supporting [WebSocket encapsulation](https://gitlab.com/gitlab-org/cluster-integration/gitlab-agent/-/blob/master/doc/kas_request_routing.md)
@@ -243,7 +239,7 @@ The MVC focuses on establishing the core telemetry pipeline for GitLab.com:
 
 1. **Runner telemetry collection**: Instrument GitLab Runner to collect timing and metadata for built-in build stages
    (`prepare_executor`, `pull_image`, `get_sources`, `restore_cache`, `step_script`, `after_script`, `archive_cache`, `upload_artifacts`)
-1. **Telemetry streaming**: Configure DIP to receive OTLP spans directly from Runner (KAS proxy deferred to Phase 4)
+1. **KAS telemetry proxy**: Implement KAS module to receive OTLP spans from Runner, authenticate, and forward to DIP
 1. **DIP pipeline**: Set up and configure a new Data Insights Platform instance to ingest, enrich,
    and store spans in ClickHouse
 1. **ClickHouse schema**: Create `ci_job_telemetry_spans` table with core columns
@@ -251,10 +247,9 @@ The MVC focuses on establishing the core telemetry pipeline for GitLab.com:
 
 **MVC explicitly excludes**:
 
-- KAS telemetry proxy (deferred to Phase 4 for self-managed runner support)
-- Job Router telemetry (KAS spans)
-- Rails job lifecycle spans
-- Self-Managed and Dedicated deployment
+- Job Router telemetry (KAS spans) - Phase 2
+- Rails job lifecycle spans - Phase 3
+- Self-Managed and Dedicated deployment - Phase 4
 - In-product UI visualization
 - Automated alerting
 - Resource usage metrics (CPU, memory, disk I/O)
@@ -264,7 +259,7 @@ The MVC focuses on establishing the core telemetry pipeline for GitLab.com:
 
 1. **Phase 2 - Job Router integration**: Add telemetry from KAS Job Router (scheduling spans: `job_pending`, `job_routing`, `job_admitted`, `job_assigned`, `job_running`)
 1. **Phase 3 - Rails integration**: Add job lifecycle spans from Rails (`job_lifecycle` root span, `job_queued` for queue time, wrap-up processing)
-1. **Phase 4 - Self-Managed and Dedicated**: Deploy DIP components and KAS telemetry proxy for firewall-constrained runners (Dedicated via GET/Instrumentor; Self-Managed depends on [OAK](/handbook/engineering/architecture/design-documents/selfmanaged_segmentation/))
+1. **Phase 4 - Self-Managed and Dedicated**: Deploy DIP components for self-managed environments (Dedicated via GET/Instrumentor; Self-Managed depends on [OAK](/handbook/engineering/architecture/design-documents/selfmanaged_segmentation/))
 1. **Phase 5 - Alerting**: Implement aggregated metrics and baseline alerting
 1. **Phase 6 - CI Functions DAG**: Support nested spans for CI Functions calling other functions
 1. **Phase 7 - In-product visualization**: Build GitLab UI dashboards for pipeline performance insights
@@ -276,11 +271,11 @@ This initiative requires coordination across multiple teams. MVC work items can 
 | Team/Domain                      | Responsibility                                                                                                                                                          | Blocking     | Status                   |
 | -------------------------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ------------ | ------------------------ |
 | **Runner Core** (Verify)         | [Instrument Runner to collect and stream telemetry spans](https://gitlab.com/gitlab-com/content-sites/handbook/-/merge_requests/17980#note_3022842795)                  | Yes (MVC)    | Design phase             |
+| **Runner Core** (Verify)         | [KAS telemetry proxy](#kas-telemetry-module-implementation) (gRPC endpoint, authentication, DIP forwarding)                                                             | Yes (MVC)    | Design phase             |
 | **Platform Insights**            | [DIP instance setup and integration](https://gitlab.com/gitlab-com/content-sites/handbook/-/merge_requests/17980#note_3024525358) (OTEL Ingester, authentication, instance enablement) | Yes (MVC)    | [Needs development](https://gitlab.com/gitlab-org/analytics-section/platform-insights/core/-/issues/124) (~3 weeks) |
 | **Platform Insights**            | CI Telemetry Exporter (OTLP→ClickHouse transformation, following [billing exporter pattern](https://gitlab.com/gitlab-org/analytics-section/platform-insights/core/-/tree/main/pkg/snowplow/exporter/billing)) | Yes (MVC)    | Not started              |
 | **Runner Core** (Verify)         | [Job Router telemetry integration](#phase-2-job-router-telemetry)                                                                                                       | No (Phase 2) | Future                   |
 | **Pipeline Execution** (Verify)  | [Rails job lifecycle telemetry](#phase-3-rails-integration)                                                                                                             | No (Phase 3) | Future                   |
-| **Runner Core** (Verify)         | [KAS telemetry proxy](#phase-4-self-managed-and-dedicated-deployment) for firewall-constrained runners                                                                  | No (Phase 4) | Future                   |
 | **Distribution**                 | [Self-Managed/Dedicated DIP packaging](#phase-4-self-managed-and-dedicated-deployment)                                                                                  | No (Phase 4) | Future                   |
 | **Observability**                | Potential integration with GitLab Observability (SigNoz)                                                                                                                | No           | Coordination only        |
 
@@ -293,8 +288,8 @@ This initiative requires coordination across multiple teams. MVC work items can 
 - **CI Telemetry Exporter**: Platform Insights will develop a new exporter following the
   [billing exporter pattern](https://gitlab.com/gitlab-org/analytics-section/platform-insights/core/-/tree/main/pkg/snowplow/exporter/billing).
   This exporter handles both OTLP→ClickHouse transformation and export in a single component (no separate Enricher roundtrip through NATS).
-- For MVC (GitLab.com), authentication relies on network isolation (DIP only accessible from GitLab.com infrastructure).
-  For Phase 4 (KAS proxy), KAS handles authentication to keep DIP decoupled from CI/CD domain - see [authentication open question](#runner-core).
+- For MVC (GitLab.com), KAS handles authentication (runner token + job token validation), keeping DIP decoupled from CI/CD domain.
+  See [KAS telemetry module implementation](#kas-telemetry-module-implementation) for details.
 
 **Key coordination points for MVC**:
 
@@ -380,14 +375,12 @@ This allows authentication to be handled by interceptors without parsing the mes
 
 | Path | Auth Handler | DIP Coupling | Notes |
 |------|--------------|--------------|-------|
-| Runner → DIP (MVC) | Network isolation | None | Private runners within GitLab.com infrastructure; DIP only accessible internally |
-| Runner → KAS → DIP | KAS | None | KAS validates runner/job tokens, forwards to DIP as trusted source |
+| Runner → KAS → DIP (MVC) | KAS | None | KAS validates runner/job tokens, forwards to DIP as trusted source |
 | Job Router → DIP | Internal trust | None | Job Router runs within GitLab infrastructure |
 
 This design keeps DIP decoupled from the CI/CD domain - DIP doesn't need to understand Runner tokens or job
-tokens. For the MVC, network isolation provides security (DIP is only accessible from GitLab.com infrastructure).
-For the KAS proxy path (Phase 4), KAS handles authentication since it already understands Runner/job tokens,
-then forwards validated telemetry to DIP. Rails is not involved in the telemetry path.
+tokens. KAS handles authentication since it already understands Runner/job tokens, then forwards validated
+telemetry to DIP. Rails is not involved in the telemetry path.
 
 **gRPC status codes**:
 
@@ -864,7 +857,7 @@ This diagram shows the MVC scenario (Runner telemetry only). Post-MVC phases wil
 ### GitLab Runner changes
 
 The Runner streams telemetry spans in real-time as each CI Function completes.
-A persistent gRPC connection to DIP (or KAS proxy for firewall-constrained runners) is established at job start and used throughout execution.
+A persistent gRPC connection to KAS is established at job start and used throughout execution.
 Key implementation points:
 
 1. **gRPC streaming**: Open a `StreamSpans` connection at job start, stream spans as CI Functions complete
@@ -1243,49 +1236,10 @@ and completed when the job reaches a terminal state. The `job_queued` span captu
 the job becomes pending. The `trace_id` is passed to the Runner in the job payload, ensuring all spans share the
 same trace.
 
-### Phase 4: Self-Managed and Dedicated deployment
+### KAS telemetry module implementation
 
-The MVC targets GitLab.com using the existing company-wide DIP instance. Extending to Dedicated and Self-Managed
-requires deploying DIP components (ingesters, NATS, exporters) in those environments.
-
-**Data topology**: Each deployment type has its own isolated DIP and ClickHouse instance - telemetry data does not
-cross deployment boundaries:
-
-| Deployment | DIP Instance | ClickHouse | Data Isolation |
-|------------|--------------|------------|----------------|
-| GitLab.com | Company-wide shared instance | Shared (PRD) | Per-organization via `traversal_path` |
-| Dedicated | Per-tenant instance | Per-tenant | Full tenant isolation |
-| Self-Managed | Customer-deployed | Customer-deployed | Full instance isolation |
-
-**Deployment approach**:
-
-- **Dedicated**: Requires adding DIP components into
-  [GET](https://gitlab.com/gitlab-com/gl-infra/gitlab-environment-toolkit)/[Instrumentor](https://gitlab.com/gitlab-com/gl-infra/gitlab-dedicated/instrumentor)
-  to spin up DIP for each Dedicated instance.
-- **Self-Managed**: DIP components will not be shipped into Omnibus. Self-managed deployment depends on
-  [OAK (Omnibus Alternative Kit) delivery](/handbook/engineering/architecture/design-documents/selfmanaged_segmentation/)
-  which enables faster shipping of these components and/or reuse of existing deployment tooling from GitLab.com.
-
-**KAS telemetry proxy**: This phase also includes implementing the KAS telemetry proxy for firewall-constrained
-runners that cannot reach DIP directly. KAS is preferred over Workhorse because:
-
-- **gRPC subpath support**: gRPC clients cannot prepend a subpath to service paths. KAS solves this with
-  WebSocket encapsulation - production-proven with agentk and Runner.
-- **Existing connectivity**: Runner already communicates with KAS for job routing.
-- **Team ownership**: Runner Core team owns both Runner and KAS, simplifying maintenance.
-
-**Firewall consideration**: For GitLab.com customers with self-managed runners behind firewalls, using the
-KAS telemetry proxy may require firewall adjustments. `kas.gitlab.com` and `gitlab.com` resolve to different
-IP addresses, so runners that can reach `gitlab.com` may not automatically be able to reach `kas.gitlab.com`.
-
-**Performance consideration**: When implementing the KAS proxy, avoid unmarshaling the protobuf message
-body. KAS should forward the raw bytes to DIP without parsing the span data - this avoids significant
-CPU overhead and memory allocations. Authentication tokens are in gRPC metadata (headers), so KAS can
-validate authentication without touching the message body.
-
-**KAS telemetry module implementation** ([discussion](https://gitlab.com/gitlab-com/content-sites/handbook/-/merge_requests/17980#note_3056411358)):
-
-The KAS telemetry proxy requires a new module with three components:
+The KAS telemetry proxy is implemented as a new module with three components
+([discussion](https://gitlab.com/gitlab-com/content-sites/handbook/-/merge_requests/17980#note_3056411358)):
 
 1. **gRPC endpoint**: Expose a gRPC endpoint to accept OTLP telemetry from Runner. This is straightforward
    given KAS's existing gRPC infrastructure.
@@ -1312,7 +1266,39 @@ The KAS telemetry proxy requires a new module with three components:
    credentials from a file. DIP already accepts gRPC+proto OTEL format via the existing
    [OTEL Ingester](https://gitlab.com/gitlab-org/opstrace/opstrace/-/tree/main/go/cmd/tracing).
 
+**Performance consideration**: Avoid unmarshaling the protobuf message body. KAS should forward the raw bytes
+to DIP without parsing the span data - this avoids significant CPU overhead and memory allocations.
+Authentication tokens are in gRPC metadata (headers), so KAS can validate authentication without touching
+the message body.
+
+**Firewall consideration**: For GitLab.com customers with self-managed runners behind firewalls, using the
+KAS telemetry proxy may require firewall adjustments. `kas.gitlab.com` and `gitlab.com` resolve to different
+IP addresses, so runners that can reach `gitlab.com` may not automatically be able to reach `kas.gitlab.com`.
+
 Related work is tracked under the [PREP work item](https://gitlab.com/gitlab-org/architecture/readiness/-/work_items/13).
+
+### Phase 4: Self-Managed and Dedicated deployment
+
+The MVC targets GitLab.com using the existing company-wide DIP instance. Extending to Dedicated and Self-Managed
+requires deploying DIP components (ingesters, NATS, exporters) in those environments.
+
+**Data topology**: Each deployment type has its own isolated DIP and ClickHouse instance - telemetry data does not
+cross deployment boundaries:
+
+| Deployment | DIP Instance | ClickHouse | Data Isolation |
+|------------|--------------|------------|----------------|
+| GitLab.com | Company-wide shared instance | Shared (PRD) | Per-organization via `traversal_path` |
+| Dedicated | Per-tenant instance | Per-tenant | Full tenant isolation |
+| Self-Managed | Customer-deployed | Customer-deployed | Full instance isolation |
+
+**Deployment approach**:
+
+- **Dedicated**: Requires adding DIP components into
+  [GET](https://gitlab.com/gitlab-com/gl-infra/gitlab-environment-toolkit)/[Instrumentor](https://gitlab.com/gitlab-com/gl-infra/gitlab-dedicated/instrumentor)
+  to spin up DIP for each Dedicated instance.
+- **Self-Managed**: DIP components will not be shipped into Omnibus. Self-managed deployment depends on
+  [OAK (Omnibus Alternative Kit) delivery](/handbook/engineering/architecture/design-documents/selfmanaged_segmentation/)
+  which enables faster shipping of these components and/or reuse of existing deployment tooling from GitLab.com.
 
 ### Phase 5: Aggregated metrics for alerting
 
@@ -1424,23 +1410,11 @@ The following questions (non-exhaustive) need team discussion before finalizing 
    is disabled, should telemetry be unavailable, or do we need an alternative path (e.g., direct submission
    if DIP is network-accessible, or a degraded mode without telemetry)?
 
-1. **Authentication for telemetry submission** (MVC/Phase 4): DIP should remain decoupled from the CI/CD domain
-   and not need to understand Runner or job tokens. Authentication responsibility varies by path:
-
-   - **MVC (direct to DIP)**: Network-level security. For MVC (private runners building `gitlab-org` projects only),
-     rely on infrastructure-level access controls (DIP only accessible from GitLab.com network). This limited scope
-     reduces the attack surface while we validate the architecture.
-   - **Phase 4 (KAS proxy)**: KAS handles authentication. KAS already understands Runner tokens and job tokens,
-     so it validates the runner/job association and forwards telemetry to DIP as a trusted source. This keeps
-     DIP decoupled from CI/CD domain knowledge.
-   - **Job Router**: Internal trust. Job Router runs within GitLab infrastructure and streams directly to DIP.
-
-   For the KAS proxy path, authentication uses:
-   - Runner token validates the runner is authorized (long-lived)
-   - Job token validates the job was recently executed by this runner (allows a grace period after
-     job completion, e.g., 60 seconds, for buffered spans to be flushed). One implementation option:
-     when the job completes, store the token in a Redis key with a short TTL. The telemetry endpoint
-     checks Redis for validity, avoiding changes to job token lifecycle semantics.
+1. **Authentication implementation details** (MVC): KAS handles authentication for Runner telemetry.
+   The design is documented in [KAS telemetry module implementation](#kas-telemetry-module-implementation).
+   Open questions:
+   - Should the grace period TTL (currently proposed as 60 seconds) be configurable?
+   - Should we use a dedicated Redis key prefix or leverage existing job token infrastructure?
 
    **Future direction**: The [Runner Identity architecture](https://gitlab.com/gitlab-org/architecture/gitlab-runner-identity/design-doc)
    proposes JWT-based runner identity tokens that would provide a robust long-term authentication solution.
@@ -1642,5 +1616,13 @@ The following questions (non-exhaustive) need team discussion before finalizing 
    - Added span filters via Platform Services for resource metrics enrichment
    - Documented plugin-based approach for environment-specific metrics (Docker, Kubernetes, shell)
    - Added references to Platform Services spike, Runner Technical Vision, and Fleeting metrics MR
+
+1. **KAS-first approach for MVC** (based on @josephburnett and @vtak feedback):
+   - Changed from "Direct to DIP" MVC shortcut to KAS proxy from the start
+   - Rationale: Runner ↔ KAS plumbing already exists via Job Router, single integration point simplifies architecture
+   - KAS telemetry proxy moved from Phase 4 to MVC blocking dependency
+   - Updated architecture diagram, telemetry routing, MVC scope, and cross-team dependencies
+   - Simplified authentication model: KAS handles auth from day one, no network isolation fallback
+   - Restructured Phase 4 to focus on Self-Managed/Dedicated DIP deployment only
 
 </details>
