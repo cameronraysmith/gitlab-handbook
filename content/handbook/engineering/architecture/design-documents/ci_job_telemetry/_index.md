@@ -47,12 +47,13 @@ This section summarizes the components required for CI Job Telemetry and their c
 
 | Component | Owner | Status | Timeline | Notes |
 |-----------|-------|--------|----------|-------|
-| Data Insights Platform (DIP) | Platform Insights | Production-ready | <ul><li>GitLab.com: Available</li><li>SM: TBD (tentatively FY27)</li></ul> | Powering Usage Billing for DAP |
-| OTEL Ingester | Platform Insights | [Needs development](https://gitlab.com/gitlab-org/analytics-section/platform-insights/core/-/issues/124) | ~3 weeks from prioritization | Extend for CI telemetry ingestion |
-| CI Telemetry Exporter | Platform Insights | Not started | ~3 weeks from prioritization | New exporter in [PI core](https://gitlab.com/gitlab-org/analytics-section/platform-insights/core) following [billing exporter pattern](https://gitlab.com/gitlab-org/analytics-section/platform-insights/core/-/tree/main/pkg/snowplow/exporter/billing) |
-| Company-wide DIP instance | Platform Insights | Needs enablement | ~3 weeks from prioritization | Enable for CI telemetry (can be done in parallel with development) ([Proposal MR](https://gitlab.com/gitlab-com/gl-infra/readiness/-/merge_requests/248)) |
-| KAS telemetry proxy | Runner Core | [Needs development](https://gitlab.com/gitlab-org/gitlab/-/issues/XXXXX) | TBD (MVC blocker) | Proxy for Runner telemetry to DIP |
-| Runner instrumentation | Runner Core | Design phase | TBD (MVC blocker) | New development |
+| Runner instrumentation | Runner Core | [Not started](https://gitlab.com/groups/gitlab-org/-/epics/20633) | TBD (MVC blocker) | Collects and streams telemetry spans |
+| Rails auth endpoint | CI Platform | [Not started](https://gitlab.com/gitlab-org/gitlab/-/issues/589219) | ~1 week (MVC blocker) | Internal endpoint for KAS to validate tokens |
+| KAS telemetry proxy | Runner Core | [Needs development](https://gitlab.com/groups/gitlab-org/-/epics/20830) | TBD (MVC blocker) | Receives telemetry from Runner, forwards to DIP |
+| OTEL Ingester | Platform Insights | [Needs development](https://gitlab.com/gitlab-org/analytics-section/platform-insights/core/-/issues/124) | ~3 weeks from prioritization | Receives telemetry from KAS |
+| CI Telemetry Exporter | Platform Insights | [Not started](https://gitlab.com/groups/gitlab-org/-/epics/20635) | ~3 weeks from prioritization | Transforms OTLP to ClickHouse ([billing exporter pattern](https://gitlab.com/gitlab-org/analytics-section/platform-insights/core/-/tree/main/pkg/snowplow/exporter/billing)) |
+| Company-wide DIP instance | Platform Insights | Needs enablement | ~3 weeks from prioritization | Enable for CI telemetry ([Proposal MR](https://gitlab.com/gitlab-com/gl-infra/readiness/-/merge_requests/248)) |
+| Data Insights Platform (DIP) | Platform Insights | Production-ready | <ul><li>GitLab.com: Available</li><li>SM: TBD (tentatively FY27)</li></ul> | Underlying platform (powers Usage Billing) |
 
 ### MVC timeline constraints
 
@@ -272,7 +273,7 @@ This initiative requires coordination across multiple teams. MVC work items can 
 | -------------------------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ------------ | ------------------------ |
 | **Runner Core** (Verify)         | [Instrument Runner to collect and stream telemetry spans](https://gitlab.com/gitlab-com/content-sites/handbook/-/merge_requests/17980#note_3022842795)                  | Yes (MVC)    | Design phase             |
 | **Runner Core** (Verify)         | [KAS telemetry proxy](#kas-telemetry-module-implementation) (gRPC endpoint, DIP forwarding)                                                                             | Yes (MVC)    | Design phase             |
-| **CI Platform** (Verify)         | [Rails auth endpoint](#kas-telemetry-module-implementation) (`/api/v4/internal/jobs/verify_telemetry_auth`)                                                             | Yes (MVC)    | Not started              |
+| **CI Platform** (Verify)         | [Rails auth endpoint](#kas-telemetry-module-implementation) (`/api/v4/internal/jobs/verify_telemetry_auth`)                                                             | Yes (MVC)    | Not started (~1 week)    |
 | **Platform Insights**            | [DIP instance setup and integration](https://gitlab.com/gitlab-com/content-sites/handbook/-/merge_requests/17980#note_3024525358) (OTEL Ingester, authentication, instance enablement) | Yes (MVC)    | [Needs development](https://gitlab.com/gitlab-org/analytics-section/platform-insights/core/-/issues/124) (~3 weeks) |
 | **Platform Insights**            | CI Telemetry Exporter (OTLP→ClickHouse transformation, following [billing exporter pattern](https://gitlab.com/gitlab-org/analytics-section/platform-insights/core/-/tree/main/pkg/snowplow/exporter/billing)) | Yes (MVC)    | Not started              |
 | **Runner Core** (Verify)         | [Job Router telemetry integration](#phase-2-job-router-telemetry)                                                                                                       | No (Phase 2) | Future                   |
@@ -1250,14 +1251,15 @@ The KAS telemetry proxy is implemented as a new module with three components
    **Endpoint specification:**
    - **Route**: `POST /api/v4/internal/jobs/verify_telemetry_auth`
    - **Request headers**:
-     - `JOB-TOKEN`: The job token
+     - `JOB-TOKEN`: The job token (JWT format - CI Platform is migrating from `ci_builds.token_encrypted` to JWTs)
      - `RUNNER-TOKEN`: The runner token (system or instance runner token)
    - **Response**:
      - `204 No Content` on success, with `Cache-Control: private, max-age=<seconds>` header
        indicating how long KAS can cache the authentication result for this token pair
      - `401 Unauthorized` if tokens are invalid or job was not executed by this runner
-   - **Grace period**: For jobs in a terminal state, the endpoint checks a Redis key (set when the job
-     completes with a short TTL, for example 60 seconds) to allow buffered spans to be flushed after job completion
+   - **Grace period**: For jobs in a terminal state, allow a grace period for expired tokens to flush buffered spans.
+     This can leverage `Ci::JobAuthFinder` with an optional grace period parameter for expired JWTs
+     ([discussion](https://gitlab.com/gitlab-com/content-sites/handbook/-/merge_requests/17980#note_3069246489)).
    - **Rate limiting**: New rate limit key `ci_telemetry_auth` scoped per runner, following the pattern in
      [`Gitlab::ApplicationRateLimiter`](https://gitlab.com/gitlab-org/gitlab/-/blob/master/lib/gitlab/application_rate_limiter.rb)
 
@@ -1384,14 +1386,25 @@ enables several integration paths for AI agents:
 The path to GLQL integration depends on extending GLQL to query ClickHouse data sources (currently GLQL queries PostgreSQL).
 This architectural decision should be coordinated with the Analytics and AI teams.
 
+## Design Decisions
+
+The following questions have been resolved during design review:
+
+| Decision | Resolution | Rationale |
+|----------|------------|-----------|
+| **CI Function limit per job** | No limit for MVC | CI Functions map to existing build stages which are already unbounded. Monitor in production and introduce limits only if needed. |
+| **KAS availability for self-managed** | Telemetry unavailable if KAS disabled | KAS is enabled by default. Phase 4 scope; no alternative path needed for the uncommon case of disabled KAS. |
+| **Capability fingerprint as metadata** | Yes, include in Phase 2 | Available in job payload, enables valuable queries like "which capability groups have slow cache restores?" |
+| **DIP timeline** | Tracked in [Platform Insights issue #124](https://gitlab.com/gitlab-org/analytics-section/platform-insights/core/-/issues/124) | ~3 weeks from prioritization |
+| **Telemetry coverage measurement** | Use Service Ping | Report ratio of jobs with telemetry spans vs total jobs completed in a given period. |
+| **Memory management for spans** | Non-issue with gRPC streaming | Spans are streamed as CI Functions complete, not accumulated in memory. |
+| **Resource usage metrics** | Yes, post-MVC via "span filters" | Collected by step-runner via Platform Services plugins; environment-specific (Docker API, Kubernetes Metrics Server, `/proc` parsing). See [Step-runner telemetry integration](#step-runner-telemetry-integration). |
+
 ## Open Questions
 
 The following questions (non-exhaustive) need team discussion before finalizing the design.
 
 ### Runner Core
-
-1. **CI Function limit per job** (MVC): Is there an existing limit on the number of CI Functions that can be
-   executed as part of a job? If not, should we introduce one?
 
 1. **Clock synchronization** (MVC): CI Functions can be delegated to step runners executing on different hosts with
    potentially different system clocks. This affects absolute timestamps (start/finish times), so we should define a
@@ -1402,74 +1415,26 @@ The following questions (non-exhaustive) need team discussion before finalizing 
    The Runner already tracks section timing for trace output (`common/build_section.go`). Key decisions:
    - Extend existing section tracking vs. separate telemetry collection
    - Which OpenTelemetry Go packages to use (`go.opentelemetry.io/otel` vs. manual span construction)
-   - Memory management for span accumulation during long-running jobs (non-issue if using gRPC streaming)
    - Custom executor support: Where should telemetry submission code live to prevent custom executors
      from pushing arbitrary data? (The code should be in the Runner core, not executor-controlled)
 
-1. **KAS availability for self-managed** (Phase 4): KAS is enabled by default on self-managed GitLab but can be
-   disabled. The KAS telemetry proxy requires KAS to be enabled. For fully self-managed deployments where KAS
-   is disabled, should telemetry be unavailable, or do we need an alternative path (e.g., direct submission
-   if DIP is network-accessible, or a degraded mode without telemetry)?
+   *Note: Memory management for span accumulation is not a concern since we use gRPC streaming.*
 
 1. **Authentication implementation details** (MVC): KAS handles authentication for Runner telemetry.
    The design is documented in [KAS telemetry module implementation](#kas-telemetry-module-implementation).
-   Open questions:
+   Open question:
    - Should the grace period TTL (currently proposed as 60 seconds) be configurable?
-   - Should we use a dedicated Redis key prefix or leverage existing job token infrastructure?
+
+   **Note**: CI Platform is migrating job tokens from `ci_builds.token_encrypted` to JWTs. The grace period
+   for expired tokens can leverage `Ci::JobAuthFinder` with an optional grace period parameter
+   ([discussion](https://gitlab.com/gitlab-com/content-sites/handbook/-/merge_requests/17980#note_3069246489)).
 
    **Future direction**: The [Runner Identity architecture](https://gitlab.com/gitlab-org/architecture/gitlab-runner-identity/design-doc)
    proposes JWT-based runner identity tokens that would provide a robust long-term authentication solution.
    This aligns with [Platform Insights issue #98](https://gitlab.com/gitlab-org/analytics-section/platform-insights/core/-/issues/98).
    However, Runner Identity won't be available for this MVC.
 
-1. **Capability fingerprint as telemetry metadata** (Phase 2): The
-   [Job Router](/handbook/engineering/architecture/design-documents/runner_job_router/#capability-fingerprinting)
-   uses capability fingerprinting - a stable hash identifying job-runner compatibility factors (tags, runner type,
-   protected status, project access).
-
-   Should we capture `capability_fingerprint` as a span attribute? This would enable queries like:
-   - "Which capability groups have slow cache restores?"
-   - "What's the average queue time per capability fingerprint?"
-   - "Are certain runner configurations consistently slower?"
-
-   The fingerprint is available from GitLab's runner check endpoint and GraphQL APIs, so it could be included
-   in the job payload passed to the Runner.
-
-1. **Resource usage metrics** (post-MVC): Should we capture resource consumption (CPU, memory, disk I/O) at the job
-   level and/or per span? This would enable answering questions like:
-   - Which jobs are CPU-bound vs. I/O-bound?
-   - Which jobs would benefit from larger instance types?
-   - Are there resource-intensive spans that could be optimized?
-   - What is the disk write throughput for cache archiving?
-
-   **Proposed columns** (similar to `rx_bytes`/`tx_bytes` for network):
-   - `disk_read_bytes` (`Int64`): Bytes read from disk during the span
-   - `disk_write_bytes` (`Int64`): Bytes written to disk during the span
-   - `cpu_time_ms` (`Int64`): CPU time consumed (user + system)
-
-   All would default to `-1` (not reported) to distinguish from `0` (reported as zero), matching the pattern used for `rx_bytes`/`tx_bytes`.
-
-   **OTLP attributes**: `ci.disk.read_bytes`, `ci.disk.write_bytes`, `ci.cpu.time_ms`
-
-   **Use cases by function**:
-   - `pull_image`: disk writes (extracted layers), CPU (decompression)
-   - `restore_cache`: disk writes (extracted files), CPU (decompression)
-   - `archive_cache`: disk reads (source files), disk writes (archive), CPU (compression)
-   - `step_script`: varies by workload
-
-   **Considerations**:
-   - The Runner would need to collect resource metrics from the executor (container stats, cgroup metrics, `/proc` parsing)
-   - Per-span measurement requires capturing deltas before/after each span
-   - Not all executors can easily measure these (Docker executor vs. shell executor)
-   - Impact on payload size and storage costs
-
 ### Platform Insights
-
-1. **Data Insights Platform timeline** (MVC): DIP is on the critical path for this feature. The MVC uses the existing
-   company-wide DIP instance with OTEL Ingester and ClickHouse Exporter. We need to align with the Platform Insights
-   team on timeline and capacity for supporting this use case.
-
-   For Self-Managed and Dedicated deployment approach, see [Phase 4](#phase-4-self-managed-and-dedicated-deployment).
 
 1. **ClickStack as alternative backend** (MVC/Phase 4): [ClickStack](https://clickhouse.com/docs/use-cases/observability/clickstack/overview)
    is ClickHouse's observability solution with native OpenTelemetry ingestion. It provides:
@@ -1486,12 +1451,6 @@ The following questions (non-exhaustive) need team discussion before finalizing 
    - What are the implications for Self-Managed deployment? ClickStack OSS is available today vs DIP's TBD timeline.
    - Would using ClickStack create an external dependency that conflicts with GitLab's architecture principles?
    - How would GitLab UI components query ClickStack data? Is there an existing integration path?
-
-1. **Telemetry coverage measurement** (MVC): How do we measure the percentage of jobs that have telemetry
-   at the instance level? This is important for tracking rollout progress and identifying gaps.
-
-   **Suggested approach**: Use Service Ping to report the ratio of jobs with telemetry spans vs total jobs
-   completed in a given period.
 
 ### Observability
 
@@ -1531,11 +1490,11 @@ The following questions (non-exhaustive) need team discussion before finalizing 
 
 1. **Resource abstraction**: Added generic `resource_type`, `resource_key`, `resource_operation`, `resource_hit` columns to handle diverse CI Functions (cache, artifacts, images, repositories) without function-specific metadata fields.
 
-1. **Separate sync service**: Changed from extending `CiFinishedBuildsSyncService` to a new `CiFinishedBuildsTelemetrySyncService` called by the parent service for better separation of concerns. _(Superseded by #8)_
+1. **Separate sync service**: Changed from extending `CiFinishedBuildsSyncService` to a new `CiFinishedBuildsTelemetrySyncService` called by the parent service for better separation of concerns. *(Superseded by #8)*
 
 1. **`traversal_path` column**: Added Siphon-like hierarchy de-normalization to enable org/group/project level reporting in ClickHouse.
 
-1. **`spans` column**: Renamed PostgreSQL column from `functions` to `spans` to align with OTLP terminology and support future data sources like Job Router. _(Superseded by #8)_
+1. **`spans` column**: Renamed PostgreSQL column from `functions` to `spans` to align with OTLP terminology and support future data sources like Job Router. *(Superseded by #8)*
 
 1. **Data Insights Platform consideration**: Added as open question - potential alternative to PostgreSQL staging that would use DIP's ingester → NATS → enricher → ClickHouse pipeline. Updated with feedback from the Platform Insights team: DIP is production-ready and an implementation of the OTEL ingester and ClickHouse exporter already exists from their previous work on Opstrace.
 
@@ -1625,5 +1584,20 @@ The following questions (non-exhaustive) need team discussion before finalizing 
    - Updated architecture diagram, telemetry routing, MVC scope, and cross-team dependencies
    - Simplified authentication model: KAS handles auth from day one, no network isolation fallback
    - Restructured Phase 4 to focus on Self-Managed/Dedicated DIP deployment only
+
+1. **Closed open questions**:
+   - Added "Design Decisions" section documenting resolved questions
+   - CI Function limit: No limit for MVC, monitor in production
+   - KAS availability for self-managed: Telemetry unavailable if KAS disabled (Phase 4 scope)
+   - Capability fingerprint: Yes, include in Phase 2
+   - DIP timeline: Tracked in Platform Insights issue
+   - Telemetry coverage: Use Service Ping
+   - Memory management: Non-issue with gRPC streaming
+   - Resource usage metrics: Yes, post-MVC via span filters (per @josephburnett feedback)
+
+1. **JWT-based job token authentication** (per @fabiopitino feedback):
+   - Updated auth endpoint spec to note job tokens are migrating to JWT format
+   - Grace period for expired tokens can leverage `Ci::JobAuthFinder` with optional grace period parameter
+   - Removed Redis key approach from open questions (JWT expiry handles this)
 
 </details>
