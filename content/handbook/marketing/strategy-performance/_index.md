@@ -8,7 +8,8 @@ description: >-
 
 ### Leadership
 
-- [Viola Hempel, Director, Marketing Analytics](https://gitlab.com/vhempel)
+- [Djordje Micovic, Sr. Manager, Marketing Analytics](https://gitlab.com/dmicovic)
+- [David Egan, Sr. Manager, Marketing Analytics](https://gitlab.com/degan)
 
 ### Team Members
 
@@ -16,12 +17,8 @@ Each functional marketing team has a designated point of contact with Marketing 
 
 | **Team Member** | **Role** | **Area of Focus** |
 |-----------------|----------|--------------------------------|
-| [David Egan](https://gitlab.com/degan) | Sr. Manager, Marketing Analytics | Top to middle of funnel |
-| [Djordje Micovic](https://gitlab.com/dmicovic) | Sr. Manager, Marketing Analytics | Middle to bottom of funnel |
-| [Robert Kohnke](https://gitlab.com/rkohnke) | Senior Analytics Engineer | [Marketing Analytics Engineering](/handbook/marketing/strategy-performance/marketing-analytics-engineering/) |
-| [Jerome Ahye](https://gitlab.com/jahye1) | Data Scientist | Marketing Data Science |
 | [Dennis Charukulvanich](https://gitlab.com/dennischarukulvanich) | Senior Data Analyst | Top of funnel |
-| [Ankit Kanwar](https://gitlab.com/akanwar) | Senior Data Analyst | Full Stack marketing |
+| [Ankit Kanwar](https://gitlab.com/akanwar) | Senior Data Analyst | Full Stack Marketing |
 | [Luke Salmas](https://gitlab.com/lsalmas) | Senior Data Analyst | Bottom of funnel |
 
 ## How to Work with Us
@@ -38,7 +35,6 @@ Select an appropriate template or use the default if none fit your request.
 - [List Request](https://gitlab.com/gitlab-com/marketing/marketing-strategy-performance/-/issues/new?description_template=List%20Request): User list pull
 - [Web Analytics Request](https://gitlab.com/gitlab-com/marketing/marketing-strategy-performance/-/issues/new?description_template=Web%20Analytics%20Request): Web data analysis
 - [Pixel Implementation](https://gitlab.com/gitlab-com/marketing/marketing-strategy-performance/-/issues/new?description_template=Pixel%20Implementation): Third-party script implementation on the marketing website
-- [Data Engineer Request](https://gitlab.com/gitlab-com/marketing/marketing-strategy-performance/-/issues/new?description_template=Data%20Engineer%20Request): Assistance with coding, coding standards, or data engineering
 - [Marketing Analytics Onboarding](https://gitlab.com/gitlab-com/marketing/marketing-strategy-performance/-/issues/new?description_template=Marketing%20Analytics%20Onboarding): Internal only - new team member onboarding
 
 ### Who to Assign Issues To
