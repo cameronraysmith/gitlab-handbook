@@ -70,6 +70,7 @@ Give the status update in raw markdown (preformatted text) and do not use any ma
    1. A link to the demo / walkthrough video
    1. An instruction to direct the Grand Reviewers to close the epic
    1. Emojis and / or shout-outs are also welcome but not required
+   1. Note: remember to update the hours tracking field in the status update template with any hours worked during the final week of the project (not cumulative hours for the entire epic)
 
 Completed epics will be reviewed, celebrated, updated to done, and closed in the next [`Platforms Grand Review`](https://www.youtube.com/playlist?list=PL05JrBw4t0KqDXSHdlUvPWHOj_Hw8JdQ1) (Playlist accessible using GitLab Unfiltered account).
 
