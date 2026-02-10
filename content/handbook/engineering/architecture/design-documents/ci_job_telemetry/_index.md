@@ -1407,6 +1407,8 @@ The following questions have been resolved during design review:
 | **Telemetry coverage measurement** | Use Service Ping | Report ratio of jobs with telemetry spans vs total jobs completed in a given period. |
 | **Memory management for spans** | Non-issue with gRPC streaming | Spans are streamed as CI Functions complete, not accumulated in memory. |
 | **Resource usage metrics** | Yes, post-MVC via "span filters" | Collected by step-runner via Platform Services plugins; environment-specific (Docker API, Kubernetes Metrics Server, `/proc` parsing). See [Step-runner telemetry integration](#step-runner-telemetry-integration). |
+| **Authentication grace period TTL** | Fixed at 60 seconds, not configurable | Allows buffered spans to flush after job completion. Uses `Ci::JobAuthFinder` with grace period parameter for expired JWTs ([discussion](https://gitlab.com/gitlab-com/content-sites/handbook/-/merge_requests/17980#note_3069246489)). |
+| **Clock synchronization** | Trust durations and parent-child relationships | CI Functions can be delegated to step runners on different hosts with clock drift. Based on [Jaeger prior art](https://github.com/jaegertracing/jaeger/issues/722):<br/>• Trust durations from monotonic clocks<br/>• Use `trace_id`/`span_id`/`parent_span_id` for hierarchy, not timestamp ordering<br/>• Accept visual oddities in trace UIs<br/>• Leverage backend clock skew adjusters |
 
 ## Open Questions
 
@@ -1414,51 +1416,15 @@ The following questions (non-exhaustive) need team discussion before finalizing 
 
 ### Runner Core
 
-1. **Clock synchronization** (MVC): CI Functions can be delegated to step runners executing on different hosts with
-   potentially different system clocks. This affects absolute timestamps (start/finish times), so we should define a
-   way to synchronize the clocks - for example clock skew estimation at request time (simplest),
-   or [Hybrid Logical Clocks](https://sergeiturukin.com/2017/06/26/hybrid-logical-clocks.html) (more robust).
-
 1. **Runner implementation approach** (MVC): How should telemetry collection integrate with existing Runner code?
    The Runner already tracks section timing for trace output (`common/build_section.go`). Key decisions:
    - Extend existing section tracking vs. separate telemetry collection
-   - Which OpenTelemetry Go packages to use (`go.opentelemetry.io/otel` vs. manual span construction)
    - Custom executor support: Where should telemetry submission code live to prevent custom executors
      from pushing arbitrary data? (The code should be in the Runner core, not executor-controlled)
 
    *Note: Memory management for span accumulation is not a concern since we use gRPC streaming.*
 
-1. **Authentication implementation details** (MVC): KAS handles authentication for Runner telemetry.
-   The design is documented in [KAS telemetry module implementation](#kas-telemetry-module-implementation).
-   Open question:
-   - Should the grace period TTL (currently proposed as 60 seconds) be configurable?
-
-   **Note**: CI Platform is migrating job tokens from `ci_builds.token_encrypted` to JWTs. The grace period
-   for expired tokens can leverage `Ci::JobAuthFinder` with an optional grace period parameter
-   ([discussion](https://gitlab.com/gitlab-com/content-sites/handbook/-/merge_requests/17980#note_3069246489)).
-
-   **Future direction**: The [Runner Identity architecture](https://gitlab.com/gitlab-org/architecture/gitlab-runner-identity/design-doc)
-   proposes JWT-based runner identity tokens that would provide a robust long-term authentication solution.
-   This aligns with [Platform Insights issue #98](https://gitlab.com/gitlab-org/analytics-section/platform-insights/core/-/issues/98).
-   However, Runner Identity won't be available for this MVC.
-
 ### Platform Insights
-
-1. **ClickStack as alternative backend** (MVC/Phase 4): [ClickStack](https://clickhouse.com/docs/use-cases/observability/clickstack/overview)
-   is ClickHouse's observability solution with native OpenTelemetry ingestion. It provides:
-   - Built-in OTLP endpoints (gRPC/HTTP) through OpenTelemetry Collector
-   - Pre-built schemas optimized for traces
-   - Open source version available for self-managed deployments
-   - Managed option through ClickHouse Cloud
-
-   **Questions to explore with Platform Insights:**
-   - Could ClickStack simplify the architecture by providing out-of-box OTEL ingestion, avoiding the need to build
-     a custom OTEL Ingester for DIP?
-   - How does ClickStack's trace schema compare to DIP's? Can CI-specific attributes (job_id, project_id, etc.)
-     be properly indexed for our query patterns?
-   - What are the implications for Self-Managed deployment? ClickStack OSS is available today vs DIP's TBD timeline.
-   - Would using ClickStack create an external dependency that conflicts with GitLab's architecture principles?
-   - How would GitLab UI components query ClickStack data? Is there an existing integration path?
 
 ### Observability
 
@@ -1613,5 +1579,13 @@ The following questions (non-exhaustive) need team discussion before finalizing 
    - Reuse `authenticate_gitlab_kas_request!` helper for KAS authentication
    - Use `Gitlab-Agent-Api-Request` header for runner token (same as Job Router)
    - Added new `Gitlab-Ci-Job-Token-Request` header for job JWT
+
+1. **Authentication grace period**: Fixed TTL at 60 seconds (not configurable), using `Ci::JobAuthFinder` with grace period.
+
+1. **Clock synchronization approach** (based on [Jaeger prior art](https://github.com/jaegertracing/jaeger/issues/722)):
+   - Trust durations (monotonic clocks), use parent-child relationships for hierarchy
+   - Accept that clock drift may cause visual oddities in trace UIs
+   - Leverage backend clock skew adjusters
+   - Defer advanced solutions (HLC, skew estimation) to post-MVC
 
 </details>
