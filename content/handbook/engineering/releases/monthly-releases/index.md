@@ -9,7 +9,7 @@ Monthly releases are the vehicle for delivering new features, bug fixes, and per
 For the general release policy framework including ownership, exception process, and escalation paths, see the [Release Policy](/handbook/engineering/releases/#release-policy) section.
 
 {{< alert color="info" >}}
-**For Product & Marketing Teams:** Events, announcements, and feature launches must align with the [monthly release schedule](#monthly-release-schedule). Features ship in monthly releases only — patch and internal releases do not include new functionality. If a feature misses the monthly deadline, communicate the delay to stakeholders; the next monthly release is the appropriate vehicle to release it. See [Ownership When Deadlines Are Missed](/handbook/engineering/releases/#ownership-when-deadlines-are-missed).
+**For Product & Marketing Teams:** Events, announcements, and feature launches must align with the [monthly release schedule](/handbook/engineering/releases/monthly-releases/#monthly-release-schedule). Features ship in monthly releases only — patch and internal releases do not include new functionality. If a feature misses the monthly deadline, communicate the delay to stakeholders; the next monthly release is the appropriate vehicle to release it. See [Ownership When Deadlines Are Missed](/handbook/engineering/releases/#ownership-when-deadlines-are-missed).
 {{< /alert >}}
 
 ## Monthly release overview
