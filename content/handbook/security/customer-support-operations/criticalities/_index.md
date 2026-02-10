@@ -1,7 +1,7 @@
 ---
 title: 'Criticalities'
 description: 'Documentation on change and system criticalities'
-date: 2026-01-07
+date: 2026-02-09
 aliases:
 - '/handbook/security/customer-support-operations/change-criticalities/'
 - '/handbook/security/customer-support-operations/docs/system-criticiality/'
@@ -71,99 +71,10 @@ For definitions of this, please see [Designating Critical System Tiers](/handboo
 
 ### Customer Support Operations System Criticality
 
-{{% alert title="Note" color="primary" %}}
+{{% alert title="Note" color="warning" %}}
 
-- This currently documents all systems and their criticality. Future plans will deprecate this section (using the various handbook pages to detail system criticality there instead).
+This should act as a Single Source of Truth (SSoT) for the Customer Support Operations team. If changes need to be made to the table, you should make a MR to the handbook modifying the `data/customer_support_operations_criticalities.yaml` file (which is used to generate the below table).
 
 {{% /alert %}}
 
-| Level | Item | [Data classification](/handbook/security/policies_and_standards/data-classification-standard/) |
-|-------|------|---------------------|
-| Mission Critical | Support Readiness Token Checker | Green |
-| | System Checkers > GitLab | Green |
-| | System Checkers > Zendesk Global | Green |
-| | System Checkers > Zendesk US Government | Green |
-| | Zendesk Global Instance | Red |
-| | Zendesk Global Provisioning | Yellow  |
-| | Zendesk Global Roles | Green |
-| | Zendesk Global Salesforce Sync | Orange |
-| | Zendesk Global Schedules | Green |
-| | Zendesk Global SLA Policies | Green |
-| | Zendesk Global Theme | Green |
-| | Zendesk Global Ticket Forms and Fields | Green |
-| | Zendesk Global Triggers | Green |
-| | Zendesk US Government instance | Red |
-| | Zendesk US Government Provisioning | Yellow |
-| | Zendesk US Government Roles | Green |
-| | Zendesk US Government Salesforce Sync | Orange |
-| | Zendesk US Government Schedules | Green |
-| | Zendesk US Government SLA Policies | Green |
-| | Zendesk US Government Theme | Green |
-| | Zendesk US Government Ticket Forms and Fields | Green |
-| | Zendesk US Government Triggers | Green |
-| Business Critical | Notify Oncall (via slack) | Yellow |
-| | Support Super Form | Green |
-| | Support Super Form Processor | Orange |
-| | System Audits | Yellow |
-| | System Checkers > Pagerduty | Green |
-| | Zendesk Global Contacts (CMP sync) | Orange |
-| | Zendesk Global Help Center Categories | Green |
-| | Zendesk Global Help Center Management Permissions Groups | Green |
-| | Zendesk Global Help Center Sections | Green |
-| | Zendesk Global Help Center User Segments | Green |
-| | Zendesk Global Organization Deletion | Orange |
-| | Zendesk Global Organization Fields | Green |
-| | Zendesk Global Views | Green |
-| | Zendesk US Government Help Center Categories | Green |
-| | Zendesk US Government Help Center Management Permissions Groups | Green |
-| | Zendesk US Government Help Center Sections | Green |
-| | Zendesk US Government Help Center User Segments | Green |
-| | Zendesk US Government Organization Deletion | Orange |
-| | Zendesk US Government Organization Fields | Green |
-| | Zendesk US Government Ticket Round Robin | Red |
-| | Zendesk US Government Views | Green |
-| Business Operational | 1Password Support Operations Vault | Green |
-| | 1Password Support Vault | Green |
-| | Calendly | Orange |
-| | CES processor | Orange |
-| | CES survey form (source) | Green |
-| | CES survey form (target) | Green |
-| | Dev Pulse (Zendesk Global) | Red |
-| | Mid-ticket feedback form for US Government | Green |
-| | Mid-ticket feedback processor for Global | Orange |
-| | Mid-ticket feedback processor for US Government | Orange |
-| | Support Team YAML files | Yellow |
-| | System Checkers > Calendly | Green |
-| | System Checkers > Unbabel | Green |
-| | Unbabel | Red |
-| | US Government Customer Feedback Form | Green |
-| | Zendesk Global Applications | Green |
-| | Zendesk Global Articles sync | Green |
-| | Zendesk Global Audit Events Analyzer | Yellow |
-| | Zendesk Global Contact Management Projects | Orange |
-| | Zendesk Global Groups | Green |
-| | Zendesk Global Knowledge Center (articles, sections, categories) | Green |
-| | Zendesk Global Ticket Processor | Red |
-| | Zendesk Global User Fields | Green |
-| | Zendesk US Government Applications | Red |
-| | Zendesk US Government Articles sync | Green |
-| | Zendesk US Government Audit Events Analyzer | Yellow |
-| | Zendesk US Government Groups | Green |
-| | Zendesk US Government Knowledge Center (articles, sections, categories) | Green |
-| | Zendesk US Government Ticket Processor | Red |
-| | Zendesk US Government User Fields | Green |
-| Administrative | Calendly Events to gCal Events | Yellow |
-| | VBT slackbot | Green |
-| | Webhook payload multiline to singleline (Zendesk Global) | Orange |
-| | Zendesk Global Agent Sync | Yellow |
-| | Zendesk Global Automations | Green |
-| | Zendesk Global Dynamic Content | Green |
-| | Zendesk Global Light agent provisioning | Yellow |
-| | Zendesk Global Macros | Green |
-| | Zendesk Global Maintenance Tasks | Orange |
-| | Zendesk Global Salesforce Cases | Orange |
-| | Zendesk US Government Agent Sync | Yellow |
-| | Zendesk US Government Automations | Green |
-| | Zendesk US Government Macros | Green |
-| | Zendesk US Government Maintenance Tasks | Orange |
-| | Zendesk US Government Salesforce Cases | Orange |
+{{< security/customer-support-operations-criticalities >}}
