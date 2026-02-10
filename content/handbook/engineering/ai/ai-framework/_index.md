@@ -15,7 +15,7 @@ If you're interested in the team's Objectives and Key Results (OKRs), you can fi
 
 The following team members are permanent members of the AI Framework Group:
 
-{{< team-by-manager-slug manager="wortschi" role="AI Framework" >}}
+{{< team-by-manager-slug manager="martin-w" role="AI Framework" >}}
 
 ### Stable Counterparts
 
