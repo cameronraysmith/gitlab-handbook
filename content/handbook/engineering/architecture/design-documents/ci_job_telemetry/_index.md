@@ -1196,7 +1196,97 @@ are already available in both Rails and Go.
 - Doesn't align with Job Router's gRPC-based architecture
 - All-or-nothing: job cancellation loses all telemetry
 
-**Decision**: Rejected. gRPC streaming is necessary to support real-time telemetry and align with the Job Router architecture.
+**Decision**: Rejected for MVC. gRPC streaming provides real-time telemetry and aligns with the Job Router architecture.
+However, see Alternative 4 below for OTLP/HTTP consideration.
+
+### Alternative 4: OTLP/HTTP instead of gRPC
+
+**Approach**: Use OTLP/HTTP (POST with protobuf body) instead of gRPC streaming.
+
+**Pros**:
+
+- Works over HTTP/1.1, through corporate proxies, through Cloudflare
+- Works on subpath installs without WebSocket encapsulation
+- No HTTP/2 dependency
+- Simpler transport layer
+- [Duo Workflow learned this lesson](https://handbook.gitlab.com/handbook/engineering/architecture/design-documents/duo_workflow/decisions/002_add_websocket_support/) when they had to add WebSocket support for gRPC compatibility
+
+**Cons**:
+
+- No true streaming (must batch spans)
+- Higher latency due to batching delay
+- Higher memory footprint (must buffer spans for batch POSTs rather than streaming immediately)
+- Less alignment with Job Router's gRPC-based architecture
+
+**Note**: The [DIP OTEL Ingester](https://gitlab.com/gitlab-org/opstrace/opstrace/-/tree/main/go/cmd/tracing)
+already supports both gRPC and HTTP through the standard OpenTelemetry Collector's `otlpreceiver`.
+
+**Decision**: Worth reconsidering. The current design uses gRPC for consistency with Job Router and streaming
+support. However, if streaming isn't critical (batched POSTs at intervals may suffice), OTLP/HTTP could
+simplify the architecture by potentially eliminating the need for KAS as a transport proxy. This is an
+open question for further discussion with the Runner team.
+
+### Alternative 5: Off-the-shelf OTEL backends (OTEL Collector, Jaeger, Tempo)
+
+**Approach**: Use the standard [OpenTelemetry Collector](https://opentelemetry.io/docs/collector/) with its
+[ClickHouse exporter](https://github.com/open-telemetry/opentelemetry-collector-contrib/tree/main/exporter/clickhouseexporter)
+instead of custom DIP components.
+
+**Pros**:
+
+- Battle-tested, production-ready infrastructure
+- Could replace KAS proxy, DIP Ingester, NATS, and CI Telemetry Exporter
+- Active community and ecosystem
+- GitLab's own (divested) observability tracing effort validated this pattern
+
+**Cons**:
+
+- **Schema control**: OTEL Collector's ClickHouse exporter uses a generic schema. We need denormalized
+  columns (for example, `job_id`, `project_id`, `cache_key`) for fast CI-specific queries. This would require either:
+  - Custom processor in the Collector pipeline, or
+  - Materialized Views in ClickHouse to extract CI attributes
+- **Operational ownership**: Who operates the OTEL Collector in production? Infrastructure team capacity needed.
+- **Self-Managed compatibility**: Must ensure the Collector version works across customer environments
+- **Auth integration**: Collector doesn't natively integrate with GitLab's job token authentication
+
+**Note**: The [existing DIP OTEL Ingester](https://gitlab.com/gitlab-org/opstrace/opstrace/-/tree/main/go/cmd/tracing)
+is built on the standard OpenTelemetry Collector, which already supports both gRPC (port 4317) and
+HTTP (port 4318) through `otlpreceiver`. This means DIP can accept either protocol without additional development.
+Note that the DIP OTEL Ingester would also require customization to support denormalized columns -
+this tradeoff applies equally to both approaches.
+
+**Decision**: Not chosen for MVC primarily due to **ownership considerations**. The transformation
+logic to denormalize span attributes into CI-specific columns is needed regardless of which component
+performs it. The key distinction is:
+
+- **OTEL Collector approach**: Platform Insights (DIP team) would own the ClickHouse exporter and
+  CI-specific customizations
+- **CI Telemetry Exporter approach**: Follows the billing exporter pattern where the consuming team
+  (CI/Verify) owns the transformation logic
+
+The current design keeps CI telemetry transformation ownership with the CI domain. However, this
+remains a valid option for future consideration if ownership boundaries change.
+
+### Alternative 6: ClickStack
+
+**Approach**: Use [ClickStack](https://clickhouse.com/docs/use-cases/observability/clickstack/overview),
+ClickHouse's OpenTelemetry-native observability stack with HyperDX UI.
+
+**Pros**:
+
+- Native OTLP ingestion out of the box
+- Includes HyperDX UI for trace exploration and dashboards
+- Available as managed (ClickHouse Cloud) or open source
+
+**Cons**:
+
+- **ClickHouse version dependency**: ClickStack requires recent ClickHouse versions that may not be
+  available in all Self-Managed/Dedicated deployments we need to support
+- **Schema flexibility**: Same concern as Alternative 5 regarding denormalized columns
+
+**Decision**: Not viable for MVC due to ClickHouse version constraints for Self-Managed/Dedicated
+deployments. Could be reconsidered for GitLab.com-only features or once minimum ClickHouse version
+requirements increase.
 
 ## Future Considerations
 
@@ -1440,6 +1530,13 @@ The following questions (non-exhaustive) need team discussion before finalizing 
 
 ### Platform Insights
 
+1. **ClickHouse 25 + JSON columns for MVC** (GitLab.com only): Could we use ClickHouse 25's native JSON
+   column support instead of denormalized columns? This would remove the need for custom processors in
+   the OTEL Collector/Ingester pipeline, since span attributes could be stored as JSON and queried directly.
+   Tradeoff: Query performance may differ from denormalized columns. Requires evaluation with expected
+   query patterns. Only applicable for GitLab.com MVC; Self-Managed would need a different approach
+   if running older ClickHouse versions.
+
 ### Observability
 
 1. **Trace ID coordination with GitLab Observability** (post-MVC): GitLab Observability's
@@ -1605,5 +1702,10 @@ The following questions (non-exhaustive) need team discussion before finalizing 
    - Added new phase for GitLab Duo integration through DAP → `run_glql_query` → GLQL API → GraphQL pipeline
    - Documented example use cases (pipeline optimization, cache analysis, regression detection)
    - Referenced GLQL architecture and Duo Agent Platform foundational agents
+
+1. **Expanded Alternative Solutions** (per @ash2k feedback):
+   - Added Alternative 4: OTLP/HTTP instead of gRPC - simpler transport, works through proxies/Cloudflare
+   - Added Alternative 5: Off-the-shelf OTEL backends (OTEL Collector, Jaeger, Tempo) - documented tradeoffs around schema control and operational ownership
+   - Added Alternative 6: ClickStack - ruled out due to ClickHouse version constraints for Self-Managed
 
 </details>
