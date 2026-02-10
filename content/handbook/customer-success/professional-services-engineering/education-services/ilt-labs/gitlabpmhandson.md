@@ -17,8 +17,8 @@ description: "This Hands-On Guide walks you through the lab exercises used in th
 
 Here are some quick links that may be useful when reviewing this Hands On Guide.
 
-* [GitLab Agile Portfolio Management course description](https://university.gitlab.com/pages/agile-training/)
-* [GitLab Agile Portfolio Management Specialist certification details](https://university.gitlab.com/pages/certifications/)
+* [GitLab Agile Portfolio Management Course Description](https://university.gitlab.com/pages/agile-training/)
+* [GitLab Certified Agile Portfolio Management Associate Certification Details](https://university.gitlab.com/pages/certifications/)
 
 ## Suggestions?
 
