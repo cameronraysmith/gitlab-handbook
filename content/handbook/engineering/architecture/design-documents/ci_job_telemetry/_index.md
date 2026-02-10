@@ -27,7 +27,7 @@ The proposed solution introduces a telemetry infrastructure where multiple sourc
 1. **Job Router**: Scheduling and routing metrics (pending→accepted, admission control)
 1. **Runner**: Execution-level metrics (CI Functions, resource operations)
 
-Telemetry is streamed in real-time through gRPC to the Data Insights Platform via KAS,
+Telemetry is streamed in real-time through gRPC to the Data Insights Platform through KAS,
 which acts as a proxy to the OTEL Ingester.
 See [Open Question: Job Router telemetry](#open-questions) for Job Router integration details.
 CI Functions are the unified abstraction for all timed operations within a job, encompassing:
@@ -213,7 +213,7 @@ KAS handles authentication (job token + runner token validation) and forwards au
 
 **Why KAS as proxy** (vs. Workhorse or direct to DIP):
 
-- **gRPC subpath compatibility**: gRPC clients cannot prepend a subpath to the service path (e.g., `/gitlab/a.b.c.Service/Method`
+- **gRPC subpath compatibility**: gRPC clients cannot prepend a subpath to the service path (for example, `/gitlab/a.b.c.Service/Method`
   is not supported). KAS already solves this by supporting [WebSocket encapsulation](https://gitlab.com/gitlab-org/cluster-integration/gitlab-agent/-/blob/master/doc/kas_request_routing.md)
   for gRPC traffic when GitLab is installed on a subpath - production-proven with agentk and Runner.
 - **Architectural simplicity**: Runner already communicates with KAS for job routing; telemetry follows the same path.
@@ -260,10 +260,11 @@ The MVC focuses on establishing the core telemetry pipeline for GitLab.com:
 
 1. **Phase 2 - Job Router integration**: Add telemetry from KAS Job Router (scheduling spans: `job_pending`, `job_routing`, `job_admitted`, `job_assigned`, `job_running`)
 1. **Phase 3 - Rails integration**: Add job lifecycle spans from Rails (`job_lifecycle` root span, `job_queued` for queue time, wrap-up processing)
-1. **Phase 4 - Self-Managed and Dedicated**: Deploy DIP components for self-managed environments (Dedicated via GET/Instrumentor; Self-Managed depends on [OAK](/handbook/engineering/architecture/design-documents/selfmanaged_segmentation/))
+1. **Phase 4 - Self-Managed and Dedicated**: Deploy DIP components for self-managed environments (Dedicated through GET/Instrumentor; Self-Managed depends on [OAK](/handbook/engineering/architecture/design-documents/selfmanaged_segmentation/))
 1. **Phase 5 - Alerting**: Implement aggregated metrics and baseline alerting
 1. **Phase 6 - CI Functions DAG**: Support nested spans for CI Functions calling other functions
 1. **Phase 7 - In-product visualization**: Build GitLab UI dashboards for pipeline performance insights
+1. **Phase 8 - AI agent integration**: Expose telemetry through GraphQL/GLQL for GitLab Duo integration
 
 ## Cross-Team Dependencies
 
@@ -336,7 +337,7 @@ See [pricing calculator](https://clickhouse.com/pricing?plan=enterprise&provider
 
 ### Telemetry ingestion endpoint
 
-Telemetry sources stream spans through gRPC to the OTEL Ingester (directly or via KAS proxy).
+Telemetry sources stream spans through gRPC to the OTEL Ingester (directly or through the KAS proxy).
 For MVC, only Runner telemetry is in scope; Job Router telemetry is Phase 2.
 
 ```protobuf
@@ -348,7 +349,7 @@ service CITelemetry {
 message StreamSpansRequest {
   int64 job_id = 1;
   // OTLP spans (each maps 1:1 to a ClickHouse row)
-  // Repeated field enables batching (e.g., 1 second or 100 spans) to reduce overhead
+  // Repeated field enables batching (for example, 1 second or 100 spans) to reduce overhead
   repeated opentelemetry.proto.trace.v1.Span spans = 2;
 }
 
@@ -366,7 +367,7 @@ The Runner uses the OpenTelemetry Go SDK (`go.opentelemetry.io/otel`) to create 
 - No memory accumulation for long-running jobs
 - Graceful handling of job cancellation (partial telemetry preserved)
 
-Authentication tokens are passed via gRPC metadata (HTTP headers), following standard gRPC conventions:
+Authentication tokens are passed in gRPC metadata (HTTP headers), following standard gRPC conventions:
 
 - `x-runner-token`: Runner authentication token (long-lived)
 - `x-job-token`: Job token for job-runner association validation
@@ -395,7 +396,7 @@ telemetry to DIP. Rails is not involved in the telemetry path.
 
 **Error handling**: Validation failures return gRPC errors with details. The Runner logs errors but does not
 fail the job, as telemetry is non-critical. Transient errors (for example, `UNAVAILABLE`) may be retried with
-backoff. Buffered spans can be flushed after job completion within a grace period (e.g., 60 seconds) since
+backoff. Buffered spans can be flushed after job completion within a grace period (for example, 60 seconds) since
 authentication uses runner token + job association rather than job token validity.
 
 #### Span format
@@ -865,7 +866,7 @@ Key implementation points:
 1. **gRPC streaming**: Open a `StreamSpans` connection at job start, stream spans as CI Functions complete
 1. **Timing collection**: Runner already tracks section start/end for trace log output; extend this to stream structured span data. The trace context (`trace_id`, `span_id`) enables future [correlation with CI job logs](#ci-job-log-correlation).
 1. **Metadata enrichment**: Add relevant context (image names, cache keys, Git parameters) from the job configuration
-1. **Graceful degradation**: Telemetry is best-effort. If the stream fails, buffer spans locally and retry with backoff. Spans that cannot be sent before a timeout (e.g., 60 seconds after job completion) are dropped. Do not fail the job for telemetry issues.
+1. **Graceful degradation**: Telemetry is best-effort. If the stream fails, buffer spans locally and retry with backoff. Spans that cannot be sent before a timeout (for example, 60 seconds after job completion) are dropped. Do not fail the job for telemetry issues.
 1. **Feature negotiation**: Runner uses feature negotiation to determine GitLab capabilities. Add a new feature `job_telemetry` to `GitlabFeatures` that GitLab returns when the endpoint is available through the `/api/v4/jobs/:id/request` response under the `features` object. Runner checks this before attempting to open the telemetry stream.
 1. **CI Functions support**: As the Runner adopts CI Functions, each function becomes a streamed span
 1. **Connection lifecycle**: Stream closes gracefully after `job_execution` span is sent (after `after_script` and artifact upload)
@@ -911,7 +912,7 @@ sequenceDiagram
 
 1. **Resource metrics collection**: Resource usage metrics (CPU, RAM, disk I/O) are collected through
    environment-specific plugins rather than being built into the step-runner. This allows:
-   - Docker executor: Container stats via Docker API
+   - Docker executor: Container stats through Docker API
    - Kubernetes executor: Metrics Server or async metrics channel (resource metrics are outside the Pod)
    - Shell executor: `/proc` parsing or cgroup metrics
 
@@ -1036,7 +1037,7 @@ for monitoring applications and infrastructure. This CI job telemetry work is **
 | ------------------- | --------------------------------------------- | -------------------------------------------------- |
 | **Focus**           | Pipeline and job traces/metrics               | End-to-end job lifecycle telemetry                 |
 | **Data source**     | Rails (post-completion export)                | Multi-source: Runner, Job Router (KAS), Rails      |
-| **Instrumentation** | Opt-in via `GITLAB_OBSERVABILITY_EXPORT` var  | Automatic (built into GitLab components)           |
+| **Instrumentation** | Opt-in with `GITLAB_OBSERVABILITY_EXPORT` var | Automatic (built into GitLab components)           |
 | **Granularity**     | Job-level timing from Rails perspective       | Sub-job spans (cache, artifacts, git, scripts)     |
 | **Data access**     | SigNoz UI (embedded iframe)                   | Direct ClickHouse queries, GitLab APIs             |
 
@@ -1274,7 +1275,7 @@ The KAS telemetry proxy is implemented as a new module with three components
    KAS caches successful auth results per token pair using the `max-age` directive from the `Cache-Control`
    header, avoiding repeated requests during a telemetry stream.
 1. **DIP forwarding**: Setup gRPC client to forward OTLP spans to DIP. Requires new config fields to read
-   credentials from a file. DIP already accepts gRPC+proto OTEL format via the existing
+   credentials from a file. DIP already accepts gRPC+proto OTEL format through the existing
    [OTEL Ingester](https://gitlab.com/gitlab-org/opstrace/opstrace/-/tree/main/go/cmd/tracing).
 
 **Performance consideration**: Avoid unmarshaling the protobuf message body. KAS should forward the raw bytes
@@ -1298,7 +1299,7 @@ cross deployment boundaries:
 
 | Deployment | DIP Instance | ClickHouse | Data Isolation |
 |------------|--------------|------------|----------------|
-| GitLab.com | Company-wide shared instance | Shared (PRD) | Per-organization via `traversal_path` |
+| GitLab.com | Company-wide shared instance | Shared (PRD) | Per-organization through `traversal_path` |
 | Dedicated | Per-tenant instance | Per-tenant | Full tenant isolation |
 | Self-Managed | Customer-deployed | Customer-deployed | Full instance isolation |
 
@@ -1365,34 +1366,45 @@ This would enable:
 
 This correlation is a natural extension once CI job logs are ingested into an OTLP-compatible system.
 
-#### AI agent integration
+### Phase 8: AI agent integration
 
-The MVC establishes the data foundation for AI-powered CI/CD optimization. The telemetry stored in ClickHouse
-enables several integration paths for AI agents:
+**Goal**: Enable GitLab Duo to provide intelligent CI/CD insights using telemetry data.
 
-**MVC capabilities**:
+The MVC establishes the data foundation for AI-powered CI/CD optimization. The long-term vision involves a
+three-layer integration:
 
-- Direct ClickHouse queries via SQL-capable agents
-- Grafana dashboard data as context for analysis
-- Raw telemetry data for pattern detection and anomaly identification
+1. **GraphQL API**: Expose aggregated telemetry metrics through GraphQL queries (for example, average artifact fetch duration,
+   cache hit rates by project, slowest build stages). This provides a structured, permission-aware interface to
+   ClickHouse telemetry data.
 
-**Post-MVC integration options**:
+2. **GLQL integration**: Make telemetry metrics queryable through [GitLab Query Language (GLQL)](https://docs.gitlab.com/api/glql/).
+   [GLQL compiles to GraphQL](/handbook/engineering/architecture/design-documents/glql/) queries, enabling users and
+   AI agents to query CI telemetry without writing raw SQL.
 
-1. **GLQL integration**: Extend [GitLab Query Language](https://docs.gitlab.com/ee/api/graphql/custom_emoji.html) to
-   support ClickHouse CI telemetry queries. This would enable the Duo Analytics agent to answer questions like
-   "Which pipelines have the slowest cache restore times?" using natural language.
+3. **Duo Agent Platform**: Leverage GLQL through the [`run_glql_query` tool](https://gitlab.com/gitlab-org/modelops/applied-ml/code-suggestions/ai-assist/-/blob/main/duo_workflow_service/tools/run_glql_query.py)
+   to enable AI-powered CI/CD analysis and recommendations. Adding CI telemetry to the GLQL schema makes it automatically
+   available to [foundational agents](https://docs.gitlab.com/user/duo_agent_platform/agents/foundational_agents/).
 
-2. **Dedicated API**: Build a REST/GraphQL API for CI telemetry that AI agents can call directly,
-   with pre-built query patterns for common optimization questions.
+**Example use cases**:
 
-3. **Specialized CI optimization agent**: A purpose-built agent that understands the telemetry schema and can:
-   - Identify pipeline bottlenecks and suggest parallelization
-   - Detect cache configuration issues (low hit rates, oversized caches)
-   - Recommend runner sizing based on resource usage patterns
-   - Alert on performance regressions with root cause analysis
+- *"Why is my pipeline slow?"* → Duo queries telemetry to identify the slowest stages and suggests optimizations
+- *"How can I improve my cache hit rate?"* → Duo analyzes cache patterns and recommends key adjustments
+- *"What changed since last week?"* → Duo compares telemetry across time ranges to identify regressions
+- *"Which projects have the worst artifact upload times?"* → Duo aggregates across projects for organizational insights
 
-The path to GLQL integration depends on extending GLQL to query ClickHouse data sources (currently GLQL queries PostgreSQL).
-This architectural decision should be coordinated with the Analytics and AI teams.
+**Implementation path**:
+
+The integration follows the existing DAP architecture:
+`DAP → run_glql_query tool → GLQL API (POST /api/v4/glql) → GLQL compiler → GraphQL → GitLab data`
+
+Steps required:
+
+1. Extend the GraphQL schema with CI telemetry types and resolvers that query ClickHouse
+2. Add GLQL syntax support for telemetry queries
+3. Coordinate with the Analytics and AI teams on query patterns
+
+Once CI telemetry is exposed through GraphQL/GLQL, Duo agents can automatically leverage it through the existing
+`run_glql_query` tool without additional AI-specific integration work.
 
 ## Design Decisions
 
@@ -1406,7 +1418,7 @@ The following questions have been resolved during design review:
 | **DIP timeline** | Tracked in [Platform Insights issue #124](https://gitlab.com/gitlab-org/analytics-section/platform-insights/core/-/issues/124) | ~3 weeks from prioritization |
 | **Telemetry coverage measurement** | Use Service Ping | Report ratio of jobs with telemetry spans vs total jobs completed in a given period. |
 | **Memory management for spans** | Non-issue with gRPC streaming | Spans are streamed as CI Functions complete, not accumulated in memory. |
-| **Resource usage metrics** | Yes, post-MVC via "span filters" | Collected by step-runner via Platform Services plugins; environment-specific (Docker API, Kubernetes Metrics Server, `/proc` parsing). See [Step-runner telemetry integration](#step-runner-telemetry-integration). |
+| **Resource usage metrics** | Yes, post-MVC using "span filters" | Collected by step-runner through Platform Services plugins; environment-specific (Docker API, Kubernetes Metrics Server, `/proc` parsing). See [Step-runner telemetry integration](#step-runner-telemetry-integration). |
 | **Authentication grace period TTL** | Fixed at 60 seconds, not configurable | Allows buffered spans to flush after job completion. Uses `Ci::JobAuthFinder` with grace period parameter for expired JWTs ([discussion](https://gitlab.com/gitlab-com/content-sites/handbook/-/merge_requests/17980#note_3069246489)). |
 | **Clock synchronization** | Trust durations and parent-child relationships | CI Functions can be delegated to step runners on different hosts with clock drift. Based on [Jaeger prior art](https://github.com/jaegertracing/jaeger/issues/722):<br/>• Trust durations from monotonic clocks<br/>• Use `trace_id`/`span_id`/`parent_span_id` for hierarchy, not timestamp ordering<br/>• Accept visual oddities in trace UIs<br/>• Leverage backend clock skew adjusters |
 
@@ -1446,7 +1458,7 @@ The following questions (non-exhaustive) need team discussion before finalizing 
 - [GitLab Runner Job Router](/handbook/engineering/architecture/design-documents/runner_job_router/) - KAS-based intelligent job routing with capability fingerprinting
 - [Data Insights Platform](/handbook/engineering/architecture/design-documents/data_insights_platform/)
 - [Self-Managed Segmentation (OAK)](/handbook/engineering/architecture/design-documents/selfmanaged_segmentation/) - Omnibus Alternative Kit for self-managed deployment
-- [GitLab Observability](https://docs.gitlab.com/operations/observability/) - Automatic CI/CD pipeline instrumentation via `GITLAB_OBSERVABILITY_EXPORT`
+- [GitLab Observability](https://docs.gitlab.com/operations/observability/) - Automatic CI/CD pipeline instrumentation using `GITLAB_OBSERVABILITY_EXPORT`
 - [OTEL Ingester](https://gitlab.com/gitlab-org/opstrace/opstrace/-/tree/main/go/cmd/tracing) (GitLab Observability)
 - [ClickHouse Exporter](https://gitlab.com/gitlab-org/opstrace/opstrace/-/blob/main/go/pkg/otel/exporter/gitlabobservabilityexporter/exporter_traces.go) (GitLab Observability)
 - [Platform Services spike](https://gitlab.com/gitlab-org/gitlab-runner/-/work_items/39216) - Plugin-based services for step-runner
@@ -1547,13 +1559,13 @@ The following questions (non-exhaustive) need team discussion before finalizing 
 
 1. **Step-runner telemetry integration** (based on @josephburnett feedback):
    - Added `FollowSpan()` API pattern for step-runner to Runner span streaming
-   - Added span filters via Platform Services for resource metrics enrichment
+   - Added span filters through Platform Services for resource metrics enrichment
    - Documented plugin-based approach for environment-specific metrics (Docker, Kubernetes, shell)
    - Added references to Platform Services spike, Runner Technical Vision, and Fleeting metrics MR
 
 1. **KAS-first approach for MVC** (based on @josephburnett and @vtak feedback):
    - Changed from "Direct to DIP" MVC shortcut to KAS proxy from the start
-   - Rationale: Runner ↔ KAS plumbing already exists via Job Router, single integration point simplifies architecture
+   - Rationale: Runner ↔ KAS plumbing already exists through Job Router, single integration point simplifies architecture
    - KAS telemetry proxy moved from Phase 4 to MVC blocking dependency
    - Updated architecture diagram, telemetry routing, MVC scope, and cross-team dependencies
    - Simplified authentication model: KAS handles auth from day one, no network isolation fallback
@@ -1567,7 +1579,7 @@ The following questions (non-exhaustive) need team discussion before finalizing 
    - DIP timeline: Tracked in Platform Insights issue
    - Telemetry coverage: Use Service Ping
    - Memory management: Non-issue with gRPC streaming
-   - Resource usage metrics: Yes, post-MVC via span filters (per @josephburnett feedback)
+   - Resource usage metrics: Yes, post-MVC using span filters (per @josephburnett feedback)
 
 1. **JWT-based job token authentication** (per @fabiopitino feedback):
    - Updated auth endpoint spec to note job tokens are migrating to JWT format
@@ -1586,6 +1598,10 @@ The following questions (non-exhaustive) need team discussion before finalizing 
    - Trust durations (monotonic clocks), use parent-child relationships for hierarchy
    - Accept that clock drift may cause visual oddities in trace UIs
    - Leverage backend clock skew adjusters
-   - Defer advanced solutions (HLC, skew estimation) to post-MVC
+
+1. **Phase 8 - AI agent integration**:
+   - Added new phase for GitLab Duo integration through DAP → `run_glql_query` → GLQL API → GraphQL pipeline
+   - Documented example use cases (pipeline optimization, cache analysis, regression detection)
+   - Referenced GLQL architecture and Duo Agent Platform foundational agents
 
 </details>
