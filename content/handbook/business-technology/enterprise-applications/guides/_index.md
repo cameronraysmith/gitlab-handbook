@@ -21,3 +21,4 @@ One of the team's initiatives has been to conduct short training sessions on dif
 - [Product Catalog Guide](product-catalog/)
 - [Navan Expense End User Guide](navan-expense-guide/)
 - [Glean End User Guide](glean-guide/)
+- [Glean Tips & Tutorials](glean-tips/)
