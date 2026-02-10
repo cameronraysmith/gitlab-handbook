@@ -295,8 +295,6 @@ For specific compliance requirements or questions about data residency, customer
 
 #### Recovery and Availability
 
-GitLab does not currently publish RTO (Recovery Time Objective) or RPO (Recovery Point Objective) targets specific to AI Gateway or Duo Workflow Service.
-
 **Data recovery**: AI Gateway and Duo Workflow Service do not have their own dedicated data storage layer. Workflow state, including [LangGraph](https://www.langchain.com/langgraph) checkpoints, is persisted within the customer's GitLab Dedicated instance (database and Git repositories). Recovery of this data is governed by the Dedicated instance's existing [backup and restore](https://docs.gitlab.com/administration/backup_restore/) posture. Customers should consult their Dedicated account/support team for instance-level RTO/RPO targets.
 
 **Service availability**: DAP requires AI Gateway and Duo Workflow Service to be available. If either service is unavailable:
@@ -304,8 +302,6 @@ GitLab does not currently publish RTO (Recovery Time Objective) or RPO (Recovery
 - New [Flow](https://docs.gitlab.com/user/duo_agent_platform/flows/) executions cannot start
 - In-flight workflow [sessions](https://docs.gitlab.com/user/duo_agent_platform/sessions/) may fail with state loss for the active execution step
 - [Agentic](https://docs.gitlab.com/user/gitlab_duo_chat/agentic_chat/) and [Classic Duo Chat](https://docs.gitlab.com/user/gitlab_duo_chat/) are also affected (shared AI Gateway dependency)
-
-**Disaster recovery integration**: AI Gateway and Duo Workflow Service are not currently integrated into GitLab Dedicated's disaster recovery posture.
 
 ### CI pipeline architecture
 
