@@ -338,7 +338,7 @@ In this stage, you are going to make the initial commit to the project to add th
     before_script:
     - ruby -v
     - gem install bundler
-    - bundle
+    - bundle install
 
     compare:
       stage: compare
@@ -388,7 +388,7 @@ In this stage, you are going to make the initial commit to the project to add th
     before_script:
     - ruby -v
     - gem install bundler
-    - bundle
+    - bundle install
 
     compare_instances:
       stage: compare
