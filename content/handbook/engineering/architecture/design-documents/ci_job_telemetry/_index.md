@@ -1245,18 +1245,26 @@ The KAS telemetry proxy is implemented as a new module with three components
 
 1. **gRPC endpoint**: Expose a gRPC endpoint to accept OTLP telemetry from Runner. This is straightforward
    given KAS's existing gRPC infrastructure.
-1. **Authentication**: Validate runner token and job token. KAS already has authentication for runner tokens.
-   Requires a new internal REST endpoint in the Rails monolith:
+1. **Authentication**: Validate runner token and job token. Requires a new internal REST endpoint in the Rails
+   monolith, following the pattern established by the
+   [Job Router internal API](https://gitlab.com/gitlab-org/gitlab/-/blob/master/lib/api/internal/ci/job_router.rb)
+   ([discussion](https://gitlab.com/gitlab-org/gitlab/-/issues/589219#note_3070330639)):
 
    **Endpoint specification:**
-   - **Route**: `POST /api/v4/internal/jobs/verify_telemetry_auth`
+   - **Route**: `POST /api/v4/internal/ci/telemetry/auth`
+   - **Authentication**: Reuse `authenticate_gitlab_kas_request!` helper (verifies request is from KAS via
+     `Gitlab-Kas-Api-Request` header containing a signed JWT)
    - **Request headers**:
-     - `JOB-TOKEN`: The job token (JWT format - CI Platform is migrating from `ci_builds.token_encrypted` to JWTs)
-     - `RUNNER-TOKEN`: The runner token (system or instance runner token)
+     - `Gitlab-Kas-Api-Request`: KAS authentication JWT (verified by `authenticate_gitlab_kas_request!`)
+     - `Gitlab-Agent-Api-Request`: The runner token (same header used by Job Router)
+     - `Gitlab-Ci-Job-Token-Request`: The job token (JWT format - CI platform is migrating from
+       `ci_builds.token_encrypted` to JWTs). Job ID is extracted from the JWT payload.
    - **Response**:
      - `204 No Content` on success, with `Cache-Control: private, max-age=<seconds>` header
        indicating how long KAS can cache the authentication result for this token pair
      - `401 Unauthorized` if tokens are invalid or job was not executed by this runner
+   - **Validation**: Decode the job JWT, verify the job was/is being executed by the runner identified by the
+     runner token.
    - **Grace period**: For jobs in a terminal state, allow a grace period for expired tokens to flush buffered spans.
      This can leverage `Ci::JobAuthFinder` with an optional grace period parameter for expired JWTs
      ([discussion](https://gitlab.com/gitlab-com/content-sites/handbook/-/merge_requests/17980#note_3069246489)).
@@ -1599,5 +1607,11 @@ The following questions (non-exhaustive) need team discussion before finalizing 
    - Updated auth endpoint spec to note job tokens are migrating to JWT format
    - Grace period for expired tokens can leverage `Ci::JobAuthFinder` with optional grace period parameter
    - Removed Redis key approach from open questions (JWT expiry handles this)
+
+1. **Harmonized auth endpoint with Job Router pattern** (per @timofurrer feedback):
+   - Changed endpoint path from `/api/v4/internal/jobs/verify_telemetry_auth` to `/api/v4/internal/ci/telemetry/auth`
+   - Reuse `authenticate_gitlab_kas_request!` helper for KAS authentication
+   - Use `Gitlab-Agent-Api-Request` header for runner token (same as Job Router)
+   - Added new `Gitlab-Ci-Job-Token-Request` header for job JWT
 
 </details>
