@@ -35,6 +35,7 @@ Proxi.id also instructs the user to reach out to the GitLab Education Program te
 GitLab team members can view whether or not an applicant has successfully verified from the [Proxi.id Verifications page](https://customers.gitlab.com/admin/community_program~proxy_id_verification) in the Customers Portal.
 A "succeeded" status indicates Proxi.id has returned a webhook to confirm back to the Customers Portal which automatically triggers the Customers Portal to email the coupon code and instructions to the applicant.
 An "initialized" status indicates the user has started the verification process but may or may not have submitted anything.
+A "rejected" status indicates the user has had their submission rejected. The "Feedback" column provides the reason for this being either that a student applied and is not eligible, or that the institution does not meet the criteria for the program.
 
 GitLab team members can follow up with the Proxi.id team by emailing gitlab-support@proxi.id with the user tracking ID to inquire about current status.
 
@@ -74,7 +75,7 @@ The following labels are used in the Education Support project:
 
 ### Comment templates
 
-Active comment templates are located in the [Education Program Support project](https://gitlab.com/gitlab-com/marketing/developer-relations/strategy-programs/education-program/education-program-support/-/comment_templates). Older comment templates may still exist at the [Developer Relations group level](https://gitlab.com/groups/gitlab-com/marketing/developer-relations/-/comment_templates) but should be migrated to the project level.
+Active comment templates are located in the [Education Program Support project](https://gitlab.com/gitlab-com/marketing/developer-relations/strategy-programs/education-program/education-program-support/-/comment_templates).
 
 ### Verification flow
 
@@ -144,6 +145,10 @@ This is a common request. Use the comment template called **Any program ask for 
 * Customers can add additional users to their namespace, even if it exceeds the registered seat count
 * Automated messages about charges for additional seats can be safely ignored for program members
 * At renewal time, customers should update the number of seats when completing the application form
+
+### Multiple GitLab subscriptions
+
+Program members may ask for multiple subscriptions so that they can run more than one instance of GitLab. This is unusual and requires approval from the Strategy Programs team. A clear justification for this should be requested from the program member and discussion on the #strategy-programs Slack channel to agree on the approval. If a decision is made to grant this, a manual process is required to provision the second instance. It is not possible for the member to add or renew a second instance through the customer account portal. Use the manual codes or renewal codes processes on this page so that the member can set up a second subscription. Use the message template "Manual Voucher Code" for the reply.
 
 ### Handling common issues
 
