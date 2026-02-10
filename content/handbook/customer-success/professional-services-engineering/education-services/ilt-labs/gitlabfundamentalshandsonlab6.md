@@ -44,7 +44,7 @@ Let’s add this to our CI/CD file.
 
     ```yaml
     include:
-      - component: ilt.gitlabtraining.cloud/components/sast/sast@main
+      - component: $CI_SERVER_FQDN/components/sast/sast@1.0.0
     ```
 
 1. In the stages section of the file, add a stage named `test`, as shown below:
@@ -62,7 +62,7 @@ Let’s add this to our CI/CD file.
         image: golang
 
       include:
-        - component: ilt.gitlabtraining.cloud/components/sast/sast@main
+        - component: $CI_SERVER_FQDN/components/sast/sast@1.0.0
 
       stages:
         - build
