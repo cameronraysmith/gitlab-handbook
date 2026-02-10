@@ -1379,7 +1379,9 @@ three-layer integration:
 
 2. **GLQL integration**: Make telemetry metrics queryable through [GitLab Query Language (GLQL)](https://docs.gitlab.com/api/glql/).
    [GLQL compiles to GraphQL](/handbook/engineering/architecture/design-documents/glql/) queries, enabling users and
-   AI agents to query CI telemetry without writing raw SQL.
+   AI agents to query CI telemetry without writing raw SQL. GLQL is currently Work Item-centric, but its
+   [extensibility roadmap](/handbook/engineering/architecture/design-documents/glql/#key-extensibility-features) includes
+   expanding to "CI/CD pipelines, deployment histories, user activity" - CI telemetry fits naturally into this vision.
 
 3. **Duo Agent Platform**: Leverage GLQL through the [`run_glql_query` tool](https://gitlab.com/gitlab-org/modelops/applied-ml/code-suggestions/ai-assist/-/blob/main/duo_workflow_service/tools/run_glql_query.py)
    to enable AI-powered CI/CD analysis and recommendations. Adding CI telemetry to the GLQL schema makes it automatically
