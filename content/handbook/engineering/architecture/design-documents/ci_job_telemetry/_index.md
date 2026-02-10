@@ -1209,7 +1209,7 @@ However, see Alternative 4 below for OTLP/HTTP consideration.
 - Works on subpath installs without WebSocket encapsulation
 - No HTTP/2 dependency
 - Simpler transport layer
-- [Duo Workflow learned this lesson](https://handbook.gitlab.com/handbook/engineering/architecture/design-documents/duo_workflow/decisions/002_add_websocket_support/) when they had to add WebSocket support for gRPC compatibility
+- [Duo Workflow learned this lesson](/handbook/engineering/architecture/design-documents/duo_workflow/decisions/002_add_websocket_support/) when they had to add WebSocket support for gRPC compatibility
 
 **Cons**:
 
