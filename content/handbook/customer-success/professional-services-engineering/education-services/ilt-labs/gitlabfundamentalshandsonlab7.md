@@ -7,7 +7,7 @@ description: "This Hands-On Guide walks you through the process of handling anal
 
 ## Objectives
 
-The goal of this lab is to get an overview of the different analytics available to you in GitLab, and how to create your own Value Stream Analytics Board..
+The goal of this lab is to get an overview of the different analytics available to you in GitLab, and how to create your own Value Stream Analytics Board.
 
 ## Task A. Viewing your analytics
 

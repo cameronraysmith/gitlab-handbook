@@ -23,11 +23,11 @@ Before we start creating a CI/CD process, we need some code to run our CI/CD pro
     package main
 
     import(
-    "fmt"
+        "fmt"
     ) 
 
     func main() {
-    fmt.Println("We are up and running!")
+        fmt.Println("We are up and running!")
     }
 
     ```
@@ -87,9 +87,10 @@ Let's create a CI/CD process for the code we just wrote. Our goal is to create a
         stage: build
         script:
           - go build
+          - ./array
       ```
 
-      > Every GitLab CI/CD job on this instance runs in a Docker container. The `default` line defines the Docker image to use to run the jobs for this `.gitlab-ci.yml` file. Below this, we defined one stage, which is **build**. In this stage, there is a single job, which runs one script: `go build`. The result of this will be your Go application being compiled.
+      > Every GitLab CI/CD job on this instance runs in a Docker container. The `default` line defines the Docker image to use to run the jobs for this `.gitlab-ci.yml` file. Below this, we defined one stage, which is **build**. In this stage, there is a single job, which runs one script: `go build`. The result of this will be your Go application being compiled. `./array` will then run your compiled application.
 
 1. Select **Commit changes**. Ensure that **Commit to the current `initial-code` branch** is selected.
 
@@ -173,6 +174,7 @@ build go:
   script:
     - ls
     - go build
+    - ./array
 ```
 
 **Executing your Scripts:**
