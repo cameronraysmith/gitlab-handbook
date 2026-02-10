@@ -13,15 +13,20 @@ If you're interested in the team's Objectives and Key Results (OKRs), you can fi
 
 ### 🚀 Team Members
 
-**Engineering Manager & Engineers**
+The following team members are permanent members of the AI Framework Group:
 
-{{< team-by-manager-slug "davidoregan" >}}
+{{< team-by-manager-slug manager="wortschi" role="AI Framework" >}}
 
-**Product, Design & Quality**
+### Stable Counterparts
 
-{{% engineering/stable-counterparts manager-role="Engineering Manager(.*)AI Framework" role="AI Framework" %}}
+The following members of other functional teams are our stable counterparts:
 
-**Team members who are supporting this team on a short-term basis are located [here](https://comp-calculator.gitlab.net/org_chart) where "Work priorities" include "AI Framework."**
+| **Name**                                                 | **Role** |
+| ---------------------------------------------------------| ------------------------------------------------------------------------------- |
+| [Ashraf Khamis](/handbook/company/team#ashrafkhamis)     | [Senior Technical Writer](/job-families/product/technical-writer/) |
+| [Amanda Rueda](/handbook/company/team#amandarueda)       | [Senior Product Manager](/job-families/product/product-manager/) MCP Server |
+
+## Shared Responsibilities
 
 ### ☕ Team Responsibilities
 
