@@ -307,6 +307,41 @@ Tableau-specific help
     - [#data](https://gitlab.enterprise.slack.com/archives/C8D1LGC23) for any
 data-related question
 
+### Local Testing
+
+#### Prerequisites
+
+<details>
+<summary>Click to expand</summary>
+
+When you set up the internal events monitor, you might encounter issues with some YAML file settings.
+The following changes are necessary for internal events to appear in the monitor. When you run `reconfigure`,
+these YAML files are reset to their defaults.
+
+#### Configure GitLab (`config/gitlab.yml`)
+
+Change `prometheus` and `snowplow_micro`'s `enabled` field to false and ensure `address` is using localhost instead of alias (for example, `gdk.test`).
+
+#### Configure GDK (`gdk.yml`)
+
+Change `snowplow_micro` `enabled` field to `false`.
+
+</details>
+
+#### Monitor Events
+
+1. Run the monitoring script with your specific events:
+
+   `rails runner scripts/internal_events/monitor.rb EVENT_NAME`
+
+1. Events appear in the terminal output.
+1. Trigger your event.
+1. Open the browser **DevTools Network** tab and filter by `track_event` to verify events fire.
+
+#### Additional Resources
+
+For general internal events debugging, see [Local Setup and Debugging](https://docs.gitlab.com/development/internal_analytics/internal_event_instrumentation/local_setup_and_debugging/).
+
 ### Troubleshooting
 
 If the metrics don't show up in Tableau or Snowplow you should contact
