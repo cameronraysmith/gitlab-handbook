@@ -27,8 +27,8 @@ The proposed solution introduces a telemetry infrastructure where multiple sourc
 1. **Job Router**: Scheduling and routing metrics (pending→accepted, admission control)
 1. **Runner**: Execution-level metrics (CI Functions, resource operations)
 
-Telemetry is streamed in real-time through gRPC to the Data Insights Platform through KAS,
-which acts as a proxy to the OTEL Ingester.
+Each component (Runner, Job Router, Rails) pushes telemetry directly to the backend
+using standard OTEL exporters, through an authentication gateway that validates tokens.
 See [Open Question: Job Router telemetry](#open-questions) for Job Router integration details.
 CI Functions are the unified abstraction for all timed operations within a job, encompassing:
 
@@ -47,10 +47,9 @@ This section summarizes the components required for CI Job Telemetry and their c
 
 | Component | Owner | Status | Timeline | Notes |
 |-----------|-------|--------|----------|-------|
-| Runner instrumentation | Runner Core | [Not started](https://gitlab.com/groups/gitlab-org/-/epics/20633) | TBD (MVC blocker) | Collects and streams telemetry spans |
-| Rails auth endpoint | CI Platform | [Not started](https://gitlab.com/gitlab-org/gitlab/-/issues/589219) | ~1 week (MVC blocker) | Internal endpoint for KAS to validate tokens |
-| KAS telemetry proxy | Runner Core | [Needs development](https://gitlab.com/groups/gitlab-org/-/epics/20830) | TBD (MVC blocker) | Receives telemetry from Runner, forwards to DIP |
-| OTEL Ingester | Platform Insights | [Needs development](https://gitlab.com/gitlab-org/analytics-section/platform-insights/core/-/issues/124) | ~3 weeks from prioritization | Receives telemetry from KAS |
+| Runner instrumentation | Runner Core | [Not started](https://gitlab.com/groups/gitlab-org/-/epics/20633) | TBD (MVC blocker) | Collects telemetry spans, pushes through auth gateway |
+| Authentication gateway | TBD | Not started | TBD (MVC blocker) | Validates runner/job tokens, forwards to OTEL backend |
+| OTEL Ingester | Platform Insights | [Needs development](https://gitlab.com/gitlab-org/analytics-section/platform-insights/core/-/issues/124) | ~3 weeks from prioritization | Receives telemetry from auth gateway |
 | CI Telemetry Exporter | Platform Insights | [Not started](https://gitlab.com/groups/gitlab-org/-/epics/20635) | ~3 weeks from prioritization | Transforms OTLP to ClickHouse ([billing exporter pattern](https://gitlab.com/gitlab-org/analytics-section/platform-insights/core/-/tree/main/pkg/snowplow/exporter/billing)) |
 | Company-wide DIP instance | Platform Insights | Needs enablement | ~3 weeks from prioritization | Enable for CI telemetry ([Proposal MR](https://gitlab.com/gitlab-com/gl-infra/readiness/-/merge_requests/248)) |
 | Data Insights Platform (DIP) | Platform Insights | Production-ready | <ul><li>GitLab.com: Available</li><li>SM: TBD (tentatively FY27)</li></ul> | Underlying platform (powers Usage Billing) |
@@ -60,7 +59,7 @@ This section summarizes the components required for CI Job Telemetry and their c
 - **Target**: GitLab.com private runners building `gitlab-org` projects only (Customer 0 use case)
 - **Blocking dependencies**:
   - [Platform Insights DIP development](https://gitlab.com/gitlab-org/analytics-section/platform-insights/core/-/issues/124) (~3 weeks from prioritization)
-  - KAS telemetry proxy implementation (Runner Core team)
+  - Authentication gateway implementation (team TBD)
 - **Post-MVC**: Expand to all GitLab.com runners, then self-managed runners on GitLab.com, then Self-Managed (depends on [OAK](/handbook/engineering/architecture/design-documents/selfmanaged_segmentation/)) and Dedicated (requires GET/Instrumentor integration)
 
 See [Cross-Team Dependencies](#cross-team-dependencies) for detailed breakdown and [Phase 4](#phase-4-self-managed-and-dedicated-deployment) for Self-Managed/Dedicated deployment approach.
@@ -121,7 +120,7 @@ Spans are streamed as state transitions occur, enabling:
 
 - **Real-time visibility**: See job progress as it happens, not just after completion
 - **Long-running job support**: No need to wait for job completion to analyze performance
-- **Multi-source telemetry**: Job Router (KAS) and Runner stream spans independently to DIP
+- **Multi-source telemetry**: Job Router, Runner, and Rails push spans independently to the telemetry backend
 
 **Why a dedicated endpoint** (vs. parsing trace logs):
 
@@ -148,80 +147,73 @@ to ingest OTLP data and write directly to ClickHouse, bypassing PostgreSQL stagi
 sequenceDiagram
     box rgba(255, 180, 130, 0.5) Telemetry Sources
         participant Runner as GitLab Runner
-        participant KAS as KAS (Job Router + Telemetry Proxy)
+        participant JR as Job Router (KAS)
+        participant Rails as Rails
     end
-    box rgba(130, 200, 200, 0.5) Data Insights Platform
-        participant Ingester as OTEL Ingester
-        participant NATS as NATS
-        participant Exporter as CI Telemetry Exporter
+    box rgba(180, 220, 180, 0.5) Authentication
+        participant GW as Auth Gateway
+    end
+    box rgba(130, 200, 200, 0.5) Telemetry Backend
+        participant Collector as OTEL Collector
     end
     box rgba(130, 180, 255, 0.5) Storage
         participant CH as ClickHouse
     end
 
-    Note over KAS,Ingester: Job Router streams directly to DIP (Phase 2)
-    KAS->>Ingester: gRPC stream: job_pending span
-    Ingester->>NATS: Publish event
-    KAS->>Ingester: gRPC stream: job_routing span
-    KAS->>Ingester: gRPC stream: job_admitted span
-    KAS->>Ingester: gRPC stream: job_assigned span
-    KAS->>Ingester: gRPC stream: job_running span
+    Note over Runner,GW: Runner pushes directly (MVC)
+    Runner->>GW: OTLP: job_execution span (start)
+    GW->>GW: Validate runner/job tokens
+    GW->>Collector: Forward OTLP
+    Runner->>GW: OTLP: prepare_executor span
+    Runner->>GW: OTLP: pull_image span
+    Runner->>GW: OTLP: get_sources span
+    Runner->>GW: OTLP: ... more spans
+    Runner->>GW: OTLP: job_execution span (end)
+    GW->>Collector: Forward OTLP
 
-    Note over Runner,KAS: Runner streams via KAS proxy (MVC)
-    Runner->>KAS: gRPC stream: job_execution span (start)
-    KAS->>Ingester: Forward OTLP
-    Runner->>KAS: gRPC stream: prepare_executor span
-    Runner->>KAS: gRPC stream: pull_image span
-    Runner->>KAS: gRPC stream: get_sources span
-    Runner->>KAS: gRPC stream: ... more spans
-    Runner->>KAS: gRPC stream: job_execution span (end)
-    KAS->>Ingester: Forward OTLP
+    Note over JR,GW: Job Router pushes directly (Phase 2)
+    JR->>GW: OTLP: job_pending, job_routing, job_assigned spans
 
-    Note over NATS,CH: Async processing (continuous)
-    NATS->>Exporter: Consume OTLP events
-    Exporter->>Exporter: Transform OTLP spans to ClickHouse rows
-    Exporter->>CH: Insert into ci_job_telemetry_spans
+    Note over Rails,GW: Rails pushes directly (Phase 3)
+    Rails->>GW: OTLP: job_lifecycle, job_queued spans
+
+    Collector->>CH: Insert into ci_job_telemetry_spans
 ```
 
-**Note on KAS roles**: KAS (Kubernetes Agent Server) serves two distinct roles in this architecture:
+**Direct push architecture**: Each component uses standard OTEL exporters to push telemetry
+directly to the backend through an authentication gateway. A shared `trace_id` (initialized by
+Rails when a job becomes pending) stitches all traces together across components.
 
-- **Telemetry proxy** (MVC): KAS proxies telemetry from Runners to DIP, handling authentication
-  and forwarding OTLP spans. This leverages KAS's existing WebSocket encapsulation for gRPC traffic
-  and keeps DIP decoupled from the CI/CD domain.
-- **Job Router module** (Phase 2): A component within KAS that emits telemetry spans about job routing
-  (pending → routing → admitted → assigned → running). Job Router has direct network access to DIP
-  since it runs within GitLab infrastructure.
+- **Runner** (MVC): Pushes CI Function spans (prepare, pull_image, get_sources, etc.)
+- **Job Router** (Phase 2): Pushes job routing spans (pending → routing → admitted → assigned → running)
+- **Rails** (Phase 3): Pushes job lifecycle spans (job_lifecycle root span, job_queued for queue time)
 
-**Why gRPC streaming**:
+**Why direct push** (vs. routing through a single proxy like KAS):
 
-- **Real-time collection**: Spans submitted as they complete, not batched at job end
-- **Job Router alignment**: KAS uses gRPC for Runner communication; telemetry follows the same pattern
-- **Long-running jobs**: No need to accumulate spans in memory for hours-long jobs
-- **Efficient**: Persistent connection avoids per-request overhead
+- **Standard OTEL exporters**: Each component uses the standard OTEL SDK - no custom streaming protocols needed
+- **No single point of failure**: Components push independently; one component's failure doesn't affect others
+- **Simpler architecture**: No intermediate proxy to maintain, no `FollowSpan()` channels between components
+- **Decoupled deployment**: Each component's telemetry can be enabled/disabled independently
+- **Latency**: The OTEL SDK creates batches at short intervals (5 seconds by default, or max span count),
+  which is effectively streaming for our use case
 
-**Telemetry routing**:
+**Authentication gateway**:
 
-All Runner telemetry flows through KAS as a proxy to DIP. This design provides:
+An authentication gateway sits in front of the OTEL Collector to validate tokens before forwarding
+telemetry. This keeps the OTEL Collector/ClickStack backend decoupled from GitLab's authentication domain.
 
-- **Single integration point**: Runner already communicates with KAS for job routing; telemetry follows the same path
-- **gRPC subpath compatibility**: KAS handles WebSocket encapsulation for subpath installations
-- **Authentication centralization**: KAS validates runner/job tokens, forwarding to DIP as a trusted source
-- **DIP decoupling**: DIP remains decoupled from the CI/CD domain - no Runner token validation needed in DIP
+- The gateway validates runner tokens, job tokens (JWTs), and that the job is assigned to the submitting runner
+- The gateway is a lightweight stateless service that calls the
+  [Rails auth endpoint](#telemetry-authentication-gateway) for token validation, with caching
 
-The Runner determines whether telemetry is enabled based on feature flags returned in the job payload.
-KAS handles authentication (job token + runner token validation) and forwards authenticated OTLP spans to DIP.
+**Why Data Insights Platform / ClickStack**:
 
-**Why KAS as proxy** (vs. Workhorse or direct to DIP):
+The telemetry backend is an open question between two approaches (see [Alternative 6: ClickStack](#alternative-6-clickstack)):
 
-- **gRPC subpath compatibility**: gRPC clients cannot prepend a subpath to the service path (for example, `/gitlab/a.b.c.Service/Method`
-  is not supported). KAS already solves this by supporting [WebSocket encapsulation](https://gitlab.com/gitlab-org/cluster-integration/gitlab-agent/-/blob/master/doc/kas_request_routing.md)
-  for gRPC traffic when GitLab is installed on a subpath - production-proven with agentk and Runner.
-- **Architectural simplicity**: Runner already communicates with KAS for job routing; telemetry follows the same path.
-- **Future multiplexer support**: KAS will [act as a multiplexer](https://gitlab.com/gitlab-com/content-sites/handbook/-/merge_requests/18194)
-  routing runners across GitLab instances - telemetry routing can leverage this.
-- **Server-side enrichment**: KAS can enrich or filter telemetry data without requiring Runner updates.
-- **DIP decoupling**: DIP remains decoupled from CI/CD domain - no Runner token validation needed in DIP.
-- **Team ownership**: Runner Core team owns both Runner and KAS, simplifying maintenance and coordination.
+1. **DIP approach**: OTEL Ingester → NATS → CI Telemetry Exporter → ClickHouse
+   (full control over schema, leverages existing infrastructure)
+2. **ClickStack approach**: OTEL Collector → ClickHouse
+   (simpler, fewer components, native OTLP support)
 
 **Why Data Insights Platform**:
 
@@ -240,8 +232,8 @@ The MVC focuses on establishing the core telemetry pipeline for GitLab.com:
 
 1. **Runner telemetry collection**: Instrument GitLab Runner to collect timing and metadata for built-in build stages
    (`prepare_executor`, `pull_image`, `get_sources`, `restore_cache`, `step_script`, `after_script`, `archive_cache`, `upload_artifacts`)
-1. **KAS telemetry proxy**: Implement KAS module to receive OTLP spans from Runner, authenticate, and forward to DIP
-1. **DIP pipeline**: Set up and configure a new Data Insights Platform instance to ingest, enrich,
+1. **Authentication gateway**: Implement a lightweight service to validate runner/job tokens and forward telemetry to the backend
+1. **Telemetry backend**: Set up and configure the telemetry backend to ingest, enrich,
    and store spans in ClickHouse
 1. **ClickHouse schema**: Create `ci_job_telemetry_spans` table with core columns
 1. **Internal dashboards**: Enable the DevExp team (Customer 0) to build Grafana dashboards for GitLab.com CI/CD performance
@@ -272,9 +264,9 @@ This initiative requires coordination across multiple teams. MVC work items can 
 
 | Team/Domain                      | Responsibility                                                                                                                                                          | Blocking     | Status                   |
 | -------------------------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ------------ | ------------------------ |
-| **Runner Core** (Verify)         | [Instrument Runner to collect and stream telemetry spans](https://gitlab.com/gitlab-com/content-sites/handbook/-/merge_requests/17980#note_3022842795)                  | Yes (MVC)    | Design phase             |
-| **Runner Core** (Verify)         | [KAS telemetry proxy](#kas-telemetry-module-implementation) (gRPC endpoint, DIP forwarding)                                                                             | Yes (MVC)    | Design phase             |
-| **CI Platform** (Verify)         | [Rails auth endpoint](#kas-telemetry-module-implementation) (`/api/v4/internal/jobs/verify_telemetry_auth`)                                                             | Yes (MVC)    | Not started (~1 week)    |
+| **Runner Core** (Verify)         | [Instrument Runner to collect and push telemetry spans](https://gitlab.com/gitlab-com/content-sites/handbook/-/merge_requests/17980#note_3022842795) using standard OTEL exporter | Yes (MVC)    | Design phase             |
+| **TBD**                          | [Authentication gateway](#telemetry-authentication-gateway) (token validation, OTEL forwarding)                                                                                   | Yes (MVC)    | Not started              |
+| **CI Platform** (Verify)         | [Rails auth endpoint](#telemetry-authentication-gateway) (`POST /api/v4/internal/ci/telemetry/auth`)                                                                              | Yes (MVC)    | Not started (~1 week)    |
 | **Platform Insights**            | [DIP instance setup and integration](https://gitlab.com/gitlab-com/content-sites/handbook/-/merge_requests/17980#note_3024525358) (OTEL Ingester, authentication, instance enablement) | Yes (MVC)    | [Needs development](https://gitlab.com/gitlab-org/analytics-section/platform-insights/core/-/issues/124) (~3 weeks) |
 | **Platform Insights**            | CI Telemetry Exporter (OTLP→ClickHouse transformation, following [billing exporter pattern](https://gitlab.com/gitlab-org/analytics-section/platform-insights/core/-/tree/main/pkg/snowplow/exporter/billing)) | Yes (MVC)    | Not started              |
 | **Runner Core** (Verify)         | [Job Router telemetry integration](#phase-2-job-router-telemetry)                                                                                                       | No (Phase 2) | Future                   |
@@ -291,8 +283,8 @@ This initiative requires coordination across multiple teams. MVC work items can 
 - **CI Telemetry Exporter**: Platform Insights will develop a new exporter following the
   [billing exporter pattern](https://gitlab.com/gitlab-org/analytics-section/platform-insights/core/-/tree/main/pkg/snowplow/exporter/billing).
   This exporter handles both OTLP→ClickHouse transformation and export in a single component (no separate Enricher roundtrip through NATS).
-- For MVC (GitLab.com), KAS handles authentication (runner token + job token validation), keeping DIP decoupled from CI/CD domain.
-  See [KAS telemetry module implementation](#kas-telemetry-module-implementation) for details.
+- For MVC (GitLab.com), the authentication gateway validates runner and job tokens, keeping the telemetry backend decoupled from CI/CD domain.
+  See [Telemetry authentication gateway](#telemetry-authentication-gateway) for details.
 
 **Key coordination points for MVC**:
 
@@ -337,67 +329,51 @@ See [pricing calculator](https://clickhouse.com/pricing?plan=enterprise&provider
 
 ### Telemetry ingestion endpoint
 
-Telemetry sources stream spans through gRPC to the OTEL Ingester (directly or through the KAS proxy).
-For MVC, only Runner telemetry is in scope; Job Router telemetry is Phase 2.
+Each telemetry source uses a standard OTEL exporter to push spans through the authentication gateway
+to the telemetry backend. For MVC, only Runner telemetry is in scope; Job Router telemetry is Phase 2.
 
-```protobuf
-service CITelemetry {
-  // Stream spans for a job in real-time
-  rpc StreamSpans(stream StreamSpansRequest) returns (StreamSpansResponse);
-}
+The Runner uses the OpenTelemetry Go SDK (`go.opentelemetry.io/otel`) to create spans and export them
+through OTLP/HTTP or OTLP/gRPC. The OTEL SDK handles batching (default: 5-second intervals or max span count,
+whichever comes first).
 
-message StreamSpansRequest {
-  int64 job_id = 1;
-  // OTLP spans (each maps 1:1 to a ClickHouse row)
-  // Repeated field enables batching (for example, 1 second or 100 spans) to reduce overhead
-  repeated opentelemetry.proto.trace.v1.Span spans = 2;
-}
+**Export benefits**:
 
-message StreamSpansResponse {
-  // Empty response - success indicated by gRPC status
-}
-```
+- Standard OTEL SDK handles batching, retries, and backpressure
+- No custom protocol or client implementation needed
+- Each component is independent - no single point of failure
+- Spans from different sources are stitched together through shared `trace_id`
 
-The endpoint accepts OpenTelemetry Protocol (OTLP) encoded spans.
-The Runner uses the OpenTelemetry Go SDK (`go.opentelemetry.io/otel`) to create spans and stream them.
-
-**Streaming benefits**:
-
-- Spans submitted immediately as CI Functions complete
-- No memory accumulation for long-running jobs
-- Graceful handling of job cancellation (partial telemetry preserved)
-
-Authentication tokens are passed in gRPC metadata (HTTP headers), following standard gRPC conventions:
+Authentication tokens are passed as HTTP headers:
 
 - `x-runner-token`: Runner authentication token (long-lived)
-- `x-job-token`: Job token for job-runner association validation
+- `x-job-token`: Job token (JWT) for job-runner association validation
 
-This allows authentication to be handled by interceptors without parsing the message body.
+The authentication gateway validates these tokens before forwarding to the telemetry backend.
 
 **Authentication responsibility by path**:
 
-| Path | Auth Handler | DIP Coupling | Notes |
-|------|--------------|--------------|-------|
-| Runner → KAS → DIP (MVC) | KAS | None | KAS validates runner/job tokens, forwards to DIP as trusted source |
-| Job Router → DIP | Internal trust | None | Job Router runs within GitLab infrastructure |
+| Path | Auth Handler | Backend Coupling | Notes |
+|------|--------------|------------------|-------|
+| Runner → Auth Gateway → Backend (MVC) | Auth Gateway | None | Gateway validates runner/job tokens, forwards to backend as trusted source |
+| Job Router → Auth Gateway → Backend | Auth Gateway / Internal trust | None | Job Router runs within GitLab infrastructure |
+| Rails → Backend | Internal trust | None | Rails runs within GitLab infrastructure |
 
-This design keeps DIP decoupled from the CI/CD domain - DIP doesn't need to understand Runner tokens or job
-tokens. KAS handles authentication since it already understands Runner/job tokens, then forwards validated
-telemetry to DIP. Rails is not involved in the telemetry path.
+This design keeps the telemetry backend decoupled from the CI/CD domain. The authentication gateway
+handles token validation, then forwards validated telemetry to the backend.
 
-**gRPC status codes**:
+**HTTP status codes** (OTLP/HTTP):
 
-- `OK`: Span accepted for processing
-- `INVALID_ARGUMENT`: Malformed span or schema validation failure
-- `UNAUTHENTICATED`: Invalid or missing job/runner token
-- `PERMISSION_DENIED`: Runner not assigned to this job
-- `NOT_FOUND`: Job ID does not exist
-- `RESOURCE_EXHAUSTED`: Rate limit exceeded or span too large
+- `200 OK`: Spans accepted for processing
+- `400 Bad Request`: Malformed span or schema validation failure
+- `401 Unauthorized`: Invalid or missing job/runner token
+- `403 Forbidden`: Runner not assigned to this job
+- `429 Too Many Requests`: Rate limit exceeded
+- `503 Service Unavailable`: Backend temporarily unavailable
 
-**Error handling**: Validation failures return gRPC errors with details. The Runner logs errors but does not
-fail the job, as telemetry is non-critical. Transient errors (for example, `UNAVAILABLE`) may be retried with
-backoff. Buffered spans can be flushed after job completion within a grace period (for example, 60 seconds) since
-authentication uses runner token + job association rather than job token validity.
+**Error handling**: Validation failures return HTTP errors. The Runner logs errors but does not
+fail the job, as telemetry is non-critical. Transient errors (for example, `503`) are retried with
+backoff by the OTEL SDK. Buffered spans can be flushed after job completion within a grace period
+(for example, 60 seconds) since authentication uses runner token + job association rather than job token validity.
 
 #### Span format
 
@@ -860,10 +836,10 @@ This diagram shows the MVC scenario (Runner telemetry only). Post-MVC phases wil
 ### GitLab Runner changes
 
 The Runner streams telemetry spans in real-time as each CI Function completes.
-A persistent gRPC connection to KAS is established at job start and used throughout execution.
+Each component uses the standard OTEL SDK exporter to push spans through the authentication gateway.
 Key implementation points:
 
-1. **gRPC streaming**: Open a `StreamSpans` connection at job start, stream spans as CI Functions complete
+1. **OTEL SDK exporter**: Configure the standard OTEL exporter to push spans through the authentication gateway as CI Functions complete
 1. **Timing collection**: Runner already tracks section start/end for trace log output; extend this to stream structured span data. The trace context (`trace_id`, `span_id`) enables future [correlation with CI job logs](#ci-job-log-correlation).
 1. **Metadata enrichment**: Add relevant context (image names, cache keys, Git parameters) from the job configuration
 1. **Graceful degradation**: Telemetry is best-effort. If the stream fails, buffer spans locally and retry with backoff. Spans that cannot be sent before a timeout (for example, 60 seconds after job completion) are dropped. Do not fail the job for telemetry issues.
@@ -876,7 +852,8 @@ NOTE: See [Open Question: Runner implementation approach](#open-questions) for a
 #### Step-runner telemetry integration
 
 When using the step-runner for CI Functions execution, telemetry flows through a `FollowSpan()` streaming API
-(similar to the existing `FollowLogs()` pattern for log streaming):
+Each component in the job execution pipeline uses a standard OTEL exporter to push spans
+through the authentication gateway:
 
 ```mermaid
 sequenceDiagram
@@ -886,25 +863,31 @@ sequenceDiagram
         participant Runner as GitLab Runner
     end
     box rgba(130, 200, 200, 0.5) Telemetry Path
-        participant KAS as KAS (Job Router)
-        participant DIP as Data Insights Platform
+        participant GW as Auth Gateway
+        participant Backend as Telemetry Backend
     end
 
     Note over Step,SR: Step emits spans during execution
-    Step->>SR: Emit span (via SDK)
-    SR->>SR: Apply span filter (enrich with resource metrics)
-    SR->>Runner: FollowSpan() stream
-    Runner->>KAS: gRPC stream (OTLP)
-    KAS->>DIP: Forward to OTEL Ingester
+    Step->>SR: Emit span (through SDK)
+    SR->>SR: Apply "span filter" (enrich with resource metrics)
+    SR->>Runner: Forward spans
+    Runner->>GW: OTLP export (with auth tokens)
+    GW->>Backend: Forward to OTEL Collector/ClickStack
 ```
 
 **Key architectural points**:
 
-1. **`FollowSpan()` API**: Step-runner streams spans to Runner using an API pattern consistent with `FollowLogs()`.
-   This keeps the telemetry data flow aligned with other Runner-to-step-runner communication patterns.
+1. **Standard OTEL export**: Runner uses the standard OpenTelemetry SDK/exporter to push spans to the
+   authentication gateway. This eliminates the need for custom streaming protocols and allows each component
+   to use off-the-shelf OTEL libraries.
 
-1. **Span filters (Platform Services)**: The step-runner can apply "span filters" to enrich spans with additional
-   context before streaming to Runner. These filters are loaded as [Platform Services](https://gitlab.com/gitlab-org/gitlab-runner/-/work_items/39216)
+1. **Step-runner span collection**: Step-runner collects spans from CI Functions and forwards them to Runner.
+   Step-runner does not push directly to the telemetry backend because the Runner team is
+   [actively removing secrets/auth from the job environment](https://gitlab.com/gitlab-com/content-sites/handbook/-/merge_requests/17980#note_3073751707).
+   Runner aggregates and exports all spans with proper authentication.
+
+1. **"Span filters" (Platform Services)**: The step-runner can apply "span filters" to enrich spans with additional
+   context before forwarding to Runner. These filters are loaded as [Platform Services](https://gitlab.com/gitlab-org/gitlab-runner/-/work_items/39216)
    (OCI images pulled using the same mechanism as CI Functions). Use cases include:
    - Adding resource consumption metrics (CPU, memory) from the execution environment
    - Enriching spans with container metadata (image digests, versions)
@@ -927,13 +910,11 @@ and enables extensible telemetry collection without coupling the step-runner to 
 
 ### Rate limiting and security
 
-- gRPC stream authenticated by both runner token and job token (dual authentication)
+- Authentication gateway validates both runner token and job token (dual authentication)
   - Runner token validates the runner is authorized (long-lived token)
-  - Job token validates the job was recently executed by this runner (allows a grace period after job
-    completion for buffered spans to be flushed, for example 60 seconds). One implementation option: when the
-    job completes, store the token in a Redis key with a short TTL (~60s). The telemetry endpoint checks
-    Redis for validity, avoiding changes to job token lifecycle semantics.
-- Rate limited per stream: maximum spans per second per job (protects against runaway telemetry)
+  - Job token (JWT) validates the job was recently executed by this runner, using `Ci::JobAuthFinder`
+    with a grace period for expired tokens (allows buffered spans to flush after job completion)
+- Rate limited per runner: maximum spans per second per job (protects against runaway telemetry)
 - Individual span size limited to 4 KB (sufficient for metadata, prevents abuse)
 - Maximum spans per job: 1000 (covers complex jobs with many CI Functions)
 
@@ -989,8 +970,8 @@ This section analyzes security considerations for the telemetry endpoint.
 - Individual span size limit: 4 KB
 - Maximum spans per job: 1000
 - Rate limiting: Maximum spans per second per stream
-- gRPC flow control provides natural backpressure
-- Stream terminated if job completes or is canceled
+- Authentication gateway enforces rate limits before forwarding
+- Telemetry rejected if job completes or is canceled (after grace period)
 
 #### T4: Information disclosure through metadata
 
@@ -1036,7 +1017,7 @@ for monitoring applications and infrastructure. This CI job telemetry work is **
 | Aspect              | GitLab Observability                          | CI Job Telemetry                                   |
 | ------------------- | --------------------------------------------- | -------------------------------------------------- |
 | **Focus**           | Pipeline and job traces/metrics               | End-to-end job lifecycle telemetry                 |
-| **Data source**     | Rails (post-completion export)                | Multi-source: Runner, Job Router (KAS), Rails      |
+| **Data source**     | Rails (post-completion export)                | Multi-source: Runner, Job Router, Rails             |
 | **Instrumentation** | Opt-in with `GITLAB_OBSERVABILITY_EXPORT` var | Automatic (built into GitLab components)           |
 | **Granularity**     | Job-level timing from Rails perspective       | Sub-job spans (cache, artifacts, git, scripts)     |
 | **Data access**     | SigNoz UI (embedded iframe)                   | Direct ClickHouse queries, GitLab APIs             |
@@ -1048,7 +1029,7 @@ runner info). CI Job Telemetry complements this with:
 
 1. **Sub-job granularity**: Telemetry from inside the Runner (image pulls, cache operations, Git fetches) that Rails cannot observe
 2. **Real-time streaming**: Data flows during job execution, not just at completion
-3. **Multi-source spans**: Combines telemetry from Runner, Job Router (KAS), and Rails for end-to-end visibility
+3. **Multi-source spans**: Combines telemetry from Runner, Job Router, and Rails for end-to-end visibility
 4. **Correlation potential**: Both use OTLP format, enabling future correlation between the two systems
 
 ### Architecture differences
@@ -1216,15 +1197,15 @@ However, see Alternative 4 below for OTLP/HTTP consideration.
 - No true streaming (must batch spans)
 - Higher latency due to batching delay
 - Higher memory footprint (must buffer spans for batch POSTs rather than streaming immediately)
-- Less alignment with Job Router's gRPC-based architecture
+- Less alignment with Job Router's gRPC-based architecture (though the current design uses standard OTEL exporters rather than a custom gRPC endpoint)
 
 **Note**: The [DIP OTEL Ingester](https://gitlab.com/gitlab-org/opstrace/opstrace/-/tree/main/go/cmd/tracing)
 already supports both gRPC and HTTP through the standard OpenTelemetry Collector's `otlpreceiver`.
 
-**Decision**: Worth reconsidering. The current design uses gRPC for consistency with Job Router and streaming
-support. However, if streaming isn't critical (batched POSTs at intervals may suffice), OTLP/HTTP could
-simplify the architecture by potentially eliminating the need for KAS as a transport proxy. This is an
-open question for further discussion with the Runner team.
+**Decision**: The current design uses standard OTEL exporters (which support both gRPC and HTTP).
+With the move to an authentication gateway instead of KAS as proxy, OTLP/HTTP becomes more
+attractive since it works through proxies and Cloudflare without WebSocket encapsulation. The
+choice between gRPC and HTTP is now an implementation detail of the OTEL exporter configuration.
 
 ### Alternative 5: Off-the-shelf OTEL backends (OTEL Collector, Jaeger, Tempo)
 
@@ -1235,7 +1216,7 @@ instead of custom DIP components.
 **Pros**:
 
 - Battle-tested, production-ready infrastructure
-- Could replace KAS proxy, DIP Ingester, NATS, and CI Telemetry Exporter
+- Could replace DIP Ingester, NATS, and CI Telemetry Exporter
 - Active community and ecosystem
 - GitLab's own (divested) observability tracing effort validated this pattern
 
@@ -1310,8 +1291,8 @@ Three approaches exist for CI-specific queries:
 **Cons**:
 
 - **Authentication gap**: The OTEL Collector does not natively support GitLab job token validation.
-  Without KAS as the auth proxy, a new authentication gateway would be needed, which would not
-  be as easy for the Runner Core team to maintain.
+  The telemetry authentication gateway addresses this, but its design and ownership need to be
+  finalized.
 - **Operational ownership**: Who runs and maintains the ClickStack instance in production?
 - **ClickStack schema stability**: MVs and MATERIALIZED columns depend on ClickStack's schema
   remaining stable across upgrades.
@@ -1322,8 +1303,8 @@ Three approaches exist for CI-specific queries:
 The Map-based query and MV approaches work with current ClickHouse versions today. The JSON
 type (CH 25.3+, targeted for GitLab 19.0) may further simplify the schema, though whether it
 provides meaningful advantages over the MV approach needs evaluation with our expected query patterns.
-The main open concerns are authentication (the OTEL Collector lacks native GitLab token validation,
-so some auth proxy component is still needed) and operational ownership.
+The telemetry authentication gateway design addresses the OTEL Collector's lack of native GitLab
+token validation. The main remaining concern is operational ownership.
 See [open question on ClickHouse JSON columns](#open-questions) for timeline details.
 
 ## Future Considerations
@@ -1333,7 +1314,7 @@ This section details the post-MVC phases outlined in [Scope and Phases](#post-mv
 ### Phase 2: Job Router telemetry
 
 The [Job Router](/handbook/engineering/architecture/design-documents/runner_job_router/) (KAS Job Router Module)
-will stream its own spans directly to DIP, using the same pattern as Runner.
+pushes its own spans directly to the telemetry backend through the authentication gateway, using the same pattern as Runner.
 
 Job Router spans would capture the [job state transitions](/handbook/engineering/architecture/design-documents/runner_job_router/#phase-3-full-job-orchestration):
 
@@ -1343,11 +1324,11 @@ Job Router spans would capture the [job state transitions](/handbook/engineering
 - `job_assigned`: Final assignment to specific runner
 - `job_running`: Duration of Runner execution phase
 
-The architecture supports KAS streaming spans directly to DIP (KAS runs in the same infrastructure as DIP, so direct access is always available).
+Since KAS runs in the same infrastructure as DIP, the Job Router has direct access to the telemetry backend. Service-scoped authentication may be sufficient for this trusted component.
 
-**Open question**: Should the `job_running` KAS span be the parent of the Runner's `job_execution` span? This would
-create a clear hierarchy where Job Router spans wrap Runner spans, but requires KAS to pass its `span_id` to the
-Runner as the `parent_span_id`.
+**Open question**: Should the `job_running` Job Router span be the parent of the Runner's `job_execution` span? This would
+create a clear hierarchy where Job Router spans wrap Runner spans. Job Router passes its `span_id` to the
+Runner as the `parent_span_id` in the job payload.
 
 ### Phase 3: Rails integration
 
@@ -1367,53 +1348,51 @@ and completed when the job reaches a terminal state. The `job_queued` span captu
 the job becomes pending. The `trace_id` is passed to the Runner in the job payload, ensuring all spans share the
 same trace.
 
-### KAS telemetry module implementation
+### Telemetry authentication gateway
 
-The KAS telemetry proxy is implemented as a new module with three components
-([discussion](https://gitlab.com/gitlab-com/content-sites/handbook/-/merge_requests/17980#note_3056411358)):
+Each telemetry source (Runner, Job Router, Rails) pushes spans directly to the telemetry backend
+using standard OTEL exporters. An authentication gateway sits in front of the OTEL Collector to
+validate tokens before forwarding requests
+([discussion](https://gitlab.com/gitlab-com/content-sites/handbook/-/merge_requests/17980#note_3072920006)).
 
-1. **gRPC endpoint**: Expose a gRPC endpoint to accept OTLP telemetry from Runner. This is straightforward
-   given KAS's existing gRPC infrastructure.
-1. **Authentication**: Validate runner token and job token. Requires a new internal REST endpoint in the Rails
-   monolith, following the pattern established by the
-   [Job Router internal API](https://gitlab.com/gitlab-org/gitlab/-/blob/master/lib/api/internal/ci/job_router.rb)
-   ([discussion](https://gitlab.com/gitlab-org/gitlab/-/issues/589219#note_3070330639)):
+**Authentication flow**:
 
-   **Endpoint specification:**
-   - **Route**: `POST /api/v4/internal/ci/telemetry/auth`
-   - **Authentication**: Reuse `authenticate_gitlab_kas_request!` helper (verifies request is from KAS through
-     `Gitlab-Kas-Api-Request` header containing a signed JWT)
-   - **Request headers**:
-     - `Gitlab-Kas-Api-Request`: KAS authentication JWT (verified by `authenticate_gitlab_kas_request!`)
-     - `Gitlab-Agent-Api-Request`: The runner token (same header used by Job Router)
-     - `Gitlab-Ci-Job-Token-Request`: The job token (JWT format - CI platform is migrating from
-       `ci_builds.token_encrypted` to JWTs). Job ID is extracted from the JWT payload.
-   - **Response**:
-     - `204 No Content` on success, with `Cache-Control: private, max-age=<seconds>` header
-       indicating how long KAS can cache the authentication result for this token pair
-     - `401 Unauthorized` if tokens are invalid or job was not executed by this runner
-   - **Validation**: Decode the job JWT, verify the job was/is being executed by the runner identified by the
-     runner token.
-   - **Grace period**: For jobs in a terminal state, allow a grace period for expired tokens to flush buffered spans.
-     This can leverage `Ci::JobAuthFinder` with an optional grace period parameter for expired JWTs
-     ([discussion](https://gitlab.com/gitlab-com/content-sites/handbook/-/merge_requests/17980#note_3069246489)).
-   - **Rate limiting**: New rate limit key `ci_telemetry_auth` scoped per runner, following the pattern in
-     [`Gitlab::ApplicationRateLimiter`](https://gitlab.com/gitlab-org/gitlab/-/blob/master/lib/gitlab/application_rate_limiter.rb)
+1. Component includes runner token and job token in OTLP request headers
+1. Auth gateway validates tokens against Rails internal endpoint
+1. On success, gateway forwards the OTLP request to the backend (OTEL Collector or ClickStack)
+1. On failure, gateway returns `401 Unauthorized`
 
-   KAS caches successful auth results per token pair using the `max-age` directive from the `Cache-Control`
-   header, avoiding repeated requests during a telemetry stream.
-1. **DIP forwarding**: Setup gRPC client to forward OTLP spans to DIP. Requires new config fields to read
-   credentials from a file. DIP already accepts gRPC+proto OTEL format through the existing
-   [OTEL Ingester](https://gitlab.com/gitlab-org/opstrace/opstrace/-/tree/main/go/cmd/tracing).
+**Rails auth endpoint specification**
+([discussion](https://gitlab.com/gitlab-org/gitlab/-/issues/589219#note_3070330639)):
 
-**Performance consideration**: Avoid unmarshaling the protobuf message body. KAS should forward the raw bytes
-to DIP without parsing the span data - this avoids significant CPU overhead and memory allocations.
-Authentication tokens are in gRPC metadata (headers), so KAS can validate authentication without touching
-the message body.
+- **Route**: `POST /api/v4/internal/ci/telemetry/auth`
+- **Request headers**:
+  - Runner token header (identifies the runner)
+  - Job token header (JWT format - CI platform is migrating from
+     `ci_builds.token_encrypted` to JWTs). Job ID is extracted from the JWT payload.
+- **Response**:
+  - `204 No Content` on success, with `Cache-Control: private, max-age=<seconds>` header
+     indicating how long the gateway can cache the authentication result for this token pair
+  - `401 Unauthorized` if tokens are invalid or job was not executed by this runner
+- **Validation**: Decode the job JWT, verify the job was/is being executed by the runner identified by the
+  runner token.
+- **Grace period**: For jobs in a terminal state, allow a grace period for expired tokens to flush buffered spans.
+  This can leverage `Ci::JobAuthFinder` with an optional grace period parameter for expired JWTs
+  ([discussion](https://gitlab.com/gitlab-com/content-sites/handbook/-/merge_requests/17980#note_3069246489)).
+- **Rate limiting**: New rate limit key `ci_telemetry_auth` scoped per runner, following the pattern in
+  [`Gitlab::ApplicationRateLimiter`](https://gitlab.com/gitlab-org/gitlab/-/blob/master/lib/gitlab/application_rate_limiter.rb)
 
-**Firewall consideration**: For GitLab.com customers with self-managed runners behind firewalls, using the
-KAS telemetry proxy may require firewall adjustments. `kas.gitlab.com` and `gitlab.com` resolve to different
-IP addresses, so runners that can reach `gitlab.com` may not automatically be able to reach `kas.gitlab.com`.
+The gateway caches successful auth results per token pair using the `max-age` directive from the `Cache-Control`
+header, avoiding repeated auth requests during a telemetry session.
+
+**Open design questions**:
+
+- **Gateway implementation**: Whether to implement as a standalone lightweight service, an OTEL Collector
+  extension/processor, or leverage an existing component. The gateway must be easy to operate and maintain.
+- **Service-scoped auth**: For trusted components (Job Router, Rails), service-scoped authentication may be
+  sufficient instead of per-job token validation
+  ([discussion](https://gitlab.com/gitlab-com/content-sites/handbook/-/merge_requests/17980#note_3075176238)).
+- **Team ownership**: Who builds and operates the gateway? This affects the choice of implementation approach.
 
 Related work is tracked under the [PREP work item](https://gitlab.com/gitlab-org/architecture/readiness/-/work_items/13).
 
@@ -1543,11 +1522,11 @@ The following questions have been resolved during design review:
 | Decision | Resolution | Rationale |
 |----------|------------|-----------|
 | **CI Function limit per job** | No limit for MVC | CI Functions map to existing build stages which are already unbounded. Monitor in production and introduce limits only if needed. |
-| **KAS availability for self-managed** | Telemetry unavailable if KAS disabled | KAS is enabled by default. Phase 4 scope; no alternative path needed for the uncommon case of disabled KAS. |
+| **Auth gateway for self-managed** | Telemetry unavailable if auth gateway not deployed | Phase 4 scope. Auth gateway must be included in Self-Managed/Dedicated deployment. |
 | **Capability fingerprint as metadata** | Yes, include in Phase 2 | Available in job payload, enables valuable queries like "which capability groups have slow cache restores?" |
 | **DIP timeline** | Tracked in [Platform Insights issue #124](https://gitlab.com/gitlab-org/analytics-section/platform-insights/core/-/issues/124) | ~3 weeks from prioritization |
 | **Telemetry coverage measurement** | Use Service Ping | Report ratio of jobs with telemetry spans vs total jobs completed in a given period. |
-| **Memory management for spans** | Non-issue with gRPC streaming | Spans are streamed as CI Functions complete, not accumulated in memory. |
+| **Memory management for spans** | Non-issue with OTEL SDK batching | OTEL SDK batches spans (default 5-second intervals or max count) and exports them. Spans are not accumulated indefinitely in memory. |
 | **Resource usage metrics** | Yes, post-MVC using "span filters" | Collected by step-runner through Platform Services plugins; environment-specific (Docker API, Kubernetes Metrics Server, `/proc` parsing). See [Step-runner telemetry integration](#step-runner-telemetry-integration). |
 | **Authentication grace period TTL** | Fixed at 60 seconds, not configurable | Allows buffered spans to flush after job completion. Uses `Ci::JobAuthFinder` with grace period parameter for expired JWTs ([discussion](https://gitlab.com/gitlab-com/content-sites/handbook/-/merge_requests/17980#note_3069246489)). |
 | **Clock synchronization** | Trust durations and parent-child relationships | CI Functions can be delegated to step runners on different hosts with clock drift. Based on [Jaeger prior art](https://github.com/jaegertracing/jaeger/issues/722):<br/>• Trust durations from monotonic clocks<br/>• Use `trace_id`/`span_id`/`parent_span_id` for hierarchy, not timestamp ordering<br/>• Accept visual oddities in trace UIs<br/>• Leverage backend clock skew adjusters |
@@ -1564,7 +1543,7 @@ The following questions (non-exhaustive) need team discussion before finalizing 
    - Custom executor support: Where should telemetry submission code live to prevent custom executors
      from pushing arbitrary data? (The code should be in the Runner core, not executor-controlled)
 
-   *Note: Memory management for span accumulation is not a concern since we use gRPC streaming.*
+   *Note: Memory management for span accumulation is not a concern since the OTEL SDK batches and exports spans at regular intervals (default 5 seconds or max count).*
 
 ### Platform Insights
 
@@ -1755,5 +1734,12 @@ The following questions (non-exhaustive) need team discussion before finalizing 
    - Added Alternative 6: ClickStack - serious contender with current CH versions (Map queries,
       MVs), further simplified with CH 25.3+ JSON type. Main open concerns are authentication
       (OTEL Collector lacks native GitLab token validation) and operational ownership
+
+1. **Switch from KAS proxy to authentication gateway** (per @igorwwwwwwwwwwwwwwwwwwww feedback):
+   - Each component (Runner, Job Router, Rails) pushes directly to telemetry backend using standard OTEL exporters
+   - Replaced KAS telemetry proxy with a lightweight authentication gateway that validates tokens and forwards to backend
+   - Removed `FollowSpan()` API from step-runner (spans flow through Runner's OTEL exporter)
+   - Shared `trace_id` stitches traces from all sources together
+   - Auth gateway design and ownership is an open question
 
 </details>
