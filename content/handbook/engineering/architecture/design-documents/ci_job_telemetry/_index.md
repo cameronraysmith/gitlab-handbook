@@ -1278,15 +1278,53 @@ ClickHouse's OpenTelemetry-native observability stack with HyperDX UI.
 - Includes HyperDX UI for trace exploration and dashboards
 - Available as managed (ClickHouse Cloud) or open source
 
+**Schema approaches for CI-specific queries**:
+
+ClickStack's [`otel_traces` schema](https://clickhouse.com/docs/use-cases/observability/clickstack/ingesting-data/schemas#traces)
+uses `Map(LowCardinality(String), String)` for span attributes, not denormalized columns. It also uses
+[`MATERIALIZED` columns](https://clickhouse.com/docs/use-cases/observability/clickstack/ingesting-data/schemas#traces)
+to extract frequently-queried attributes at insert time (for example, `__hdx_materialized_rum.sessionId`
+for session replay, and Kubernetes attributes like `k8s.cluster.name`).
+
+Three approaches exist for CI-specific queries:
+
+1. **Map key queries**: Query attributes directly (for example, `SpanAttributes['ci.job.id']`).
+   [Bloom filter indexes](https://clickhouse.com/docs/use-cases/observability/clickstack/ingesting-data/schemas#traces)
+   on `SpanAttributes` keys and values help with point lookups, but aggregations are slower since all
+   values are strings.
+2. **Materialized View approach**: Create a `ci_job_telemetry_spans` table populated by an
+   [MV](https://clickhouse.com/docs/use-cases/observability/clickstack/materialized_views)
+   from the system-wide `otel_traces` table (filtered by `service_name = 'gitlab-ci'`), extracting
+   denormalized columns. This follows ClickStack's own `MATERIALIZED` column pattern.
+3. **ClickHouse JSON type** (v25.3+): The
+   [JSON type](https://clickhouse.com/docs/sql-reference/data-types/newjson) stores the
+   [most frequently used paths as native sub-columns](https://clickhouse.com/docs/sql-reference/data-types/newjson#handling-paths-with-shared-data-structure)
+   (up to `max_dynamic_paths`, default 1024), with
+   [type hints](https://clickhouse.com/docs/sql-reference/data-types/newjson#type-hints)
+   guaranteeing specific paths are always promoted. This could **reduce** the need for
+   denormalized columns and MVs, though type hints are essentially declaring your schema
+   upfront (a form of denormalization). Whether this provides meaningful advantages over
+   the MV approach needs evaluation with our expected query patterns. Only
+   [production-ready from **ClickHouse v25.3**](https://clickhouse.com/docs/sql-reference/data-types/newjson).
+
 **Cons**:
 
-- **ClickHouse version dependency**: ClickStack requires recent ClickHouse versions that may not be
-  available in all Self-Managed/Dedicated deployments we need to support
-- **Schema flexibility**: Same concern as Alternative 5 regarding denormalized columns
+- **Authentication gap**: The OTEL Collector does not natively support GitLab job token validation.
+  Without KAS as the auth proxy, a new authentication gateway would be needed, which would not
+  be as easy for the Runner Core team to maintain.
+- **Operational ownership**: Who runs and maintains the ClickStack instance in production?
+- **ClickStack schema stability**: MVs and MATERIALIZED columns depend on ClickStack's schema
+  remaining stable across upgrades.
+- **JSON type availability**: The JSON type optimization (approach 3) requires CH 25.3+, but
+  approaches 1 and 2 work with any ClickHouse version.
 
-**Decision**: Not viable for MVC due to ClickHouse version constraints for Self-Managed/Dedicated
-deployments. Could be reconsidered for GitLab.com-only features or once minimum ClickHouse version
-requirements increase.
+**Decision**: ClickStack is a serious contender to replace the current DIP-based approach.
+The Map-based query and MV approaches work with current ClickHouse versions today. The JSON
+type (CH 25.3+, targeted for GitLab 19.0) may further simplify the schema, though whether it
+provides meaningful advantages over the MV approach needs evaluation with our expected query patterns.
+The main open concerns are authentication (the OTEL Collector lacks native GitLab token validation,
+so some auth proxy component is still needed) and operational ownership.
+See [open question on ClickHouse JSON columns](#open-questions) for timeline details.
 
 ## Future Considerations
 
@@ -1343,7 +1381,7 @@ The KAS telemetry proxy is implemented as a new module with three components
 
    **Endpoint specification:**
    - **Route**: `POST /api/v4/internal/ci/telemetry/auth`
-   - **Authentication**: Reuse `authenticate_gitlab_kas_request!` helper (verifies request is from KAS via
+   - **Authentication**: Reuse `authenticate_gitlab_kas_request!` helper (verifies request is from KAS through
      `Gitlab-Kas-Api-Request` header containing a signed JWT)
    - **Request headers**:
      - `Gitlab-Kas-Api-Request`: KAS authentication JWT (verified by `authenticate_gitlab_kas_request!`)
@@ -1530,12 +1568,20 @@ The following questions (non-exhaustive) need team discussion before finalizing 
 
 ### Platform Insights
 
-1. **ClickHouse 25 + JSON columns for MVC** (GitLab.com only): Could we use ClickHouse 25's native JSON
+1. **ClickHouse JSON columns for MVC** (GitLab.com only): Could we use ClickHouse's native JSON
    column support instead of denormalized columns? This would remove the need for custom processors in
    the OTEL Collector/Ingester pipeline, since span attributes could be stored as JSON and queried directly.
-   Tradeoff: Query performance may differ from denormalized columns. Requires evaluation with expected
-   query patterns. Only applicable for GitLab.com MVC; Self-Managed would need a different approach
-   if running older ClickHouse versions.
+   However, type hints (which guarantee specific paths get sub-columns) are essentially declaring your
+   schema upfront, which is a form of denormalization. Whether this provides meaningful advantages over
+   the MV approach requires evaluation with our expected query patterns.
+   **Update**: Per [ClickHouse team feedback](https://gitlab.com/gitlab-com/content-sites/handbook/-/merge_requests/17980#note_3074541693),
+   currently supported versions are CH 23, 24, and 25 (CH 23 being phased out in the next major release).
+   The ClickHouse [JSON type](https://clickhouse.com/docs/sql-reference/data-types/newjson), which
+   [stores the most frequently used paths as native sub-columns](https://clickhouse.com/docs/sql-reference/data-types/newjson#handling-paths-with-shared-data-structure), is only
+   [production-ready from **ClickHouse v25.3**](https://clickhouse.com/docs/sql-reference/data-types/newjson).
+   A schema difference for GitLab.com only is feasible short-term; CH 25 as the minimum version is
+   targeted for GitLab 19.0. This aligns with the Self-Managed/Dedicated deployment timeline (Phase 4),
+   which is not expected before GitLab 19.0.
 
 ### Observability
 
@@ -1546,7 +1592,7 @@ The following questions (non-exhaustive) need team discussion before finalizing 
    adopt the job-derived trace ID, or should both systems coordinate on a shared trace context?
 
 1. **Overlap with GitLab Observability pipeline export** (post-MVC): GitLab Observability already exports pipeline
-   and job spans when pipelines complete (via `GITLAB_OBSERVABILITY_EXPORT`). Once CI Job Telemetry includes
+   and job spans when pipelines complete (through `GITLAB_OBSERVABILITY_EXPORT`). Once CI Job Telemetry includes
    Rails `job_lifecycle` spans (Phase 3), there may be redundant data. Should GitLab Observability continue
    exporting pipeline/job spans independently, or should it rely on CI Job Telemetry for this data?
 
@@ -1648,11 +1694,11 @@ The following questions (non-exhaustive) need team discussion before finalizing 
    - Removed from Open Questions (now a firm design decision)
 
 1. **Document structure improvements**:
-    - Promoted "Scope and Phases" and "Cross-Team Dependencies" to top-level sections
+   - Promoted "Scope and Phases" and "Cross-Team Dependencies" to top-level sections
 
 1. **Replace Workhorse with KAS as telemetry proxy**:
    Address gRPC subpath routing limitation - gRPC clients cannot prepend a subpath to service paths
-   (e.g., `/gitlab/a.b.c.Service/Method`).
+   (for example, `/gitlab/a.b.c.Service/Method`).
    KAS provides WebSocket encapsulation for subpath installations (production-proven with agentk).
    Additional benefits: Runner Core team owns both Runner and KAS, and KAS supports future multiplexer architecture.
 
@@ -1706,6 +1752,8 @@ The following questions (non-exhaustive) need team discussion before finalizing 
 1. **Expanded Alternative Solutions** (per @ash2k feedback):
    - Added Alternative 4: OTLP/HTTP instead of gRPC - simpler transport, works through proxies/Cloudflare
    - Added Alternative 5: Off-the-shelf OTEL backends (OTEL Collector, Jaeger, Tempo) - documented tradeoffs around schema control and operational ownership
-   - Added Alternative 6: ClickStack - ruled out due to ClickHouse version constraints for Self-Managed
+   - Added Alternative 6: ClickStack - serious contender with current CH versions (Map queries,
+      MVs), further simplified with CH 25.3+ JSON type. Main open concerns are authentication
+      (OTEL Collector lacks native GitLab token validation) and operational ownership
 
 </details>
