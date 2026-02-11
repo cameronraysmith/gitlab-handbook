@@ -34,6 +34,7 @@ Please reach out to your aligned People Business Partner (PBP) to engage in the 
 | Jenny Burns       | Engineering - EMEA |
 | Emma Tate       | Sales - EMEA |
 | Tracy Lu | Sales - APJ|
+| Marie Oldums | Engineering (Customer Support, Core DevOps, TPM)|
 | TBD   |Chief of Staff to the CEO|
 
 ## How to partner with PBPs to foster high performance in your team
