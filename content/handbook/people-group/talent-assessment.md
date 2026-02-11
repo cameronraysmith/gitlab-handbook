@@ -496,40 +496,31 @@ Aligned with the [timeline](#timeline), managers can see final assessments for e
 
 ## Promotions or Transfers During Assessment Cycle
 
-The FY26 Talent Assessment evaluates performance from February 2025 through January 2026. Team members who were promoted during this period should be assessed based on their full year of performance across both roles, not designated as Too New to Rate solely due to promotion timing.
+As a baseline, the FY26 Talent Assessment evaluates performance from February 2025 through January 2026.
 
-### Assessment Approach for Promoted Team Members
-
-Managers should assess team members who were promoted during FY26 by evaluating:
-
-- Performance in previous role for the time worked at that level during FY26
-
-- Ramping and early performance in new role since promotion
-
-- Combined assessment reflecting the full year of contributions
-
-*Example:* A team member promoted from Senior Software Engineer to Staff Software Engineer November 1, 2025 performed in the Senior role for 9 months of FY26 (February-October) and in the Staff role for 3 months (November-January). The manager should assess the full year, recognizing performance in both roles and documenting the promotion timing in the written commentary.
+The team member was recognized for exceptional performance already at the Senior level and received a compensation increase and a level/job title change.
 
 ### Transfers
 
-A "transfer" constitutes a change to one or more of the following: job family, department, division, or job grade. (A change in job title specialty or manager alone does not constitute a transfer.)
+A "transfer" constitutes a change to one or more of the following: job family, department, division, or job grade. (A change in job title specialty or manager alone does not constitute a transfer.) We view transfers differently than we view promotions, as transfers often do not entail compensation increases or job level adjustments. 
 
 Team members who transferred during FY26 should be assessed based on their full year of performance. Managers should collaborate with the previous manager to gather feedback on prior role performance and combine it with assessment of current role performance.
 
-**Manager Responsibilities for Recently Promoted/Transferred Team Members:**
+**Approach For Transfers**
 
 - Assess the full FY26 performance period across both roles
 
 - Collaborate with previous manager (if applicable) to gather feedback on prior role performance
 
 - Document achievements and growth trajectory in previous role
-- Assess ramping and performance in current role since promotion/transfer
+
+- Assess ramping and performance in current role since transfer
 
 - Provide combined assessment in written commentary noting the transition timing
 
 - Consider growth potential based on demonstrated trajectory across the full year
 
-*Important Principle:* Promotion or transfer during the assessment period should be reflected in the assessment narrative as evidence of growth and development, not used as a reason to exclude team members from formal evaluation. These team members deserve recognition for the performance that led to their advancement.
+*Important Principle:* Transfer during the assessment period should be reflected in the assessment narrative as evidence of growth and development, not used as a reason to exclude team members from formal evaluation. These team members deserve recognition for the performance that led to their advancement.
 
 ### New Hires - TNTR Guidance
 
