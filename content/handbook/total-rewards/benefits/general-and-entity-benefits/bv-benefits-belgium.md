@@ -146,22 +146,7 @@ Required for home office compliance with Belgian Work Regulations.
 
 ## Time Off & Leave Benefits
 
-Pursuant to Article 13 of the law on paid public holidays, employers are obliged to inform employees of the observance of holidays granted in lieu of public holidays which fall on a Sunday or another day of inactivity. Below is the 2025 and 2026 Holiday and Observance schedule for Team Members in Belgium:
-
-### 2025 Belgium Holiday Schedule
-
-| Date | Holiday | Replacement Day |
-|------|---------|----------------|
-| Wednesday, January 1st | New Year's Day | |
-| Monday, April 21st | Easter Monday | |
-| Thursday, May 1st | Labour Day | |
-| Thursday, May 29th | Ascension Day | |
-| Monday, June 9th | Whit Monday | |
-| Monday, July 21st | National Holiday | |
-| Friday, August 15th | Assumption Day | |
-| Saturday, November 1st | All Saints Day | Monday, November 3rd |
-| Tuesday, November 11th | Armistice | |
-| Thursday, December 25th | Christmas | |
+Pursuant to Article 13 of the law on paid public holidays, employers are obliged to inform employees of the observance of holidays granted in lieu of public holidays which fall on a Sunday or another day of inactivity. Below is the 2026 Holiday and Observance schedule for Team Members in Belgium:
 
 ### 2026 Belgium Holiday Schedule
 
