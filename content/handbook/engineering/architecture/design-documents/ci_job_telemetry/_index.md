@@ -14,20 +14,30 @@ toc_hide: true
 
 ## Summary
 
-This design document proposes implementing a dedicated endpoint for GitLab Runner to report
-CI job telemetry metrics directly to GitLab.
+This design document proposes a **service-agnostic OTLP telemetry backend for GitLab**,
+with **CI Job Telemetry as its first application**.
+
+The backend stores traces in a generic [`otel_traces`](#clickhouse-schema) table
+(following the [ClickStack schema](https://clickhouse.com/docs/use-cases/observability/clickstack)),
+while domain-specific [Materialized Views](#clickhouse-schema) route data into
+purpose-built tables filtered by `ServiceName`.
+This architecture allows any GitLab component to emit standard OTLP traces
+and benefit from the same ingestion pipeline, storage, and query infrastructure.
+
+### CI Job Telemetry — first consumer
+
 When operating complex CI/CD pipelines at scale, teams need visibility into system-level metrics such as
 Docker image pull times, Git operation durations, cache hit/miss rates, and artifact upload/download times.
-No robust solution exists today - existing ad-hoc instrumentation runs from jobs, is brittle to maintain,
+No robust solution exists today — existing ad-hoc instrumentation runs from jobs, is brittle to maintain,
 and cannot capture operations that happen after the `after_script` block.
 
-The proposed solution introduces a telemetry infrastructure where multiple sources can contribute spans for the same job:
+Multiple sources contribute spans for the same CI job:
 
 1. **Rails**: Job lifecycle spans (full lifecycle from created, queue time, wrap-up processing)
 1. **Job Router**: Scheduling and routing metrics (pending→accepted, admission control)
 1. **Runner**: Execution-level metrics (CI Functions, resource operations)
 
-Each component (Runner, Job Router, Rails) pushes telemetry directly to the backend
+Each component pushes telemetry directly to the backend
 using standard OTEL exporters, through an authentication gateway that validates tokens.
 See [Open Question: Job Router telemetry](#open-questions) for Job Router integration details.
 CI Functions are the unified abstraction for all timed operations within a job, encompassing:
@@ -49,8 +59,8 @@ This section summarizes the components required for CI Job Telemetry and their c
 |-----------|-------|--------|----------|-------|
 | Runner instrumentation | Runner Core | [Not started](https://gitlab.com/groups/gitlab-org/-/epics/20633) | TBD (MVC blocker) | Collects telemetry spans, pushes through auth gateway |
 | Authentication gateway | TBD | Not started | TBD (MVC blocker) | Validates runner/job tokens, forwards to OTEL backend |
-| OTEL Ingester | Platform Insights | [Needs development](https://gitlab.com/gitlab-org/analytics-section/platform-insights/core/-/issues/124) | ~3 weeks from prioritization | Receives telemetry from auth gateway |
-| CI Telemetry Exporter | Platform Insights | [Not started](https://gitlab.com/groups/gitlab-org/-/epics/20635) | ~3 weeks from prioritization | Transforms OTLP to ClickHouse ([billing exporter pattern](https://gitlab.com/gitlab-org/analytics-section/platform-insights/core/-/tree/main/pkg/snowplow/exporter/billing)) |
+| OTEL Ingester | Platform Insights | [Needs development](https://gitlab.com/gitlab-org/analytics-section/platform-insights/core/-/issues/124) | ~3 weeks from prioritization | Receives telemetry from auth gateway, writes to `otel_traces` |
+| ClickHouse schema + MV | CI Platform | Not started | TBD | `otel_traces` table, `ci_job_telemetry_traces` MV ([ClickStack schema pattern](#clickhouse-schema)) |
 | Company-wide DIP instance | Platform Insights | Needs enablement | ~3 weeks from prioritization | Enable for CI telemetry ([Proposal MR](https://gitlab.com/gitlab-com/gl-infra/readiness/-/merge_requests/248)) |
 | Data Insights Platform (DIP) | Platform Insights | Production-ready | <ul><li>GitLab.com: Available</li><li>SM: TBD (tentatively FY27)</li></ul> | Underlying platform (powers Usage Billing) |
 
@@ -177,7 +187,7 @@ sequenceDiagram
     Note over Rails,GW: Rails pushes directly (Phase 3)
     Rails->>GW: OTLP: job_lifecycle, job_queued spans
 
-    Collector->>CH: Insert into ci_job_telemetry_spans
+    Collector->>CH: Insert into otel_traces
 ```
 
 **Direct push architecture**: Each component uses standard OTEL exporters to push telemetry
@@ -206,14 +216,26 @@ telemetry. This keeps the OTEL Collector/ClickStack backend decoupled from GitLa
 - The gateway is a lightweight stateless service that calls the
   [Rails auth endpoint](#telemetry-authentication-gateway) for token validation, with caching
 
-**Why Data Insights Platform / ClickStack**:
+**Service-agnostic telemetry backend**:
 
-The telemetry backend is an open question between two approaches (see [Alternative 6: ClickStack](#alternative-6-clickstack)):
+The telemetry backend uses a service-agnostic storage layer, following the
+[ClickStack schema](https://clickhouse.com/docs/use-cases/observability/clickstack/ingesting-data/schemas#traces)
+pattern regardless of whether we deploy ClickStack itself or use the Data Insights Platform (DIP):
 
-1. **DIP approach**: OTEL Ingester → NATS → CI Telemetry Exporter → ClickHouse
-   (full control over schema, leverages existing infrastructure)
-2. **ClickStack approach**: OTEL Collector → ClickHouse
+- A **generic `otel_traces` table** stores all OTLP traces from any service using standard Map-based attributes
+- A **Materialized View** filters by `ServiceName` and denormalizes CI-specific attributes into `ci_job_telemetry_traces`
+- This keeps the ingestion layer service-agnostic — other GitLab components can emit traces to the same `otel_traces` table
+  without any pipeline changes
+
+The remaining question is the ingestion path (see [Alternative 6: ClickStack](#alternative-6-clickstack)):
+
+1. **DIP approach**: OTEL Ingester → NATS → ClickHouse (`otel_traces` table)
+   (leverages existing infrastructure, NATS backpressure)
+2. **ClickStack approach**: OTEL Collector → ClickHouse (`otel_traces` table)
    (simpler, fewer components, native OTLP support)
+
+In both approaches, the CI Telemetry Exporter is **no longer needed** — the OTEL Collector or Ingester writes standard
+OTLP data into `otel_traces`, and the Materialized View handles CI-specific transformation at insert time.
 
 **Why Data Insights Platform**:
 
@@ -235,7 +257,8 @@ The MVC focuses on establishing the core telemetry pipeline for GitLab.com:
 1. **Authentication gateway**: Implement a lightweight service to validate runner/job tokens and forward telemetry to the backend
 1. **Telemetry backend**: Set up and configure the telemetry backend to ingest, enrich,
    and store spans in ClickHouse
-1. **ClickHouse schema**: Create `ci_job_telemetry_spans` table with core columns
+1. **ClickHouse schema**: Create `otel_traces` table following the [ClickStack schema](https://clickhouse.com/docs/use-cases/observability/clickstack/ingesting-data/schemas#traces),
+   with a Materialized View populating `ci_job_telemetry_traces` for CI-specific queries
 1. **Internal dashboards**: Enable the DevExp team (Customer 0) to build Grafana dashboards for GitLab.com CI/CD performance
 
 **MVC explicitly excludes**:
@@ -268,7 +291,7 @@ This initiative requires coordination across multiple teams. MVC work items can 
 | **TBD**                          | [Authentication gateway](#telemetry-authentication-gateway) (token validation, OTEL forwarding)                                                                                   | Yes (MVC)    | Not started              |
 | **CI Platform** (Verify)         | [Rails auth endpoint](#telemetry-authentication-gateway) (`POST /api/v4/internal/ci/telemetry/auth`)                                                                              | Yes (MVC)    | Not started (~1 week)    |
 | **Platform Insights**            | [DIP instance setup and integration](https://gitlab.com/gitlab-com/content-sites/handbook/-/merge_requests/17980#note_3024525358) (OTEL Ingester, authentication, instance enablement) | Yes (MVC)    | [Needs development](https://gitlab.com/gitlab-org/analytics-section/platform-insights/core/-/issues/124) (~3 weeks) |
-| **Platform Insights**            | CI Telemetry Exporter (OTLP→ClickHouse transformation, following [billing exporter pattern](https://gitlab.com/gitlab-org/analytics-section/platform-insights/core/-/tree/main/pkg/snowplow/exporter/billing)) | Yes (MVC)    | Not started              |
+| **CI Platform** (Verify)         | ClickHouse schema: `otel_traces` table + `ci_job_telemetry_traces` Materialized View ([ClickStack schema pattern](#clickhouse-schema)) | Yes (MVC)    | Not started              |
 | **Runner Core** (Verify)         | [Job Router telemetry integration](#phase-2-job-router-telemetry)                                                                                                       | No (Phase 2) | Future                   |
 | **Pipeline Execution** (Verify)  | [Rails job lifecycle telemetry](#phase-3-rails-integration)                                                                                                             | No (Phase 3) | Future                   |
 | **Distribution**                 | [Self-Managed/Dedicated DIP packaging](#phase-4-self-managed-and-dedicated-deployment)                                                                                  | No (Phase 4) | Future                   |
@@ -280,15 +303,15 @@ This initiative requires coordination across multiple teams. MVC work items can 
   The [OTEL Ingester](https://gitlab.com/gitlab-org/opstrace/opstrace/-/tree/main/go/cmd/tracing)
   already exists from GitLab Observability work. DIP is production-ready (powering Usage Billing for DAP).
   What's needed is enabling the [company-wide DIP instance](https://gitlab.com/gitlab-com/gl-infra/readiness/-/merge_requests/248/diffs#77e394cdb92268108e369aaad1cd4146dbdaa9b3_0_26) for CI telemetry on GitLab.com.
-- **CI Telemetry Exporter**: Platform Insights will develop a new exporter following the
-  [billing exporter pattern](https://gitlab.com/gitlab-org/analytics-section/platform-insights/core/-/tree/main/pkg/snowplow/exporter/billing).
-  This exporter handles both OTLP→ClickHouse transformation and export in a single component (no separate Enricher roundtrip through NATS).
+- **ClickHouse schema**: The CI Telemetry Exporter is no longer needed. The OTEL Ingester writes standard OTLP data
+  to the service-agnostic `otel_traces` table, and a ClickHouse Materialized View handles CI-specific transformation
+  into `ci_job_telemetry_traces` at insert time. See [ClickHouse schema](#clickhouse-schema) for details.
 - For MVC (GitLab.com), the authentication gateway validates runner and job tokens, keeping the telemetry backend decoupled from CI/CD domain.
   See [Telemetry authentication gateway](#telemetry-authentication-gateway) for details.
 
 **Key coordination points for MVC**:
 
-- [Platform Insights DIP development](https://gitlab.com/gitlab-org/analytics-section/platform-insights/core/-/issues/124) (~3 weeks from prioritization for OTEL Ingester, CI Telemetry Exporter; instance enablement can proceed in parallel)
+- [Platform Insights DIP development](https://gitlab.com/gitlab-org/analytics-section/platform-insights/core/-/issues/124) (~3 weeks from prioritization for OTEL Ingester; instance enablement can proceed in parallel)
 - Runner Core team coordination for telemetry instrumentation implementation
 
 ## Cost Estimation (GitLab.com)
@@ -385,12 +408,16 @@ is a span with:
 - **Span ID**: Derived deterministically from job context (for example, hash of `job_id + span_name + start_time`) to ensure uniqueness for each span
 - **Parent span ID**: The parent span's ID (for example, CI Function spans reference `job_execution` as parent)
 - **Timestamps**: `start_time` and `end_time` as OTLP timestamps (see [Open Question: Clock synchronization](#open-questions))
+- **Status**: Uses the standard OTLP `StatusCode` (`STATUS_CODE_OK`, `STATUS_CODE_ERROR`, `STATUS_CODE_UNSET`) and `StatusMessage` (error details for failed operations)
 - **Attributes**:
-  - Core: `ci.span.status`
   - Resource: `ci.resource.type`, `ci.resource.key`, `ci.resource.operation`, `ci.resource.hit`
   - Network: `ci.network.rx_bytes`, `ci.network.tx_bytes`
-  - Operation: `ci.operation.retry_count`, `ci.operation.error_message`
+  - Operation: `ci.operation.retry_count`
   - Extended: function-specific attributes (see [Metadata attributes by function type](#metadata-attributes-by-function-type))
+
+NOTE: The `ci.resource.*` attributes describe the **CI Function's target resource** (cache, artifact, image, repository) — not the OTLP
+[Resource](https://opentelemetry.io/docs/concepts/resources/) concept, which describes the *entity producing telemetry* and is captured
+in `ResourceAttributes` (for example, `ci.project.id`, `ci.runner.id`).
 
 Example OTLP span for a cache restore operation in job `12345` (JSON representation):
 
@@ -404,7 +431,6 @@ Example OTLP span for a cache restore operation in job `12345` (JSON representat
   "endTimeUnixNano": "1736690412100000000",
   "status": { "code": "STATUS_CODE_OK" },
   "attributes": [
-    { "key": "ci.span.status", "value": { "stringValue": "success" } },
     { "key": "ci.operation.retry_count", "value": { "intValue": "0" } },
     { "key": "ci.resource.type", "value": { "stringValue": "cache" } },
     { "key": "ci.resource.key", "value": { "stringValue": "ruby-gems-a1b2c3d4e5f6" } },
@@ -477,7 +503,7 @@ Attribute descriptions:
 - `ci.git.filter`: Partial clone filter (for example, `blob:none`)
 - `ci.git.strategy`: Git strategy used (`fetch`, `clone`, `none`)
 - `ci.artifact.type`: Artifact report type (`junit`, `coverage`, `archive`, etc.)
-- `ci.operation.error_message`: Error details for failed operations (set through Operation attributes, not function-specific)
+- Error details for failed operations are captured in the standard OTLP `StatusMessage` field (set when `StatusCode` is `STATUS_CODE_ERROR`)
 
 #### Resource abstraction
 
@@ -505,24 +531,95 @@ and keeps the schema simple (one row = one resource operation).
 
 ### ClickHouse schema
 
+The telemetry storage uses a **two-table architecture**: a service-agnostic `otel_traces` table that
+follows the [ClickStack schema](https://clickhouse.com/docs/use-cases/observability/clickstack/ingesting-data/schemas#traces)
+exactly, and a CI-specific `ci_job_telemetry_traces` table populated by a Materialized View.
+This design decouples the OTLP ingestion layer from domain-specific concerns, allowing other GitLab
+components to emit traces to the same `otel_traces` table in the future.
+
+#### `otel_traces` — service-agnostic ingestion table
+
+The OTEL Collector writes all incoming OTLP spans to this table using its native ClickHouse exporter.
+The schema follows the [ClickStack `otel_traces` schema](https://clickhouse.com/docs/use-cases/observability/clickstack/ingesting-data/schemas#traces)
+exactly:
+
 ```sql
-CREATE TABLE ci_job_telemetry_spans
+CREATE TABLE otel_traces
+(
+    `Timestamp` DateTime64(9) CODEC(Delta(8), ZSTD(1)),
+    `TraceId` String CODEC(ZSTD(1)),
+    `SpanId` String CODEC(ZSTD(1)),
+    `ParentSpanId` String CODEC(ZSTD(1)),
+    `TraceState` String CODEC(ZSTD(1)),
+    `SpanName` LowCardinality(String) CODEC(ZSTD(1)),
+    `SpanKind` LowCardinality(String) CODEC(ZSTD(1)),
+    `ServiceName` LowCardinality(String) CODEC(ZSTD(1)),
+    `ResourceAttributes` Map(LowCardinality(String), String) CODEC(ZSTD(1)),
+    `ScopeName` String CODEC(ZSTD(1)),
+    `ScopeVersion` String CODEC(ZSTD(1)),
+    `SpanAttributes` Map(LowCardinality(String), String) CODEC(ZSTD(1)),
+    `Duration` UInt64 CODEC(ZSTD(1)),
+    `StatusCode` LowCardinality(String) CODEC(ZSTD(1)),
+    `StatusMessage` String CODEC(ZSTD(1)),
+    -- Span Events: timestamped annotations within a span (e.g. exceptions, retries).
+    `Events.Timestamp` Array(DateTime64(9)) CODEC(ZSTD(1)),
+    `Events.Name` Array(LowCardinality(String)) CODEC(ZSTD(1)),
+    `Events.Attributes` Array(Map(LowCardinality(String), String)) CODEC(ZSTD(1)),
+    -- Span Links: causal references to spans in other traces (e.g. upstream/downstream pipelines).
+    `Links.TraceId` Array(String) CODEC(ZSTD(1)),
+    `Links.SpanId` Array(String) CODEC(ZSTD(1)),
+    `Links.TraceState` Array(String) CODEC(ZSTD(1)),
+    `Links.Attributes` Array(Map(LowCardinality(String), String)) CODEC(ZSTD(1)),
+    INDEX idx_trace_id TraceId TYPE bloom_filter(0.001) GRANULARITY 1,
+    INDEX idx_res_attr_key mapKeys(ResourceAttributes) TYPE bloom_filter(0.01) GRANULARITY 1,
+    INDEX idx_res_attr_value mapValues(ResourceAttributes) TYPE bloom_filter(0.01) GRANULARITY 1,
+    INDEX idx_span_attr_key mapKeys(SpanAttributes) TYPE bloom_filter(0.01) GRANULARITY 1,
+    INDEX idx_span_attr_value mapValues(SpanAttributes) TYPE bloom_filter(0.01) GRANULARITY 1,
+    INDEX idx_duration Duration TYPE minmax GRANULARITY 1,
+    INDEX idx_lower_span_name lower(SpanName) TYPE tokenbf_v1(32768, 3, 0) GRANULARITY 8
+)
+ENGINE = MergeTree
+PARTITION BY toDate(Timestamp)
+ORDER BY (ServiceName, SpanName, toDateTime(Timestamp))
+TTL toDate(Timestamp) + toIntervalDay(30)
+SETTINGS index_granularity = 8192, ttl_only_drop_parts = 1;
+```
+
+Notes:
+
+- This is the standard ClickStack schema — the OTEL Collector writes to it natively with no custom transformation.
+- `ServiceName` is the top-level discriminator. CI telemetry sources set this to `gitlab-ci-runner`,
+  `gitlab-ci-job-router`, or `gitlab-ci-rails`. Other GitLab services can use their own service names.
+- `ResourceAttributes` and `SpanAttributes` use `Map(LowCardinality(String), String)` with bloom filter
+  indexes for efficient lookups on arbitrary attributes.
+- `Duration` is in nanoseconds (UInt64), following the OTLP convention.
+- 30-day TTL follows the ClickStack default. Domain-specific Materialized Views (such as `ci_job_telemetry_traces`)
+  define their own longer retention as needed.
+- ORDER BY starts with `ServiceName` to enable efficient filtering by service — this is critical for
+  the Materialized View to process only CI-related spans efficiently.
+
+#### `ci_job_telemetry_traces` — CI-specific Materialized View target
+
+A Materialized View filters `otel_traces` by CI service names and denormalizes OTLP attributes into
+typed columns optimized for CI-specific queries:
+
+```sql
+CREATE TABLE ci_job_telemetry_traces
 (
     build_id UInt64 CODEC(DoubleDelta, LZ4) DEFAULT 0,
     project_id UInt64 CODEC(DoubleDelta, LZ4) DEFAULT 0,
     runner_id UInt64 CODEC(DoubleDelta, LZ4) DEFAULT 0,
     runner_manager_system_xid String CODEC(ZSTD(1)) DEFAULT '',
-    trace_id FixedString(32) CODEC(ZSTD(1)) DEFAULT '',
-    span_id FixedString(16) CODEC(ZSTD(1)) DEFAULT '',
-    parent_span_id FixedString(16) CODEC(ZSTD(1)) DEFAULT '',
-    traversal_path String CODEC(ZSTD(3)) DEFAULT multiIf(
-      coalesce(project_id, 0) != 0, dictGetOrDefault('project_traversal_paths_dict', 'traversal_path', project_id, '0/'),
-      '0/'
-    ),
+    trace_id String CODEC(ZSTD(1)) DEFAULT '',
+    span_id String CODEC(ZSTD(1)) DEFAULT '',
+    parent_span_id String CODEC(ZSTD(1)) DEFAULT '',
+    traversal_path String CODEC(ZSTD(3)) DEFAULT '0/',
     span_name LowCardinality(String) DEFAULT '',
-    status LowCardinality(String) DEFAULT '',
-    start_time DateTime64(6, 'UTC') CODEC(Delta, ZSTD(1)) DEFAULT 0,
-    duration_ms UInt32 DEFAULT 0,
+    service_name LowCardinality(String) DEFAULT '',
+    status_code LowCardinality(String) DEFAULT '',
+    status_message String CODEC(ZSTD(1)) DEFAULT '',
+    start_time DateTime64(9, 'UTC') CODEC(Delta, ZSTD(1)) DEFAULT 0,
+    duration_ns UInt64 CODEC(ZSTD(1)) DEFAULT 0,
     retry_count UInt8 DEFAULT 0,
     resource_type LowCardinality(String) DEFAULT '',
     resource_operation LowCardinality(String) DEFAULT '',
@@ -530,47 +627,96 @@ CREATE TABLE ci_job_telemetry_spans
     resource_hit LowCardinality(String) DEFAULT '',
     rx_bytes Int64 DEFAULT -1,
     tx_bytes Int64 DEFAULT -1,
-    metadata String CODEC(ZSTD(3)) DEFAULT '',
-    created_at DateTime64(6, 'UTC') CODEC(Delta, ZSTD(1)) DEFAULT now(),
-    version DateTime64(6, 'UTC') CODEC(Delta, ZSTD(1)) DEFAULT now(),
-    deleted Bool CODEC(ZSTD(1)) DEFAULT false
+    metadata String CODEC(ZSTD(3)) DEFAULT ''
 )
-ENGINE = ReplacingMergeTree(version, deleted)
-PARTITION BY toYYYYMM(created_at)
+ENGINE = MergeTree
+PARTITION BY toDate(start_time)
 ORDER BY (traversal_path, build_id, span_name, start_time)
-TTL created_at + INTERVAL 180 DAY;
+TTL toDate(start_time) + toIntervalDay(180)
+SETTINGS index_granularity = 8192, ttl_only_drop_parts = 1;
+```
+
+```sql
+CREATE MATERIALIZED VIEW ci_job_telemetry_traces_mv
+TO ci_job_telemetry_traces
+AS SELECT
+    -- Extract CI-specific resource attributes into typed columns for efficient querying.
+    -- Map values are strings; toUInt64OrZero/toUInt8OrZero coerce to native types.
+    toUInt64OrZero(ResourceAttributes['ci.job.id']) AS build_id,
+    toUInt64OrZero(ResourceAttributes['ci.project.id']) AS project_id,
+    toUInt64OrZero(ResourceAttributes['ci.runner.id']) AS runner_id,
+    ResourceAttributes['ci.runner_manager.system_xid'] AS runner_manager_system_xid,
+    TraceId AS trace_id,
+    SpanId AS span_id,
+    ParentSpanId AS parent_span_id,
+    -- Resolve namespace hierarchy from project_id via ClickHouse dictionary.
+    -- Enables org/group/project-level aggregation queries (Siphon pattern).
+    -- Falls back to '0/' when project_id is missing or zero.
+    multiIf(
+      toUInt64OrZero(ResourceAttributes['ci.project.id']) != 0,
+      dictGetOrDefault('project_traversal_paths_dict', 'traversal_path',
+        toUInt64OrZero(ResourceAttributes['ci.project.id']), '0/'),
+      '0/'
+    ) AS traversal_path,
+    SpanName AS span_name,
+    -- Denormalized from otel_traces to avoid joins when filtering by source component.
+    ServiceName AS service_name,
+    -- Standard OTLP status fields (no custom ci.span.status needed).
+    StatusCode AS status_code,
+    StatusMessage AS status_message,
+    Timestamp AS start_time,
+    -- Duration is in nanoseconds (UInt64), matching the OTLP wire format.
+    Duration AS duration_ns,
+    toUInt8OrZero(SpanAttributes['ci.operation.retry_count']) AS retry_count,
+    -- Resource abstraction columns: enable efficient aggregation (e.g. cache hit ratios)
+    -- without Map extraction at query time. See "Resource abstraction" section.
+    SpanAttributes['ci.resource.type'] AS resource_type,
+    SpanAttributes['ci.resource.operation'] AS resource_operation,
+    SpanAttributes['ci.resource.key'] AS resource_key,
+    SpanAttributes['ci.resource.hit'] AS resource_hit,
+    -- Default -1 distinguishes "not reported" from "reported as 0 bytes".
+    toInt64OrDefault(SpanAttributes['ci.network.rx_bytes'], -1) AS rx_bytes,
+    toInt64OrDefault(SpanAttributes['ci.network.tx_bytes'], -1) AS tx_bytes,
+    SpanAttributes['ci.metadata'] AS metadata
+FROM otel_traces
+-- Only materialize spans from CI-related services; other services remain in otel_traces only.
+WHERE ServiceName IN ('gitlab-ci-runner', 'gitlab-ci-job-router', 'gitlab-ci-rails');
 ```
 
 Notes:
 
-- Compression codecs are based on [preliminary research](https://gitlab.com/gitlab-org/analytics-section/siphon/-/issues/172) and should be validated with representative data before table creation.
-- `trace_id`, `span_id`, and `parent_span_id` store OTLP trace context as fixed-length hex strings. These enable
+- The MV fires on every insert into `otel_traces` and populates `ci_job_telemetry_traces` automatically.
+  No custom exporter component is needed — the OTEL Collector writes to `otel_traces` and ClickHouse
+  handles the transformation.
+- `trace_id`, `span_id`, and `parent_span_id` store OTLP trace context as hex strings. These enable
   reconstructing span hierarchies for CI Functions DAG execution, where functions can call other functions.
+- `service_name` is denormalized from `otel_traces.ServiceName` to distinguish which component
+  (Runner, Job Router, Rails) produced each span without joining back to `otel_traces`.
 - `status` captures span outcome: `success`, `failed`, or `skipped`. Enables filtering for failed operations.
 - `retry_count` tracks retry attempts for operations that support retries (cache, artifact operations).
 - `runner_id` and `runner_manager_system_xid` enable runner-level performance analysis without joining to `ci_finished_builds`.
 - `traversal_path` enables org/group/project level reporting using
   [Siphon-like hierarchy de-normalization](https://docs.gitlab.com/development/database/clickhouse/clickhouse_table_design_with_siphon/#create-a-hierarchy-lookup-optimized-table).
-  The value is computed at insert time from a dictionary lookup.
-- `resource_type`, `resource_key`, `resource_operation`, and `resource_hit` enable efficient aggregation queries (for example, cache hit ratios) without JSON extraction. See [Resource abstraction](#resource-abstraction).
+  The value is computed at insert time by the MV from a dictionary lookup.
+- `resource_type`, `resource_key`, `resource_operation`, and `resource_hit` enable efficient aggregation queries (for example, cache hit ratios) without Map extraction. See [Resource abstraction](#resource-abstraction).
 - `rx_bytes` and `tx_bytes` track bytes received and transmitted during network operations. This enables transfer rate analysis
-  (`rx_bytes / duration_ms` for download speed) and cross-function aggregations. Populated based on function type:
+  (`rx_bytes / duration_ns` for download speed) and cross-function aggregations. Populated based on function type:
   downloads (`pull_image`, `get_sources`, `restore_cache`, `download_artifacts`) set `rx_bytes`;
   uploads (`archive_cache`, `upload_artifacts`) set `tx_bytes`.
   Default is `-1` (not reported/unavailable) to distinguish from `0` (reported as zero bytes). Use `WHERE rx_bytes >= 0` to filter to spans that reported the metric.
-- `metadata` is stored as `String` rather than ClickHouse's native `JSON` type. While the `JSON` type (stable since ClickHouse 24.1)
-  offers direct path access, GitLab still supports ClickHouse 23.x and existing tables use `String` for JSON data.
-  We follow this convention for consistency. The `resource_*` columns handle the most common query patterns;
-  `metadata` is for less-frequently-queried fields.
-- The ORDER BY columns `(traversal_path, build_id, span_name, start_time)` also serve as the PRIMARY KEY for deduplication in ReplacingMergeTree.
+- `metadata` stores additional span attributes as a JSON string for less-frequently-queried fields.
+  The `resource_*` columns handle the most common query patterns.
+- `start_time` uses `DateTime64(9)` (nanosecond precision) and `duration_ns` uses `UInt64` (nanoseconds),
+  both aligned with the OTLP convention used in `otel_traces`.
 - **Span ordering**: Spans can arrive out of order. Child spans reference their parent through `parent_span_id`, and the
   hierarchy is reconstructed at query time by joining on `span_id = parent_span_id`.
   This follows standard OTLP behavior for distributed tracing.
   Parent spans (for example, `job_execution`) are streamed when they complete, after their child spans.
 - `traversal_path` is first in ORDER BY to optimize queries filtering by project or namespace hierarchy.
-- End time can be computed as `start_time + duration_ms` when needed; storing only `start_time` reduces storage.
-- `duration_ms` is materialized for efficient filtering and aggregation without computing from timestamps.
+- End time can be computed as `start_time + duration_ns` when needed; storing only `start_time` reduces storage.
+- `duration_ns` is materialized for efficient filtering and aggregation without computing from timestamps.
 - 180-day TTL matches existing time spans available in the GitLab dashboards.
+- Compression codecs on `ci_job_telemetry_traces` are based on [preliminary research](https://gitlab.com/gitlab-org/analytics-section/siphon/-/issues/172) and should be validated with representative data before table creation.
 
 #### Span hierarchy
 
@@ -610,35 +756,35 @@ The Job Router spans align with the [job state machine](/handbook/engineering/ar
 
 The hierarchy depth is extensible. As CI Functions mature, nested function calls (for example, `step_run` invoking `step_action`) would add deeper levels to the trace.
 
-### Data Insights Platform pipeline
+### Telemetry ingestion pipeline
 
-The telemetry pipeline leverages the [Data Insights Platform](/handbook/engineering/architecture/design-documents/data_insights_platform/)
-components, reusing existing infrastructure from GitLab Observability:
+The telemetry pipeline writes standard OTLP data to the service-agnostic `otel_traces` table.
+CI-specific denormalization into `ci_job_telemetry_traces` happens automatically through a
+ClickHouse [Materialized View](#clickhouse-schema) at insert time — no custom exporter component is needed.
 
-1. **OTEL Ingester**: Receives OTLP telemetry from Runner, validates authentication, and publishes to NATS.
-   Based on the existing [tracing ingester](https://gitlab.com/gitlab-org/opstrace/opstrace/-/tree/main/go/cmd/tracing).
+The ingestion path depends on whether we use the Data Insights Platform (DIP) or ClickStack
+(see [Alternative 6: ClickStack](#alternative-6-clickstack)):
 
-1. **CI Telemetry Exporter**: Consumes OTLP events from NATS, transforms them into ClickHouse rows, and inserts
-   into the `ci_job_telemetry_spans` ClickHouse table. This follows the
-   [billing exporter pattern](https://gitlab.com/gitlab-org/analytics-section/platform-insights/core/-/tree/main/pkg/snowplow/exporter/billing)
-   where transformation and export happen in a single component (no separate Enricher roundtrip through NATS).
+1. **DIP approach**: [OTEL Ingester](https://gitlab.com/gitlab-org/opstrace/opstrace/-/tree/main/go/cmd/tracing)
+   → NATS → ClickHouse (`otel_traces` table). Leverages existing infrastructure, NATS backpressure.
+1. **ClickStack approach**: OTEL Collector → ClickHouse (`otel_traces` table).
+   Simpler, fewer components, native OTLP support.
 
-   **Transformation logic**:
-   - `span_name` ← OTLP span name
-   - `start_time` ← OTLP span start timestamp
-   - `duration_ms` ← computed from OTLP span timestamps
-   - `resource_type`, `resource_key`, `resource_operation`, `resource_hit` ← extracted from `ci.resource.*` span attributes
-   - `metadata` ← all span attributes serialized as JSON string
-   - `project_id` ← extracted from OTLP resource attributes (used by ClickHouse to compute `traversal_path`)
+In both cases, the ingestion layer writes standard OTLP data and has no knowledge of CI-specific
+semantics. The Materialized View handles CI-specific transformation:
+
+- Filters by `ServiceName = 'gitlab-ci'`
+- Extracts denormalized columns from `ResourceAttributes` and `SpanAttributes` maps
+- Computes `traversal_path` from `project_id` through a ClickHouse dictionary lookup
 
 **Benefits of this approach**:
 
-- No PostgreSQL staging table - reduces database load and complexity
-- NATS provides backpressure handling for high-volume telemetry
-- Single NATS hop (no Enricher→NATS→Exporter roundtrip) reduces latency
-- Decoupled ingestion and persistence enables independent scaling
-- Reuses battle-tested components from GitLab Observability
-- Follows established pattern from billing exporter
+- **Service-agnostic**: The ingestion layer handles any OTLP data; other GitLab services can emit traces
+  without pipeline changes
+- **No custom exporter**: CI-specific transformation is a ClickHouse Materialized View, not application code
+- **No PostgreSQL staging**: Data flows directly to ClickHouse
+- **Decoupled domains**: The telemetry backend has no CI/CD knowledge; domain logic lives in the MV definition
+- **Consistent with ClickStack**: Whether we use DIP or ClickStack, the storage layer and MV are identical
 
 #### Data transformation example
 
@@ -721,69 +867,41 @@ Each streamed span results in a ClickHouse row.
 }
 ```
 
-**2. CI Telemetry Exporter transforms OTLP spans into ClickHouse rows:**
+**2. OTEL Collector / DIP Ingester inserts into the service-agnostic `otel_traces` table:**
 
-Each OTLP span maps 1:1 to a ClickHouse row. The exporter extracts span attributes into columns:
-
-| `build_id` | `span_name`        | `status`  | `duration_ms` | `retry_count` | `resource_type` | `resource_key`       | `resource_hit` |
-| ---------- | ------------------ | --------- | ------------- | ------------- | --------------- | -------------------- | -------------- |
-| 12345      | `restore_cache`    | `success` | 3200          | 0             | `cache`         | `ruby-gems-a1b2c3d4` | `true`         |
-| 12345      | `step_script`      | `success` | 120000        | 0             |                 |                      |                |
-| 12345      | `upload_artifacts` | `success` | 3500          | 0             | `artifact`      | `junit-report`       |                |
-| 12345      | `upload_artifacts` | `failed`  | 2600          | 2             | `artifact`      | `coverage-html`      |                |
-
-Field mapping:
-
-- `build_id` ← `resource.attributes["ci.job.id"]`
-- `project_id` ← `resource.attributes["ci.project.id"]`
-- `runner_id` ← `resource.attributes["ci.runner.id"]`
-- `runner_manager_system_xid` ← `resource.attributes["ci.runner_manager.system_xid"]`
-- `traversal_path` ← computed automatically by ClickHouse from `project_id` through dictionary lookup
-- `trace_id` ← `span.traceId`
-- `span_id` ← `span.spanId`
-- `parent_span_id` ← `span.parentSpanId`
-- `span_name` ← `span.name`
-- `status` ← `attributes["ci.span.status"]`
-- `retry_count` ← `attributes["ci.operation.retry_count"]`
-- `start_time` ← `span.startTimeUnixNano` (converted)
-- `duration_ms` ← computed from `span.endTimeUnixNano - span.startTimeUnixNano`
-- `resource_*` ← extracted from `ci.resource.*` span attributes
-- `rx_bytes` ← `attributes["ci.network.rx_bytes"]`
-- `tx_bytes` ← `attributes["ci.network.tx_bytes"]`
-- `metadata` ← remaining span attributes serialized as JSON (includes `ci.operation.error_message` for failed spans)
-
-**3. ClickHouse Exporter inserts multiple rows:**
+The ingestion layer performs a standard OTLP-to-ClickHouse mapping with no CI-specific logic.
+Each OTLP span maps 1:1 to an `otel_traces` row, preserving all attributes in `Map` columns:
 
 ```sql
-INSERT INTO ci_job_telemetry_spans
-  (build_id, project_id, runner_id, runner_manager_system_xid,
-   trace_id, span_id, parent_span_id, span_name, status,
-   start_time, duration_ms, retry_count,
-   resource_type, resource_key, resource_operation, resource_hit,
-   rx_bytes, tx_bytes, metadata)
+INSERT INTO otel_traces
+  (Timestamp, TraceId, SpanId, ParentSpanId, SpanName, SpanKind,
+   ServiceName, ResourceAttributes, ScopeName, SpanAttributes,
+   Duration, StatusCode, StatusMessage)
 VALUES
-  (12345, 67890, 1001, 'r_vMRp4ZzJkLy2',
-   '00000000000000000000000000003039', 'EEE19B7EC3C1B174', 'DDD19B7EC3C1B173', 'restore_cache', 'success',
-   '2025-01-12 14:30:08.900', 3200, 0,
-   'cache', 'ruby-gems-a1b2c3d4', 'restore', 'true',
-   52428800, 0, '{}'),
-  (12345, 67890, 1001, 'r_vMRp4ZzJkLy2',
-   '00000000000000000000000000003039', 'FFF19B7EC3C1B175', 'DDD19B7EC3C1B173', 'step_script', 'success',
-   '2025-01-12 14:30:12.100', 120000, 0,
-   '', '', '', '',
-   0, 0, '{}'),
-  (12345, 67890, 1001, 'r_vMRp4ZzJkLy2',
-   '00000000000000000000000000003039', 'AAA19B7EC3C1B176', 'DDD19B7EC3C1B173', 'upload_artifacts', 'success',
-   '2025-01-12 14:32:12.100', 3500, 0,
-   'artifact', 'junit-report', 'upload', '',
-   0, 1048576, '{"ci.artifact.type":"junit"}'),
-  (12345, 67890, 1001, 'r_vMRp4ZzJkLy2',
-   '00000000000000000000000000003039', 'BBB19B7EC3C1B177', 'DDD19B7EC3C1B173', 'upload_artifacts', 'failed',
-   '2025-01-12 14:32:15.600', 2600, 2,
-   'artifact', 'coverage-html', 'upload', '',
-   0, 2097152, '{"ci.artifact.type":"coverage","ci.operation.error_message":"connection timeout"}');
+  ('2025-01-12 14:30:08.900000000',
+   '00000000000000000000000000003039', 'EEE19B7EC3C1B174', 'DDD19B7EC3C1B173',
+   'restore_cache', 'SPAN_KIND_INTERNAL',
+   'gitlab-ci',
+   {'ci.job.id': '12345', 'ci.project.id': '67890', 'ci.runner.id': '1001', 'ci.runner_manager.system_xid': 'r_vMRp4ZzJkLy2'},
+   'gitlab-runner', {'ci.resource.type': 'cache', 'ci.resource.key': 'ruby-gems-a1b2c3d4', 'ci.resource.operation': 'restore', 'ci.resource.hit': 'true', 'ci.network.rx_bytes': '52428800'},
+   3200000000, 'STATUS_CODE_OK', ''),
+  -- ... (additional spans follow the same pattern)
 ```
 
+**3. Materialized View automatically populates `ci_job_telemetry_traces`:**
+
+At insert time, the [`ci_job_telemetry_traces_mv`](#clickhouse-schema) Materialized View filters for
+`ServiceName = 'gitlab-ci'` and extracts denormalized columns from the `Map` attributes. For the spans
+above, the MV produces:
+
+| `build_id` | `span_name`        | `status`     | `duration_ns`  | `retry_count` | `resource_type` | `resource_key`       | `resource_hit` |
+| ---------- | ------------------ | ------------ | -------------- | ------------- | --------------- | -------------------- | -------------- |
+| 12345      | `restore_cache`    | `STATUS_CODE_OK`    | 3200000000     | 0             | `cache`         | `ruby-gems-a1b2c3d4` | `true`         |
+| 12345      | `step_script`      | `STATUS_CODE_OK`    | 120000000000   | 0             |                 |                      |                |
+| 12345      | `upload_artifacts` | `STATUS_CODE_OK`    | 3500000000     | 0             | `artifact`      | `junit-report`       |                |
+| 12345      | `upload_artifacts` | `STATUS_CODE_ERROR` | 2600000000     | 2             | `artifact`      | `coverage-html`      |                |
+
+The MV handles all field extraction (see the [`SELECT` definition](#clickhouse-schema) for the complete mapping).
 The `traversal_path` column is computed automatically by ClickHouse using the `DEFAULT` expression
 that looks up the project's namespace hierarchy from `project_traversal_paths_dict`.
 
@@ -1216,7 +1334,7 @@ instead of custom DIP components.
 **Pros**:
 
 - Battle-tested, production-ready infrastructure
-- Could replace DIP Ingester, NATS, and CI Telemetry Exporter
+- Could replace DIP Ingester and NATS
 - Active community and ecosystem
 - GitLab's own (divested) observability tracing effort validated this pattern
 
@@ -1233,60 +1351,45 @@ instead of custom DIP components.
 **Note**: The [existing DIP OTEL Ingester](https://gitlab.com/gitlab-org/opstrace/opstrace/-/tree/main/go/cmd/tracing)
 is built on the standard OpenTelemetry Collector, which already supports both gRPC (port 4317) and
 HTTP (port 4318) through `otlpreceiver`. This means DIP can accept either protocol without additional development.
-Note that the DIP OTEL Ingester would also require customization to support denormalized columns -
-this tradeoff applies equally to both approaches.
+With the current design, the OTEL Ingester writes standard OTLP data to the service-agnostic `otel_traces`
+table, and CI-specific denormalization is handled entirely by a ClickHouse Materialized View — no
+customization of the Ingester is needed.
 
-**Decision**: Not chosen for MVC primarily due to **ownership considerations**. The transformation
-logic to denormalize span attributes into CI-specific columns is needed regardless of which component
-performs it. The key distinction is:
-
-- **OTEL Collector approach**: Platform Insights (DIP team) would own the ClickHouse exporter and
-  CI-specific customizations
-- **CI Telemetry Exporter approach**: Follows the billing exporter pattern where the consuming team
-  (CI/Verify) owns the transformation logic
-
-The current design keeps CI telemetry transformation ownership with the CI domain. However, this
-remains a valid option for future consideration if ownership boundaries change.
+**Decision**: Not chosen for MVC primarily due to **ownership considerations**. With the current design,
+CI-specific transformation is handled by a ClickHouse Materialized View rather than application-level code,
+making the ownership boundary cleaner: Platform Insights owns the ingestion pipeline (OTEL Ingester → NATS → `otel_traces`),
+and the CI/Verify team owns the Materialized View that populates `ci_job_telemetry_traces`.
+However, this remains a valid option for future consideration if ownership boundaries change.
 
 ### Alternative 6: ClickStack
 
 **Approach**: Use [ClickStack](https://clickhouse.com/docs/use-cases/observability/clickstack/overview),
-ClickHouse's OpenTelemetry-native observability stack with HyperDX UI.
+ClickHouse's OpenTelemetry-native observability stack.
 
 **Pros**:
 
 - Native OTLP ingestion out of the box
-- Includes HyperDX UI for trace exploration and dashboards
 - Available as managed (ClickHouse Cloud) or open source
 
-**Schema approaches for CI-specific queries**:
+**Schema alignment with ClickStack**:
 
-ClickStack's [`otel_traces` schema](https://clickhouse.com/docs/use-cases/observability/clickstack/ingesting-data/schemas#traces)
-uses `Map(LowCardinality(String), String)` for span attributes, not denormalized columns. It also uses
-[`MATERIALIZED` columns](https://clickhouse.com/docs/use-cases/observability/clickstack/ingesting-data/schemas#traces)
-to extract frequently-queried attributes at insert time (for example, `__hdx_materialized_rum.sessionId`
-for session replay, and Kubernetes attributes like `k8s.cluster.name`).
+This design adopts the ClickStack [`otel_traces` schema](https://clickhouse.com/docs/use-cases/observability/clickstack/ingesting-data/schemas#traces)
+as the service-agnostic base layer, regardless of whether we deploy the full ClickStack
+or run a standalone OTEL Collector. See the [ClickHouse schema](#clickhouse-schema)
+section for the full `otel_traces` table definition and the `ci_job_telemetry_traces`
+[Materialized View](https://clickhouse.com/docs/use-cases/observability/clickstack/materialized_views)
+that extracts CI-specific denormalized columns.
 
-Three approaches exist for CI-specific queries:
-
-1. **Map key queries**: Query attributes directly (for example, `SpanAttributes['ci.job.id']`).
-   [Bloom filter indexes](https://clickhouse.com/docs/use-cases/observability/clickstack/ingesting-data/schemas#traces)
-   on `SpanAttributes` keys and values help with point lookups, but aggregations are slower since all
-   values are strings.
-2. **Materialized View approach**: Create a `ci_job_telemetry_spans` table populated by an
-   [MV](https://clickhouse.com/docs/use-cases/observability/clickstack/materialized_views)
-   from the system-wide `otel_traces` table (filtered by `service_name = 'gitlab-ci'`), extracting
-   denormalized columns. This follows ClickStack's own `MATERIALIZED` column pattern.
-3. **ClickHouse JSON type** (v25.3+): The
-   [JSON type](https://clickhouse.com/docs/sql-reference/data-types/newjson) stores the
-   [most frequently used paths as native sub-columns](https://clickhouse.com/docs/sql-reference/data-types/newjson#handling-paths-with-shared-data-structure)
-   (up to `max_dynamic_paths`, default 1024), with
-   [type hints](https://clickhouse.com/docs/sql-reference/data-types/newjson#type-hints)
-   guaranteeing specific paths are always promoted. This could **reduce** the need for
-   denormalized columns and MVs, though type hints are essentially declaring your schema
-   upfront (a form of denormalization). Whether this provides meaningful advantages over
-   the MV approach needs evaluation with our expected query patterns. Only
-   [production-ready from **ClickHouse v25.3**](https://clickhouse.com/docs/sql-reference/data-types/newjson).
+A future option is to use **ClickHouse JSON type** (v25.3+): The
+[JSON type](https://clickhouse.com/docs/sql-reference/data-types/newjson) stores the
+[most frequently used paths as native sub-columns](https://clickhouse.com/docs/sql-reference/data-types/newjson#handling-paths-with-shared-data-structure)
+(up to `max_dynamic_paths`, default 1024), with
+[type hints](https://clickhouse.com/docs/sql-reference/data-types/newjson#type-hints)
+guaranteeing specific paths are always promoted. This could **reduce** the need for
+the MV approach, though type hints are essentially declaring your schema
+upfront (a form of denormalization). Whether this provides meaningful advantages over
+the MV approach needs evaluation with our expected query patterns. Only
+[production-ready from **ClickHouse v25.3**](https://clickhouse.com/docs/sql-reference/data-types/newjson).
 
 **Cons**:
 
@@ -1294,17 +1397,18 @@ Three approaches exist for CI-specific queries:
   The telemetry authentication gateway addresses this, but its design and ownership need to be
   finalized.
 - **Operational ownership**: Who runs and maintains the ClickStack instance in production?
-- **ClickStack schema stability**: MVs and MATERIALIZED columns depend on ClickStack's schema
-  remaining stable across upgrades.
-- **JSON type availability**: The JSON type optimization (approach 3) requires CH 25.3+, but
-  approaches 1 and 2 work with any ClickHouse version.
+- **ClickStack schema stability**: The `ci_job_telemetry_traces` MV depends on ClickStack's
+  `otel_traces` schema remaining stable across upgrades.
+- **JSON type availability**: The JSON type optimization requires CH 25.3+, but
+  the MV approach works with any ClickHouse version.
 
-**Decision**: ClickStack is a serious contender to replace the current DIP-based approach.
-The Map-based query and MV approaches work with current ClickHouse versions today. The JSON
-type (CH 25.3+, targeted for GitLab 19.0) may further simplify the schema, though whether it
-provides meaningful advantages over the MV approach needs evaluation with our expected query patterns.
+**Decision**: This design adopts the ClickStack `otel_traces` schema as the standard telemetry
+backend, with a Materialized View providing CI-specific denormalized columns. This decouples the
+telemetry backend from CI concerns — other GitLab services can emit traces to the same `otel_traces`
+table and define their own MVs. Whether we deploy the full ClickStack or a
+standalone OTEL Collector is an operational decision that does not affect the schema design.
 The telemetry authentication gateway design addresses the OTEL Collector's lack of native GitLab
-token validation. The main remaining concern is operational ownership.
+token validation. The main remaining concerns are operational ownership and ClickStack schema stability.
 See [open question on ClickHouse JSON columns](#open-questions) for timeline details.
 
 ## Future Considerations
@@ -1547,12 +1651,13 @@ The following questions (non-exhaustive) need team discussion before finalizing 
 
 ### Platform Insights
 
-1. **ClickHouse JSON columns for MVC** (GitLab.com only): Could we use ClickHouse's native JSON
-   column support instead of denormalized columns? This would remove the need for custom processors in
-   the OTEL Collector/Ingester pipeline, since span attributes could be stored as JSON and queried directly.
-   However, type hints (which guarantee specific paths get sub-columns) are essentially declaring your
-   schema upfront, which is a form of denormalization. Whether this provides meaningful advantages over
-   the MV approach requires evaluation with our expected query patterns.
+1. **ClickHouse JSON columns as MV alternative** (post-MVC): Could ClickHouse's native JSON
+   column type replace the `ci_job_telemetry_traces` Materialized View? The JSON type stores
+   frequently-queried paths as native sub-columns and could allow querying `otel_traces` directly
+   without a separate MV and target table. However, type hints (which guarantee specific paths get
+   sub-columns) are essentially declaring your schema upfront, which is a form of denormalization.
+   Whether this provides meaningful advantages over the MV approach requires evaluation with our
+   expected query patterns.
    **Update**: Per [ClickHouse team feedback](https://gitlab.com/gitlab-com/content-sites/handbook/-/merge_requests/17980#note_3074541693),
    currently supported versions are CH 23, 24, and 25 (CH 23 being phased out in the next major release).
    The ClickHouse [JSON type](https://clickhouse.com/docs/sql-reference/data-types/newjson), which
@@ -1741,5 +1846,18 @@ The following questions (non-exhaustive) need team discussion before finalizing 
    - Removed `FollowSpan()` API from step-runner (spans flow through Runner's OTEL exporter)
    - Shared `trace_id` stitches traces from all sources together
    - Auth gateway design and ownership is an open question
+
+1. **Service-agnostic telemetry backend with ClickStack-aligned schema**:
+   - Replaced CI-specific `ci_job_telemetry_spans` table with a two-table architecture:
+     a service-agnostic `otel_traces` table following the [ClickStack schema](https://clickhouse.com/docs/use-cases/observability/clickstack/ingesting-data/schemas#traces),
+     and a CI-specific `ci_job_telemetry_traces` Materialized View target table populated by filtering on `ServiceName`
+   - Removed CI Telemetry Exporter component — OTEL Collector writes directly to `otel_traces`,
+     and the MV handles domain-specific transformation
+   - Renamed `ci_job_telemetry_spans` → `ci_job_telemetry_traces` to align with `otel_traces` naming
+   - Updated Alternative 6 (ClickStack) to reflect that the MV pattern is now the primary approach
+    - Updated open questions: ClickHouse JSON columns question now scoped to `otel_traces` schema evolution
+    - Dropped `ci.span.status` custom attribute — use standard OTLP `StatusCode`/`StatusMessage` instead
+    - Mapped `ci.operation.error_message` to OTLP `StatusMessage`
+    - Added clarification that `ci.resource.*` attributes describe CI Function targets, not the OTLP Resource concept
 
 </details>
