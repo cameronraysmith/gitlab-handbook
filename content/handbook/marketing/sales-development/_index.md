@@ -145,6 +145,7 @@ The list of dashboards below are templates that can be cloned and customized for
 | [BDR Team Dashboard Template](https://gitlab.lightning.force.com/lightning/r/Dashboard/01ZPL000002JjZl2AK/view) | Dashboard template that covers all main functions of managing a BDR team. |
 | [Base BDR Team Dashboard Template](https://gitlab.lightning.force.com/lightning/r/Dashboard/01ZPL000002MHPF/view) | Dashboard template that covers all main functions of managing the Base BDR team. |
 | [SDR Team Dashboard Template](https://gitlab.lightning.force.com/lightning/r/Dashboard/01ZPL00000255h32AA/view?queryScope=userFolders) | Dashboard template that covers all main functions of managing the inbound SDR team. |
+| [FO Team Dashboard Template](https://gitlab.lightning.force.com/lightning/r/Dashboard/01ZQq0000064eGLMAY/view?queryScope=userFolders) | Dashboard template that covers all main functions of managing the FO team. |
 
 ## The pages we frequently use
 
