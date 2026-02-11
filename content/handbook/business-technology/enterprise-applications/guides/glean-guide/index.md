@@ -244,3 +244,115 @@ The owning teams will review, prioritize, and respond.
 **I noticed that Glean has some results from my browser history. How did it get that?**
 
 - When you install the browser extension, Glean will use your history to make it easy to navigate to recent documents in enterprise apps that do not have full support, no-code apps and general collaboration. This is based on your browser history and this data is personal to you so it is not stored anywhere else.
+
+**Does Glean understand and use my GitLab To‑Dos?**
+
+- Not yet. The current GitLab connector does not have first‑class support for To‑Dos, so asking Glean to prioritize “all my To‑Dos” may confuse it or lead to incomplete answers. We see To‑Do integration as a high‑value improvement and are discussing it with Glean.
+
+**How often does Glean sync with GitLab?**
+
+- Glean uses a combination of initial crawls, incremental “updatedAfter” API queries, and webhooks. Most updates are near‑real‑time once webhooks and incremental flows are correctly configured. If you see “recently created documents may not yet be available,” it usually means that the item is in a namespace not yet ingested, or the webhook or incremental update hasn’t processed it yet.
+
+**What Salesforce data can Glean use?**
+
+- Currently Glean's Salesforce Connector only indexes the following objects: Account, Case, Opportunity, Task. If there is an object you would like to see indexed, share your use case and  reasoning in #glean-community.
+
+**Does Glean index Salesforce reports?**
+
+- Glean’s connector does index some reports, but in practice the value is mostly in helping you discover the right reports (names, metadata, where they live) rather than deeply querying the report data itself. Permissions mapping on some reports is still being debugged, so you might see “no access” even when you can open the report. This is an active integration issue.
+
+**Will Glean search or reference my private Slack channels and direct messages?**
+
+- By default, no. You must opt in:
+  - Go to Glean → Settings → Data sources → Slack.
+  - Enable the option to include private channels and DMs.
+  - After that, Glean will return private content and show it only to you. There can be a delay of a few hours after you toggle this while permissions sync.
+
+**Does Glean respect Slack and other system retention policies?**
+
+- Yes. Glean inherits retention from the source systems. If Slack messages are deleted or aged out (e.g., 90‑day retention), Glean will also stop showing them. There is no separate, longer‑lived archive of Slack inside Glean.
+
+**How do I enable the Glean Daily Digest in Slack?**
+
+- In Slack:
+  - Open the Glean app → Home tab
+  - Click Manage Digest Settings
+  - **To enable:** Set to On and choose your preferred cadence and channels, then save
+  - **To disable:** Set to Off and save
+  - **To stop reminders:** Click "Not interested" on the Daily Digest prompt to stop repeat reminders
+
+**Is there a daily Slack digest for specific channels?**
+
+- Yes. The Glean Slack app can send a daily channel digest:
+  - You select which channels to monitor.
+  - At ~9:00 AM (local or configured time), you receive a summary of key conversations, topics, and participants, with links back into Slack.
+  - This is useful for high‑traffic channels you can’t fully read.
+
+**Can I use /glean [query] inside Slack threads?**
+
+- Currently, the /glean slash command works in the channel main context, not within threaded replies. This is a limitation of Glean’s current Slack command implementation.
+
+**Can I add the Glean app to any Slack channel?**
+
+- App installation to channels is currently restricted company‑wide. If you see errors when adding Glean to a private channel, this is expected for now.
+
+**How does Glean handle security, data classification, and permissions (e.g., US PubSec, Red/Orange data)?**
+
+- Glean is authorized for Orange data.
+- Glean respects all source‑system permissions. It does not see anything you cannot see natively.
+- Browser integration (Glean Companion) has no access to page content in your browser unless you explicitly highlight and send to Glean, or if permission is explicitly given to allow it to summarize a full page.
+- GitLab remains the data controller. Glean operates under strict DPA, security, and privacy reviews and a zero‑day AI usage retention policy.
+
+Team members are still responsible for not pasting Red data into tools authorized only for Orange.
+
+**Does Glean retain or expose data beyond what the underlying tools do?**
+
+- No. Glean’s retention aligns with each source system, and search results disappear once content leaves the source (e.g., Slack retention). It does not keep an independent long‑term copy that bypasses Slack/Drive/GitLab policies.
+
+**What models does Glean use? Are we tied to a single LLM vendor?**
+
+- Glean is multi‑model:
+  - It can route to Anthropic, Google, OpenAI, and others behind the scenes.
+  - GitLab controls which models are used for which use cases.
+  - Glean abstracts cost as “Glean credits” rather than tokens. Credits depend on model complexity, context length, and output size.
+
+**Can I create my own Glean agents?**
+
+- Not as a general self-service feature today. To keep things secure, avoid “agent sprawl”, minimize duplicate agents that solve the same problem in different ways, and ensure we’re using AI credits efficiently on high‑value, well‑designed workflows, agent creation and publishing is currently limited to a small group of trained builders in Enterprise Technology & AI and selected departmental owners.
+- If you have an idea for an agent that would automate a recurring workflow or help your team, use the **Glean Agent Request** workflow in `#glean-community` (type `/agent` and select “Glean Agent Request”). The AI Engineering team will review, prioritize, and—where appropriate—partner with you to design, test, and roll it out.
+
+**Can I create my own collections in Glean?**
+
+- By default, team members cannot self‑create collections. Today, Glean admins can create a collection for you and make you an owner (e.g., “Legal Service Desk”, “Environment Automation”, “PS Essential Documentation”). This is our interim governance model. Long‑term we aim for more self‑service with good lifecycle practices.
+
+**How do permissions work inside collections?**
+
+- Collections respect the underlying document permissions. If you add a doc but a viewer lacks access, they’ll see an “Item needs access” placeholder and cannot open it. Collections are a discovery/curation layer, not a way to bypass ACLs.
+
+**Can I rename chats or organize them into projects/folders?**
+
+- Chat naming and grouping are not yet available, though chat renaming is on Glean’s roadmap and has been explicitly requested. For now, you need to rely on recency and content when finding past chats.
+
+**Is Glean allowed to write back to Google Docs, Slack, or other systems (export, send, create)?**
+
+- No. For now, we have not granted Glean any write access. When you see buttons for “Send email”, “Post to Slack”, “Export to Docs,” they are not active in our configuration yet.
+
+**Why did the Glean extension change my browser’s new tab page, and can I change it back?**
+
+- The extension can set Glean as the default new tab / home view. You can:
+  - Decline this during install, or
+  - Later disable it via the extension settings.
+
+We would still highly recommend using the Glean extension, even if you do not intend to change your default landing page.
+
+**Does Glean support Google Docs comments and action items?**
+
+- Currently, the Google Drive connector indexes the body text of Docs but does not flatten inline comments into the searchable body. That’s why “add comment” actions in Docs may not show up when you ask Glean for “action items from this doc.” This is logged as a feature request with Glean.
+
+**Does Glean show “mentions” based on @‑mentions in docs?**
+
+- The Mentions view is largely driven by @‑mentions of your user in documents, sometimes including historical mentions that were later edited/deleted, and how we use agenda templates (which can over‑surface recurring docs where you’re mentioned). If you see a mention in Glean but not in the current doc, it may have been present in a previous version.
+
+**Can Glean replace our existing knowledge‑management systems (handbooks, Highspot, etc.)?**
+
+- No. Glean is not a source of record. It is an index and assistant over existing sources. We will continue to maintain content in handbook.gitlab.com, GitLab repos, Google Docs, Highspot, etc. Use Glean to surface and unify that content. Any consolidation or rationalization of content systems is a separate strategy.
