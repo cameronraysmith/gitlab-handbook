@@ -345,6 +345,10 @@ For testing LDAP integrations with a self-managed GitLab instance, you may consi
 1. [Docker container](https://github.com/osixia/docker-openldap).
 1. [Jumpcloud](https://jumpcloud.com/) (Free for up to 10 users).
 
+### Keycloak Testing Environment
+
+Setting up a test Keycloak instance might be useful when learning & troubleshooting [SAML SSO for GitLab.com groups](https://docs.gitlab.com/user/group/saml_sso/).To deploy it, please follow [Deploying a test instance of Keycloak](keycloak-test-server.md).
+
 ### DNS for test instances
 
 See the handbook for IT policies about [Domain Names and DNS Records](https://internal.gitlab.com/handbook/it/it-self-service/it-guides/domains-dns/).
