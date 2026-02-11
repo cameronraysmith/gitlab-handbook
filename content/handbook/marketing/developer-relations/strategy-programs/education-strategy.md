@@ -60,9 +60,9 @@ We're prioritizing the Institutions segment and the following items across the k
 
 | Key Area | Initiative | Status |
 |----------|-----------|--------|
-| **Expand Education Outreach** | Events | Ongoing [FY26Q4](https://gitlab.com/groups/gitlab-org/developer-relations/strategy-programs/education/-/epics/4) |
-| | Referenceable materials | Ongoing [FY26Q4](https://gitlab.com/groups/gitlab-org/developer-relations/strategy-programs/education/-/epics/4) |
-| | Organic Campaigns | Ongoing [FY26Q4](https://gitlab.com/groups/gitlab-org/developer-relations/strategy-programs/education/-/epics/4) |
+| **Expand Education Outreach** | Events | [Ongoing](https://gitlab.com/groups/gitlab-org/developer-relations/strategy-programs/-/epic_boards/2073660?label_name[]=Strategy%20Programs%3A%3AGitLab%20for%20Education&label_name[]=Outreach%3A%3AEvents) |
+| | References | [Ongoing](https://gitlab.com/groups/gitlab-org/developer-relations/strategy-programs/-/epic_boards/2073660?label_name[]=Strategy%20Programs%3A%3AGitLab%20for%20Education&label_name[]=Outreach%3A%3AReference) |
+| | Campaigns | [Ongoing](https://gitlab.com/groups/gitlab-org/developer-relations/strategy-programs/-/epic_boards/2073660?label_name[]=Strategy%20Programs%3A%3AGitLab%20for%20Education&label_name[]=Outreach%3A%3ACampaign) |
 | **Establish Preference** | Compliance Support and Integrations | Roadmap |
 | | Strategic Partnerships | Roadmap |
 | | Sponsored Activities | Roadmap |
@@ -88,7 +88,7 @@ Increase awareness and drive engagement with institutions, educators and student
 
 Create opportunities for connection and discovery through events. Host engaging gatherings to foster connections, share knowledge, and celebrate achievements creating memorable touchpoints that accelerate relationship building and trust. Participate in strategic events to build awareness, showcase the program's value, and attract new members.
 
-#### Referenceable materials
+#### References
 
 Provide credible, shareable content that demonstrates value and reduces evaluation barriers. Quality materials enable educators and administrators to make informed decisions and advocate internally for adoption.
 
