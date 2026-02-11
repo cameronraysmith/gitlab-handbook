@@ -319,13 +319,15 @@ Example metadata file:
 }
 ```
 
-File keys in object storage follow the format `#{export_prefix}/#{entity_prefix}/#{relation_name}.ndjson`. Relation names are defined in each `group/import_export.yml` and `project/import_export.yml`. Archive file relations and batched relations include their `.tar.gz` files and batch files in a relation folder. For example:
+Object storage file keys depend on the relation type and whether it was exported in batches. The general format is `#{export_prefix}/#{entity_prefix}/#{relation_name}.#{extension}`, where relation names are defined in `group/import_export.yml` and `project/import_export.yml`.
 
-- `group_1-self.json` - `self` relations are exported as JSON files
-- `group_1-milestones.ndjson` - an example of a non-batched tree relation export
-- `project_1-issues/batch_1.ndjson` - an example of a batch of s tree relation export
-- `project_1-repository.tar.gz` - an example of a non-batched, non-tree relation export
-- `project_1-uploads/batch_1.tar.gz` - an example of a batched, non-tree relation export
+Examples:
+
+- `group_1/self.json` - `self` relation (JSON format)
+- `group_1/milestones.ndjson` - tree relation, single file
+- `project_1/issues/batch_1.ndjson` - tree relation, batched
+- `project_1/repository.tar.gz` - archive relation, single file
+- `project_1/uploads/batch_1.tar.gz` - archive relation, batched
 
 #### Importing user contributions in offline transfer vs direct transfer
 
