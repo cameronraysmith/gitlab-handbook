@@ -59,16 +59,16 @@ This section summarizes the components required for CI Job Telemetry and their c
 |-----------|-------|--------|----------|-------|
 | Runner instrumentation | Runner Core | [Not started](https://gitlab.com/groups/gitlab-org/-/epics/20633) | TBD (MVC blocker) | Collects telemetry spans, pushes through auth gateway |
 | Authentication gateway | TBD | Not started | TBD (MVC blocker) | Validates runner/job tokens, forwards to OTEL backend |
-| OTEL Ingester | Platform Insights | [Needs development](https://gitlab.com/gitlab-org/analytics-section/platform-insights/core/-/issues/124) | ~3 weeks from prioritization | Receives telemetry from auth gateway, writes to `otel_traces` |
+| OTEL Collector | Observability / Platform Insights | Production-ready | Available | Standard OTEL Collector with ClickHouse exporter — writes to `otel_traces` |
 | ClickHouse schema + MV | CI Platform | Not started | TBD | `otel_traces` table, `ci_job_telemetry_traces` MV ([ClickStack schema pattern](#clickhouse-schema)) |
-| Company-wide DIP instance | Platform Insights | Needs enablement | ~3 weeks from prioritization | Enable for CI telemetry ([Proposal MR](https://gitlab.com/gitlab-com/gl-infra/readiness/-/merge_requests/248)) |
-| Data Insights Platform (DIP) | Platform Insights | Production-ready | <ul><li>GitLab.com: Available</li><li>SM: TBD (tentatively FY27)</li></ul> | Underlying platform (powers Usage Billing) |
+| ClickHouse instance | Platform Insights / Observability | Needs enablement | ~3 weeks from prioritization | Shared ClickHouse instance for telemetry data ([Proposal MR](https://gitlab.com/gitlab-com/gl-infra/readiness/-/merge_requests/248)) |
 
 ### MVC timeline constraints
 
 - **Target**: GitLab.com private runners building `gitlab-org` projects only (Customer 0 use case)
 - **Blocking dependencies**:
-  - [Platform Insights DIP development](https://gitlab.com/gitlab-org/analytics-section/platform-insights/core/-/issues/124) (~3 weeks from prioritization)
+  - ClickHouse instance enablement for CI telemetry (~3 weeks from prioritization)
+  - OTEL Collector deployment (standard component, managed by Observability / Platform Insights)
   - Authentication gateway implementation (team TBD)
 - **Post-MVC**: Expand to all GitLab.com runners, then self-managed runners on GitLab.com, then Self-Managed (depends on [OAK](/handbook/engineering/architecture/design-documents/selfmanaged_segmentation/)) and Dedicated (requires GET/Instrumentor integration)
 
@@ -76,15 +76,23 @@ See [Cross-Team Dependencies](#cross-team-dependencies) for detailed breakdown a
 
 ## Motivation
 
-When operating complex CI/CD pipelines at scale, teams need to track not just pipeline and job runtimes,
-but also detailed metrics for the individual **CI Functions** that comprise each job:
+When operating complex CI/CD pipelines at scale, teams need holistic visibility into
+**end-to-end CI job execution performance** — not just pipeline and job runtimes,
+but the detailed breakdown of every stage a job passes through:
 
-- **Prepare functions**: Docker image pull times, executor preparation duration
-- **Git functions**: Clone/fetch times, operation types, and parameters used
-- **Cache functions**: Hit/miss rates, download/upload times
-- **Artifact functions**: Upload/download durations and sizes
-- **Script functions**: User-defined script execution (`script`, `before_script`, `after_script` blocks)
+- **Scheduling and routing**: Queue time, routing decisions, runner assignment latency
+- **Environment preparation**: Docker image pull times, executor setup duration
+- **Source code operations**: Clone/fetch times, operation types, and parameters used
+- **Caching**: Hit/miss rates, download/upload times per cache key
+- **Artifacts**: Upload/download durations and sizes
+- **Script execution**: User-defined script execution (`script`, `before_script`, `after_script` blocks)
 - **CI Functions**: Individual functions as jobs migrate to the declarative model
+
+This visibility is valuable **regardless of the executor type or whether jobs use the
+steps/CI Functions model**. Every CI job already passes through preparation, git, cache,
+artifact, and script stages — the Runner already tracks these as
+[build sections](https://docs.gitlab.com/runner/development/#log-a-build-section).
+The CI Functions model adds finer granularity, but the foundational telemetry applies to all jobs.
 
 These metrics help identify problems early and assess impact without manually diving into separate job logs.
 
@@ -101,8 +109,9 @@ These metrics help identify problems early and assess impact without manually di
 
 ### Goals
 
-- Enable GitLab Runner to report structured telemetry data for each CI Function executed during a job
-- Design a flexible schema that supports both current job stages and the CI Functions model
+- Provide a service-agnostic OTLP telemetry backend that any GitLab component can emit traces to
+- Enable GitLab Runner to report structured telemetry data for each stage and CI Function executed during a job
+- Design a flexible schema that supports all executor types, current job stages, and the CI Functions model
 - Store telemetry in ClickHouse for efficient querying and trend analysis
 - Provide the DevExp team (as Customer 0) with data to build Grafana dashboards
 - Enable automated alerting when metrics deviate from baselines or show degradation trends
@@ -124,11 +133,11 @@ These metrics help identify problems early and assess impact without manually di
 
 ## Proposal
 
-Implement a gRPC streaming endpoint for real-time telemetry submission using **OpenTelemetry Protocol (OTLP)**.
+Implement a telemetry submission endpoint using **OpenTelemetry Protocol (OTLP)**.
 Each CI Function is represented as a span with the job as the parent span.
-Spans are streamed as state transitions occur, enabling:
+Spans are submitted in near-real-time batches (the OTEL SDK batches every 5 seconds by default), enabling:
 
-- **Real-time visibility**: See job progress as it happens, not just after completion
+- **Near-real-time visibility**: See job progress within seconds of state changes, not just after completion
 - **Long-running job support**: No need to wait for job completion to analyze performance
 - **Multi-source telemetry**: Job Router, Runner, and Rails push spans independently to the telemetry backend
 
@@ -144,14 +153,15 @@ Spans are streamed as state transitions occur, enabling:
 
 1. **Industry standard**: OpenTelemetry is the widely-adopted standard for observability data
 1. **Span hierarchy**: CI Functions naturally map to child spans under a job parent span
-1. **Library support**: Go has mature OTLP support for Runner; existing OTEL Ingester handles server-side processing
+1. **Library support**: Go has mature OTLP support for Runner; standard OTEL Collector handles server-side ingestion
 1. **Future integration**: Enables potential integration with GitLab Observability (SigNoz) and external platforms
 1. **Semantic conventions**: Rich, standardized attributes for CI/CD telemetry
 
 ### High-level architecture
 
-The telemetry pipeline uses the [Data Insights Platform](/handbook/engineering/architecture/design-documents/data_insights_platform/)
-to ingest OTLP data and write directly to ClickHouse, bypassing PostgreSQL staging.
+The telemetry pipeline uses a standard OTEL Collector with the
+[ClickHouse exporter](https://github.com/open-telemetry/opentelemetry-collector-contrib/tree/main/exporter/clickhouseexporter)
+to write OTLP data directly to ClickHouse, bypassing PostgreSQL staging.
 
 ```mermaid
 sequenceDiagram
@@ -220,31 +230,21 @@ telemetry. This keeps the OTEL Collector/ClickStack backend decoupled from GitLa
 
 The telemetry backend uses a service-agnostic storage layer, following the
 [ClickStack schema](https://clickhouse.com/docs/use-cases/observability/clickstack/ingesting-data/schemas#traces)
-pattern regardless of whether we deploy ClickStack itself or use the Data Insights Platform (DIP):
+pattern:
 
 - A **generic `otel_traces` table** stores all OTLP traces from any service using standard Map-based attributes
 - A **Materialized View** filters by `ServiceName` and denormalizes CI-specific attributes into `ci_job_telemetry_traces`
 - This keeps the ingestion layer service-agnostic — other GitLab components can emit traces to the same `otel_traces` table
   without any pipeline changes
 
-The remaining question is the ingestion path (see [Alternative 6: ClickStack](#alternative-6-clickstack)):
+The ingestion path is deliberately simple — a standard **OTEL Collector writes directly to ClickHouse**,
+with no intermediate queuing layer. The OTEL SDK already batches spans (5 seconds by default), and the
+Collector can be horizontally scaled to handle load. This minimizes components to operate and stays close
+to a default OTEL stack, making it straightforward to integrate with the Observability team's
+[distributed tracing infrastructure](https://gitlab.com/groups/gitlab-org/-/epics/1517) as it matures.
 
-1. **DIP approach**: OTEL Ingester → NATS → ClickHouse (`otel_traces` table)
-   (leverages existing infrastructure, NATS backpressure)
-2. **ClickStack approach**: OTEL Collector → ClickHouse (`otel_traces` table)
-   (simpler, fewer components, native OTLP support)
-
-In both approaches, the CI Telemetry Exporter is **no longer needed** — the OTEL Collector or Ingester writes standard
+The CI Telemetry Exporter is **no longer needed** — the OTEL Collector writes standard
 OTLP data into `otel_traces`, and the Materialized View handles CI-specific transformation at insert time.
-
-**Why Data Insights Platform**:
-
-- No PostgreSQL staging table needed - data flows directly to ClickHouse
-- NATS provides backpressure handling and decoupled ingestion/persistence
-- Leverages existing [OTEL ingester](https://gitlab.com/gitlab-org/opstrace/opstrace/-/tree/main/go/cmd/tracing) and
-  [ClickHouse exporter](https://gitlab.com/gitlab-org/opstrace/opstrace/-/blob/main/go/pkg/otel/exporter/gitlabobservabilityexporter/exporter_traces.go)
-  from GitLab Observability work
-- Platform is production-ready, currently powering Usage Billing for DAP
 
 ## Scope and Phases
 
@@ -275,7 +275,7 @@ The MVC focuses on establishing the core telemetry pipeline for GitLab.com:
 
 1. **Phase 2 - Job Router integration**: Add telemetry from KAS Job Router (scheduling spans: `job_pending`, `job_routing`, `job_admitted`, `job_assigned`, `job_running`)
 1. **Phase 3 - Rails integration**: Add job lifecycle spans from Rails (`job_lifecycle` root span, `job_queued` for queue time, wrap-up processing)
-1. **Phase 4 - Self-Managed and Dedicated**: Deploy DIP components for self-managed environments (Dedicated through GET/Instrumentor; Self-Managed depends on [OAK](/handbook/engineering/architecture/design-documents/selfmanaged_segmentation/))
+1. **Phase 4 - Self-Managed and Dedicated**: Deploy OTEL Collector and ClickHouse for self-managed environments (Dedicated through GET/Instrumentor; Self-Managed depends on [OAK](/handbook/engineering/architecture/design-documents/selfmanaged_segmentation/))
 1. **Phase 5 - Alerting**: Implement aggregated metrics and baseline alerting
 1. **Phase 6 - CI Functions DAG**: Support nested spans for CI Functions calling other functions
 1. **Phase 7 - In-product visualization**: Build GitLab UI dashboards for pipeline performance insights
@@ -290,28 +290,30 @@ This initiative requires coordination across multiple teams. MVC work items can 
 | **Runner Core** (Verify)         | [Instrument Runner to collect and push telemetry spans](https://gitlab.com/gitlab-com/content-sites/handbook/-/merge_requests/17980#note_3022842795) using standard OTEL exporter | Yes (MVC)    | Design phase             |
 | **TBD**                          | [Authentication gateway](#telemetry-authentication-gateway) (token validation, OTEL forwarding)                                                                                   | Yes (MVC)    | Not started              |
 | **CI Platform** (Verify)         | [Rails auth endpoint](#telemetry-authentication-gateway) (`POST /api/v4/internal/ci/telemetry/auth`)                                                                              | Yes (MVC)    | Not started (~1 week)    |
-| **Platform Insights**            | [DIP instance setup and integration](https://gitlab.com/gitlab-com/content-sites/handbook/-/merge_requests/17980#note_3024525358) (OTEL Ingester, authentication, instance enablement) | Yes (MVC)    | [Needs development](https://gitlab.com/gitlab-org/analytics-section/platform-insights/core/-/issues/124) (~3 weeks) |
+| **Platform Insights**            | ClickHouse instance hosting for `otel_traces` and `ci_job_telemetry_traces` tables on the [company-wide DIP instance](https://gitlab.com/gitlab-com/gl-infra/readiness/-/merge_requests/248/diffs#77e394cdb92268108e369aaad1cd4146dbdaa9b3_0_26) | Yes (MVC)    | Coordination needed      |
 | **CI Platform** (Verify)         | ClickHouse schema: `otel_traces` table + `ci_job_telemetry_traces` Materialized View ([ClickStack schema pattern](#clickhouse-schema)) | Yes (MVC)    | Not started              |
 | **Runner Core** (Verify)         | [Job Router telemetry integration](#phase-2-job-router-telemetry)                                                                                                       | No (Phase 2) | Future                   |
 | **Pipeline Execution** (Verify)  | [Rails job lifecycle telemetry](#phase-3-rails-integration)                                                                                                             | No (Phase 3) | Future                   |
-| **Distribution**                 | [Self-Managed/Dedicated DIP packaging](#phase-4-self-managed-and-dedicated-deployment)                                                                                  | No (Phase 4) | Future                   |
-| **Observability**                | Potential integration with GitLab Observability (SigNoz)                                                                                                                | No           | Coordination only        |
+| **Observability**                | OTEL Collector deployment and management ([collaboration path](#relationship-to-gitlab-observability)); potential integration with GitLab Observability tracing infrastructure | Yes (MVC)    | Coordination needed      |
+| **Distribution**                 | [Self-Managed/Dedicated packaging](#phase-4-self-managed-and-dedicated-deployment)                                                                                      | No (Phase 4) | Future                   |
 
 **Notes**:
 
-- **Platform Insights scope** ([discussion](https://gitlab.com/gitlab-com/content-sites/handbook/-/merge_requests/17980#note_3024525358)):
-  The [OTEL Ingester](https://gitlab.com/gitlab-org/opstrace/opstrace/-/tree/main/go/cmd/tracing)
-  already exists from GitLab Observability work. DIP is production-ready (powering Usage Billing for DAP).
-  What's needed is enabling the [company-wide DIP instance](https://gitlab.com/gitlab-com/gl-infra/readiness/-/merge_requests/248/diffs#77e394cdb92268108e369aaad1cd4146dbdaa9b3_0_26) for CI telemetry on GitLab.com.
-- **ClickHouse schema**: The CI Telemetry Exporter is no longer needed. The OTEL Ingester writes standard OTLP data
-  to the service-agnostic `otel_traces` table, and a ClickHouse Materialized View handles CI-specific transformation
-  into `ci_job_telemetry_traces` at insert time. See [ClickHouse schema](#clickhouse-schema) for details.
+- **Ingestion pipeline**: A standard [OTEL Collector](https://opentelemetry.io/docs/collector/) with the
+  [ClickHouse exporter](https://github.com/open-telemetry/opentelemetry-collector-contrib/tree/main/exporter/clickhouseexporter)
+  writes OTLP data directly to the `otel_traces` table. A ClickHouse Materialized View handles CI-specific
+  transformation into `ci_job_telemetry_traces` at insert time. See [ClickHouse schema](#clickhouse-schema) for details.
+- **Platform Insights scope**: The [company-wide DIP ClickHouse instance](https://gitlab.com/gitlab-com/gl-infra/readiness/-/merge_requests/248/diffs#77e394cdb92268108e369aaad1cd4146dbdaa9b3_0_26)
+  hosts the `otel_traces` and `ci_job_telemetry_traces` tables. DIP is production-ready (powering Usage Billing for DAP).
+- **Observability collaboration**: The Observability team is building distributed tracing infrastructure for all GitLab
+  services (see [epic 1517](https://gitlab.com/groups/gitlab-org/-/epics/1517)). They may provide the OTEL Collector
+  deployment and ClickHouse hosting as part of their `tenant-observability-stack`. See [Relationship to GitLab Observability](#relationship-to-gitlab-observability).
 - For MVC (GitLab.com), the authentication gateway validates runner and job tokens, keeping the telemetry backend decoupled from CI/CD domain.
   See [Telemetry authentication gateway](#telemetry-authentication-gateway) for details.
 
 **Key coordination points for MVC**:
 
-- [Platform Insights DIP development](https://gitlab.com/gitlab-org/analytics-section/platform-insights/core/-/issues/124) (~3 weeks from prioritization for OTEL Ingester; instance enablement can proceed in parallel)
+- Observability team coordination for OTEL Collector deployment and ClickHouse instance hosting
 - Runner Core team coordination for telemetry instrumentation implementation
 
 ## Cost Estimation (GitLab.com)
@@ -340,12 +342,12 @@ This initiative requires coordination across multiple teams. MVC work items can 
 | Component | Estimate | Notes |
 |-----------|----------|-------|
 | ClickHouse storage | ~$40/month | 1.8 TB at $22/TB/month |
-| Ingestion compute | Shared | Existing DIP instance |
-| Query compute | Shared | Existing DIP instance |
-| Data ingress | Free | Runners, KAS, and DIP all on GCP |
+| Ingestion compute | Shared | OTEL Collector (autoscaled) |
+| Query compute | Shared | Existing ClickHouse instance |
+| Data ingress | Free | Runners, OTEL Collector, and ClickHouse all on GCP |
 | Data egress | ~$1/month | 30 GB inter-region at $0.036/GB (dashboard queries) |
 
-Cost assumes CI telemetry shares the existing company-wide DIP ClickHouse instance, so incremental cost is storage and egress only.
+Cost assumes CI telemetry shares an existing company-wide ClickHouse instance, so incremental cost is storage and egress only.
 See [pricing calculator](https://clickhouse.com/pricing?plan=enterprise&provider=gcp&region=gcp-us-east1&useCase=observability&hours=24&computeMinSize=8&computeMaxSize=8&replicas=3&storage=1800GB&storageCompressed=true&backupFrequency=24&backupRetention=30&estimateBackup=true&fullBackup=1.8TB&incrementalBackup=18GB&transfers[0][type]=inter-region&transfers[0][value]=30GB&transfers[0][region]=gcp-us-central1) for detailed assumptions (ClickHouse Cloud Enterprise, GCP).
 
 ## Design and implementation details
@@ -762,16 +764,14 @@ The telemetry pipeline writes standard OTLP data to the service-agnostic `otel_t
 CI-specific denormalization into `ci_job_telemetry_traces` happens automatically through a
 ClickHouse [Materialized View](#clickhouse-schema) at insert time — no custom exporter component is needed.
 
-The ingestion path depends on whether we use the Data Insights Platform (DIP) or ClickStack
-(see [Alternative 6: ClickStack](#alternative-6-clickstack)):
+The ingestion path uses a standard OTEL Collector with the
+[ClickHouse exporter](https://github.com/open-telemetry/opentelemetry-collector-contrib/tree/main/exporter/clickhouseexporter)
+to write directly to ClickHouse. This is the simplest possible pipeline: no intermediate message queues
+(NATS, PubSub), no custom exporters — just the standard OTEL Collector writing OTLP data to ClickHouse.
+Horizontal scaling is handled by autoscaling the Collector deployment.
 
-1. **DIP approach**: [OTEL Ingester](https://gitlab.com/gitlab-org/opstrace/opstrace/-/tree/main/go/cmd/tracing)
-   → NATS → ClickHouse (`otel_traces` table). Leverages existing infrastructure, NATS backpressure.
-1. **ClickStack approach**: OTEL Collector → ClickHouse (`otel_traces` table).
-   Simpler, fewer components, native OTLP support.
-
-In both cases, the ingestion layer writes standard OTLP data and has no knowledge of CI-specific
-semantics. The Materialized View handles CI-specific transformation:
+The ingestion layer writes standard OTLP data and has no knowledge of CI-specific semantics.
+The Materialized View handles CI-specific transformation:
 
 - Filters by `ServiceName = 'gitlab-ci'`
 - Extracts denormalized columns from `ResourceAttributes` and `SpanAttributes` maps
@@ -784,7 +784,7 @@ semantics. The Materialized View handles CI-specific transformation:
 - **No custom exporter**: CI-specific transformation is a ClickHouse Materialized View, not application code
 - **No PostgreSQL staging**: Data flows directly to ClickHouse
 - **Decoupled domains**: The telemetry backend has no CI/CD knowledge; domain logic lives in the MV definition
-- **Consistent with ClickStack**: Whether we use DIP or ClickStack, the storage layer and MV are identical
+- **Consistent with ClickStack**: The storage layer follows the ClickStack `otel_traces` schema; domain-specific MVs are layered on top
 
 #### Data transformation example
 
@@ -867,7 +867,7 @@ Each streamed span results in a ClickHouse row.
 }
 ```
 
-**2. OTEL Collector / DIP Ingester inserts into the service-agnostic `otel_traces` table:**
+**2. OTEL Collector inserts into the service-agnostic `otel_traces` table:**
 
 The ingestion layer performs a standard OTLP-to-ClickHouse mapping with no CI-specific logic.
 Each OTLP span maps 1:1 to an `otel_traces` row, preserving all attributes in `Map` columns:
@@ -924,7 +924,7 @@ across these sources:
 sequenceDiagram
     participant Rails as GitLab Rails
     participant Runner as GitLab Runner
-    participant DIP as OTEL Ingester (DIP)
+    participant Collector as OTEL Collector
 
     Note over Rails: Job becomes pending
     Rails->>Rails: Initialize trace context<br/>(trace_id from job_id, root span_id)
@@ -934,12 +934,12 @@ sequenceDiagram
     Rails-->>Runner: Job payload + trace context<br/>(trace_id, parent_span_id)
 
     Note over Runner: Runner executes job, streams spans as they complete
-    Runner->>DIP: Stream prepare_executor span
-    Runner->>DIP: Stream pull_image span
-    Runner->>DIP: Stream get_sources span
-    Runner->>DIP: Stream step_script span
-    Runner->>DIP: Stream upload_artifacts span
-    Runner->>DIP: Stream root job_execution span
+    Runner->>Collector: Stream prepare_executor span
+    Runner->>Collector: Stream pull_image span
+    Runner->>Collector: Stream get_sources span
+    Runner->>Collector: Stream step_script span
+    Runner->>Collector: Stream upload_artifacts span
+    Runner->>Collector: Stream root job_execution span
 
     Runner->>Rails: Update job status (success/failed)
 ```
@@ -953,7 +953,7 @@ This diagram shows the MVC scenario (Runner telemetry only). Post-MVC phases wil
 
 ### GitLab Runner changes
 
-The Runner streams telemetry spans in real-time as each CI Function completes.
+The Runner streams telemetry spans in near-real-time as each CI Function completes.
 Each component uses the standard OTEL SDK exporter to push spans through the authentication gateway.
 Key implementation points:
 
@@ -1146,32 +1146,41 @@ GitLab Observability exports pipeline and job spans from Rails when pipelines co
 runner info). CI Job Telemetry complements this with:
 
 1. **Sub-job granularity**: Telemetry from inside the Runner (image pulls, cache operations, Git fetches) that Rails cannot observe
-2. **Real-time streaming**: Data flows during job execution, not just at completion
+2. **Near-real-time telemetry**: Data flows during job execution, not just at completion
 3. **Multi-source spans**: Combines telemetry from Runner, Job Router, and Rails for end-to-end visibility
 4. **Correlation potential**: Both use OTLP format, enabling future correlation between the two systems
 
 ### Architecture differences
 
 GitLab Observability embeds [SigNoz](https://signoz.io/) in an iframe, with SigNoz managing its own ClickHouse instance
-for trace and metrics storage. This proposal uses GitLab's Data Insights Platform (DIP) with direct ClickHouse storage,
-keeping CI telemetry data within GitLab's direct control.
+for trace and metrics storage. This proposal uses a standard OTEL Collector writing to a shared `otel_traces` ClickHouse
+table, with CI-specific data extracted through a Materialized View. The Observability team is actively working on a
+[distributed tracing solution](https://gitlab.com/groups/gitlab-org/-/epics/1517) for all GitLab services and is exploring
+ClickHouse as the trace datastore. The long-term goal is for the OTEL Collector infrastructure to be managed by the
+Observability team as part of their `tenant-observability-stack`, with domain teams owning their Materialized Views.
 
-### Managing overlap risk
+### Collaboration with Observability team
 
-As both initiatives evolve, there is potential for duplicate work streams, particularly around visualization
-(both may build dashboards for CI/CD metrics).
+The Observability team is the natural long-term owner of GitLab's tracing infrastructure. Their
+[distributed tracing initiative](https://gitlab.com/groups/gitlab-org/-/epics/1517) aims to provide a
+company-wide OTEL platform for all GitLab services. This proposal is designed to converge with that work
+rather than compete with it:
 
-By adopting OTLP as our telemetry format, we significantly reduce format alignment risk - both this proposal
-and GitLab Observability (through SigNoz) use OpenTelemetry.
+1. **Standard OTEL stack**: By using a standard OTEL Collector writing to the ClickStack `otel_traces` schema,
+   we avoid building anything proprietary. When the Observability team's `tenant-observability-stack` is ready,
+   the CI telemetry pipeline can migrate to their managed collector with minimal changes — the ClickHouse
+   schema and Materialized Views remain the same.
+2. **Shared schema**: The service-agnostic `otel_traces` table is designed for multi-service use. Other teams
+   can emit traces into the same table, with their own Materialized Views for domain-specific queries.
+3. **No duplicate visualization**: For the MVC, CI telemetry is consumed through Grafana dashboards querying
+   ClickHouse directly. We do not build a separate trace exploration UI — that is the Observability team's
+   domain.
+4. **Regular sync**: Maintain communication between Verify and Observability teams to ensure alignment as both
+   initiatives evolve.
 
-To mitigate remaining risks:
-
-1. **Regular sync**: Maintain communication between Verify and Observability teams
-2. **Data bridging**: Evaluate whether CI telemetry could be exported to SigNoz for unified observability views
-   (OTLP format makes this straightforward)
-
-Regardless of these considerations, CI job telemetry addresses an immediate need that cannot wait for
-broader Observability platform alignment - teams need sub-job performance data today.
+CI job telemetry addresses an immediate need for sub-job performance data. The architecture intentionally
+stays close to the default OTEL stack so that ownership can transfer to the Observability team's
+infrastructure when it reaches production readiness.
 
 ## Alternative Solutions
 
@@ -1290,12 +1299,12 @@ are already available in both Rails and Go.
 
 **Cons**:
 
-- No real-time visibility during job execution
+- No near-real-time visibility during job execution
 - Memory accumulation for long-running jobs
 - Doesn't align with Job Router's gRPC-based architecture
 - All-or-nothing: job cancellation loses all telemetry
 
-**Decision**: Rejected for MVC. gRPC streaming provides real-time telemetry and aligns with the Job Router architecture.
+**Decision**: Rejected for MVC. Near-real-time streaming provides telemetry during execution and aligns with the Job Router architecture.
 However, see Alternative 4 below for OTLP/HTTP consideration.
 
 ### Alternative 4: OTLP/HTTP instead of gRPC
@@ -1317,9 +1326,6 @@ However, see Alternative 4 below for OTLP/HTTP consideration.
 - Higher memory footprint (must buffer spans for batch POSTs rather than streaming immediately)
 - Less alignment with Job Router's gRPC-based architecture (though the current design uses standard OTEL exporters rather than a custom gRPC endpoint)
 
-**Note**: The [DIP OTEL Ingester](https://gitlab.com/gitlab-org/opstrace/opstrace/-/tree/main/go/cmd/tracing)
-already supports both gRPC and HTTP through the standard OpenTelemetry Collector's `otlpreceiver`.
-
 **Decision**: The current design uses standard OTEL exporters (which support both gRPC and HTTP).
 With the move to an authentication gateway instead of KAS as proxy, OTLP/HTTP becomes more
 attractive since it works through proxies and Cloudflare without WebSocket encapsulation. The
@@ -1329,12 +1335,12 @@ choice between gRPC and HTTP is now an implementation detail of the OTEL exporte
 
 **Approach**: Use the standard [OpenTelemetry Collector](https://opentelemetry.io/docs/collector/) with its
 [ClickHouse exporter](https://github.com/open-telemetry/opentelemetry-collector-contrib/tree/main/exporter/clickhouseexporter)
-instead of custom DIP components.
+instead of custom components.
 
 **Pros**:
 
 - Battle-tested, production-ready infrastructure
-- Could replace DIP Ingester and NATS
+- Minimal custom infrastructure needed
 - Active community and ecosystem
 - GitLab's own (divested) observability tracing effort validated this pattern
 
@@ -1348,18 +1354,14 @@ instead of custom DIP components.
 - **Self-Managed compatibility**: Must ensure the Collector version works across customer environments
 - **Auth integration**: Collector doesn't natively integrate with GitLab's job token authentication
 
-**Note**: The [existing DIP OTEL Ingester](https://gitlab.com/gitlab-org/opstrace/opstrace/-/tree/main/go/cmd/tracing)
-is built on the standard OpenTelemetry Collector, which already supports both gRPC (port 4317) and
-HTTP (port 4318) through `otlpreceiver`. This means DIP can accept either protocol without additional development.
-With the current design, the OTEL Ingester writes standard OTLP data to the service-agnostic `otel_traces`
-table, and CI-specific denormalization is handled entirely by a ClickHouse Materialized View — no
-customization of the Ingester is needed.
-
-**Decision**: Not chosen for MVC primarily due to **ownership considerations**. With the current design,
-CI-specific transformation is handled by a ClickHouse Materialized View rather than application-level code,
-making the ownership boundary cleaner: Platform Insights owns the ingestion pipeline (OTEL Ingester → NATS → `otel_traces`),
-and the CI/Verify team owns the Materialized View that populates `ci_job_telemetry_traces`.
-However, this remains a valid option for future consideration if ownership boundaries change.
+**Decision**: This is now effectively the chosen approach. The current design uses a standard OTEL Collector
+with the [ClickHouse exporter](https://github.com/open-telemetry/opentelemetry-collector-contrib/tree/main/exporter/clickhouseexporter)
+writing to the service-agnostic `otel_traces` table. CI-specific denormalization is handled entirely by a
+ClickHouse Materialized View — no custom Collector processors are needed. The Observability team is working
+toward providing managed OTEL Collector infrastructure as part of their `tenant-observability-stack`, which
+would address the operational ownership concern. Because the current schema already follows the ClickStack
+`otel_traces` schema (see [Alternative 6](#alternative-6-clickstack)), a future migration to the full
+ClickStack platform would be straightforward and require minimal schema changes.
 
 ### Alternative 6: ClickStack
 
@@ -1428,7 +1430,7 @@ Job Router spans would capture the [job state transitions](/handbook/engineering
 - `job_assigned`: Final assignment to specific runner
 - `job_running`: Duration of Runner execution phase
 
-Since KAS runs in the same infrastructure as DIP, the Job Router has direct access to the telemetry backend. Service-scoped authentication may be sufficient for this trusted component.
+Since the Job Router runs in trusted infrastructure, it has direct access to the OTEL Collector. Service-scoped authentication may be sufficient for this trusted component.
 
 **Open question**: Should the `job_running` Job Router span be the parent of the Runner's `job_execution` span? This would
 create a clear hierarchy where Job Router spans wrap Runner spans. Job Router passes its `span_id` to the
@@ -1502,26 +1504,26 @@ Related work is tracked under the [PREP work item](https://gitlab.com/gitlab-org
 
 ### Phase 4: Self-Managed and Dedicated deployment
 
-The MVC targets GitLab.com using the existing company-wide DIP instance. Extending to Dedicated and Self-Managed
-requires deploying DIP components (ingesters, NATS, exporters) in those environments.
+The MVC targets GitLab.com using the existing ClickHouse instance. Extending to Dedicated and Self-Managed
+requires deploying the OTEL Collector and ClickHouse in those environments.
 
-**Data topology**: Each deployment type has its own isolated DIP and ClickHouse instance - telemetry data does not
+**Data topology**: Each deployment type has its own isolated ClickHouse instance — telemetry data does not
 cross deployment boundaries:
 
-| Deployment | DIP Instance | ClickHouse | Data Isolation |
-|------------|--------------|------------|----------------|
-| GitLab.com | Company-wide shared instance | Shared (PRD) | Per-organization through `traversal_path` |
+| Deployment | OTEL Collector | ClickHouse | Data Isolation |
+|------------|----------------|------------|----------------|
+| GitLab.com | Shared instance | Shared (PRD) | Per-organization through `traversal_path` |
 | Dedicated | Per-tenant instance | Per-tenant | Full tenant isolation |
 | Self-Managed | Customer-deployed | Customer-deployed | Full instance isolation |
 
 **Deployment approach**:
 
-- **Dedicated**: Requires adding DIP components into
+- **Dedicated**: Requires adding OTEL Collector and ClickHouse configuration into
   [GET](https://gitlab.com/gitlab-com/gl-infra/gitlab-environment-toolkit)/[Instrumentor](https://gitlab.com/gitlab-com/gl-infra/gitlab-dedicated/instrumentor)
-  to spin up DIP for each Dedicated instance.
-- **Self-Managed**: DIP components will not be shipped into Omnibus. Self-managed deployment depends on
+  for each Dedicated instance.
+- **Self-Managed**: Depends on
   [OAK (Omnibus Alternative Kit) delivery](/handbook/engineering/architecture/design-documents/selfmanaged_segmentation/)
-  which enables faster shipping of these components and/or reuse of existing deployment tooling from GitLab.com.
+  which enables shipping the OTEL Collector and/or reuse of existing deployment tooling from GitLab.com.
 
 ### Phase 5: Aggregated metrics for alerting
 
@@ -1628,7 +1630,7 @@ The following questions have been resolved during design review:
 | **CI Function limit per job** | No limit for MVC | CI Functions map to existing build stages which are already unbounded. Monitor in production and introduce limits only if needed. |
 | **Auth gateway for self-managed** | Telemetry unavailable if auth gateway not deployed | Phase 4 scope. Auth gateway must be included in Self-Managed/Dedicated deployment. |
 | **Capability fingerprint as metadata** | Yes, include in Phase 2 | Available in job payload, enables valuable queries like "which capability groups have slow cache restores?" |
-| **DIP timeline** | Tracked in [Platform Insights issue #124](https://gitlab.com/gitlab-org/analytics-section/platform-insights/core/-/issues/124) | ~3 weeks from prioritization |
+| **ClickHouse instance timeline** | TBD | Timeline TBD. Either Platform Insights or the Observability team provides the ClickHouse instance hosting the `otel_traces` table; the OTEL Collector writes to it directly. |
 | **Telemetry coverage measurement** | Use Service Ping | Report ratio of jobs with telemetry spans vs total jobs completed in a given period. |
 | **Memory management for spans** | Non-issue with OTEL SDK batching | OTEL SDK batches spans (default 5-second intervals or max count) and exports them. Spans are not accumulated indefinitely in memory. |
 | **Resource usage metrics** | Yes, post-MVC using "span filters" | Collected by step-runner through Platform Services plugins; environment-specific (Docker API, Kubernetes Metrics Server, `/proc` parsing). See [Step-runner telemetry integration](#step-runner-telemetry-integration). |
@@ -1688,8 +1690,8 @@ The following questions (non-exhaustive) need team discussion before finalizing 
 - [Data Insights Platform](/handbook/engineering/architecture/design-documents/data_insights_platform/)
 - [Self-Managed Segmentation (OAK)](/handbook/engineering/architecture/design-documents/selfmanaged_segmentation/) - Omnibus Alternative Kit for self-managed deployment
 - [GitLab Observability](https://docs.gitlab.com/operations/observability/) - Automatic CI/CD pipeline instrumentation using `GITLAB_OBSERVABILITY_EXPORT`
-- [OTEL Ingester](https://gitlab.com/gitlab-org/opstrace/opstrace/-/tree/main/go/cmd/tracing) (GitLab Observability)
-- [ClickHouse Exporter](https://gitlab.com/gitlab-org/opstrace/opstrace/-/blob/main/go/pkg/otel/exporter/gitlabobservabilityexporter/exporter_traces.go) (GitLab Observability)
+- [OpenTelemetry Collector](https://opentelemetry.io/docs/collector/) with [ClickHouse Exporter](https://github.com/open-telemetry/opentelemetry-collector-contrib/tree/main/exporter/clickhouseexporter)
+- [ClickStack](https://clickhouse.com/docs/use-cases/observability/clickstack) — ClickHouse's reference OTLP traces schema
 - [Platform Services spike](https://gitlab.com/gitlab-org/gitlab-runner/-/work_items/39216) - Plugin-based services for step-runner
 - [Runner Technical Vision](https://gitlab.com/gitlab-com/content-sites/handbook/-/merge_requests/18194) - Long-term Runner architecture direction
 - [Fleeting metrics](https://gitlab.com/gitlab-org/fleeting/fleeting/-/merge_requests/16) - Resource metrics collection for autoscaling
@@ -1847,6 +1849,17 @@ The following questions (non-exhaustive) need team discussion before finalizing 
    - Shared `trace_id` stitches traces from all sources together
    - Auth gateway design and ownership is an open question
 
+1. **Service-agnostic telemetry backend** (per @igorwwwwwwwwwwwwwwwwwwww, @reprazent, @lmcandrew feedback):
+   - Adopted ClickStack `otel_traces` schema as service-agnostic foundation — any GitLab component can emit OTLP traces
+   - CI Job Telemetry becomes first consumer through a Materialized View filtered by `ServiceName`
+   - Renamed `ci_job_telemetry_spans` → `ci_job_telemetry_traces` to align with `otel_traces` naming
+   - Eliminated CI Telemetry Exporter — MV handles domain-specific transformation
+   - Simplified pipeline: OTEL Collector → ClickHouse directly (removed DIP NATS/Ingester dependency)
+   - Aligned custom attributes with standard OTLP fields (`StatusCode`/`StatusMessage` replace `ci.span.status`/`ci.operation.error_message`)
+   - Added clarification that `ci.resource.*` refers to CI Function targets, not OTLP Resource concept
+   - Broadened Motivation section to cover holistic CI job execution observability, not just CI Functions
+   - Added Observability team collaboration path for convergence with distributed tracing initiative (epic &1517)
+
 1. **Service-agnostic telemetry backend with ClickStack-aligned schema**:
    - Replaced CI-specific `ci_job_telemetry_spans` table with a two-table architecture:
      a service-agnostic `otel_traces` table following the [ClickStack schema](https://clickhouse.com/docs/use-cases/observability/clickstack/ingesting-data/schemas#traces),
@@ -1855,9 +1868,9 @@ The following questions (non-exhaustive) need team discussion before finalizing 
      and the MV handles domain-specific transformation
    - Renamed `ci_job_telemetry_spans` → `ci_job_telemetry_traces` to align with `otel_traces` naming
    - Updated Alternative 6 (ClickStack) to reflect that the MV pattern is now the primary approach
-    - Updated open questions: ClickHouse JSON columns question now scoped to `otel_traces` schema evolution
-    - Dropped `ci.span.status` custom attribute — use standard OTLP `StatusCode`/`StatusMessage` instead
-    - Mapped `ci.operation.error_message` to OTLP `StatusMessage`
-    - Added clarification that `ci.resource.*` attributes describe CI Function targets, not the OTLP Resource concept
+   - Updated open questions: ClickHouse JSON columns question now scoped to `otel_traces` schema evolution
+   - Dropped `ci.span.status` custom attribute — use standard OTLP `StatusCode`/`StatusMessage` instead
+   - Mapped `ci.operation.error_message` to OTLP `StatusMessage`
+   - Added clarification that `ci.resource.*` attributes describe CI Function targets, not the OTLP Resource concept
 
 </details>
