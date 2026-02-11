@@ -279,43 +279,6 @@ Define what success looks like from both a quantitative and qualitative perspect
 | SA Initiatives tracking issue | Program tracking and questions | [Issue #693](https://gitlab.com/gitlab-com/customer-success/solutions-architecture-leaders/sa-initiatives/-/issues/693) |
 | Usage Billing demo video | 5-min staging walkthrough of credit consumption | [Google Drive](https://drive.google.com/file/d/1xU_Pdh3TOWy_fZG_TkULSwJ_mtY02v6p/view?usp=drive_link) |
 
-#### Demoing credit consumption on staging
-
-Production environments don't support credit cutoff for GitLab team members, so use **staging.gitlab.com** to demo billing, credits, and usage tracking to customers.
-
-##### Getting staging access
-
-You have three options:
-
-1. Try the [password reset form](https://staging.gitlab.com/users/password/new) — if you already have an account, this sends a reset link to your GitLab email
-2. Sign in at [staging.gitlab.com](https://staging.gitlab.com/users/sign_in) with your email and password (only GitLab email addresses are allowed)
-3. If no account exists, create an [access request issue](https://gitlab.com/gitlab-com/team-member-epics/access-requests) and assign it to your manager
-
-##### Setting up the demo environment
-
-1. Create a new namespace on staging
-2. Purchase an Ultimate subscription
-3. Sign in to [customers.staging.gitlab.com](https://customers.staging.gitlab.com/subscriptions) using GitLab sign-in
-4. Purchase GitLab Credits — **note: you only get one shot at this step**
-
-Use the following **test credit card** (from [Stripe testing docs](https://docs.stripe.com/testing)):
-
-- Card number: `4242 4242 4242 4242`
-- Expiry: any future date
-- CVC: any 3 digits
-
-##### What to demo
-
-- **Credit purchase flow** — show on-demand vs pre-committed pricing
-- **Usage data** — demonstrate how consumption is tracked over time
-- **Per-user consumption visibility** — enable "Display user data" under group settings > GitLab Credits dashboard to show per-user breakdown
-
-**Tip:** Enable the per-user display setting *before* the demo so the data is ready to present.
-
-For a complete walkthrough, see Alex Dess's [5-minute demo video](https://drive.google.com/file/d/1xU_Pdh3TOWy_fZG_TkULSwJ_mtY02v6p/view?usp=drive_link).
-
-**Reference:** [Staging environments handbook page](/handbook/engineering/infrastructure-platforms/environments/#staging)
-
 ### Results
 
 #### DAP Trial Survey
