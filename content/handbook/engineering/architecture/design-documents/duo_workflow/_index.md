@@ -1003,3 +1003,7 @@ The feature is controlled by the `agent_platform_model_selection` development fl
 1. [POC: Workflow in Workspaces (internal only)](https://youtu.be/x7AxYwiQayg)
 1. [POC: Autograph using Docker executor (internal only)](https://www.youtube.com/watch?v=V-Mw6TXOkKI)
 1. [POC: Workflows in CI pipelines with timeout and restart (internal only)](https://youtu.be/v8WWZuAGXMU)
+
+## Development Notes
+
+**Note on diagram files**: The raw `dap-raw.excalidraw` file is included in the repository for development purposes only and should not be considered as proper documentation. It is kept to allow direct editing in the Excalidraw whiteboard. In a follow-up, individual diagrams will be exported as JSON-embedded PNGs (`.excalidraw.png`) for better viewability while maintaining editability, after which the raw file can be removed.
