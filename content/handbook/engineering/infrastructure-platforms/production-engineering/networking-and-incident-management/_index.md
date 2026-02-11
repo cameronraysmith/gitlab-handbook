@@ -44,7 +44,7 @@ As a new team within Production Engineering, we are currently establishing our w
 
 - For incoming requests use `~"NIM::Requests"`. These are requests coming from outside the team.
 - For keeping the lights on (KTLO) issues use `~"NIM::KTLO"`. These are issues related to maintaining our areas of ownership that may not be a full project.
-- For project work use `~"NIM::Project Work"`. This should be applied to any issues that are part of epics being surfaced in the [top level epic](https://gitlab.com/groups/gitlab-com/gl-infra/-/epics/1676).
+- For project work use `~"NIM::Project Work"`. This should be applied to any issues that are part of epics being surfaced in the [Networking epic](https://gitlab.com/groups/gitlab-com/gl-infra/-/epics/1676) or [Incident Management epic](https://gitlab.com/groups/gitlab-com/gl-infra/-/work_items/1873).
 - For issues related to team processes (retros, planning, NIM team process changes) use `~"NIM::Meta"`.
 - For access requests:
   - `~"NIM::Todo"` - This is applied automatically on all of the baseline entitlement templates for Cloudflare access.
@@ -59,7 +59,6 @@ The team manages several recurring tasks that require regular attention with a s
 
 #### Current Recurring Tasks
 
-- **Actioning Cloudflare access requests** - weekly - Requests ready to action can be found [with this link](https://gitlab.com/gitlab-com/team-member-epics/access-requests/-/issues?sort=created_date&state=opened&label_name%5B%5D=NIM%3A%3ATodo&first_page_size=20). **DRI: [Shreya](https://gitlab.com/thisisshreya)**
 - **Reminding folks to do overdue post-incident tasks in incident.io** - weekly - Following up on incomplete post-incident action items. **DRI: [Alex](https://gitlab.com/ahanselka)**
 - **Reliability reports** - monthly - Published in https://gitlab.com/gitlab-com/gl-infra/reliability-reports/-/issues. **DRI: [Devin](https://gitlab.com/devin) / [Sarah](https://gitlab.com/sarahwalker)**
 - **Dealing with incident followup issues** - weekly - Managing and tracking resolution of issues identified during incidents. **DRI: [Steve](https://gitlab.com/sabrams)**
@@ -76,7 +75,8 @@ The team manages several recurring tasks that require regular attention with a s
 ## Common Links
 
 - [#g_networking_and_incident_management](https://gitlab.enterprise.slack.com/archives/C09BM5XCPBP)
-- [Top level project epic](https://gitlab.com/groups/gitlab-com/gl-infra/-/epics/1676)
+- [Networking project epic](https://gitlab.com/groups/gitlab-com/gl-infra/-/epics/1676)
+- [Incident Management project epic](https://gitlab.com/groups/gitlab-com/gl-infra/-/work_items/1873)
 - [Issue tracker](https://gitlab.com/gitlab-com/gl-infra/production-engineering/-/issues/?sort=created_asc&state=opened&label_name%5B%5D=group%3A%3ANetworking%20%26%20Incident%20Management&first_page_size=100)
 - [Disaster Recovery Practice](/handbook/engineering/infrastructure-platforms/production-engineering/networking-and-incident-management/dr-practice/)
 - [AI Prompt library](ai-prompts.md)
