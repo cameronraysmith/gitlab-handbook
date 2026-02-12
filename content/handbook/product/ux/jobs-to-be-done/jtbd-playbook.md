@@ -92,7 +92,7 @@ See the Figjam template [interview guide](https://www.figma.com/file/Z4lsAOLH1AN
 
 ### Complete Canvas
 
-After interviews, synthesize the collected information into your JTBD Canvas, focusing on common patterns and discarding outliers. Consider collaborating with a UX Researcher for their expertise in [data synthesis](/handbook/product/ux/ux-research/analyzing-research-data/).
+After interviews, synthesize the collected information into your JTBD Canvas, focusing on common patterns and discarding outliers. Consider collaborating with a UX Researcher for their expertise in [data synthesis](/handbook/product/ux/experience-research/analyzing-research-data/).
 
 #### Exercise 1: Complete Job Map
 

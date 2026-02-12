@@ -24,20 +24,20 @@ To evaluate the UX maturity of AI-assisted features, use three criteria from the
 
 ### Validation: Problem validation
 
-In order to determine a solution, it's essential to understand the customer problem. See [guidelines for AI problem validation](/handbook/product/ux/ux-research/research-in-the-ai-space/#guideline-1-problem-validation---identify-and-understand-user-needs).
+In order to determine a solution, it's essential to understand the customer problem. See [guidelines for AI problem validation](/handbook/product/ux/experience-research/research-in-the-ai-space/#the-guidelines).
 
 ### Validation: Solution validation
 
-AI solutions follow the standard [solution validation](/handbook/product/ux/ux-research/solution-validation-and-methods/) process, with some additional considerations:
+AI solutions follow the standard [solution validation](/handbook/product/ux/experience-research/solution-validation-and-methods/) process, with some additional considerations:
 
 * It can beneficial to simulate the AI system's output in testing early to inform engineering efforts.
 * AI systems can produce inaccurate or unpredictable output. It's important to collect user feedback about AI errors, trust, and risk.
 
-See [guidelines for AI solution validation](/handbook/product/ux/ux-research/research-in-the-ai-space/#guideline-2-pre-solution-validation---collect-user-feedback-on-your-idea-before-building-anything) and [AI Usability Metric](/handbook/product/ux/ux-research/research-in-the-ai-space/#ai-usability-metric) for more information.
+See [guidelines for AI solution validation](/handbook/product/ux/experience-research/research-in-the-ai-space/#the-guidelines) and [AI Usability Metric](/handbook/product/ux/experience-research/research-in-the-ai-space/#ai-usability-metric) for more information.
 
 ### Build: Improve
 
-**How successful is the solution?** To answer this, in this context of feature UX maturity, teams should look beyond feature usage as the success metric and try to include [usability](/handbook/product/ux/ux-research/usability-testing/#usability-at-gitlab) signals. High usage doesn't necessarily mean the feature is successful. Usability signals help assess solution success in terms of how _useful, efficient, effective, satisfying, and learnable_ it is.
+**How successful is the solution?** To answer this, in this context of feature UX maturity, teams should look beyond feature usage as the success metric and try to include [usability](/handbook/product/ux/experience-research/usability-testing/#usability-at-gitlab) signals. High usage doesn't necessarily mean the feature is successful. Usability signals help assess solution success in terms of how _useful, efficient, effective, satisfying, and learnable_ it is.
 
 It's also important to include AI response accuracy in your success metrics. AI-powered features can generate a response or output that is incorrect, irrelevant, or harmful. The risk of an incorrect response depends on the feature. It's important to test the AI system's responses as part of a formative evaluation. For example, you can have one or more expert evaluators (internal or external) test different scenarios to assess the AI responses.
 
@@ -47,7 +47,7 @@ While GitLab does not directly control the models we use from our AI Vendors, th
 
 Quality confidence should be a measure of how certain we are that the feature will or won't product harmful or incorrect results that damage the user experience. Risk should be a measure of how likely the feature will produce harmful or incorrect results.
 
-Teams can use [UX Research guidance](/handbook/product/ux/ux-research/when-to-conduct-ux-research/#additional-considerations-weighing-confidence-vs-risk) to determine their confidence level. Here are additional suggestions:
+Teams can use [UX Research guidance](/handbook/product/ux/experience-research/when-to-conduct-ux-research/#additional-considerations-weighing-confidence-vs-risk) to determine their confidence level. Here are additional suggestions:
 
 * High confidence = strong evidence from 2 or more customer facing sources (see below).
 * Medium confidence = evidence of good performance from at least one customer facing source and little to no evidence of bad performance.

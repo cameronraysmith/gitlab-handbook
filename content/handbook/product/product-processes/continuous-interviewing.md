@@ -9,7 +9,7 @@ Continuous interviews are open to all GitLab team members. The PM should notify 
 
 Prior to starting the practice of continuous interviewing, the PM should develop their own interview script relevant to their product area. Product managers can consult with UX research or the examples in this [project](https://gitlab.com/gitlab-com/user-interviews/-/issues) to create the script.
 
-When speaking with the customer, the PM should refer to these [interviewing tips](/handbook/product/ux/ux-research/facilitating-user-interviews/#tips-for-interviewing) to help make these conversations a successful experience for the user and the Product team.
+When speaking with the customer, the PM should refer to these [interviewing tips](/handbook/product/ux/experience-research/facilitating-user-interviews/#tips-for-interviewing) to help make these conversations a successful experience for the user and the Product team.
 
 With the customer's consent, the interviews are recorded and added to [Dovetail](/handbook/product/ux/dovetail/) where the notes and transcript are [tagged for future reference](/handbook/product/ux/dovetail/#tagging-data-in-dovetail).
 
@@ -30,7 +30,7 @@ The following is a non-exhaustive list of approaches to finding customers open t
 - Continuously communicate to the customer success team that we are open to customer calls, but make it clear that these are customer interviews, not sales calls. Use the #customer-success Slack channel or open a [CSM project issue](https://gitlab.com/gitlab-com/customer-success/tam/-/issues/new?issueable_template=Product%20Engagement)
   - Attend monthly Customer Success Managers (CSM) meetings and make requests for continuous interviews within their Google Doc agenda
   - Set up coffee chats with CSMs to discuss continuous interviewing requests
-- Additional resources for [participant recruitment through UX Research](/handbook/product/ux/ux-research/recruiting-participants/)
+- Additional resources for [participant recruitment through UX Research](/handbook/product/ux/experience-research/recruiting-participants/)
 
 #### Tips for leading continuous interviews
 
@@ -38,4 +38,4 @@ The following is a non-exhaustive list of approaches to finding customers open t
 - All continuous customer interview data should live in Dovetail. Any additional information (summaries, templates, etc.) can live in confidential issues as long as the data are connected back to the Dovetail project.
 - Remove customers' [Personally Identifiable Information (PII)](/handbook/support/workflows/pii_removal_requests/) from Dovetail and GitLab issues, so that team members do not identify specific individuals as part of the research process.
   - For example: Avoid including the first/last name of the user and company where the user works. Instead, you can reference them by their job title, persona type, or participant number (P6).
-- With customer research, you may have the option to [compensate participants](/handbook/product/ux/ux-research-coordination/participation-gratuities/#incentive-qualification) for their time. Providing a small token of thanks is a best practice to show users how we value their time.
+- With customer research, you may have the option to [compensate participants](/handbook/product/ux/research-operations/participation-gratuities/#incentive-qualification) for their time. Providing a small token of thanks is a best practice to show users how we value their time.

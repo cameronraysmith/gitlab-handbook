@@ -7,13 +7,13 @@ description: "Guide on tools used within GitLab to find the data to support desi
 
 Data is another way designers and researchers at GitLab can understand user behavior. Analytics can provide valuable input throughout the Product Development Flow. By using data, we can understand and quantify the impact of the iteration that we shipped.
 
-We should not depend entirely on data to make decisions, but it should be an essential input to decision making. To learn more about quantitative data/research, see the [Using Data to Find Insights](/handbook/product/ux/ux-research/quantitative-data/) handbook page.
+We should not depend entirely on data to make decisions, but it should be an essential input to decision making. To learn more about quantitative data/research, see the [Using Data to Find Insights](/handbook/product/ux/experience-research/quantitative-data/) handbook page.
 
 {{< youtube "J-USG9BKH-g" >}}
 
 ## Aligning hypothesis to impact
 
-Part of the design process is to have a [strong hypothesis](/handbook/product/ux/ux-research/defining-goals-objectives-and-hypotheses/) to guide our work.
+Part of the design process is to have a [strong hypothesis](/handbook/product/ux/experience-research/defining-goals-objectives-and-hypotheses/) to guide our work.
 
 Ideally, the hypothesis will be based on information from user research.
 
@@ -90,4 +90,4 @@ The issues and merge requests below are examples of how we have used data for de
 - [Internal Analytics at GitLab](https://docs.gitlab.com/development/internal_analytics/)
 - [Experimentation Design & Analysis](/handbook/product/groups/product-analysis/experimentation/)
 - [Growth Experiments Knowledge Base](/handbook/marketing/growth/)
-- [Using Data to Find Insights](/handbook/product/ux/ux-research/quantitative-data/)
+- [Using Data to Find Insights](/handbook/product/ux/experience-research/quantitative-data/)

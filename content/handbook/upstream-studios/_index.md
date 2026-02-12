@@ -16,11 +16,11 @@ Strategic partners in the product development process, Product Designers work in
 
 [Learn more about Product Design →](/handbook/product/ux/product-design/)
 
-### UX Research
+### Experience Research
 
-UX Researchers validate hypotheses before teams commit to direction, not after they've started building. Through continuous discovery and strategic insight, research drives what we build and shapes how the entire company approaches decision-making. Our work expands across product and brand, ensuring every experience is grounded in user understanding.
+The Experience Research team consists of Research, Service Design, and Research Operations. Collectively, we provide end-to-end insights and service experiences across all touchpoints, from Brand to Product. We validate hypotheses before teams commit to direction, not after they've started building. Through continuous discovery and strategic insight, working closely with cross-functional partners, Experience Research informs our brand positioning, market messaging, and what we build, shaping decision-making at every stage. Our work ensures every experience is grounded in user understanding.
 
-[Learn more about UX Research →](/handbook/product/ux/ux-research/)
+[Learn more about Experience Research →](/handbook/product/ux/experience-research/)
 
 ### Technical Writing
 

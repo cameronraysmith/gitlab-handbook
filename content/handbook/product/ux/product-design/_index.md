@@ -90,7 +90,7 @@ Our [design principles](https://design.gitlab.com/get-started/principles/) are o
 - [AI usage in UX](/handbook/product/ux/how-we-work/ai-usage/)
 - [Competitor Evaluation](https://gitlab.com/gitlab-org/competitor-evaluations) (*GitLab team member access only*)
 - [Heuristics](/handbook/product/ux/heuristics/)
-- [UX Cloud Sandbox](/handbook/product/ux/ux-research/ux-cloud-sandbox/)
+- [UX Cloud Sandbox](/handbook/product/ux/experience-research/ux-cloud-sandbox/)
 - [UX Issue Triage](/handbook/product-development/how-we-work/issue-triage/#ux)
 - [UX Scorecard](/handbook/product/ux/ux-scorecards/)
 - [Pajamas Design System](https://design.gitlab.com/)

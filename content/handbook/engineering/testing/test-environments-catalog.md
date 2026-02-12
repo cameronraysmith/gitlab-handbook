@@ -503,7 +503,7 @@ Only known environment for OpenShift testing. [Operator CI Documentation](https:
 
 | Type | Status | Platform | URL | Owner/DRI | Project | Cells | Access |
 |------|--------|----------|-----|-----------|---------|-------|--------|
-| Permanent | Active | Self-Managed | https://ux.gitlabdemo.cloud/ | UX Team | [UX Research](/handbook/product/ux/ux-research/ux-cloud-sandbox/) | Not Enabled | Contact UX team |
+| Permanent | Active | Self-Managed | https://ux.gitlabdemo.cloud/ | UX Team | [UX Research](/handbook/product/ux/experience-research/ux-cloud-sandbox/) | Not Enabled | Contact UX team |
 
 **Purpose:** UX research and testing. Safe environment for external participants to share screens without security/privacy concerns.
 

@@ -207,7 +207,7 @@ We strive to provide excellent usability in all of our workflows, creating a bal
 
 #### How we work
 
-- We follow the [Product Designer workflows](/handbook/product/ux/product-designer/) and [UX Researcher workflows](/handbook/product/ux/ux-research/) described in the [Product Design section](/handbook/product/ux/) of the handbook.
+- We follow the [Product Designer workflows](/handbook/product/ux/product-designer/) and [UX Researcher workflows](/handbook/product/ux/experience-research/) described in the [Product Design section](/handbook/product/ux/) of the handbook.
 - We measure our progress using [UX Scorecards](/handbook/product/ux/ux-scorecards/).
 - We prioritize the most important projects every quarter, and Fulfillment product designers [support projects instead of Groups](#product-designer-focus-areas).
 - We use [[UX] issues](#ux-issue-management-and-weights) as the SSOT for designs. Implementation issues should link to the [UX] issue for the design details to maintain the SSOT.

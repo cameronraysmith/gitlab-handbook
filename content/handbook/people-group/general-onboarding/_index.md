@@ -125,4 +125,4 @@ The People team is not involved in the process for hiring, onboarding, or offboa
 - [Sales team onboarding](/handbook/sales/onboarding/)
 - [Support team onboarding](/handbook/support/training)
 - [SRE Onboarding](/handbook/engineering/infrastructure-platforms/production-engineering/networking-and-incident-management/sre-onboarding/)
-- [UX Researcher onboarding](/handbook/product/ux/ux-research/)
+- [UX Researcher onboarding](/handbook/product/ux/experience-research/)

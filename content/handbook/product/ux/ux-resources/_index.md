@@ -11,7 +11,7 @@ This page provides quick access to tools, workflows, playbooks, and resources us
 
 - [Product Designer Workflow](/handbook/product/ux/product-designer/) - Day-to-day design processes and collaboration
 - [Product Design Operations](/handbook/product/ux/product-design/operations/) - Issue management, labeling, and scheduling
-- [UX Researcher Workflows](/handbook/product/ux/ux-research/)
+- [UX Researcher Workflows](/handbook/product/ux/experience-research/)
 - [Technical Writing Workflows](/handbook/product/ux/technical-writing/)
 - [UX Operations](/handbook/product/ux/operations/) - Headcount planning, procurement, labels, calendar
 

@@ -20,8 +20,8 @@ draft: true
     - [Features by tier and group](/handbook/product/categories/features/)
     - [Analytics Direction Page](https://about.gitlab.com/direction/monitor/)
     - Helpful for research
-        - [How/When to start a research project](/handbook/product/ux/ux-research/#conducting-ux-research-at-gitlab)
-        - [How to recruit for a UX Project](/handbook/product/ux/ux-research/recruiting-participants/)
+        - [How/When to start a research project](/handbook/product/ux/experience-research/)
+        - [How to recruit for a UX Project](/handbook/product/ux/experience-research/recruiting-participants/)
         - Dovetail
             - [Getting access to Dovetail](/handbook/security/corporate/end-user-services/access-requests/access-requests/)
             - [GitLab Dovetail projects](https://gitlab.dovetailapp.com/projects)

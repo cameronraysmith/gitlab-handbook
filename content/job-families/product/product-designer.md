@@ -15,7 +15,7 @@ A Product Designer reports to a [Product Design Manager](/job-families/product/p
 - Design features that fit within the larger experience and flows.
 - Create deliverables (wireframes, mockups, prototypes, flows, and so on) to communicate ideas.
 - Work with product managers and engineers to iterate on and refine the existing experience.
-- Define and contribute to [research initiatives](/handbook/product/ux/ux-research/how-uxr-team-operates/) (usability tests, surveys, interviews, and so on) alongside UX researchers and product managers.
+- Define and contribute to [research initiatives](/handbook/product/ux/experience-research/how-uxr-team-operates/) (usability tests, surveys, interviews, and so on) alongside UX researchers and product managers.
 - Stay informed and share the latest on UI/UX techniques, tools, and patterns.
 
 ## Base Requirements For All Roles
