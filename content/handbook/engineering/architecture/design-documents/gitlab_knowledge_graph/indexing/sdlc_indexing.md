@@ -21,16 +21,16 @@ flowchart TD
     end
 
     subgraph Transform
-        C -- Streams --> CL{ClickHouse}
-        CL -- SQL Queries / Materialized Views --> H[Graph Builder]
+        C -- Streams --> CL{ClickHouse Datalake}
+        CL -- Arrow Streaming --> H[gkg-server indexer]
     end
 
     subgraph Load
-        H -- Nodes & Edges --> I[ClickHouse]
+        H -- Nodes & Edges --> I[ClickHouse Graph DB]
     end
 
     subgraph Query
-        J[Query Service / MCP]  -- Cypher Queries --> QE[Query Engine]
+        J[gkg-server webserver]  -- JSON DSL Queries --> QE[Query Engine]
         QE -- Cypher Queries --> I
     end
 ```
@@ -102,36 +102,36 @@ The CDC events from NATS are consumed and written into ClickHouse, which allows 
 
 #### Graph Schema Design
 
-We are going to transform the data from ClickHouse to a graph-like format by designing a set of tables:
+We transform the data from ClickHouse to a graph-like format by designing a set of tables:
 
-- **Nodes**: We will define a table schema for each node type. For example, `namespaces`, `projects`, `issues`, `merge_requests`, `pipelines`, `runners`, `vulnerabilities`, etc. Each node table will contain:
-  - The tenant ID
+- **Nodes**: Each node type maps to a ClickHouse table using the ReplacingMergeTree engine. Tables are prefixed with `gl_` to denote GitLab entities (e.g., `gl_projects`, `gl_work_items`, `gl_merge_requests`). Each node table contains:
   - A unique identifier (typically the primary key from the source table)
+  - The traversal path (e.g. `1/9970/../`) for namespace-scoped entities
   - Core attributes relevant to that entity type
-  - Metadata fields (created_at, updated_at, deleted_at for soft deletes)
+  - System columns: `_version` (DateTime64 used for merge-tree ordering) and `_deleted` (Bool for soft deletes)
 
-- **Edges**: We will define a table schema for each edge type. For example, `namespaces_projects`, `projects_issues`, `issues_merge_requests`, `merge_requests_pipelines`, `pipelines_runners`, `vulnerabilities_projects`, etc. Each edge table will contain:
-  - The tenant ID
-  - Source node identifier
-  - Target node identifier
-  - Edge type or relationship metadata
+- **Edges**: All edges live in a single `gl_edges` table, also using `ReplacingMergeTree`. Each row contains:
+  - `source_id` and `source_kind` identifying the source node
+  - `relationship_kind` describing the edge type (e.g. `AUTHORED`, `IN_PROJECT`, `CONTAINS`)
+  - `target_id` and `target_kind` identifying the target node
+  - `_version` and `_deleted` system columns, same as for nodes
 
 #### Transformation and Loading Logic
 
-The transformation from CDC data to the graph schema will be handled by the ETL Indexer, a Rust-based pipeline designed to transform data into the desired format efficiently.
+The transformation from datalake to the graph schema is handled by the ETL Indexer, a Rust-based pipeline that converts datalake rows into graph nodes and edges.
 
 ##### Core components
 
-- `gkg-indexer`: The ETL pipeline for GitLab's SDLC data.
-- `gkg-webserver`: The REST + MCP interface to query the Knowledge Graph.
-- `NATS JetStream`: The message broker for the Knowledge Graph.
-- `NATS KV`: The key-value store for the Knowledge Graph.
-- `ClickHouse`: The OLAP database for GitLab and the Knowledge Graph.
+- `gkg-server`: A single Rust binary that runs in several operational modes: **indexer** (the ETL engine that consumes NATS messages and transforms data), **webserver** (REST + gRPC + MCP interface for querying the Knowledge Graph), **dispatcher** (cron-triggered job publisher that checks which namespaces need indexing), and **health-check**.
+- `ontology`: A Rust crate containing YAML-based schema definitions for the Knowledge Graph's node types, edge types, and their ETL configurations. These definitions are embedded into the binary at compile time.
+- `NATS JetStream`: The message broker for indexing job orchestration.
+- `NATS KV`: The key-value store for distributed locking.
+- `ClickHouse`: The OLAP database, used both as the datalake (source) and the graph database (destination).
 - `PostgreSQL`: The main OLTP database for GitLab.
 
 ##### Data storage
 
-The Knowledge Graph data is going to be stored in separate ClickHouse database.
+The Knowledge Graph data is stored in a separate ClickHouse database.
 
 - For `.com` this will probably be in a separate instance.
 - For small dedicated environments and self-hosted instances, this can be done in the same instance as the main ClickHouse database. This choice ultimately depends on what the operators think is best for their environment.
@@ -153,13 +153,12 @@ CREATE TABLE knowledge_graph_enabled_namespaces (
     ...
 );
 
--- ClickHouse
-CREATE TABLE knowledge_graph_enabled_namespaces (
+-- ClickHouse (replicated via Siphon, so prefixed with siphon_)
+CREATE TABLE siphon_knowledge_graph_enabled_namespaces (
     id UUID PRIMARY KEY,
     root_namespace_id UUID NOT NULL,
     created_at TIMESTAMP NOT NULL DEFAULT CURRENT_TIMESTAMP,
     active BOOLEAN NOT NULL DEFAULT FALSE,
-    last_indexed_at TIMESTAMP NULL,
     _siphon_replicated_at TIMESTAMP NULL,
     _siphon_deleted BOOLEAN NOT NULL DEFAULT FALSE,
     ...
@@ -170,156 +169,112 @@ If the table is not present, we will assume that no namespaces have access to th
 
 ```sql
 --- ClickHouse
-SELECT * FROM knowledge_graph_enabled_namespaces;
+SELECT * FROM siphon_knowledge_graph_enabled_namespaces;
 ```
 
 ##### NATS JetStream and KV orchestration
 
 **Indexing job creation**
 
-The `gkg-indexer` will be responsible for getting the namespace data for the Knowledge Graph. Periodically, a cron job will run to trigger the indexing process for the namespaces that are due for indexing. If a namespace is due for indexing, the cron job will create a job message and publish it to the appropriate NATS JetStream subject.
+The `gkg-server` dispatcher mode publishes indexing jobs. A cron job runs the dispatcher periodically; it queries the enabled namespaces from the datalake and publishes indexing requests to NATS JetStream.
 
-It is important to differentiate between initial and incremental indexing when publishing the jobs. We want to have workers with different priorities for each type of indexing. This will prevent resource starvation by big initial indexing jobs and ensure that the indexing process remains efficient.
+Rather than splitting jobs by initial vs. incremental, the system splits them by scope: **global** entities (like users and organizations, which exist outside any single namespace) and **namespaced** entities (like projects, issues, and merge requests, which belong to a namespace hierarchy). The distinction between initial and incremental indexing is handled transparently through watermarks — a namespace that has never been indexed simply has no prior watermark, so all data is fetched.
 
-Example NATS JetStream stream: `GKG_INDEXING_JOBS`
+NATS JetStream stream: `GKG_INDEXER`
 
-Example NATS JetStream subjects:
+NATS JetStream subjects:
 
-- `gkg.indexing.jobs.initial`
-- `gkg.indexing.jobs.incremental`
+- `sdlc.global.indexing.requested`
+- `sdlc.namespace.indexing.requested`
 
 **Picking up an indexing job**
 
-NATS JetStream ensures that each message is delivered at least once. This means that if a worker fails to process a message, it will be redelivered to another worker. To avoid duplicate processing on the same message, we will use the NATS KV store to store to acquire a lock on the namespace at the start of the indexing job.
+NATS JetStream ensures that each message is delivered at least once. If a worker fails to process a message, it gets redelivered to another worker. To prevent duplicate processing, the dispatcher acquires a lock in the NATS KV store before publishing each job.
 
-Example NATS KV:
+NATS KV bucket: `indexing_locks`
 
-- Key: `/gkg-indexer/indexing/{namespace_id}/lock`
-- Value: `{ "worker_id": String, "started_at": Instant }`
-- TTL: 1 hour (estimated based on the amount of resources)
+- Global lock key: `global`
+- Namespace lock key: `namespace.{namespace_id}`
+- TTL: 5 minutes
 
-If the lock is not present, the worker will acquire it and process the job. If the lock is present, the worker will check if the job has already started. If it has, the worker will proceed to the next job.
+If the lock already exists, the dispatcher skips that namespace and moves on.
 
 **Completing an indexing job**
 
-When the worker has completed the indexing job, it will remove the lock from the NATS KV store and update the database to reflect the date of the last indexing alongside relevant metadata.
+When a handler finishes processing, it updates the watermark in the graph database and deletes the lock from the NATS KV store. The watermark records the timestamp up to which data has been indexed, so the next run picks up only what changed since then.
 
 ```sql
-UPDATE knowledge_graph_enabled_namespaces
-SET last_indexed_at = {started_at}, result = 'success | error', ...
-WHERE id = '{namespace_id}';
+-- ClickHouse (graph database)
+CREATE TABLE global_indexing_watermark (
+    id UInt8 DEFAULT 1,
+    watermark DateTime64(6, 'UTC'),
+    _version DateTime64(6, 'UTC') DEFAULT now64()
+) ENGINE = ReplacingMergeTree(_version) ORDER BY (id);
+
+CREATE TABLE namespace_indexing_watermark (
+    namespace Int64,
+    watermark DateTime64(6, 'UTC'),
+    _version DateTime64(6, 'UTC') DEFAULT now64()
+) ENGINE = ReplacingMergeTree(_version) ORDER BY (namespace)
+  PRIMARY KEY(namespace);
 ```
-
-On top of that, we will keep a record of the indexing job in the Knowledge Graph ClickHouse database. Each time a job is completed, an entry will be created in the `knowledge_graph_indexing_jobs` table.
-
-```sql
--- ClickHouse
-CREATE TABLE knowledge_graph_indexing_job_events (
-    id UUID PRIMARY KEY,
-    namespace_id UUID NOT NULL,
-    type ENUM('initial', 'incremental') NOT NULL,
-    status ENUM('started', 'completed', 'error') NOT NULL DEFAULT 'started',
-    created_at TIMESTAMP NOT NULL DEFAULT CURRENT_TIMESTAMP,
-    ...
-);
-
--- ClickHouse
--- Job started event
-INSERT INTO knowledge_graph_indexing_jobs (namespace_id, type, status, created_at) VALUES ('{namespace_id}', '{type}', 'started', NOW());
-
--- Job completed event
-INSERT INTO knowledge_graph_indexing_jobs (namespace_id, type, status, created_at) VALUES ('{namespace_id}', '{type}', 'completed', NOW());
-
--- Job error event
-INSERT INTO knowledge_graph_indexing_jobs (namespace_id, type, status, created_at) VALUES ('{namespace_id}', '{type}', 'error', NOW());
-```
-
-**Note:** From time to time we will need to re-create the table to get rid of the bloat. This triggered by a dedicated cron job that will be run periodically.
 
 **Handling errors**
 
-If the worker encounters a recoverable error, it should continue indexing the remaining data. The worker will update the database to reflect the error and the date of the last indexing alongside relevant metadata.
+If the handler encounters an error during processing, the entire batch for that handler is considered failed. The NATS message is nacked, which causes it to be redelivered for retry. There is no partial-success state — a handler either completes all its entity pipelines or none of them.
 
-```sql
--- ClickHouse
-UPDATE knowledge_graph_enabled_namespaces
-SET last_indexed_at = NOW(), result = 'partial_success', ...
-WHERE id = '{namespace_id}';
-
--- ClickHouse
-INSERT INTO knowledge_graph_indexing_job_events (namespace_id, type, status, created_at) VALUES ('{namespace_id}', '{type}', 'completed', NOW());
-```
-
-If the worker encounters a non-recoverable error, it will update the database to reflect the error and the date of the last indexing alongside relevant metadata.
-
-```sql
--- ClickHouse
-UPDATE knowledge_graph_enabled_namespaces
-SET last_indexed_at = NOW(), result = 'error', ...
-WHERE id = '{namespace_id}';
-
--- ClickHouse
-INSERT INTO knowledge_graph_indexing_job_events (namespace_id, type, status, created_at) VALUES ('{namespace_id}', '{type}', 'error', NOW());
-```
-
-If the worker fails unexpectedly, the KV lock will eventually expire and the job will be re-created in the next indexing cycle. This leverages eventual consistency which is acceptable since we're not aiming for real-time consistency.
+If the worker fails unexpectedly (e.g. the process crashes), the KV lock eventually expires and the dispatcher will re-publish the job in the next cycle. This leverages eventual consistency, which is acceptable since we are not aiming for real-time data.
 
 ##### ETL
 
 **Data transformation**
 
-The `gkg-indexer` will be responsible for querying the ClickHouse database and transforming it into the desired format.
+The `gkg-server` indexer queries the ClickHouse datalake and transforms the results into the graph schema. Each entity type's extraction query, field mappings, and enum conversions are defined in the ontology YAML files, which are embedded in the binary.
 
-Since we're going to do a `ClickHouse` to `ClickHouse` transformation and the amount of rows for each individual entity being relatively small (reaching the low millions per namespaces). This means that we can use a simple `SELECT` statement to get the data and write it to the Knowledge Graph database.
+For namespace-scoped entities, the query filters by `traversal_path` (a hierarchical path like `1/9970/`) using a prefix match, combined with a watermark window:
 
 ```sql
---- ClickHouse
+--- ClickHouse (datalake)
 SELECT
     id,
-    organization_id,
     author_id,
     created_at,
     state,
     title,
-    traversal_id
-FROM sdlc.issues
-WHERE organization_id = {organization_id} AND _siphon_replicated_at > {since_date}
+    traversal_path
+FROM siphon_work_items
+WHERE startsWith(traversal_path, {traversal_path:String})
+  AND _siphon_replicated_at > {last_watermark:String}
+  AND _siphon_replicated_at <= {watermark:String}
 ```
 
-To minimize the memory footprint of queries with large result sets, we will stream the query results to the `gkg-indexer` worker. This is supported by default in the [Rust ClickHouse client](https://clickhouse.com/docs/integrations/rust). For each row, we will transform the data into the desired graph format and write it to the Knowledge Graph database using either ClickHouse server-side or client-side Inserting APIs.
+For global entities (like users), the query only filters by the watermark window, without any namespace scoping.
 
-If we want to be extra cautious, we can use `LIMIT` and `OFFSET` to paginate the results, allowing us to process the data in chunks. This is typically done in a loop and avoids overwhelming the database with a large amount of data at once.
+Query results are streamed as Apache Arrow batches from ClickHouse, then run through DataFusion for in-memory transformation (field renaming, enum mapping via CASE expressions, system column injection). The transformed batches are written to the graph database using Arrow IPC format inserts. This streaming approach keeps the memory footprint low regardless of result set size.
 
-In the above example you may have noticed that we're using `{since_date}` to filter the data. This is important for both the initial and incremental indexing. Why? Because we want to set a rendez-vous point for the indexing process to avoid gaps in the data that could be caused by data added between the last insert statement and writing the `last_indexed_at` timestamp to the database. For the initial indexing, this value will be the date of the start of the indexing job, for incremental indexing, this value will be the date of the last indexing job.
+The two watermark parameters (`last_watermark` and `watermark`) define a time window that captures all changes since the previous indexing run. For a namespace that has never been indexed, `last_watermark` defaults to the Unix epoch, effectively fetching all historical data. This means the same query handles both initial and incremental indexing — the only difference is the watermark range.
 
 **Data deletion**
 
-Some entities may have been deleted from the database. This will be reflected by the `_siphon_deleted` column being set to `false`. Entities that marked as deleted in the Analytics ClickHouse database will need to be deleted from the Knowledge Graph database.
+Entities deleted in the source database are marked with `_siphon_deleted = true` in the datalake. The indexer passes this through as the `_deleted` column in the graph database. Both nodes and edges carry this flag.
 
-If we want to avoid deleting the entities immediately because of potential database performance concerns, we can filter the entities that are not marked as deleted at query time and then delete all the deleted entities at once in a deletion job.
+Because the graph tables use the `ReplacingMergeTree` engine, when a row is inserted with `_deleted = true`, the merge process will treat it as a tombstone and remove the row during the next background merge. This handles the physical cleanup automatically at the ClickHouse level.
 
-```sql
-DELETE FROM database_b.<table_name>
-WHERE deleted = true;
-```
+The full deletion strategy is still to be determined, particularly around detecting and propagating deletions from the datalake to the graph, and handling cascading deletes.
 
 ##### Zero-downtime schema changes
 
 **Main PostgreSQL to Lake**
 
-The Knowledge Graph `gkg-indexer` will need to account for schema changes in the main ClickHouse database which we use as a data lake. There are many reasons why the main CLickHouse database tables may change over time; new columns may be added, columns may be renamed or dropped, etc. If the `gkg-indexer` is not aware of the schema changes, it could lead to service interruptions in production due to queries failing.
+The Knowledge Graph indexer needs to account for schema changes in the main ClickHouse database that serves as the datalake. Tables may gain new columns, have columns renamed or dropped, etc. If the indexer's queries reference columns that no longer exist, it will cause failures in production.
 
-We will explicitly define the schema, containing which tables and columns are needed for the Knowledge Graph. For some columns, we will expose additional metadata where needed, such as Integer-to-Enum mappings (for example: issue status). The schema will be in a JSON document, generated by a Ruby script from the current PostgreSQL schema and Rails models.
-
-We will write a CI job that detects schema changes by comparing the existing and a newly generated schema. This ensures that the schema is always up to date with the current version of GitLab. If a drift is detected, replace the current schema file with the new one.
-
-In the Knowledge Graph, we will use this schema file to create the Knowledge Graph ClickHouse tables and build the indexing queries.
+The schema is defined in YAML ontology files. Each node definition specifies which source table and columns to read from, along with metadata like integer-to-enum mappings (for example, work item state: `1 = opened`, `2 = closed`). The ontology is received at runtime, and the indexer derives the necessary graph database migrations from it — adding tables, columns, or modifying schemas as needed. The full orchestration strategy for how these migrations are applied and coordinated across environments is still to be determined.
 
 **Lake to Graph**
 
-The Knowledge Graph schema is going to be declared in the `gkg-indexer` codebase. The schema needs to be versioned and the migrations need to be applied to the Knowledge Graph database.
+The Knowledge Graph schema is declared in the ontology YAML files and loaded by `gkg-server` at runtime. The schema needs to be versioned and the migrations need to be applied to the Knowledge Graph database.
 
-The schema will need to be backward compatible with the previous version until the schema migration is complete for every namespace. A migration will be considered complete when the `schema_version` column is updated to the new version and all the data has been migrated or back-filled to the new schema.
+The schema will need to be backward compatible with the previous version until the schema migration is complete for every namespace. A migration will be considered complete when all the data has been migrated or back-filled to the new schema.
 
 There are multiple type of schema changes we will need to account for:
 
@@ -345,21 +300,21 @@ ALTER TABLE database_b.<table_name> DROP COLUMN <column_name>;
 
 **Major re-structure of an existing entity type**
 
-If we introduce a change to a table that is not backward compatible or may cause downtime, we will use multi-step migration process which will be handled by the `gkg-indexer`.
+If we introduce a change to a table that is not backward compatible or may cause downtime, we will use multi-step migration process which will be handled by the `gkg-server` indexer.
 
 We will start by creating a shadow table with the new schema. This shadow table will be backfilled with the data from the existing table. The previous table will still be available and used to serve queries. Once the shadow table is backfilled, we will `EXCHANGE` the shadow table to the new table name and drop the previous table.
 
 **Initial schema creation**
 
-The initial schema creation can be handled by the `gkg-indexer` or in the CI/CD pipeline via a custom migration tool which will be responsible for creating the schema.
+The initial schema creation can be handled by the `gkg-server` indexer or in the CI/CD pipeline via a custom migration tool which will be responsible for creating the schema.
 
 **Schema updates**
 
-The schema updates will be handled by the `gkg-indexer` or in the CI/CD pipeline via a custom migration tool which will be responsible for applying the schema changes to the database. The indexer will then be responsible for backfilling the data to the new schema on the next indexing job for the namespace.
+The schema updates will be handled by the `gkg-server` indexer or in the CI/CD pipeline via a custom migration tool which will be responsible for applying the schema changes to the database. The indexer will then be responsible for backfilling the data to the new schema on the next indexing job for the namespace.
 
 **Schema update coordination**
 
-When indexing requires a schema update, we need to coordinate the schema update to the `gkg-webserver` so it can refresh its schema cache. We will use NATS KV to coordinate the schema update process. When a migration is complete for a namespace, we will use NATS KV subscriptions from the `gkg-webserver` to invalidate the schema version for the namespace. This will trigger a schema refresh and the subsequent queries will use the new schema version.
+When indexing requires a schema update, we need to coordinate the schema update to the `gkg-server` webserver so it can refresh its schema cache. The webserver receives the ontology and uses it to understand the current graph schema. We will use NATS KV to coordinate the schema update process. When a migration is complete for a namespace, we will use NATS KV subscriptions from the webserver to invalidate the schema version for the namespace. This will trigger a schema refresh and the subsequent queries will use the new schema version.
 
 The system will not perform any breaking action on the schema until all namespaces have been migrated to the latest version.
 
@@ -379,4 +334,4 @@ In contrast, the Rust-based pipeline provides the necessary extensibility and co
 
 - **Monitoring**: The indexer tracks metrics such as processing lag, batch sizes, error rates, and data freshness to ensure the graph database remains current and healthy.
 
-Both strategies leverage ClickHouse's powerful query engine while maintaining the simplicity and debuggability of declarative data transformations. The resulting graph-structured data in ClickHouse serves as the optimized, queryable source for the Knowledge Graph's analysis and insight capabilities.
+The resulting graph-structured data in ClickHouse is what the Knowledge Graph queries at runtime.
