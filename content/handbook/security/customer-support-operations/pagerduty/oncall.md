@@ -2,8 +2,6 @@
 title: 'Oncall'
 description: 'Documentation on Customer Support Operations oncall'
 date: 2026-01-07
-aliases:
-- '/handbook/security/customer-support-operations/workflows/support_operations-on-call/'
 ---
 
 The Customer Support Operations team maintains an on-call rotation for those members focused on Support Operations. This rotation ensures that the support team is always able to deliver support.

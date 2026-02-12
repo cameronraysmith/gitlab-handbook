@@ -2,9 +2,6 @@
 title: 'Groups'
 description: 'Documentation on Zendesk group'
 date: 2025-12-23
-aliases:
-- '/handbook/security/customer-support-operations/docs/groups/'
-- '/handbook/security/customer-support-operations/workflows/groups/'
 ---
 
 This guide covers how to create, edit, and manage Zendesk groups at GitLab. Administrators should review the [Administrator tasks](#administrator-tasks) section.

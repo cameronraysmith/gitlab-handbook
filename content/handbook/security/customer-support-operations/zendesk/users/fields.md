@@ -2,9 +2,6 @@
 title: 'User fields'
 description: 'Documentation on Zendesk user fields'
 date: 2025-12-26
-aliases:
-- '/handbook/security/customer-support-operations/docs/zendesk/user-fields/'
-- '/handbook/security/customer-support-operations/workflows/zendesk/user-fields/'
 ---
 
 This guide covers how to create, edit, and manage Zendesk user fields at GitLab. Administrators should review the [Administrator tasks](#administrator-tasks) section.

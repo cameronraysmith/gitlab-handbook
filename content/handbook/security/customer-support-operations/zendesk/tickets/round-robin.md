@@ -2,9 +2,6 @@
 title: 'Round robin'
 description: 'Documentation on our ticket round robin'
 date: 2025-12-26
-aliases:
-- '/handbook/security/customer-support-operations/docs/zendesk/round-robin/'
-- '/handbook/security/customer-support-operations/workflows/zendesk/round-robin/'
 ---
 
 This guide covers our ticket round robin, an automation system that performs the assignment of tickets based on specific criteria.

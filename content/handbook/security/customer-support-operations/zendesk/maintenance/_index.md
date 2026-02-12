@@ -2,9 +2,6 @@
 title: 'Maintenance'
 description: 'Documentation on Zendesk maintenance'
 date: 2025-12-23
-aliases:
-- '/handbook/security/customer-support-operations/workflows/zendesk/maintenance/'
-- '/handbook/security/customer-support-operations/workflows/annual-review/'
 ---
 
 To maintain healthy environments, there are several maintenance tasks that must be done. While the aim is to always automate these, some cannot be automated and must be done manually from time to time.

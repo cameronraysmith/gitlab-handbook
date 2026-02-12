@@ -2,8 +2,6 @@
 title: 'Incidents'
 description: 'Documentation on incidents'
 date: 2026-01-08
-aliases:
-- '/handbook/security/customer-support-operations/workflows/incidents/'
 ---
 
 This guide explains how Customer Support Operations handles incidents - problems that cannot be resolved within 10 minutes and require structured response procedures.

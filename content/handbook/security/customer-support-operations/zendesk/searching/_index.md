@@ -2,8 +2,6 @@
 title: 'Searching'
 description: 'Documentation on searching within Zendesk'
 date: 2025-12-26
-aliases:
-- '/handbook/security/customer-support-operations/docs/zendesk/searching/'
 ---
 
 This guide provides a reference for searching for items (tickets, users, organizations, etc.) within Zendesk.

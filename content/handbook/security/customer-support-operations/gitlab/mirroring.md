@@ -2,8 +2,6 @@
 title: 'Project mirroring'
 description: 'Documentation on project mirroring'
 date: 2026-01-13
-aliases:
-- '/handbook/security/customer-support-operations/workflows/gitlab/mirroring/'
 ---
 
 This guide covers GitLab repository mirroring setup for Customer Support Operations projects. Mirroring automatically synchronizes changes from source repositories to target repositories, enabling automated backups and multi-repo workflows.

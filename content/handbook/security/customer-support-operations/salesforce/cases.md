@@ -2,8 +2,6 @@
 title: 'Cases'
 description: 'Documentation on Salesforce Cases'
 date: 2026-01-16
-aliases:
-- '/handbook/security/customer-support-operations/docs/zendesk/salesforce_cases/'
 ---
 
 This page documents how Zendesk tickets are synchronized to Salesforce Cases, including the automated workflow, administrator procedures, and troubleshooting guidance.

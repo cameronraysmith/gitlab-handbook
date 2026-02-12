@@ -2,9 +2,6 @@
 title: 'Themes'
 description: 'Documentation on Zendesk themes'
 date: 2025-12-23
-aliases:
-- '/handbook/security/customer-support-operations/docs/zendesk/themes/'
-- '/handbook/security/customer-support-operations/workflows/zendesk/themes/'
 ---
 
 This guide covers how to create, edit, and manage Zendesk themes at GitLab. Administrators should review the [Administrator tasks](#administrator-tasks) section.

@@ -2,8 +2,6 @@
 title: 'Organization deletion'
 description: 'Documentation on organization deletion'
 date: 2025-12-30
-aliases:
-- '/handbook/security/customer-support-operations/docs/zendesk/org-deletion/'
 ---
 
 This page documents how organization deletion occurs within Zendesk.

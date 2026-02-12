@@ -2,8 +2,6 @@
 title: 'Sandbox'
 description: 'Documentation on Zendesk sandboxes'
 date: 2025-12-26
-aliases:
-- '/handbook/security/customer-support-operations/docs/zendesk/sandbox/'
 ---
 
 {{% alert title="Technical Details" color="primary" %}}

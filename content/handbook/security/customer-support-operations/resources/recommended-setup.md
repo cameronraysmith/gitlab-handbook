@@ -2,8 +2,6 @@
 title: 'Recommended setup'
 description: 'Documentation on team recommended setup'
 date: 2026-01-07
-aliases:
-- '/handbook/security/customer-support-operations/docs/recommended-setup/'
 ---
 
 {{% alert title="Note" color="primary" %}}

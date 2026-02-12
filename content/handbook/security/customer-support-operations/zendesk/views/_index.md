@@ -2,9 +2,6 @@
 title: 'Views'
 description: 'Documentation on Zendesk views'
 date: 2025-12-29
-aliases:
-- '/handbook/security/customer-support-operations/docs/zendesk/views/'
-- '/handbook/security/customer-support-operations/workflows/zendesk/views/'
 ---
 
 This guide covers how to create, edit, and manage Zendesk views at GitLab. If you're a support agent looking to modify existing views, see [Changing the fields, grouping, or sorting used in a view](#changing-the-fields-grouping-or-sorting-used-in-a-view). Administrators should review the [Administrator tasks](#administrator-tasks) section.

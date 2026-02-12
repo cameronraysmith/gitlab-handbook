@@ -1,9 +1,5 @@
 ---
 title: GitLab Password Standards
-aliases:
-- /handbook/security/password-standard
-- /handbook/security/standards/password-standard
-note: Do not remove alias due to extensive external use where it cannot be updated.
 toc_hide: true
 controlled_document: true
 tags:

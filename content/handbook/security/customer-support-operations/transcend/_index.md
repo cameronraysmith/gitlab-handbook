@@ -2,10 +2,6 @@
 title: 'Transcend'
 description: 'Documentation on Transcend'
 date: 2026-01-08
-aliases:
-- '/handbook/security/customer-support-operations/docs/transcend/'
-- '/handbook/security/customer-support-operations/docs/gitlab/personal-data-requests/'
-- '/handbook/security/customer-support-operations/workflows/personal-data-requests/'
 ---
 
 ## Undersatanding Transcend

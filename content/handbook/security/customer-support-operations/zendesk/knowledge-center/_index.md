@@ -2,9 +2,6 @@
 title: 'Knowledge center'
 description: 'Documentation on Zendesk knowledge center'
 date: 2025-12-23
-aliases:
-- '/handbook/security/customer-support-operations/docs/zendesk/guide/'
-- '/handbook/security/customer-support-operations/workflows/zendesk/guide/'
 ---
 
 {{% alert title="Technical Details" color="primary" %}}

@@ -2,9 +2,6 @@
 title: 'API'
 description: 'Documentation on Zendesk API'
 date: 2025-12-23
-aliases:
-- '/handbook/security/customer-support-operations/docs/zendesk/api/'
-- '/handbook/security/customer-support-operations/workflows/zendesk/api/'
 ---
 
 ## Understanding Zendesk API

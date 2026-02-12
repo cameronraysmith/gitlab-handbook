@@ -2,8 +2,6 @@
 title: 'Organizations'
 description: 'Documentation on Zendesk organizations'
 date: 2025-12-30
-aliases:
-- '/handbook/security/customer-support-operations/docs/zendesk/organizations/'
 ---
 
 This guide covers how we manage Zendesk organizations at GitLab. Administrators should review the [Administrator tasks](#administrator-tasks) section.

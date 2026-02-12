@@ -2,9 +2,6 @@
 title: 'Articles'
 description: 'Documentation on Zendesk articles'
 date: 2025-12-23
-aliases:
-- '/handbook/security/customer-support-operations/docs/zendesk/articles/'
-- '/handbook/security/customer-support-operations/workflows/zendesk/articles/'
 ---
 
 This guide covers how to create, edit, and manage Zendesk articles at GitLab. If you're a support agent looking for information on managing articles, please see [Global Knowledge Base](/handbook/support/knowledge-base/). Administrators should review the [Administrator tasks](#administrator-tasks) section.

@@ -2,8 +2,6 @@
 title: 'Provisioning'
 description: 'Documentation on Zendesk user provisioning'
 date: 2025-12-26
-aliases:
-- '/handbook/security/customer-support-operations/workflows/zendesk/provisioning/'
 ---
 
 This document details the process for provisioning and deprovisioning agents in Zendesk.

@@ -2,9 +2,6 @@
 title: 'Dev Pulse'
 description: 'Documentation on Dev Pulse'
 date: 2025-12-29
-aliases:
-- '/handbook/security/customer-support-operations/docs/zendesk/dev-pulse/'
-- '/handbook/security/customer-support-operations/workflows/zendesk/dev-pulse/'
 ---
 
 <sup>Introduced via [support-ops-project#970](https://gitlab.com/gitlab-com/support/support-ops/support-ops-project/-/issues/970)</sup>

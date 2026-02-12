@@ -2,8 +2,6 @@
 title: 'Token management'
 description: 'Documentation on token management'
 date: 2026-01-08
-aliases:
-- '/handbook/security/customer-support-operations/workflows/token-rotation/'
 ---
 
 This guide covers token management practices for Customer Support Operations, including token rotation procedures and automated token expiration monitoring.

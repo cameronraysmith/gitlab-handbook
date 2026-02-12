@@ -2,8 +2,6 @@
 title: 'Shared organizations'
 description: 'Documentation on Zendesk shared organizations'
 date: 2025-12-30
-aliases:
-- '/handbook/security/customer-support-operations/workflows/zendesk/shared-organizations/'
 ---
 
 By default, organizations are configured with private ticket visibility - users within an organization can only see and comment on their own tickets, not tickets submitted by other users in the same organization.

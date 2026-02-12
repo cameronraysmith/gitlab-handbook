@@ -2,10 +2,6 @@
 title: 'Slack'
 description: 'Documentation on Slack'
 date: 2026-01-05
-aliases:
-- '/handbook/security/customer-support-operations/docs/slack/'
-- '/handbook/security/customer-support-operations/docs/slack/notify-oncall/'
-- '/handbook/security/customer-support-operations/docs/slack/vbt-slackbot/'
 ---
 
 This guide covers what we manage that uses Slack currently.
@@ -17,7 +13,7 @@ This guide covers what we manage that uses Slack currently.
 - Deployment type: `Ad-hoc`
 - Project: [Notify Oncall](https://gitlab.com/gitlab-support-readiness/slack/notify-oncall)
 - Works for Zendesk US Government only
-  
+
 {{% /alert %}}
 
 ### What is Notify Oncall
@@ -58,7 +54,7 @@ After a peer reviews and approves your MR, you can merge the MR (which will have
 - Deployment type: `Ad-hoc`
 - Project: [Very Breached Ticket Slackbot](https://gitlab.com/gitlab-support-readiness/slack/very-breached-ticket-slackbot)
 - Works for Zendesk Global tickets only
-  
+
 {{% /alert %}}
 
 ### What is the VBT slackbot

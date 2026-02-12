@@ -2,9 +2,6 @@
 title: 'Organization fields'
 description: 'Documentation on Zendesk organization fields'
 date: 2025-12-30
-aliases:
-- '/handbook/security/customer-support-operations/docs/zendesk/org-fields/'
-- '/handbook/security/customer-support-operations/workflows/zendesk/org-fields/'
 ---
 
 This guide covers how to create, edit, and manage Zendesk organization fields at GitLab. Administrators should review the [Administrator tasks](#administrator-tasks) section.

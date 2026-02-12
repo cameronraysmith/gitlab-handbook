@@ -2,17 +2,6 @@
 title: 'Zendesk-Salesforce Sync'
 description: 'Documentation on Zendesk-Salesforce sync'
 date: 2026-01-06
-aliases:
-- '/handbook/security/customer-support-operations/docs/zendesk/zd-sfdc-sync/'
-- '/handbook/security/customer-support-operations/workflows/zendesk/zd-sfdc-sync/'
-- '/handbook/security/customer-support-operations/docs/zendesk/zd-sfdc-sync/'
-- '/handbook/security/customer-support-operations/docs/zendesk-salesforce-sync/'
-- '/handbook/security/customer-support-operations/docs/zendesk-salesforce-sync/change-management/'
-- '/handbook/security/customer-support-operations/docs/zendesk-salesforce-sync/how-it-works/'
-- '/handbook/security/customer-support-operations/docs/zendesk-salesforce-sync/partner-sync/'
-- '/handbook/security/customer-support-operations/docs/zendesk-salesforce-sync/processor/'
-- '/handbook/security/customer-support-operations/docs/zendesk-salesforce-sync/user-sync/'
-- '/handbook/security/customer-support-operations/docs/zendesk-salesforce-sync/troubleshooting/'
 ---
 
 This guide documents the Zendesk-Salesforce Sync, an automated hourly process that synchronizes customer organization and user data from Salesforce (the Single Source of Truth) to Zendesk. This sync ensures accurate support entitlements, proper SLA application, and current customer metadata in Zendesk.

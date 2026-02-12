@@ -2,9 +2,6 @@
 title: 'Deletion schedules'
 description: 'Documentation on Zendesk deletion schedules'
 date: 2025-12-23
-aliases:
-- '/handbook/security/customer-support-operations/docs/zendesk/deletion-schedules/'
-- '/handbook/security/customer-support-operations/workflows/zendesk/deletion-schedules/'
 ---
 
 This guide covers how to create, edit, and manage Zendesk deletion schedules at GitLab. Administrators should review the [Administrator tasks](#administrator-tasks) section.

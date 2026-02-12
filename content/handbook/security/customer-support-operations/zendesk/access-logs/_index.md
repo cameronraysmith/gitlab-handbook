@@ -2,8 +2,6 @@
 title: 'Access logs'
 description: 'Documentation on Zendesk access logs'
 date: 2025-12-23
-aliases:
-- '/handbook/security/customer-support-operations/docs/zendesk/access-logs/'
 ---
 
 This guide covers how to view and manage Zendesk access logs at GitLab. Access logs track read and write events in Zendesk, providing an audit trail of admin and agent actions.

@@ -2,9 +2,6 @@
 title: 'Incident.io'
 description: 'Documentation on Incident.io'
 date: 2025-12-23
-aliases:
-- '/handbook/security/customer-support-operations/docs/incident_io/'
-- '/handbook/security/customer-support-operations/workflows/incident_io/'
 ---
 
 ## Understanding Incident.io

@@ -2,10 +2,6 @@
 title: 'Tickets'
 description: 'Documentation on Zendesk tickets'
 date: 2025-12-26
-aliases:
-- '/handbook/security/customer-support-operations/docs/zendesk/tickets/'
-- '/handbook/security/customer-support-operations/workflows/zendesk/tickets/'
-- '/handbook/security/customer-support-operations/workflows/zendesk/working-tickets/'
 ---
 
 This guide covers ticket management in Zendesk, including ticket statuses, system settings, and common Support Operations workflows.
@@ -113,7 +109,6 @@ These settings are documented here for reference and should rarely be changed.
       You are registered as a CC on this support request ({{ticket.link}}). Reply to this email to add a comment to the request.
 
       {{ticket.comments_formatted}}
-
 
       ```
 

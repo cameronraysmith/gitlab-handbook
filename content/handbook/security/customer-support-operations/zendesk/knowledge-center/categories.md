@@ -2,9 +2,6 @@
 title: 'Categories'
 description: 'Documentation on Zendesk categories'
 date: 2025-12-23
-aliases:
-- '/handbook/security/customer-support-operations/docs/zendesk/help-center-categories/'
-- '/handbook/security/customer-support-operations/workflows/zendesk/help-center-categories/'
 ---
 
 This guide covers how to create, edit, and manage Zendesk categories at GitLab. Administrators should review the [Administrator tasks](#administrator-tasks) section.

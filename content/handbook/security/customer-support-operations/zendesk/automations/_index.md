@@ -2,9 +2,6 @@
 title: 'Automations'
 description: 'Documentation on Zendesk automations'
 date: 2025-12-23
-aliases:
-- '/handbook/security/customer-support-operations/docs/zendesk/automations/'
-- '/handbook/security/customer-support-operations/workflows/zendesk/automations/'
 ---
 
 This guide covers how to create, edit, and manage Zendesk automations at GitLab. Administrators should review the [Administrator tasks](#administrator-tasks) section.

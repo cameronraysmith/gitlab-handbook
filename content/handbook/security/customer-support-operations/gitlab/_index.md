@@ -2,8 +2,6 @@
 title: 'GitLab'
 description: 'Documentation on GitLab'
 date: 2026-01-13
-aliases:
-- '/handbook/security/customer-support-operations/docs/gitlab/'
 ---
 
 ## Namespaces used by Customer Support Operations

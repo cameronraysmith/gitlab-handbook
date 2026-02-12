@@ -2,9 +2,6 @@
 title: 'Workato'
 description: 'Documentation on Workato'
 date: 2026-01-05
-aliases:
-- '/handbook/security/customer-support-operations/docs/workato/'
-- '/handbook/security/customer-support-operations/workflows/workato/'
 ---
 
 This guide covers how to work with Workato at GitLab.

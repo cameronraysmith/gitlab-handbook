@@ -2,8 +2,6 @@
 title: 'Audits'
 description: 'Documentation on Customer Support Operations audits'
 date: 2026-01-05
-aliases:
-- '/handbook/security/customer-support-operations/workflows/audits/'
 ---
 
 ## Understanding audits

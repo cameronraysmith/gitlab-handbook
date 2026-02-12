@@ -1,7 +1,5 @@
 ---
 title: "Product Security Risk Register"
-aliases:
-  - "/handbook/security/product-security/risk-register/"
 description: "The Product Security Risk Register (PSRR) is driven by and follows the STORM process from our Security Risk Team."
 ---
 

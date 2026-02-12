@@ -1,10 +1,7 @@
 ---
 title: 'Criticalities'
 description: 'Documentation on change and system criticalities'
-date: 2026-02-09
-aliases:
-- '/handbook/security/customer-support-operations/change-criticalities/'
-- '/handbook/security/customer-support-operations/docs/system-criticiality/'
+date: 2026-01-07
 ---
 
 ## Change criticalities

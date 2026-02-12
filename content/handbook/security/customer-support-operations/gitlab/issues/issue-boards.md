@@ -2,8 +2,6 @@
 title: 'Issue boards'
 description: 'Documentation on issue boards'
 date: 2026-01-13
-aliases:
-- '/handbook/security/customer-support-operations/docs/gitlab/issue-boards/'
 ---
 
 ## Understanding issue boards

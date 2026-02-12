@@ -2,8 +2,6 @@
 title: Team member licenses
 description: Support Operations policies page for team member licenses
 date: 2026-01-19
-aliases:
-- '/handbook/security/customer-support-operations/docs/team_member_licenses/'
 ---
 
 <sup>*Introduced via [support-team-meta#3335](https://gitlab.com/gitlab-com/support/support-team-meta/-/issues/3335)*</sup>

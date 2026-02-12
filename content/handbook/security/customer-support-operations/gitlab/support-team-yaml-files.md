@@ -2,8 +2,6 @@
 title: 'Support team YAML files'
 description: 'Documentation on Support team YAML files'
 date: 2026-01-13
-aliases:
-- '/handbook/security/customer-support-operations/docs/gitlab/support-team-yaml-files/'
 ---
 
 This guide documents the Support team YAML files - a centralized data source containing team member information used by various Customer Support Operations automation and integrations. These files enable consistent agent data across systems and serve as the source of truth for team structure, skills, schedules, and assignments.
