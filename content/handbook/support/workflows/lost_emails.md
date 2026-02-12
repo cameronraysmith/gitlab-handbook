@@ -30,4 +30,11 @@ Refer to [Making Changes and Taking Actions on a user's behalf](/handbook/suppor
 
 ### Free user
 
-We are unable to take any action for free users who have lost access to all email addresses on their GitLab.com account. Apply the Zendesk macro [`Support::SaaS::GitLab.com::Email::Free user verification code`](https://gitlab.com/gitlab-com/support/zendesk-global/macros/-/blob/master/active/Support/SaaS/GitLab.com/Email/Free%20user%20verification%20code.md) and submit the ticket as `Solved`. Note that the support ticket will be *closed* after applying the macro, removing any opportunity for further response from the user, do not use the macro if you believe further dialogue is needed.
+Free users who have lost access to all email addresses on their GitLab.com account have the following options:
+
+1. **Self-Service (Preferred):** If the user can still log in, direct them to update their email in [Profile Settings](https://gitlab.com/-/user_settings/profile).
+1. **Purchase a Subscription:** Free users may purchase a GitLab subscription to gain access to Priority Support for customer account recovery assistance. However they will still need to pass the [account verification challenge questions](https://internal.gitlab.com/handbook/support/#account-verification-challenge-questions).
+
+If neither option applies, apply the Zendesk macro `Support::SaaS::GitLab.com::Email::Free user verification code` and submit the ticket as `Solved`. Note that this will close the ticket, removing any opportunity for further response from the user, do not use the macro if you believe further dialogue is needed.
+
+**Note:** If a free user raises data subject rights concerns regarding their account data, do not close the ticket. Instead, refer to the [Free User Data Correction Request](https://internal.gitlab.com/handbook/support/workflows/data-subject-requests/#free-user-data-correction-requests) process for additional guidance.
