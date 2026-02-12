@@ -42,12 +42,12 @@ This is the rotation schedule for [FY27 Q1 and Q2](/handbook/finance/#fiscal-yea
 | Sayo Bittencourt   | Pedro Moreira da Silva   |
 | Jason Hung         | Camellia Yang            |
 | Andrew Cummins     | Erhan D'Silva            |
-| Alyssa Trinh       | Austin Regnery           |
+| Nick Leonard       | Austin Regnery           |
 | Chad Lavimoniere   | Torian Parker            |
 | Emily Bauman       | Concho Saez              |
 | Ilonah Pelaez      | Jesse Hoek               |
 | Jeremy Elder       | Michael Moyers           |
-| Michael Fangman    | Nick Leonard             |
+| Michael Fangman    | Alyssa Trinh             |
 | Sam Reiss          | Jaclyn Touchstone        |
 | Jesse Young        | Lina Fowler              |
 | Andrew Bacon       | Libor Vanc               |
