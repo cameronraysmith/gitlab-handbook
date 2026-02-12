@@ -14,3 +14,10 @@ Add a dynamic stats banner to your [GitLab profile README](https://docs.gitlab.c
 The banner displays your contribution statistics and updates automatically each time the banner is loaded.
 
 [Learn how to add the Contributor Stats Banner →](/handbook/marketing/developer-relations/contributor-success/showcase-your-contributions/stats-banner)
+
+### LinkedIn
+
+Your contributions to GitLab are a valuable part of your professional portfolio.
+Please see our guidance for highlighting your open source work on LinkedIn in a way that best represents your experience.
+
+[Learn how to add your contributions to LinkedIn →](/handbook/marketing/developer-relations/contributor-success/showcase-your-contributions/linkedin)
