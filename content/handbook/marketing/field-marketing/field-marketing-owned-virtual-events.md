@@ -589,7 +589,8 @@ PLEASE NOTE: The below instructions are only for virtual workshops. If you are r
 
 - The FMC will update the date in the [GitLab Hosted Zoom Webcasts](https://calendar.google.com/calendar/u/0?cid=Z2l0bGFiLmNvbV8xcXZlNmc4MWRwOTFyOWhldnRrZmQ5cjA5OEBncm91cC5jYWxlbmRhci5nb29nbGUuY29t) calendar invite.
 - The FMC will submit an MR to remove the Webcast listing on the [Events Page](/handbook/marketing/events/#how-to-add-events-to-aboutgitlabcomevents) so we are not promoting an outdated event (FMC will re-submit a new listing in steps further below).
-- The FMC will update the epic details and sub-issue due dates (and issue titles), as well as make the necessary changes to any upcoming asset send dates. If there are any emails scheduled to send, the FMC will ping MOps specifically in those issues to have them unschedule the sends first.
+- The FMC will update the epic details and sub-issue due dates (and issue titles), as well as make the necessary changes to any upcoming asset send dates. 
+- If there are any emails scheduled to send, the FMC will ping MOps specially in those issues to have them unschedule the sends and update email send dates.
 - The FMC will reschedule the Dry Run invite in the [GitLab Hosted Zoom Webcasts](https://calendar.google.com/calendar/u/0?cid=Z2l0bGFiLmNvbV8xcXZlNmc4MWRwOTFyOWhldnRrZmQ5cjA5OEBncm91cC5jYWxlbmRhci5nb29nbGUuY29t) calendar.
 - The FMC will update the `{{my.webcastDate}}` token with the new date.
 - If there are existing registrants in the program, create a [Reschedule Webcast Email sub-issue](https://gitlab.com/gitlab-com/marketing/field-marketing/-/blob/master/.gitlab/issue_templates/request_email_invite.md), either utilizing the template in the folder of your Marketo program titled `z. Cancellation/Reschedule` or request the FMM update copy in the copy doc template (copy example [here](https://docs.google.com/document/d/1j43mf7Lsq2AXoNwiygGAr_laiFzmokNCfMHi7KNLjuA/edit#bookmark=kix.z3zivyrxl4tz)). Triage to MOps and request an urgent send.
@@ -632,6 +633,7 @@ PLEASE NOTE: The below instructions are only for virtual workshops. If you are c
   - If there are program members (registrations), follow the instructions to [close the landing page](/handbook/marketing/field-marketing/#closing-a-marketo-lp). Next, click on the program and view the Summary. Click where it says "Event Partner" and change it to `None`. This will disconnect it from the sync with Zoom.
 - If there are NO program members (registrations) or there are only internal test registrations, FMC to ping MOps with the Marketo program link in the `#mktgops` Slack channel and request the program be deleted (FM does not have access in Marketo to delete programs). Please Note: Once the Marketo program is deleted, the Marketo LP will also be deleted and not accessible by anyone with the registration link.
 - Go to Zoom, delete the webcast program from Zoom and make sure to uncheck `send webinar cancellation email to panelists and registrants` since this is already covered above.
+- If sales-nominated emails were set up, please ping MOps to turn off the sales-nominated email sends.
 
 ## Virtual Workshops
 
