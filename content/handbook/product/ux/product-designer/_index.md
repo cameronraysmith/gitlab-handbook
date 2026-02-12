@@ -34,7 +34,7 @@ As a Product Designer, lead and facilitate idea generation within your teams. Wh
 
 - **Host workshops**: Organize synchronous (e.g., [ThinkBig!](/handbook/product/ux/thinkbig/)) or asynchronous workshops to brainstorm ideas
 - **Engage with counterparts**: Reach out to [sales](/handbook/sales/), [customer success](/handbook/customer-success/), or [marketing](/handbook/marketing/brand-and-product-marketing/design/) counterparts for fresh perspectives
-- **Conduct problem validation research**: Collaborate with PMs and UX Researchers to prioritize a round of [problem validation research](/handbook/product/ux/ux-research/problem-validation-and-methods/)
+- **Conduct problem validation research**: Collaborate with PMs and UX Researchers to prioritize a round of [problem validation research](/handbook/product/ux/experience-research/problem-validation-and-methods/)
 - **Join customer calls**: Participate in customer calls with PMs to hear firsthand how users describe their challenges and workflows
 - **Discover unknown pain points**:
   - Use [Dovetail](/handbook/product/ux/dovetail/) to analyze data and access the research repository
@@ -44,7 +44,7 @@ As a Product Designer, lead and facilitate idea generation within your teams. Wh
 
 #### Understand the space
 
-- **Review existing research**: Investigate the [UX Research Archive](https://gitlab.com/gitlab-org/uxr_insights), [Dovetail](https://dovetailapp.com/), or other data sources. If no relevant research exists, contact your [UX Researcher](/handbook/product/ux/ux-research/how-uxr-team-operates/)
+- **Review existing research**: Investigate the [UX Research Archive](https://gitlab.com/gitlab-org/uxr_insights), [Dovetail](https://dovetailapp.com/), or other data sources. If no relevant research exists, contact your [UX Researcher](/handbook/product/ux/experience-research/how-uxr-team-operates/)
 - **Conduct competitive analysis**: Analyze competitors to understand terminology, functionality, and UX conventions. Adhere to industry standards unless there is a strategic reason for deviation
 - **Create user flows and journey maps**: Develop flows or journey maps to ensure comprehensive understanding of the workflow
 
@@ -76,7 +76,7 @@ Once you have a compelling vision, iteration becomes your delivery strategy. Bre
 - **Use design critiques**: Participate in critiques with other Product Designers for objective feedback and fresh approaches
 - **Partner with Technical Writers**: For substantial UI text changes, collaborate with your group's Technical Writer
 - **Involve your Product Design Manager**: For significant UX changes, include your PDM for broader context and strategic alignment
-- **Design with data, judge with experience**: Validate high-risk directions with users through [UX research](/handbook/product/ux/ux-research/solution-validation-and-methods/). For lower-risk work, gather feedback post-release. Experience-based intuition can inform judgment calls, but that's the exception, not the rule
+- **Design with data, judge with experience**: Validate high-risk directions with users through [UX research](/handbook/product/ux/experience-research/solution-validation-and-methods/). For lower-risk work, gather feedback post-release. Experience-based intuition can inform judgment calls, but that's the exception, not the rule
 - **Use the [design and UI changes checklist](https://docs.gitlab.com/development/contributing/design/#checklist)**: Ensure readability, appearance, and functionality before shipping
 
 **On breaking things down:**
@@ -256,7 +256,7 @@ Achieving sophisticated simplicity reduces friction for accessing basic function
 
 Design must work in all generally available modes, which currently includes light and dark mode. Keep these considerations in mind as you design:
 
-- Light mode is the most used mode preference in the product, the default for Pajamas UI Kit design assets, and the default for [usability tests](/handbook/product/ux/ux-research/usability-testing/#steps-for-conducting-a-usability-test)
+- Light mode is the most used mode preference in the product, the default for Pajamas UI Kit design assets, and the default for [usability tests](/handbook/product/ux/experience-research/usability-testing/#steps-for-conducting-a-usability-test)
 - The [design system](https://design.gitlab.com) provides design tokens and components that work in supported modes
 - Take extra care when mode is a primary factor in customer outcomes
 - Use analytics data to determine which mode should be your primary design focus
@@ -309,7 +309,7 @@ UX Research is a core discipline within Upstream Studios alongside Product Desig
 
 UX Researchers collaborate with Product Managers and Product Designers to ensure research projects are targeted and provide valuable insights.
 
-- **Contact your UX Researcher**: Reach out to your [UX Researcher](/handbook/product/ux/ux-research/how-uxr-team-operates/) to conduct or guide research
+- **Contact your UX Researcher**: Reach out to your [UX Researcher](/handbook/product/ux/experience-research/how-uxr-team-operates/) to conduct or guide research
 - **Document findings**: Ensure research findings are documented according to established processes
 
 ## Socializing your work

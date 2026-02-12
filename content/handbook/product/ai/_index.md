@@ -13,14 +13,14 @@ This page serves as a resource for team members looking for information about wo
 ## Design and UX research for AI features
 
 * [Pajamas AI guidelines](https://design.gitlab.com/usability/ai-human-interaction/): How to design the user experience for AI features. Includes design patterns and guidelines.
-* [UX research in AI space](/handbook/product/ux/ux-research/research-in-the-ai-space/): Helps team members evaluate the usefullness and usability of AI features.
+* [UX research in AI space](/handbook/product/ux/experience-research/research-in-the-ai-space/): Helps team members evaluate the usefullness and usability of AI features.
 * [UX maturity guidelines](/handbook/product/ai/ux-maturity/): Suggested UX validation to move up in AI feature maturity.
 
 ## Evaluating Quality of AI features
 
 * The AI Framework team has [guidance](https://docs.gitlab.com/development/ai_features/ai_feature_development_playbook/) for developing, testing, and evaluating your AI-powered feature.
-* The UX Research team maintains a [usability evaluation and scoring process](/handbook/product/ux/ux-research/research-in-the-ai-space/#ai-user-experience-metrics-pilot) to ensure ease of use.
-* For fast, qualitative feedback on AI response quality, as well as to get an idea of what kinds of prompts users write, you can run a [UX Chat Bash](/handbook/product/ux/ux-research/ux-bash/).
+* The UX Research team maintains a [usability evaluation and scoring process](/handbook/product/ux/experience-research/research-in-the-ai-space/#ai-user-experience-survey-pilot) to ensure ease of use.
+* For fast, qualitative feedback on AI response quality, as well as to get an idea of what kinds of prompts users write, you can run a [UX Chat Bash](/handbook/product/ux/experience-research/ux-bash/).
 
 ## Special considerations for AI features
 

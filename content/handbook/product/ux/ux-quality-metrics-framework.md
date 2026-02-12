@@ -79,7 +79,7 @@ Validate whether to build this before investing in detailed design. Test rough i
 
 Test concepts as soon as you have a rough description or sketch. Coordinate with UX Research to run the appropriate method for your needs. Re-test after major pivots.
 
-- [Rapid Validations](/handbook/product/ux/ux-research/rapid-validations/) for quick turn around on 1-2 ideas - 2 weeks turnaround time
+- [Rapid Validations](/handbook/product/ux/experience-research/rapid-validations/) for quick turn around on 1-2 ideas - 2 weeks turnaround time
 - Concept interviews for deep dives - 3-4 weeks
 - Desirability studies, e.g. Kano for assessing 3-5 ideas - 2-3 weeks
 
@@ -108,9 +108,9 @@ Validate how to build this before investing in development. Test with higher-fid
 
 Test designs once you have a clickable prototype. Coordinate with UX Research to run the appropriate method for your needs. Re-test after significant design changes. Plan 1-2 rounds of iteration based on findings.
 
-- [Rapid Validations](/handbook/product/ux/ux-research/rapid-validations/) for quick turn around on 1-2 designs - 2 weeks turnaround time
+- [Rapid Validations](/handbook/product/ux/experience-research/rapid-validations/) for quick turn around on 1-2 designs - 2 weeks turnaround time
 - Moderated usability testing for deeper dives - 3-4 weeks
-- [Unmoderated usability testing](/handbook/product/ux/ux-research/unmoderated-testing/) for self-explanatory designs - 1-2 weeks (can self-serve with tools)
+- [Unmoderated usability testing](/handbook/product/ux/experience-research/unmoderated-testing/) for self-explanatory designs - 1-2 weeks (can self-serve with tools)
 - [Heuristic evaluation](/handbook/product/ux/heuristics/) / [UX Scorecards](/handbook/product/ux/ux-scorecards/) for speed and when lack of access to users - varies (can be done by PD/Research)
 
 #### Proceed to Development When Both Conditions Are Met
@@ -151,7 +151,7 @@ Metric tiers for B2B systems:
 | Visual Appeal | How visually attractive do users find the product interface? | A visually appealing interface creates a positive user experience and contributes to product perception. | "The GitLab interface is visually appealing." (1=Strongly Disagree; 2=Disagree; 3=Neither agree nor disagree; 4=Agree; 5=Strongly Agree) | Excellent: ≥ 4<br><br>Good: ≥ 3.5<br><br>Needs improvement: < 3 |
 | Consistency | Is the design consistent across different parts of the product? | Inconsistency disrupts user workflows and creates friction by making the product harder to predict and use. | "There is too much inconsistency in GitLab." (1=Strongly Disagree; 2=Disagree; 3=Neither agree nor disagree; 4=Agree; 5=Strongly Agree) | Excellent: ≥ 4<br><br>Good: ≥ 3.5<br><br>Needs improvement: < 3 |
 
-*For more inspiration on metrics for AI, see [this handbook page](/handbook/product/ux/ux-research/research-in-the-ai-space/)*
+*For more inspiration on metrics for AI, see [this handbook page](/handbook/product/ux/experience-research/research-in-the-ai-space/)*
 
 🔴 = Must measure for all features
 
@@ -169,7 +169,7 @@ Coordinate with UX Research to run the appropriate method for your needs.
 
 - [USAT+ Survey](/handbook/product/ux/performance-indicators/usat-plus/) for overall product perception - quarterly turnover time (managed by UX Research)
 - Follow-up interviews - 2-3 weeks (for example: you can contact users who opted in via USAT+)
-- [Longitudinal studies](/handbook/product/ux/ux-research/longitudinal-studies/) - 4-12 weeks
+- [Longitudinal studies](/handbook/product/ux/experience-research/longitudinal-studies/) - 4-12 weeks
 
 ##### Contextual metrics
 

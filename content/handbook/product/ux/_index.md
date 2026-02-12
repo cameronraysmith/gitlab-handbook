@@ -20,7 +20,7 @@ Product Designers are strategic partners in the product development process, wor
 
 UX Researchers validate hypotheses before teams commit to direction, not after building has started. Through continuous discovery and strategic insight, research drives what we build and shapes how the entire company approaches decision-making.
 
-[Learn more about UX Research →](/handbook/product/ux/ux-research/)
+[Learn more about UX Research →](/handbook/product/ux/experience-research/)
 
 ### Technical Writing
 

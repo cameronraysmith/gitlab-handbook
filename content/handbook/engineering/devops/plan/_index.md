@@ -474,7 +474,7 @@ After the quad decides the work item architecture is suitable, the Product Desig
 
 ##### Research Process for Work Items
 
-We use the methods and tools in the [UX Research handbook](/handbook/product/ux/ux-research/).
+We use the methods and tools in the [UX Research handbook](/handbook/product/ux/experience-research/).
 
 In addition to these, we're working on gaining an efficiency bonus by using a common screener and building a mini-database of qualified participants aligned to our research needs.
 

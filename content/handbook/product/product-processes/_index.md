@@ -436,7 +436,7 @@ changes quickly in the future so we try to avoid complex code, complex data stru
 - It is orthogonal to other features (prevents overlap with current and future features).
 - The requirements are clear.
 - It can be achieved within the scheduled milestone. Larger issues should be split up, so that individual steps can be achieved within a single milestone.
-- Refer to [research participant gratuities](/handbook/product/ux/ux-research-coordination/participation-gratuities/) section to understand [if your study qualifies for incentive distribution](/handbook/product/ux/ux-research-coordination/participation-gratuities/).
+- Refer to [research participant gratuities](/handbook/product/ux/research-operations/participation-gratuities/) section to understand [if your study qualifies for incentive distribution](/handbook/product/ux/research-operations/participation-gratuities/).
 
 We schedule a prioritized issue by assigning it a milestone; for more on this see
 Planning a Future Release.
@@ -1078,7 +1078,7 @@ You can find some additional guidance on conducting Customer Discovery Meetings 
 
 #### Sourcing customers
 
-PMs should also feel free to collect and evaluate customer feedback independently. Looking at [existing](/handbook/product/ux/ux-research/finding-existing-research/)
+PMs should also feel free to collect and evaluate customer feedback independently. Looking at [existing](/handbook/product/ux/experience-research/finding-existing-research/)
 research can yield helpful
 themes as well as potential customers to contact. You can use the following techniques to source customers directly:
 
@@ -1126,7 +1126,7 @@ via the publication website or LinkedIn is a good way to engage.
 You're able to request a [LinkedIn Recruiter license](/handbook/hiring). This [Unfiltered video](https://youtu.be/rc2IX1e2sQ8) and [slide deck](https://docs.google.com/presentation/d/1LI9qXLRQSnikPiHztDQBapGrDn5Nimsf-K8g1r3j9Do/edit#slide=id.g29a70c6c35_0_68) provide an overview on how to use LinkedIn Recruiter to source participants for your study.
 
 If you've tried these tactics and are still having challenges getting the customer feedback you need, connect with your manager for support and
-then consider leveraging the [UX Research team](/handbook/product/ux/ux-research/problem-validation-single-stage-group/).
+then consider leveraging the [UX Research team](/handbook/product/ux/experience-research/problem-validation-single-stage-group/).
 Additionally, you can connect with Product Operations directly or by attending Product Operations Office Hours for troubleshooting support.
 
 **Non-users** are often more important than GitLab users. They can provide the necessary critical view to come up with
@@ -1324,7 +1324,7 @@ When we speak to users directly during this workflow, we must be mindful of [Pro
 1. Draft an email that you'll send to users. Example copy is below. You can re-phrase things as you wish but make sure you still cover the same points as the example.
 1. **BE ON TIME TO YOUR CALL**. Better yet, be 2 minutes early. Be ready to coach people through getting Zoom to work properly. Make sure everyone on the call introduces themselves.
 1. If people have agreed to recording, still ask them once again if it's OK if you record before turning it on. Obviously, do not record people who did not give consent.
-1. See our training materials on [facilitating user interviews](/handbook/product/ux/ux-research/facilitating-user-interviews/).
+1. See our training materials on [facilitating user interviews](/handbook/product/ux/experience-research/facilitating-user-interviews/).
 
 **Example email copy**:
 
