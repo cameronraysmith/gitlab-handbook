@@ -329,7 +329,8 @@ For all other event types (including in-person workshops), please see instructio
 
 - FMC to update the new date(s) in the Allocadia sub-category and adjust the forecasted amount (if over the prepaid $5k threshold and if the new date falls in a new month).
 - The FMC will update the date(s) in the appropriate Google calendar for the event invite.
-- The FMC will update the epic details and sub-issue due dates (and issue titles), as well as make the necessary changes to any upcoming asset send dates. If there are any emails scheduled to send, the FMC will ping MOps specially in those issues to have them unschedule the sends first.
+- The FMC will update the epic details and sub-issue due dates (and issue titles), as well as make the necessary changes to any upcoming asset send dates. 
+- If there are any emails scheduled to send, the FMC will ping MOps specially in those issues to have them unschedule the sends and update email send dates.
 - The FMC will re-open the Marketo LP issue and request the date be changed in the LP. This will most likely change the LP URL as well, in which case, the FMC will update the LP link in the epic and notify the FMM of the changed link (to communicate to the sales team).
 - The FMC will follow [these instructions](/handbook/marketing/digital-experience/decap-cms/#events) to update the date of the event on the [Events Page](https://about.gitlab.com/events/) (if applicable).
 - Allocadia: FMC to change the ISO date in the SFDC campaign name to the new start date.
@@ -360,8 +361,7 @@ For all other event types (including in-person workshops), please see instructio
 - Marketo: Add `[CANCELED]` to the program name. Deactivate any [activated smart campaigns](/handbook/marketing/marketing-operations/campaigns-and-programs/#step-4-activate-marketo-smart-campaigns).
   - If there are NO program members (registrations) or there are only internal test registrations, go to the `Salesforce campaign sync` field and click on the linked campaign, select `None` from the dropdown and click `Save.` This removes the SFDC and Marketo sync for the program.
   - If there are program members (registrations), follow the instructions to [close the landing page](/handbook/marketing/field-marketing/#closing-a-marketo-lp). No additional action is required.
-- If there are NO program members (registrations) or there are only internal test registrations, FMC to ping MOps with the Marketo program link in the `#mktgops` Slack channel and request the program be deleted (FM does not have access in Marketo to delete programs). Please Note: Once the Marketo program is deleted, the Marketo LP will also be deleted and not accessible by anyone with the registration link.
-  - If there are program members (registrations), do not delete the program.
+- If sales-nominated emails were set up, please ping MOps to turn off the sales-nominated email sends.
 
 ### Process to Close Marketo Landing Pages and Landing Page Forms
 
