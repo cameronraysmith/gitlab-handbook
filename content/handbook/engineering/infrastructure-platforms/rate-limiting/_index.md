@@ -11,7 +11,7 @@ Rate limited requests will return a `429 - Too Many Requests` response.
 
 ## Processes
 
-- Changes to rate limits require a [Change Request](../change-management.md/#change-request-workflows).
+- Changes to rate limits require a [Change Request](../change-management/#change-request-workflows).
 - Request assistance for a user's rate limiting settings with [this issue template](https://gitlab.com/gitlab-com/gl-infra/production-engineering/-/issues/new?issuable_template=request-rate-limiting).
 - For internal teams seeking a bypass, please refer to the [Rate Limit Bypass Policy](/handbook/engineering/infrastructure-platforms/rate-limiting/bypass-policy/).
 
@@ -187,7 +187,7 @@ For a full list of conditions where the header will be applied, see [this config
 
 Our [Cloudflare runbook](https://gitlab.com/gitlab-com/runbooks/-/blob/master/docs/cloudflare/) contains more detail on configuring this layer of our infrastructure.
 
-Changes to Cloudflare rate limits require a [Change Request](../change-management.md/#change-request-workflows), and should
+Changes to Cloudflare rate limits require a [Change Request](../change-management/#change-request-workflows), and should
 be discussed with the [Production Engineering::Networking & Incident Management](https://gitlab.com/gitlab-com/gl-infra/production-engineering/-/issues/new?issuable_template=request-rate-limiting) SRE team before implementing.
 
 ### HAProxy
