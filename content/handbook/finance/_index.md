@@ -75,7 +75,7 @@ If you need this information but cannot find it in your shared vaults, check wit
 ### Fiscal Year
 
 A fiscal year is a one-year period that corporations use for accounting and budgeting.
-GitLab's Fiscal Year runs from February 1 to January 31. The fiscal year naming correlates to the ending month of the given fiscal year, for example FY26 is GitLab's fiscal year running February 1, 2025 to January 31, 2026.
+GitLab's Fiscal Year runs from February 1 to January 31. The fiscal year naming correlates to the ending month of the given fiscal year, for example FY27 is GitLab's fiscal year running February 1, 2026 to January 31, 2027.
 
 - Q1: February 1 through April 30
 - Q2: May 1 through July 31
@@ -84,10 +84,10 @@ GitLab's Fiscal Year runs from February 1 to January 31. The fiscal year naming 
 
 | Fiscal Year | Calendar Year |
 | ----------- | ------------- |
-| FY26-Q1 | 2025-02-01 to 2025-04-30 |
-| FY26-Q2 | 2025-05-01 to 2025-07-31 |
-| FY26-Q3 | 2025-08-01 to 2025-10-31 |
-| FY26-Q4 | 2025-11-01 to 2026-01-31 |
+| FY27-Q1 | 2026-02-01 to 2026-04-30 |
+| FY27-Q2 | 2026-05-01 to 2026-07-31 |
+| FY27-Q3 | 2026-08-01 to 2026-10-31 |
+| FY27-Q4 | 2026-11-01 to 2027-01-31 |
 
 Refer to our [writing style guidelines](/handbook/communication/#writing-style-guidelines) for proper use of date formats.
 
