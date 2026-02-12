@@ -251,7 +251,7 @@ end
 **Data flow:** The diagram below shows the final architecture after cleanup is complete:
 
 ```mermaid
-flowchart BTgg
+flowchart BT
     subgraph APIs["Public APIs"]
         REST["REST API v4"]
         GraphQL["GraphQL API"]
@@ -260,6 +260,7 @@ flowchart BTgg
     subgraph Adapters["Adapter Layer"]
         EpicPresenter["Epic Presenter<br/>(transforms work item to epic)"]
         LegacyServices["LegacyEpics Services<br/>(transforms params)"]
+        WorkItemFinder["Work Item Finder"]
     end
 
     WorkItemServices["Work Item Services<br/>(source of truth)"]
