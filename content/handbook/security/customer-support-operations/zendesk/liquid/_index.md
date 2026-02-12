@@ -2,8 +2,6 @@
 title: 'Liquid language'
 description: 'Documentation on Zendesk liquid language'
 date: 2025-12-23
-aliases:
-- '/handbook/security/customer-support-operations/docs/zendesk/liquid/'
 ---
 
 This guide provides a reference for using Liquid templating language in Zendesk. Liquid enables dynamic content in triggers, automations, and themes. This page covers common variables, functions, and practical examples.

@@ -2,9 +2,6 @@
 title: 'Webhooks'
 description: 'Documentation on Zendesk webhooks'
 date: 2025-12-29
-aliases:
-- '/handbook/security/customer-support-operations/docs/zendesk/webhooks/'
-- '/handbook/security/customer-support-operations/workflows/zendesk/webhooks/'
 ---
 
 This guide covers how to create, edit, and manage Zendesk webhooks at GitLab. Administrators should review the [Administrator tasks](#administrator-tasks) section.

@@ -2,9 +2,6 @@
 title: 'SLA Policies'
 description: 'Operations documentation page for Zendesk SLA Policies'
 date: 2025-12-26
-aliases:
-- '/handbook/security/customer-support-operations/docs/zendesk/slas/'
-- '/handbook/security/customer-support-operations/workflows/zendesk/slas/'
 ---
 
 This guide covers how to create, edit, and manage Zendesk SLA policies at GitLab. Administrators should review the [Administrator tasks](#administrator-tasks) section.

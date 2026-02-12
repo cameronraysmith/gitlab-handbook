@@ -2,9 +2,6 @@
 title: 'Triggers'
 description: 'Documentation on Zendesk triggers'
 date: 2025-12-26
-aliases:
-- '/handbook/security/customer-support-operations/docs/zendesk/triggers/'
-- '/handbook/security/customer-support-operations/workflows/zendesk/triggers/'
 ---
 
 This guide covers how to create, edit, and manage Zendesk triggers at GitLab. Administrators should review the [Administrator tasks](#administrator-tasks) section.

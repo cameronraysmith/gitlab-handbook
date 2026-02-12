@@ -1,10 +1,7 @@
 ---
 title: 'Sections'
 description: 'Documentation on Zendesk sections'
-date: 2026-02-10
-aliases:
-- '/handbook/security/customer-support-operations/docs/zendesk/help-center-sections/'
-- '/handbook/security/customer-support-operations/workflows/zendesk/help-center-sections/'
+date: 2025-12-23
 ---
 
 This guide covers how to create, edit, and manage Zendesk sections at GitLab. Administrators should review the [Administrator tasks](#administrator-tasks) section.

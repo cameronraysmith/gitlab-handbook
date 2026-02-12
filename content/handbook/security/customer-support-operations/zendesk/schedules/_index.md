@@ -2,9 +2,6 @@
 title: 'Schedules'
 description: 'Documentation on Zendesk schedules'
 date: 2025-12-26
-aliases:
-- '/handbook/security/customer-support-operations/docs/zendesk/schedules/'
-- '/handbook/security/customer-support-operations/workflows/zendesk/schedules/'
 ---
 
 This guide covers how to create, edit, and manage Zendesk schedules at GitLab. Administrators should review the [Administrator tasks](#administrator-tasks) section.

@@ -1,8 +1,6 @@
 ---
 title: Handling unintended vulnerability disclosures
 summary: The runbook for handling different scenarios of unintended vulnerability disclosures.
-aliases:
-  - "/handbook/security/product-security/security-platforms-architecture/application-security/runbooks/unintended-vuln-disclosure/"
 ---
 
 ## Summary

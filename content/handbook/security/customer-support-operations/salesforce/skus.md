@@ -2,9 +2,6 @@
 title: 'SKU mapping'
 description: 'Documentation on Salesforce SKU mapping'
 date: 2026-01-05
-aliases:
-- '/handbook/security/customer-support-operations/docs/salesforce/skus/'
-- '/handbook/security/customer-support-operations/workflows/salesforce/skus/'
 ---
 
 This guide covers how to create, edit, and manage SKU mappings at GitLab. Administrators should review the [Administrator tasks](#administrator-tasks) section.

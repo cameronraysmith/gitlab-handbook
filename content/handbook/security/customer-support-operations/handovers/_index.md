@@ -2,8 +2,6 @@
 title: 'Handovers'
 description: 'Documentation on team handovers'
 date: 2026-01-08
-aliases:
-- '/handbook/security/customer-support-operations/workflows/handover-procedures/'
 ---
 
 To work and communicate effectively as a world-wide team, it is important we perform handovers between the 3 regions.

@@ -2,8 +2,6 @@
 title: 'Working merge requests'
 description: 'Documentation on working merge requests'
 date: 2026-01-13
-aliases:
-- '/handbook/security/customer-support-operations/workflows/gitlab/working-mrs/'
 ---
 
 This guide explains how to create, review, and merge requests (MRs) for Customer Support Operations projects. Following these practices ensures code quality, maintains security standards, and enables collaborative development across the team.

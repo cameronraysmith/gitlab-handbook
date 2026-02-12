@@ -1,8 +1,6 @@
 ---
 title: "PSIRT Case Lifecycle"
 description: Description of how PSIRT will manage cases
-aliases:
-  - "/handbook/security/product-security/security-platforms-architecture/application-security/runbooks/psirt-case-lifecycle/"
 ---
 Last updated: December 3, 2025
 

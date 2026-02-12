@@ -2,9 +2,6 @@
 title: 'Macros'
 description: 'Documentation on Zendesk macros'
 date: 2025-12-23
-aliases:
-- '/handbook/security/customer-support-operations/docs/zendesk/macros/'
-- '/handbook/security/customer-support-operations/workflows/zendesk/macros/'
 ---
 
 This guide covers how to create, edit, and manage Zendesk macros at GitLab. If you're a support agent looking to create a simple macro, see [Creating a macro as a non-admin](#creating-a-macro-as-a-non-admin). Administrators should review the [Administrator tasks](#administrator-tasks) section.

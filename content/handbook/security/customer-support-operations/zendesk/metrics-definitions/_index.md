@@ -2,8 +2,6 @@
 title: 'Metrics definitions'
 description: 'Documentation on Zendesk metrics definitions'
 date: 2025-12-23
-aliases:
-- '/handbook/security/customer-support-operations/docs/zendesk/metrics-definitions/'
 ---
 
 This guide defines common Zendesk ticket metrics. These metrics track ticket lifecycle timing and are used in SLA policies, reporting, and performance measurement.

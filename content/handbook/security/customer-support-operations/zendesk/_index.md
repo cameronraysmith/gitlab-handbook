@@ -2,8 +2,6 @@
 title: 'Zendesk'
 description: 'Documentation on Zendesk'
 date: 2026-01-05
-aliases:
-- '/handbook/security/customer-support-operations/docs/zendesk/'
 ---
 
 ## Instances

@@ -2,8 +2,6 @@
 title: 'Account merges'
 description: 'Documentation on Salesforce account merges'
 date: 2026-01-05
-aliases:
-- '/handbook/security/customer-support-operations/workflows/salesforce/account-merges/'
 ---
 
 This page is intended to provide guidance for when you must review a Salesforce (SFDC) customer account merge request. To ensure that Zendesk is kept up to date with the correct details about our customers and to ensure that we provide a consistent support experience even when changes are being made to customer accounts by Sales, we have created a process to review these requests. An example of such a request can be found [here](https://gitlab.com/gitlab-com/sales-team/field-operations/sales-operations/-/issues/4026).

@@ -2,9 +2,6 @@
 title: 'Dynamic content'
 description: 'Documentation on Zendesk dynamic content'
 date: 2025-12-23
-aliases:
-- '/handbook/security/customer-support-operations/docs/zendesk/dynamic-content/'
-- '/handbook/security/customer-support-operations/workflows/zendesk/dynamic-content/'
 ---
 
 This guide covers how to create, edit, and manage Zendesk dynamic content at GitLab (only used on Zendesk Global). Administrators should review the [Administrator tasks](#administrator-tasks) section.

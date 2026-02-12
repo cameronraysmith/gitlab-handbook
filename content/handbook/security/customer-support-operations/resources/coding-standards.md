@@ -2,8 +2,6 @@
 title: 'Coding standards'
 description: 'Documentation on team coding standards'
 date: 2026-01-07
-aliases:
-- '/handbook/security/customer-support-operations/coding-standards/'
 ---
 
 

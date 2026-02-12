@@ -2,9 +2,6 @@
 title: 'Ticket processor'
 description: 'Documentation on Zendesk ticket processor'
 date: 2025-12-26
-aliases:
-- '/handbook/security/customer-support-operations/docs/zendesk/ticket-processor/'
-- '/handbook/security/customer-support-operations/workflows/zendesk/ticket-processor/'
 ---
 
 This guide covers the Zendesk ticket processor, an automation system that performs custom actions on tickets based on specific triggers. It documents available processor types and how to create, modify, and remove processor items.

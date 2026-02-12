@@ -2,9 +2,6 @@
 title: 'User segments'
 description: 'Documentation on Zendesk user segments'
 date: 2025-12-23
-aliases:
-- '/handbook/security/customer-support-operations/docs/zendesk/help-center-user-segments/'
-- '/handbook/security/customer-support-operations/workflows/zendesk/help-center-user-segments/'
 ---
 
 This guide covers how to create, edit, and manage Zendesk help center user segments at GitLab. Administrators should review the [Administrator tasks](#administrator-tasks) section.

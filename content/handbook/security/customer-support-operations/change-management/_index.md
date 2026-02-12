@@ -2,8 +2,6 @@
 title: 'Change management'
 description: 'Documentation on change management'
 date: 2026-01-07
-aliases:
-- '/handbook/security/customer-support-operations/workflows/change-management/'
 ---
 
 This guide explains how Customer Support Operations manages and deploys changes to our systems. We use four deployment types to categorize changes based on the item being modified, which determines when and how changes are deployed.

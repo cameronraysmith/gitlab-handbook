@@ -2,9 +2,6 @@
 title: 'Agents'
 description: 'Documentation on Zendesk agents'
 date: 2025-12-26
-aliases:
-- '/handbook/security/customer-support-operations/docs/zendesk/agents/'
-- '/handbook/security/customer-support-operations/workflows/zendesk/agent-sync/'
 ---
 
 This guide covers Zendesk agent management at GitLab, including the automated agent sync process and manual agent administration. The agent sync automatically maintains agent metadata from GitLab's team data, while manual processes are used for provisioning and special cases.

@@ -2,9 +2,6 @@
 title: 'Roles'
 description: 'Documentation on Zendesk user roles'
 date: 2025-12-26
-aliases:
-- '/handbook/security/customer-support-operations/docs/zendesk/roles/'
-- '/handbook/security/customer-support-operations/workflows/zendesk/roles/'
 ---
 
 This guide covers how to create, edit, and manage Zendesk user roles at GitLab. Administrators should review the [Administrator tasks](#administrator-tasks) section.

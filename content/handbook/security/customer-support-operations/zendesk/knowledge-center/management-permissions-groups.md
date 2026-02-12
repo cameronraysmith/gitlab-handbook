@@ -2,9 +2,6 @@
 title: 'Management permission groups'
 description: 'Documentation on Zendesk management permission groups'
 date: 2025-12-23
-aliases:
-- '/handbook/security/customer-support-operations/docs/zendesk/help-center-management-permissions-groups/'
-- '/handbook/security/customer-support-operations/workflows/zendesk/help-center-management-permissions-groups/'
 ---
 
 This guide covers how to create, edit, and manage Zendesk help center management permission groups at GitLab. Administrators should review the [Administrator tasks](#administrator-tasks) section.

@@ -1,7 +1,5 @@
 ---
 title: "Verifying Security Fixes"
-aliases:
-  - "/handbook/security/product-security/security-platforms-architecture/application-security/runbooks/verifying-security-fixes/"
 ---
 
 The review of a fix by an application security engineer is triggered by the engineer implementing the fix. The security engineer that triaged the vulnerability report is responsible for validating the merge request involving the fix. As the engineer engaging in the verification, these are the steps that should be followed:

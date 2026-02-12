@@ -2,8 +2,6 @@
 title: 'Tags'
 description: 'Documentation on Zendesk tags'
 date: 2025-12-29
-aliases:
-- '/handbook/security/customer-support-operations/docs/zendesk/tags/'
 ---
 
 This guide covers how to create and use Zendesk tags at GitLab.

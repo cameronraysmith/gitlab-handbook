@@ -2,8 +2,6 @@
 title: 'Organization association'
 description: 'Documentation on Zendesk organization association'
 date: 2025-12-30
-aliases:
-- '/handbook/security/customer-support-operations/workflows/zendesk/user-association/'
 ---
 
 This guide covers how we perform organization association at GitLab.

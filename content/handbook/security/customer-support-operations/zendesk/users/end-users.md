@@ -2,9 +2,6 @@
 title: 'End-users'
 description: 'Documentation on Zendesk end-users'
 date: 2025-12-26
-aliases:
-- '/handbook/security/customer-support-operations/docs/zendesk/end-users/'
-- '/handbook/security/customer-support-operations/workflows/zendesk/end-users/'
 ---
 
 This guide covers how to create, edit, and manage Zendesk end-users at GitLab. It also covers the end-user settings in Zendesk. Administrators should review the [Administrator tasks](#administrator-tasks) section.

@@ -2,9 +2,6 @@
 title: 'Ticket forms'
 description: 'Documentation on Zendesk ticket forms'
 date: 2025-12-26
-aliases:
-- '/handbook/security/customer-support-operations/docs/zendesk/forms/'
-- '/handbook/security/customer-support-operations/workflows/zendesk/forms/'
 ---
 
 This guide covers how to create, edit, and manage Zendesk ticket forms at GitLab. Administrators should review the [Administrator tasks](#administrator-tasks) section.

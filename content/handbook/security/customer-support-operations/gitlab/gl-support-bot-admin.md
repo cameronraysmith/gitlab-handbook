@@ -2,8 +2,6 @@
 title: 'gl-support-bot-admin'
 description: 'Documentation on gl-support-bot-admin'
 date: 2026-01-13
-aliases:
-- '/handbook/security/customer-support-operations/docs/gitlab/gl-support-bot-admin/'
 ---
 
 ## Understanding gl-support-bot

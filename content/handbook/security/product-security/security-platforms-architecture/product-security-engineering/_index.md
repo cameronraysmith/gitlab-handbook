@@ -1,8 +1,6 @@
 ---
 title: "Product Security Engineering"
 description: "Product Security Engineering Team Charter"
-aliases:
-  - "/handbook/security/product-security/product-security-engineering/"
 ---
 
 ## Mission Statement

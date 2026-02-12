@@ -2,9 +2,6 @@
 title: 'Ticket fields'
 description: 'Documentation on Zendesk ticket fields'
 date: 2025-12-26
-aliases:
-- '/handbook/security/customer-support-operations/docs/zendesk/ticket-fields/'
-- '/handbook/security/customer-support-operations/workflows/zendesk/ticket-fields/'
 ---
 
 This guide covers how to create, edit, and manage Zendesk ticket fields at GitLab. Administrators should review the [Administrator tasks](#administrator-tasks) section.

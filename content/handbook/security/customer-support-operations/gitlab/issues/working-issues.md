@@ -2,8 +2,6 @@
 title: 'Working issues'
 description: 'Documentation on working issues'
 date: 2026-01-13
-aliases:
-- '/handbook/security/customer-support-operations/workflows/gitlab/working-issues/'
 ---
 
 This page documents the workflow for working issues in the Customer Support Operations team. It covers the stages an issue progresses through from creation to completion, including triage, planning, development, validation, and implementation.

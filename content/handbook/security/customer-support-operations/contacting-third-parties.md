@@ -2,8 +2,6 @@
 title: 'Contacting third parties'
 description: 'Documentation on contacting third parties'
 date: 2026-01-07
-aliases:
-- '/handbook/security/customer-support-operations/workflows/contacting-third-parties/'
 ---
 
 Several of the systems we manage are made by third-parties. Sometimes, we encounter issues specific to these third-party applications that cannot be fully resolved internally. In such scenarios, the Customer Support Operations team will need to contact the application's support system.

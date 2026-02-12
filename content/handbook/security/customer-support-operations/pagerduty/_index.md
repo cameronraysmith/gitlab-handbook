@@ -2,9 +2,6 @@
 title: 'Pagerduty'
 description: 'Documentation on Pagerduty'
 date: 2026-01-07
-aliases:
-- '/handbook/security/customer-support-operations/docs/pagerduty/'
-- '/handbook/security/customer-support-operations/workflows/pagerduty/'
 ---
 
 This guide covers how Customer Support Operations works with and uses with Pagerduty at GitLab.

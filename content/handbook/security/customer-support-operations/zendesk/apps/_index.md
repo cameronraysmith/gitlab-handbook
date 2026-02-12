@@ -2,9 +2,6 @@
 title: 'Apps'
 description: 'Documentation on Zendesk apps'
 date: 2025-12-23
-aliases:
-- '/handbook/security/customer-support-operations/docs/zendesk/apps/'
-- '/handbook/security/customer-support-operations/workflows/zendesk/apps/'
 ---
 
 This guide covers information and management of Zendesk apps at GitLab.
