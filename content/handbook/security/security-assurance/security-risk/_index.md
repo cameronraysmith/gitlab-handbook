@@ -55,7 +55,6 @@ Establishing a complete and accurate inventory of assets is key to the success o
 
 ### Engagement Models
 
-1. [Request a TPRM Review](/handbook/security/security-assurance/security-risk/third-party-risk-management/#independent-assessments)
 1. [Report Security or Technology Risk](/handbook/security/security-assurance/security-risk/storm-program/#communication-of-risks-to-the-security-risk-team)
 1. In GitLab, tag the team across GitLab using `@gitlab-com/gl-security/security-assurance/security-risk-team`
 
