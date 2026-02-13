@@ -72,7 +72,7 @@ This section summarizes the components required for CI Job Telemetry and their c
   - Authentication gateway implementation (team TBD)
 - **Post-MVC**: Expand to all GitLab.com runners, then self-managed runners on GitLab.com, then Self-Managed (depends on [OAK](/handbook/engineering/architecture/design-documents/selfmanaged_segmentation/)) and Dedicated (requires GET/Instrumentor integration)
 
-See [Cross-Team Dependencies](#cross-team-dependencies) for detailed breakdown and [Phase 4](#phase-4-self-managed-and-dedicated-deployment) for Self-Managed/Dedicated deployment approach.
+See [Cross-Team Dependencies](#cross-team-dependencies) for detailed breakdown and [Phase 4](#phase-4-beyond-gitlabcom-hosted-runners) for Self-Managed/Dedicated deployment approach.
 
 ## Motivation
 
@@ -308,7 +308,8 @@ The MVC focuses on establishing the core telemetry pipeline for GitLab.com:
 
 - Job Router telemetry (KAS spans) - Phase 2
 - Rails job lifecycle spans - Phase 3
-- Self-Managed and Dedicated deployment - Phase 4
+- Self-managed runners reporting to GitLab.com - Phase 4a
+- Self-Managed and Dedicated instance deployment - Phase 4b
 - In-product UI visualization
 - Automated alerting
 - Resource usage metrics (CPU, memory, disk I/O)
@@ -318,7 +319,8 @@ The MVC focuses on establishing the core telemetry pipeline for GitLab.com:
 
 1. **Phase 2 - Job Router integration**: Add telemetry from KAS Job Router (scheduling spans: `job_pending`, `job_routing`, `job_admitted`, `job_assigned`, `job_running`)
 1. **Phase 3 - Rails integration**: Add job lifecycle spans from Rails (`job_lifecycle` root span, `job_queued` for queue time, wrap-up processing)
-1. **Phase 4 - Self-Managed and Dedicated**: Deploy OTEL Collector and ClickHouse for self-managed environments (Dedicated through GET/Instrumentor; Self-Managed depends on [OAK](/handbook/engineering/architecture/design-documents/selfmanaged_segmentation/))
+1. **Phase 4a - Self-managed runners on GitLab.com**: Extend telemetry collection to self-managed runners reporting to GitLab.com (requires token-based auth gateway)
+1. **Phase 4b - Self-Managed and Dedicated instances**: Deploy OTEL Collector and ClickHouse for self-managed environments (Dedicated through GET/Instrumentor; Self-Managed depends on [OAK](/handbook/engineering/architecture/design-documents/selfmanaged_segmentation/))
 1. **Phase 5 - Alerting**: Implement aggregated metrics and baseline alerting
 1. **Phase 6 - CI Functions DAG**: Support nested spans for CI Functions calling other functions
 1. **Phase 7 - In-product visualization**: Build GitLab UI dashboards for pipeline performance insights
@@ -338,7 +340,7 @@ This initiative requires coordination across multiple teams. MVC work items can 
 | **Runner Core** (Verify)         | [Job Router telemetry integration](#phase-2-job-router-telemetry)                                                                                                       | No (Phase 2) | Future                   |
 | **Pipeline Execution** (Verify)  | [Rails job lifecycle telemetry](#phase-3-rails-integration)                                                                                                             | No (Phase 3) | Future                   |
 | **Observability**                | OTEL Collector deployment and management ([collaboration path](#relationship-to-gitlab-observability)); potential integration with GitLab Observability tracing infrastructure | Yes (MVC)    | Coordination needed      |
-| **Distribution**                 | [Self-Managed/Dedicated packaging](#phase-4-self-managed-and-dedicated-deployment)                                                                                      | No (Phase 4) | Future                   |
+| **Distribution**                 | [Self-Managed/Dedicated packaging](#phase-4b-self-managed-and-dedicated-instances)                                                                                      | No (Phase 4b) | Future                   |
 
 **Notes**:
 
@@ -445,7 +447,7 @@ workload identity is sufficient instead of per-job token validation
 
 For **self-managed** and Dedicated deployments where OIDC/workload identity may not be available,
 a [token-based authentication gateway](#token-based-authentication-gateway) is planned for
-[Phase 4](#phase-4-self-managed-and-dedicated-deployment).
+[Phase 4](#phase-4-beyond-gitlabcom-hosted-runners).
 
 **Authentication responsibility by path**:
 
@@ -1115,7 +1117,7 @@ and enables extensible telemetry collection without coupling the step-runner to 
   standard cloud-native identity mechanisms (OIDC tokens, certificates) provide strong authentication
   without a custom proxy. Depending on the ACL granularity required, [Identity-Aware Proxy (IAP)](https://cloud.google.com/iap)
   may also be viable.
-- **Self-managed/Dedicated (Phase 4)**: Falls back to token-based authentication through an auth gateway that
+- **Self-managed/Dedicated (Phase 4a/4b)**: Falls back to token-based authentication through an auth gateway that
   validates both runner token and job token (dual authentication):
   - Runner token validates the runner is authorized (long-lived token)
   - Job token (JWT) validates the job was recently executed by this runner, using `Ci::JobAuthFinder`
@@ -1175,7 +1177,7 @@ This section analyzes security considerations for the telemetry endpoint.
 - **GitLab.com**: OIDC/workload identity authentication through OTel Collector's built-in
   [authentication extensions](https://opentelemetry.io/docs/collector/configuration/#authentication)
   ensures only trusted runners can submit traces. IAP can provide additional network-level access control.
-- **Self-managed (Phase 4)**: Dual authentication required — both job token and runner token.
+- **Self-managed (Phase 4a/4b)**: Dual authentication required — both job token and runner token.
   Job token validated against the specific job ID; runner token validated against the runner
   assigned to the job (`Ci::Build#runner_id`).
 
@@ -1594,10 +1596,38 @@ same trace.
 > [Sampling](https://opentelemetry.io/docs/concepts/sampling/) will be essential — starting with a low
 > probabilistic sampling rate and increasing it based on observed overhead and storage costs.
 
-### Phase 4: Self-Managed and Dedicated deployment
+### Phase 4: Beyond GitLab.com hosted runners
 
-The MVC targets GitLab.com using the existing ClickHouse instance. Extending to Dedicated and Self-Managed
-requires deploying the OTEL Collector and ClickHouse in those environments.
+The MVC targets GitLab.com hosted runners, where both the OTEL Collector and
+ClickHouse are centrally operated. Extending beyond this scope involves two distinct
+stages with different challenges.
+
+#### Phase 4a: Self-managed runners reporting to GitLab.com
+
+In this stage, customers bring their own runners but traces are still reported to
+GitLab.com's centrally operated infrastructure (OTEL Collector, ClickHouse). No new
+components need to be deployed by the customer.
+
+The primary challenge is **authentication**: these runners are outside infrastructure
+we control, so OIDC/workload identity (which relies on our identity infrastructure)
+may not be available. The [token-based authentication
+gateway](#token-based-authentication-gateway) provides a fallback for these runners.
+
+Additional considerations:
+
+- **Network reachability**: The GitLab.com OTEL Collector endpoint must be reachable
+  from the customer's runner infrastructure, which may involve firewall or proxy
+  configuration.
+- **Trust boundary**: We cannot make assumptions about the runner environment.
+  Trace data must be validated and rate-limited to prevent abuse from untrusted sources.
+- **Sampling**: As self-managed runner volume grows, [probabilistic
+  sampling](#sampling-strategy) becomes important to manage storage costs.
+
+#### Phase 4b: Self-Managed and Dedicated instances
+
+Deploying CI job telemetry on Self-Managed and Dedicated GitLab instances requires
+shipping the full telemetry stack as **new infrastructure components** that the
+customer (or GitLab Dedicated's tooling) operates.
 
 **Data topology**: Each deployment type has its own isolated ClickHouse instance — telemetry data does not
 cross deployment boundaries:
@@ -1616,12 +1646,40 @@ cross deployment boundaries:
 - **Self-Managed**: Depends on
   [OAK (Omnibus Alternative Kit) delivery](/handbook/engineering/architecture/design-documents/selfmanaged_segmentation/)
   which enables shipping the OTEL Collector and/or reuse of existing deployment tooling from GitLab.com.
+  The OTEL Collector is packaged in the distribution but **disabled by default**, enabled
+  via configuration. It runs as a sidecar (Kubernetes) or system service (Omnibus).
+
+#### Beyond-MVP challenges
+
+Deploying the telemetry stack on Self-Managed and Dedicated instances
+([discussion](https://gitlab.com/gitlab-com/content-sites/handbook/-/merge_requests/17980#note_3079154001))
+introduces challenges that do not apply to GitLab.com:
+
+- **New infrastructure component**: The OTEL Collector is not part of the current GitLab
+  Self-Managed distribution. Shipping it requires integration with
+  [OAK](/handbook/engineering/architecture/design-documents/selfmanaged_segmentation/)
+  or Omnibus packaging, adding operational complexity for administrators.
+- **ClickHouse dependency**: Self-Managed telemetry requires a ClickHouse instance. While
+  GitLab already uses ClickHouse for other features (e.g., error tracking, analytics),
+  not all Self-Managed deployments have it enabled. Telemetry should gracefully degrade
+  when ClickHouse is unavailable.
+- **Authentication**: GitLab.com uses OIDC/workload identity, which assumes infrastructure
+  we control. Self-managed instances need the [token-based auth
+  gateway](#token-based-authentication-gateway) as a fallback, adding another component.
+- **Network topology**: On Self-Managed instances, runners may be on different networks
+  than the GitLab instance. The OTEL Collector endpoint must be reachable from runner
+  infrastructure, which may require firewall or proxy configuration.
+- **Resource overhead**: Administrators need guidance on sizing the OTEL Collector and
+  ClickHouse storage for their deployment scale. Default configurations should be
+  conservative, with documentation for scaling up.
+- **Data residency**: Self-managed and Dedicated customers may have data residency
+  requirements that constrain where trace data can be stored and processed.
 
 #### Token-based authentication gateway
 
-For self-managed and Dedicated deployments where runners are not on infrastructure we control,
-OIDC/workload identity may not be available. These environments fall back to a token-based
-authentication gateway in front of the OTEL Collector.
+For self-managed runners reporting to GitLab.com (Phase 4a), and for Self-Managed/Dedicated
+instances (Phase 4b), where OIDC/workload identity may not be available, a token-based
+authentication gateway sits in front of the OTEL Collector.
 
 **Authentication flow (self-managed)**:
 
@@ -1769,7 +1827,7 @@ The following questions have been resolved during design review:
 |----------|------------|-----------|
 | **CI Function limit per job** | No limit for MVC | CI Functions map to existing build stages which are already unbounded. Monitor in production and introduce limits only if needed. |
 | **Authentication approach** | OIDC/workload identity for GitLab.com; token-based auth gateway for self-managed | Use standard OTel Collector [authentication extensions](https://opentelemetry.io/docs/collector/configuration/#authentication) on GitLab.com — avoids custom proxy, leverages OIDC/workload identity/IAP. Self-managed falls back to token-based auth gateway (Phase 4). ([discussion](https://gitlab.com/gitlab-com/content-sites/handbook/-/merge_requests/17980#note_3078583475), [follow-up](https://gitlab.com/gitlab-com/content-sites/handbook/-/merge_requests/17980#note_3079360806)) |
-| **Auth gateway for self-managed** | Telemetry unavailable if auth gateway not deployed | Phase 4 scope. Auth gateway must be included in Self-Managed/Dedicated deployment. Long-term, self-managed OIDC token issuance could eliminate the gateway. |
+| **Auth gateway for self-managed** | Telemetry unavailable if auth gateway not deployed | Phase 4a/4b scope. Auth gateway must be included in Self-Managed/Dedicated deployment. Long-term, self-managed OIDC token issuance could eliminate the gateway. |
 | **Capability fingerprint as metadata** | Yes, include in Phase 2 | Available in job payload, enables valuable queries like "which capability groups have slow cache restores?" |
 | **ClickHouse instance** | Observability team's instance | The [Observability team's ClickHouse instance](https://gitlab.com/gitlab-com/gl-infra/observability/clickhouse-cloud/-/merge_requests/102) hosts the `otel_traces` table; the OTEL Collector writes to it directly. All distributed traces should be co-located to enable cross-service trace correlation. ([discussion](https://gitlab.com/gitlab-com/content-sites/handbook/-/merge_requests/17980#note_3078667261)) |
 | **Telemetry coverage measurement** | Use Service Ping | Report ratio of jobs with telemetry spans vs total jobs completed in a given period. |
@@ -1807,7 +1865,7 @@ The following questions (non-exhaustive) need team discussion before finalizing 
    [stores the most frequently used paths as native sub-columns](https://clickhouse.com/docs/sql-reference/data-types/newjson#handling-paths-with-shared-data-structure), is only
    [production-ready from **ClickHouse v25.3**](https://clickhouse.com/docs/sql-reference/data-types/newjson).
    A schema difference for GitLab.com only is feasible short-term; CH 25 as the minimum version is
-   targeted for GitLab 19.0. This aligns with the Self-Managed/Dedicated deployment timeline (Phase 4),
+    targeted for GitLab 19.0. This aligns with the Self-Managed/Dedicated deployment timeline (Phase 4b),
    which is not expected before GitLab 19.0.
 
 ### Observability
@@ -2039,5 +2097,10 @@ The following questions (non-exhaustive) need team discussion before finalizing 
 1. **Sampling strategy** (per @reprazent feedback):
    - MVC: 100% trace collection (low volume, CI Functions on hosted runners only)
    - Post-MVC: Head-based probabilistic sampling via OTEL Collector's `probabilisticsamplerprocessor`
+
+1. **Expand Phase 4 self-managed deployment model** (per @ahegyi and @ankitbhatnagar feedback):
+   - Clarified that OTEL Collector is a new additional component for self-managed
+   - Added beyond-MVP challenges subsection covering ClickHouse resource overhead,
+     network connectivity, auth without OIDC, Dedicated/GET integration, and upgrade path
 
 </details>
