@@ -73,6 +73,15 @@ Global IDs for these custom types are in the format: `gid://gitlab/WorkItems::Cu
 
 For the initial iterations, new types behave like the system-defined `issue` type. They will only be allowed at the project-level and their widgets and hierarchy restrictions will be the same with the `issue` type.
 
+#### Type name uniqueness
+
+To prevent confusion and ensure a clear user experience, type names must be unique across both custom and non-converted system-defined types within a namespace or organization. This means:
+
+- A custom type cannot have the same name as a system-defined type that has not been customized
+- A custom type cannot have the same name as another custom type
+- If a system-defined type is customized (e.g., renamed from "Task" to "Pizza"), a new custom type can be created with the name "Task" since the original system-defined type is no longer available under that name
+- If a user renames a converted type back to its original name, given that original name was not taken in the meantime, then the custom type name becomes available to be taken again. E.g. rename "Pizza" back to "Task", then "Pizza" is now available as a name for a type
+
 ### Storing a work item's type
 
 With custom types, a work item can either have a system-defined type or a custom type. We cannot store both in the existing `issues.work_item_type_id` column because of ID collisions and
@@ -261,6 +270,12 @@ In future iterations, we may introduce additional restrictions between Premium a
 
 1. [We will delegate custom work item types to existing system-defined types](https://gitlab.com/gitlab-org/gitlab/-/issues/581932#note_2959381705),
 postponing custom widget definition and hierarchy restriction table creation until users actually customize these features in future iterations.
+
+1. All work item type configuration code should live in `ee/` since configurable work item types is a Premium and above feature.
+
+   CE users will never be able to customize types, widgets, or hierarchy. The top-level work item type GraphQL query and related configuration code can safely reside in the EE codebase. The `namespaceWorkItemTypes` query handles all work item list functionality and is appropriate for CE. Any reusable components that are currently in CE but only used for type configuration should be evaluated for migration to EE.
+
+1. [Type names must be unique across custom and non-converted system-defined types](https://gitlab.com/gitlab-org/gitlab/-/merge_requests/218464#note_3022168638).
 
 ## Resources
 
