@@ -4,6 +4,8 @@ description: GitLab Global  Knowledge Base
 ---
 The Global Knowledge Base is a searchable repository of Solutions to customer problems, designed to help users quickly find answers to their questions without having to contact support.
 
+![Knowledge Management](/images/support/assets/km_graphic.jpg)
+
 **Knowledge base articles can be found here**
 
 - [Global support knowledge base](https://support.gitlab.com/hc/en-us/sections/15215649512604-Knowledge-Base)
