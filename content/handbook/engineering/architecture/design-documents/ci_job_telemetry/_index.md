@@ -60,7 +60,7 @@ This section summarizes the components required for CI Job Telemetry and their c
 | Runner instrumentation | Runner Core | [Not started](https://gitlab.com/groups/gitlab-org/-/epics/20633) | TBD (MVC blocker) | Collects telemetry spans, pushes through auth gateway |
 | Authentication gateway | TBD | Not started | TBD (MVC blocker) | Validates runner/job tokens, forwards to OTEL backend |
 | OTEL Collector | Observability | Production-ready | Available | Standard OTEL Collector with ClickHouse exporter — writes to `otel_traces` |
-| ClickHouse schema + MV | CI Platform | Not started | TBD | `otel_traces` table, `ci_job_telemetry_traces` MV ([ClickStack schema pattern](#clickhouse-schema)) |
+| CI telemetry Materialized View | CI Platform | Not started | TBD | `ci_job_telemetry_traces` MV over auto-created `otel_traces` table ([schema](#clickhouse-schema)) |
 | ClickHouse instance | Observability | Needs enablement | TBD (Observability team) | Shared ClickHouse instance for all distributed traces ([MR](https://gitlab.com/gitlab-com/gl-infra/observability/clickhouse-cloud/-/merge_requests/102)) |
 
 ### MVC timeline constraints
@@ -1048,7 +1048,7 @@ Key implementation points:
 1. **CI Functions support**: As the Runner adopts CI Functions, each function becomes a streamed span
 1. **Connection lifecycle**: Stream closes gracefully after `job_execution` span is sent (after `after_script` and artifact upload)
 
-NOTE: See [Open Question: Runner implementation approach](#open-questions) for additional implementation details to be decided.
+NOTE: Runner implementation details are tracked in [epic &20633](https://gitlab.com/groups/gitlab-org/-/epics/20633).
 
 #### Step-runner telemetry integration
 
@@ -1836,16 +1836,6 @@ The following questions have been resolved during design review:
 ## Open Questions
 
 The following questions (non-exhaustive) need team discussion before finalizing the design.
-
-### Runner Core
-
-1. **Runner implementation approach** (MVC): How should telemetry collection integrate with existing Runner code?
-   The Runner already tracks section timing for trace output (`common/build_section.go`). Key decisions:
-   - Extend existing section tracking vs. separate telemetry collection
-   - Custom executor support: Where should telemetry submission code live to prevent custom executors
-     from pushing arbitrary data? (The code should be in the Runner core, not executor-controlled)
-
-   *Note: Memory management for span accumulation is not a concern since the OTEL SDK batches and exports spans at regular intervals (default 5 seconds or max count).*
 
 ### ClickHouse schema
 
