@@ -18,7 +18,7 @@ This design document proposes a **service-agnostic OTLP telemetry backend for Gi
 with **CI Job Telemetry as its first application**.
 
 The backend stores traces in a generic [`otel_traces`](#clickhouse-schema) table
-(following the [ClickStack schema](https://clickhouse.com/docs/use-cases/observability/clickstack)),
+(following the [ClickStack `otel_traces` schema](https://clickhouse.com/docs/use-cases/observability/clickstack/ingesting-data/schemas#traces)),
 while domain-specific [Materialized Views](#clickhouse-schema) route data into
 purpose-built tables filtered by `ServiceName`.
 This architecture allows any GitLab component to emit standard OTLP traces
@@ -615,46 +615,48 @@ components to emit traces to the same `otel_traces` table in the future.
 #### `otel_traces` — service-agnostic ingestion table
 
 The OTEL Collector's [ClickHouse exporter](https://github.com/open-telemetry/opentelemetry-collector-contrib/tree/main/exporter/clickhouseexporter)
-**auto-creates this table** if it does not already exist. The schema follows the
+**auto-creates this table** if it does not already exist. The [schema](https://github.com/open-telemetry/opentelemetry-collector-contrib/blob/main/exporter/clickhouseexporter/internal/sqltemplates/traces_table.sql) is functionally compatible with the
 [ClickStack `otel_traces` schema](https://clickhouse.com/docs/use-cases/observability/clickstack/ingesting-data/schemas#traces)
-exactly:
+(same core columns, types, and ordering; minor differences in codec parameters and ClickStack-specific indexes):
 
 ```sql
-CREATE TABLE otel_traces
+CREATE TABLE IF NOT EXISTS otel_traces
 (
-    `Timestamp` DateTime64(9) CODEC(Delta(8), ZSTD(1)),
-    `TraceId` String CODEC(ZSTD(1)),
-    `SpanId` String CODEC(ZSTD(1)),
-    `ParentSpanId` String CODEC(ZSTD(1)),
-    `TraceState` String CODEC(ZSTD(1)),
-    `SpanName` LowCardinality(String) CODEC(ZSTD(1)),
-    `SpanKind` LowCardinality(String) CODEC(ZSTD(1)),
-    `ServiceName` LowCardinality(String) CODEC(ZSTD(1)),
-    `ResourceAttributes` Map(LowCardinality(String), String) CODEC(ZSTD(1)),
-    `ScopeName` String CODEC(ZSTD(1)),
-    `ScopeVersion` String CODEC(ZSTD(1)),
-    `SpanAttributes` Map(LowCardinality(String), String) CODEC(ZSTD(1)),
-    `Duration` UInt64 CODEC(ZSTD(1)),
-    `StatusCode` LowCardinality(String) CODEC(ZSTD(1)),
-    `StatusMessage` String CODEC(ZSTD(1)),
+    Timestamp DateTime64(9) CODEC(Delta, ZSTD(1)),
+    TraceId String CODEC(ZSTD(1)),
+    SpanId String CODEC(ZSTD(1)),
+    ParentSpanId String CODEC(ZSTD(1)),
+    TraceState String CODEC(ZSTD(1)),
+    SpanName LowCardinality(String) CODEC(ZSTD(1)),
+    SpanKind LowCardinality(String) CODEC(ZSTD(1)),
+    ServiceName LowCardinality(String) CODEC(ZSTD(1)),
+    ResourceAttributes Map(LowCardinality(String), String) CODEC(ZSTD(1)),
+    ScopeName String CODEC(ZSTD(1)),
+    ScopeVersion String CODEC(ZSTD(1)),
+    SpanAttributes Map(LowCardinality(String), String) CODEC(ZSTD(1)),
+    Duration UInt64 CODEC(ZSTD(1)),
+    StatusCode LowCardinality(String) CODEC(ZSTD(1)),
+    StatusMessage String CODEC(ZSTD(1)),
     -- Span Events: timestamped annotations within a span (e.g. exceptions, retries).
-    `Events.Timestamp` Array(DateTime64(9)) CODEC(ZSTD(1)),
-    `Events.Name` Array(LowCardinality(String)) CODEC(ZSTD(1)),
-    `Events.Attributes` Array(Map(LowCardinality(String), String)) CODEC(ZSTD(1)),
+    Events Nested (
+        Timestamp DateTime64(9),
+        Name LowCardinality(String),
+        Attributes Map(LowCardinality(String), String)
+    ) CODEC(ZSTD(1)),
     -- Span Links: causal references to spans in other traces (e.g. upstream/downstream pipelines).
-    `Links.TraceId` Array(String) CODEC(ZSTD(1)),
-    `Links.SpanId` Array(String) CODEC(ZSTD(1)),
-    `Links.TraceState` Array(String) CODEC(ZSTD(1)),
-    `Links.Attributes` Array(Map(LowCardinality(String), String)) CODEC(ZSTD(1)),
+    Links Nested (
+        TraceId String,
+        SpanId String,
+        TraceState String,
+        Attributes Map(LowCardinality(String), String)
+    ) CODEC(ZSTD(1)),
     INDEX idx_trace_id TraceId TYPE bloom_filter(0.001) GRANULARITY 1,
     INDEX idx_res_attr_key mapKeys(ResourceAttributes) TYPE bloom_filter(0.01) GRANULARITY 1,
     INDEX idx_res_attr_value mapValues(ResourceAttributes) TYPE bloom_filter(0.01) GRANULARITY 1,
     INDEX idx_span_attr_key mapKeys(SpanAttributes) TYPE bloom_filter(0.01) GRANULARITY 1,
     INDEX idx_span_attr_value mapValues(SpanAttributes) TYPE bloom_filter(0.01) GRANULARITY 1,
-    INDEX idx_duration Duration TYPE minmax GRANULARITY 1,
-    INDEX idx_lower_span_name lower(SpanName) TYPE tokenbf_v1(32768, 3, 0) GRANULARITY 8
-)
-ENGINE = MergeTree
+    INDEX idx_duration Duration TYPE minmax GRANULARITY 1
+) ENGINE = MergeTree
 PARTITION BY toDate(Timestamp)
 ORDER BY (ServiceName, SpanName, toDateTime(Timestamp))
 TTL toDate(Timestamp) + toIntervalDay(30)
@@ -663,7 +665,10 @@ SETTINGS index_granularity = 8192, ttl_only_drop_parts = 1;
 
 Notes:
 
-- This is the standard ClickStack schema — the OTEL Collector **auto-creates and writes to it natively** with no custom transformation.
+- This is the schema [auto-created by the OTEL Collector ClickHouse exporter](https://github.com/open-telemetry/opentelemetry-collector-contrib/blob/main/exporter/clickhouseexporter/internal/sqltemplates/traces_table.sql).
+  It is [functionally compatible](https://clickhouse.com/docs/use-cases/observability/clickstack/ingesting-data/schemas#traces) with the ClickStack `otel_traces` schema
+  (same core columns, types, and ordering; minor differences include `Nested` vs flattened `Array` syntax for Events/Links
+  and the absence of ClickStack-specific indexes like `idx_lower_span_name`).
   We only need to define the domain-specific Materialized Views (below).
 - `ServiceName` is the top-level discriminator. CI telemetry sources set this to `gitlab-ci-runner`,
   `gitlab-ci-job-router`, or `gitlab-ci-rails`. Other GitLab services can use their own service names.
@@ -859,7 +864,7 @@ The Materialized View handles CI-specific transformation:
 - **No custom exporter**: CI-specific transformation is a ClickHouse Materialized View, not application code
 - **No PostgreSQL staging**: Data flows directly to ClickHouse
 - **Decoupled domains**: The telemetry backend has no CI/CD knowledge; domain logic lives in the MV definition
-- **Consistent with ClickStack**: The storage layer follows the ClickStack `otel_traces` schema; domain-specific MVs are layered on top
+- **Consistent with ClickStack**: The storage layer is functionally compatible with the [ClickStack `otel_traces` schema](https://clickhouse.com/docs/use-cases/observability/clickstack/ingesting-data/schemas#traces); domain-specific MVs are layered on top
 
 #### Data transformation example
 
@@ -1421,7 +1426,7 @@ With the move to an authentication gateway instead of KAS as proxy, OTLP/HTTP be
 attractive since it works through proxies and Cloudflare without WebSocket encapsulation. The
 choice between gRPC and HTTP is now an implementation detail of the OTEL exporter configuration.
 
-### Alternative 5: Off-the-shelf OTEL backends (OTEL Collector, Jaeger, Tempo)
+### Alternative 5: Off-the-shelf OTEL backends (OTEL Collector, Jaeger, Tempo) — **chosen** {#alternative-5-off-the-shelf-otel-backends-otel-collector-jaeger-tempo}
 
 **Approach**: Use the standard [OpenTelemetry Collector](https://opentelemetry.io/docs/collector/) with its
 [ClickHouse exporter](https://github.com/open-telemetry/opentelemetry-collector-contrib/tree/main/exporter/clickhouseexporter)
@@ -1444,14 +1449,21 @@ instead of custom components.
 - **Self-Managed compatibility**: Must ensure the Collector version works across customer environments
 - **Auth integration**: Collector doesn't natively integrate with GitLab's job token authentication
 
-**Decision**: This is now effectively the chosen approach. The current design uses a standard OTEL Collector
-with the [ClickHouse exporter](https://github.com/open-telemetry/opentelemetry-collector-contrib/tree/main/exporter/clickhouseexporter)
+**Decision**: **Chosen approach.** The current design uses a standard OTEL Collector with the
+[ClickHouse exporter](https://github.com/open-telemetry/opentelemetry-collector-contrib/tree/main/exporter/clickhouseexporter)
 writing to the service-agnostic `otel_traces` table. CI-specific denormalization is handled entirely by a
-ClickHouse Materialized View — no custom Collector processors are needed. The Observability team is working
-toward providing managed OTEL Collector infrastructure as part of their `tenant-observability-stack`, which
-would address the operational ownership concern. Because the current schema already follows the ClickStack
-`otel_traces` schema (see [Alternative 6](#alternative-6-clickstack)), a future migration to the full
-ClickStack platform would be straightforward and require minimal schema changes.
+ClickHouse Materialized View — no custom Collector processors are needed. The cons are addressed as follows:
+
+- **Schema control**: Materialized Views handle CI-specific denormalization without custom Collector processors.
+- **Operational ownership**: The Observability team is working toward providing managed OTEL Collector
+  infrastructure as part of their `tenant-observability-stack`.
+- **Auth integration**: [OIDC/workload identity](#telemetry-ingestion-endpoint) for GitLab.com (MVC);
+  [token-based auth gateway](#token-based-authentication-gateway) for self-managed (post-MVC).
+
+The OTEL Collector ClickHouse exporter auto-creates an `otel_traces` table whose core columns
+(names, types, ordering) closely match the ClickStack schema, though minor differences exist
+(e.g., `Nested` vs `Array` syntax for Events/Links, codec parameters, ClickStack-specific indexes).
+See [Alternative 6](#alternative-6-clickstack) for the full comparison and migration path.
 
 ### Alternative 6: ClickStack
 
@@ -1463,12 +1475,21 @@ ClickHouse's OpenTelemetry-native observability stack.
 - Native OTLP ingestion out of the box
 - Available as managed (ClickHouse Cloud) or open source
 
-**Schema alignment with ClickStack**:
+**Schema comparison**:
 
-This design adopts the ClickStack [`otel_traces` schema](https://clickhouse.com/docs/use-cases/observability/clickstack/ingesting-data/schemas#traces)
-as the service-agnostic base layer, regardless of whether we deploy the full ClickStack
-or run a standalone OTEL Collector. See the [ClickHouse schema](#clickhouse-schema)
-section for the full `otel_traces` table definition and the `ci_job_telemetry_traces`
+The OTEL Collector ClickHouse exporter and ClickStack both create an `otel_traces` table
+with the same core columns (names, types, `ORDER BY`, `PARTITION BY`). Known differences:
+
+- **Events/Links**: The exporter uses `Nested(...)` syntax; ClickStack uses flattened `Array(...)`
+  columns. These are functionally equivalent at query time since ClickHouse stores `Nested` as arrays.
+- **Timestamp codec**: `Delta, ZSTD(1)` (exporter) vs `Delta(8), ZSTD(1)` (ClickStack) — minor
+  parameter difference, compatible data.
+- **ClickStack extras**: ClickStack adds a `__hdx_materialized_rum.sessionId` MATERIALIZED column,
+  a RUM session bloom filter index, and a `tokenbf` index on `SpanName`.
+
+These differences are minor and would not block a migration. See the
+[ClickHouse schema](#clickhouse-schema) section for the full `otel_traces` table definition
+and the `ci_job_telemetry_traces`
 [Materialized View](https://clickhouse.com/docs/use-cases/observability/clickstack/materialized_views)
 that extracts CI-specific denormalized columns.
 
@@ -1490,17 +1511,20 @@ the MV approach needs evaluation with our expected query patterns. Only
   finalized.
 - **Operational ownership**: Who runs and maintains the ClickStack instance in production?
 - **ClickStack schema stability**: The `ci_job_telemetry_traces` MV depends on ClickStack's
-  `otel_traces` schema remaining stable across upgrades.
+  [`otel_traces` schema](https://clickhouse.com/docs/use-cases/observability/clickstack/ingesting-data/schemas#traces) remaining stable across upgrades.
 - **JSON type availability**: The JSON type optimization requires CH 25.3+, but
   the MV approach works with any ClickHouse version.
 
-**Decision**: This design adopts the ClickStack `otel_traces` schema as the standard telemetry
-backend, with a Materialized View providing CI-specific denormalized columns. This decouples the
-telemetry backend from CI concerns — other GitLab services can emit traces to the same `otel_traces`
-table and define their own MVs. Whether we deploy the full ClickStack or a
-standalone OTEL Collector is an operational decision that does not affect the schema design.
-The telemetry authentication gateway design addresses the OTEL Collector's lack of native GitLab
-token validation. The main remaining concerns are operational ownership and ClickStack schema stability.
+**Decision**: Not chosen as the initial approach, but a viable future evolution path.
+[Alternative 5](#alternative-5-off-the-shelf-otel-backends-otel-collector-jaeger-tempo) is the chosen
+approach. The [OTEL Collector exporter's `otel_traces` schema](https://github.com/open-telemetry/opentelemetry-collector-contrib/blob/main/exporter/clickhouseexporter/internal/sqltemplates/traces_table.sql)
+is closely aligned with [ClickStack's](https://clickhouse.com/docs/use-cases/observability/clickstack/ingesting-data/schemas#traces)
+(same core columns, types, and ordering; minor differences in codec parameters and ClickStack-specific
+indexes), so migrating to the full ClickStack platform later would primarily be
+an operational decision (managed ClickStack vs. standalone OTEL Collector) rather than an
+architectural one. The main factors that would drive a future migration to ClickStack are operational
+maturity, schema stability guarantees, and whether ClickHouse Cloud's managed ClickStack offering
+provides sufficient value over a self-operated OTEL Collector.
 See [open question on ClickHouse JSON columns](#open-questions) for timeline details.
 
 ## Future Considerations
