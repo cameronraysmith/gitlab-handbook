@@ -566,12 +566,12 @@ The company will cover all work-related travel expenses. This includes lodging a
 ### Phone Service
 
 - Monthly service charges for cell phones are reimbursable for Team Members whose phones are vital to their position.
-- Actual cell phone, phone accessories and family plans are not reimbursable.
 - Policy is set at $80, anything over that amount will still be considered for approval as we know there are exceptions, and will be checked and approved on an individual basis depending on the user's circumstances, i.e. location etc.
 - A note that Team Members using their phone service outside of their country should try to obtain a contract which includes roaming services.
 - Itemized Receipt required.
 - If itemized bill is not available, then the costs will only be reimbursed for the element relating to Phone Service, i.e. if you pay for tv, internet and phone, the invoice should be divided by 3/# of services and we will pay this value only.
-- No monthly hardware costs for phone service is reclaimable.
+- Only the employee's portion of a family plan is reimbursable.
+- Actual cell phone, phone accessories, and monthly hardware costs are not reimbursable.
 - In addition Tablets, Watches, Phone Devices are not reimbursable.
 
 {{% panel header="**Coding**" header-bg="green" %}}
