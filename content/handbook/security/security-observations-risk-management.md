@@ -1,5 +1,5 @@
 ---
-title: Unified Security Risk Management Program
+title: Unified Security Risk Management (USRM) Program
 ---
 
 ## Purpose
@@ -621,9 +621,9 @@ The Finding Identifier is responsible for validating that the remediation is com
 
 ## References
 
-### Support Channels
+### Support Channels and Updates
 
-Please reach out to `#security-help` in slack, or tag the team managing the issue in the respective issue.
+Please reach out to `#security_help` in slack, or tag the finding coordinator in the respective issue. USRM updates will be published weekly in `#security_discuss`. Monthly recordings will be [published](https://drive.google.com/drive/folders/1uC1aVlSoy4-bfvc4MIpwtKSznvx1e8Up?usp=drive_link) (internal-only) with more in-depth analysis. Periodic meetings with Risk Source Owners will be conducted to reviews trends and gather feedback.
 
 ### Internal Documentation
 
