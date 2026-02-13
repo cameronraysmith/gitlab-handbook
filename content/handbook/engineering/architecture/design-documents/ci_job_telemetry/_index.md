@@ -163,6 +163,55 @@ The telemetry pipeline uses a standard OTEL Collector with the
 [ClickHouse exporter](https://github.com/open-telemetry/opentelemetry-collector-contrib/tree/main/exporter/clickhouseexporter)
 to write OTLP data directly to ClickHouse, bypassing PostgreSQL staging.
 
+#### MVC (GitLab.com hosted runners)
+
+```mermaid
+sequenceDiagram
+    box rgba(255, 180, 130, 0.5) Telemetry Sources
+        participant Runner as GitLab Runner
+        participant JR as Job Router (KAS)
+        participant Rails as Rails
+    end
+    box rgba(130, 200, 200, 0.5) Telemetry Backend
+        participant Collector as OTEL Collector
+    end
+    box rgba(130, 180, 255, 0.5) Storage
+        participant CH as ClickHouse
+    end
+
+    Note over Runner,Collector: Runner pushes directly (MVC)
+    Runner->>Collector: OTLP + OIDC token: job_execution span (start)
+    Collector->>Collector: Validate OIDC token (oidcauth extension)
+    Runner->>Collector: OTLP: prepare_executor span
+    Runner->>Collector: OTLP: pull_image span
+    Runner->>Collector: OTLP: get_sources span
+    Runner->>Collector: OTLP: ... more spans
+    Runner->>Collector: OTLP: job_execution span (end)
+
+    Note over JR,Collector: Job Router pushes directly (Phase 2)
+    JR->>Collector: OTLP + workload identity: job_pending, job_routing, job_assigned spans
+
+    Note over Rails,Collector: Rails pushes directly (Phase 3)
+    Rails->>Collector: OTLP + workload identity: job_lifecycle, job_queued spans
+
+    Collector->>CH: Insert into otel_traces
+```
+
+On GitLab.com, all components authenticate directly to the OTEL Collector using standard mechanisms —
+no custom auth gateway is needed:
+
+- **Runner** uses [OIDC tokens](https://opentelemetry.io/docs/collector/configuration/#authentication)
+  validated by the Collector's
+  [`oidcauth` extension](https://github.com/open-telemetry/opentelemetry-collector-contrib/tree/main/extension/oidcauthextension)
+- **Job Router** and **Rails** use
+  [workload identity](https://cloud.google.com/kubernetes-engine/docs/concepts/workload-identity)
+  as internal components running in GitLab-managed infrastructure
+- Where workload identity is available,
+  [Identity-Aware Proxy (IAP)](https://cloud.google.com/iap/docs/concepts-overview)
+  can further simplify access control
+
+#### Post-MVC (self-managed / Dedicated)
+
 ```mermaid
 sequenceDiagram
     box rgba(255, 180, 130, 0.5) Telemetry Sources
@@ -180,29 +229,32 @@ sequenceDiagram
         participant CH as ClickHouse
     end
 
-    Note over Runner,GW: Runner pushes directly (MVC)
-    Runner->>GW: OTLP: job_execution span (start)
-    GW->>GW: Validate runner/job tokens
+    Note over Runner,GW: Runner pushes via Auth Gateway
+    Runner->>GW: OTLP + runner/job tokens
+    GW->>GW: Validate tokens (Rails API)
     GW->>Collector: Forward OTLP
-    Runner->>GW: OTLP: prepare_executor span
-    Runner->>GW: OTLP: pull_image span
-    Runner->>GW: OTLP: get_sources span
-    Runner->>GW: OTLP: ... more spans
-    Runner->>GW: OTLP: job_execution span (end)
+    Runner->>GW: OTLP: prepare_executor, pull_image, ...
     GW->>Collector: Forward OTLP
 
-    Note over JR,GW: Job Router pushes directly (Phase 2)
+    Note over JR,GW: Job Router pushes via Auth Gateway
     JR->>GW: OTLP: job_pending, job_routing, job_assigned spans
 
-    Note over Rails,GW: Rails pushes directly (Phase 3)
+    Note over Rails,GW: Rails pushes via Auth Gateway
     Rails->>GW: OTLP: job_lifecycle, job_queued spans
 
+    GW->>Collector: Forward OTLP
     Collector->>CH: Insert into otel_traces
 ```
 
+For self-managed deployments where workload identity and OIDC are unavailable,
+a lightweight token-based authentication gateway validates runner and job tokens
+against a [Rails endpoint](#token-based-authentication-gateway) before forwarding OTLP requests.
+
+#### Common architecture
+
 **Direct push architecture**: Each component uses standard OTEL exporters to push telemetry
-directly to the backend through an authentication gateway. A shared `trace_id` (initialized by
-Rails when a job becomes pending) stitches all traces together across components.
+directly to the backend. A shared `trace_id` (initialized by Rails when a job becomes pending)
+stitches all traces together across components.
 
 - **Runner** (MVC): Pushes CI Function spans (prepare, pull_image, get_sources, etc.)
 - **Job Router** (Phase 2): Pushes job routing spans (pending → routing → admitted → assigned → running)
@@ -210,21 +262,12 @@ Rails when a job becomes pending) stitches all traces together across components
 
 **Why direct push** (vs. routing through a single proxy like KAS):
 
-- **Standard OTEL exporters**: Each component uses the standard OTEL SDK - no custom streaming protocols needed
+- **Standard OTEL exporters**: Each component uses the standard OTEL SDK — no custom streaming protocols needed
 - **No single point of failure**: Components push independently; one component's failure doesn't affect others
 - **Simpler architecture**: No intermediate proxy to maintain, no `FollowSpan()` channels between components
 - **Decoupled deployment**: Each component's telemetry can be enabled/disabled independently
 - **Latency**: The OTEL SDK creates batches at short intervals (5 seconds by default, or max span count),
-  which is effectively streaming for our use case
-
-**Authentication gateway**:
-
-An authentication gateway sits in front of the OTEL Collector to validate tokens before forwarding
-telemetry. This keeps the OTEL Collector/ClickStack backend decoupled from GitLab's authentication domain.
-
-- The gateway validates runner tokens, job tokens (JWTs), and that the job is assigned to the submitting runner
-- The gateway is a lightweight stateless service that calls the
-  [Rails auth endpoint](#telemetry-authentication-gateway) for token validation, with caching
+  which is effectively near-real-time for our use case
 
 **Service-agnostic telemetry backend**:
 
@@ -288,8 +331,8 @@ This initiative requires coordination across multiple teams. MVC work items can 
 | Team/Domain                      | Responsibility                                                                                                                                                          | Blocking     | Status                   |
 | -------------------------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ------------ | ------------------------ |
 | **Runner Core** (Verify)         | [Instrument Runner to collect and push telemetry spans](https://gitlab.com/gitlab-com/content-sites/handbook/-/merge_requests/17980#note_3022842795) using standard OTEL exporter | Yes (MVC)    | Design phase             |
-| **TBD**                          | [Authentication gateway](#telemetry-authentication-gateway) (token validation, OTEL forwarding)                                                                                   | Yes (MVC)    | Not started              |
-| **CI Platform** (Verify)         | [Rails auth endpoint](#telemetry-authentication-gateway) (`POST /api/v4/internal/ci/telemetry/auth`)                                                                              | Yes (MVC)    | Not started (~1 week)    |
+| **TBD**                          | [Authentication gateway](#token-based-authentication-gateway) (token validation, OTEL forwarding)                                                                         | Post-MVC     | Not started              |
+| **CI Platform** (Verify)         | [Rails auth endpoint](#token-based-authentication-gateway) (`POST /api/v4/internal/ci/telemetry/auth`)                                                                    | Post-MVC     | Not started (~1 week)    |
 | **Platform Insights**            | ClickHouse instance hosting for `otel_traces` and `ci_job_telemetry_traces` tables on the [company-wide DIP instance](https://gitlab.com/gitlab-com/gl-infra/readiness/-/merge_requests/248/diffs#77e394cdb92268108e369aaad1cd4146dbdaa9b3_0_26) | Yes (MVC)    | Coordination needed      |
 | **CI Platform** (Verify)         | ClickHouse schema: `otel_traces` table + `ci_job_telemetry_traces` Materialized View ([ClickStack schema pattern](#clickhouse-schema)) | Yes (MVC)    | Not started              |
 | **Runner Core** (Verify)         | [Job Router telemetry integration](#phase-2-job-router-telemetry)                                                                                                       | No (Phase 2) | Future                   |
@@ -308,8 +351,8 @@ This initiative requires coordination across multiple teams. MVC work items can 
 - **Observability collaboration**: The Observability team is building distributed tracing infrastructure for all GitLab
   services (see [epic 1517](https://gitlab.com/groups/gitlab-org/-/epics/1517)). They may provide the OTEL Collector
   deployment and ClickHouse hosting as part of their `tenant-observability-stack`. See [Relationship to GitLab Observability](#relationship-to-gitlab-observability).
-- For MVC (GitLab.com), the authentication gateway validates runner and job tokens, keeping the telemetry backend decoupled from CI/CD domain.
-  See [Telemetry authentication gateway](#telemetry-authentication-gateway) for details.
+- For MVC (GitLab.com), runners authenticate via OIDC/workload identity directly to the OTEL Collector, avoiding the need for a custom auth proxy.
+  For self-managed (post-MVC), a [token-based authentication gateway](#token-based-authentication-gateway) validates runner and job tokens.
 
 **Key coordination points for MVC**:
 
@@ -368,23 +411,53 @@ whichever comes first).
 - Each component is independent - no single point of failure
 - Spans from different sources are stitched together through shared `trace_id`
 
-Authentication tokens are passed as HTTP headers:
+**Authentication approach**
+([discussion](https://gitlab.com/gitlab-com/content-sites/handbook/-/merge_requests/17980#note_3072920006),
+[OIDC suggestion](https://gitlab.com/gitlab-com/content-sites/handbook/-/merge_requests/17980#note_3078583475)):
 
-- `x-runner-token`: Runner authentication token (long-lived)
-- `x-job-token`: Job token (JWT) for job-runner association validation
+Since GitLab.com runners operate on infrastructure we control, we use standard cloud-native
+identity mechanisms through the OTel Collector's built-in
+[authentication extensions](https://opentelemetry.io/docs/collector/configuration/#authentication):
 
-The authentication gateway validates these tokens before forwarding to the telemetry backend.
+- **OIDC tokens**: Runners authenticate using short-lived OIDC tokens issued by the GitLab instance,
+  verified by the Collector's
+  [`oidcauth` extension](https://github.com/open-telemetry/opentelemetry-collector-contrib/tree/main/extension/oidcauthextension).
+- **Workload identity**: On GCP, runners can use
+  [Workload Identity Federation](https://cloud.google.com/iam/docs/workload-identity-federation) to
+  authenticate without managing secrets.
+- **Identity-Aware Proxy (IAP)**: Depending on the ACL granularity required, GCP
+  [IAP](https://cloud.google.com/iap) can provide additional network-level access control in front
+  of the Collector.
+
+**Authentication flow**:
+
+1. Runner obtains an OIDC token from the GitLab instance (or uses workload identity credentials)
+1. Runner includes the token in OTLP request headers (`Authorization: Bearer <token>`)
+1. OTel Collector's `oidcauth` extension validates the token against the GitLab OIDC provider
+1. On success, Collector processes and exports spans to ClickHouse
+1. On failure, Collector returns `401 Unauthorized`
+
+This approach avoids a custom auth proxy, uses battle-tested OTel ecosystem components, and aligns
+with zero-trust principles. For trusted internal components (Job Router, Rails), service-scoped
+workload identity is sufficient instead of per-job token validation
+([discussion](https://gitlab.com/gitlab-com/content-sites/handbook/-/merge_requests/17980#note_3075176238)).
+
+For **self-managed** and Dedicated deployments where OIDC/workload identity may not be available,
+a [token-based authentication gateway](#token-based-authentication-gateway) is planned for
+[Phase 4](#phase-4-self-managed-and-dedicated-deployment).
 
 **Authentication responsibility by path**:
 
 | Path | Auth Handler | Backend Coupling | Notes |
 |------|--------------|------------------|-------|
-| Runner → Auth Gateway → Backend (MVC) | Auth Gateway | None | Gateway validates runner/job tokens, forwards to backend as trusted source |
-| Job Router → Auth Gateway → Backend | Auth Gateway / Internal trust | None | Job Router runs within GitLab infrastructure |
-| Rails → Backend | Internal trust | None | Rails runs within GitLab infrastructure |
+| Runner → OTEL Collector (GitLab.com) | OIDC / workload identity | None | Standard OTEL auth extension; no custom proxy needed |
+| Runner → Auth Gateway → Backend (self-managed) | Token-based gateway | None | Gateway validates runner/job tokens, forwards to backend as trusted source |
+| Job Router → Backend | Internal trust (workload identity) | None | Job Router runs within GitLab infrastructure |
+| Rails → Backend | Internal trust (workload identity) | None | Rails runs within GitLab infrastructure |
 
-This design keeps the telemetry backend decoupled from the CI/CD domain. The authentication gateway
-handles token validation, then forwards validated telemetry to the backend.
+This design keeps the telemetry backend decoupled from the CI/CD domain. On GitLab.com, workload
+identity provides zero-trust authentication without custom components. For self-managed, the
+token-based gateway handles validation and forwards to the backend.
 
 **HTTP status codes** (OTLP/HTTP):
 
@@ -541,8 +614,9 @@ components to emit traces to the same `otel_traces` table in the future.
 
 #### `otel_traces` — service-agnostic ingestion table
 
-The OTEL Collector writes all incoming OTLP spans to this table using its native ClickHouse exporter.
-The schema follows the [ClickStack `otel_traces` schema](https://clickhouse.com/docs/use-cases/observability/clickstack/ingesting-data/schemas#traces)
+The OTEL Collector's [ClickHouse exporter](https://github.com/open-telemetry/opentelemetry-collector-contrib/tree/main/exporter/clickhouseexporter)
+**auto-creates this table** if it does not already exist. The schema follows the
+[ClickStack `otel_traces` schema](https://clickhouse.com/docs/use-cases/observability/clickstack/ingesting-data/schemas#traces)
 exactly:
 
 ```sql
@@ -589,7 +663,8 @@ SETTINGS index_granularity = 8192, ttl_only_drop_parts = 1;
 
 Notes:
 
-- This is the standard ClickStack schema — the OTEL Collector writes to it natively with no custom transformation.
+- This is the standard ClickStack schema — the OTEL Collector **auto-creates and writes to it natively** with no custom transformation.
+  We only need to define the domain-specific Materialized Views (below).
 - `ServiceName` is the top-level discriminator. CI telemetry sources set this to `gitlab-ci-runner`,
   `gitlab-ci-job-router`, or `gitlab-ci-rails`. Other GitLab services can use their own service names.
 - `ResourceAttributes` and `SpanAttributes` use `Map(LowCardinality(String), String)` with bloom filter
@@ -1028,7 +1103,14 @@ and enables extensible telemetry collection without coupling the step-runner to 
 
 ### Rate limiting and security
 
-- Authentication gateway validates both runner token and job token (dual authentication)
+- **GitLab.com**: Runners authenticate using [OIDC](https://opentelemetry.io/docs/collector/configuration/#authentication)
+  or [workload identity](https://cloud.google.com/iam/docs/workload-identity-federation), leveraging the
+  OTel Collector's built-in authentication extensions. Since GitLab.com runners run on infrastructure we control,
+  standard cloud-native identity mechanisms (OIDC tokens, certificates) provide strong authentication
+  without a custom proxy. Depending on the ACL granularity required, [Identity-Aware Proxy (IAP)](https://cloud.google.com/iap)
+  may also be viable.
+- **Self-managed/Dedicated (Phase 4)**: Falls back to token-based authentication through an auth gateway that
+  validates both runner token and job token (dual authentication):
   - Runner token validates the runner is authorized (long-lived token)
   - Job token (JWT) validates the job was recently executed by this runner, using `Ci::JobAuthFinder`
     with a grace period for expired tokens (allows buffered spans to flush after job completion)
@@ -1045,7 +1127,7 @@ This section analyzes security considerations for the telemetry endpoint.
 | Asset           | Description                                              | Sensitivity                           |
 | --------------- | -------------------------------------------------------- | ------------------------------------- |
 | Telemetry data  | Timing and metadata for CI Functions                     | Low - operational metrics, no secrets |
-| Job tokens      | Authentication tokens for Runner-to-GitLab communication | High - grants job-scoped API access   |
+| Auth credentials | OIDC tokens (GitLab.com) or runner/job tokens (self-managed) | High - grants telemetry submission access |
 | ClickHouse data | Aggregated telemetry across projects                     | Medium - could reveal usage patterns  |
 
 ### Threat actors
@@ -1064,9 +1146,12 @@ This section analyzes security considerations for the telemetry endpoint.
 
 **Mitigations**:
 
-- Dual authentication required: both job token and runner token
-- Job token validated against the specific job ID in the URL
-- Runner token validated against the runner assigned to the job (`Ci::Build#runner_id`)
+- **GitLab.com**: OIDC/workload identity authentication through OTel Collector's built-in
+  [authentication extensions](https://opentelemetry.io/docs/collector/configuration/#authentication)
+  ensures only trusted runners can submit traces. IAP can provide additional network-level access control.
+- **Self-managed (Phase 4)**: Dual authentication required — both job token and runner token.
+  Job token validated against the specific job ID; runner token validated against the runner
+  assigned to the job (`Ci::Build#runner_id`).
 
 #### T2: Telemetry data injection
 
@@ -1118,7 +1203,7 @@ This section analyzes security considerations for the telemetry endpoint.
 
 | Control          | Implementation                           |
 | ---------------- | ---------------------------------------- |
-| Authentication   | CI job and runner token                  |
+| Authentication   | OIDC/workload identity (MVC); CI job and runner token via auth gateway (post-MVC) |
 | Authorization    | Runner-to-job assignment verification    |
 | Input validation | Schema validation, allowlists            |
 | Rate limiting    | Per-stream rate limit, max spans per job |
@@ -1172,10 +1257,15 @@ rather than compete with it:
    schema and Materialized Views remain the same.
 2. **Shared schema**: The service-agnostic `otel_traces` table is designed for multi-service use. Other teams
    can emit traces into the same table, with their own Materialized Views for domain-specific queries.
-3. **No duplicate visualization**: For the MVC, CI telemetry is consumed through Grafana dashboards querying
+3. **Rails tracing via LabKit**: The Observability team is adding OTEL trace collection to Rails through
+   [LabKit](https://gitlab.com/gitlab-org/ruby/gems/labkit-ruby/-/merge_requests/228) (@hmerscher).
+   Phase 3 (Rails lifecycle spans) should build on this work rather than introducing separate instrumentation.
+   Past attempts at Rails tracing have stumbled on data volume and instrumentation overhead, so careful
+   sampling configuration will be essential.
+4. **No duplicate visualization**: For the MVC, CI telemetry is consumed through Grafana dashboards querying
    ClickHouse directly. We do not build a separate trace exploration UI — that is the Observability team's
    domain.
-4. **Regular sync**: Maintain communication between Verify and Observability teams to ensure alignment as both
+5. **Regular sync**: Maintain communication between Verify and Observability teams to ensure alignment as both
    initiatives evolve.
 
 CI job telemetry addresses an immediate need for sub-job performance data. The architecture intentionally
@@ -1449,58 +1539,15 @@ becomes the true root span, with Job Router and Runner spans as children.
 
 **Implementation approach**:
 
-Rails already has OpenTelemetry instrumentation. The `job_lifecycle` span would be created when the job is created
+Rails tracing should build on the Observability team's [LabKit OTEL integration](https://gitlab.com/gitlab-org/ruby/gems/labkit-ruby/-/merge_requests/228),
+which is adding trace collection to Rails. The `job_lifecycle` span would be created when the job is created
 and completed when the job reaches a terminal state. The `job_queued` span captures the initial queue time before
 the job becomes pending. The `trace_id` is passed to the Runner in the job payload, ensuring all spans share the
 same trace.
 
-### Telemetry authentication gateway
-
-Each telemetry source (Runner, Job Router, Rails) pushes spans directly to the telemetry backend
-using standard OTEL exporters. An authentication gateway sits in front of the OTEL Collector to
-validate tokens before forwarding requests
-([discussion](https://gitlab.com/gitlab-com/content-sites/handbook/-/merge_requests/17980#note_3072920006)).
-
-**Authentication flow**:
-
-1. Component includes runner token and job token in OTLP request headers
-1. Auth gateway validates tokens against Rails internal endpoint
-1. On success, gateway forwards the OTLP request to the backend (OTEL Collector or ClickStack)
-1. On failure, gateway returns `401 Unauthorized`
-
-**Rails auth endpoint specification**
-([discussion](https://gitlab.com/gitlab-org/gitlab/-/issues/589219#note_3070330639)):
-
-- **Route**: `POST /api/v4/internal/ci/telemetry/auth`
-- **Request headers**:
-  - Runner token header (identifies the runner)
-  - Job token header (JWT format - CI platform is migrating from
-     `ci_builds.token_encrypted` to JWTs). Job ID is extracted from the JWT payload.
-- **Response**:
-  - `204 No Content` on success, with `Cache-Control: private, max-age=<seconds>` header
-     indicating how long the gateway can cache the authentication result for this token pair
-  - `401 Unauthorized` if tokens are invalid or job was not executed by this runner
-- **Validation**: Decode the job JWT, verify the job was/is being executed by the runner identified by the
-  runner token.
-- **Grace period**: For jobs in a terminal state, allow a grace period for expired tokens to flush buffered spans.
-  This can leverage `Ci::JobAuthFinder` with an optional grace period parameter for expired JWTs
-  ([discussion](https://gitlab.com/gitlab-com/content-sites/handbook/-/merge_requests/17980#note_3069246489)).
-- **Rate limiting**: New rate limit key `ci_telemetry_auth` scoped per runner, following the pattern in
-  [`Gitlab::ApplicationRateLimiter`](https://gitlab.com/gitlab-org/gitlab/-/blob/master/lib/gitlab/application_rate_limiter.rb)
-
-The gateway caches successful auth results per token pair using the `max-age` directive from the `Cache-Control`
-header, avoiding repeated auth requests during a telemetry session.
-
-**Open design questions**:
-
-- **Gateway implementation**: Whether to implement as a standalone lightweight service, an OTEL Collector
-  extension/processor, or leverage an existing component. The gateway must be easy to operate and maintain.
-- **Service-scoped auth**: For trusted components (Job Router, Rails), service-scoped authentication may be
-  sufficient instead of per-job token validation
-  ([discussion](https://gitlab.com/gitlab-com/content-sites/handbook/-/merge_requests/17980#note_3075176238)).
-- **Team ownership**: Who builds and operates the gateway? This affects the choice of implementation approach.
-
-Related work is tracked under the [PREP work item](https://gitlab.com/gitlab-org/architecture/readiness/-/work_items/13).
+> **Note**: Past attempts at adding tracing to Rails have stumbled on data volume and instrumentation overhead.
+> [Sampling](https://opentelemetry.io/docs/concepts/sampling/) will be essential — starting with a low
+> probabilistic sampling rate and increasing it based on observed overhead and storage costs.
 
 ### Phase 4: Self-Managed and Dedicated deployment
 
@@ -1524,6 +1571,54 @@ cross deployment boundaries:
 - **Self-Managed**: Depends on
   [OAK (Omnibus Alternative Kit) delivery](/handbook/engineering/architecture/design-documents/selfmanaged_segmentation/)
   which enables shipping the OTEL Collector and/or reuse of existing deployment tooling from GitLab.com.
+
+#### Token-based authentication gateway
+
+For self-managed and Dedicated deployments where runners are not on infrastructure we control,
+OIDC/workload identity may not be available. These environments fall back to a token-based
+authentication gateway in front of the OTEL Collector.
+
+**Authentication flow (self-managed)**:
+
+1. Component includes runner token and job token in OTLP request headers
+1. Auth gateway validates tokens against Rails internal endpoint
+1. On success, gateway forwards the OTLP request to the backend (OTEL Collector or ClickStack)
+1. On failure, gateway returns `401 Unauthorized`
+
+**Rails auth endpoint specification**
+([discussion](https://gitlab.com/gitlab-org/gitlab/-/issues/589219#note_3070330639)):
+
+- **Route**: `POST /api/v4/internal/ci/telemetry/auth`
+- **Request headers**:
+  - Runner token header (identifies the runner)
+  - Job token header (JWT format — CI platform is migrating from
+     `ci_builds.token_encrypted` to JWTs). Job ID is extracted from the JWT payload.
+- **Response**:
+  - `204 No Content` on success, with `Cache-Control: private, max-age=<seconds>` header
+     indicating how long the gateway can cache the authentication result for this token pair
+  - `401 Unauthorized` if tokens are invalid or job was not executed by this runner
+- **Validation**: Decode the job JWT, verify the job was/is being executed by the runner identified by the
+  runner token.
+- **Grace period**: For jobs in a terminal state, allow a grace period for expired tokens to flush buffered spans.
+  This can leverage `Ci::JobAuthFinder` with an optional grace period parameter for expired JWTs
+  ([discussion](https://gitlab.com/gitlab-com/content-sites/handbook/-/merge_requests/17980#note_3069246489)).
+- **Rate limiting**: New rate limit key `ci_telemetry_auth` scoped per runner, following the pattern in
+  [`Gitlab::ApplicationRateLimiter`](https://gitlab.com/gitlab-org/gitlab/-/blob/master/lib/gitlab/application_rate_limiter.rb)
+
+The gateway caches successful auth results per token pair using the `max-age` directive from the `Cache-Control`
+header, avoiding repeated auth requests during a telemetry session.
+
+**Open design questions**:
+
+- **Gateway implementation**: Whether to implement as a standalone lightweight service, an OTEL Collector
+  extension/processor, or leverage an existing component. The gateway must be easy to operate and maintain.
+- **Auth for self-managed runners**: OIDC/workload identity works well for GitLab.com runners under our control,
+  but [may not address](https://gitlab.com/gitlab-com/content-sites/handbook/-/merge_requests/17980#note_3079360806)
+  the long-term use case of accepting traces from self-managed runners. The token-based auth gateway provides a
+  fallback, but a longer-term solution for self-managed environments remains an open question.
+- **Team ownership**: Who builds and operates the gateway? This affects the choice of implementation approach.
+
+Related work is tracked under the [PREP work item](https://gitlab.com/gitlab-org/architecture/readiness/-/work_items/13).
 
 ### Phase 5: Aggregated metrics for alerting
 
@@ -1628,7 +1723,8 @@ The following questions have been resolved during design review:
 | Decision | Resolution | Rationale |
 |----------|------------|-----------|
 | **CI Function limit per job** | No limit for MVC | CI Functions map to existing build stages which are already unbounded. Monitor in production and introduce limits only if needed. |
-| **Auth gateway for self-managed** | Telemetry unavailable if auth gateway not deployed | Phase 4 scope. Auth gateway must be included in Self-Managed/Dedicated deployment. |
+| **Authentication approach** | OIDC/workload identity for GitLab.com; token-based auth gateway for self-managed | Use standard OTel Collector [authentication extensions](https://opentelemetry.io/docs/collector/configuration/#authentication) on GitLab.com — avoids custom proxy, leverages OIDC/workload identity/IAP. Self-managed falls back to token-based auth gateway (Phase 4). ([discussion](https://gitlab.com/gitlab-com/content-sites/handbook/-/merge_requests/17980#note_3078583475), [follow-up](https://gitlab.com/gitlab-com/content-sites/handbook/-/merge_requests/17980#note_3079360806)) |
+| **Auth gateway for self-managed** | Telemetry unavailable if auth gateway not deployed | Phase 4 scope. Auth gateway must be included in Self-Managed/Dedicated deployment. Long-term, self-managed OIDC token issuance could eliminate the gateway. |
 | **Capability fingerprint as metadata** | Yes, include in Phase 2 | Available in job payload, enables valuable queries like "which capability groups have slow cache restores?" |
 | **ClickHouse instance timeline** | TBD | Timeline TBD. Either Platform Insights or the Observability team provides the ClickHouse instance hosting the `otel_traces` table; the OTEL Collector writes to it directly. |
 | **Telemetry coverage measurement** | Use Service Ping | Report ratio of jobs with telemetry spans vs total jobs completed in a given period. |
@@ -1872,5 +1968,12 @@ The following questions (non-exhaustive) need team discussion before finalizing 
    - Dropped `ci.span.status` custom attribute — use standard OTLP `StatusCode`/`StatusMessage` instead
    - Mapped `ci.operation.error_message` to OTLP `StatusMessage`
    - Added clarification that `ci.resource.*` attributes describe CI Function targets, not the OTLP Resource concept
+
+1. **OIDC/workload identity authentication** (per @reprazent, @igorwwwwwwwwwwwwwwwwwwww feedback):
+   - GitLab.com: Use standard OTel Collector [authentication extensions](https://opentelemetry.io/docs/collector/configuration/#authentication)
+     (OIDC, workload identity, or IAP) instead of custom token proxy
+   - Self-managed: Falls back to token-based auth gateway (Phase 4) since OIDC infrastructure may not be available
+   - Updated rate limiting, threat model, security controls, and auth gateway sections
+   - Added Design Decision documenting the dual-track approach
 
 </details>
