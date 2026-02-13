@@ -1054,7 +1054,7 @@ NOTE: Runner implementation details are tracked in [epic &20633](https://gitlab.
 
 When using the step-runner for CI Functions execution, telemetry flows through a `FollowSpan()` streaming API
 Each component in the job execution pipeline uses a standard OTEL exporter to push spans
-through the authentication gateway:
+to the telemetry backend:
 
 ```mermaid
 sequenceDiagram
@@ -1064,23 +1064,22 @@ sequenceDiagram
         participant Runner as GitLab Runner
     end
     box rgba(130, 200, 200, 0.5) Telemetry Path
-        participant GW as Auth Gateway
-        participant Backend as Telemetry Backend
+        participant Collector as OTEL Collector
     end
 
     Note over Step,SR: Step emits spans during execution
     Step->>SR: Emit span (through SDK)
     SR->>SR: Apply "span filter" (enrich with resource metrics)
     SR->>Runner: Forward spans
-    Runner->>GW: OTLP export (with auth tokens)
-    GW->>Backend: Forward to OTEL Collector/ClickStack
+    Runner->>Collector: OTLP export (with OIDC token)
+    Collector->>Collector: Insert into ClickHouse
 ```
 
 **Key architectural points**:
 
 1. **Standard OTEL export**: Runner uses the standard OpenTelemetry SDK/exporter to push spans to the
-   authentication gateway. This eliminates the need for custom streaming protocols and allows each component
-   to use off-the-shelf OTEL libraries.
+   OTEL Collector (directly with OIDC on GitLab.com, or via the authentication gateway for self-managed runners).
+   This eliminates the need for custom streaming protocols and allows each component to use off-the-shelf OTEL libraries.
 
 1. **Step-runner span collection**: Step-runner collects spans from CI Functions and forwards them to Runner.
    Step-runner does not push directly to the telemetry backend because the Runner team is
