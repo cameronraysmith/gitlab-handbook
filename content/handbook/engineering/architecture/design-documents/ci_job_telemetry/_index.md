@@ -1610,8 +1610,7 @@ components need to be deployed by the customer.
 
 The primary challenge is **authentication**: these runners are outside infrastructure
 we control, so OIDC/workload identity (which relies on our identity infrastructure)
-may not be available. The [token-based authentication
-gateway](#token-based-authentication-gateway) provides a fallback for these runners.
+may not be available. The [token-based authentication gateway](#token-based-authentication-gateway) provides a fallback for these runners.
 
 Additional considerations:
 
@@ -1620,8 +1619,7 @@ Additional considerations:
   configuration.
 - **Trust boundary**: We cannot make assumptions about the runner environment.
   Trace data must be validated and rate-limited to prevent abuse from untrusted sources.
-- **Sampling**: As self-managed runner volume grows, [probabilistic
-  sampling](#sampling-strategy) becomes important to manage storage costs.
+- **Sampling**: As self-managed runner volume grows, [probabilistic sampling](#sampling-strategy) becomes important to manage storage costs.
 
 #### Phase 4b: Self-Managed and Dedicated instances
 
@@ -1664,8 +1662,7 @@ introduces challenges that do not apply to GitLab.com:
   not all Self-Managed deployments have it enabled. Telemetry should gracefully degrade
   when ClickHouse is unavailable.
 - **Authentication**: GitLab.com uses OIDC/workload identity, which assumes infrastructure
-  we control. Self-managed instances need the [token-based auth
-  gateway](#token-based-authentication-gateway) as a fallback, adding another component.
+  we control. Self-managed instances need the [token-based auth gateway](#token-based-authentication-gateway) as a fallback, adding another component.
 - **Network topology**: On Self-Managed instances, runners may be on different networks
   than the GitLab instance. The OTEL Collector endpoint must be reachable from runner
   infrastructure, which may require firewall or proxy configuration.
@@ -1719,7 +1716,7 @@ header, avoiding repeated auth requests during a telemetry session.
   but [may not address](https://gitlab.com/gitlab-com/content-sites/handbook/-/merge_requests/17980#note_3079360806)
   the long-term use case of accepting traces from self-managed runners. The token-based auth gateway provides a
   fallback, but a longer-term solution for self-managed environments remains an open question.
-- **Team ownership**: Who builds and operates the gateway? This affects the choice of implementation approach.
+- **Team ownership**: The CI Platform team (Verify) will build the Rails auth endpoint. Ownership of the gateway component itself is TBD — candidates include CI Platform, Observability, or Distribution.
 
 Related work is tracked under the [PREP work item](https://gitlab.com/gitlab-org/architecture/readiness/-/work_items/13).
 
