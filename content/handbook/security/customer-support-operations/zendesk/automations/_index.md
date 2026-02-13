@@ -257,15 +257,15 @@ To deactivate an automation, you will need to create a MR in the sync repo. In t
    - For Zendesk Global:
 
      ```yaml
-     - field: 'brand_id'
-       value: 'GitLab Support'
+     - field: 'current_tags'
+       value: 'missing_brand'
      ```
 
    - For Zendesk US Government:
 
      ```yaml
-     - field: 'brand_id'
-       value: 'GitLab'
+     - field: 'current_tags'
+       value: 'missing_brand'
      ```
 
 1. Change the value of `conditions` to the following:
@@ -279,20 +279,32 @@ To deactivate an automation, you will need to create a MR in the sync repo. In t
        - field: 'brand_id'
          operator: 'is_not'
          value: 'GitLab - Internal'
-     any: []
+       - field: 'current_tags'
+         operator: 'not_includes'
+         value: 'missing_brand'
+       - field: 'status'
+         operator: 'is_not'
+         value: 'closed'
+       any: []
      ```
 
    - For Zendesk US Government:
 
      ```yaml
-     all:
+       all:
        - field: 'brand_id'
          operator: 'is_not'
          value: 'GitLab'
        - field: 'brand_id'
          operator: 'is_not'
          value: 'GitLab - Internal'
-     any: []
+       - field: 'current_tags'
+         operator: 'not_includes'
+         value: 'missing_brand'
+       - field: 'status'
+         operator: 'is_not'
+         value: 'closed'
+       any: []
      ```
 
 1. Change the value of the `contains_managed_content` attribute to `false`
