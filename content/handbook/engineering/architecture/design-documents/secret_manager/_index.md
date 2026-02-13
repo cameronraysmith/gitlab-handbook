@@ -88,6 +88,7 @@ This blueprint does not cover the following:
 - [ADR-010: Using Rails ActiveRecord for Secret Rotation Metadata](decisions/010_secret_rotation_metadata_storage.md)
 - [ADR-011: Use Streaming Audit Events for Customer Audit Ingress](decisions/011_http_audit.md)
 - [ADR-012: Separate JWT Domains](decisions/012_jwt_separation.md)
+- [ADR-013: OpenBao Separate Logical Database](decisions/013_openbao_separate_database.md)
 
 ### Superseded
 
