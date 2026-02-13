@@ -1124,6 +1124,26 @@ and enables extensible telemetry collection without coupling the step-runner to 
 - Individual span size limited to 4 KB (sufficient for metadata, prevents abuse)
 - Maximum spans per job: 1000 (covers complex jobs with many CI Functions)
 
+### Sampling strategy
+
+**MVC: 100% collection.** The MVC scope is limited to CI Functions on GitLab.com hosted runners — a
+low-volume subset of overall CI traffic. Collecting all traces during this phase provides complete
+visibility for debugging and performance optimization, which is important for establishing baseline
+behavior and validating the telemetry pipeline.
+
+**Post-MVC: probabilistic sampling.** As trace collection expands to all job types and
+self-managed runners, [probabilistic sampling](https://opentelemetry.io/docs/concepts/sampling/)
+becomes essential to manage storage costs and ingestion volume. The rollout strategy:
+
+1. Start with a low sampling rate (e.g., 1-5%) when expanding beyond CI Functions
+1. Gradually increase the percentage as we validate storage and query performance
+1. Consider retaining a higher rate for failed or slow jobs (higher diagnostic value)
+1. CI Functions may retain a higher sampling rate than general job traces, since they produce
+   richer span hierarchies
+
+The OTEL Collector supports configurable sampling processors, so the sampling rate can be adjusted
+without Runner or step-runner changes.
+
 ## Threat Model
 
 This section analyzes security considerations for the telemetry endpoint.
@@ -2000,5 +2020,9 @@ The following questions (non-exhaustive) need team discussion before finalizing 
    - Self-managed: Falls back to token-based auth gateway (Phase 4) since OIDC infrastructure may not be available
    - Updated rate limiting, threat model, security controls, and auth gateway sections
    - Added Design Decision documenting the dual-track approach
+
+1. **Sampling strategy** (per @reprazent feedback):
+   - MVC: 100% trace collection (low volume, CI Functions on hosted runners only)
+   - Post-MVC: Head-based probabilistic sampling via OTEL Collector's `probabilisticsamplerprocessor`
 
 </details>
