@@ -16,7 +16,7 @@ The integration of GitLab's TPRM program within the vendor Procurement flow enab
 
 ## Scope
 
-This procedure applies to all third party providers that access, store, process or transmit GitLab data.
+This procedure applies to all third-party providers that access, store, process or transmit GitLab data.
 
 ## Purpose
 
@@ -34,9 +34,9 @@ GitLab's Security TPRM program involves three components which are integrated in
 
 | Role | Responsibility |
 | ------ | ------ |
-| Security Risk Team |  Maintain a mechanism to intake and respond to TPRM Activities <br> Assess Third Party inherent and residual security risk <br> Inform Business Owners of the result of TPRM assessments |
-| Business or System Owner |  [Describe the nature of the Third Party Relationship](/handbook/finance/procurement/#step-2-submit-your-zip-request) <br> Work with the Security Risk team to facilitate the TPRM review, to include remediation activities <br>* Ensure the responsiveness of the third party as part of the security review requirements |
-| Security Assurance Management (Code Owners) | Responsible for approving significant changes and exceptions to this procedure |
+| Security Risk Team |  - Maintain a mechanism to intake and respond to TPRM Activities <br> - Assess Third Party inherent and residual security risk <br> Inform Business Owners of the result of TPRM assessments |
+| Business or System Owner |  - [Describe the nature of the Third Party Relationship](/handbook/finance/procurement/#step-2-submit-your-zip-request) <br> - Work with the Security Risk team to facilitate the TPRM review, to include remediation activities <br> - Ensure the responsiveness of the third party as part of the security review requirements |
+| Security Assurance Management (Code Owners) | - Responsible for approving significant changes and exceptions to this procedure |
 
 ### On-Call Rotation
 
@@ -68,7 +68,7 @@ Security Risk monitors various inputs to maintain compliance and ensure proper o
 - **Changes in Services:** New services and functionality from existing vendors may introduce risks not covered by previous assessments.
 - **Security Incidents:** An assessment may be triggered, along with a [Technical Security Validation](/handbook/security/security-assurance/security-risk/third-party-risk-management/#technical-security-validations), if a vendor suffers a security incident potentially impacting GitLab data.
 - **System Integrations:** Integrations between new or existing systems, especially those processing higher-sensitivity data, may require an assessment. See **[System Integrations](/handbook/security/security-assurance/security-risk/third-party-risk-management/#third-party-application-integrations)** for details.
-- **Annual High-Risk Reviews:** Vendors in-scope for compliance testing (SOC2, SOX, etc.), [GitLab Sub-Processors](https://about.gitlab.com/privacy/subprocessors/), and vendors otherwise processing Red data are reviewed annually to meet compliance obligations.
+- **Annual High-Risk Reviews:** Vendors in-scope for compliance testing (SOC 2, SOX, etc.), [GitLab Sub-Processors](https://about.gitlab.com/privacy/subprocessors/), and vendors otherwise processing Red data are reviewed annually to meet compliance obligations.
 
 ## Security Considerations for Vendor Selection
 
@@ -80,13 +80,13 @@ Security is a top priority in GitLab's vendor selection process, and GitLab is c
 When considering new software to address business needs and objectives, see below for some high level recommendations to leverage when evaluating the software's capabilities.
 
 - Does the vendor support Single Sign-On (SSO) to enable Team Members to authenticate using their network credentials?
-  - Security requires that software has the ability to integrate with Okta or Google Oauth for authentication.
+  - Security requires that software has the ability to integrate with Okta for authentication.
 - Does the vendor complete an annual independent third party audit of their security controls to show adherence to industry standards and best practices?
   - Security requires software vendors complete and share an annual independent third party audit of their security controls. Some examples of these are a [SOC 2 or ISO 27001 certification](/handbook/security/security-assurance/security-risk/third-party-risk-management/#acceptable-third-party-attestations).
 - Does the vendor incorporate Secure by Design principles throughout the software development lifecycle?
   - Security requires that software vendors perform predeployment threat modeling, vulnerability scanning, and secure coding practices during design and development phases of the software.
 - Does the vendor require an independent third party penetration test of their systems to identify and remediate vulnerabilities and weaknesses?
-  - Security requires that vendors conduct annual independent penetration testing on all systems supporting their SaaS solution and attest to the remediation or mitigation of any medium or higher severity findings.
+  - Security requires that vendors conduct annual independent penetration testing on all systems supporting their SaaS solution and attest to the remediation or mitigation of any high or critical findings posing a material threat to GitLab data.
 
 *Note: Proof of concept (Poc) and pilot software engagements may require the exchange of sensitive GitLab data and must adhere to the same evaluation of the vendor's security practices for new software requests. Security Risk recommends anonymizing sensitive GitLab data and ensuring contract language defines expectations and requirements around data security, [privacy considerations](/handbook/legal/privacy/), and [deletion of data](/handbook/finance/procurement/vendor-guidelines/vendor-agreement/#7-termination) after the PoC or pilot is complete.*
 
@@ -112,7 +112,7 @@ See below for high level recommendations to leverage when evaluating professiona
 
 The following table defines the procedures followed by TPRM engineers for vendors accessing or being transmitted different [classifications of GitLab data](/handbook/security/policies_and_standards/data-classification-standard/). The below procedures are initiated during the [Procurement](/handbook/finance/procurement/#--what-is-the-procurement-process-at-gitlab) process and are followed in all instances where applicable vendors have not been reviewed within the approval windows defined below. **Misalignment with [TPRM's Minimum Security Standards](#third-party-minimum-security-standards) may result in denial of a vendor requisition or issuance of a Security Notice.** If a Security Notice was documented at the time of the previous assessment, inquiry will be performed prior to requisition approval to determine the current status of the identified deficiencies. Depending on the nature of the deficiency, a new TPRM assessment may be required. Any updates will be documented within the Security Notice Issue.
 
-| Data<br>Classification | Request | Supplemental<br>Questionnaire | Okta SSO? | New BIA /<br>Tech Stack Entry? | Bitsight<br>Review? | Evidence of PenTest<br>and BCP Testing |
+| Data<br>Classification | Request | Supplemental<br>Questionnaire | Okta SSO? | New BIA /<br>Tech Stack Entry? | Bitsight<br>Review? | Evidence of Pen Testing |
 | ------ | ------ |------ |------ |------ |------ | ------ |
 |Red     |3rd Party Attestation |     Yes|          If applicable|     Yes|    If Applicable | Yes |
 |Orange SaaS Systems or Locally Hosted/Installed Systems with Data Exchange| 3rd Party Attestation|     Yes|          Yes|     Yes|     Yes | Yes |
@@ -237,19 +237,17 @@ Vendors that fail to meet GitLab's Third Party Risk Assessment requirements will
 
 TPRM utilizes a risk-based approach when assessing third parties. Specific procedures used to assess different vendor types / risk profiles can be found within the [TPRM Assessment Requirements](#tprm-assessment-requirements) section above.
 
-The Security Risk Team will take reasonable steps to collaborate with vendors and obtain the documentation necessary to complete our review. Depending on the service provided and the data being transmitted, this may include requests for a Third Party Security Attestation and other relevant documentation such as a penetration testing summary and business continuity plan test. In the event that a vendor does not maintain this documentation, or refuses to provide it, the Security Risk team may deny the request or require completion of a [TPRM Security Notice](#tprm-security-notice-process) prior to approval.
+The Security Risk Team will take reasonable steps to collaborate with vendors and obtain the documentation necessary to complete our review. Depending on the service provided and the data being transmitted, this may include requests for a Third Party Security Attestation and other relevant documentation such as a penetration testing summary. In the event that a vendor does not maintain this documentation, or refuses to provide it, the Security Risk team may deny the request or require completion of a [TPRM Security Notice](#tprm-security-notice-process) prior to approval.
 
 Deficiencies commonly identified during our TPRM procedures are listed below:
 
-1. Lack of third-party Security attestation such as an ISO 27001, SOC2 Type 2
+1. Lack of third-party Security attestation such as an ISO 27001, SOC 2 Type 2
 1. Lack of background checks for employees and contractors
 1. Inability to integrate with [Okta](/handbook/security/corporate/end-user-services/okta/#what-is-okta)* (in alignment with [GitLab's Password Standard](/handbook/security/policies_and_standards/password-standard/#application-authentication-requirements))
-   - If the Okta integration is not in place or not possible, native multi-factor authentication (MFA) capabilities can be a mitigating control.
+   - If the Okta integration is not in place or not possible, native multi-factor authentication (MFA) capabilities can be a mitigating control. This should be escalated to CorpSec for sign-off prior to approving the associated requisition.
 1. Systems lacking evidence of a recent penetration test
-1. Unresolved deficiencies documented within the penetration test with no apparent remediation plan or expected remediation date
+1. Unresolved High and/or Critical penetration testing findings with no apparent remediation plan or expected remediation date
    - Penetration testing findings are reviewed by the engineer to understand the nature of the deficiency and their impact to GitLab. Deficiencies found to present a negligible impact to GitLab or that are sufficiently mitigated by existing GitLab controls may not result in an adverse conclusion.
-
-*While Okta SSO integration is GitLab's preferred method of authentication, IT Engineering can review and approve alternative SSO methods (such as Google Oauth) on a case by case basis.
 
 Deficiencies identified are reviewed in the context of the vendor's greater Security environment and the data transmitted. If a material risk to GitLab data is identified, this will be reported to the Business Owner via the [TPRM Security Notice Process](#tprm-security-notice-process).
 
@@ -263,11 +261,11 @@ GitLab obtains and reviews third-party attestations to provide assurance over th
 - Design and implementation of a coherent and comprehensive suite of information security controls and/or other forms of risk treatment (such as risk avoidance or risk transfer) to address those risks that are deemed unacceptable; and
 - Adoption of an overarching management process to ensure that the information security controls continue to meet the organization's information security needs on an ongoing basis. ([Source](https://en.wikipedia.org/wiki/ISO/IEC_27001#:~:text=2020.%5B5%5D-,How%20the%20standard%20works,-%5Bedit%5D))
 
-In the event that a vendor provides a valid ISO 27001 certificate but is unable to provide their SoA and ISMS scoping document, we require the completion of a self-attestation such as a SIG or CAIQ to meet our assessment criteria and gain a better understanding of their security environment.
+In the event that a vendor provides a valid ISO 27001 certificate but is unable to provide their SoA, we require the completion of a self-attestation such as a SIG or CAIQ to meet our assessment criteria and gain a better understanding of their security environment.
 
 *Be aware that ISO 27001 certificates include an expiration date. Once this date has passed, the certificate is no longer valid and should not be leveraged in our assessment.*
 
-**SOC 2 Type 2:** The SOC 2 Type 2 report is the preferred attestation when assessing third party risk, as this report details  the design of an organization's information system and how various forms of risk are addressed. This report not only details the controls in place within an organization, but it also includes independent validation of whether or not each of those controls functioned effectively during the audit period. This report should be reviewed to validate the following:
+**SOC 2 Type 2:** The SOC 2 Type 2 report is the preferred attestation when assessing third party risk, as this report details the design of an organization's information system and how various forms of risk are addressed. This report not only details the controls in place within an organization, but it also includes independent validation of whether or not each of those controls functioned effectively during the audit period. This report should be reviewed to validate the following:
 
 - The report provides coverage over the service being provided to GitLab;
 - The report was issued within the last 12 months;
@@ -296,7 +294,7 @@ The Security Risk team obtains vendor SOC 2 reports during our reviews and deter
 |1|Ensuring accuracy of data shared with vendor|We should reduce the risk of [data quality problems](/handbook/enterprise-data/data-governance/data-quality/#types-of-data-quality-problems) which can arise when moving data from one system to another. This can be done by comparing source data to destination data. Queries used to generate the data should be reviewed to ensure things aren't filtered out inappropriately.| SC-8 |
 |2|Adding and removing access to the application|For new applications, the Tech Stack Add process should facilitate on-boarding applications into our [access request](/handbook/security/corporate/end-user-services/access-requests/access-requests/) and [off-boarding](/handbook/business-technology/tech-stack-applications/#updating-the-offboarding-templates) processes. For existing applications, ensure that the processes mentioned above are followed for your application.| AC-2|
 |3|Controlling access to our network|We don't have a [traditional enterprise network](/handbook/security/product-security/security-platforms-architecture/security-architecture/zero-trust/#zero-trust). Integrating with [Okta](/handbook/security/corporate/end-user-services/okta/#adding-new-applications-to-okta) should help ensure access to the application is gated behind multi-factor authentication and is accessible only through Okta.|AC-17|
-|4|Reviewing access to the application|Access Reviews for Tier 1 and Tier 2 systems that are in scope for our [compliance and regulatory programs](/handbook/business-technology/tech-stack-applications/#compliance). System owners of Tier 1/2/3 systems that are not in scope for our compliance and regulatory program are highly encouraged to perform a minimum of an annual terminated access review for their owned systems using [this process](/handbook/security/security-assurance/security-compliance/access-reviews/) as a guide. Access reviews for Tier 4 systems are not required. To request an ad-hoc access review, create a request issue [here](https://gitlab.com/gitlab-com/gl-security/security-assurance/team-commercial-compliance/user-access-review/-/issues/new?issuable_template=Ad-Hoc%20User%20Access%20Review%20Request). Reminders of the periodic review can be set up as Google Calendar events on a shared calendar or an issue can be created on scheduled pipeline in GitLab.| AC-6 |
+|4|Reviewing access to the application|Access Reviews are performed for Tier 1 and Tier 2 systems that are in scope for our [compliance and regulatory programs](/handbook/business-technology/tech-stack-applications/#compliance). System owners of Tier 1/2/3 systems that are not in scope for our compliance and regulatory program are highly encouraged to perform a minimum of an annual terminated access review for their owned systems using [this process](/handbook/security/security-assurance/security-compliance/access-reviews/) as a guide. Access reviews for Tier 4 systems are not required. To request an ad-hoc access review, create a request issue [here](https://gitlab.com/gitlab-com/gl-security/security-assurance/team-commercial-compliance/user-access-review/-/issues/new?issuable_template=Ad-Hoc%20User%20Access%20Review%20Request). Reminders of the periodic review can be set up as Google Calendar events on a shared calendar or an issue can be created on scheduled pipeline in GitLab.| AC-6 |
 |5|Notify vendor of changes timely|Work with the vendor to understand which changes need to be communicated. A common instance is when someone leaves a company that was considered a primary or secondary point of contact for the vendor or in the event of a security breach. Establish a process for documenting these scenarios, how they're communicated, and SLAs for doing so.| SR-8 |
 |6|Establishing disaster recovery procedures|We should be prepared for an outage of the application. Would we be able to reproduce the data that isn't available due to the outage? Document a procedure for how we would respond to an outage of an application.| CP-2 |
 
@@ -306,7 +304,7 @@ Questions regarding CUECs can be directed to the #sec-assurance channel in Slack
 
 ### Standard Information Gathering (SIG) Questionnaire for Vendor Self Attestation
 
-A self-attestation such as a [SIG questionnaire](https://sharedassessments.org/sig/), or equivalent document such as a CAIQ, is required if an individual-use software vendor is unable to provide a valid SOC 2 Type 2 report or an ISO 27001 certificate along with its Statement of Applicability and ISMS scoping document. Red vendors or Orange SaaS vendors are required to provide a Third-Party Attestation as defined above. The SIG questionnaire is reviewed alongside the responses to our Security Questionnaire when assessing the maturity of a service organization's Security environment.
+A self-attestation such as a [SIG questionnaire](https://sharedassessments.org/sig/), or equivalent document such as a CAIQ, is required if an individual-use software vendor is unable to provide a valid SOC 2 Type 2 report or an ISO 27001 certificate along with its Statement of Applicability. Red vendors or Orange SaaS vendors are required to provide a Third-Party Attestation as defined above. The SIG questionnaire is reviewed alongside the responses to our Security Questionnaire when assessing the maturity of a service organization's Security environment.
 
 Security Risk maintains multiple templated versions of the SIG questionnaire for use depending on the product or service being assessed, as some vendors may not have a SIG questionnaire or equivalent to provide. The SIG templates include instructions noting that we only require Inquiry responses within Columns D and E of the main questionnaire tab, as additional requests for information or documentation within the SIG are generally not required. Note that potential fringe cases *could* exist wherein professional discretion may dictate the necessity for additional documentation requests to supplement vendor responses. Further, professional discretion should be applied when making decisions as to which version of the SIG questionnaire should be sent. For cases in which the level of review required is unclear, engineers are encouraged to discuss with the @Security-Risk team in the #Sec-Assurance-Team channel to come to a decision considering factors such as the services offered, data exchanged and the outcome of previous assessments.
 
@@ -371,7 +369,7 @@ Usage of Bitsight provides the Security Risk team with a comprehensive and conti
 
 Bitsight's Total Risk Monitoring is leveraged to obtain additional assurance over the security of a vendor's externally accessible environment by use of public scans and peer benchmarking. When assessing a vendor, their Bitsight report is downloaded and reviewed to determine whether their scoring is adequate, as evidenced by an "Advanced" security rating. Bitsight ratings of "Basic" or "Intermediate" are reviewed in further depth to understand the rationale behind the lower rating and whether the deficiencies identified may indicate a risk to GitLab. Due to the wide scope of Bitsight's scans, some deficiencies may exist within areas that do not impact GitLab's usage of a vendor's service(s), and thus do not contribute to the vendor's residual risk. If deficiencies are identified that may present a material risk to GitLab, further inquiry may be performed with the vendor to determine whether they have been resolved. Un-resolved material deficiencies should be documented within the TPRM Assessment Report and reported to the Business Owner via the [TPRM Security Notice Process](#tprm-security-notice-process) defined below.
 
-If a vendor is not available in Bitsight, the assessor should [submit a Company Request](https://help.bitsighttech.com/hc/en-us/articles/231344488-Company-) within BitSight. We can leverage their penetration testing report and relevant SOC 2 controls for assurance if the request cannot be fulfilled in time to support the assessment. If BitSight is able to add the vendor, the results should be added to the TPRM review which triggered the request.
+Assessors should [submit a Company Request](https://help.bitsighttech.com/hc/en-us/articles/231344488-Company-) if a vendor is not present within BitSight at the time of review.
 
 - **Bitsight Daily Alerting**
 
@@ -486,17 +484,13 @@ Integrations between systems within GitLab's environment are subject to the abov
 
 The Application Integration Request process functions to allow visibility and oversight of systems interacting with each other in support of GitLab. This process also functions as a "soft gate" for the Security Risk team to identify and assess existing systems that are not subject to the standard Zip procurement process. Each system within the integration request is reviewed to determine whether an assessment has previously been completed to address the sensitivity of data being transmitted as a result of the proposed integration. New systems, or integrations resulting in increased sensitivity of data being transmitted to a system, will require a TPRM review be completed prior to approval of the request. If each system listed within the request has been previously assessed at any point in alignment with the data shared in the new integration, the request can be approved prior to additional review.
 
-App Integration Requests are subject to an extended 24 month approval window to support alignment between our TPRM reviews and contract renewals. If the review for either system in question has aged out of its approval window, the request can be approved with a new review of either system being launched and completed afterwards. This is intended to support GitLab's values of Iteration and Results by not delaying integrations that we believe to be of lower risk. If our review criteria have been met, but areas of concern have otherwise been identified, assessors are encouraged to use professional judgment in not approving the request until the items are resolved or until a new assessment has been completed. Deficiencies identified as a result of Application Integration Requests are reported to the Business Owner of the related system, which may or may not be the individual that opened the Integration Request.
+App Integration Requests are subject to an extended 24 month approval window to support alignment between our TPRM reviews and contract renewals. If the review for either system in question has aged out of its approval window, the request can be approved with a new review of either system being launched and completed afterwards. This is intended to support GitLab's values of Iteration and Results by not delaying integrations that we believe to be of lower risk. If our review criteria have been met, but areas of concern have otherwise been identified, assessors are encouraged to use professional judgment in delaying approval until the items are resolved or a new assessment has been completed. Deficiencies identified as a result of Application Integration Requests are reported to the Business Owner of the related system, which may or may not be the individual that opened the Integration Request.
 
 #### Individual-Use Software Requests
 
 Procedures for requesting individual-use software can be found [here](https://internal.gitlab.com/handbook/finance/procurement/pre-approved-individual-use-software/). These tools are often categorized as having a [Critical System Tier](/handbook/security/security-assurance/security-risk/storm-program/critical-systems) of '4' and are not required to be represented in the [Tech Stack](/handbook/business-technology/tech-stack-applications/) due to a lack of centralized ownership.
 
 Orange Individual-Use Software is assessed under a reduced scope in consideration of vendor resourcing and the limited scope of usage within GitLab. See the [TPRM Assessment Requirements](/handbook/security/security-assurance/security-risk/third-party-risk-management/#tprm-assessment-requirements) section above for more detail on requirements for these vendors. Assessors are encouraged to perform a full-scope assessment if they feel one is warranted. Security Risk reserves the right to disallow or withhold approval for Individual Use Software that does not meet our security requirements. Exceptions to this process will be considered on a case-by-case basis and reported to relevant stakeholders via the TPRM Security Notice process. For more information, refer to GitLab's [Internal Acceptable Use Policy](/handbook/people-group/acceptable-use-policy/).
-
-### Independent Assessments
-
-Want to vet a third party before initiating a new procurement request? [Click here to open a new Third Party Risk Intake Request](https://gitlab.com/gitlab-com/gl-security/security-assurance/security-risk-team/third-party-vendor-security-management/-/issues/new?issuable_template=TPRM%20Intake%20Request).
 
 #### Documentation Requests
 
