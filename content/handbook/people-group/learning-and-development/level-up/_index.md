@@ -302,6 +302,8 @@ Compliance training is mandatory training that all team members (or specific gro
 - Data privacy
 - Export controls and trade compliance
 
+You can review an up to date list of compliance trainings being assigned from LevelUp [here](https://docs.google.com/document/d/1IYpcpoOxKhQrnp9xH0k8eZB8MtdRJ1jh/edit).
+
 ### Compliance Notifications
 
 When compliance training is assigned to you, you'll receive:
