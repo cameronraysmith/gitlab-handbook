@@ -111,6 +111,9 @@
 /content/handbook/engineering/data-engineering/analytics/platform-insights.md @dennis @nicholasklick
 /content/handbook/engineering/data-engineering/analytics/optimize.md @dennis @blabuschagne
 
+^[eta]
+/content/handbook/eta @ccurato @marc_disabatino @nitin-garg
+
 ^[Eng-AI-department]
 /content/handbook/engineering/ai/ @timzallmann @changzhengliu @mnohr @juan-silva @bastirehm @mcorren @dashaadu @donaldcook @aelhusseiny @wortschi @aying-gl @samdbeckham 
 /content/handbook/engineering/development/database.md @alexives
