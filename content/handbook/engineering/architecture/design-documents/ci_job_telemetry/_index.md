@@ -2020,6 +2020,21 @@ The following questions (non-exhaustive) need team discussion before finalizing 
    - Self-managed: Falls back to token-based auth gateway (Phase 4) since OIDC infrastructure may not be available
    - Updated rate limiting, threat model, security controls, and auth gateway sections
    - Added Design Decision documenting the dual-track approach
+   - Moved GitLab.com OIDC auth details into Proposal section (MVC scope)
+   - Moved self-managed auth gateway into Phase 4 (post-MVC scope)
+   - Split high-level architecture into MVC and post-MVC diagrams
+
+1. **Formalize Alternative 5 as chosen approach**:
+   - Marked Alternative 5 (OTEL Collector → ClickHouse directly) as chosen, with DIP team raising no concerns
+   - Reframed Alternative 6 (ClickStack) as a future migration path, not a competing choice
+   - Replaced `otel_traces` schema with actual OTEL ClickHouse exporter DDL (was showing ClickStack schema)
+   - Corrected "follows ClickStack schema exactly" → "functionally compatible"
+
+1. **Use Observability team's ClickHouse instance** (per @reprazent feedback):
+   - All distributed traces across GitLab services should be co-located for cross-service correlation
+   - Switched from Platform Insights DIP instance to Observability team's instance
+     ([`clickhouse-cloud` MR !102](https://gitlab.com/gitlab-com/gl-infra/observability/clickhouse-cloud/-/merge_requests/102))
+   - Removed stale "~3 weeks from prioritization" estimate
 
 1. **Sampling strategy** (per @reprazent feedback):
    - MVC: 100% trace collection (low volume, CI Functions on hosted runners only)
