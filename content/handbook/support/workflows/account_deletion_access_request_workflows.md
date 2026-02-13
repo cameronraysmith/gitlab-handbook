@@ -54,8 +54,6 @@ Find the appropriate workflow below to process privacy requests, based on the re
 - [Data Access Requests](#data-access-requests)
 - [Data Portability Requests]*(coming soon)*
 
-As a reminder, before processing a request you should make sure that you have already [Streamlined Your Workflow](/handbook/support/workflows/personal_data_access_account_deletion#streamlining-your-workflow) to make requests easier to process.
-
 #### **Deletion Requests**
 
 The following are the types of requests that a user can submit. Click the link for each to jump to the associated workflow for processing that request.
