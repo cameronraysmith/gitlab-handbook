@@ -113,7 +113,7 @@ This section links all different technical proposals that are being evaluated.
 - [Cells: Infrastructure](./infrastructure/_index.md)
 - [Feature Flags](./infrastructure/feature_flags.md) - ([Previous iteration](feature_flags.md))
 - [Settings Synchronization](./proposal-admin_area_setting_sychronization_in_cells.md)
-- [Organization migration](migration.md)
+- [Organization migration](../organization-data-migration/_index.md)
 - [Routable Tokens](routable_tokens.md)
 
 ## Impacted features
