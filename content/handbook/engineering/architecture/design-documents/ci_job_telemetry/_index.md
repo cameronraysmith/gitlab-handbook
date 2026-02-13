@@ -59,16 +59,16 @@ This section summarizes the components required for CI Job Telemetry and their c
 |-----------|-------|--------|----------|-------|
 | Runner instrumentation | Runner Core | [Not started](https://gitlab.com/groups/gitlab-org/-/epics/20633) | TBD (MVC blocker) | Collects telemetry spans, pushes through auth gateway |
 | Authentication gateway | TBD | Not started | TBD (MVC blocker) | Validates runner/job tokens, forwards to OTEL backend |
-| OTEL Collector | Observability / Platform Insights | Production-ready | Available | Standard OTEL Collector with ClickHouse exporter — writes to `otel_traces` |
+| OTEL Collector | Observability | Production-ready | Available | Standard OTEL Collector with ClickHouse exporter — writes to `otel_traces` |
 | ClickHouse schema + MV | CI Platform | Not started | TBD | `otel_traces` table, `ci_job_telemetry_traces` MV ([ClickStack schema pattern](#clickhouse-schema)) |
-| ClickHouse instance | Platform Insights / Observability | Needs enablement | ~3 weeks from prioritization | Shared ClickHouse instance for telemetry data ([Proposal MR](https://gitlab.com/gitlab-com/gl-infra/readiness/-/merge_requests/248)) |
+| ClickHouse instance | Observability | Needs enablement | TBD (Observability team) | Shared ClickHouse instance for all distributed traces ([MR](https://gitlab.com/gitlab-com/gl-infra/observability/clickhouse-cloud/-/merge_requests/102)) |
 
 ### MVC timeline constraints
 
 - **Target**: GitLab.com private runners building `gitlab-org` projects only (Customer 0 use case)
 - **Blocking dependencies**:
-  - ClickHouse instance enablement for CI telemetry (~3 weeks from prioritization)
-  - OTEL Collector deployment (standard component, managed by Observability / Platform Insights)
+  - ClickHouse instance enablement for CI telemetry (TBD, depends on Observability team prioritization)
+  - OTEL Collector deployment (standard component, managed by Observability)
   - Authentication gateway implementation (team TBD)
 - **Post-MVC**: Expand to all GitLab.com runners, then self-managed runners on GitLab.com, then Self-Managed (depends on [OAK](/handbook/engineering/architecture/design-documents/selfmanaged_segmentation/)) and Dedicated (requires GET/Instrumentor integration)
 
@@ -333,7 +333,7 @@ This initiative requires coordination across multiple teams. MVC work items can 
 | **Runner Core** (Verify)         | [Instrument Runner to collect and push telemetry spans](https://gitlab.com/gitlab-com/content-sites/handbook/-/merge_requests/17980#note_3022842795) using standard OTEL exporter | Yes (MVC)    | Design phase             |
 | **TBD**                          | [Authentication gateway](#token-based-authentication-gateway) (token validation, OTEL forwarding)                                                                         | Post-MVC     | Not started              |
 | **CI Platform** (Verify)         | [Rails auth endpoint](#token-based-authentication-gateway) (`POST /api/v4/internal/ci/telemetry/auth`)                                                                    | Post-MVC     | Not started (~1 week)    |
-| **Platform Insights**            | ClickHouse instance hosting for `otel_traces` and `ci_job_telemetry_traces` tables on the [company-wide DIP instance](https://gitlab.com/gitlab-com/gl-infra/readiness/-/merge_requests/248/diffs#77e394cdb92268108e369aaad1cd4146dbdaa9b3_0_26) | Yes (MVC)    | Coordination needed      |
+| **Observability**                | ClickHouse instance hosting for `otel_traces` and `ci_job_telemetry_traces` tables on the [Observability ClickHouse instance](https://gitlab.com/gitlab-com/gl-infra/observability/clickhouse-cloud/-/merge_requests/102) | Yes (MVC)    | Coordination needed      |
 | **CI Platform** (Verify)         | ClickHouse schema: `otel_traces` table + `ci_job_telemetry_traces` Materialized View ([ClickStack schema pattern](#clickhouse-schema)) | Yes (MVC)    | Not started              |
 | **Runner Core** (Verify)         | [Job Router telemetry integration](#phase-2-job-router-telemetry)                                                                                                       | No (Phase 2) | Future                   |
 | **Pipeline Execution** (Verify)  | [Rails job lifecycle telemetry](#phase-3-rails-integration)                                                                                                             | No (Phase 3) | Future                   |
@@ -346,8 +346,9 @@ This initiative requires coordination across multiple teams. MVC work items can 
   [ClickHouse exporter](https://github.com/open-telemetry/opentelemetry-collector-contrib/tree/main/exporter/clickhouseexporter)
   writes OTLP data directly to the `otel_traces` table. A ClickHouse Materialized View handles CI-specific
   transformation into `ci_job_telemetry_traces` at insert time. See [ClickHouse schema](#clickhouse-schema) for details.
-- **Platform Insights scope**: The [company-wide DIP ClickHouse instance](https://gitlab.com/gitlab-com/gl-infra/readiness/-/merge_requests/248/diffs#77e394cdb92268108e369aaad1cd4146dbdaa9b3_0_26)
-  hosts the `otel_traces` and `ci_job_telemetry_traces` tables. DIP is production-ready (powering Usage Billing for DAP).
+- **ClickHouse instance**: The [Observability team's ClickHouse instance](https://gitlab.com/gitlab-com/gl-infra/observability/clickhouse-cloud/-/merge_requests/102)
+  hosts the `otel_traces` and `ci_job_telemetry_traces` tables. All distributed traces across GitLab's services should be in
+  the same ClickHouse instance to enable cross-service trace correlation.
 - **Observability collaboration**: The Observability team is building distributed tracing infrastructure for all GitLab
   services (see [epic 1517](https://gitlab.com/groups/gitlab-org/-/epics/1517)). They may provide the OTEL Collector
   deployment and ClickHouse hosting as part of their `tenant-observability-stack`. See [Relationship to GitLab Observability](#relationship-to-gitlab-observability).
@@ -390,7 +391,7 @@ This initiative requires coordination across multiple teams. MVC work items can 
 | Data ingress | Free | Runners, OTEL Collector, and ClickHouse all on GCP |
 | Data egress | ~$1/month | 30 GB inter-region at $0.036/GB (dashboard queries) |
 
-Cost assumes CI telemetry shares an existing company-wide ClickHouse instance, so incremental cost is storage and egress only.
+Cost assumes CI telemetry shares the [Observability team's ClickHouse instance](https://gitlab.com/gitlab-com/gl-infra/observability/clickhouse-cloud/-/merge_requests/102), so incremental cost is storage and egress only.
 See [pricing calculator](https://clickhouse.com/pricing?plan=enterprise&provider=gcp&region=gcp-us-east1&useCase=observability&hours=24&computeMinSize=8&computeMaxSize=8&replicas=3&storage=1800GB&storageCompressed=true&backupFrequency=24&backupRetention=30&estimateBackup=true&fullBackup=1.8TB&incrementalBackup=18GB&transfers[0][type]=inter-region&transfers[0][value]=30GB&transfers[0][region]=gcp-us-central1) for detailed assumptions (ClickHouse Cloud Enterprise, GCP).
 
 ## Design and implementation details
@@ -1750,7 +1751,7 @@ The following questions have been resolved during design review:
 | **Authentication approach** | OIDC/workload identity for GitLab.com; token-based auth gateway for self-managed | Use standard OTel Collector [authentication extensions](https://opentelemetry.io/docs/collector/configuration/#authentication) on GitLab.com — avoids custom proxy, leverages OIDC/workload identity/IAP. Self-managed falls back to token-based auth gateway (Phase 4). ([discussion](https://gitlab.com/gitlab-com/content-sites/handbook/-/merge_requests/17980#note_3078583475), [follow-up](https://gitlab.com/gitlab-com/content-sites/handbook/-/merge_requests/17980#note_3079360806)) |
 | **Auth gateway for self-managed** | Telemetry unavailable if auth gateway not deployed | Phase 4 scope. Auth gateway must be included in Self-Managed/Dedicated deployment. Long-term, self-managed OIDC token issuance could eliminate the gateway. |
 | **Capability fingerprint as metadata** | Yes, include in Phase 2 | Available in job payload, enables valuable queries like "which capability groups have slow cache restores?" |
-| **ClickHouse instance timeline** | TBD | Timeline TBD. Either Platform Insights or the Observability team provides the ClickHouse instance hosting the `otel_traces` table; the OTEL Collector writes to it directly. |
+| **ClickHouse instance** | Observability team's instance | The [Observability team's ClickHouse instance](https://gitlab.com/gitlab-com/gl-infra/observability/clickhouse-cloud/-/merge_requests/102) hosts the `otel_traces` table; the OTEL Collector writes to it directly. All distributed traces should be co-located to enable cross-service trace correlation. ([discussion](https://gitlab.com/gitlab-com/content-sites/handbook/-/merge_requests/17980#note_3078667261)) |
 | **Telemetry coverage measurement** | Use Service Ping | Report ratio of jobs with telemetry spans vs total jobs completed in a given period. |
 | **Memory management for spans** | Non-issue with OTEL SDK batching | OTEL SDK batches spans (default 5-second intervals or max count) and exports them. Spans are not accumulated indefinitely in memory. |
 | **Resource usage metrics** | Yes, post-MVC using "span filters" | Collected by step-runner through Platform Services plugins; environment-specific (Docker API, Kubernetes Metrics Server, `/proc` parsing). See [Step-runner telemetry integration](#step-runner-telemetry-integration). |
@@ -1771,7 +1772,7 @@ The following questions (non-exhaustive) need team discussion before finalizing 
 
    *Note: Memory management for span accumulation is not a concern since the OTEL SDK batches and exports spans at regular intervals (default 5 seconds or max count).*
 
-### Platform Insights
+### ClickHouse schema
 
 1. **ClickHouse JSON columns as MV alternative** (post-MVC): Could ClickHouse's native JSON
    column type replace the `ci_job_telemetry_traces` Materialized View? The JSON type stores
