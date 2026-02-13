@@ -244,11 +244,13 @@ are automatically executed:
 
 1. **Sequence Alteration Execution**
 
-   The `alter_cell_sequences_range` function:
-
+   The `alter_cell_sequences_range` rake task:
    - Logs: `"Running gitlab:db:alter_cell_sequences_range rake task with (minval, maxval)"`
-   - Calls `Gitlab::Database::AlterCellSequencesRange.new` to actually modify the PostgreSQL sequences
-   - Updates all relevant sequences to use the ranges fetched from Topology Service
+   - Calls `Gitlab::Database::AlterCellSequencesRange` class to modify the PostgreSQL sequences.
+   - The `Gitlab::Database::AlterCellSequencesRange` class:
+     - Iterates over all existing sequences and alters their range (`MINVALUE`, `MAXVALUE`, `START`, `RESTART`) to match the cell's assigned range.
+     - Creates an `alter_new_sequences_range()` database function that automatically applies the cell's sequence range to any newly created or altered sequences.
+     - Creates an `alter_new_sequences_range` event trigger that fires on `CREATE TABLE`, `ALTER TABLE`, `CREATE SEQUENCE`, and `ALTER SEQUENCE` DDL commands, executing the above function.
 
 1. **Configuration Requirements**
 
