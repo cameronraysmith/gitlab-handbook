@@ -81,6 +81,7 @@ In line with our value of transparency, communicate broadly when you will be awa
 - Add an out-of-office automated Gmail response including your away dates and identify someone to contact in your absence.
 - Consider sharing your planned time off as an FYI in your team's Slack channel(s), especially if you lead a team.
 - [Schedule reminder messages](https://slack.com/help/articles/201457107-Send-and-read-messages) in Slack to notify your team about pending items while you're away
+- Check all assigned MR reviews on your last working day before PTO. For each review, either complete the review if time permits, or leave a comment with your PTO dates and expected return, or reassign to another available reviewer. 
 - If your team has a specific scheduling calendar, update it with your time off plans.
 
 {{% /details %}}

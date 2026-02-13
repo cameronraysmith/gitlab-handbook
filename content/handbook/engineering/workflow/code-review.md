@@ -23,6 +23,18 @@ You can also help community contributors get their merge requests ready, by beco
 
 Note that while all engineers can review all merge requests, the ability to *accept* merge requests is restricted to maintainers.
 
+### Managing Review Assignments Before PTO
+
+Before taking paid time off, reviewers should:
+
+- Check all MR reviews assigned to you on your last working day before PTO
+- Respect the [review SLO](#review-response-slo) by either:
+  - Leaving a message on the MR with your PTO dates and expected return
+  - Reassigning the review to another available reviewer
+- If you're unable to complete a review before your PTO begins, notify the MR author directly
+
+This ensures merge requests don't become blocked during your absence.
+
 ## Maintainer
 
 Maintainers are GitLab engineers who are experts at code review, know the GitLab product and codebase very well, and are empowered to accept merge requests in one or several [GitLab Engineering Projects](/handbook/engineering/projects/).
