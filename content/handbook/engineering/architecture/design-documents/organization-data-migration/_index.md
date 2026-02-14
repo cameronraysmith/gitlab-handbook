@@ -13,6 +13,8 @@ aliases:
   - /handbook/engineering/architecture/design-documents/cells/migration/
 ---
 
+{{< engineering/design-document-header >}}
+
 ## Summary
 
 All user data will be wrapped in an [Organization](../cells/goals.md#organizations)
