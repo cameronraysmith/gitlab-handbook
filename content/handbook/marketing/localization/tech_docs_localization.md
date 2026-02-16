@@ -180,6 +180,16 @@ There are two primary types of Translation MRs created automatically in the loca
 
 Both MR types follow the same upstream merge process after being merged to the main-translation branch.
 
+#### Sequential merge order for AI and Human Translation MRs
+
+When a translation request generates both an AI Translation MR and a Human Translation MR for the same files, the two MRs must be merged in a specific order: AI first, then Human. This is enforced automatically by the [Argo GitLab Integration](https://gitlab.com/gitlab-com/localization/argo-gitlab-integration), specifically [this enhancement in v0.8.0+](https://gitlab.com/gitlab-com/localization/argo-gitlab-integration/-/work_items/67), which rebases the Human Translation MR onto the commit created by the merged AI Translation MR.
+
+This sequential pattern exists because of how Git handles change detection. Git stores content as changes, not as literal files. When AI translations are created in the TMS and then human reviewers revert them back to the original human translations, the Human Translation MR contains no diff for those segments (the content is unchanged from the reviewer's perspective). Meanwhile, the AI Translation MR does contain a diff. If the two MRs are merged independently, Git treats the AI changes as the most recent update and silently overwrites the human translations, with no merge conflict to alert the reviewer.
+
+By rebasing the Human Translation MR after the AI merge, every human-reviewed segment is guaranteed to overwrite its AI counterpart, regardless of whether the human reviewer accepted, modified, or reverted the AI translation.
+
+For the full technical investigation and solution details, see [AI translations overwrite human translations during MR merge due to Git change detection behavior](https://gitlab.com/gitlab-com/localization/docs-site-localization/-/issues/370).
+
 #### Regular upstream merges
 
 After translations are reviewed and merged to the main-translation branch on the fork, a new MR is automatically created to merge translations upstream.
