@@ -30,7 +30,7 @@ The technical interview for this role is conducted by support engineers. It is a
 
 ### Behavioural panel interview
 
-**GitLab Participants**: Support Manager and one other (Support Manager or Support Engineer).  At least one interviewer will be non-male.
+**GitLab Participants**: A gender-diverse two-person panel, consisting of a Support Manager and one other (Support Manager or Support Engineer) teammate.
 
 The behavioural interview may cover any topics of the previous interviews where there was unclear data or a need to dive deeper.
 
