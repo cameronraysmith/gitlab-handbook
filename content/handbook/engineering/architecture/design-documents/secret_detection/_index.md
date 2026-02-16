@@ -323,7 +323,9 @@ to focus on Git text blobs.
 The responsibility of the service will be limited to running Secret Detection scan on the given set of input blobs. More
 details about the service are outlined in [ADR 004: Secret Detection Scanner Service](decisions/004_secret_detection_scanner_service).
 
-The introduction of a dedicated service impacts the workflow for Secret Push Protection as follows:
+The introduction of a dedicated service impacts the workflow for Secret Push Protection by providing a fallback to reduce load on the monolith controlled by the [`use_secret_detection_service` operational feature flag](https://docs.gitlab.com/administration/feature_flags/list/#eeonlyproduct). When enabled, the monolith routes scanning to [SDS deployed on Runway](https://gitlab.com/gitlab-org/security-products/secret-detection/secret-detection-service); when disabled, secret scanning happens in the SDS gem installed in the monolith. The flag is disabled by default. This flag allows operators to offload scanning to a dedicated service when monolith load becomes a concern.
+
+The workflow for Secret Push Protection as follows:
 
 ```mermaid
 sequenceDiagram
