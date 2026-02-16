@@ -3,10 +3,10 @@ title: 'Cells: Organization migration'
 status: proposed
 creation-date: "2024-05-01"
 authors: [ "@dbalexandre", "@mkozono" ]
-coach: [ "@ayufan" ]
+coaches: [ "@ayufan", "@sxuereb" ]
 dris: [ "@sranasinghe", "@luciezhao" ]
 approvers: [ "@sranasinghe", "@luciezhao" ]
-owning-stage: "~devops::systems"
+owning-stage: "~devops::tenant scale"
 participating-stages: ["~devops::data stores", "~devops::systems"]
 toc_hide: true
 aliases:

@@ -3,8 +3,9 @@ title: "Organization"
 status: ongoing
 creation-date: "2023-04-05"
 authors: [ "@lohrc", "@alexpooley" ]
-coach: "@ayufan"
+coaches: [ "@ayufan", "@tkuah" ]
 approvers: [ "@alexpooley" ]
+dris: [ "@jblack7", "mandrewsgl" ]
 owning-stage: "~devops::tenant scale"
 group: Organizations
 participating-stages: []
