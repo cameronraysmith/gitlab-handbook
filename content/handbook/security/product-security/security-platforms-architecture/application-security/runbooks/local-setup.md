@@ -24,7 +24,7 @@ Prerequisites:
 - Working GDK intall
 - GCP console access. Log in to [gcp console](https://console.cloud.google.com) if you have access to `ai-enablement-dev-69497ba7` project. If access is needed, submit an AR with [this](https://gitlab.com/gitlab-com/gl-security/corp/infra/issue-tracker/-/issues/new?issuable_template=gcp_group_account_iam_update_request)
 - gcloud CLI is installed. Run `glcoud init` to setup the default configuration and choose the `ai-enablement-dev-69497ba7` as the cloud project to use. Instructions on how to install gcloud CLI can be found [here](https://docs.cloud.google.com/sdk/docs/install-sdk).
-- Anthropic license key. Submit an access request here using the `Anthropic_Console_Access_Request`. [This link](https://gitlab.com/gitlab-com/team-member-epics/access-requests/-/issues/new?description_template=Anthropic_Console_Access_Request) should start a new issue with the template applied.
+- Anthropic license key. Submit an access request here using the `Anthropic_Console_Access_Request`. Only the Dev environment should be required. [This link](https://gitlab.com/gitlab-com/team-member-epics/access-requests/-/issues/new?description_template=Anthropic_Console_Access_Request) should start a new issue with the template applied.
 - Search for Fireworks license key from 1password.
 
 ## Setting up GitLab AI development environment
