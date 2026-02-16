@@ -3,8 +3,8 @@ title: "Cells"
 status: ongoing
 creation-date: "2022-09-07"
 authors: ["@ayufan", "@fzimmer", "@DylanGriffith", "@lohrc", "@tkuah"]
-coach: "@ayufan"
-approvers: ["@lohrc"]
+coaches: ["@ayufan", "@sxuereb"]
+dris: ["@daveyleach"]
 owning-stage: "~devops::tenant scale"
 participating-stages: []
 toc_hide: true
