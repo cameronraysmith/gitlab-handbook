@@ -21,7 +21,15 @@ In this lab, you'll learn systematic troubleshooting techniques for CI/CD pipeli
 
 ## Task A. Setup the SSH Connection
 
-As a part of this course, you were provided with an SSH key to use for deployments. You will need to add this SSH key to GitLab to use it during your CI/CD process. To do this:
+As a part of this course, you were provided with an SSH key to use for deployments. You will need to add this SSH key to GitLab to use it during your CI/CD process.
+
+### Security Recommendation: Use 1Password for SSH Key Management
+
+We strongly recommend using 1Password or similar secure key management solutions to generate and store SSH keys instead of storing them on disk. This provides better protection for your private keys. Follow the [1Password SSH key generation guide](https://docs.gitlab.com/user/ssh_advanced/#generate-an-ssh-key-pair-with-1password) for detailed instructions.
+
+> **Security Warning:** Storing SSH keys on disk poses security risks. Private keys should be protected and never shared. Use secure key management practices.
+
+To add your SSH key to GitLab, follow these steps:
 
 1. Navigate to your project in GitLab.
 

@@ -32,6 +32,14 @@ Please take time to understand any code that you are asked to copy and paste in 
 
 > GitLab uses the SSH protocol to securely communicate with Git. When you use SSH keys to authenticate to the GitLab remote server, you don't need to supply your username and password each time. You can learn more in the [documentation](https://docs.gitlab.com/ee/user/ssh.html).
 
+### Security Recommendation: Use 1Password for SSH Key Generation
+
+We recommend generating and storing your SSH key using 1Password instead of storing it on disk. This approach provides better protection for your private keys. Follow the [1Password SSH key generation guide](https://docs.gitlab.com/user/ssh_advanced/#generate-an-ssh-key-pair-with-1password) for detailed instructions.
+
+### Alternative: Generate SSH Key Locally
+
+If you prefer to generate your SSH key locally, follow these steps:
+
 1. We will use OpenSSH client, which comes pre-installed on GNU/Linux, macOS, and Windows 10. To check your current version run the following command in your terminal or Powershell:
 
    ```bash
@@ -51,6 +59,8 @@ Please take time to understand any code that you are asked to copy and paste in 
 4. The second prompt will ask you to set a password for the key file. Press **Enter** to use a blank passphrase for the local key file.
 
    > To keep the steps simple, we are opting to not set a password for the key file. Blank passphrases are not generally considered best practices. You can set a passphrase if desired.
+
+> **Security Warning:** Storing SSH keys on disk poses security risks. Private keys should be protected and never shared. Consider using 1Password or similar secure key management solutions for production environments.
 
 ## Task C. Add an SSH key to your GitLab profile
 
