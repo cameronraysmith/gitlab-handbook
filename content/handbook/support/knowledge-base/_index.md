@@ -159,18 +159,18 @@ Update the Top Metadata Fields FIRST:
 1. Go to the [Folder and choose a template](https://drive.google.com/drive/folders/1hpHAB51x49bRS1tfUqxiQ56UnlITtFHR)
 2. Create the article using the template and Save the document.
 3. Use the Knowledge Slack Channel [#spt_knowledge-base](https://gitlab.enterprise.slack.com/archives/C07QDCG4AGH) to request the article to be created. Please tag {{< member-by-name "Kirsty Allen" >}} .
-4. Your Article will be created in the sync repo and assigned to a Reviewer & then Published.
-5. Roels and Permissions remain. The same "Reviweers" today will have access to Approve an MR to publish an article.
+4. Your Article will be created in the Article (Sync) repo and assigned to a Reviewer & then Published.
+5. Roles and Permissions remain. The same "Reviewer" today will have access to Approve an MR to publish an article.
 
 **Option 2.-Template Support Team Meta**
 
-1. Use the **template** under [Support Team Meta](https://gitlab.com/gitlab-com/support/support-team-meta/-/issues) . The Template is named `knowledge-base-article-request`. Make sure to tag {{< member-by-name "Kirsty Allen" >}}
-2. Your Article will be created in the synnc repo and assigned to a Reviewer & then Published. You will be notified of Publication.
+1. Use the **template** under [Support Team Meta](https://gitlab.com/gitlab-com/support/support-team-meta/-/issues) . Template named `knowledge-base-article-request`. Tag {{< member-by-name "Kirsty Allen" >}}
+2. Your Article will be created in the Article (Sync) repo and assigned to a Reviewer & then Published. You will be notified of Publication.
 
 **Option 3. -Template in Articles Repo**
 
-1. Use teh **template** under [Articles](https://gitlab.com/gitlab-com/support/articles/-/work_items). The Template is named `knowledge-base-article-request`. Make sure to tag {{< member-by-name "Kirsty Allen" >}}
-2. Your Article will be created in the synnc repo and assigned to a Reviewer & then Published. You will be notified of Publication.
+1. Use the **template** under [Articles](https://gitlab.com/gitlab-com/support/articles/-/work_items). Template named `knowledge-base-article-request`. Tag {{< member-by-name "Kirsty Allen" >}}
+2. Your Article will be created in the Article (Sync) repo and assigned to a Reviewer & then Published. You will be notified of Publication.
 
 **Option 4-Create through Slack**
 
