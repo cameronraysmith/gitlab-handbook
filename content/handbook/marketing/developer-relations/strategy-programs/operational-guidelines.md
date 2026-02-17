@@ -61,7 +61,39 @@ For example, for Co-Create an epic is created to track a customer lifecycle from
 
 ### Dashboards
 
-* Tableau: WIP
+* [Tableau: Education and OSS](https://10az.online.tableau.com/#/site/gitlab/views/CommunityEDUAndOSSSubscriptionDashboard/CommunityEDUOSSSubscriptionAccountDashboard)
+
+### Key Metrics
+
+**Total Members**
+
+Members enrolled and actively participating on a specific program.
+
+* Education: members with an unexpired EDU Program license
+* Co-Create: members that have completed the initial workshop and at least 1 contribution in a given quarter
+
+**New References**
+
+A new reference is a program member advocate who has agreed to provide referenceable material for marketing or sales purposes.
+
+It can include one or more of the following activities:
+
+* Written testimonials or case study quotes for marketing materials
+* Customer case studies or success stories (written or video)
+* Reference calls with prospective customers during the sales process
+* Logo usage rights for website, presentations, or collateral
+* Blog posts or articles (authored or co-authored)
+* Speaking opportunities at events, webinars, or conferences
+* Live testimonials or recorded interviews
+* Review site contributions (G2, Gartner Peer Insights, etc.)
+* Press releases or media quotes
+
+Criteria:
+
+* The member must explicitly consent to being referenced
+* The reference must be documented (signed agreement, email confirmation, etc.)
+* The reference should be usable within a defined timeframe (e.g. 12 months)
+* The individual providing the reference has appropriate authority to speak on behalf of their organization
 
 ## Status
 
