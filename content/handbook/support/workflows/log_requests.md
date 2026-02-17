@@ -54,13 +54,21 @@ We can provide the following information:
   - project path
 - Provide the above excluding a known list. For example, number of IP addresses not originating from a user's "work office".
 
-### What we cannot provide
+### What we cannot provide without a SIRT escalation
 
 We cannot provide the following information:
 
 - Information about accounts or projects that the requester does not own.
 - Any information considered [Personal Data](/handbook/support/workflows/personal_data_access_account_deletion/) that is not specifically about the individual requester.
 - Any information that would disclose GitLab confidential information or processes.
+
+### When to create a SIRT escalation
+
+If a user requests log data that may contain [Personal Data](/handbook/support/workflows/personal_data_access_account_deletion/) we will need to verify their identity and create a [SIRT Log Access Request](/handbook/security/customer-requests/) using the "Customer Request" issue type.
+
+### What to do if the question is not covered here?
+
+Escalate to #support_leadership in Slack and reach out to the `@support-manager-oncall`.
 
 ### Sending logs and other Personal Data
 
@@ -112,3 +120,11 @@ GitLab reached out to the owners of a project that was causing concern for the p
 > There are 3 different IPs showing in our logs, 2 of which are based in CountryA and 1 in CountryB (please note these locations may not be accurate as they are based purely on geolocation web searches). They also all have the same user agent.
 
 Example ticket: [130153](https://gitlab.zendesk.com/agent/tickets/130153)
+
+#### Example 4: Enterprise users accidentally creates a public repository and pushes confidential data
+
+A namespace owner may request access logs when a repository is accidentally created by [a user in their organization](https://docs.gitlab.com/user/enterprise_user/#identifying-enterprise-users) and left public. The specific user and path(s) need to be identified for a properly-scoped request.
+
+> User `username` accidentally created project `testproject-name` and left it open. We have removed the project and would like to verify if anyone accessed or cloned the project while it was public.
+
+Example ticket: [690251](https://gitlab.zendesk.com/agent/tickets/690251)
