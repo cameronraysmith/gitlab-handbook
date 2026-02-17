@@ -172,17 +172,26 @@ some examples of lightning talks given at [KubeCon EU 2023](https://events.linux
 
 ### Demos
 
-The Developer Advocate team is responsible for building demos
-for the booth staff to leverage when showcasing GitLab features to customers. The demo
-environments consist of:
+The Developer Advocate team is responsible for providing demo booth assets
+for the booth staff to leverage when showcasing GitLab features to customers. The assets consist of:
 
+- Interactive Walkthroughs
 - GitLab.com Demo Projects
-- Click-through Demos
 
-**Note**: If you feel more comfortable with leveraging your demos over the ones we provide,
-that is completely okay. We provide and maintain these demos for your consumption.
+**Note**: If you feel more comfortable with leveraging your own demos/deck over the ones we provide,
+that is completely okay. We provide and maintain these assets for your consumption.
 
-#### GitLab.com Demos
+#### Interactive Walkthroughs
+
+Interactive walkthroughs, also known as product tours, are designed to showcase key features and workflows. Access the demos in the [Developer Advocacy content library](/handbook/marketing/developer-relations/developer-advocacy/content/#centralized-demo-hub).
+
+If you're attending an event as a booth staffer, please make sure you're familiar with the product tours. Questions may arise about different areas of the product, and these demos provide a quick and effective way to showcase specific features.
+
+Visitors often request to share demos they saw at the booth with their team. To facilitate this, they can scan the QR code available in the demo hub to easily access the link and share it later.
+
+**Tip:** Use `Ctrl + P` to toggle dialogs for a smoother demonstration flow. Navigate using arrow keys (→/←) instead of relying on interactive popups.
+
+#### GitLab.com demo projects 
 
 GitLab.com demos are projects that can be run live at a conference, during sales calls, webinars,
 and much more. They allow you to show either the DevSecOps platform as a whole or focus
@@ -206,21 +215,6 @@ Conference-specific demos are maintained in the [gitlab-da/conferences](https://
 **Note**: Before demoing using these projects you should familiarize yourself with the project and its instructions provided in
 their README. The projects are meant to be cloned and used within your own space.
 
-#### Click-through Demos
-
-Click-through demos, also known as product tours, are self-guided walkthroughs designed to showcase key features and workflows. The full list of available product tours can be found in the [Developer Advocacy content library](/handbook/marketing/developer-relations/developer-advocacy/content/#product-tours). We also provide shorter versions for booth demonstrations.
-
-##### Demo Features
-
-- Navigate using the arrow keys (→/←)
-- Use `Ctrl + P` to toggle dialogs, which benefits the demonstration flow without popups.
-
-##### Available short versions
-
-- [Advanced SAST](https://gitlab.navattic.com/advanced-sast-short)
-- [Compliance Frameworks](https://gitlab.navattic.com/compliance-short)
-- [Vulnerability Explanation/Resolution](https://gitlab.navattic.com/ve-vr-short)
-
 ## Event Booth Training
 
 The Developer Advocate team also provides training and guidance to
@@ -231,11 +225,11 @@ the booth staff before the event. This training and guidance entails:
 - Providing a list of commonly asked questions for the event
 - Addressing booth staff questions
 
-### How to deliver a demo
+**Prerequisite:** Before attending an event as booth staff, please ensure you're familiar with the [Demo hub](/handbook/marketing/developer-relations/developer-advocacy/content/#centralized-demo-hub). This knowledge enables you to quickly demonstrate and talk about different GitLab workflows in response to visitor questions.
 
-In many instances, an event attendee wishes to see GitLab in action and understand the value that GitLab
-could bring to their organization. The following steps provide insight into how live demos can be delivered
-successfully and how they can highlight the value GitLab could provide their organization.
+### How to deliver a demo using GitLab.com project
+
+Sometimes, an event attendee wishes to see GitLab in action and flow beyond the guided flows in the walkthrough demos. The following steps provide insight into how live demos can be delivered successfully and how they can highlight the value GitLab could provide their organization.
 
 **Note**: This guide assumes that you are using the [Simple Notes - The Complete DevSecOps Platform Demo](https://gitlab.com/gitlab-da/tutorials/security-and-governance/devsecops/simply-vulnerable-notes) however,
 you can easily tune another project to apply a similar delivery.
