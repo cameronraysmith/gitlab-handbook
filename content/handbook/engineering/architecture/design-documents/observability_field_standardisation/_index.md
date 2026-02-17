@@ -158,3 +158,7 @@ Few alternative solutions to this have been identified, however, if one should e
 Do nothing - continue to allow fields to be a chaotic free-for-all with entirely subjective and subtly distinct field names.
 
 This approach will likely increase field heterogeneity and subsequently makes any future standardisation efforts harder to accomplish.
+
+## Decision log
+
+- [ADR 001: Standardized application field naming strategy](decisions/001_logging_field_name_standardization.md)
