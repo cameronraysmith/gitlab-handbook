@@ -1127,23 +1127,28 @@ and enables extensible telemetry collection without coupling the step-runner to 
 
 ### Sampling strategy
 
-**MVC: 100% collection.** The MVC scope is limited to CI Functions on GitLab.com hosted runners — a
-low-volume subset of overall CI traffic. Collecting all traces during this phase provides complete
-visibility for debugging and performance optimization, which is important for establishing baseline
-behavior and validating the telemetry pipeline.
+[Probabilistic sampling](https://opentelemetry.io/docs/concepts/sampling/) is used from the start
+to validate the telemetry pipeline end-to-end (ingestion, storage, querying) before scaling up
+collection volume.
 
-**Post-MVC: probabilistic sampling.** As trace collection expands to all job types and
-self-managed runners, [probabilistic sampling](https://opentelemetry.io/docs/concepts/sampling/)
-becomes essential to manage storage costs and ingestion volume. The rollout strategy:
+**MVC rollout** (CI Functions on GitLab.com hosted runners):
 
-1. Start with a low sampling rate (e.g., 1-5%) when expanding beyond CI Functions
-1. Gradually increase the percentage as we validate storage and query performance
-1. Consider retaining a higher rate for failed or slow jobs (higher diagnostic value)
+1. Start with a low sampling rate (e.g., 10%) to validate the pipeline works correctly
+1. Gradually increase the rate as we confirm storage and query performance are acceptable
+1. Target higher rates (up to 100%) for the Customer0 scope once the pipeline is proven,
+   since this is a low-volume subset of overall CI traffic
+
+**Broader rollout** (all job types, self-managed runners):
+
+1. Reset to a low sampling rate (e.g., 1-5%) when expanding beyond CI Functions
+1. Gradually increase the percentage as we validate at higher volumes
+1. Retain a higher rate for failed or slow jobs (higher diagnostic value)
 1. CI Functions may retain a higher sampling rate than general job traces, since they produce
    richer span hierarchies
 
-The OTEL Collector supports configurable sampling processors, so the sampling rate can be adjusted
-without Runner or step-runner changes.
+The OTEL Collector supports configurable
+[sampling processors](https://opentelemetry.io/docs/collector/configuration/#processors),
+so the sampling rate can be adjusted without Runner or step-runner changes.
 
 ## Threat Model
 
@@ -1623,8 +1628,14 @@ Additional considerations:
 #### Phase 4b: Self-Managed and Dedicated instances
 
 Deploying CI job telemetry on Self-Managed and Dedicated GitLab instances requires
-shipping the full telemetry stack as **new infrastructure components** that the
-customer (or GitLab Dedicated's tooling) operates.
+the telemetry stack (OTEL Collector, ClickHouse) to be available in the customer's environment.
+
+The Observability team's
+[Tenant Observability Stack](https://gitlab-com.gitlab.io/gl-infra/terraform-modules/observability/tenant-observability-stack/)
+provides a distribution path for these components — in particular, the `k8s-monitoring-stack` Helm chart
+includes an OTEL Collector. This approach ships observability **alongside** GitLab as a separately
+installable component rather than bundling it into GitLab itself, avoiding licensing issues
+(e.g., Grafana).
 
 **Data topology**: Each deployment type has its own isolated ClickHouse instance — telemetry data does not
 cross deployment boundaries:
@@ -1640,11 +1651,11 @@ cross deployment boundaries:
 - **Dedicated**: Requires adding OTEL Collector and ClickHouse configuration into
   [GET](https://gitlab.com/gitlab-com/gl-infra/gitlab-environment-toolkit)/[Instrumentor](https://gitlab.com/gitlab-com/gl-infra/gitlab-dedicated/instrumentor)
   for each Dedicated instance.
-- **Self-Managed**: Depends on
-  [OAK (Omnibus Alternative Kit) delivery](/handbook/engineering/architecture/design-documents/selfmanaged_segmentation/)
-  which enables shipping the OTEL Collector and/or reuse of existing deployment tooling from GitLab.com.
-  The OTEL Collector is packaged in the distribution but **disabled by default**, enabled
-  via configuration. It runs as a sidecar (Kubernetes) or system service (Omnibus).
+- **Self-Managed**: The OTEL Collector is available via the Tenant Observability Stack's
+  `k8s-monitoring-stack` Helm chart. For Omnibus deployments,
+  [OAK (Omnibus Alternative Kit)](/handbook/engineering/architecture/design-documents/selfmanaged_segmentation/)
+  provides an alternative delivery path. In both cases, the component is **disabled by default**
+  and enabled via configuration.
 
 #### Beyond-MVP challenges
 
@@ -1652,10 +1663,12 @@ Deploying the telemetry stack on Self-Managed and Dedicated instances
 ([discussion](https://gitlab.com/gitlab-com/content-sites/handbook/-/merge_requests/17980#note_3079154001))
 introduces challenges that do not apply to GitLab.com:
 
-- **New infrastructure component**: The OTEL Collector is not part of the current GitLab
-  Self-Managed distribution. Shipping it requires integration with
+- **New infrastructure component**: The OTEL Collector is available via the Observability team's
+  [Tenant Observability Stack](https://gitlab-com.gitlab.io/gl-infra/terraform-modules/observability/tenant-observability-stack/)
+  (`k8s-monitoring-stack` Helm chart) or through
   [OAK](/handbook/engineering/architecture/design-documents/selfmanaged_segmentation/)
-  or Omnibus packaging, adding operational complexity for administrators.
+  for Omnibus deployments. Integrating CI telemetry configuration into these distribution
+  paths adds operational complexity for administrators.
 - **ClickHouse dependency**: Self-Managed telemetry requires a ClickHouse instance. While
   GitLab already uses ClickHouse for other features (e.g., error tracking, analytics),
   not all Self-Managed deployments have it enabled. Telemetry should gracefully degrade
@@ -2081,12 +2094,18 @@ The following questions (non-exhaustive) need team discussion before finalizing 
    - Removed stale "~3 weeks from prioritization" estimate
 
 1. **Sampling strategy** (per @reprazent feedback):
-   - MVC: 100% trace collection (low volume, CI Functions on hosted runners only)
-   - Post-MVC: Head-based probabilistic sampling via OTEL Collector's `probabilisticsamplerprocessor`
+   - MVC: Start with low sampling rate (e.g., 10%), ramp up as pipeline is validated
+   - Broader rollout: Head-based probabilistic sampling via OTEL Collector's `probabilisticsamplerprocessor`
 
 1. **Expand Phase 4 self-managed deployment model** (per @ahegyi and @ankitbhatnagar feedback):
    - Clarified that OTEL Collector is a new additional component for self-managed
    - Added beyond-MVP challenges subsection covering ClickHouse resource overhead,
      network connectivity, auth without OIDC, Dedicated/GET integration, and upgrade path
+
+1. **Reference Tenant Observability Stack for self-managed deployment** (per @reprazent feedback):
+   - Phase 4b: OTEL Collector is available via the Observability team's
+     [Tenant Observability Stack](https://gitlab-com.gitlab.io/gl-infra/terraform-modules/observability/tenant-observability-stack/)
+     (`k8s-monitoring-stack` Helm chart) rather than being shipped inside GitLab itself
+   - Updated beyond-MVP challenges to reflect the new distribution path
 
 </details>
