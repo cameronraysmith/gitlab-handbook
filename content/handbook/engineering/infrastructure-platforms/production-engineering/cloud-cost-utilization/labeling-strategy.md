@@ -5,49 +5,58 @@ description: "Core labels for cost allocation and resource attribution in GCP"
 
 ## Overview
 
-This page documents the core set of labels that the Cloud Cost Utilization team is implementing across GCP resources (to start with).
-This is a subset of the [Infrastructure Labels and Tags](/handbook/company/infrastructure-standards/labels-tags/) standard.
+This page defines what is considered *compliant* with our cost allocation and attribution strategy.
 
-This label forms the foundation of our cost allocation and resource attribution strategy:
+{{% alert color="warning" %}}
+The scope for this document is GCP only.
+{{% /alert %}}
 
-- **`gl_service`** - Service Catalog Reference (most important one to establish ownership)
+This page documents the required labels for resources and projects.
+These requirements are a subset of the [Infrastructure Labels and Tags](/handbook/company/infrastructure-standards/labels-tags/) standard.
 
-This label is being applied across GCP to start with, and we will expand this subset into a full label taxonomy that builds upon the existing [Infrastructure Labels and Tags standard](/handbook/company/infrastructure-standards/labels-tags/) as we go along.
+### Compliance with this strategy
 
-### Why This Label?
+Compliance is evaluated at the level of GCP billing *line items*.
 
-This label provides the essential information needed for:
+A line item is considered *compliant* if it falls into one of these buckets (defined in more detail below):
 
-- **Cost allocation** - Understanding which services, products, and environments are driving costs
+1. Resource level `gl_service` label with a valid reference to the service catalog
+2. Project level `gl_service` label with a valid reference to the service catalog
+
+Line items are evaluated in this precedence order — the first matching bucket wins.
+
+### Service catalog based allocation
+
+The primary goal of this strategy is to associate line items with services in the [GitLab service catalog](https://gitlab.com/gitlab-com/runbooks/-/blob/master/services/service-catalog.yml).
+
+We use the `gl_service` label to reference a service in the catalog. This label enables:
+
+- **Cost allocation** - Understanding which services are driving costs
 - **Resource attribution** - Identifying ownership and operational responsibility
 
-The **`gl_service`** label provides direct ownership information by linking resources to entries in the [GitLab Service Catalog](https://gitlab.com/gitlab-com/runbooks/-/blob/master/services/service-catalog.yml). This establishes clear operational responsibility for cost allocation.
+The label can be defined at two levels:
 
-### How?
+1. **Resource level**: Most granular and preferred
+2. **Project level**: Fallback for the entire GCP project when resource-level labels are absent
 
-All of your services should have entries in the [GitLab Service Catalog](https://gitlab.com/gitlab-com/runbooks/blob/master/services/service-catalog.yml) and all of your resources should be in Terraform with the ability to label. Resources for a service should have the `gl_service` label that references the service catalog.
+Project-level labels provide a faster way to attribute all project costs to a single service without labeling individual resources.
+
+All projects with a clear mapping to a single service should have a project-level `gl_service` label. This also ensures non-resource costs (for example, networking) are attributed to the correct service.
+
+### How to implement
+
+All services should:
+
+- Have an entry in the [GitLab Service Catalog](https://gitlab.com/gitlab-com/runbooks/blob/master/services/service-catalog.yml)
+- Be managed in Terraform, with labels applied to resources and projects
 
 **Adding or updating services in the service catalog**
 
-Need to add your service to the catalog, or update an existing entry? Check out the [service catalog documentation](https://gitlab.com/gitlab-com/runbooks/-/blob/master/services/README.md?ref_type=heads) for step-by-step instructions. Here is an [example MR](https://gitlab.com/gitlab-com/runbooks/-/merge_requests/9971/diffs#top)
+To add a new service or update an existing one, follow the [service catalog documentation](https://gitlab.com/gitlab-com/runbooks/-/blob/master/services/README.md?ref_type=heads). For reference, see this [example MR](https://gitlab.com/gitlab-com/runbooks/-/merge_requests/10145/diffs) that adds a new team and service.
 
 **Adding the `gl_service` label to existing infrastructure via Terraform**
 
-If you have existing infrastructure that needs the `gl_service` label, you can add it through a configuration update. Here is an [example MR](https://ops.gitlab.net/gitlab-com/gl-infra/config-mgmt/-/merge_requests/12985/diffs?commit_id=ea659632c3c3c66b80893faaec17e69a72cd8611).
-
-## Service Catalog Reference (`gl_service`)
-
-{{% alert color="warning" %}}
-This label is the **most important** for cost allocation and ownership attribution.
-{{% /alert %}}
-
-```terraform
-gl_service: 'ci-runners'
-```
-
-This label links resources to entries in the [GitLab service catalog](https://gitlab.com/gitlab-com/runbooks/-/blob/master/services/service-catalog.yml), establishing clear ownership and operational responsibility for cost allocation.
-
-### Expected Values
+To add `gl_service` to existing infrastructure, update the relevant Terraform configuration. For reference, see this [example MR](https://ops.gitlab.net/gitlab-com/gl-infra/config-mgmt/-/merge_requests/12985/diffs?commit_id=ea659632c3c3c66b80893faaec17e69a72cd8611).
 
 Values must reference an entry in the GitLab service catalog. Example values include:
 
