@@ -31,7 +31,7 @@ If you've shared feedback in a GitLab issue or submitted a feature request, a pr
 
 ### Panel signup
 
-You may be invited to sign up for our research panels through direct invitations or announcements on our social media channels. Joining a panel means you'll be considered for future studies that match your profile and areas of expertise.
+You may be invited to sign up for our research panels through direct invitations or announcements on our social media channels. Joining a panel means you'll be considered for future studies that match your profile and areas of expertise. When we have new panels available for sign-ups, they will be listed here. If none are listed, we don't currently have an open panel for sign-ups.
 
 ## Types of Research Activities
 
@@ -45,7 +45,7 @@ We conduct various types of research, and you might be invited to participate in
 
 ## Compensation & Incentives
 
-We value your time and expertise. Participants in user interviews and usability tests receive thank-you gifts in the form of gift cards, typically processed 1-2 business days after your session concludes. The gift cards are sent via Tremendous, which offers various reward options based on your location.
+We value your time and expertise. Participants in user interviews and usability tests receive thank-you gifts in the form of gift cards, typically processed 1-2 business days after your session concludes. The gift cards are sent from Tremendous via RallyUXR, which offers various reward options based on your location. These emails will also come from our sending alias **research@rally.gitlab.com**. These thank-you gift emails can sometimes end up in a promotional folder, opposed to your main inbox, so be sure to check both if you are expecting an email.
 
 If you're unable to accept a gift card but would still like to participate, simply let us know during your session and we won't process it.
 
@@ -80,7 +80,7 @@ We understand that email security is important. Here's how to verify a research 
 - An opt-out/unsubscribe option where relevant.
 - Where possible, the name and GitLab profile of the team member conducting the research (some researchers share their LinkedIn instead).
 
-**Still in doubt?** Forward the email to research@gmail.com and we can confirm if it's genuine.
+**Still in doubt?** Forward the email to research@gitlab.com and we can confirm if it's genuine.
 
 **Note**: We use RallyUXR as our research participant management platform, which is why you see emails from that domain. Our surveys and screeners are hosted in RallyUXR or Qualtrics (via RallyUXR), and these links will often open in a new tab when clicked.
 
