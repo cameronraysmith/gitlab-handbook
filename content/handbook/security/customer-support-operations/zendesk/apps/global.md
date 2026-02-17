@@ -95,6 +95,14 @@ This checks the organization for a collaboration project ID. If one exists, it t
 
 Glean connects to and understands all your company's knowledge to bring you the answers you need while working in Zendesk. With Glean, teams improve customer experience with faster response times using state-of-the-art enterprise search and RAG technology to retrieve the most relevant, up-to-date information. Whether it is accessing ticket context, product experts, or customer information to respond to questions and unblock issues quickly, Glean generates highly personalized answers grounded in your company's unique enterprise knowledge graph.
 
+Through Glean you can:
+
+- Get a summary of the ticket
+- Get suggested next steps
+- Draft a response
+- Perform a search across GitLab resources
+- Use GitLab pre-defined prompts
+
 {{% alert title="Technical Details" color="primary" %}}
 
 - Locations:
