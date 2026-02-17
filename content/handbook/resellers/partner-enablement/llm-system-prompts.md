@@ -3,7 +3,7 @@ title: "GitLab LLM system prompts"
 description: "Useful LLM system prompts to better search for GitLab-related information."
 ---
 
-One of the core values at GitLab is [Transparency](/handbook/values/#transparency). On the one hand, this results in a lot of information being publicly available, but on the other hand, the sheer amount of that information can sometimes make finding what you need rather challenging. To overcome this, some GitLab team members are using these (or similar) prompts as [project instructions for Claude](https://support.claude.com/en/articles/9519177-how-can-i-create-and-manage-projects) (Anthropic's term for a system prompt) to find information faster about GitLab, both the product and the company. Feel free to modify and reuse them with the LLM of your choice.
+One of the core values at GitLab is [Transparency](/handbook/values/#transparency). On the one hand, this results in a lot of information being publicly available, but on the other hand, the sheer amount of that information can sometimes make finding what you need rather challenging. To overcome this, partners can use this (or a similar) system prompt with LLMs to find information faster. Feel free to modify and reuse it with the AI assistant of your choice.
 
 ## GitLab Search Assistant
 
