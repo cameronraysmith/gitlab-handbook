@@ -1,5 +1,5 @@
 ---
-title: "Submitting Customer Feedback"
+title: "DAP Customer Feedback Framework"
 ---
 
 ## Submitting DAP Customer Feedback
@@ -169,3 +169,52 @@ You can add comments directly on the GitLab Issue at any time. Just click the li
 - **Link related items** - Reference GitLab issues, documentation, or customer conversations where relevant
 
 - **Think about the user** - Consider how customers would use this feature and what benefits it provides
+
+## Triaging DAP Customer Feedback
+
+### Overview
+
+The labeling system tracks customer feedback through its entire lifecycle and provides transparent reasoning for declined requests. Product Managers triage incoming feedback and assign labels indicating current status and next steps.
+
+- Customer Feedback Labels track lifecycle status—from initial receipt through review, acceptance, development, and completion.
+
+- Won't-Do Labels explain why declined features won't be implemented, preventing duplicate requests and improving transparency.
+
+Together, these labels enable the automated knowledge base to organize feedback into FAQ entries and create a searchable reference for customers and internal teams.
+
+### Customer Feedback Labels
+
+Product Managers triage feedback and assign labels based on next steps:
+
+| Label | Description | Applies To |
+|-------|-------------|-----------|
+| `customer_feedback::new` | Newly received feedback, not yet reviewed | Issues, Merge requests |
+| `customer_feedback::backlog` | Feedback accepted but not yet scheduled for development | Issues, Merge requests |
+| `customer_feedback::accepted` | Feedback approved as a valid feature request | Issues, Merge requests |
+| `customer_feedback::reviewed` | Feedback has been reviewed and triaged by the Product team | Issues, Merge requests |
+| `customer_feedback::in-progress` | Requested feature is currently being built | Issues, Merge requests |
+| `customer_feedback::completed` | Requested feature has been shipped | Issues, Merge requests |
+| `customer_feedback::wont-do` | Decision made not to pursue this request | Issues, Merge requests |
+| `customer_feedback::closed-as-duplicate` | Feedback closed as duplicate of another request | Issues, Merge requests | 
+
+### Wont-Do Labels
+
+Product Managers assign when marking as customer_feedback::wont-do:
+ 
+| Label | Description |
+|-------|-------------|
+| `wont_do::out-of-scope` | Intentionally outside the product's defined boundaries |
+| `wont_do::not-core-product` | Doesn't align with core product functionality |
+| `wont_do::security-risk` | Would weaken security posture |
+| `wont_do::design-risk` | Would introduce architectural problems |
+| `wont_do::better-alternatives` | Functionality available through external tools |
+| `wont_do::platform-limitation` | Technical constraints make implementation infeasible |
+| `wont_do::low-priority` | Low demand or niche use case |
+| `wont_do::vendor-dependency` | Requires external service reliance |
+| `wont_do::maintenance-burden` | Support costs outweigh benefit |
+| `wont_do::backwards-incompatible` | Would break existing functionality |
+| `wont_do::technical-debt` | Solving creates more problems than it solves |
+| `wont_do::duplicate-feature` | Functionality exists elsewhere |
+| `wont_do::product-vision` | Misaligned with roadmap |
+| `wont_do::performance-concern` | Negative impact on performance |
+| `wont_do::regulatory-blocker` | Legal or compliance reasons |
