@@ -355,4 +355,4 @@ Based on this analysis we expect to see similar behavior when rolling out Organi
 - [Organization: Frequently Asked Questions](faq.md)
 - [Organization development guidelines](https://docs.gitlab.com/development/organization/)
 - [Enterprise Users](https://docs.gitlab.com/ee/user/enterprise_user/index.html)
-- [Cells blueprint](https://docs.gitlab.com/ee/architecture/blueprints/cells/index.html)
+- [Cells blueprint](../cells/_index.md)
