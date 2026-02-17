@@ -67,14 +67,18 @@ We cannot provide the following information:
 **Do not share logs or personal data until [account ownership](/handbook/support/workflows/account_verification/) has been verified.**
 
 Any [Personal Data](/handbook/support/workflows/personal_data_access_account_deletion/) information that is pulled by the Security Incident Response Team (SIRT),
-such as for a [log request](/handbook/security/customer-requests/), needs to be delivered compressed and password protected to the requestor with the following guidelines:
+such as for a [log request](/handbook/security/customer-requests/), needs to be delivered compressed and password protected to the requester with the following guidelines:
 
 - The password should be a random string of at least 10+ characters including numbers, lower and upper case letters.
-- The password protected file should be attached to the ZenDesk ticket, and the password needs to be sent separately through your email account directly to the customer's email address.
+- The password protected file should be attached to the ZenDesk ticket
   - Use the command `zip -er [TicketNumber].zip filename` or other encryption tool to encrypt the file.
-  - Use 1Password to generate the random secure password for the encryption.
-- Once the customer had successfully received and opened the files you should delete the pulled data from your computer and the email from your mailbox.
-
+  - Use 1Password to generate the random secure password for the encryption
+  - Save the password in 1Password as `[ticket number].zip`
+  - Share the password to the customer using [the 1Password Share Items feature](https://support.1password.com/share-items/). Add the customer's e-mail address to the shared password item.
+  - Set the share duration to seven days
+  - Let the customer know that the shared password will expire in seven days and will need to be recorded locally if future access is required.
+  - Send the link to the shared password item separately through your email account directly to the customer's email address.
+- Once the customer had successfully received and opened the files you should delete the pulled data from your computer and the password from 1Password
 If the log files are too large to attach to the ticket in ZenDesk, refer to the [Provide large files to GitLab support](https://about.gitlab.com/support/providing-large-files/) page.
 
 In case you need to share the data pull results internally, such as in an internal issue, upload the files to Google Drive, such as the [Support Ticket Attachments folder](https://drive.google.com/drive/folders/1RpCb_li2RTYsE8GnVFExCux3QpZ2i0TD) (internal).
