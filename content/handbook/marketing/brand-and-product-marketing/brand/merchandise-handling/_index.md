@@ -132,7 +132,7 @@ Your Finance Business Partner will provide budget guidance and approval for all 
 |    RS&A    |    Robert Callam `@rcallam`    |
 |    Engineering    |    Jessica Smith `@JessSmith`    |
 |    Product & UX    |    Jessica Smith `@JessSmith`    |
-|    Security    |    Petra Foget `@pfoget`    |
+|    Security    |    Megan Madan `@meganmadan`    |
 |    G&A (CFO)    |   Petra Foget `@pfoget`    |
 |    G&A (People, Legal)    |   Cameron Smith `@cam.smith`    |
 
