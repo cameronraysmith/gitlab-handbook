@@ -170,51 +170,98 @@ You can add comments directly on the GitLab Issue at any time. Just click the li
 
 - **Think about the user** - Consider how customers would use this feature and what benefits it provides
 
-## Triaging DAP Customer Feedback
+## Customer Feedback Triage Process
 
-### Overview
+### What This Is
 
-The labeling system tracks customer feedback through its entire lifecycle and provides transparent reasoning for declined requests. Product Managers triage incoming feedback and assign labels indicating current status and next steps.
+When customers submit feature requests, Product Managers triage them using labels. This creates transparency about what we're building, what we're declining, and why.  This will ensure that our Field teams understand the status of every request. 
 
-- Customer Feedback Labels track lifecycle status—from initial receipt through review, acceptance, development, and completion.
+### Triage Labels
 
-- Won't-Do Labels explain why declined features won't be implemented, preventing duplicate requests and improving transparency.
+#### Customer Feedback Label
 
-Together, these labels enable the automated knowledge base to organize feedback into FAQ entries and create a searchable reference for customers and internal teams.
+The `customer_feedback::new` label is automatically assigned when a feature request is submitted. Product Managers then update the customer feedback label to either `customer_feedback::accepted` (we're building it) or `customer_feedback::wont-do` (we're not pursuing it).
 
-### Customer Feedback Labels
+| Label | Meaning |
+|-------|---------|
+| `customer_feedback::new` | Just received from customer (auto-assigned) |
+| `customer_feedback::accepted` | We've approved this as a feature to build |
+| `customer_feedback::wont-do` | We've decided not to pursue this request |
 
-Product Managers triage feedback and assign labels based on next steps:
+#### Priority Label
 
-| Label | Description | Applies To |
-|-------|-------------|-----------|
-| `customer_feedback::new` | Newly received feedback, not yet reviewed | Issues, Merge requests |
-| `customer_feedback::backlog` | Feedback accepted but not yet scheduled for development | Issues, Merge requests |
-| `customer_feedback::accepted` | Feedback approved as a valid feature request | Issues, Merge requests |
-| `customer_feedback::reviewed` | Feedback has been reviewed and triaged by the Product team | Issues, Merge requests |
-| `customer_feedback::in-progress` | Requested feature is currently being built | Issues, Merge requests |
-| `customer_feedback::completed` | Requested feature has been shipped | Issues, Merge requests |
-| `customer_feedback::wont-do` | Decision made not to pursue this request | Issues, Merge requests |
-| `customer_feedback::closed-as-duplicate` | Feedback closed as duplicate of another request | Issues, Merge requests | 
+Product Managers assign a priority label to indicate priority of the feature request. 
 
-### Wont-Do Labels
+#### Status Label
 
-Product Managers assign when marking as customer_feedback::wont-do:
- 
-| Label | Description |
-|-------|-------------|
-| `wont_do::out-of-scope` | Intentionally outside the product's defined boundaries |
-| `wont_do::not-core-product` | Doesn't align with core product functionality |
-| `wont_do::security-risk` | Would weaken security posture |
-| `wont_do::design-risk` | Would introduce architectural problems |
-| `wont_do::better-alternatives` | Functionality available through external tools |
+Product Managers assign a [status label](/handbook/product-development/how-we-work/product-development-flow/#migration-from-workflow-labels-to-statuses) to indicate progress through the product development workflow. 
+
+#### Won't-Do Label
+
+Product Managers assign to explain why the customer_feedback will not be done:
+
+| Label | Meaning |
+|-------|---------|
+| `wont_do::out-of-scope` | Outside the scope of our product |
+| `wont_do::not-core-product` | Doesn't align with our core product vision |
+| `wont_do::low-priority` | Low customer demand or niche use case |
+| `wont_do::better-alternatives` | Customers can accomplish this with external tools |
+| `wont_do::security-risk` | Would weaken our security |
+| `wont_do::design-risk` | Would create architectural problems |
 | `wont_do::platform-limitation` | Technical constraints make implementation infeasible |
-| `wont_do::low-priority` | Low demand or niche use case |
 | `wont_do::vendor-dependency` | Requires external service reliance |
 | `wont_do::maintenance-burden` | Support costs outweigh benefit |
 | `wont_do::backwards-incompatible` | Would break existing functionality |
-| `wont_do::technical-debt` | Solving creates more problems than it solves |
-| `wont_do::duplicate-feature` | Functionality exists elsewhere |
-| `wont_do::product-vision` | Misaligned with roadmap |
+| `wont_do::technical-debt` | Solving this creates more problems than it solves |
+| `wont_do::duplicate-feature` | Functionality exists elsewhere in product |
+| `wont_do::product-vision` | Misaligned with roadmap and product direction |
 | `wont_do::performance-concern` | Negative impact on performance |
-| `wont_do::regulatory-blocker` | Legal or compliance reasons |
+| `wont_do::regulatory-blocker` | Legal or compliance reasons prevent implementation |
+
+### Triage Workflow
+
+**If Accepting the Feature Request:**
+
+- Add: `customer_feedback::accepted`
+
+- Add: One `priority::` label (required)
+
+- Add: One `status::` label (required)
+
+**If Declining the Feature Request:**
+
+- Add: `customer_feedback::wont-do`
+
+- Add: One `wont_do::` label (required)
+
+### Triage Examples
+
+**Accept the Feature Request**
+
+- `customer_feedback::accepted`
+
+- `priority::p1`
+
+- `status::validation-backlog`
+
+**Decline the Feature Request**
+
+- `customer_feedback::wont-do`
+
+- `wont_do::low-priority`
+
+**Feature Currently in Development**
+
+- `customer_feedback::accepted`
+
+- `priority::p0`
+
+- `status::in-dev`
+
+**Feature Shipped**
+
+- `customer_feedback::accepted`
+
+- `priority::p1`
+
+- `status::complete`
