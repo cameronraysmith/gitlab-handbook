@@ -211,7 +211,7 @@ The target dates are linked in the [internal wiki page](https://gitlab.com/group
 
 ## License and tier considerations
 
-Custom work item types are a Premium and above feature.
+Custom work item types are a Premium and above feature. The licensed feature is named `configurable_work_item_types`.
 When a customer downgrades to a tier that does not support custom types, we apply the following strategy:
 
 ### Downgrade behavior
@@ -234,6 +234,22 @@ We enforce a limit of `30` custom types (excluding system-defined types) per roo
 ### Future tier differentiation
 
 In future iterations, we may introduce additional restrictions between Premium and Ultimate tiers, such as hierarchy depth limits. These will follow the same strategy: keep existing configurations and relationships, but restrict new usage and modifications beyond the current license capabilities.
+
+## Permissions
+
+The following permissions check verifies both the licensed feature `configurable_work_item_types` and the user's authorization to perform the given action.
+In most cases, this requires at least a maintainer+ role.
+
+- `create_work_item_type`
+- `update_work_item_type`
+- `configure_work_item_type`
+
+## Feature flags
+
+For MVC1, we use the feature flag `work_item_configurable_types`, with the root group set as the actor.
+
+For testing purposes, the feature flag is enabled in production for the Plan Stage testing groups
+[gl-demo-premium-plan-stage](https://gitlab.com/gl-demo-premium-plan-stage) and [gl-demo-ultimate-plan-stage](https://gitlab.com/gl-demo-ultimate-plan-stage).
 
 ## Decision registry
 
@@ -276,6 +292,11 @@ postponing custom widget definition and hierarchy restriction table creation unt
    CE users will never be able to customize types, widgets, or hierarchy. The top-level work item type GraphQL query and related configuration code can safely reside in the EE codebase. The `namespaceWorkItemTypes` query handles all work item list functionality and is appropriate for CE. Any reusable components that are currently in CE but only used for type configuration should be evaluated for migration to EE.
 
 1. [Type names must be unique across custom and non-converted system-defined types](https://gitlab.com/gitlab-org/gitlab/-/merge_requests/218464#note_3022168638).
+
+1. [Separate system-defined and custom work item types by ID range](https://gitlab.com/gitlab-org/gitlab/-/merge_requests/223117).
+
+   System-defined work item types use IDs 1-1000 while custom work item types use IDs 1001 and above, with a new sequence starting at 1001
+   for the `work_item_custom_types` table to prevent any overlap between the two categories.
 
 ## Resources
 
