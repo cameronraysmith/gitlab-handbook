@@ -97,10 +97,12 @@ This script itself acts a bit differently depending on the Zendesk instance it i
        1. `Support EMEA` for those with a region containing `EMEA`
        1. `General` for anyone not meeting the above criteria
    - It compares the user's current Zendesk group memberships with the groups they should belong to (based on YAML data and default group logic). Groups missing from Zendesk are added; extra groups not in YAML are removed.
+   - Notes if the user is changing their PTO status (i.e. coming back from or leaving for)
 1. It then performs updates, using the following API endpoints:
    - [User modification](https://developer.zendesk.com/api-reference/ticketing/users/users/#update-user)
    - [Adding a group membership](https://developer.zendesk.com/api-reference/ticketing/groups/group_memberships/#create-membership)
    - [Removing a group membership](https://developer.zendesk.com/api-reference/ticketing/groups/group_memberships/#delete-membership)
+1. The sync will also update all assigned tickets for team members with changes to their PTO status (so the field `Assignee OOO` reflects the change)
 
 #### Zendesk US Government
 
@@ -131,8 +133,7 @@ This script itself acts a bit differently depending on the Zendesk instance it i
    - [User modification](https://developer.zendesk.com/api-reference/ticketing/users/users/#update-user)
    - [Adding a group membership](https://developer.zendesk.com/api-reference/ticketing/groups/group_memberships/#create-membership)
    - [Removing a group membership](https://developer.zendesk.com/api-reference/ticketing/groups/group_memberships/#delete-membership)
-
-Note: Due to the smaller team size in US Government, the sync automatically updates ticket assignees when agents return from or leave for PTO. This courtesy automation is not needed in Global due to the larger team size and existing coverage.
+1. The sync will also update all assigned tickets for team members with changes to their PTO status (so the field `Assignee OOO` reflects the change)
 
 ### Requesting changes to the sync
 

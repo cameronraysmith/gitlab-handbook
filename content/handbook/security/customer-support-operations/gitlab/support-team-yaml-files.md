@@ -1,7 +1,7 @@
 ---
 title: 'Support team YAML files'
 description: 'Documentation on Support team YAML files'
-date: 2026-01-13
+date: 2026-02-18
 ---
 
 This guide documents the Support team YAML files - a centralized data source containing team member information used by various Customer Support Operations automation and integrations. These files enable consistent agent data across systems and serve as the source of truth for team structure, skills, schedules, and assignments.
@@ -115,18 +115,6 @@ The team member’s region. The current regions we have available are:
 - APAC
 - EMEA
 
-### location
-
-The city/state/providence in which the team member resides.
-
-### tzdata_timezone
-
-The team member’s timezone (in `Area/Location` format)
-
-### country
-
-The country in which the support team member resides.
-
 ### start_date
 
 The date the team member started at GitLab (in ISO format).
@@ -226,7 +214,6 @@ Each of those attributes have further child attributes within them:
   - `gitlab_handle`, which tells the agent sync to add a line to your signature including your GitLab.com handle
 - `alias`, which is what display name to use in Zendesk. If left blank, your full name will be used as the default
 - `salutations`, which is an array of salutations to use in a team member’s Zendesk user’s signature
-- `article_publisher`, which determines if you will have Zendesk article publisher rights or not
 
 #### Additional info about the US Government round robin
 
@@ -243,10 +230,6 @@ A hash containing GitLab.com information. The attributes are:
 
 - `id`, which is the team member’s GitLab.com user ID
 - `username`, which is the team member’s GitLab.com username
-- `works_account_deletion`, which dictates whether the team member works Account Deletion issues
-  - **NOTE** this is deprecated and no longer in use
-- `notes_link`, which is a link the team member uses for notes
-  - **NOTE** this is deprecated and no longer in use
 
 ### slack
 
@@ -281,10 +264,6 @@ Each item is a Hash containing:
 
 - `name`, which is the product category name (e.g., "CI/CD", "Security", "Backup/Restore")
 - `level`, which is the competency level (uses same 1-3 scale as `knowledge_areas`)
-
-### hobbies
-
-An array of the team member’s hobbies
 
 ### pronouns
 
