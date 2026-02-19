@@ -37,74 +37,6 @@ On Partner Sourced Opportunities, where a partner sources a new opportunity, the
 
 ESAs seek to document all customer interactions and quickly hand off partner-aligned opportunities to Field SAs early in the sales cycle as possible to drive the opportunity with the partner and customer. The ESA will not retain primary opportunity responsibility beyond GitLab deal Stage 2 unless approved by both the Global Ecosystem SA Manager and the Regional SA Manager. This handoff process is a key point of integration with the Field SA team. ESAs can also provide backup to the Field SA community in support of partner-aligned opportunities.
 
-## MBO Guidelines
-
-The charter of the Global Ecosystem Team is to develop a partner ecosystem that can **scale the number and size of GitLab opportunities**, engage with customers for rapid and widespread adoption, and create GTM solutions driving mutual revenue growth. This indirect path to GitLab revenue necessitates an objectives-based compensation model for the team, including ESAs.
-
-### Payout
-
-#### Amount
-
-**25% of the variable Bonus component** of ESA compensation is awarded based on the completion of quarterly SMART Objectives. Approximately four quarterly SMART Objectives are assigned by the Ecosystem SA Manager to each Ecosystem team member. These objectives vary quarter over quarter within major themes to align with changing business needs. Payout is a single payment after the quarter concludes. The MBO payout evaluation is holistic, with different percentages awarded based on whether the team member does not meet (0%), meets some (75%), meets majority (100%), or exceeds majority (110%) of expectations.
-
-The data of the actual payout amounts can be found in Xactly Incent and Xactly Objectives. The former can be accessed from the Okta dashboard (search for "Xactly"). The latter can be found by clicking on the 9 dots icon in the upper right corner of the page in Xactly Incent and selecting Objectives.
-
-To find the numbers for yourself:
-
-1. Open Xactly Objectives. Your quarterly results are there under "My Objectives". By clicking on each, you can see the individual breakdowns.
-
-2. Open Xactly Incent. In the left sidebar: myIncentives -> Incentive Details.
-
-    1. To the left: select a month in the Period dropdown.
-    2. Order the resulting table by Payment, in descending order. The MBO payout for the given month should be somewhere in the first couple of rows.
-    3. If it's one of the first two months of the quarter, it'll have every other column empty, other than "Draw".
-    4. If it's the final month of the quarter, then the value of the "Customer" column will be "Q\<quarter number\> Partner Ecosystem MBO".
-    5. If you are not getting paid in USD, the exchange rate is in the "Payment FX Rate" column.
-
-#### Cadence
-
-Using an example of 10k annual MBO broken down to 2500 per quarter dispersed to MBO payments, the 2500 is then divided evenly between the 3 months allocating $833.33 to each month. ESAs receive 50% of that amount as a draw in months one and two so $416.67 each month.
-
-If we use Q3 as our quarter for the example: the ESA would be credited $416.67 for August (which is paid in September) and September (which is paid in October). Once October comes, they get paid on "actuals" or in other words, the complete quarterly attainment. If the ESA reached a goal of 100% they would be paid their full $2500 for the quarter minus their draws (416.67+416.67) so their October commissions amount released (which is paid in November) would be $1,666.66.
-
-### MBO Categories for FY26
-
-#### Strategic Partner Activation
-
-Partner Activation Plans (PAP) in place to drive mutual partner technical relationship goals against an agreed timeline.  Leverage the PAP to track partner capabilities, champions, people resources, and Activation Outcomes.
-
-**Q3 Requirements:**
-
- 1. Ensure that 80% of your top partners as agreed with your manager are represented in Partner Activation Plans.
- 1. Incorporate common elements from other team members’ plans
-
-#### Partner Contribution to Pipeline
-
-Elevate partner technical presales capabilities through a structured readiness program defined in the PAP that generates qualified pipeline and revenue contribution
-
-**Q3 Requirements**
-
- 1. Account in Rattle your support of at least 2 Partner Sourced new First Order (FO) opportunities
- 1. Document in PAP, conduct, and account in Rattle, at least 8 Partner Activation sessions that build partner “Demo Ready” presales skills, marketing / tech evangelism events, or tech enablement to drive partner sourced business
-
-#### Ecosystem Services Capability
-
-Accelerate customer onboarding and adoption through integration of services offerings in customer account relationships
-
-**Q3 Requirements**
-
-1. Ensure that 80% of your top partners (as agreed with your manager) have a PAP documented plan for compliance with program certifications
-1. Support and account in Rattle at least 4 opportunities advising field teams where a partner can propose services
-
-#### Commitment and Advocacy
-
-Leverage the GitLab Champions program to drive high-value technical investment and advocacy from partner technical resources
-
-**Q3 Requirements**
-
-1. Collaborate with at least one Champion to deliver a technical session or create a high-value advocacy artifact (e.g., a workshop, demo, or whitepaper) that is directly linked to a solution or service being offered by the partner.
-1. Document Champions in PAPs and identify gaps needing Champion recruitment
-
 ## Partner Activation
 
 ### Partner Activation Planning
@@ -119,13 +51,40 @@ The GitLab Partner Champions program is described on [its own handbook page](/ha
 
 In general to maintain the program over time we seek to:
 
-1. Distribute Champions call responsibilities
-2. Rationalize the active Champions participants
-3. Implement expectations for Champions
-4. Validate the value of the program to GitLab
-5. Enable Champions collaboration and call session topics
+* Distribute Champions call responsibilities
+* Rationalize the active Champions participants
+* Implement expectations for Champions
+* Validate the value of the program to GitLab
+* Enable Champions collaboration and call session topics
 
 ## ESA Processes
+
+### Ecosystem SA Operating Rhythm
+
+As practical guidance on the role of an ESA, we have developed this guide to inform your [weekly operating rhythm](ecosystem-sa/esa-operating-rhythm.md)
+
+**Alignment first, not rigidity.** Use this to check that your weekly activities clearly support our three FY27 ESA Strategy pillars:  
+
+* **Build a scalable ecosystem activation engine (“force multiplier”).**  
+* **Operationalize partner revenue growth strategies.**  
+* **Make partners the default extension of GitLab delivery and success.** 
+
+These are how we will move the Ecosystem “big rocks”: **AI / DAP (Duo/DAP), MSPs, end‑to‑end enablement, and services‑led adoption**.
+
+**Regional and partner flexibility.** AMER MSP‑heavy work will look different from an emerging‑markets resale motion in APJ. You are not expected to do every example every week.  
+
+**Choose a healthy mix.** Over a typical week, your time should naturally include:
+
+* Working with **ESMs and partners** to create/sustain pipeline and especially Partner Sourced revenue.  Co-sell is important too.  NetARR (growth revenue) is the primary metric.
+* Shaping **partner services and SCOPE catalog entries** that support adoption and renewals.
+* Connecting through Champions to activate new skills in your region
+* Investing in **skills, Duo/DAP patterns, and reusable content** that make future weeks easier.  
+
+**Qualitative guidance. Measurable value for GitLab.** We care most that your week tells a **clear and measurable story** about the value our Partner Ecosystem is generating for GitLab:  
+
+* How you helped partners create or progress opportunities.  
+* How you improved partner capability (presales, services, Duo/DAP).  
+* How you contributed to **SCOPE**, the **services solution catalog**, and the **SA operating model**.
 
 ### The Streamlined Portal for ESA Authored Content (SPEAC)
 
@@ -185,8 +144,7 @@ So, while an initial upload of a content piece might be for GitLab Internal Only
 
 We have created Digital Rooms in Highspot with the Partner Enablement team that are shared through the Partner Portal for additional security:
 
-* GitLab Duo
-* Duo with Q
+* GitLab Duo DAP
 * GitLab Dedicated
 * Partner Enablement
 * Building Pipelines Webinar
