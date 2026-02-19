@@ -266,7 +266,7 @@ GitLab recognizes that navigating a leave of absence–whether expected or unexp
 <details markdown="1">
 <summary>Contact Details</summary>
 
-For support, contact Tilt directly at leavesupport@ourtilt.com or through the platform's messaging feature.
+For support, team members can contact Tilt directly at LeaveSupport@ourtilt.com, through the contact form, or text via (970) 449-0178. Team members can also reach out to the Tilt team to schedule a call and a Leave Specialist will send a scheduling link to set up time to chat live.
 
 </details>
 
