@@ -19,7 +19,7 @@ GitLab provides 16 weeks of paid Parental Leave, which must be used prior to the
 - If your Parental Leave falls within the 4 scheduled Family and Friends Days, your parental leave will be extended by 4 days.
 - ***FAQ: What happens with public holidays while I'm on Parental Leave?***
   - [GitLab’s Public Holiday](/handbook/people-group/time-off-and-absence/time-off-types/#public-holiday) policy provides each team member with a public holiday balance to use flexibly to celebrate what’s important to them and must be used within that calendar year. Unused public holidays will not rollover to the next calendar year while on parental leave, unless statutorily required by law.
-- Coverage planning: We expect all employees taking parental leave to work with their manager to develop a strong coverage plan before they start their leave (when possible). If you would like support with coverage planning - or other career and transition support - check out Parentaly.
+- Coverage planning: We expect all team members taking parental leave to work with their manager to develop a strong coverage plan before they start their leave (when possible). If you would like support with coverage planning - or other career and transition support - check out [Parentaly](/handbook/total-rewards/benefits/general-and-entity-benefits/#parental-leave-support-parentaly).
 
 *As you prepare for your parental leave, please note the following:*
 
@@ -44,7 +44,7 @@ You may not extend paid parental leave through the use of Paid [Caregiver Sick T
 1. **Share when comfortable**: You can share your news with your manager whenever you feel ready, but we recommend communicating 2-3 months before your leave starts for workload planning.
 1. **30-45 days prior to leave**: *remember to review your [location's reporting requirements](/handbook/total-rewards/benefits/general-and-entity-benefits/#entity-specific-benefits)!*
 
-**USA and Canada:** Please submit your Parental Leave request to Tilt (accessed through Okta).
+**USA and Canada:** Please submit your Parental Leave request to Tilt (accessed through Okta). Once your request is submitted, it takes 2-5 business days to build your personalized leave plan. You will receive a notification when it is ready.
 
 **All other Locations:** Enter your Parental Leave into Workday by selecting the "GitLab Parental Leave" option under the Leaves dropdown menu.
 

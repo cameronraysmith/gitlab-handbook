@@ -136,7 +136,7 @@ GitLab's sick time policy supports team members who need time away to recover fr
 
 Sick absences that are 6 days or longer are considered a **leave of absence**.
 
-**USA:** Please submit your Leave request to Tilt (accessed through Okta).
+**USA:** Please submit your Leave request to Tilt (accessed through Okta). Once your request is submitted, it takes 2-5 business days to build your personalized leave plan. You will receive a notification when it is ready.
 
 **All other Locations:** Follow the instructions below.
 
