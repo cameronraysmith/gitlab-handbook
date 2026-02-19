@@ -17,28 +17,15 @@ The features we work with are listed on the [Features by Group Page](/handbook/p
 
 **Engineering Manager & Engineers**
 
-Engineering Manager: [@timzallmann](https://gitlab.com/timzallmann)
+{{< team-by-manager-slug "aying-gl" >}}
 
-Acting Manager: [@eduardobonet](https://gitlab.com/eduardobonet)
+**Stable Counterparts**
 
-| Name               |  Handle          | team.yml   | Email prefix |
-|--------------------|------------------|------------|--------------|
-| Igor Drozdov       | @igor.drozdov    | [igor.drozdov](https://gitlab.com/gitlab-com/www-gitlab-com/-/blob/master/data/team_members/person/i/id-backend.yml)      | idrozdov |
-| Patrick Cyiza      | @jpcyiza         | [jpcyiza.yml](https://gitlab.com/gitlab-com/www-gitlab-com/-/blob/master/data/team_members/person/j/jpcyiza.yml)                 | jpcyiza |
-| Mohamed Hamda      | @mhamda         | [mhamda.yml](https://gitlab.com/gitlab-com/www-gitlab-com/-/blob/master/data/team_members/person/m/mhamda.yml)                 | mhamda |
-| Julie Huang        | @julie_huang     | [julie_huang.yml](https://gitlab.com/gitlab-com/www-gitlab-com/-/blob/master/data/team_members/person/j/julie_huang.yml)     | julhuang |
-| Bruno Cardoso  | @bcardoso-  | [bcardoso-.yml](https://gitlab.com/gitlab-com/www-gitlab-com/-/blob/master/data/team_members/person/b/bcardoso-.yml)       | bcardoso |
-| Eduardo Bonet      | @eduardobonet    | [eduardobonet.yml](https://gitlab.com/gitlab-com/www-gitlab-com/-/blob/master/data/team_members/person/e/eduardobonet.yml) | ebonet |
-| Manoj M J | @manojmj | [manojmj.yml](https://gitlab.com/gitlab-com/www-gitlab-com/-/blob/master/data/team_members/person/m/manojmj.yml) | mmj |
-| Cindy Halim | @cindy-halim | [cindy-halim.yml](https://gitlab.com/gitlab-com/www-gitlab-com/-/blob/master/data/team_members/person/c/cindy-halim.yml) | chalim |
+The following members of other functional teams are our stable counterparts:
 
-{{< team-by-manager-slug manager="tim-z" team="AI-powered:Custom Models" >}}
-
-**Product, Design & Quality**
-
-Product Manager: [@susie.bee](https://gitlab.com/susie.bee)
-
-{{% engineering/stable-counterparts manager-role="Engineering Manager(.*)Custom Models" role="Custom Models" %}}
+| **Name**                                                 | **Role** |
+| ---------------------------------------------------------| ------------------------------------------------------------------------------- |
+| [Jordan Janes](/handbook/company/team#jordanjanes  )     | [Principal Product Manager](/job-families/product/product-manager/) |
 
 ### How to reach us
 
@@ -188,25 +175,6 @@ Don't hesitate to ask for help from other team members with the [#g_custom_model
 
 To better support calls with customers (existing and prospects), Custom Models provides engineers that will prioritize customer support requests. This ensures both
 load and knowledge are shared across team members.
-
-| First Date | Last Date | Lead engineer | Backup engineer |
-|------------|-----------|---------------|------------------|
-| Feb 10     | Feb 16    | @eduardobonet | @mhamda          |
-| Feb 17     | Feb 23    | @mhamda       | @manojmj         |
-| Feb 24     | Mar 2     | @manojmj      | @jpcyiza         |
-| Mar 3      | Mar 9     | @jpcyiza      | @bcardoso-       |
-| Mar 10     | Mar 16    | @bcardoso-    | @eduardobonet    |
-| Mar 17     | Mar 23    | @eduardobonet | @mhamda          |
-| Mar 24     | Mar 30    | @mhamda       | @manojmj         |
-| Mar 31     | Apr 7     | @manojmj      | @jpcyiza         |
-| Apr 8      | Apr 13    | @jpcyiza      | @bcardoso-       |
-| Apr 14     | Apr 20    | @eduardobonet | @mhamda          |
-| Apr 21     | Apr 27    | @mhamda       | @manojmj         |
-| Apr 28     | May 4     | @manojmj      | @jpcyiza         |
-| May 5      | May 11    | @jpcyiza      | @eduardobonet    |
-| May 12     | May 18    | @eduardobonet | @mhamda          |
-| May 19     | May 25    | @mhamda       | @manojmj         |
-| May 26     | Jun 1     | @manojmj      | @jpcyiza         |
 
 During on call period, support requests should be acknowledge within 24h.
 
