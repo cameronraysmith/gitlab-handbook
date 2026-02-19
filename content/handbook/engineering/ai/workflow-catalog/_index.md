@@ -127,6 +127,7 @@ which means our engineers will need to contribute directly to that codebase in p
   [marked experimental](https://docs.gitlab.com/development/api_graphql_styleguide/#mark-schema-items-as-experiments)
   to let us making breaking changes when we need.
 * GraphQL [subscriptions](https://docs.gitlab.com/development/fe_guide/graphql/#subscriptions) rather than polling.
+* Read the [AI Catalog Backend Architecture](../../../engineering/architecture/design-documents/ai_catalog/_index.md) design document (authored February 2026).
 
 ## Team meetings
 
