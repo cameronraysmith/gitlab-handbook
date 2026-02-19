@@ -14,7 +14,7 @@ All US leave requests are administered through Tilt, our Third Party Administrat
 **To request leave or get support:**
 
 - Access Tilt through your Okta account
-- Contact Tilt at LeaveSupport@ourtilt.com or through the platform's messaging feature
+- Contact Tilt directly at LeaveSupport@ourtilt.com, through the contact form, or text via (970) 449-0178. Team members can also reach out to the Tilt team to schedule a call and a Leave Specialist will send a scheduling link to set up time to chat live
 - Explore resources, practical checklists, and step-by-step guides available 24/7 on the Tilt platform
 
 Taking time away can be confusing, so Tilt's leave specialists are here and available to help before, during, or after your leave. If you have any questions related to your time away after reviewing this page, please contact Tilt directly.
