@@ -14,7 +14,7 @@ An individual opting to enable the Testing Features represents that they have th
 ## 1. DEFINITIONS
 
 
-1.1. "Testing Feature(s)" are experimental, alpha, or beta features that are not ready for production use. Testing Features are provided without, or with limited, support, as determined in GitLab's discretion. Additional details and applicable use terms incorporated herein by reference are further described here: https://docs.gitlab.com/ee/policy/experiment-beta-support.html.
+1.1. "Testing Feature(s)" are experimental, alpha, or beta features that are not ready for production use. Testing Features are provided without, or with limited, support, as determined in GitLab's discretion. Additional details and applicable use terms incorporated herein by reference are further described here: https://docs.gitlab.com/policy/development_stages_support/.
 
 
 1.2. "AI Assisted" means the use of, or development of, work product with the assistance of artificial intelligence (including machine learning).
