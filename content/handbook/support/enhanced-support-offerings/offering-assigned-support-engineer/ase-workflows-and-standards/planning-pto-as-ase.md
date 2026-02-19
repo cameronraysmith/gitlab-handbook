@@ -95,20 +95,22 @@ hours (for emergency PTO), the ASE manager will assign coverage.
 
 ### Current pod assignments
 
+Pods are leaderless. Members should act as [managers of one](/handbook/leadership/#managers-of-one) when supporting their
+shared accounts, and make decisions as a group.
+
 #### Pod alpha
 
-- Pod lead: {{< member-by-gitlab "harishsr" >}} - 4 accounts - United States
-- {{< member-by-gitlab "dbass90" >}} - pod member - 1 accounts - Canada
-- {{< member-by-gitlab "andsmith3" >}} - pod member - 3 accounts - United States
+- {{< member-by-gitlab "harishsr" >}} - 4 accounts - United States
+- {{< member-by-gitlab "dbass90" >}} - 1 accounts - Canada
+- {{< member-by-gitlab "erisrenee" >}} - 0 accounts - United States
 
 #### Pod beta
 
-- Pod lead: {{< member-by-gitlab "klang" >}} - 4 accounts - United States
+- {{< member-by-gitlab "klang" >}} - 4 accounts - United States
 - {{< member-by-gitlab "adamlauzon" >}} - 4 accounts - Canada
 - {{< member-by-gitlab "magomez3" >}} - 1 account - United States
 
 #### Pod gamma
 
-- Pod lead: {{< member-by-gitlab "a.conrad" >}} - 4 accounts - United States
-- {{< member-by-gitlab "malmendarez" >}} - 2 accounts - United States
+- {{< member-by-gitlab "a.conrad" >}} - 4 accounts - United States
 - {{< member-by-gitlab "michwalker" >}} - 1 account - United States
