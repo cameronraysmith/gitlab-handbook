@@ -185,6 +185,10 @@ Reviewer roulette is an internal tool for use on GitLab.com projects that random
 
 See the [full MR process](/handbook/engineering/infrastructure-platforms/gitlab-dedicated/#merge-requests).
 
+#### Epic Status Updates
+
+Each week, automation will prompt DRIs for progress updates on their epics; these are collated and collectively reviewed by the business.  DRIs should [ensure their Epics are configured correctly](https://gitlab.com/gitlab-com/gl-infra/epic-issue-summaries#child-epics) and updates written or delegated in case of PTO.
+
 #### Example responses
 
 Here are some concrete examples of responses to capacity planning alerts.
