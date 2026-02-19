@@ -2,6 +2,11 @@
 title: "Production Readiness Review"
 ---
 
+{{% alert title="Note" color="primary" %}}
+The Production Readiness Review is being combined into the Production Readiness Enablement Process - PREP.
+To move your feature to production, please create a new [PREP Assessment](https://gitlab.com/gitlab-org/architecture/readiness).
+{{% /alert %}}
+
 ## Overview
 
 The Production Readiness Review is a process that helps identify the reliability needs of a service, feature, or significant change to infrastructure for GitLab.com.
@@ -26,7 +31,7 @@ The **readiness review issue** is used to coordinate among stakeholders who will
 |--------------|-------------|
 | [Readiness Planning Board](https://gitlab.com/gitlab-com/gl-infra/readiness/-/boards/7418781) | [Readiness Status Board](https://gitlab.com/gitlab-com/gl-infra/readiness/-/boards/5177836) |
 | Readiness currently being prepared. | Readiness actively in review. |
-| ![Triage](/images/engineering/infrastructure/team/scalability/project-management/label-triage.png)    <br/>![Proposal](/images/engineering/infrastructure/team/scalability/project-management/label-proposal.png) <br/>![Ready](/images/engineering/infrastructure/team/scalability/project-management/label-ready.png) | ![Ready](/images/engineering/infrastructure/team/scalability/project-management/label-ready.png) <br/>![In Progress](/images/engineering/infrastructure/team/scalability/project-management/label-in_progress.png) <br/>![Stalled](/images/engineering/infrastructure/team/scalability/project-management/label-stalled.png) <br/>![Blocked](/images/engineering/infrastructure/team/scalability/project-management/label-blocked.png) <br/>![Cancelled](/images/engineering/infrastructure/team/scalability/project-management/label-cancelled.png) <br/>![Done](/images/engineering/infrastructure/team/scalability/project-management/label-done.png)|
+| ![Triage](/images/engineering/infrastructure/team/scalability/project-management/label-triage.png)    <br/>![Proposal](/images/engineering/infrastructure/team/scalability/project-management/label-proposal.png) <br/>![Ready](/images/engineering/infrastructure/team/scalability/project-management/label-ready.png) | ![Ready](/images/engineering/infrastructure/team/scalability/project-management/label-ready.png) <br/>![In Progress](/images/engineering/infrastructure/team/scalability/project-management/label-in_progress.png) <br/>![Stalled](/images/engineering/infrastructure/team/scalability/project-management/label-stalled.png) <br/>![Blocked](/images/engineering/infrastructure/team/scalability/project-management/label-blocked.png) <br/>![Canceled](/images/engineering/infrastructure/team/scalability/project-management/label-cancelled.png) <br/>![Done](/images/engineering/infrastructure/team/scalability/project-management/label-done.png)|
 
 ## Criteria for starting a Production Readiness Review
 
@@ -64,7 +69,7 @@ The Production Readiness process is authored by the DRI of the work that is bein
 1. [Create an issue](https://gitlab.com/gitlab-com/gl-infra/readiness/-/issues/new?issuable_template=production_readiness) using the issue template in the [readiness project](https://gitlab.com/gitlab-com/gl-infra/readiness). The title of the issue should be a descriptive name of change.
 2. Follow the Readiness Checklist in the template.
 
-[The issue template](https://gitlab.com/gitlab-com/gl-infra/readiness/-/blob/master/.gitlab/issue_templates/production_readiness.md?ref_type=heads) will guide you though preparing your merge request and how to use the approriate labels to keep your review moving through the process.
+[The issue template](https://gitlab.com/gitlab-com/gl-infra/readiness/-/blob/master/.gitlab/issue_templates/production_readiness.md?ref_type=heads) will guide you though preparing your merge request and how to use the appropriate labels to keep your review moving through the process.
 
 The template also contains information about what is expected for Experimental, Beta, and Generally Available features and services.
 
