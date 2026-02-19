@@ -411,8 +411,7 @@ If your team has special requirements for tours and you want to develop tours wi
 - We can offer a **3-month trial license** to team members who request access and provide a **valid business justification** for using Navattic.
 - If a user actively utilizes the tool, we may **extend their access** or consider purchase additional licenses as needed.
 - If a user is not actively using the tool, their license may be **reassigned** to another team member.
-- To request access, open an [issue](https://gitlab.com/gitlab-com/marketing/developer-relations/developer-advocacy/developer-advocacy-meta/-/issues/new?issuable_template=other-activities)
-
+- To request access, open a request in Lumos (available in the Okta dashboard).
 For questions or assistance, reach out to us in our team channel: [#dev-advocacy-team](https://app.slack.com/client/T02592416/CMELFQS4B).
 
 #### Adding a new Navattic user (Developer Advocacy team process)
@@ -423,7 +422,7 @@ When a team member requests access to Navattic, follow this process:
 
 1. **Validate the request** – Ensure the team member provides a valid business justification for using Navattic.
 2. **Check license availability** – Verify that our license pool allows adding more team members. Review the [Navattic users tracking spreadsheet](https://docs.google.com/spreadsheets/d/1x5T3rXhsqUZYHdMAz1BWt5gExNA_MLO9AtFpTVbzDwc/edit?gid=0#gid=0) to confirm available licenses.
-3. **Send Navattic invitation** – Use the invite member feature in Navattic (you should have the proper permissions) to send an invitation to the team member.
+3. Approve the request in Lumos.
 4. **Send guidelines** – Share the [Navattic guidelines](#guideline-and-tips-for-creating-gitlab-tours-with-navattic) with the team member.
 5. **Communicate the trial period** – Inform the team member that access is granted for a **default period of 3 months**, based on the [Requesting Access to Navattic](#requesting-access-to-navattic) process.
 6. **Update tracking spreadsheet** – Add the team member to the [Navattic users tracking spreadsheet](https://docs.google.com/spreadsheets/d/1x5T3rXhsqUZYHdMAz1BWt5gExNA_MLO9AtFpTVbzDwc/edit?gid=0#gid=0) with their name, email, start date, and expected end date.
