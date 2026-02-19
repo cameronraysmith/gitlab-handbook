@@ -15,11 +15,11 @@ To start, in the left sidebar, select **Groups**.
 
 1. In the **Groups** section, select the dropdown arrow on the left of **Events**.
 
-1. Below **Training users**, you should now see a group with a name like **Session XXXXXXXX**.
+1. Below **Events**, you should now see a group with a name like **Session XXXXXXXX**.
 
 1. Click the dropdown arrow next to the **Session** group. You should now see a group named **Group XXXXXXXX**. Click this group to access it.
 
-This navigation shows an example of groups and subgroups. In the ILT GitLab instance, the **Training Users** group is a top-level group. This means that it is not part of any other groups in the instance. The **Training Users** group contains a set of subgroups, which represent classes running in the instance. Each of these subgroups is given a name like **Session XXXXXXXX**. Inside of these groups is a set of subgroups, one group for each student in the class. The **Group XXXXXXX** subgroup is your own group, which you can organize and modify in any way you like.
+This navigation shows an example of groups and subgroups. In the ILT GitLab instance, the **Events** group is a top-level group. This means that it is not part of any other groups in the instance. The **Events** group contains a set of subgroups, which represent classes running in the instance. Each of these subgroups is given a name like **Session XXXXXXXX**. Inside of these groups is a set of subgroups, one group for each student in the class. The **Group XXXXXXX** subgroup is your own group, which you can organize and modify in any way you like.
 
 ## Task B. Creating a Group Structure
 
