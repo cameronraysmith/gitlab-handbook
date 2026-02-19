@@ -5,6 +5,20 @@ title: "CSEs"
 View the [CSM Handbook homepage](/handbook/customer-success/csm/) for additional CSM-related handbook pages.
 
 ---
+
+## Success On-Demand Tier
+
+The CSE team delivers GitLab's **On-Demand Success Tier**, providing technical product expertise and best-practice guidance to all GitLab customers through webinars, hands-on labs, office hours, and on-demand engagements. CSEs work in a pooled model and are not dedicated to specific accounts.
+
+For customers who want a dedicated, named resource, GitLab offers paid Success Tiers:
+
+- **Essentials** — a designated [CSM](/handbook/customer-success/csm/) for adoption, success planning, and renewal strategy
+- **Advanced** — a designated [CSA](/handbook/customer-success/csm/segment/csa/) for deep technical enablement and Accelerator programs
+- **Signature** — a designated CSA plus an [Assigned Support Engineer (ASE)](/handbook/support/enhanced-support-offerings/offering-assigned-support-engineer/) for the highest level of white-glove support
+
+For an overview of all tiers, see the [Success Tiers page](/handbook/customer-success/success-services/).
+
+---
 **Overview**
 
 At GitLab, we take customer success seriously, and our Customer Success Engineer (CSE) team plays a pivotal role in ensuring our global customer base receives unparalleled support and assistance throughout their journey with us. As a team, we oversee key processes (listed below) that are designed to empower our customers, enable our sales counterparts, and drive overall customer satisfaction. This aligns perfectly with the common pattern of being customer centric across our company strategy.
