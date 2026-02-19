@@ -24,7 +24,7 @@ The **DAP Customer Feedback** platform is GitLab's [centralized tool](https://da
 
 ### Bugs vs. Feature Requests
 
-#### 🐛 Submit Bugs Through Support Channels
+#### Submit Bugs Through Support Channels
 
 If you've found a bug or issue with DAP functionality, do **not** use this form. Instead:
 
@@ -32,7 +32,7 @@ If you've found a bug or issue with DAP functionality, do **not** use this form.
 
 2. Follow the support team's escalation process
 
-#### ✨ Submit Feature Requests Here
+#### Submit Feature Requests Here
 
 Use [this form](https://dap-customer-feedback-6c19a4.gitlab.io/) for new capabilities and enhancements.
 
@@ -40,15 +40,15 @@ Use [this form](https://dap-customer-feedback-6c19a4.gitlab.io/) for new capabil
 
 ### How It Works
 
-#### Step 1 — Share Your Feature Request 📝
+#### Step 1 — Share Your Feature Request
 
 Complete the [feedback form](https://dap-customer-feedback-6c19a4.gitlab.io/) with details about the feature you'd like to see, the use case it solves, and why it matters. Include relevant context so the team can fully understand the impact.
 
-#### Step 2 — Route to the Right Team 🎯
+#### Step 2 — Route to the Right Team
 
 Your feature request gets routed to the appropriate GitLab Group based on the category you select during submission.
 
-#### Step 3 — Track Progress ✅
+#### Step 3 — Track Progress
 
 Your request is automatically converted into a GitLab Issue. You'll receive a link where you can follow discussions, add comments, and stay updated as the team evaluates it. You can also view all [open submissions here](https://gitlab.com/groups/gitlab-org/-/work_items?sort=created_date&state=opened&label_name%5B%5D=customer_feedback_form&first_page_size=20).
 
@@ -58,10 +58,10 @@ Your request is automatically converted into a GitLab Issue. You'll receive a li
 
 | Feature | Description |
 |---------|-------------|
-| 🔐 **GitLab Login Required** | Secure authentication ensures requests are trackable and linked to a real person. |
-| 📎 **Attachments & Context** | Upload screenshots, mockups, links, or other documentation to provide context. |
-| 🎯 **Structured Forms** | Consistent questions ensure we capture the information needed to understand your request. |
-| 💬 **Collaborative Feedback** | Discuss details with the team directly on the resulting GitLab Issue. |
+| **GitLab Login Required** | Secure authentication ensures requests are trackable and linked to a real person. |
+| **Attachments & Context** | Upload screenshots, mockups, links, or other documentation to provide context. |
+| **Structured Forms** | Consistent questions ensure we capture the information needed to understand your request. |
+| **Collaborative Feedback** | Discuss details with the team directly on the resulting GitLab Issue. |
 
 ---
 
@@ -113,9 +113,15 @@ The `customer_feedback::new` label is automatically assigned on submission. Prod
 | `customer_feedback::accepted` | Approved as a feature to build |
 | `customer_feedback::wont-do` | Decided not to pursue |
 
-##### Priority & Status Labels
+##### Priority & Status
 
-For accepted requests, Product Managers also assign a `priority::` label and a [status label](/handbook/product-development/how-we-work/product-development-flow/#migration-from-workflow-labels-to-statuses) to indicate urgency and progress through the development workflow.  
+For accepted requests, Product Managers assign a `priority::` label (starting at `priority::1`) to indicate urgency, and update the **Status field** on the issue to reflect progress through the development workflow.
+
+In addition, for accepted requests:
+
+- If the `DAP Key Account` **or** a `priority::1` or `priority::2` label is used, Product Managers **will also add** a `quarter::` label and a `milestone::` label.
+
+- For all other accepted requests, Product Managers are advised to add either a `Milestone Backlog` label or another milestone label if they are confident of which milestone the change will go to.
 
 ##### Won't-Do Labels
 
@@ -141,9 +147,10 @@ When a request is declined, one of the following labels is added to explain why:
 
 #### Triage Examples
 
-| Scenario | Labels |
+| Scenario | Labels & Fields |
 |----------|--------|
-| Accept the feature request | `customer_feedback::accepted`, `priority::p1`, `status::validation-backlog` |
+| Accept the feature request | `customer_feedback::accepted`, `priority::1`, Status: Validation Backlog, `milestone::backlog` |
+| Accept a key account or high-priority request | `customer_feedback::accepted`, `DAP Key Account` or `priority::1`/`priority::2`, `quarter::`, `milestone::` |
 | Decline the feature request | `customer_feedback::wont-do`, `wont_do::low-priority` |
-| Feature currently in development | `customer_feedback::accepted`, `priority::p0`, `status::in-dev` |
-| Feature shipped | `customer_feedback::accepted`, `priority::p1`, `status::complete` |
+| Feature currently in development | `customer_feedback::accepted`, `priority::1`, Status: In Dev, `milestone::` |
+| Feature shipped | `customer_feedback::accepted`, `priority::1`, Status: Complete, `milestone::` |
