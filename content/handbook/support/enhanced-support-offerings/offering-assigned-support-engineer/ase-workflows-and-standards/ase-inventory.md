@@ -83,3 +83,40 @@ QA, and more. Remember to gather information about _all_ environments that will 
     or a combination
   - Versions (if self hosted)
 - Architecture (can also be seen in Switchboard)
+
+## Maintaining inventory information
+
+After initial collection, it is handy to keep track of changes to customer inventory while working with the customer. 
+Some ASEs maintain inventories for customers in  `https://gitlab.com/gitlab-com/support/assigned-support-engineers/-/blob/main/Customers/CUSTOMER_NAME/extended_ase_notes/`. Example inventory file:
+
+```yaml
+# Detailed customer information
+
+Deployment Platform: "self-managed, AWS."
+GitLab Deployment: "Omnibus, modified 20K RA (https://docs.gitlab.com/administration/reference_architectures/20k_users/), not Dedicated"
+Runners Deployment: "various executors (such as docker, windows shell), do not have kubernetes runners"
+Container registry: "yes"
+Package registry: "yes"
+GitLab pages: "yes"
+GitLab Kubernetes Agent: "n/a"
+License: "Ultimate"
+Secure features: "merge request approval policies are configured, secret push protection used"
+Security policies: "Have MR Approval Policies configured at the top-level group"
+Security scanners: "some teams utilise various security scanners"
+AI features: "No"
+GEO used: "No"
+Advanced search solution: "ElasticSearch"
+Database solution: "RDS with 2 extra read replicas"
+Redis: "AWS managed cluster"
+Gitaly deployment type: "2 Gitaly clusters."
+Integrations: "Jira, Harness"
+Plan stage: "yes"
+User access management: "LDAP for group sync, SAML for sign ins"
+Zero-downtime upgrade: "yes, it is very important to them"
+Zendesk org name: "ZD_ORG_ID CUSTOMER_NAME"
+Link to Collaboration project:  https://gitlab.com/gitlab-com/account-management/emea/CUSTOMER_NAME/CUSTOMER_NAME-collaboration-project
+Link to org note: https://gitlab.com/gitlab-com/support/assigned-support-engineers/-/blob/main/Customers/CUSTOMER_NAME/Readme.md
+Link to Weekly ticket review issue template: "n/a"
+```
+
+These inventories are also helpful when used with Duo Agent Platform if you need Duo to have context about customer deployment for troubleshooting, crafting reports, etc. 
