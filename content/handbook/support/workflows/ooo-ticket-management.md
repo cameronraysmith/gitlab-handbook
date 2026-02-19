@@ -64,10 +64,6 @@ Go to the My Assigned Tickets view in Zendesk. For each ticket you wish to summa
    - Blockers?
    - Return Date.
 3. Feel free to also ask regional peers if they can pickup tickets in other forms of communication, such as Slack, but Zendesk should remain as the single source of truth for tickets that need attention from other team members.
-4. At the end of your last work day before taking PTO, update your availability using the [Out of Office](/handbook/security/customer-support-operations/zendesk/apps/global#out-of-office) app in Zendesk.
-    1. Navigate to the [app in Zendesk](https://gitlab.zendesk.com/agent/apps/out-of-office).
-    1. If empty, select "Refresh the app" at the top of the page.
-    1. Click the `Make unavailable` button in the row with your agent information. It is important that you do this for tickets to be unassigned when the customer responds.
 
 #### Ticket Handover Process
 
@@ -82,7 +78,6 @@ When taking over a ticket that has the `ooo_summary` tag:
 
 #### Returning from PTO Process
 
-1. Make yourself available in Zendesk by selecting "Make available" in the [Out of office app](https://gitlab.zendesk.com/agent/apps/out-of-office).
 1. Optional: Review the status of the tickets assigned to you before your PTO. You can coordinate with the new owner if it makes sense to reclaim ownership. This could be beneficial if you have an established rapport with the customer, possess strong technical expertise on the issue, or had previously agreed to continue the investigation upon your return.
 
 #### PTO FlowChart
