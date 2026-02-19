@@ -3,11 +3,41 @@ title: Success Tiers
 
 
 ---
-The Success Tier offerings are part of the [Customer Success](/handbook/customer-success/) function that represent enhanced partnership options for our customers to deliver value and positive business outcomes throughout their journey with GitLab.
+
+GitLab's Success Tiers are paid service offerings that provide customers with dedicated technical expertise, structured enablement programs, and enhanced support. Each tier is designed to match different levels of customer need, from on-demand pooled resources to a fully designated team.
 
 The Success Tier team can be reached in [Slack channel](https://gitlab.enterprise.slack.com/archives/C05US54ETB3) (internal only).
 
 For content for positioning the value of the tiers, how to price/quote the tiers and how to handle objections, please visit the internal handbook page [Success Services (aka Success Plan Services)](https://internal.gitlab.com/handbook/customer-success/success-services/).
+
+## Tier Overview
+
+| Tier | Assigned Resource | Accelerators | Training Discount | Certification Vouchers |
+|------|-------------------|:------------:|:-----------------:|:----------------------:|
+| **On-Demand** | Pooled [CSE](/handbook/customer-success/csm/segment/cse/) | — | — | — |
+| **Essentials** | Designated [CSM](/handbook/customer-success/csm/) | — | 5% | 20 |
+| **Advanced** | Designated [CSA](/handbook/customer-success/csm/segment/csa/) | 2/year | 10% | 40 |
+| **Signature** | Designated [CSA](/handbook/customer-success/csm/segment/csa/) + [ASE](/handbook/support/enhanced-support-offerings/offering-assigned-support-engineer/) | 4/year | 20% | 60 |
+
+- **On-Demand** is available to all GitLab customers. CSEs deliver pooled webinars, hands-on labs, and office hours.
+- **Essentials** provides a named CSM who owns your success plan, cadence calls, and renewal strategy.
+- **Advanced** provides a named CSA with deeper technical expertise and structured Accelerator programs.
+- **Signature** adds an Assigned Support Engineer (ASE) alongside the CSA for the highest level of white-glove support.
+
+To get started with a paid Success Tier, visit [about.gitlab.com/services/](https://about.gitlab.com/services/).
+
+## What Is an Accelerator?
+
+An Accelerator is a 12-week structured enablement program delivered by your CSA, aligned to your mutual success plan. Each Accelerator follows a four-phase lifecycle: **Discovery → Design → Deliver → Measure**. Accelerators are included with the Advanced (2/year) and Signature (4/year) tiers.
+
+## Customer-Facing Roles
+
+| Role | Tier | Description |
+|------|------|-------------|
+| [Customer Success Engineer (CSE)](/handbook/customer-success/csm/segment/cse/) | On-Demand | Technical product experts delivering pooled, on-demand enablement to all customers |
+| [Customer Success Manager (CSM)](/handbook/customer-success/csm/) | Essentials | Designated advisor driving adoption, success planning, and renewal strategy |
+| [Customer Success Architect (CSA)](/handbook/customer-success/csm/segment/csa/) | Advanced / Signature | Highest-rated technical experts delivering architecture guidance and Accelerator programs |
+| [Assigned Support Engineer (ASE)](/handbook/support/enhanced-support-offerings/offering-assigned-support-engineer/) | Signature | Dedicated support engineer providing proactive monitoring and accelerated incident resolution |
 
 ## Success Tiers
 
