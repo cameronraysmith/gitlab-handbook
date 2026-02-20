@@ -97,7 +97,7 @@ security-sensitive changes from being overlooked.
 
 ### Stable Counterparts
 
-One of the goals of the [stable counterpart](_index.md#stable-counterparts) is to help identify features that
+One of the goals of the [stable counterpart](/handbook/security/product-security/security-platforms-architecture/application-security/stable-counterparts/) is to help identify features that
 need security review in the area to which they are assigned. Each week Stable Counterparts should
  review Issue boards and recorded weekly team meetings as part of this.
 

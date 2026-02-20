@@ -65,7 +65,7 @@ The [Product Security Incident Response Team's](appsec-operations/psirt-services
 
 ## Application Security Organization
 
-Learn more how our team work is organized on [this specific page](appsec-organization.md). You will find how we plan our work and our main repositories used in our daily work.
+Review our [team organization](appsec-organization.md) to understand how we plan our work and which repositories we use daily.
 
 ## Contacting us
 
@@ -117,7 +117,8 @@ Please see the [Application Security Job Family page](/job-families/security/app
 
 - [The AppSec private group that contains other private subgroups and projects](https://gitlab.com/gitlab-com/gl-security/product-security/appsec)
 - [The `appsec-lab` group on Staging. This has an Ultimate license.](https://staging.gitlab.com/appsec-lab)
-- [Bug bounty council search](https://gitlab.com/gitlab-com/gl-security/engineering/-/issues?label_name%5B%5D=Bug+Bounty+Council)
+- [Bug Bounty Council search](https://gitlab.com/gitlab-com/gl-security/product-security/appsec/bug-bounty-reviewers/bug-bounty-council/-/issues)
+- [Bug Bounty Council archive (before November 2025)](https://gitlab.com/gitlab-com/gl-security/security-department-meta/-/issues?scope=all&state=opened&label_name[]=Bug+Bounty+Council)
 - [Upcoming patch release](https://gitlab.com/gitlab-org/gitlab/-/issues?sort=created_date&state=opened&label_name%5B%5D=upcoming+security+release)
 - [GitLab Project Security dashboard](https://gitlab.com/gitlab-org/gitlab/-/security/dashboard/?project_id=278964&scope=dismissed&page=1&days=90)
 - [Security issue board that tracks ongoing issues (hackerone and others)](https://gitlab.com/groups/gitlab-org/-/boards/1216545?label_name[]=security)
@@ -126,41 +127,25 @@ Please see the [Application Security Job Family page](/job-families/security/app
 - [The DevOps stages and their different groups](/handbook/product/categories/). This page contains information on the development teams, their areas of focus, and their team members as well as the AppSec stable counterparts. It is used to assign issues to the stable counterparts.
 - [The product features listed by groups that own them](/handbook/product/categories/features/)
 - [List of merged security issues in `gitlab-org`](https://gitlab.com/groups/gitlab-org/-/merge_requests?scope=all&state=merged&label_name[]=security&milestone_title=%23upcoming). **Note:** It can include results from the security mirror `gitlab-org/security/`.
-- Application Security KPIs & Other Metrics, including Embedded KPIs which can be filtered by section, stage, or group, please [see this page](https://10az.online.tableau.com/#/site/gitlab/views/appsectest2rawdata/AppSec-ApplicationandContainerVulnerabilityDashboard?:iid=4).
+- [Application Security KPIs & Other Metrics Dashboard (internal)](https://10az.online.tableau.com/#/site/gitlab/views/appsectest2rawdata/AppSec-ApplicationandContainerVulnerabilityDashboard?:iid=4), including Embedded KPIs which can be filtered by section, stage, or group.
 
 The list above is not exhaustive and is subject to be modified as our processes keep evolving.
 
-## Stable Counterparts
+## Key resources
 
-Please see the [Application Security Stable Counterparts page](/handbook/security/product-security/security-platforms-architecture/application-security/stable-counterparts/).
-
-## Application Security Reviews
-
-Please see the [Application Security Reviews page](/handbook/security/product-security/security-platforms-architecture/application-security/appsec-reviews/).
-
-## RCAs for Critical Vulnerabilities
-
-Please see the [Root Cause Analysis for Critical Vulnerabilities page](/handbook/security/root-cause-analysis)
-
-## Application Security Engineer Runbooks
-
-Please see the [Application Security Engineer Runbooks page index](runbooks)
-
-## Meeting Recordings
-
-The following recordings are available internally only:
-
-- [AppSec Sync](https://drive.google.com/drive/folders/1sxnBhPNDofWg5JmKqrhEl5y4_aWldTbt)
-- [AppSec Leadership Weekly](https://drive.google.com/drive/folders/1jyNYP2AOqoOPqr4qGMuh7PGha_j-7brb)
+- [Application Security Stable Counterparts](/handbook/security/product-security/security-platforms-architecture/application-security/stable-counterparts/)
+- [Application Security Reviews](/handbook/security/product-security/security-platforms-architecture/application-security/appsec-reviews/)
+- [Root Cause Analysis for Critical Vulnerabilities](/handbook/security/root-cause-analysis)
+- [Application Security Engineer Runbooks index](runbooks)
 
 ## Backlog reviews
 
-When necessary a backlog review can be initiated, please see the [Vulnerability Management Page](/handbook/security/product-security/security-platforms-architecture/application-security/vulnerability-management/) for more details.
+If a backlog review is necessary, follow the process defined in the [Vulnerability Management Procedure](/handbook/security/product-security/security-platforms-architecture/application-security/vulnerability-management/).
 
 ## GitLab Secure Tools coverage
 
 As part of our [dogfooding effort](/handbook/product/product-processes/dogfooding-for-r-d/),
-the [Secure Tools](https://docs.gitlab.com/ee/user/application_security/) are set up on many different GitLab projects (see our [policies](/handbook/security/product-security/security-platforms-architecture/application-security/inventory/#policies)).
+the [Application Security Tools](https://docs.gitlab.com/ee/user/application_security/) are set up on many different GitLab projects (see our [policies](/handbook/security/product-security/security-platforms-architecture/application-security/inventory/#policies)).
 This list is too dynamic to be included in this page, and is now maintained in the [GitLab AppSec Inventory](/handbook/product/ux/navigation/inventory/).
 
 Projects without the expected configurations can be found in the [inventory violations list](https://gitlab.com/gitlab-com/gl-security/product-security/inventory/-/issues) (internal link).
@@ -171,7 +156,7 @@ Learn more about the [GitLab AppSec Inventory](/handbook/product/ux/navigation/i
 
 ## Responding to customer scan review requests
 
-Responsibility for responding to customer scan review requests has been moved to the Vulnerability Management team. Please see their [Responding to customers security scanners review requests page](/handbook/security/product-security/vulnerability-management/customer-scan-review-requests/).
+The Vulnerability Management team now handles customer scan review requests. Refer to the [Customer Scan Review process](/handbook/security/product-security/vulnerability-management/customer-scan-review-requests/) for details.
 
 ## Reproducible Vulnerabilities
 
@@ -183,7 +168,7 @@ Learn how GitLab is implementing [Reproducible Builds](/handbook/security/produc
 
 ## Application Security Automation and Monitoring
 
-Learn more about the automation initiatives that the Application Security team uses on the [Application Security Automation and Monitoring page](/handbook/security/product-security/security-platforms-architecture/application-security/application-security-automation-monitoring/)
+Review the [automation and monitoring initiatives](/handbook/security/product-security/security-platforms-architecture/application-security/application-security-automation-monitoring/) used by the Application Security team.
 
 ## Content Review and Updates
 
