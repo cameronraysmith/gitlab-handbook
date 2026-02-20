@@ -30,6 +30,8 @@ To get started with a paid Success Tier, visit [about.gitlab.com/services/](http
 
 An Accelerator is a 12-week structured enablement program delivered by your CSA, aligned to your mutual success plan. Each Accelerator follows a four-phase lifecycle: **Discovery → Design → Deliver → Measure**. Accelerators are included with the Advanced (2/year) and Signature (4/year) tiers.
 
+For a full list of available Accelerator programs, see the [Accelerator Catalog](/handbook/customer-success/success-services/accelerator-catalog/).
+
 ## Customer-Facing Roles
 
 | Role | Tier | Description |
@@ -38,6 +40,8 @@ An Accelerator is a 12-week structured enablement program delivered by your CSA,
 | [Customer Success Manager (CSM)](/handbook/customer-success/csm/) | Essentials | Designated advisor driving adoption, success planning, and renewal strategy |
 | [Customer Success Architect (CSA)](/handbook/customer-success/csm/segment/csa/) | Advanced / Signature | Highest-rated technical experts delivering architecture guidance and Accelerator programs |
 | [Assigned Support Engineer (ASE)](/handbook/support/enhanced-support-offerings/offering-assigned-support-engineer/) | Signature | Dedicated support engineer providing proactive monitoring and accelerated incident resolution |
+
+For a side-by-side comparison of all CS and SA roles, see the [CS & SA Roles Overview](/handbook/customer-success/roles-overview/).
 
 ## Success Tiers
 
