@@ -57,15 +57,21 @@ This section summarizes the components required for CI Job Telemetry and their c
 
 | Component | Owner | Status | Timeline | Notes |
 |-----------|-------|--------|----------|-------|
-| Runner instrumentation | Runner Core | [Not started](https://gitlab.com/groups/gitlab-org/-/epics/20633) | TBD (MVC blocker) | Collects telemetry spans, pushes to OTEL Collector with OIDC auth |
+| Feature negotiation + trace context | CI Platform | Not started | ~1 week | Rails job payload changes: `features.job_telemetry` + `trace_context` ([&20945](https://gitlab.com/groups/gitlab-org/-/epics/20945)) |
+| Runner instrumentation | Runner Core | [In progress](https://gitlab.com/groups/gitlab-org/-/epics/20633) | ~3 weeks (Phases 1+2: ~1w, Phase 3: ~2w) | Collects telemetry spans, pushes to OTEL Collector with OIDC auth. Blocked on feature negotiation + trace context. |
 | OTEL Collector | Observability | Production-ready | Available | Standard OTEL Collector with ClickHouse exporter — writes to `otel_traces`. Uses [loadbalancing exporter](https://github.com/open-telemetry/opentelemetry-collector-contrib/tree/main/exporter/loadbalancingexporter) for trace-ID-based routing at scale. |
-| CI telemetry Materialized View | CI Platform | Not started | TBD | `ci_job_telemetry_traces` MV over auto-created `otel_traces` table ([schema](#clickhouse-schema)) |
+| CI telemetry Materialized View | CI Platform | Not started | ~1 week | `ci_job_telemetry_traces` MV over auto-created `otel_traces` table ([schema](#clickhouse-schema)). Can run in parallel with Runner work. |
 | ClickHouse instance | Observability | Needs enablement | TBD (Observability team) | Shared ClickHouse instance for all distributed traces ([MR](https://gitlab.com/gitlab-com/gl-infra/observability/clickhouse-cloud/-/merge_requests/102)) |
 | Authentication gateway | TBD | Not started | Post-MVC (Phase 4a) | Token-based auth for self-managed runners where OIDC is unavailable |
 
 ### MVC timeline constraints
 
 - **Target**: GitLab.com private runners building `gitlab-org` projects only (Customer 0 use case)
+- **Estimated effort**: ~4-5 weeks end-to-end (critical path), with some parallelism possible
+  - CI Platform: feature negotiation + trace context (~1 week) → unblocks Runner
+  - Runner Phases 1+2: feature negotiation + first `job_execution` span + built-in stage spans (~1 week, started) → depends on CI Platform payload changes
+  - CI Platform: Materialized View (~1 week) → can run in parallel with Runner work
+  - Runner Phase 3: CI Functions spans (~2 weeks, conservative) → after Phases 1+2
 - **Blocking dependencies**:
   - ClickHouse instance enablement for CI telemetry (TBD, depends on Observability team prioritization)
   - OTEL Collector deployment (standard component, managed by Observability; single well-known endpoint for all telemetry sources)
@@ -2186,5 +2192,11 @@ The following questions (non-exhaustive) need team discussion before finalizing 
    - `trace_context.trace_id` (32-char hex): deterministically derived from `job_id`
    - `trace_context.parent_span_id` (16-char hex): placeholder root for MVC, re-parented in Phase 3
    - Explicitly notes that OTEL Collector endpoint is not in the payload (static runner manager config)
+1. Add MVC timeline estimates and sequencing:
+   - CI Platform feature negotiation + trace context: ~1 week (prerequisite for Runner)
+   - Runner Phases 1+2 (feature negotiation + first span + built-in stages): ~1 week (started)
+   - CI Platform Materialized View: ~1 week (parallel with Runner)
+   - Runner Phase 3 (CI Functions): ~2 weeks (conservative)
+   - Critical path: ~4-5 weeks end-to-end
 
 </details>
