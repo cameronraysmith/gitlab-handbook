@@ -19,7 +19,7 @@ The AI Coding team owns and is actively working on the following projects:
 - [Repository X-Ray](/handbook/engineering/ai/ai-coding/repository_xray/) - Repository analysis and metadata extraction for enhanced code suggestions context.
 - [AI Assisted Service](/handbook/engineering/ai/ai-coding/ai_assisted_service/) - Core AI infrastructure and services supporting our features.
 
-## Evaluation and Testing
+### Evaluation and Testing
 
 AI Coding is responsible for evaluations across all our features, which includes:
 
