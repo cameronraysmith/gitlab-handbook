@@ -49,7 +49,8 @@ AppSec team members should add any important information related to the work the
 
 - [The AppSec private group that contains other private subgroups and projects](https://gitlab.com/gitlab-com/gl-security/product-security/appsec)
 - [The `appsec-lab` group on Staging. This has an Ultimate license.](https://staging.gitlab.com/appsec-lab)
-- [Bug bounty council search](https://gitlab.com/gitlab-com/gl-security/engineering/-/issues?label_name%5B%5D=Bug+Bounty+Council)
+- [Bug Bounty Council search](https://gitlab.com/gitlab-com/gl-security/product-security/appsec/bug-bounty-reviewers/bug-bounty-council/-/issues)
+- [Bug Bounty Council archive (before November 2025)](https://gitlab.com/gitlab-com/gl-security/security-department-meta/-/issues?scope=all&state=opened&label_name[]=Bug+Bounty+Council)
 - [Upcoming patch release](https://gitlab.com/gitlab-org/gitlab/-/issues?sort=created_date&state=opened&label_name%5B%5D=upcoming+security+release)
 - [GitLab Project Security dashboard](https://gitlab.com/gitlab-org/gitlab/-/security/dashboard/?project_id=278964&scope=dismissed&page=1&days=90)
 - [Security issue board that tracks ongoing issues (HackerOne and others)](https://gitlab.com/groups/gitlab-org/-/boards/1216545?label_name[]=security)
