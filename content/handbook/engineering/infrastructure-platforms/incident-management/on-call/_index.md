@@ -155,6 +155,8 @@ When you add a team member to an existing rotation, the schedule recalculates au
 
 This applies your changes at the next scheduled handover, with new team members taking the first shift in the updated rotation.
 
+If a team member needs to be temporarily or permanently removed from a rotation (e.g., due to leave, team transfer, or changed responsibilities), please reach out to your rotation leader. The rotation leader will arrange coverage for any upcoming shifts and update the schedule accordingly.
+
 ### Slack Channels
 
 Recognizing that some teams may already have effective communication channels, setting up Slack channels for each rotation is optional.  It is up to the discretion of the rotation owner whether to use an existing channel, or create one channel for the whole schedule, or create one channel per region.
