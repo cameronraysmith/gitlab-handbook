@@ -28,12 +28,13 @@ GitLab provides private medical insurance through AXA PPP to support your health
 <details markdown="1">
 <summary>Coverage & Key Features</summary>
 
-- Full outpatient cover with £0 excess (you pay nothing)
+- Full outpatient cover with £100 excess per member per plan year
 - Mental health support included
-- Virtual GP appointments through DR@Hand
+- Complimentary virtual GP appointments through DR@Hand (excess doesn't apply)
 - Dental coverage: £400 per year (80% reimbursement)
 - Optical coverage: £200 per year (80% reimbursement) plus £25 for annual eye tests
-- [View the AXA PPP Brochure](https://drive.google.com/file/d/130IiyCm1qoCUYunqgGvwQGu7btvu0e0R/view?usp=sharing)
+- [View the 2026 AXA PPP Brochure](https://drive.google.com/file/d/1y9pXVuvwxg9_0Vq1MGY5DmpFKUbSbQnj/view?usp=sharing)
+- [View the 2026 AXA Benefits Summary](https://drive.google.com/file/d/1zxDrPRh9kHAPZLm7tTauv9iIxSNINMxl/view?usp=sharing)
 - [Watch the 2025 AXA Webinar Recording](https://drive.google.com/file/d/1UMZJoDxEfKQ96KYfTpn3GYxpKeWb7Luj/view?usp=sharing)
 
 </details>
@@ -63,23 +64,23 @@ Please allow 7-10 working days for confirmation from AXA PPP. Team members who j
 <details markdown="1">
 <summary>Medical Premiums and Benefit In Kind Reporting</summary>
 
-Please see the Annual 2025 Rates effective 2025-03-01:
+Please see the Annual 2026 Rates effective 2026-03-01:
 
 | Tier                     | Total| GitLab's Cover <br> Benefit in Kind Value  | Team Member Cost <br> 34% of Dependent Cost  |
 |--------------------------|:---:|:----:|:----:|
-| Team Member Only         | £958.00 | £958.00  | £0   |
-| Team Member + Spouse     | £1,916.00 | £1,590.28 | £325.72 |
-| Team Member + Child.     | £1,629.00 | £1,400.86 | £228.14 |
-| Family                   | £2,587.00  | £2,033.14 | £553.86 |
+| Team Member Only         | £1,099.00 | £1,099.00  | £0   |
+| Team Member + Spouse     | £2,198.00 | £1,824.34 | £373.66 |
+| Team Member + Child.     | £1,868.00 | £1,606.74 | £261.56 |
+| Family                   | £2,967.00  | £2,332.08 | £635.22 |
 
-Please see the Monthly 2025 Rates effective 2025-03-01:
+Please see the Monthly 2026 Rates effective 2026-03-01:
 
 | Tier                     | Total| GitLab's Cover <br> Benefit in Kind Value  | Team Member Cost <br> 34% of Dependent Cost  |
 |--------------------------|:---:|:----:|:----:|
-| Team Member Only         | £79.83 | £79.83  | £0   |
-| Team Member + Spouse     | £159.67 | £132.52 | £27.14 |
-| Team Member + Child.     | £135.75 | £116.74 | £19.01 |
-| Family                   | £215.58 | £169.43 | £46.16 |
+| Team Member Only         | £91.58 | £91.58  | £0   |
+| Team Member + Spouse     | £183.17 | £152.03 | £31.14 |
+| Team Member + Child.     | £155.69 | £133.69 | £21.80 |
+| Family                   | £247.28 | £194.34 | £52.94 |
 
 The Team Member cost will be deducted from their paycheck on a monthly basis. The Benefit in Kind amount will be reported on a monthly basis and team members will be taxed on the value of the benefit. An audit and reconciliation of Benefit in Kind reporting and Deductions will occur annually around February.
 
@@ -142,7 +143,7 @@ Through our life insurance benefit with Unum, you have access to Employee Assist
 - Medical second opinions
 - Life, money, and wellbeing guidance
 - New team members receive enrollment email in first week of month following hire
-- [Learn more about Help@Hand](https://drive.google.com/file/d/1Xh7o57jBac-BfHTdWuUMh7yKi5gXdIIr/view?usp=sharing)
+- [Learn more about Help@Hand](https://drive.google.com/file/d/1mcq3dXDRsXvN5A7m1ZyfiIcppkdBxYW-/view?usp=sharing)
 
 </details>
 
