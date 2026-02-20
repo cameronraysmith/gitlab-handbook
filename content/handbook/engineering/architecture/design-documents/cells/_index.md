@@ -297,7 +297,8 @@ The Tenant Scale team sees an opportunity to use GitLab Dedicated as a base for 
 - [ADR 022: Ring definition for Protocells](decisions/022_ring_definition_for_protocells.md)
 - [ADR 023: Database Configuration for Cells](decisions/023_database_configuration.md)
 - [ADR-024: Use Backup and Restore for Disaster Recovery](decisions/024_disaster_recovery_cells.md)
-- [ADR 025: Separate Cloudflare Worker for /api/v4/jobs/request endpoint"](decisions/025_separate_worker_for_jobs_request_endpoint.md)
+- [ADR 025: Separate Cloudflare Worker for /api/v4/jobs/request endpoint](decisions/025_separate_worker_for_jobs_request_endpoint.md)
+- [ADR 026: Using Hono for HTTP Router Path-Based Routing](decisions/026_hono_for_http_router.md)
 
 ## Links
 
