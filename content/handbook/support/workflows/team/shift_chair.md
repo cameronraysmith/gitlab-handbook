@@ -145,7 +145,7 @@ Participation as Shift Chair is open to all team members. Chairs rotate among vo
 
 ### Scenario: No L&R engineers available to pickup Priority Tickets
 
-Please ping the L&R wider team on `#support_licensing-subscription` slack channel with a link to the ticket.
+Ping the L&R team's slack channel `#support_licensing-subscription` with a link to the tickets for an available engineer to take assignment.
 
 ## Continuous Improvement
 
