@@ -3,10 +3,9 @@
 
 | Date       | Host                 | Speaker 1              | Speaker 2         | Speaker 3         | Speaker 4\* |
 |------------|----------------------|------------------------|-------------------|-------------------|------------|
-| 2026-02-18 | Rayana Verissimo     | Dan Mizzi-Harris       | Erhan D'Silva     | Jaclyn Touchstone |            |
-| 2026-03-04 | Gina Thisse          | Pedro Moreira da Silva | Andrew Cummins    | Torian Parker     |            |
+| 2026-03-04 | Gina Thisse          | Pedro Moreira da Silva | Andrew Cummins    | TBD     |            |
 | 2026-03-18 | Alexander Kozovski   | Becka Lippert          | Michael Fangman   | Chad Lavimoniere  |            |
-| 2026-04-01 | Chris Micek          | Jason Hung             | Taylor Vanderhelm | Andrew Bacon      |            |
+| 2026-04-01 | TBD          | Jason Hung             | Taylor Vanderhelm | Andrew Bacon      |            |
 | 2026-04-15 | Marissa Henri        | Emily Bauman           | Nick Leonard      | Austin Regnery    |            |
 | 2026-04-29 | Paul Wright          | Jesse Young            | Katie Macoy       | Alyssa Trinh      |            |
 | 2026-05-13 | Marcel van Remmerden | Mark Unthank           | Diego Adams       | Concho Saez       |            |
@@ -15,7 +14,7 @@
 | 2026-06-24 | Gina Thisse          | Sayo Bittencourt       | Tim Noah          | Sam Reiss         |            |
 | 2026-07-08 | APAC                 | Libor Vanc             | Michael Le        | Camellia Yang     |            |
 | 2026-07-22 | Alexander Kozovski   | Jaclyn Touchstone      | Lina Fowler       | Michael Moyers    |            |
-| 2026-08-05 | Chris Micek          | Pedro Moreira da Silva | Andrew Cummins    | Torian Parker     |            |
+| 2026-08-05 | TBD          | Pedro Moreira da Silva | Andrew Cummins    | TBD     |            |
 | 2026-08-19 | Marissa Henri        | Becka Lippert          | Michael Fangman   | Julia Miocene     |            |
 | 2026-09-02 | Paul Wright          | Dan Mizzi-Harris       | Jason Hung        | Taylor Vanderhelm |            |
 | 2026-09-16 | Marcel van Remmerden | Andrew Bacon           | Emily Bauman      | Nick Leonard      |            |
@@ -24,7 +23,7 @@
 | 2026-10-28 | Gina Thisse          | Mark Unthank           | Camellia Yang     | Chad Lavimoniere  |            |
 | 2026-11-11 | APAC                 | Libor Vanc             | Alex Fracazo      | Bonnie Tsang      |            |
 | 2026-12-02 | Alexander Kozovski   | Diego Adams            | Jesse Hoek        |                   |            |
-| 2026-12-16 | Chris Micek          | Veethika Mishra        | Sayo Bittencourt  |                   |            |
+| 2026-12-16 | TBD          | Veethika Mishra        | Sayo Bittencourt  |                   |            |
 
 _*A fourth speaker spot is available to allow for flexibility in scheduling, but ideally most UX forums should only have three speakers._
 
