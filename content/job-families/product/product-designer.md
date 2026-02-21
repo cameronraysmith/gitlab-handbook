@@ -1,33 +1,19 @@
 ---
 title: "Product Designer"
-description: "At GitLab, product designers collaborate closely with product managers, engineers, UX researchers, technical writers, and other product designers to create a productive, minimal, and human experience."
+description: "Product designers at GitLab own a distinct domain of expertise within Upstream Studios—positioned at the source of product decisions, where direction gets set."
 ---
-
-## Product Design Roles at GitLab
-
-At GitLab, product designers collaborate closely with [product managers](/job-families/product/product-manager/), [engineers](/job-families/engineering/), [UX researchers](/job-families/product/ux-researcher/), [technical writers](/job-families/product/technical-writer/), and other product designers to create a [productive, minimal, and human](https://design.gitlab.com) experience.
-
-A Product Designer reports to a [Product Design Manager](/job-families/product/product-design-management/#product-design-manager).
-
-## Responsibilities
-
-- Help define and improve the user experience (UX) and user interface (UI) of GitLab.
-- Design features that fit within the larger experience and flows.
-- Create deliverables (wireframes, mockups, prototypes, flows, and so on) to communicate ideas.
-- Work with product managers and engineers to iterate on and refine the existing experience.
-- Define and contribute to [research initiatives](/handbook/product/ux/experience-research/how-uxr-team-operates/) (usability tests, surveys, interviews, and so on) alongside UX researchers and product managers.
-- Stay informed and share the latest on UI/UX techniques, tools, and patterns.
 
 ## Base Requirements For All Roles
 
 - Ability to use GitLab.
-- Several years professional experience designing for complex products.
-- Demonstration of design craft through visual and interaction skills, attention to detail, and commitment to creating high-quality work.
-- Thoughtful decision making motivated by data and research.
-- Familiarity with accessibility best practices and WCAG guidelines.
-- Comfort working in highly agile, iterative product development process.
-- Design systems knowledge, understanding, and practice.
-- You share our [values](/handbook/values/), and work in accordance with those values.
+- Several years professional experience designing for complex products
+- Demonstration of design craft through visual and interaction skills, attention to detail, and commitment to creating high-quality work
+- Strategic thinking motivated by data, research, and business impact
+- Familiarity with accessibility best practices and WCAG guidelines
+- Comfort working in highly agile, iterative product development process
+- Design systems knowledge, understanding, and practice
+- Understanding of AI capabilties and constraints sufficient to evaluate when AI is appropriate for solving user problems 
+- You share our [values](/handbook/values/), and work in accordance with those values
 - Strong [bias for action](/handbook/values/#operate-with-a-bias-for-action) and ability to develop daily priorities to achieve goals ([manager of one](/handbook/values/#managers-of-one)).
 - Proficiency in the English language, both written and verbal, sufficient for success in a remote and largely asynchronous work environment.
 - Working knowledge of HTML/CSS, and familiarity with JavaScript.
@@ -45,21 +31,20 @@ The Product Designer is a [grade 6](/handbook/total-rewards/compensation/compens
 
 #### Responsibilities
 
-- **Product knowledge:** Have working knowledge of the capabilities in your [group](/handbook/product/categories/#hierarchy).
-- **Research:** Conduct competitor evaluations, usability studies, and formative evaluations (like UX Scorecards). Incorporate insights to fulfill user and business needs.
-- **Deliverables:** Create tactical deliverables for your group that solve user problems (for example, user flows, low and high fidelity designs, prototypes).
-- **Communication:** Communicate UX activities to others with clear language that simplifies complexity.
-- **Usability:** Identify small and large usability issues in your group.
-- **Iteration:** Practice design iteration and [break down designs](/handbook/product/ux/product-designer/#ideate-and-iterate) to fit the release cadence. [Review merge requests](/handbook/product/ux/product-designer/mr-reviews/) with user-facing changes.
-- **Design system:** Actively contribute additions or enhancements to the [Pajamas Design System](https://design.gitlab.com) based on your work.
-- **UI copy:** Collaborate early and often with a technical writer on microcopy and documentation.
-- **Design reviews:** Participate in [design reviews](/handbook/product/ux/product-designer/#design-reviews), exchanging feedback appropriately.
-- **Deferred UX:** Identify, track, and make recommendations to address [deferred UX](/handbook/product/ux/performance-indicators/#deferred-ux) in your group.
-- **Recruiting:** Evaluate design portfolios, and interview product design and product management candidates.
+- **Research and validation:** Conduct research to understand and validate user needs, identifying where current experiences fall short and bringing validated insights to planning discussions.
+- **Evidence-based contribution:** Contribute evidence-based perspective to product discussions that helps inform better decisions, articulating connections between design decisions and user success.
+- **Domain awareness:** Demonstrate working knowledge of your group's capabilities, how users actually use them, and recognize when user problems might benefit from AI capabilities.
+- **Tactical execution:** Create tactical deliverables (user flows, designs, prototypes) that solve validated user problems and are connected to user needs and business outcomes.
+- **Communication:** Communicate UX activities and findings with clear language that simplifies complexity, framing research findings as strategic intelligence.
+- **Usability identification:** Identify usability issues in your group and make recommendations for addressing friction based on user impact.
+- **Iteration practice:** Practice design iteration, break down designs to fit release cadence, review merge requests, and provide thoughtful feedback on implementation choices.
+- **Cross-boundary awareness:** Notice gaps between features or systems that create friction for end-to-end user journeys and surface cross-group dependencies.
+- **Design system contribution:** Actively contribute additions or enhancements to Pajamas Design System based on your work.
+- **Collaboration:** Collaborate with Technical Writers on microcopy and documentation, participate in design reviews, and help ensure terminology is consistent and user-centered.
 
 #### Requirements
 
-A Product Designer is expected to meet the [base requirements](#base-requirements-for-all-roles) and execute their responsibilities with a [commitment to results and agreed actions](/handbook/values/#results-competency).
+A Product Designer is expected to meet the [base requirements](#base-requirements-for-all-roles) and execute their responsibilities with a commitment to results and building strategic thinking skills.
 
 ### Senior Product Designer
 
@@ -71,24 +56,20 @@ The Senior Product Designer is a [grade 7](/handbook/total-rewards/compensation/
 
 #### Senior Responsibilities
 
-Everything in the Product Designer role, plus:
-
-- **Product knowledge:** Have _deep knowledge of the technology and_ capabilities in your [group](/handbook/product/categories/#hierarchy). _Proactively learn and have working knowledge of other groups._
-- **Research:** Conduct competitor evaluations, usability studies, and formative evaluations. Incorporate insights to fulfill user and business needs. _Identify research opportunities._
-- **Deliverables:** Create tactical deliverables for your group that solve user problems. _Define strategic outputs that connect vision to product outcomes (for example, journey maps, storyboards, design visions)._
-- **Communication:** Communicate UX activities to others with clear language that simplifies complexity. _Show a strong point of view on how those activities address user and business needs._
-- **Usability:** Identify small and large usability issues in your group. _Influence their prioritization._
-- **Iteration:** Practice design iteration and [break down designs](/handbook/product/ux/product-designer/#ideate-and-iterate) to fit the release cadence. [Review merge requests](/handbook/product/ux/product-designer/mr-reviews/) with user-facing changes. _Advocate for and guide others in adopting effective [iteration](/handbook/values/#iteration) practices within your group._
-- **Design system:** Actively contribute additions or enhancements to the [Pajamas Design System](https://design.gitlab.com) based on your work. _Help determine use cases and provide recommendations._
-- **UI copy:** Collaborate early and often with a technical writer on microcopy and documentation. _Help improve documentation and incorporate guidance in the UI for a better experience._
-- **Design reviews:** Participate in [design reviews](/handbook/product/ux/product-designer/#design-reviews), exchanging feedback appropriately. _Model best practices for feedback exchange._
-- **Deferred UX:** Identify, track, and make recommendations to address [deferred UX](/handbook/product/ux/performance-indicators/#deferred-ux) in your group. _Mitigate the risk for deferred UX with [MVCs](/handbook/product/product-principles/#the-minimal-valuable-change-mvc). Help prioritize such issues in your group._
-- **Public presence:** Promote GitLab publicly through articles, talks, videos, or social media interactions, where appropriate.
-- **Cross-stage collaboration:** Note dependencies and advocate for cross-stage collaboration when needed to promote a holistic UX.
+- **Strategic influence:** Shape roadmap priorities by bringing validated user needs and compelling evidence to planning discussions, operating upstream before direction is set.
+- **Research and validation:** Conduct comprehensive research that identifies strategic opportunities and connects findings to business outcomes, influencing what gets prioritized.
+- **Experience vision:** Lead with vision for your area that shows what the experience should be, creating strategic outputs like journey maps, storyboards, and design visions.
+- **Quality advocacy:** Advocate for quality with data by establishing clear success criteria and using evidence to drive decisions, simplifying aggressively and challenging assumptions before features are built.
+- **Domain expertise:** Maintain deep knowledge of your group's capabilities and competitive landscape, evaluating when AI is the right solution versus traditional approaches.
+- **Craft excellence:** Set quality standards for your area through strong visual and interaction design, providing constructive feedback that improves others' work.
+- **Cross-boundary thinking:** Identify cross-boundary gaps and drive collaboration across teams to promote end-to-end user experience, working with platform-wide perspective.
+- **Design system contribution:** Contribute additions and enhancements to Pajamas Design System, helping determine use cases and providing recommendations for patterns.
+- **Collaboration:** Work effectively with the centralized AI design team when appropriate, with technical writers on terminology and documentation, and guide others in adopting effective iteration practices.
+- **Mentoring and recruiting:** Provide guidance to other designers, share knowledge to help others develop skills, and participate in hiring by interviewing candidates and evaluating their portfolios.
 
 #### Senior Requirements
 
-A Senior Product Designer is expected to meet the [base requirements](#base-requirements-for-all-roles) and execute their responsibilities while [modeling a sense of urgency and commitment to deliver results](/handbook/values/#results-competency).
+A Senior Product Designer is expected to meet the [base requirements](#base-requirements-for-all-roles) and execute their responsibilities while demonstrating strategic thinking and commitment to deliver results.
 
 ### Staff Product Designer
 
@@ -100,29 +81,23 @@ The Staff Product Designer is a [grade 8](/handbook/total-rewards/compensation/c
 
 #### Staff Responsibilities
 
-Everything in the Senior Product Designer role, plus:
-
-- **Product knowledge:** Have deep knowledge of the technology and capabilities in your [group](/handbook/product/categories/#hierarchy). Proactively learn and have working knowledge of _the end-to-end product._
-- **Research:** Conduct competitor evaluations, usability studies, and formative evaluations. Incorporate insights to fulfill user and business needs. Identify research opportunities. _Collaborate on [problem validation](/handbook/product-development/how-we-work/product-development-flow/#validation-phase-2-problem-validation) and strategic research needs._
-- **Deliverables:** Create tactical deliverables for your group that solve user problems. Define strategic outputs that connect vision to product outcomes. _Shape the deliverables with a focus on long-term vision and execution._
-- **Communication:** Communicate UX activities to others with clear language that simplifies complexity. Show a strong point of view on how those activities address user and business needs. _Exemplify frequent and effective asynchronous communication._
-- **Iteration:** Practice design iteration and [break down designs](/handbook/product/ux/product-designer/#ideate-and-iterate) to fit the release cadence. [Review merge requests](/handbook/product/ux/product-designer/mr-reviews/) with user-facing changes. Advocate for and guide others in adopting effective [iteration](/handbook/values/#iteration) practices _across the company._
-- **Craft:** Demonstrate mastery in design execution through detail, refinement, and implementation. Set quality standards and provide constructive critiques that elevate other designers' work.
-- **Thought leadership:** Promote best practices and support others in advocating for them.
-- **Recruiting:** Evaluate design portfolios, and interview product design and product management candidates. _Help identify top product design talent._
-- **Cross-stage collaboration:** Note dependencies and advocate for cross-stage collaboration when needed to promote a holistic UX. _Help others navigate the organization and consider overlaps._
-- **Mentoring:** Provide impactful feedback to UX department members and mentor them throughout product development.
-- **Vision:** Collaborate with your group on a user-centric vision and long-term roadmap that is connected to company goals.
-- **UX process:** Expose operational needs (for example, in [design](/handbook/product-development/how-we-work/product-development-flow/#validation-phase-3-design) and [solution validation](/handbook/product-development/how-we-work/product-development-flow/#validation-phase-4-solution-validation)), and address them through experimentation and change management.
-- **Open source:** Create a welcoming community for design contributors and drive engagement.
+- **Product strategy:** Drive product strategy in your area by defining problems worth solving, validating opportunities, and exercising strategic judgment about when AI is appropriate for initiatives.
+- **Business impact:** Quantify business impact of design decisions, connecting experience to business outcomes and leading strategic initiatives that span multiple releases.
+- **Strategic positioning:** Operate upstream at the source where product direction gets set, positioned to say "no" or "not like this" before engineering starts based on professional judgment.
+- **Vision and direction:** Collaborate with your group on user-centric vision and long-term roadmap, shaping direction with focus on long-term execution while driving experimentation and vision work.
+- **Domain depth:** Maintain deep knowledge of your group's capabilities and end-to-end product, bridging domain expertise with AI capabilities to help the AI design team understand context.
+- **Craft mastery:** Demonstrate mastery in design execution, set quality standards, provide constructive critiques that elevate others' work, and delegate tactical execution while maintaining standards.
+- **Platform-wide thinking:** Think platform-wide beyond individual features, identify systemic gaps spanning multiple teams, act as connective tissue, and drive solutions to cross-boundary problems.
+- **Team enablement:** Coach team members to operate as strategic partners, advocate for effective iteration practices across the company, mentor UX department members, and build trust with other disciplines.
+- **Design system leadership:** Contribute strategic direction and patterns to Pajamas Design System, identifying systemic needs that should become platform capabilities.
 
 #### Staff Requirements
 
-A Staff Product Designer is expected to meet the [base requirements](#base-requirements-for-all-roles) and execute their responsibilities while [coaching team members to collaborate and work iteratively](/handbook/values/#results-competency).
+A Staff Product Designer is expected to meet the [base requirements](#base-requirements-for-all-roles) and execute their responsibilities while coaching team members to operate as strategic partners and work iteratively.
 
 ### Principal Product Designer
 
-A Principal Product Designer is assigned to **projects**, based on their skills and business needs. This flexibility enables us to create broader impact and handle the most complex problems, and provide them with more diverse opportunities for career development.
+A Principal Product Designer is assigned to **projects**, based on their skills and business needs. This flexibility enables us to create broader impact and handle the most complex problems.
 
 #### Principal Job Grade
 
@@ -130,28 +105,20 @@ The Principal Product Designer is a [grade 9](/handbook/total-rewards/compensati
 
 #### Principal Responsibilities
 
-Everything in the Staff Product Designer role, plus:
-
-- **Product knowledge:** Have deep knowledge of the technology and capabilities in your _projects_. Proactively learn and have working knowledge of the end-to-end product.
-- **Research:** Conduct competitor evaluations, usability studies, and formative evaluations. Incorporate insights to fulfill user and business needs. Identify research opportunities. Collaborate on [problem validation](/handbook/product-development/how-we-work/product-development-flow/#validation-phase-2-problem-validation) and strategic research needs. _Help connect research efforts, and cultivate accountability and learning through research._
-- **Deliverables:** Create tactical deliverables for your _project_ that solve user problems. Define strategic outputs that connect vision to product outcomes. Shape the deliverables with a focus on long-term vision and execution. _Reduce the scope, complexity, and ambiguity of projects to a more manageable state._
-- **Communication:** Communicate UX activities to others with clear language that simplifies complexity. Show a strong point of view on how those activities address user and business needs. Exemplify frequent and effective asynchronous communication. _Unblock conversations and encourage collaboration across teams._
-- **Iteration:** Practice design iteration and break down designs to fit the release cadence of your _projects_. Review merge requests with user-facing changes. Advocate for and guide others in adopting effective [iteration](/handbook/values/#iteration) practices across the company. _Help others break down solutions into actionable steps, aligned with long-term goals._
-- **Craft:** Drive design proficiency across teams through innovation and strategic vision. Model the application of design criteria and principles while creating frameworks that embed design quality throughout the organization.
-- **Deferred UX:** Identify, track, and make recommendations to address [deferred UX](/handbook/product/ux/performance-indicators/#deferred-ux) in your _projects_. Mitigate the risk for deferred UX with [MVCs](/handbook/product/product-principles/#the-minimal-valuable-change-mvc). Help prioritize such issues in your _projects_.
-- **Thought leadership:** Promote best practices and support others in advocating for them. _Bring a UX voice to complex scenarios and build trust with other disciplines. Enable designers to engage on large-scale initiatives._
-- **Recruiting:** Evaluate design portfolios, and interview product design and product management candidates. Help identify top product design talent. _Coach others to find and interview design candidates. Help attract and retain a world-class product design team._
-- **Cross-stage collaboration:** Note dependencies and advocate for cross-stage collaboration when needed to promote a holistic UX. Help others navigate the organization and consider overlaps. _Identify cross-stage opportunities and drive collaboration to influence product strategy._
-- **Mentoring:** Provide impactful feedback to UX members and mentor them throughout product development. _Support designers' career development, mentor cross-functional team members and UX leaders, and foster a skill-building environment within the department._
-- **Vision:** _Influence the vision and roadmap of your projects to ensure they are user-centered and connected to company goals._
-- **Goal setting:** Help set achievable, measurable, and impactful goals for your projects that drive results.
-- **UX process:** Expose operational needs, and address them through experimentation and change management. _Also identify and address cultural and organizational needs. Enable others to help and drive changes._
-- **Public presence:** Promote GitLab publicly through articles, talks, videos, or social media interactions, where appropriate. _Be an active voice in the UX industry, and share our learnings._
-- **Supporting others:** Support peers in their working rhythm. Translate their successes, concerns, and morale to leadership.
+- **Company-level strategy:** Shape product strategy at the company level through validated insights, connecting design opportunities to business outcomes and compelling vision.
+- **Complexity reduction:** Reduce scope, complexity, and ambiguity of the most challenging initiatives to enable organizational action, shaping when and how AI should be deployed across company-level initiatives.
+- **Vision leadership:** Influence vision and roadmap of projects to ensure they're user-centered and connected to company goals, anticipating market shifts and translating foresight into strategic initiatives.
+- **Platform-wide impact:** Think platform-wide across the entire product, act as connective tissue at company level, drive collaboration to influence product strategy at highest levels, and own solutions to most complex cross-boundary challenges.
+- **Executive communication:** Represent design perspective in executive-level discussions, show strong point of view backed by evidence, unblock conversations across teams, and collaborate early when ideas are rough.
+- **Craft and quality frameworks:** Drive design proficiency across teams through innovation and strategic vision, model application of design criteria, and create frameworks that embed design quality throughout organization.
+- **Research and validation:** Lead research that challenges conventional thinking and opens new strategic opportunities, help connect research efforts across teams, and validate opportunities that could transform product direction.
+- **Skills development:** Identify growth opportunities for designers, provide targeted mentorship to build craft and leadership capabilities, creating learning pathways that connect skill-building to career progression, and advocate for development resources with leadership. 
+- **Industry presence:** Be an active voice in the UX industry sharing learnings, and represent GitLab's values and mission in the design industry.
+- **Goal setting:** Help set achievable measurable impactful goals that drive results, and identify and address cultural and organizational needs.
 
 #### Principal Requirements
 
-A Principal Product Designer is expected to meet the [base requirements](#base-requirements-for-all-roles) and execute their responsibilities while [fostering a culture of ownership of personal performance](/handbook/values/#results-competency).
+A Principal Product Designer is expected to meet the [base requirements](#base-requirements-for-all-roles) and execute their responsibilities while fostering a culture of strategic ownership and personal performance.
 
 ### Distinguished Product Designer
 
@@ -163,53 +130,35 @@ The Distinguished Product Designer is a [grade 10](/handbook/total-rewards/compe
 
 #### Distinguished Responsibilities
 
-Everything in the Principal Product Designer role, plus:
-
-- **Product knowledge:** Possess comprehensive knowledge across GitLab's entire product surface and deep expertise in multiple domains. Partner with executives and senior leadership to shape product strategy, ensuring user-centered design is foundational to company direction.
-- **Research:** Champion a culture of evidence-based design across the organization. Synthesize research across multiple domains to identify patterns, opportunities, and strategic insights that inform company-wide decisions. Partner with UX Research leadership to define research strategy.
-- **Deliverables:** Lead design on the most complex, ambiguous, and strategically important initiatives—those that span multiple stages, require significant organizational alignment, or represent new product territories. Create compelling Northstar narratives that connect product vision with brand direction through high-quality artifacts including video, motion, and visual explorations. Define multi-year design visions that connect product experiences to GitLab's mission and market position.
-- **Communication:** Communicate design vision and strategy to executives and external stakeholders with clarity and conviction. Develop vision materials tailored for distinct audiences–customer validation, executive alignment, product team consumption, marketing inspiration, and Board review. Represent GitLab's design perspective in executive-level discussions, influencing company direction and investment priorities.
-- **Craft:** Set and evolve the quality bar for design excellence across GitLab. Establish frameworks, principles, and criteria that guide design decisions organization-wide. Drive innovation in design practice, introducing approaches that elevate the entire design team's capabilities.
-- **Design system:** Provide strategic direction for the Pajamas Design System evolution, ensuring it scales with product complexity and supports long-term experience goals. Identify systemic experience patterns that should become platform capabilities.
-- **Thought leadership:** Represent GitLab as a recognized voice in the design industry through keynotes, publications, and community engagement. Shape industry conversations on topics relevant to GitLab's mission. Build GitLab's reputation as a destination for world-class design talent.
-- **Cross-stage collaboration:** Build strong partnerships with VPs and Directors across Product, Engineering, Brand, and other functions. Navigate complex organizational dynamics to drive alignment on experience-critical initiatives. Represent design in cross-functional forums.
-- **Mentoring:** Partner with design leadership on organizational strategy, team structure, and capability development. Mentor Principal and Staff designers, accelerating their growth and expanding their impact. Cultivate a healthy design culture that attracts and retains exceptional talent.
-- **Vision:** Anticipate market shifts and emerging user needs, translating foresight into strategic design initiatives. Identify and unite multiple problem areas across the stages and domains into coherent possibilities. Lead speculative design initiatives that inform long-term product strategy. Balance near-term execution needs with investment in future-focused design exploration.
-- **Brand integration:** Partner with Brand to identify opportunities where brand expression strengthens product experiences. Apply GitLab's brand identity within Northstar visions and product direction where it reinforces the user experience.
-- **Goal setting:** Partner with executives to define experience-level goals that drive company results. Ensure design initiatives are measurable and connected to business outcomes.
+- **Executive partnership:** Partner with executives and senior leadership to shape product strategy, ensuring user-centered design is foundational to company direction.
+- **Company-level vision:** Lead design on the most complex, strategically important initiatives spanning multiple stages or product areas, creating compelling Northstar narratives that shape GitLab’s future direction.
+- **Strategic insights:** Champion evidence-based design across the organization, synthesizing research across domains to inform company-wide decisions and partnering with Experience Research leadership on research strategy.
+- **Design excellence:** Set and evolve the quality bar for design across GitLab, establishing frameworks and principles that guide design decisions organization-wide and drive innovation in design practice.
+- **Executive communication:** Develop vision materials for distinct audiences (customer validation, executive alignment, Board review), representing GitLab’s design perspective in executive discussions that influence company direction.
+- **Cross-functional leadership:** Build strong partnerships with leaders across Product, Engineering, and Brand, navigating complex organizational dynamics to drive alignment on experience-critical initiatives.
+- **Industry leadership:** Represent GitLab in the design industry through keynotes and publications, shaping industry conversations and building GitLab’s reputation as a destination for world-class design talent.
+- **Organizational development:** Partner with design leadership on organizational strategy and team structure, mentor Principal and Staff designers, cultivate healthy design culture.
+- **Platform and systems:** Provide strategic direction for Pajamas Design System evolution and identify systemic experience patterns that should become platform capabilities.
+- **Strategic goal setting:** Partners with leadership to define experience-level goals that drive company results, ensuring design initiatives are measurable and connected to business outcomes.
 
 #### Distinguished Requirements
 
 A Distinguished Product Designer is expected to meet the [base requirements](#base-requirements-for-all-roles) and execute their responsibilities while driving a culture of accountability across the organization and coaching others to achieve ambitious goals.
 
-## Foundations Specialty
-
-In addition to embedding in [groups](/handbook/product/categories/#hierarchy) that focus on a specific product area, we also have a Foundations team that works on building a cohesive and consistent user experience across platform experiences like navigation, both visually and functionally. You'll be responsible for leading the direction of the experience design, visual style, and technical tooling of the GitLab product. You'll act as a centralized resource, helping to triage large-scale experience problems as the need arises.
-
-You'll spend your time collaborating with a [cross-functional team](/handbook/product/categories/#ecosystem-group), implementing our [design system](https://design.gitlab.com/), building comprehensive accessibility standards into our workflows, and defining guidelines and best practices that will inform how teams are designing and building products. A breakdown of the vision you'll be helping to deliver within the UX Foundation category can be found on our [product direction page](https://about.gitlab.com/direction/foundations/#personal-productivity).
-
-## AI Specialty
-
-Everything in the various levels of product designer roles, plus:
-
-- knowledge of AI technologies, including subsets of GenAI and ML.
-- participate in prompt engineering to maximize user satisfaction.
-- test prompts and prototype conversation flow happy paths.
-- understand model evaluation approaches, and use knowledge of user intents to enhance datasets to closely mirror human interactions.
-- stay up to data on emerging technology and UI design patterns.
-- leverage solution validation methods that go beyond usability to evaluate user satisfaction with model responses.
-- create learning materials that support designers who work on AI-powered features.
-
 ## Performance indicators
 
+Success is measured by customer outcomes, not output volume:
+
+- Business impact metrics connecting design decisions to user success and business results
+- Stratetic influence through valudated needs that shaped prioritization decisions
 - [Perception of usability (SUS)](/handbook/product/ux/performance-indicators/#system-usability-scale-sus-score)
 - [Product Customer Satisfaction (CSAT)](/handbook/product/ux/performance-indicators/#product-customer-satisfaction-csat-score)
 - [Pajamas component migrations](/handbook/product/ux/performance-indicators/#pajamas-component-migrations)
-- [Deferred UX](/handbook/product/ux/performance-indicators/#deferred-ux)
 
 ## Relevant links
 
-- [UX Team](/handbook/product/ux/)
+- [Upstream Studios](/handbook/upstream-studios/)
+- [Product Design](/handbook/product/ux/product-design/)
 - [GitLab Design Project](https://gitlab.com/gitlab-org/gitlab-design)
 - [GitLab Design System](https://design.gitlab.com)
 
