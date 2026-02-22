@@ -517,6 +517,7 @@ and follow the included directions.
 - [Continuous Vulnerability Scanning (background processing on the gitlab.com rails platform)](https://log.gprd.gitlab.net/app/r/s/OBQOB)
 - [Dependency Scanning SBOM scan API](https://log.gprd.gitlab.net/app/r/s/fhYY5)
 - [Dependency Scanning analyzers metrics](https://10az.online.tableau.com/#/site/gitlab/workbooks/3648287/views)
+- [Multi Container Scanning metrics](https://10az.online.tableau.com/#/site/gitlab/views/PDSecMetricHub/StandardView?:iid=1)
 
 ## Runbooks
 
