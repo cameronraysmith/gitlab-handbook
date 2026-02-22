@@ -93,6 +93,12 @@ Organization affects other parts of the system.
 Organization will form a new level that combines most Instance Level functionality and all of the Top Level Group functionality.
 
 Instance Level will be reserved for infrastructure level settings.
+On GitLab.com, what is Instance Level will only operate on a cell-local basis.
+Most Instance Level features and settings should be moved down to Organization Level.
+Leaving Instance Level as cell-local means that teams may be asked to perform manual configuration for each cell,
+which is not efficient.
+
+Instance Level is not an issue for self-managed because there are no cells, and only one organization.
 
 Top Level Groups are a psuedo level that overload Group level with specific behavior.
 This has been the defacto method of GitLab.com finding parity with Self Managed, until Organizations,
