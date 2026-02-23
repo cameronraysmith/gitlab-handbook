@@ -19,7 +19,7 @@ All issues must have the following:
   - Answers the question "what section is this work supporting?"
 - Stage label (ex: `devops::create`)
   - Answers the question "what stage is this work supporting?"
-- Group label (ex: `group::code creation`)
+- Group label (ex: `group::code review`)
   - Answers the question "what group is this work supporting?"
 - Issue weight
 - Iteration (once the issue is scheduled)

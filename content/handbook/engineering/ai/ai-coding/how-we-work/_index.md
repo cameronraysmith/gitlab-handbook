@@ -1,6 +1,6 @@
 ---
 title: "How We Work"
-description: "Working processes, communication practices, and operational procedures for the Code Creation group"
+description: "Working processes, communication practices, and operational procedures for the AI Coding group"
 ---
 
 ## Introduction

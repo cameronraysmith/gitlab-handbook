@@ -14,11 +14,10 @@ description: A space for Support Engineers to collaborate on Duo tickets and imp
 Topics in this pod will ideally align with these product groups:
 
 - All groups in the [AI-Powered Stage](/handbook/product/categories/#ai-powered-stage)
+  - [AI Coding](/handbook/product/categories/#ai-coding-group)
   - [AI Framework](/handbook/product/categories/#ai-framework-group)
   - [Custom Models](/handbook/product/categories/#custom-models-group)
   - [Duo Chat](/handbook/product/categories/#duo-chat-group)
-- From the [Create Stage](/handbook/product/categories/#create-stage)
-  - [Code Creation](/handbook/product/categories/#code-creation-group)
   - [Editor Extensions](/handbook/product/categories/#editor-extensions-group)
 
 Initiatives to improve Support workflows via AI (preferably by dogfooding Duo) will also be discussed and promoted in the Pod.

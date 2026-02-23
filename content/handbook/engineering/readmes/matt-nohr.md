@@ -6,15 +6,17 @@ job: "Engineering Manager, AI Engineering"
 
 ## Matt Nohr's README
 
-I'm an Engineering Manager at GitLab for the [AI Coding](/handbook/engineering/ai/ai-coding/) and [Context Systems](/handbook/engineering/ai/ai-coding/) teams.
+I'm an Engineering Manager at GitLab for the [AI Coding](/handbook/engineering/ai/ai-coding/) team.
 
 I've previously worked on these teams at GitLab:
 
 - AI Engineering:Code Creation
-- Ecosystem
+- Create:Code Review
 - Create:Editor
 - Create:Knowledge
-- Monitor:APM and Monitor:Health
+- Ecosystem
+- Monitor:Health
+- Monitor:APM
 
 My Links:
 
