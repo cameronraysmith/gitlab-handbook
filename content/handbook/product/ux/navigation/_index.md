@@ -114,7 +114,7 @@ After there is insight into a problem with the navigation, the Product team DRI 
 > If your primary goal is to improve discoverability of your feature, please start by looking for other opportunities to [highlight the functionality](https://design.gitlab.com/usability/feature-discovery/) throughout the product.
 
 1. Before opening an issue, review the [elements and patterns for navigation in Pajamas](https://design.gitlab.com/usability/navigation-sidebar/).
-1. Review the [list of navigation changes](/handbook/product/ux/navigation/#what-are-navigation-changes) and what they are to make sure your change qualifies.
+1. Review the [list of navigation changes](/handbook/product/ux/navigation/#what-is-navigation) and what they are to make sure your change qualifies.
 1. The Product Manager for [Growth: Engagement](/handbook/product/categories/#engagement-group) is the [DRI](/handbook/people-group/directly-responsible-individuals/#what-is-a-directly-responsible-individual) for navigation changes. Reach out to them to determine whether your proposal needs [full validation](#full-validation-path) or [limited validation](#limited-validation-path).
 1. You can initiate the review for this process by using the [Navigation Proposal](https://gitlab.com/gitlab-org/gitlab/-/issues/new?issuable_template=Navigation%20Proposals) issue template.
 1. Designers on [Growth: Engagement](/handbook/product/categories/#engagement-group) will assist the DRI by reviewing the proposal and providing input. The typical turnaround time from the [Growth: Engagement](/handbook/product/categories/#engagement-group) team will be 1 milestone. After providing feedback, it is the responsibility of the DRI to move the proposal forward and seek additional feedback as needed.

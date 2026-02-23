@@ -40,7 +40,7 @@ Single Engineer Group (SEG) MRs should be reviewed by the design DRI of the impa
 
 ## Workload and response times
 
-MR review requests are the [top priority for Product Designers](/handbook/product/ux/product-designer/#priorities). Respond according to our [review-response Service-Level Objective](/handbook/engineering/workflow/code-review/#review-response-slo).
+MR review requests are the [top priority for Product Designers](/handbook/product/ux/product-designer/capacity-management/#priorities). Respond according to our [review-response Service-Level Objective](/handbook/engineering/workflow/code-review/#review-response-slo).
 
 Balancing MR reviews with other tasks can be challenging. To avoid disruptions, block daily time to review MRs (for example, 30 minutes or 1 hour per day). If you struggle with reviews, [manage expectations](/handbook/engineering/workflow/code-review/#managing-expectation)) with MR authors and reassess your capacity, considering any upcoming time off. If needed, work with your manager to reassign the MR.
 

@@ -57,7 +57,7 @@ Risk is a measure of how much potential harm can a feature cause to a user, an o
 
 We have a variety of tools and processes to help you navigate various states of confidence and risk they include:
 
-* [UX Bash](../product/ux/ux-research/ux-bash/)
+* [UX Bash](/handbook/product/ux/experience-research/ux-bash/)
 * [AI Evaluation Guidelines](https://docs.gitlab.com/development/ai_features/ai_evaluation_guidelines/)
 * [Intro to Prompt Engineering](https://www.promptingguide.ai/introduction)
 
@@ -101,7 +101,7 @@ When in this unknown territory, you should not proceed with releasing an AI feat
 
 When an AI-powered feature has high confidence in the output quality and high risk of producing harmful or incorrect results, the feature must develop an evaluation dataset.
 
-It's required that you have a multiple [UX Bashs](../product/ux/ux-research/ux-bash/) with at least 10 external users each time validating the quality of the output. We have a framework for how to run them to evaluate output quality.
+It's required that you have a multiple [UX Bashs](/handbook/product/ux/experience-research/ux-bash/) with at least 10 external users each time validating the quality of the output. We have a framework for how to run them to evaluate output quality.
 
 * Develop a dataset of at least 500 evaluations that focus on the areas of risk you've identified.
 * The dataset is supported in the CEF and included in the daily CEF run.
@@ -113,7 +113,7 @@ It's required that you have a multiple [UX Bashs](../product/ux/ux-research/ux-b
 
 When an AI-powered feature has low confidence in the output quality and high risk of producing harmful or incorrect results, the feature should not proceed until the team increases confidence of the output quality.
 
-It's required that you have multiple [UX Bashes](../product/ux/ux-research/ux-bash/) with at least 10 external users each validating the quality of the output. We have a framework for how to run them to evaluate output quality.
+It's required that you have multiple [UX Bashes](/handbook/product/ux/experience-research/ux-bash/) with at least 10 external users each validating the quality of the output. We have a framework for how to run them to evaluate output quality.
 
 * Develop a dataset of at least 100 evaluations that focus on the areas of risk you've identified.
 * The dataset is supported in the CEF and included in the daily CEF run.
