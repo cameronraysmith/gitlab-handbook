@@ -67,4 +67,4 @@ For information on how the team works including onboarding, time off, issue boar
 
 ## Related Resources
 
-- [Code Creation Product Categories](/handbook/product/categories/#code-creation-group)
+- [AI Coding Product Categories](/handbook/product/categories/#ai-coding-group)
