@@ -5,7 +5,7 @@ creation-date: "2025-08-26"
 authors: [ "@gonzoyumo" ]
 coaches: [ "@mbenayoun", "@theoretick" ]
 dris: [ "@nilieskou" ]
-owning-stage: "~devops::secure"
+owning-stage: "~devops::application security testing"
 participating-stages: []
 toc_hide: true
 ---
