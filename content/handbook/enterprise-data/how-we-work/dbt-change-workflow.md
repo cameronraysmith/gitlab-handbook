@@ -213,7 +213,7 @@ Models that will be reconstructed as part of building or testing changes are cla
 Using the environment defined during the planning, construct the local development environment using the following steps:
 
 1. Clean local database tables by dropping all schemas found with in the `<user_name>_PREP` and `<user_name>_PROD`.  This will ensure that the data used for testing is only the data added recently.  This can be done through the Snowsight UI or using a SQL command and query details can be found in the [Snowflake Dev Clean Up](https://gitlab.com/gitlab-data/runbooks/-/blob/main/Snowflake/snowflake_dev_clean_up.md) runbook.
-1. Using the environment models command, [clone](/handbook/enterprise-data/platform/dbt-guide/#cloning-into-local-user-db) tables necessary for development and testing.  This ensures that the data is up to date, and cloning the tables is more efficient than rebuilding the tables from the source data.
+1. Using the environment models command, [clone](/handbook/enterprise-data/platform/dbt-guide/#cloning-models-locally) tables necessary for development and testing.  This ensures that the data is up to date, and cloning the tables is more efficient than rebuilding the tables from the source data.
     - The clone job will not clone under the following conditions. Any models meeting those conditions must be included in the subsequent build steps:
       - The table is new
       - The table has a new name

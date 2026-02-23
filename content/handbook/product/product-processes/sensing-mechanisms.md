@@ -36,12 +36,11 @@ In 2020, we [conducted a GTM and R&D sensing mechanism survey](https://gitlab.co
 1. Asking probing questions in sales support meetings
 1. Reviewing Customer Success designated top issues
 1. Reviewing the most requested issues from customers using the [Customer Requested Issues (Product) dashboard](https://10az.online.tableau.com/#/site/gitlab/workbooks/2015827/views) and the [Customer Issues Prioritization Framework handbook page](/handbook/product/product-processes/customer-issues-prioritization-framework/) for guidance.
-1. Tracking open source projects in the same space as part of your competitive analysis is important as well. You can [evaluate these open source options](/handbook/product/product-processes/#evaluating-open-source-software/) not just for interesting features and ideas, but potentially to integrate them in our product
+1. Tracking open source projects in the same space as part of your competitive analysis is important as well. You can [evaluate these open source options](/handbook/product/product-processes/#evaluating-open-source-software) not just for interesting features and ideas, but potentially to integrate them in our product
 1. [Chorus transcriptions](/handbook/business-technology/tech-stack/#chorus) of sales calls and demos ([how to video - private](https://www.youtube.com/watch?v=5LaxjZ31250))
 1. Reviewing Win/Loss reports
 1. Learn about [customer health data](https://www.gainsight.com/) using Gainsight built on salesforce, managed by the Customer Success team
 1. Attending [QBRs](/handbook/sales/qbrs/) and consuming QBR summaries/highlights
-1. Speaking directly with users via [PCSAT responder outreach](/handbook/product/product-processes/#pcsat-responder-outreach)
 
 ### Market
 

@@ -84,9 +84,9 @@ Structure:
 Interview Goals:
 
 - Map [Job Steps](/handbook/product/ux/jobs-to-be-done/jtbd-canvas-anatomy#job-steps-how-does-the-job-performer-get-the-job-done)
-- Identify [desired Outcomes](/handbook/product/ux/jobs-to-be-done/#Outcomes-how-does-the-job-performer-measure-the-success-of-getting-the-job-done)
+- Identify [desired Outcomes](/handbook/product/ux/jobs-to-be-done/jtbd-canvas-anatomy/#outcomes-how-does-the-job-performer-measure-success)
 - Discover [Related Jobs](/handbook/product/ux/jobs-to-be-done/jtbd-canvas-anatomy#related-jobs-what-else-is-the-job-performer-trying-to-get-done)
-- Understand [Job Differentiators](/handbook/product/ux/jobs-to-be-done/#circumstances-what-are-the-factors-or-condictions-that-make-a-difference-in-how-the-job-gets-done)
+- Understand [Job Differentiators](/handbook/product/ux/jobs-to-be-done/jtbd-canvas-anatomy/#job-differentiators-what-factors-influence-how-the-job-gets-done)
 
 See the Figjam template [interview guide](https://www.figma.com/file/Z4lsAOLH1ANN3pstQFYgSk/Jobs-to-be-done----Playbook-Template?type=whiteboard&node-id=78-2318&t=oMR9VPNke7aIfCoU-4) for helpful prompts.
 
@@ -107,23 +107,23 @@ After interviews, synthesize the collected information into your JTBD Canvas, fo
 #### Exercise 2: Construct Outcome Statements
 
 1. Identify how the Job Performer would measure the success of completing the Main Job and create a sticky for each success measure
-1. Format following the [Outcome guidelines](/handbook/product/ux/jobs-to-be-done/#Outcomes-how-does-the-job-performer-measure-the-success-of-getting-the-job-done)
+1. Format following the [Outcome guidelines](/handbook/product/ux/jobs-to-be-done/jtbd-canvas-anatomy/#outcomes-how-does-the-job-performer-measure-success)
 1. Aim for 50-100 statements for [later validation](#outcome-opportunity-scores-survey)
 
 #### Exercise 3: Synthesize Emotional and Social Aspects
 
 1. Emotional Aspects:
    - Extract references to how the Job Performer feels when performing the Main Job
-   - Format per [guidelines](/handbook/product/ux/jobs-to-be-done/#Emotional-and-Social-aspects-how-does-the-job-performer-feel-while-doing-the-job-how-do-they-want-to-be-perceived-while-doing-the-job)
+   - Format per [guidelines](/handbook/product/ux/jobs-to-be-done/jtbd-canvas-anatomy/#emotionalsocial-aspects-how-does-the-job-performer-feel-and-want-to-be-perceived)
 
 2. Social Aspects:
    - Extract references to how the Job Performer wants to be perceptived when performing the Main Job
-   - Format per [guidelines](/handbook/product/ux/jobs-to-be-done/#Emotional-and-Social-aspects-how-does-the-job-performer-feel-while-doing-the-job-how-do-they-want-to-be-perceived-while-doing-the-job)
+   - Format per [guidelines](/handbook/product/ux/jobs-to-be-done/jtbd-canvas-anatomy/#emotionalsocial-aspects-how-does-the-job-performer-feel-and-want-to-be-perceived)
 
 #### Exercise 4: Gather Job Differentiators
 
 1. Identify factors that affect how the Job Performer completes Main Job
-1. Format per [guidelines](/handbook/product/ux/jobs-to-be-done/#job-differentiators-what-are-the-factors-or-conditions-that-make-a-difference-in-how-the-job-gets-done)
+1. Format per [guidelines](/handbook/product/ux/jobs-to-be-done/jtbd-canvas-anatomy/#job-differentiators-what-factors-influence-how-the-job-gets-done)
 
 ### Workshop 2: Map and Prioritize
 
@@ -143,7 +143,7 @@ When considering the most important job steps, ask yourself: Which steps are mos
 1. Identify top voted steps
 1. Copy final Job Map to canvas, marking selected steps
 
-#### Exercise 2: Select Emotional Aspect Statements (10 min)  
+#### Exercise 2: Select Emotional Aspect Statements (10 min)
 
 When considering emotional aspects, ask yourself: Who are you innovating for? Where is there a need in our market? Who are we passionate about serving? What's relevant or core to our business strategy?
 

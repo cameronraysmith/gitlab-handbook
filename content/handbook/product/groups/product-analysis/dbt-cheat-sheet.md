@@ -52,7 +52,7 @@ your role is `JSMITH` and your development databases are `JSMITH_PROD` and `JSMI
 
 ### Clone a lineage using the command line
 
-Please see instructions [here](/handbook/enterprise-data/platform/dbt-guide/#cloning-into-local-user-db).
+Please see instructions [here](/handbook/enterprise-data/platform/dbt-guide/#cloning-models-locally).
 on how to clone a single model or an entire lineage (similar to the CI jobs) using the
 command line. This is the preferred method for cloning models locally.
 

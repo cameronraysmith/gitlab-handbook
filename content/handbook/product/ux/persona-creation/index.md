@@ -90,7 +90,7 @@ To kick off participant recruitment, refer to the [UX handbook guide on how to r
 
 Use the summarized information created from [Step 1](#step-1-meet-with-stakeholders) and [[Step 2](#step-2-internal-interviews) to craft the script for the external interviews. The first section of the script should focus on the top jobs of the persona, and the motivations and frustrations of those jobs.
 
-If you are unfamiliar on [GitLab's JTBD](/handbook/product/ux/jobs-to-be-done/), here is a small overview and [guide](/handbook/product/ux/jobs-to-be-done/#quick-methods-to-increase-confidence)
+If you are unfamiliar on [GitLab's JTBD](/handbook/product/ux/jobs-to-be-done/), here is a small overview and [guide](/handbook/product/ux/jobs-to-be-done/jtbd-playbook/)
 
 1. The user's objectives
 1. The tools and materials they use
