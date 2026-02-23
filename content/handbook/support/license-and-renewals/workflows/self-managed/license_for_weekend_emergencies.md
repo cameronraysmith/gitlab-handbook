@@ -42,20 +42,13 @@ License requests for a Self-managed customer with a **paid** plan, where the lic
 
 ### Step 2: Generate the trial license
 
-1. Go to the Mechanizer ZenDesk App, from the ticket in the right side bar.
-1. Enter your username and the user count for the license based on information from the screenshot.
-1. Enter the email address of the person who opened the ticket.
-1. The tool generates and emails to the customer a `10-day Trial GitLab License` for the given user count.
-1. Post a comment in the `#support_licensing-subscription` Slack channel, with the ticket url, to let the team know that an emergency license was generated.
+The previous Mechanizer-based workflow for issuing temporary self-managed licenses has been **deprecated**. Instead, use the new CustomersDot Admin Support Tool workflow named [Trials For SM](../customersdot/support_tools.md#trials-for-sm)
 
-### Considerations
+Use the Legacy `License Trials` tool to:
 
-1. All licenses generated with the tool will have a 10 day limit. This cannot be changed through the tool.
-1. The license will have generic information. This is intended to facilitate its creation.
-1. If the customer mentions that they haven't received the email with the license, go to our
-   [internal request issue tracker](https://gitlab.com/gitlab-com/support/internal-requests/-/issues?sort=created_date&state=closed&label_name[]=Mechanizer::Emergency+License+Generation)
-   and you will see a closed issue with the title: `[Success] - Created a license
-   under [EMAIL] for [X] users`. That issue will have a copy of the license. If
-   there aren't any closed issues, you can look for an open issue which will
-   have information about the failure. If you find it and no license was
-   generated, you can use the tool again to generate another license.
+- Create a legacy trial license with an appropriate **user count**, **plan code**, and **expiry date** for the emergency.
+- Please note that the license email will mention a 10-day Trial GitLab License, it is recommended to set the expiry date 10 days from now to avoid confusion.
+- Send the license to the requester’s email address (or as otherwise specified in the ticket).
+- Add the **Zendesk ticket link** in the form so the action is auditable.
+
+This replaces the old Mechanizer ZenDesk App process; all emergency self-managed trial licenses should now follow the CustomersDot "Trials for SM" workflow.
