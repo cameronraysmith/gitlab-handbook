@@ -115,6 +115,12 @@ Updates namespace trial. You can use it for the following cases:
 
 Please note that in order to extend or renew a trial, the customer **MUST** have an active trial because a CustomersDot account needs to exist.  If the prospect has not yet initiated a trial themselves, please have them do so via the group billing page (https://gitlab.com/groups/[NAMESPACE-PATH]/-/billings).
 
+**Important limitations:**
+
+- You can only extend or edit a trial if a CustomersDot trial already exists for that namespace. If the customer has not started a trial, ask them to start one from the group billing page (https://gitlab.com/groups/[NAMESPACE-PATH]/-/billings). 
+- Changing or extending a trial in CustomersDot does not automatically increase the included CI minutes to match a paid plan. If additional CI minutes are needed, use the Set extra CI minutes tool or GitLab Admin as appropriate. 
+- Extending a paid subscription term (temporary subscription extension) is not yet available in CustomersDot Support tools; this is tracked in the EPIC [[Phase 2c] Add Support admin capability to extend an almost expiring subscription](https://gitlab.com/groups/gitlab-org/-/work_items/17745).  In situations such as these, advise the Account Executive to use the existing [SFDC temporary renewal extension process](/handbook/product/groups/fulfillment-guide#temporary-renewal-extensions) from the renewal opportunity.  
+
 #### Cancel Add-on Trial
 
 This tool is applicable when a namespace already has a Premium or Ultimate plan and they trial Duo Enterprise or Duo Pro on the namespace. The tool will remove the Add-on Trial (Duo Enterprise or Duo Pro) from a namespace without affecting the Premium or Ultimate plan.
