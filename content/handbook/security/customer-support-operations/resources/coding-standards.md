@@ -200,11 +200,13 @@ When writing a ruby script, it is recommended you start with:
 #!/usr/bin/env ruby
 # frozen_string_literal: true
 
+require 'active_support'
+require 'active_support/time'
 require 'base64'
 require 'erb'
 require 'faraday'
 require 'json'
-require 'yaml'
+require 'nokogiri'
 
 class ApiResponseError < StandardError; end
 class ApiAuthenticationError < ApiResponseError; end
@@ -212,6 +214,7 @@ class ApiForbiddenError < ApiResponseError; end
 class ApiNotFoundError < ApiResponseError; end
 class ApiRateLimitError < ApiResponseError; end
 class ApiServerError < ApiResponseError; end
+class SafeUpdateError < ApiResponseError; end
 
 def debug
   ENV.fetch('DEBUG', false)
@@ -241,41 +244,27 @@ def page_size
   @page_size ||= ENV.fetch('PAGE_SIZE', 100).to_i
 end
 
-def handle_response(response, allow404: false)
-  return response if success_status?(response.status)
-  return handle_client_error(response.status, allow404) if client_error?(response.status)
-  return handle_rate_limit(response) if rate_limited?(response.status)
-  return handle_server_error(response.status) if server_error?(response.status)
-
-  raise ApiResponseError, "Unexpected response: HTTP #{response.status}"
+def unexpected_response_message(response)
+  body = response.body if response.respond_to?(:body) && !response.body.to_s.empty?
+  "Unexpected response: HTTP #{response.status}#{" - #{body}" if body}"
 end
 
-def success_status?(status)
-  (200..299).cover?(status)
+def handle_response(response, allowed_statuses: [])
+  return response if response.status.between?(200, 299)
+  return response if allowed_statuses.include?(response.status)
+
+  handle_error_status(response)
 end
 
-def client_error?(status)
-  [401, 403, 404].include?(status)
-end
-
-def rate_limited?(status)
-  status == 429
-end
-
-def server_error?(status)
-  (500..599).cover?(status)
-end
-
-def handle_client_error(status, allow404)
-  case status
-  when 401
-    raise ApiAuthenticationError, 'Authentication failed - check your credentials'
-  when 403
-    raise ApiForbiddenError, 'Access forbidden - insufficient permissions'
-  when 404
-    return nil if allow404
-
-    raise ApiNotFoundError, 'Resource not found'
+def handle_error_status(response)
+  case response.status
+  when 401 then raise ApiAuthenticationError, 'Authentication failed - check your credentials'
+  when 403 then raise ApiForbiddenError, 'Access forbidden - insufficient permissions'
+  when 404 then raise ApiNotFoundError, 'Resource not found'
+  when 409 then raise SafeUpdateError, 'Safe update conflict'
+  when 429 then handle_rate_limit(response)
+  when 500..599 then raise ApiServerError, "Server error: HTTP #{response.status}"
+  else raise ApiResponseError, unexpected_response_message(response)
   end
 end
 
@@ -284,27 +273,25 @@ def handle_rate_limit(response)
   raise ApiRateLimitError, "Rate limited - retry after #{retry_after}s"
 end
 
-def handle_server_error(status)
-  raise ApiServerError, "Server error: HTTP #{status}"
-end
-
-def request_with_retry(client, method, url, params = {}, allow404: false)
+def request_with_retry(client, method, url, params = {}, allowed_statuses: []) # rubocop:disable Metrics/MethodLength
   attempt = 0
   response = nil
 
   begin
     attempt += 1
-    response = execute_request(client, method, url, params, allow404)
+    response = execute_request(client, method, url, params, allowed_statuses)
   rescue ApiRateLimitError, ApiServerError, Faraday::TimeoutError, Faraday::ConnectionFailed, Faraday::SSLError => e
     handle_retryable_error(e, attempt) && retry
+  rescue SafeUpdateError => e
+    raise SafeUpdateError, e
   rescue StandardError => e
     handle_fatal_error(e, response)
   end
 end
 
-def execute_request(client, method, url, params, allow404)
+def execute_request(client, method, url, params, allowed_statuses)
   response = make_request(client, method, url, params)
-  handled_response = handle_response(response, allow404: allow404) # rubocop:disable Style/HashSyntax
+  handled_response = handle_response(response, allowed_statuses: allowed_statuses) # rubocop:disable Style/HashSyntax
   return nil if handled_response.nil?
 
   handle_body(response.body, response.headers['content-type'])
@@ -417,6 +404,14 @@ def extract_next_url(next_url)
 rescue => e # rubocop:disable Style/RescueStandardError
   puts "❌ Invalid pagination URL: #{e.message}"
   exit 1
+end
+
+def safe_update(client, method, url, &update_block)
+  request_with_retry(client, method, url, update_block.call)
+rescue SafeUpdateError
+  print 'update conflict, waiting 2 seconds and retrying...'
+  sleep 2
+  retry
 end
 ```
 
