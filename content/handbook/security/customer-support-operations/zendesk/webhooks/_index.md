@@ -1,7 +1,7 @@
 ---
 title: 'Webhooks'
 description: 'Documentation on Zendesk webhooks'
-date: 2025-12-29
+date: 2026-02-23
 ---
 
 This guide covers how to create, edit, and manage Zendesk webhooks at GitLab. Administrators should review the [Administrator tasks](#administrator-tasks) section.
@@ -170,6 +170,49 @@ To delete a webhook in Zendesk:
 1. Click the `Actions` link at the top-right of the page
 1. Click `Delete`
 1. Click `Delete webhook` to confirm the deletion
+
+## Monitoring
+
+{{% alert title="Technical Details" color="primary" %}}
+
+- Deployment type: `Ad-hoc`
+- Sync repos
+  - [Zendesk Global](https://gitlab.com/gitlab-support-readiness/zendesk-global/webhook-monitor)
+  - [Zendesk US Government](https://gitlab.com/gitlab-support-readiness/zendesk-us-government/webhook-monitor)
+
+{{% /alert %}}
+
+### How it works
+
+Using [GitLab scheduled pipelines](https://docs.gitlab.com/ci/pipelines/schedules/), the `bin/process` script runs every hour on the 15 minute mark (using UTC timezone). This script does the following:
+
+- Gathers a list of all webhooks in the Zendesk instance
+- Gathers a list of all invocations for each webhook (that ran in the last hour)
+- Filters out the list of invocations to remove all successful invocations
+- Posts in Slack for each non-successful invocation
+
+### Actioning on failed invocations
+
+When you are alerted about failed invocations for a Zendesk instance, you should review the invocation itself to determine next steps. The exact action to perform will depend on the failure itself:
+
+- If the failure stems from the payload used by Zendesk, file a bug issue
+- If the failure stems from the endpoint:
+  - Retry the invocation by:
+    - Copying the `Request body` used
+    - [Testing the webhook tied to the invocation](#testing-a-webhook) using a custom payload
+  - If the retry fails, file a bug issue
+
+### Making changes to the webhook monitor
+
+{{% alert title="Warning" color="warning" %}}
+
+- This should only be done if there is a corresponding request issue (Feature Request, Administrative, Bug, etc.). If one does not exist, you should first create one (and let it go through the standard process before working it).
+
+{{% /alert %}}
+
+To modify the webhook monitor, you will need to create a MR in the corresponding project repo. The exact changes being made will depend on the request itself.
+
+After a peer reviews and approves your MR, you can merge the MR. Being this is an `Ad-hoc` deployment type, the changes will be used in the next scheduled run.
 
 ## Common issues and troubleshooting
 
