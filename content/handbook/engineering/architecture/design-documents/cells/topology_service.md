@@ -453,11 +453,9 @@ for the Classify Service. This is a simplified version of the API Interface.
 message ClaimRecord {
   enum Bucket {
     UNSPECIFIED = 0;
-    NAMESPACE = 1;
-    EMAIL = 2;
-    KEY = 3;
-    PACKAGE = 4;
-    IMAGE = 5;
+    ORGANIZATION_PATH = 1;
+    NAMESPACE_PATH = 2;
+    PROJECT_ID = 3;
   };
 
   Bucket bucket = 1;
@@ -530,9 +528,6 @@ The purpose of this service is to provide a way to ensure an identity is never
 ambiguous and only belonging to a specific resource in a specific cell in a
 specific time (resources can be migrated to another cell later).
 
-By this definition, a claim also means a route in an abstract way, because
-we will be able to classify which cell it belongs to.
-
 Take users as an example. A user here is a resource that it should claim:
 
 - The top-level namespace belonging to the user, and in this case, the username
@@ -597,31 +592,53 @@ endpoints for Claims within a transaction.
 ### Classify Service
 
 ```proto
-enum ClassifyType {
-    Route = 1;
-    Login = 2;
-    SessionPrefix = 3;
+enum ClassifyAction {
+  ACTION_UNSPECIFIED = 0;
+  PROXY = 1;
 }
 
 message ClassifyRequest {
-    ClassifyType type = 2;
-    string value = 3;
+  oneof value {
+    string first_cell = 1;
+    string session_prefix = 2;
+    string cell_id = 3;
+    types.v1.Bucket bucket = 4;
+  }
+}
+
+message ProxyInfo {
+  string address = 1;
+}
+
+message ClassifyResponse {
+  ClassifyAction action = 1;
+  ProxyInfo proxy = 2;
 }
 
 service ClassifyService {
-    rpc Classify(ClassifyRequest) returns (ClassifyResponse) {
-        option (google.api.http) = {
-            get: "/v1/classify"
-        };
-    }
+  rpc Classify(ClassifyRequest) returns (ClassifyResponse) {
+    option (google.api.http) = {
+      post: "/v1/classify"
+      body: "*"
+    };
+  }
 }
 ```
 
-The purpose of this service is find owning cell of a given resource by string value.
-Allowing other Cells, HTTP Routing Service and SSH Routing Service to find on which Cell
-the project, group or organization is located.
+The purpose of `Classify` is to find the cell based on configuration or a given resource.
+Depending on the request type, the rpc does the following:
 
-#### Path Classification workflow with Classify Service
+- `first_cell` returns the first cell in `config.toml`.
+- `session_prefix` and `cell_id` extract the `cell_id` embedded in the request and returns the matching cell from `config.toml`.
+- `bucket` finds the owning cell of a given resource.
+
+Allowing other Cells, HTTP Routing Service and SSH Routing Service to find on which Cell
+the project, group, organization, or user is located.
+
+To learn more about the path-based routing logic that deduces the `bucket` from the path,
+see [the HTTP Router blueprint](http_routing_service.md).
+
+#### Namespace Path Classification workflow with Classify Service
 
 ```mermaid
 sequenceDiagram
@@ -632,38 +649,13 @@ sequenceDiagram
     participant Cell 2
 
     User1->> HTTP Router :GET "/gitlab-org/gitlab/-/issues"
-    Note over HTTP Router: Extract "gitlab-org/gitlab" from Path Rules
-    HTTP Router->> TS / Classify Service: Classify(Route) "gitlab-org/gitlab"
-    TS / Classify Service->>HTTP Router: gitlab-org/gitlab => Cell 2
+    Note over HTTP Router: Extract the claim from the path.
+    HTTP Router->> TS / Classify Service: Classify({bucket: {"type": "NAMESPACE_PATH", "value": "gitlab-org"}})
+    TS / Classify Service->>HTTP Router: <"NAMESPACE_PATH", "gitlab-org"> => Cell 2
     HTTP Router->> Cell 2: GET "/gitlab-org/gitlab/-/issues"
     Cell 2->> HTTP Router: Issues Page Response
     HTTP Router->>User1: Issues Page Response
 ```
-
-#### User login workflow with Classify Service
-
-```mermaid
-sequenceDiagram
-    participant User
-    participant HTTP Router
-    participant Cell 1
-    participant Cell 2
-    participant TS / Classify Service
-    User->>HTTP Router: Sign in with Username: john, password: test123
-    HTTP Router->>+Cell 1: Sign in with Username: john, password: test123
-    Note over Cell 1: User not found
-    Cell 1->>+TS / Classify Service: Classify(Login) "john"
-    TS / Classify Service-->>- Cell 1: "john": Cell 2
-    Cell 1 ->>- HTTP Router: "Cell 2". <br /> 307 Temporary Redirect
-    HTTP Router ->> User: Set Header Cell "Cell 2". <br /> 307 Temporary Redirect
-    User->>HTTP Router: Headers: Cell: Cell 2 <br /> Sign in with Username: john, password: test123.
-    HTTP Router->>+Cell 2: Sign in with Username: john, password: test123.
-    Cell 2-->>-HTTP Router: Success
-    HTTP Router-->>User: Success
-```
-
-The sign-in request going to Cell 1 might at some point later be round-rubin routed to all Cells,
-as each Cell should be able to classify user and redirect it to correct Cell.
 
 #### Session cookie classification workflow with Classify Service
 
@@ -677,7 +669,7 @@ sequenceDiagram
 
     User1->> HTTP Router :GET "/gitlab-org/gitlab/-/issues"<br>Cookie: _gitlab_session=cell1:df1f861a9e609
     Note over HTTP Router: Extract "cell1" from `_gitlab_session`
-    HTTP Router->> TS / Classify Service: Classify(SessionPrefix) "cell1"
+    HTTP Router->> TS / Classify Service: Classify({"session_prefix": "cell1"})
     TS / Classify Service->>HTTP Router: gitlab-org/gitlab => Cell 1
     HTTP Router->> Cell 1: GET "/gitlab-org/gitlab/-/issues"<br>Cookie: _gitlab_session=cell1:df1f861a9e609
     Cell 1->> HTTP Router: Issues Page Response
