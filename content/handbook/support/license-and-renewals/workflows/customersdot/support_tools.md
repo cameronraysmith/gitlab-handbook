@@ -113,8 +113,6 @@ Updates namespace trial. You can use it for the following cases:
     1. Change Plan
     1. Renew/extend Date
 
-Please note that in order to extend or renew a trial, the customer **MUST** have an active trial because a CustomersDot account needs to exist.  If the prospect has not yet initiated a trial themselves, please have them do so via the group billing page (https://gitlab.com/groups/[NAMESPACE-PATH]/-/billings).
-
 **Important limitations:**
 
 - You can only extend or edit a trial if a CustomersDot trial already exists for that namespace. If the customer has not started a trial, ask them to start one from the group billing page (https://gitlab.com/groups/[NAMESPACE-PATH]/-/billings). 
