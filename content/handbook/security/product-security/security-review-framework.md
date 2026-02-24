@@ -19,7 +19,7 @@ with High or Critical risk scores. This focused approach ensures you receive tim
 
 The security review framework is designed to work in tandem with the [Product Development Flow](/handbook/product-development/how-we-work/product-development-flow/).
 The ideal trigger point for a security review of a feature is during the Design phase
-([Validation phase 3: Design](/handbook/product-development/how-we-work/product-development-flow/#validation-phase-3-design) indicated in
+([Validation phase 4: Design](/handbook/product-development/how-we-work/product-development-flow/#validation-phase-4-design) indicated in
 issue by `workflow::design` label).
 The [key-participants](/handbook/product-development/how-we-work/roles-and-responsibilities/) involved in Design phase are encouraged
 to engage with the security review framework to determine whether the feature requires a security review.
@@ -500,7 +500,7 @@ The Security Review Framework (SRF) is in a dry-run phase and has not been rolle
 
 ### Security Review Phase 1: Initial Triage
 
-1. The security review process begins with a product team requesting a security review for a feature. The ideal time for requesting a review would be during the [design phase](/handbook/product-development/how-we-work/product-development-flow/#validation-phase-3-design), when the design is ready (For any AppSec or InfraSec questions before design phase, please follow [Contacting us](./security-platforms-architecture/application-security/#contacting-us) and [Working With Us](./infrastructure-security/#working-with-us) respectively). This is done by adding a label
+1. The security review process begins with a product team requesting a security review for a feature. The ideal time for requesting a review would be during the [design phase](/handbook/product-development/how-we-work/product-development-flow/#validation-phase-4-design), when the design is ready (For any AppSec or InfraSec questions before design phase, please follow [Contacting us](./security-platforms-architecture/application-security/#contacting-us) and [Working With Us](./infrastructure-security/#working-with-us) respectively). This is done by adding a label
 `SecurityReview::Requested` to a feature issue or epic (`~"type::feature"`).
 1. ProdSec automation will then add the initial triage questionnaire
 to this feature issue, ping the review initiator for completion, and add the label `initial-triage:pending-answers`. The [initial triage questionnaire](#initial-triage-questions)
