@@ -180,6 +180,8 @@ Get a deeper technical understanding of GitLab in order to be able to execute an
   The content of this repository is being kept up to date on an ongoing basis by our [Demo Architect](/job-families/sales/demo-architect/) team.
   Usage instructions are in the [README file](https://gitlab.com/gitlab-learn-labs/sample-projects/tanuki-racing/-/blob/main/README.md?ref_type=heads) in the root of the repository.
 
+  At the time of writing this (2026-02-24), the **Duo Agent Platform** module is available in a separate repo, [this one](https://gitlab.com/gitlab-learn-labs/sample-projects/dap-swag-shop), with instructions stored [here](https://gitlab.com/gitlab-learn-labs/sample-projects/dap-swag-shop/-/blob/main/RunBooks/DAP-Workshop.md).
+
   Make sure to involve your [Ecosystem Solutions Architect](/job-families/sales/solutions-architect/#ecosystem-solutions-architect) and ask them for help if needed.
 
 ## 5. Building services
