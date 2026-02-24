@@ -140,6 +140,22 @@ Note that you may be onboarding an account which is not net new. To ensure smoot
    3. Tip: Run the discovery workshop within two weeks of the kickoff call to enable triage of accelerator development backlog items and provide feedback to the customer. Leverage this interaction to get a baseline for DORA metrics you will be impacting with your accelerator development.
    4. Utilize this [intake questionnaire](https://gitlab.com/gitlab-com/customer-success/success-services/csa/-/issues/15) as a starting point. Here is an example of a discovery document created for one of our customers: [internal discovery document](https://docs.google.com/document/d/1yf1RGS-pNGccHfGiiIVsvg8VL56ctJNSMZDeRLT1eDs/edit?tab=t.0#heading=h.azdjicqpfuh9).
 
+### GitLab University Panorama
+
+GitLab University Panorama is a dedicated, managed learning portal included with the **Signature Success Tier**. Customers who have purchased GitLab University Enterprise separately also qualify. It provides SSO integration, custom content hosting, and customer-specific reporting — giving your team a centralized hub for GitLab training and certifications.
+
+**Key talking points for onboarding**
+
+During the onboarding conversation, discuss:
+
+- **Learning priorities**: What are their top 3 focus areas? (e.g., CI/CD, AI/Duo, Security)
+- **Authentication**: Do they prefer SSO (requires IT involvement) or a simpler registration code?
+- **Certifications**: How many certification vouchers did they purchase?
+- **Custom content**: Do they want to host internal training materials alongside GitLab courses?
+- **Reporting**: Who should have admin access to view usage dashboards?
+
+Once you've gathered customer preferences, follow the [GitLab University Panorama request workflow](/handbook/customer-success/success-services/glu-panorama/) to submit the formal request. Setup typically takes 5 business days.
+
 ### Post Onboarding
 
 #### CSM Processes
