@@ -1,6 +1,10 @@
 ---
-owning-stage: "~devops::data stores"
 title: 'Cells ADR 026: Using Hono for HTTP Router Path-Based Routing'
+owning-stage: "~devops::data stores"
+group: cells-infrastructure
+creation-date: "2026-02-20"
+authors: ["@daveyleach"]
+approvers: ["@samihiltunen"]
 toc_hide: true
 ---
 
@@ -53,7 +57,7 @@ Integrate [Hono](https://hono.dev) as the routing framework for path-based routi
 Hono is a popular, fast, and simple routing implementation that addresses our needs:
 
 - **Simple path variable syntax**: Supports the simple path variable-based rules we want (e.g., `/o/:organization_path`) without requiring custom route matching logic
-- **Performance**: It's the fastest router in the JavaScript ecosystem, providing better performance than a custom solution
+- **Performance**: Hono provides [performance benchmarks](https://hono.dev/docs/concepts/benchmarks#cloudflare-workers) for Cloudflare Workers, offering better performance than a other off-the-shelf solutions.
 - **Proven and optimized**: Uses an off-the-shelf, well-tested router implementation rather than building and maintaining our own
 - **Progressive migration**: We can integrate Hono alongside the existing routing engine and progressively migrate rules, falling through to the custom engine for rules not yet migrated
 
