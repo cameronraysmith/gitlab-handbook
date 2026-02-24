@@ -16,7 +16,7 @@ Team mission is to:
 - Develop a 100% automated system for provisioning a large number of single tenant GitLab sites
 - Automate maintenance tasks without human interaction
 - Create and manage central observability stack, as well as observability stack per customer tenant
-- Create customer portal (Switchboard), exposing administrative operations to customer tenants
+- Provide for customer portal (Switchboard), exposing administrative operations to customer tenants
 
 ## Performance Indicators
 
@@ -30,13 +30,14 @@ Team performance indicators are not fully defined. We are going to consider a **
 
 To engage with the GitLab US Public Sector Services team:
 
-- [Create an issue](https://gitlab.com/gitlab-com/gl-infra/gitlab-dedicated/team/-/issues/new) in the GitLab Dedicated team issue tracker (**Note** The issue tracker will be made public after [work in epic 33 "Considerations for making Dedicated projects public"](https://gitlab.com/groups/gitlab-com/gl-infra/gitlab-dedicated/-/epics/33) is completed). Label the issue with `group::US PubSec` label
+- Create an [in-boundary RFH](https://compsecgov.gitlab-dedicated.us/gitlab-dedicated-us-public-sector/customer-support/-/issues/new?issuable_template=request-for-help) if it is customer supporting specific, and assign it to the GDGEOC.
+- [Create a general issue](https://gitlab.com/gitlab-com/gl-infra/gitlab-dedicated/team/-/work_items/new?issuable_template=uspubsec_operations) in the GitLab Dedicated team issue tracker. Label the issue with `group::US PubSec` label
 - When creating an issue, it is not necessary to `@`mention anyone
 - In case you want to get attention, use a specific team handle as defined in [group hierarchy below](#gitlab-group-hierarchy)
 - Slack channels
   - For GitLab US Public Sector specific questions, you can find us in [#g_dedicated-us-pubsec](https://gitlab.slack.com/archives/C03R5837WCV)
     - The `@dedicated-uspubsec-team` Slack group can be used in any internal channel to tag the team.
-  - Issues relevant to the wider Dedicated Group may be raised in [#g_dedicated-team](https://gitlab.slack.com/archives/C025LECQY0M)
+  - Issues relevant to the wider Dedicated Stage may be raised in [#g_dedicated-team](https://gitlab.slack.com/archives/C025LECQY0M)
   - Other teams in Dedicated group have their own work channels for team work discussions:
     - [#g_dedicated-environment-automation-team](https://gitlab.slack.com/archives/C074L0W77V0)
     - [#g_dedicated-switchboard-team](https://gitlab.slack.com/archives/C04DG7DR1LG)
@@ -50,13 +51,12 @@ Our preference is to work asynchronously, within our project issue tracker as de
 The team does have a set of regular synchronous calls:
 
 - `Team call` - During this call, we are sharing important information for team-members day-to-day, as well as project items requiring a sync discussion
-- 1-1s between the Individual Contributors and Engineering Managers
+- 1-1s between the Individual Contributors and Engineering Manager
 
 Impromptu Zoom meetings for discussing GitLab Dedicated work between individuals are created as needed.
-It is expected that these meetings are private streamed, or recorded(1*), and then uploaded to [GitLab Unfiltered playlist](https://www.youtube.com/playlist?list=PL05JrBw4t0KqC5FfUVPyndvLvTWifWbfB).
-The outcome of the call is shared in a persistent location (Slack is not persistent). This is especially important as the team grows, because any decisions that are made in the early stage have will be questioned in the later stages when the team is larger.
+It is expected that these meetings are private streamed, or recorded[^1] and then uploaded to [GitLab Unfiltered playlist](https://www.youtube.com/playlist?list=PL05JrBw4t0KqC5FfUVPyndvLvTWifWbfB) as relevant and allowed per compliance. The outcome of the call is shared in a persistent location (Slack is not persistent). This is especially important as the team grows, because any decisions that are made in the early stage have will be questioned in the later stages when the team is larger.
 
-`1*` Exceptions to the recording rule are: 1-1 calls, discussions around non-project work, cases where parties do not feel comfortable with recording, or we cannot record due to the nature of content discussed. However, even with the exceptions, outcome of project related discussions need to be logged in a persistent location, such as the main issue tracker.
+[^1]: Exceptions to the recording rule are: 1-1 calls, discussions around non-project work, cases where parties do not feel comfortable with recording, or we cannot record due to FedRAMP Compliance. However, even with the exceptions, outcome of project related discussions need to be logged in a persistent location, such as the main issue tracker.
 
 ### GitLab Group Hierarchy
 
@@ -64,13 +64,12 @@ We use [GitLab Groups](https://docs.gitlab.com/ee/user/group/#groups) to logical
 The groups cover the following use-cases:
 
 1. GitLab US Public Sector Services group membership: `@gitlab-dedicated/uspubsec`
-    - All permanent team-members in any of the GitLab Dedicated teams should gain access to this GitLab group as part of onboarding
-    - Group mention should only be used in circumstances where the information shared is pertinent for all team members of GitLab Dedicated group
-2. Individual team GitLab groups have two additional subgroups `maintainers` and `reviewers`, for example: `@gitlab-dedicated/uspubsec/maintainers`
+    - All permanent team-members in the GitLab Dedicated US PubSec team should gain access to this GitLab group as part of onboarding
+    - Group mention should only be used in circumstances where the information shared is pertinent for all team members of the GitLab Dedicated US PubSec team
+2. Individual team GitLab Dedicated groups have two additional subgroups `maintainers` and `reviewers`, for example: `@gitlab-dedicated/uspubsec/maintainers`
     - `reviewers` GitLab group access is granted to permanent team-members, external contractors, team-members on borrows and similar. This GitLab group type is used to distinguish users without merge rights. Initial reviews should be requested from this group, using the quick action, for example. `/assign_reviewer @gitlab-dedicated/uspubsec/reviewers`
     - `maintainers` GitLab group is granted to permanent team-members only. This group has merge rights, and the group is granted access through [CODEOWNERS approval rules](https://docs.gitlab.com/ee/user/project/codeowners/#code-owners)
-
-Do note that the transition between `reviewers` and `maintainers` groups is still not fully defined, and this will be defined as the team continues to grow. Currently, the founding team-members with a significant early contribution to the specific codebase and specific topic knowledge have been granted `maintainers` rights.
+      - The transition between `reviewers` and `maintainers` groups is defined by the succesful completion of [Dedicated Maintainer Training](/handbook/engineering/infrastructure-platforms/gitlab-dedicated/#maintainer-training)
 
 ### Collaboration Guide
 
@@ -87,7 +86,7 @@ Our teams collaborate using two official issue trackers to track our work in Git
 | **Access** | US PubSec eng team, US PubSec Product Management, Security Compliance, Security Teams, Support, Public Sector field team members (no customer access) |
 | **Access Requirement** | [FedRAMP onboarding and Citizen Validation](https://gitlab.com/gitlab-com/gl-security/security-assurance/fedramp/fedramp-certification/-/blob/main/.gitlab/issue_templates/FedRAMP_Onboarding-Current_Employees.md) |
 | **Owner** | Engineering / Product Management |
-| **Response SLA** | 24 hours (excluding holidays/weekends) to respond to account team on issues/comments (excluding incidents or RFHs) |
+| **Response SLA** | 24 hours (excluding holidays/weekends) to **respond** to account team on issues/comments (excluding incidents or RFHs) |
 
 **Use Cases:**
 
@@ -122,7 +121,7 @@ Our teams collaborate using two official issue trackers to track our work in Git
 
 > NOTE: Additional collaboration issue trackers for specific customers may be owned and operated by field teams (CSMs/SAs). Only the two official issue trackers serve as the SSOT for US Pubsec PM/Engineering teams
 
-### Channels
+### Slack Channels
 
 We collaborate over slack. Here is a guide to understand the purpose of each channel
 
@@ -199,37 +198,11 @@ Labels are described in the [epic label section](#epic-structure).
 
 The team operates in a kanban fashion. Issues are prioritized in the kanban board and self-assigned. We leverage scoped [workflow labels](/handbook/engineering/infrastructure-platforms/gitlab-dedicated/#workflow-labels) to track different stage of work.
 
-### Status Updates
+### Status Updates/Process
 
-The status for all work for the team is maintained in the description of the top-level [GitLab US Public Sector Services epic](https://gitlab.com/groups/gitlab-com/gl-infra/-/epics/876) so that it is visible at a glance.
+See the [Stage level Status Updates page section](/handbook/engineering/infrastructure-platforms/gitlab-dedicated/#status-updates) for details on status updates and status update process
 
-#### Status Update Process
-
-Both Engineering Cross-Functional DRIs should provide weekly updates for the DRI's epics according to following process:
-
-1. **By 17:00 PST on Thursdays** DRIs of _active_ epics (or the person covering if DRI OOO) provide an update in the [status section of the description](/handbook/engineering/infrastructure-platforms/gitlab-dedicated/#epic-structure) of the epic regarding status of the epic including any relevant details of active sub-epics.
-    - If the DRI for a sub-epic is different than the epic DRI, the epic DRI is responsible for getting updates from the sub-epic DRI.
-    - Format for weekly update:
-      - **Date of Update** (YYYY-MM-DD)
-      - Brief update (~sentence or couple bullets) for each of these three bullets:
-         - **Progress since last update** - Changes deployed to production, unblocked blockers, any other progress achieved.
-         - **Risk and Confidence** - Any new blockers identified or existing blockers that persist? Any other challenges now or in the near future? How do these blockers and/or challenges affect our confidence of completing by scheduled due date from [Phase timeline](https://internal.gitlab.com/handbook/engineering/dedicated/)?
-         - **Mitigations** -  What is required to overcome challenges or blockers identified?  Should this be escalated to other team members, teams, executives, or domain experts?
-    - **Update Workflow and Health label** - After each status update, the Workflow label and Health label should be updated. See [Epic labels criteria](/handbook/engineering/infrastructure-platforms/gitlab-dedicated/#workflow-labels)
-
-2. **Top-Level Epic Status Update** [automation synthesizes updates from status section](/handbook/engineering/infrastructure-platforms/gitlab-dedicated/#status-update-automation) from description of active epics to provide initiative status in the status section in the description of the top-level initiative Epic.
-
-3. **Weekly engineering/product sync at 16:30 UTC / 11:30 AM ET on Mondays** Dedicated engineering/product meeting is used to discuss status updates and potential mitigations as necessary.
-
-4. Status updates will be incorporated into initiative status updates and any initiative reporting in the following week.
-
-5. **By 23:00 UTC / 5:00 PM ET on Wednesdays** Initiative DRI will share a summary of major items from the weekly initiative update in #ceo Slack Channel and link to the full update in the Initiative epic.
-
-#### Status Update Automation
-
-Status updates are auto-generated and added to description of [GitLab Dedicated top-level epic](https://gitlab.com/groups/gitlab-com/gl-infra/-/epics/479) using a bot running [the epic issues summary project](https://gitlab.com/gitlab-com/gl-infra/epic-issue-summaries).
-
-If no update has been provided in an epic or issue for over a week, the issue will automatically receive workflow-infra::stalled label. Engineering managers are responsible for reviewing the status of the issue and helping it move along.
+The status for all work for this team is maintained in the description of the top-level [GitLab US Public Sector Services epic](https://gitlab.com/groups/gitlab-com/gl-infra/-/epics/876) so that it is visible at a glance.
 
 #### Reporting
 
