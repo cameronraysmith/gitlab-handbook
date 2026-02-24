@@ -4,7 +4,7 @@ title: "Runway guidelines"
 
 ## Runway tooling guidelines
 
-This runbook is intended to help determine whether a tool is a good fit for [Runway](/handbook/engineering/infrastructure/platforms/tools/runway.md). In certain cases, it may be beneficial to use Runway to ease [tooling integration work](/handbook/security/product-security/security-platforms-architecture/product-security-engineering/detailed-workflow#tooling-integration).
+This runbook is intended to help determine whether a tool is a good fit for [Runway](/handbook/engineering/infrastructure-platforms/tools/runway.md). In certain cases, it may be beneficial to use Runway to ease [tooling integration work](/handbook/security/product-security/security-platforms-architecture/product-security-engineering/detailed-workflow#tooling-integration).
 
 ## What is Runway ?
 
