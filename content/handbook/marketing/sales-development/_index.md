@@ -366,14 +366,7 @@ For translating sequences to different languages, other than English, the Sales 
 
 #### How to Change your Email Signature
 
-You must change your email signature [in Terminus](/handbook/marketing/marketing-operations/terminus-email-experiences/) in order for your signature to save. If you only change your signature in Outreach or Gmail your signature will revert back within 24 hours.
-
-**Steps to change your signature**
-
-1. [Log into Terminus](https://email2.terminusplatform.com/users/sign_in/) using your GitLab Google Account
-1. After logging in click on the Terminus logo in the top left corner
-1. Next click the menu item for "Email Experiences"
-1. From there you can edit your signature and see a preview of it on the right side of your screen.
+Signatures are automatically provisioned based on your Okta profile. Our email signature tool page for [OpenSense](/handbook/marketing/marketing-operations/opensense/#for-new-team-members) has more information on how to verify your signature.
 
 ### How to follow our FO Outbound Process
 

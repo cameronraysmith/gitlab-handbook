@@ -368,7 +368,7 @@ Below are tools in the Marketing Technology stack, organized by tier.
 - [Litmus](/handbook/marketing/marketing-operations/litmus)
 - [Brilliant Gifts](/handbook/marketing/marketing-operations/brilliant/)
 - Google Analytics (Search Discovery/Further)
-- [Terminus Email Experiences](/handbook/marketing/marketing-operations/terminus-email-experiences)
+- [OpenSense](/handbook/marketing/marketing-operations/opensense/)
 - [BeeFree](/handbook/marketing/marketing-operations/beefree/)
 
 #### Functional Technology - Tier 4
@@ -412,7 +412,7 @@ Click to see dropdown list of available status page URLs.
 - [Qualified](https://status.qualified.com/)
 - [LinkedIn Sales Navigator](https://www.linkedin-apistatus.com/)
 - [PathFactory](https://status.pathfactory.com/)
-- [Terminus Email Experiences](https://status.terminus.com/)
+- [Opensense](https://status.opensense.com/)
 - [ZoomInfo](https://status.zoominfo.com/)
 - [Allocadia](https://support.allocadia.com/hc/en-us/sections/115001724228-System-Maintenance-Alerts)
 - [Iterable](https://status.iterable.com/)
