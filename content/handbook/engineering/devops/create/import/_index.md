@@ -291,7 +291,67 @@ The current doctors can be tagged with `@gitlab-com/create-team/import/reaction-
 - Maintain team runbook documentation on how Milestone Doctors have successfully diagnosed problems
 - Respond to questions in our team Slack channel [`#g_import`](https://gitlab.enterprise.slack.com/archives/C04RDL3MEH5)
 - Update our [FAQ](https://gitlab.com/gitlab-org/foundations/import-and-integrate/team/-/blob/main/importers/faq.md?ref_type=heads) with any learnings from the shift
+- Review [importer dependencies](#importer-dependencies), and create issues for required changes
+  due to 3rd-party API changes.
 - Update [membership of `@gitlab-com/create-team/import/reaction-rotation`](https://gitlab.com/groups/gitlab-com/create-team/import/reaction-rotation/-/group_members?with_inherited_permissions=exclude) at the end of the milestone.
+
+##### Importer dependencies
+
+Once per milestone, review each importer's dependency changelogs for upcoming breaking changes and
+API deprecations. Use [GitLab Duo Chat](https://docs.gitlab.com/user/gitlab_duo_chat/) to assess
+impact, and create an issue with the relevant `~"Importer:"` label for any change that requires an
+update.
+
+After the review, leave a comment in the planning issue with a summary and links to any issues
+created; tag the EM for attention.
+
+<details>
+<summary>Suggested prompt</summary>
+
+Replace `[START_DATE]` with the last date when the dependencies where checked.
+
+```text
+You are helping an engineer on the GitLab Import team perform a periodic review of third-party API dependencies. Our importers integrate with external services and we need to check their changelogs for any breaking changes, deprecations, or required migrations announced since [START_DATE].
+
+Review the following changelog pages and identify any changes that could break or require updates to our importers:
+
+**GitHub importer**
+- Source: https://gitlab.com/gitlab-org/gitlab/-/tree/master/lib/gitlab/github_import
+- Changelogs: https://docs.github.com/en/rest/about-the-rest-api/breaking-changes, https://github.blog/changelog/, https://github.com/octokit/octokit.rb/releases
+
+**Bitbucket Cloud importer**
+- Source: https://gitlab.com/gitlab-org/gitlab/-/tree/master/lib/bitbucket, https://gitlab.com/gitlab-org/gitlab/-/tree/master/lib/gitlab/bitbucket_import
+- Changelogs: https://developer.atlassian.com/cloud/bitbucket/changelog/
+
+**Bitbucket Server importer**
+- Source: https://gitlab.com/gitlab-org/gitlab/-/tree/master/lib/bitbucket_server, https://gitlab.com/gitlab-org/gitlab/-/tree/master/lib/gitlab/bitbucket_server_import
+- Changelogs: https://developer.atlassian.com/server/bitbucket/changelog/
+
+**Gitea importer**
+- Source: https://gitlab.com/gitlab-org/gitlab/-/blob/master/app/controllers/import/gitea_controller.rb (uses GitHub import client)
+- Changelogs: https://github.com/go-gitea/gitea/blob/main/CHANGELOG.md, https://blog.gitea.com
+
+**Jira importer**
+- Source: https://gitlab.com/gitlab-org/gitlab/-/tree/master/lib/gitlab/jira_import
+- Changelogs: https://developer.atlassian.com/cloud/jira/platform/changelog/, https://github.com/sumoheavy/jira-ruby/releases
+
+**FogBugz importer**
+- Source: https://gitlab.com/gitlab-org/gitlab/-/tree/master/lib/gitlab/fogbugz_import
+- Changelogs: https://support.fogbugz.com/section/3113-articles
+
+For each change you find, check the corresponding GitLab implementation to verify whether the change affects us.
+
+Then, for each importer, list:
+1. The name of the importer
+2. Whether changes are required
+2. A summary of the required change (for changes that do not affect us, simply provide a link to
+   the announcement)
+3. The due date or enforcement date
+
+If no actionable changes are found, confirm that and note the date range you checked.
+```
+
+</details>
 
 ### Working with Security
 
