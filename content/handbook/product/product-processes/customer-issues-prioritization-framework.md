@@ -13,10 +13,16 @@ This framework provides a shared language for GitLab team members to communicate
 impact to product teams, ensuring that issues blocking sales, risking renewals, or representing 
 committed deliverables receive appropriate attention.
 
+## Where to provide feedback
+
+The preferred method for providing customer feedback on issues is to use an **internal comment** following the process [described below](#quick-start). Internal comments protect customer privacy and prevent sensitive business information from being publicly visible.
+
+If a **public comment is necessary** (such as in Support workflows where the customer expects to see the comment), use the [Feedback template](/handbook/product/product-management/#feedback-template) instead.
+
 ## Quick Start
 
 To prioritize a customer issue, add an **internal note** comment to the issue with the 
-appropriate label and context. Internal notes are made availble only to GitLab Team Members 
+appropriate label and context. Internal notes are made available only to GitLab Team Members 
 and help ensure customer sentiment is not unnecessarily exposed.
 
 Here are the labels available:
