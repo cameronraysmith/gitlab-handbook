@@ -51,12 +51,14 @@ stateDiagram-v2
 
     ValidationBacklog: Validation backlog
     ProblemValidation: Problem validation
+    ReadyForDesign: Ready for design
     Design: Design
     SolutionValidation: Solution validation
 
     ValidationBacklog --> ProblemValidation
-    ProblemValidation --> Design: (Optional) Needs design
+    ProblemValidation --> ReadyForDesign: (Optional) Needs design
     ProblemValidation --> SolutionValidation
+    ReadyForDesign --> Design
     Design --> SolutionValidation
 
     PlanningBreakdown: Planning breakdown
@@ -106,7 +108,7 @@ GitLab has transitioned from using scoped workflow labels (`workflow::*`) to usi
 |----------------------|----------------|
 | `workflow::validation backlog` | `Validation backlog` |
 | `workflow::problem validation` | `Problem validation` |
-| `workflow::ready for design` | *Removed* |
+| `workflow::ready for design` | `Ready for design` |
 | `workflow::design` | `Design` |
 | `workflow::solution validation` | `Solution validation` |
 | `workflow::planning breakdown` | `Planning breakdown` |
@@ -201,7 +203,25 @@ If the problem is nuanced or not yet well understood, then it will likely take l
 | <i class="fab fa-gitlab fa-fw" style="color:rgb(252,109,38); font-size:1.25em" aria-hidden="true"></i> **Update issue/epic description**: A well understood and clearly articulated customer problem is added to the issue, and will lead to successful and efficient design and development phases. | - Ensure your issue is up-to-date with the latest understanding of the problem. <br/>- Understand and document (in the issue) the goals that people want to accomplish using the [Jobs to be Done (JTBD)](/handbook/product/ux/jobs-to-be-done/) framework. <br/>- Conduct [continuous interviews](/handbook/product/product-processes/continuous-interviewing/) with customers on a regular cadence to stay up-to-date on the problems that users face. <br/>- Leverage your [opportunity canvas](/handbook/product/product-processes/#opportunity-canvas) to communicate the problem to your stable counterparts and group stakeholders. Consider scheduling a review to gather feedback and communicate the findings to Product and UX leadership.<br/>- Confirm that the Product Designer understands the problem well enough to ideate on solutions. |
 | Initiate the Dogfooding Process: When validating problems, it's important to gather feedback from [internal customers](/handbook/product/product-processes/#engage-with-internal-customers), in addition to the broader community. Capturing internal customer feedback early on in the product development flow helps ensure their needs are considered as the feature matures, accelerating key [Dogfooding](/handbook/product/product-processes/dogfooding-for-r-d/) outcomes. Driving internal usage of features consistently [leads to greater customer adoption](https://about.gitlab.com/blog/2020/04/16/geo-is-available-on-staging-for-gitlab-com/). | - Open [Dogfooding issues](/handbook/product/product-processes/dogfooding-for-r-d/) during the validation phase and capture internal customer feedback to help inform initial and/or future iterations of a feature. |
 
-### Validation phase 3: Design
+### Validation phase 3: Ready for Design
+
+<i class="fab fa-gitlab fa-fw" style="color:rgb(252,109,38); font-size:1.25em" aria-hidden="true"></i> Status: `Ready for design`
+
+#### Description
+
+After completing problem validation, issues that require design work should be moved to the "Ready for Design" state. This state serves as a queue for the design team and ensures that design work begins only after the problem has been properly validated and documented. This phase helps coordinate handoffs between product management and design teams, ensuring designers have all the necessary context and validated problem statements before beginning solution ideation.
+
+To start the Ready for Design phase, set the issue status to `Ready for design`.
+
+#### Outcomes and Activities
+
+| Outcomes | Activities |
+|----------|------------|
+|<i class="fab fa-gitlab fa-fw" style="color:rgb(252,109,38); font-size:1.25em" aria-hidden="true"></i> **Clear problem statement ready for design**: The issue contains a well-documented and validated problem statement that provides sufficient context for design work to begin. | - Ensure the issue description contains a clear problem statement from the Problem Validation phase. <br/>- Verify that user research findings and insights are documented and accessible. <br/>- Confirm that any relevant user personas, jobs-to-be-done, or user journey information is available. <br/>- Review that business goals and success metrics are clearly defined. |
+|<i class="fab fa-gitlab fa-fw" style="color:rgb(252,109,38); font-size:1.25em" aria-hidden="true"></i> **Design team awareness and capacity**: The design team is aware of the upcoming work and has capacity to begin the design phase. | - Communicate with the assigned Product Designer about the upcoming design work. <br/>- Ensure the designer understands the problem context and has access to all relevant research. <br/>- Confirm design team capacity and expected timeline for design work. <br/>- Schedule any necessary handoff meetings or design kickoffs. |
+|<i class="fab fa-gitlab fa-fw" style="color:rgb(252,109,38); font-size:1.25em" aria-hidden="true"></i> **Technical constraints documented**: Any known technical constraints or considerations that may impact design decisions are documented and communicated. | - Document any technical limitations or constraints that should inform design decisions. <br/>- Ensure engineering team input on feasibility has been captured where relevant. <br/>- Note any platform-specific considerations (web, mobile, API, etc.) that may affect the design approach. |
+
+### Validation phase 4: Design
 
 <i class="fab fa-gitlab fa-fw" style="color:rgb(252,109,38); font-size:1.25em" aria-hidden="true"></i> Status: `Design`
 
@@ -225,7 +245,7 @@ To start the Design phase, set the issue status to `Design`.
 |<i class="fab fa-gitlab fa-fw" style="color:rgb(252,109,38); font-size:1.25em" aria-hidden="true"></i> **Updated issues/epic descriptions**: The DRI ensures issues and epics are up-to-date. | - Ensure issues and epics are up-to-date, so we can continue our work efficiently and asynchronously. <br/>- [Experiment definition](/handbook/engineering/development/growth/#experimentation). |
 |Continue Dogfooding process | - If applicable to their feature, the DRI continues the Dogfooding process by deciding whether to [build the feature in GitLab or keep outside](/handbook/product/product-processes/dogfooding-for-r-d/) the product. |
 
-### Validation phase 4: Solution Validation
+### Validation phase 5: Solution Validation
 
 <i class="fab fa-gitlab fa-fw" style="color:rgb(252,109,38); font-size:1.25em" aria-hidden="true"></i> Status: `Solution validation`
 

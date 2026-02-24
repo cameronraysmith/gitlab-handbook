@@ -60,7 +60,7 @@ UX Researchers have the following guidance on how they should be spending their 
 
   - If capacity allows, UX Researchers can help with conducting solution validation research.
 
-Product Managers and Product Designers follow the steps in the [Validation phase 4](/handbook/product-development/how-we-work/product-development-flow/#validation-phase-4-solution-validation) when planning and executing solution validation research.
+Product Managers and Product Designers follow the steps in the [Validation phase 5](/handbook/product-development/how-we-work/product-development-flow/#validation-phase-5-solution-validation) when planning and executing solution validation research.
 
 - **[~60% Problem Validation](/handbook/product/ux/experience-research/problem-validation-and-methods/)** - Researchers spend more than half of their time working with Product Managers conducting Problem Validation research, with the long-term goal of investing their time towards training and mentoring.
 

@@ -23,8 +23,8 @@ Following [Kanban](https://en.wikipedia.org/wiki/Kanban_(development)) approach 
 
 We also use the [GitLab product development flow](/handbook/product-development/how-we-work/product-development-flow/#workflow-summary) and labels in principle. However, we usually skip below phases due to the nature of our work:
 
-- [Validation phase 3: Design](/handbook/product-development/how-we-work/product-development-flow/#validation-phase-3-design)
-- [Validation phase 4: Solution Validation](/handbook/product-development/how-we-work/product-development-flow/#validation-phase-4-solution-validation)
+- [Validation phase 4: Design](/handbook/product-development/how-we-work/product-development-flow/#validation-phase-4-design)
+- [Validation phase 5: Solution Validation](/handbook/product-development/how-we-work/product-development-flow/#validation-phase-5-solution-validation)
 
 ### Workflow Diagram
 

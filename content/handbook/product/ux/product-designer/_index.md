@@ -281,7 +281,7 @@ For design tokens and mode-specific components, see the [Pajamas Design System](
 
 Technical Writing is a core discipline within Upstream Studios alongside Product Design. Our words shape the product experience, and collaboration between designers and writers strengthens the complete stack we deliver.
 
-When adding or changing UI text, it's essential to collaborate with your group's Technical Writer. This collaboration should begin during the Product [Design phase](/handbook/product-development/how-we-work/product-development-flow/#validation-phase-3-design).
+When adding or changing UI text, it's essential to collaborate with your group's Technical Writer. This collaboration should begin during the Product [Design phase](/handbook/product-development/how-we-work/product-development-flow/#validation-phase-4-design).
 
 UI text includes button or menu labels, error messages, log files, user-assistance microcopy, notification emails, and any other text visible in the UI. Changes to UI text can significantly impact documentation steps.
 
