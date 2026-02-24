@@ -9,16 +9,16 @@ The Marketing Operations team uses Opensense to centrally manage corporate email
 
 ## Why we use Opensense
 
-**Brand Consistency:** Ensures SD team members have the correct logo, font, and brand colors.
-**Data Accuracy:** Automatically syncs user data (name, title, department) from our Okta group directory.
-**Marketing Real Estate:** Allows Marketing to run banner campaigns in BDR/SDR signatures for events, product launches, or webinars.
-**Security:** Centralized management reduces the risk of malicious links or unauthorized changes to corporate signatures.
+- **Brand Consistency:** Ensures SD team members have the correct logo, font, and brand colors.
+- **Data Accuracy:** Automatically syncs user data (name, title, department) from our Okta group directory.
+- **Marketing Real Estate:** Allows Marketing to run banner campaigns in BDR/SDR signatures for events, product launches, or webinars.
+- **Security:** Centralized management reduces the risk of malicious links or unauthorized changes to corporate signatures.
 
 ## Single Source of Truth
 
 We have Okta as the primary source of truth for all signature data. This ensures that when a team member's title or department changes in Okta, it is automatically reflected in their email signature within the next sync cycle.
 
-## User Access & Enablement
+## New User Access
 
 information coming soon.
 
@@ -47,4 +47,8 @@ If your signature is not rendering or you encounter "Access Denied" errors when 
 
 ## Marketing Campaign Banners
 
-If you have a request for a new banner campaign or want to exclude a specific department from a banner, please open a Marketing Operations [Issue](https://gitlab.com/gitlab-com/marketing/marketing-operations/-/work_items).
+If you have a request for a new banner campaign or want to exclude a specific department from a banner, please open a Marketing Operations [Issue](https://gitlab.com/gitlab-com/marketing/marketing-operations/-/work_items/new?type=ISSUE&description_template=opensense-banner-campaign).
+
+## Resources
+
+**Signature Setup Guides: Outreach, Gmail, and Mobile:** [Here](https://docs.google.com/document/d/1x1_MwJ_gtbStYBiNiasZY6kCaTbXKq43ylHvpA26WFo/edit?tab=t.0)

@@ -224,6 +224,16 @@ If you would like to add to this list, please contact Marketing Ops.
 
 Rulesets in Outreach apply to sequences and control the status of the prospect. If you or a prospect performs a certain action while active in a sequence, it will move the status of the prospect, which will sync back to SFDC. The purpose of this is to manage the lifecycle of a prospect better.
 
+### Default Ruleset
+
+- Once the first task of a sequence is completed, it will move the status to Accepted.
+- If a prospect replies, then it will move the status to Qualifying.
+- If a meeting is booked, then it will mark the sequence as finished and the status will be Qualifying.
+- If the prospect opts out during the sequence, it will move the status to Disqualified.
+- If the prospect does not reply during the sequence and reaches the end of the sequence, it will move the status to Recycle.
+- If a user manually marks the prospect as finished within the sequence, we will move it to Recycle.
+- If Outreach detects that the prospect is OOO, then it will pause the sequence for 1 week OR if the date of return is in the OOO notification, Outreach will pause until that date.
+
 ### Follow Up Ruleset
 
 - Once the first task of a sequence is completed, it will move the status to Qualifying.
@@ -519,3 +529,18 @@ Please find the full list on [Outreach Kaia here](https://web.outreach.io/kaia/p
 | First instance | Verbal coaching on the policy |
 | Second instance | Written warning |
 | Continued violations | Loss of commenting privileges and potential escalation |
+
+## Outreach SFDC Reports Upload
+
+There are a couple of prerequisites that are needed for successful uploads:
+
+- The report format needs to be a Leads ,Contacts & Accounts or Opportunity with Contact roles format 
+- Please ensure Contact ID field is added to the report 
+- Run the report for either All Leads or All Accounts (rather than just My Leads or My Contacts).
+- It needs to be saved in a PUBLIC FOLDER.
+- Salesforce limits imports to 2000 records per import.
+- Please make sure that their email address is included in this public report. Otherwise, we are at risk of duplicates/activity not logging back to SFDC.
+
+You can read more information here: https://support.outreach.io/hc/en-us/articles/206297527-How-To-Import-Salesforce-Reports-into-Outreach-to-Bulk-Create-Prospects-and-Opportunities
+
+Please note that CSV uploads is not enabled for our org and at present there are no plans to do so. Opportunity reports are also not enabled at this time
