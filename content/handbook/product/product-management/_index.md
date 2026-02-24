@@ -65,7 +65,23 @@ It is highly recommended to use the feedback template below to make this easier.
 
 #### Feedback template
 
-[See Guidance Here](../product-processes/customer-issues-prioritization-framework/)
+The preferred method for providing customer feedback on issues is to use an **internal comment** with the [Customer Issues Prioritization Framework](/handbook/product/product-processes/customer-issues-prioritization-framework/#quick-start). Internal comments protect customer privacy and prevent sensitive business information from being publicly visible.
+
+**When a public comment is necessary** (such as in Support workflows where the customer expects to see the comment), use the template below. You can copy/paste this to make sure you don't miss anything or [create a comment template](https://docs.gitlab.com/user/profile/comment_templates/#create-comment-templates) for reusability. Modify the template as necessary for bug issues.
+
+```markdown
+<!-- Select the appropriate subscription and product text below and remove the others (note: do not add them as labels)>
+
+The following ~customer is interested in this capability
+
+- Subscription: ~"GitLab Ultimate" OR ~"GitLab Premium" OR ~"GitLab Free"
+- Product: ~"self-managed" OR ~"gitlab.com" OR ~"GitLab Dedicated"
+- Link to request: 
+- Customer Priority: [low/medium/high]
+- Use case: [why interested, problem to solve, current workaround, impact]
+- PM to mention: @
+- CSM to mention: @
+```
 
 - [Customer Requested Issues](https://10az.online.tableau.com/#/site/gitlab/workbooks/2015827/views)
 
