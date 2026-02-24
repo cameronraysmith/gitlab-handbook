@@ -113,6 +113,25 @@ The `customer_feedback::new` label is automatically assigned on submission. Prod
 | `customer_feedback::accepted` | Approved as a feature to build |
 | `customer_feedback::wont-do` | Decided not to pursue |
 
+##### Managing Duplicate Issues
+
+We manage duplicates through a daily job that identifies and merges duplicate issues into a primary issue. 
+
+| Label | Meaning |
+|-------|---------|
+| `duplicate::primary` | The issue being kept and tracked |
+| `duplicate::merged` | The issue that was closed and consolidated into the primary |
+
+The merge process works as follows:
+
+- Copy the duplicate issue's contents into the internal notes of the primary issue.
+
+- Add any labels from the duplicate that are not already on the primary issue.
+
+- If the primary issue is closed, reopen it and reset the customer feedback label to "new."
+
+- Label the duplicate issue `duplicate::merged` and close it.
+
 ##### Priority & Status
 
 For accepted requests, Product Managers assign a `priority::` label (starting at `priority::1`) to indicate urgency, and update the **Status field** on the issue to reflect progress through the development workflow.
