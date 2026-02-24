@@ -124,7 +124,7 @@ We manage duplicates through a daily job that identifies and merges duplicate is
 
 The merge process works as follows:
 
-- Copy the duplicate issue's contents into the internal notes of the primary issue.
+- Copy the duplicate issue's URL into the internal notes of the primary issue.
 
 - Add any labels from the duplicate that are not already on the primary issue.
 
