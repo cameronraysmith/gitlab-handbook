@@ -1101,7 +1101,7 @@ Each component uses [LabKit](https://gitlab.com/gitlab-org/labkit) (GitLab's Go 
 which wraps the standard OTEL SDK) to push spans to the OTEL Collector.
 Key implementation points:
 
-1. **OTEL SDK exporter via LabKit**: Configure the [LabKit tracing](https://gitlab.com/gitlab-org/labkit/-/blob/master/tracing/initialization_options.go) connection string on each runner manager to push spans to the OTEL Collector endpoint as CI Functions complete. This is a static runner manager configuration — the endpoint is not passed per-job.
+1. **OTEL SDK exporter via LabKit**: Configure the [LabKit tracing](https://gitlab.com/gitlab-org/labkit/-/blob/master/tracing/initialization_options.go) connection string on each runner manager to push spans to the OTEL Collector endpoint as CI Functions complete. This is a static runner manager configuration — the endpoint is not passed per-job. The Observability team is [integrating an OTel collector directly into LabKit](https://gitlab.com/gitlab-org/labkit/-/merge_requests/280), which will provide sensible defaults on sampling and batching out of the box.
 1. **Timing collection**: Runner already tracks section start/end for trace log output; extend this to stream structured span data. The trace context (`trace_id`, `span_id`) enables future [correlation with CI job logs](#ci-job-log-correlation).
 1. **Metadata enrichment**: Add relevant context (image names, cache keys, Git parameters) from the job configuration
 1. **Graceful degradation**: Telemetry is best-effort. If the stream fails, buffer spans locally and retry with backoff. Spans that cannot be sent before a timeout (for example, 60 seconds after job completion) are dropped. Do not fail the job for telemetry issues.
@@ -1188,27 +1188,61 @@ and enables extensible telemetry collection without coupling the step-runner to 
 
 ### Sampling strategy
 
-Sampling is handled **entirely at the OTEL Collector level** using the standard
-[probabilistic sampler processor](https://github.com/open-telemetry/opentelemetry-collector-contrib/tree/main/processor/probabilisticsamplerprocessor).
-Feature negotiation controls only whether telemetry is **enabled** for a given job
-(project-level feature flag); the Runner instruments every enabled job, and the
-Collector decides which traces to keep. This separation means sampling rates can be
-adjusted without any Runner or Rails changes.
+Sampling is handled **entirely at the OTEL Collector level** — feature negotiation controls
+only whether telemetry is **enabled** for a given job (project-level feature flag); the Runner
+instruments every enabled job, and the Collector decides which traces to keep. This separation
+means sampling strategies can evolve without any Runner or Rails changes.
 
-**MVC rollout** (CI Functions on GitLab.com hosted runners):
+The sampling strategy follows a **phased approach**, starting simple and adding sophistication
+as we gain confidence
+([discussion](https://gitlab.com/gitlab-com/content-sites/handbook/-/merge_requests/17980#note_3109467086)):
+
+#### Phase 1: Probabilistic head sampling (MVC)
+
+Use the standard
+[probabilistic sampler processor](https://github.com/open-telemetry/opentelemetry-collector-contrib/tree/main/processor/probabilisticsamplerprocessor)
+at the OTEL Collector. The **client decides** which traces to sample at creation time,
+ensuring minimal overhead on the runner side and preventing the Collector from being
+overwhelmed with traffic that would be dropped in most cases.
 
 1. Start with a low sampling rate (e.g., 10%) to validate the pipeline works correctly
 1. Gradually increase the rate as we confirm storage and query performance are acceptable
 1. Target higher rates (up to 100%) for the Customer0 scope once the pipeline is proven,
    since this is a low-volume subset of overall CI traffic
 
-**Broader rollout** (all job types, self-managed runners):
+NOTE:
+The Runner's OTEL SDK integration through
+[LabKit](https://gitlab.com/gitlab-org/labkit/-/merge_requests/280) provides sensible
+defaults on sampling and batching, simplifying the initial rollout.
+
+#### Phase 2: Collector-based probabilistic sampling (broader rollout)
+
+Move probabilistic sampling decisions to the Collector for more flexibility. This allows
+adjusting sampling rates centrally without reconfiguring runner managers:
 
 1. Reset to a low sampling rate (e.g., 1-5%) when expanding beyond CI Functions
 1. Gradually increase the percentage as we validate at higher volumes
-1. Retain a higher rate for failed or slow jobs (higher diagnostic value)
 1. CI Functions may retain a higher sampling rate than general job traces, since they produce
    richer span hierarchies
+
+#### Phase 3: Tail sampling (future)
+
+The ideal long-term strategy is
+[tail sampling](https://opentelemetry.io/docs/concepts/sampling/#tail-sampling),
+where the Collector selects which traces to **keep after they complete**. This enables
+intelligent filtering based on trace outcomes:
+
+1. Collect a baseline sample (1–10%) of all executions for general visibility
+1. **Always retain** traces for jobs that failed during setup, or took abnormally long to start
+1. **Always retain** traces with error spans (failed artifact uploads, cache misses on critical paths)
+1. Drop routine, healthy traces above the baseline to manage storage costs
+
+Tail sampling requires the
+[tail sampling processor](https://github.com/open-telemetry/opentelemetry-collector-contrib/tree/main/processor/tailsamplingprocessor)
+and benefits from the
+[loadbalancing exporter](https://github.com/open-telemetry/opentelemetry-collector-contrib/tree/main/exporter/loadbalancingexporter)
+routing all spans for a trace to the same Collector instance (already part of the
+[architecture](#telemetry-ingestion-pipeline)).
 
 ## Threat Model
 
@@ -2193,10 +2227,18 @@ The following questions (non-exhaustive) need team discussion before finalizing 
    - `trace_context.parent_span_id` (16-char hex): placeholder root for MVC, re-parented in Phase 3
    - Explicitly notes that OTEL Collector endpoint is not in the payload (static runner manager config)
 1. Add MVC timeline estimates and sequencing:
-   - CI Platform feature negotiation + trace context: ~1 week (prerequisite for Runner)
-   - Runner Phases 1+2 (feature negotiation + first span + built-in stages): ~1 week (started)
-   - CI Platform Materialized View: ~1 week (parallel with Runner)
-   - Runner Phase 3 (CI Functions): ~2 weeks (conservative)
-   - Critical path: ~4-5 weeks end-to-end
+    - CI Platform feature negotiation + trace context: ~1 week (prerequisite for Runner)
+    - Runner Phases 1+2 (feature negotiation + first span + built-in stages): ~1 week (started)
+    - CI Platform Materialized View: ~1 week (parallel with Runner)
+    - Runner Phase 3 (CI Functions): ~2 weeks (conservative)
+    - Critical path: ~4-5 weeks end-to-end
+
+1. **Phased sampling strategy and LabKit OTel collector** (per @reprazent feedback):
+    - Restructured sampling strategy into three phases: head sampling (MVC) → collector-based
+      probabilistic (broader rollout) → tail sampling (future)
+    - Head sampling: client decides, minimal overhead, prevents overwhelming the collector
+    - Tail sampling: collector keeps traces for failed/slow jobs, drops routine healthy traces
+    - Referenced [LabKit MR !280](https://gitlab.com/gitlab-org/labkit/-/merge_requests/280)
+      which integrates an OTel collector directly into LabKit with sensible sampling/batching defaults
 
 </details>
