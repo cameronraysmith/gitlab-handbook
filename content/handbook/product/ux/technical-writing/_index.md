@@ -221,8 +221,8 @@ Some technical writers are assigned as **stage leads** for a given [DevOps stage
 | Stage            | Assigned stage lead |
 |:-----------------|:--------------------|
 | Verify           | {{< member-by-name "Lysanne Pinto" >}} |
-| Create           | {{< member-by-name "Amy Qualls" >}} |
-| Plan             | {{< member-by-name "Marcin Sędłak-Jakubowski" >}} |
+| Create           | {{< member-by-name "Brendan Lynch" >}} |
+| Plan             | TBD (on hold) |
 | Application Security Testing | {{< member-by-name "Russell Dickenson" >}} |
 
 Stage leads might work across an entire stage, or a subset of groups in the stage.
