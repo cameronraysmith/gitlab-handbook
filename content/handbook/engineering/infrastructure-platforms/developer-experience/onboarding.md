@@ -1,6 +1,6 @@
 ---
 title: "Developer Experience Onboarding"
-description: "Guidelines for onboarding as a new Developer Experience Stage member"
+description: "Guidelines for onboarding as a new Developer Experience Section member"
 ---
 
 The instructions here are in addition to the on-boarding issue that People Ops will assign to the team member on their first day at GitLab.

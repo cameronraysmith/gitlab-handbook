@@ -1,6 +1,6 @@
 ---
 title: "Performance Enablement"
-description: "Performance Enablement group within Developer Experience sub-department"
+description: "Performance Enablement group within Developer Experience section"
 ---
 
 ![DevPerfOps Logo](/images/engineering/infrastructure-platforms/developer-experience/performance-enablement/devperfops-diagram.svg)

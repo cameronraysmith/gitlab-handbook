@@ -102,14 +102,14 @@ Please ping in the [DevEx Slack channel](https://gitlab.enterprise.slack.com/arc
 
 [Infrastructure Platforms Department structure](/handbook/engineering/infrastructure-platforms/#organization-structure) is documented in our handbook.                                                                                                                   |
 
-### Developer Experience group structure
+### Developer Experience section
 
 ```mermaid
 graph TD
-    DE[Developer Experience group]
+    DE[Developer Experience section]
     click DE "/handbook/engineering/infrastructure-platforms/developer-experience"
 
-    DE --> AP[API]
+    DE --> AP[API Platforms]
     click AP "/handbook/engineering/infrastructure-platforms/developer-experience/api"
     DE --> DA[Development Analytics]
     click DA "/handbook/engineering/infrastructure-platforms/developer-experience/development-analytics"
