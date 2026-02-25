@@ -1,9 +1,9 @@
 ---
-title: Job Families
+title: Job Description Library
 cascade:
   type: job-families
-menu:
-  main:
-    name: Job Families
-    pre: '<i class="fa-solid fa-users"></i>'
 ---
+
+<div class="alert alert-secondary">
+  Please note: These pages may contain outdated or missing job descriptions. For the most up-to-date information on role responsibilities, please reach out to your Manager.
+</div>
