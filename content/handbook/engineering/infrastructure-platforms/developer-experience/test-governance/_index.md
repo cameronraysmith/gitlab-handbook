@@ -1,6 +1,6 @@
 ---
 title: "Test Governance Group"
-description: "Test Governance Group under Developer Experience Stage"
+description: "Test Governance Group under Developer Experience section"
 ---
 
 ## Common Links

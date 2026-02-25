@@ -1,6 +1,6 @@
 ---
 title: "Development Analytics Group"
-description: "Development Analytics Group under Developer Experience Stage"
+description: "Development Analytics Group under Developer Experience section"
 ---
 
 ## Common Links
