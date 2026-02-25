@@ -1974,6 +1974,28 @@ The following questions (non-exhaustive) need team discussion before finalizing 
    Rails `job_lifecycle` spans (Phase 3), there may be redundant data. Should GitLab Observability continue
    exporting pipeline/job spans independently, or should it rely on CI Job Telemetry for this data?
 
+### ClickHouse instance access from Rails
+
+1. **Which ClickHouse instance should Rails query for trace data?** The MVC ingestion pipeline writes
+   traces to the [Observability team's ClickHouse instance](https://gitlab.com/gitlab-com/gl-infra/k8s-workloads/gitlab-helmfiles/-/merge_requests/102),
+   which is separate from the main production ClickHouse instance that Rails queries via `ClickHouse::Client`.
+   For the query layer (gitlab-org/gitlab#590589) and the future Pipeline Optimization Agent, Rails needs to
+   read trace data.
+
+   **MVC approach**: Rails connects directly to the Observability CH instance (new connection config).
+   This is the simplest path — single source of truth, no data duplication, and the instance already
+   exists. Provisioning a ClickHouse exporter for the main production database can be explored later
+   if cross-instance queries or `ClickHouse::Client` compatibility become a requirement.
+
+   Other options considered:
+
+   - **Replicate data to the main CH instance**: Fits existing Rails `ClickHouse::Client` patterns,
+     but introduces data duplication, sync lag, and operational overhead.
+   - **API/service layer**: Observability exposes a query API that Rails calls. Clean separation of
+     concerns, but adds latency and another service to maintain.
+
+   Pending [discussion with Observability team](https://gitlab.com/gitlab-com/content-sites/handbook/-/merge_requests/17980#note_3112470636).
+
 ## References
 
 - Epic: [Build scalable CI job telemetry reporting](https://gitlab.com/groups/gitlab-org/quality/analytics/-/epics/22)
@@ -2240,5 +2262,11 @@ The following questions (non-exhaustive) need team discussion before finalizing 
     - Tail sampling: collector keeps traces for failed/slow jobs, drops routine healthy traces
     - Referenced [LabKit MR !280](https://gitlab.com/gitlab-org/labkit/-/merge_requests/280)
       which integrates an OTel collector directly into LabKit with sensible sampling/batching defaults
+
+1. **Key definitions section** (per @fabiopitino feedback):
+    - Added [Key Definitions](#key-definitions) section with canonical definitions of Trace ID,
+      Root Span, Parent Span ID, Trace Context, Feature Negotiation, and OTEL Collector
+    - Replaced repeated implementation details (e.g. "derived from job_id") throughout the
+      document with references to the definitions, making future changes easier
 
 </details>
