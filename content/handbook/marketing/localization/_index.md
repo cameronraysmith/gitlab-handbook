@@ -18,7 +18,7 @@ Our ability to support regional teams with localized product documentation, mark
 - [María José Salmerón Ibanez](https://gitlab.com/mjsibanez), Senior Localization Program Manager
 - [Megumi Uchikawa](https://gitlab.com/muchikawa), Senior Localization Content Manager
 - [Maud Leuenberger](https://gitlab.com/maud-L), Senior Localization Content Manager, French
-- [Hendrik Breuer](https://gitlab.com/hbreuer-ext), Senior Localization Content Manager, German
+- [Hendrik Breuer](https://gitlab.com/hendrikbreuer), Senior Localization Content Manager, German
 - [Rasam Hossain](https://gitlab.com/rasamhossain), Senior Fullstack Engineer
 - [Lauren Barker](https://gitlab.com/laurenbarker), Staff Fullstack Engineer
 - [Emi Kimura](https://gitlab.com/emikimura-ext), English-Japanese Linguist*
