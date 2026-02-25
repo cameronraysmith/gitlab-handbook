@@ -10,7 +10,7 @@ Rotation Leaders are expected to:
 
 - [align according to Infrastructure Platform expectations](/handbook/engineering/infrastructure-platforms/incident-management/on-call/#responsibilities-for-rotation-leaders),
 - coordinate the DevOps on-call rotation (adding and removing shifts),
-- ensure there are enough team members to [provide adequate coverage](/handbook/engineering/infrastructure-platforms/incident-management/tier2-escalations/),
+- ensure there are enough team members to [provide adequate coverage](/handbook/engineering/infrastructure-platforms/incident-management/on-call/tier-2/#coverage-expectations),
 - ensure those team members understand their role,
 - serve as a point of escalation on the escalation path, and  
 - conduct regular reviews on the effectiveness of the rotation
@@ -41,7 +41,7 @@ While [general guidance is provided](/handbook/engineering/infrastructure-platfo
 
 ### Coverage Hours
 
-[See coverage expectations here.](/handbook/engineering/infrastructure-platforms/incident-management/tier2-escalations/#coverage-expectations)
+[See coverage expectations here.](/handbook/engineering/infrastructure-platforms/incident-management/on-call/tier-2/#coverage-expectations)
 
 ### Public Holidays
 
