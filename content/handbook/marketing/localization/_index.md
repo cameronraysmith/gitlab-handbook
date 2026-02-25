@@ -21,8 +21,8 @@ Our ability to support regional teams with localized product documentation, mark
 - [Hendrik Breuer](https://gitlab.com/hbreuer-ext), Senior Localization Content Manager, German
 - [Rasam Hossain](https://gitlab.com/rasamhossain), Senior Fullstack Engineer
 - [Lauren Barker](https://gitlab.com/laurenbarker), Staff Fullstack Engineer
-- [Noriko Akiyama](https://gitlab.com/nakiyama-ext), Localization Specialist, Japanese*
 - [Emi Kimura](https://gitlab.com/emikimura-ext), English-Japanese Linguist*
+- [Yuko Yamamoto](https://gitlab.com/yyamamoto-ext), Localization Specialist, Japanese*
 
 *temporary service provider
 
