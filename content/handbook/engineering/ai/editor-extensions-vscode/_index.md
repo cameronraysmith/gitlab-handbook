@@ -161,6 +161,10 @@ Use scoped `~workflow` labels when work item status is unavailable:
 - `~"workflow::in dev"`
 - `~"workflow::in review"`
 
+### Retrospectives
+
+{{% include "includes/engineering/ai/editor-extensions-retrospectives.md" %}}
+
 ### Code review
 
 #### Comment severity levels
