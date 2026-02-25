@@ -411,7 +411,8 @@ Support when caring for loved ones.
 <details markdown="1">
 <summary>Statutory Sick Leave</summary>
 
-7 days in 2025 (increasing annually).
+Reporting: 3 or more consecutive days will require medical certificate and needs to be reported to the leaves@gitlab.com as per contract.
+Pay: 5 days Statutory Sick Pay [(legal minimum)](https://www.citizensinformation.ie/en/employment/employment-rights-and-conditions/leave-and-holidays/sick-leave-and-sick-pay/#8cb155), applied concurrently with [GitLab's Sick Policy](/handbook/people-group/time-off-and-absence/time-off-types/#sick-time).
 
 </details>  
 
