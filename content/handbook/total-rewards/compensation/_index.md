@@ -1,249 +1,201 @@
 ---
-title: Compensation
+title: Compensation at Gitlab
 description: Find answers to your questions about GitLab's compensation framework.
+date: 2026-02-19
 ---
-
-## Job Architecture Project Update
-
-GitLab is currently undergoing a Job Architecture project to modernize our compensation framework. As part of this initiative, the compensation calculator was retired on May 30, 2025. All handbook information related to compensation is subject to change when the new framework is implemented in the March 2026 timeframe.
-
-### What's Changing
-
-We are transitioning from our current San Francisco-anchored compensation model to market-aligned compensation ranges that use local market data in local currencies.
-
-This change will:
-
-* Eliminate location factors and currency conversion complexities
-* Align with industry-standard compensation practices
-* Provide more accurate, market-based pay ranges for each role and location
-* Create clearer career progression frameworks
-
-### Current Status
-
-* **Compensation calculator:** Retired as of May 30, 2025
-* **New framework launch:** Market-aligned compensation ranges will be implemented by ~~August 30, 2025~~ (Revised Date Pending)
-* **Impact to pay:** No current team member's cash compensation or granted equity will be reduced as part of this project.
-
-### Getting Compensation Information
-
-* **Your current range:** Available in your Workday profile under the compensation tab if your range was previously available in the Compensation Calculator
-  * Commission-eligible Sales roles not previously in the calculator will be visible in Workday in ~~August~~ (Revised Date Pending)
-* **Career development ranges:** Request a consultation through HelpLab
-* **Questions:** Contact HelpLab
-
-### For Teams in the Netherlands and Germany
-
-Please note that all changes described above are proposals subject to required works council consultation and approval processes. We are actively engaging with the works councils in these countries and will incorporate their input before finalizing any changes.
-
-No decisions have been made final for these regions, and we are committed to following
-all requirements for consultation.
-
-### Additional Information
-
-Please reference the [Job Architecture Information Guide (internal only)](https://docs.google.com/document/d/1n23YQ7yZGTWxKpAs01rQA8A-RtkvU5lyZ6nKpw2Tk_U/edit?tab=t.0) for additional details on the project.
-
-<span style="color:red">_**Note: All information below this point reflects our previous compensation framework and will be updated upon completion of the Job Architecture project.**_</span>
-
-## Introduction
-
-On this page, we're detailing why we have the compensation framework we have now.
 
 ## Contact Total Rewards
 
 If you have any feedback or questions relating to compensation, please reach out to [Total Rewards](/handbook/people-group/#how-to-reach-the-right-member-of-the-people-group).
 
-## GitLab's Compensation Principles
+## Our Philosophy
 
-1. We're an open organization, and we want to be as transparent as possible about our compensation principles. Our compensation model is open to data driven iterations.
-1. We are [paying local rates](#paying-local-rates) based on [cost of labor market](https://www.erieri.com/blog/post/cost-of-labor-vs-cost-of-living). There is **no** cost of living input in our compensation philosophy.
-1. Compensation aims to be at a [competitive rate](#competitive-rate) for your job family, your location, your level, your experience, and your contract type.
-1. We use a [compensation calculator](/handbook/total-rewards/compensation/compensation-calculator/) to ensure transparent and consistent compensation.
-1. We do not disclose individual compensation since compensation is [not public](/handbook/communication/confidentiality-levels/#not-public).
-1. We adjust our calculator based on survey data, feedback from applicants and team members, and candidate data. Please email `total-rewards@ gitlab` if you want to contribute.
-1. We offer [restricted stock units (RSUs)](/handbook/total-rewards/stock-options/) for most positions.
-1. We base compensation on current position and performance at GitLab – not on what we paid you last month – and, generally, we don't reduce compensation.
-1. Increases within the market pay bands will be based on performance.
-   * At hire, we base our compensation offer on the position and experience in the market.
-   * For promotions, increases are based on ensuring alignment to the new role's market range.
-   * At [Annual Compensation review](/handbook/total-rewards/compensation/compensation-review-cycle/#annual-compensation-review), increases will ensure alignment to the market (by being within the entire range of the calculator), and resources will be allocated to top performing team members within the organization.
-1. GitLab will continue to monitor [pay equality](/handbook/people-group/people-success-performance-indicators/#sts=Pay%20Equality) to ensure underrepresented groups are paid at the same rate as the company.
-1. We want to follow the processes on this page for everyone, please email `total-rewards@ gitlab` when we don't. If you have a specific question around your compensation or one of your direct reports' please schedule a call with `total-rewards@ gitlab` to review.
-1. We will update this page and the processes throughout the year.
-1. We'll review your pay as soon as your job-family or level factor changes.
-1. If we change our [SF benchmark](/handbook/total-rewards/compensation/compensation-calculator/#sf-benchmark) for a job family without changing the requirements, we review the compensation both for existing team members and new hires. If the SF benchmark is changed together with the requirements this review might happen at the time of the change or in our yearly cycle.
-1. We offer [bonuses and incentives](/handbook/total-rewards/incentives/), but we don't offer ping pong tables or free lunches. We think it is more important to offer people flexibility and freedom.
-1. We hire across the globe, but we're not location agnostic. Your timezone, the location factor in your region, and the vicinity to users, customers, and partners can all be factors. For example, we may favor one applicant over another because they live in a region with a lower location factor or because we need someone in that timezone.
-1. People on quota (account executives, account managers, and sales leadership) have variable compensation that is about 50% of their On Target Earnings (OTE). Individual contributors in the sales organization have variable compensation that is purely based on commission.
-1. Compensation decisions around level and experience levels and for functions not in the calculator are taken by the [Compensation Group](#compensation-group).
+Our compensation philosophy is to attract and reward team members who deliver meaningful results through collaboration while operating with efficiency as GitLab grows and succeeds.
 
-## Competitive Rate
+Our standardized framework utilizes local labor market data to ensure fair and competitive compensation with a focus on transparency. This framework ensures that compensation directly aligns with pay for performance, achieved through both individual excellence and collaborative efforts.
 
-**We want our compensation to be at a level where we can recruit and retain people who meet our requirements.**
-Our requirements for all [job-families](/handbook/hiring/job-families/) are at **or above** the average in the market.
-Therefore, we can expect to be at or above the 50th percentile of the survey data gathered from providers like Comptryx and Radford.
-Please do not use the term market rate since this can mean either competitive rate or survey data.
-Also see our [SF benchmark](/handbook/total-rewards/compensation/compensation-calculator/#sf-benchmark).
+## Compensation Elements
 
-When discussing a competitive rate for a single person at GitLab, please refer to this as their lottery factor. For example, if this person won the lottery and left the company what impact would that have. Other common industry terms are walk away factor or bus factor, but those both hold a negative connotation.
+Total compensation at GitLab combines three components designed to reward both immediate contributions and long-term value creation. Understanding each piece helps team members see the full picture of their compensation package.
 
-### Placement in the Compensation Range
+### Base Salary
 
-As part of offering a competitive rate within our [transparent Compensation Calculator](/handbook/total-rewards/compensation/compensation-calculator/#the-compensation-calculator), team members are able to see where they fall within the compensation range for their role in their location. Typically in the technology sector, the majority of team members are likely to sit between the minimum and slightly above the median of the overall compensation range. It is not common to see a team member at the top of the range as this would leave little to no room for salary growth.
+Base salary is annual guaranteed pay, typically paid in local currency. It's determined by role, level, and location, and forms the foundation of total compensation.
 
-It is important to note that where someone falls within the compensation range is **not** an indicator of performance, nor is it a sign of promotional readiness. For more information on how performance is linked to compensation please review the following [handbook section](/handbook/total-rewards/compensation/compensation-review-cycle/). This is **different** from the Compa Groups GitLab used to have when the bands were more narrow. Additionally, where a team member sits in the range may change as GitLab's compensation philosophy around competitive rates iterates to allow more room for salary growth.
+GitLab sets base salary ranges using market data from compensation surveys, such as Radford, targeting compensation at or above the 50th percentile of the software industry to remain competitive.
 
-### Sharing Compensation
+### Variable Pay
 
-There are no policies in place at GitLab that prevent team members from sharing their personal compensation data, though we encourage that any concern a team member has with compensation be directed directly to your manager or Total Rewards as the most efficient route to address concerns and arrive to a resolution.
+Some roles include variable pay in addition to base salary. Variable pay has a target amount, but is not guaranteed. The target amount represents what a team member would earn if performance targets are met. Actual payment can be higher or lower depending on results.
 
-## Paying Local Rates
+#### Director+Bonuses
 
-### Why we pay local rates
+Directors and above (excluding those on a sales commission plan) have a bonus target that's a percentage of base salary and paid twice per year (semi-annually) based on company performance.
 
-Competitive rates for roles vary depending on regions and countries.
-We pay a [competitive rate](#competitive-rate) instead of paying the same wage for the same role in different regions.
-Paying the same wage in different regions would lead to:
+- For example: 15% of a $100,000 base salary would be a $15,000 annual bonus target
 
-1. If we start paying everyone the highest wage our compensation costs would increase greatly, we can hire fewer people, and we would get less results.
-1. A concentration of team members in low-wage regions, since it is a better deal for them, while we want a geographically diverse team.
-1. Team members in high-wage regions having much less discretionary income than ones in low-wage countries with the same role.
-1. Team members in low-wage regions being in [golden handcuffs](https://en.wikipedia.org/wiki/Golden_handcuffs) and sticking around because of the compensation even when they are unhappy, we believe that it is healthy for the company when unhappy people leave.
-1. If we start paying everyone the lowest wage we would not be able to attract and retain people in high-wage regions, we want the largest pool to recruit from as practical.
+**For more information:** Eligible team members can view more information about the bonus plan on The Loop.
 
-As more companies transition to partial or all remote workforces, we are [tracking (internal only)](https://docs.google.com/spreadsheets/d/1QD3w7QiynCWUuOJ5mDRZ4PM20nuuLbEDB0GEzQRKmNQ/edit#gid=0) the pay philosophy decisions made by these companies to understand the effects these decisions may have on the tech industry and future of remote pay.
+#### Sales Commissions
 
-### Hire the best candidate
+Sales roles have compensation structured as On-Target Earnings (OTE), which combines base salary and commission target. The split between base and commission varies by role. Commission is tied to quota achievement - hitting quota earns the full target, exceeding quota provides upside, and missing quota results in lower commission.
 
-We hire the best candidate for each role regardless of location, cost, or other factors.
-During the sourcing we do optimize what potential candidates we approach in order to bring more diversity (both geographically and people from underrepresented backgrounds) to our team.
+- For example, $100,000 OTE with a 60/40 split would be $60,000 base salary and $40,000 commission target
 
-### Blog Post
+**For more information:** See the [Sales Compensation Internal Handbook](https://internal.gitlab.com/handbook/sales/sales-commission/).
 
-We also wrote a [blog post about paying local rates](https://about.gitlab.com/blog/2019/02/28/why-we-pay-local-rates/).
+**Understanding Total Target Cash (TTC):** Base salary plus variable pay target equals Total Target Cash (TTC). For sales roles, this is often called On-Target Earnings (OTE). TTC and OTE is the compensation a team member would receive if 100% of targets are met.
 
-## Market-Based Approach
+### Equity
 
-We have a market-based approach to compensation because:
+Equity compensation provides ownership in GitLab's future success through Restricted Stock Units (RSUs). Shares vest over time, meaning they become available to the team member according to a schedule. The value of these shares is tied to GitLab's stock price at the time they're sold. Equity is a meaningful part of total compensation and represents shared ownership in the company's long-term value.
 
-1. It allows for us to adapt to market changes, thus remaining competitive for local talent
-1. Role, location, and level benchmarks keep compensation bands consistent. Market-based benchmarks also help with keeping it fair and consistent rather than expecting our team members to negotiate their pay.
-1. Prevents wage compression which occurs when new employees negotiate and get higher wages than those being paid to current team members.
-1. As long as budget permits, we do what's right for the market even if it means paying a team member higher than their "expected" pay.
+#### When Team Members Are Eligible for Equity
 
-## Compensation Group
+- New hire grants as part of offer packages
+- Refresh grants through Annual Compensation Review based on performance and growth potential
+- Promotion grants when advancing to a new level
 
-The Compensation Group is comprised of the CEO, CFO, and Chief People Officer. The Compensation Group is responsible for all Total Rewards escalations based on the approval matrix. When there is no time to coordinate with the group, the CEO can make a decision and inform the group. When the CEO is away (e.g. vacation), the two other members of the group can make a decision and inform the group. This group is different from the Compensation Leadership Development Committee at the [board level](/handbook/board-meetings/#board-and-committee-composition).
+**For more information:** See the [Equity Compensation handbook page](/handbook/total-rewards/stock-options/#stock-options).
 
-**Approval Matrix:**
+## When Compensation is Determined
 
-| Approval Type | Approvals Needed | Process |
-| ------------- | ---------------- | ------- |
-| Compensation Requests outside of band (cash/equity) for new hires and current team members | Chief People Officer | [Process Document](https://internal.gitlab.com/handbook/people-group/talent-acquisition/compensation-exception-process/) |
-| Approval of Benefit Plan Changes (due to implementation or renewal) | If Under 50k USD, Finance Business Partner (G&A)<br>If 50k-100k USD Finance Business Partner (G&A) and VP, Finance<br>If 100k+ USD Finance Business Partner (G&A), VP, Finance, and CFO | Total Rewards to summarize implementation or renewal details |
-| Final Approval of Annual Compensation Review | Chief People Officer, CFO, and CEO | Total Rewards to present final proposed increases and budgetary impact |
-| Review/approval of Executive and Board Compensation | Chief People Officer and CEO | Total Rewards to present summary of proposal, once approved escalate to Compensation Leadership Development Committee for Final Approval |
-| Internal Demotion requests | Chief People Officer | [Demotion Process](/handbook/people-group/promotions-transfers/#demotions) |
+Compensation decisions happen at specific points throughout the year, each serving a different purpose in managing total rewards.
 
-## Compensation for Acting and Interim Roles
+### Time of Hire
 
-Effective Q2 of FY 2021, we have established a one time bonus payment process for team members that are asked to step into an acting or interim management role. Team Members in an acting or interim management role should review [the expectations of an individual in the management group](/handbook/company/structure/#management-group).
+A team member’s initial compensation package is determined when they join GitLab. This includes base salary (or OTE for sales roles), equity grant, and applicable benefits.
 
-### Criteria for Eligibility
+The offer is based on:
 
-* For an interim role to be considered, the need for coverage would need to be longer than a 30 day time period.
-* The interim role has to be at a higher level than the current role of the team member.
-  * If a team member assumes 100% of the workload of a lateral role for 60 days or more **in addition to their permanent full time role,** an interim bonus may be considered by the [People Business Partner](/handbook/people-group/people-business-partners/#people-business-partner-alignments) and leader of the group.
-  * Effective 2023-02-01, interim bonuses in Go-to-Market roles (CRO Organization, Sales Development) will be available to people managers temporarily occupying a lateral or higher management position **in addition to their permanent full time role.**
-* In case the interim role is within another job family, team members will also be eligible for the interim compensation on a lateral level.
+- The market range for the role and level
+- The location of the role
+- Experience and skills as they relate to the role
 
-**Since Acting roles do not typically end in promotion, the decision on whether the acting role meets the eligible criteria rests with the Hiring Manager and the Department head.**
+### Annual Compensation Review (ACR)
 
-### Calculation of Interim Bonus
+Once per year, GitLab conducts a company-wide review of all team member compensation. ACR addresses market changes, recognizes performance, and ensures internal equity.
 
-The formula for the bonus recognizes the length of time that the team member is playing the interim role. Payment of the one time bonus would occur at the completion of the interim role. The bonus would be calculated using the following formula:
+**Effective Date:** May 1
 
-The greater value of the standard discretionary bonus amount ($1,000 at the current exchange rate) OR the following calculation:
+**What's Reviewed:**
 
-For team members on a base salary compensation plan, your bonus will be an additional 10% of your salary for the duration of the interim role period. The calculation is as follows:
+- Merit increases to Total Target Cash (TTC) based on individual performance
+- Equity refresh grants based on growth potential and contribution
+- Market alignment to ensure compensation remains competitive
 
-* `(Annual Base Salary in Local Currency/365) x .10 (10%) x # of Calendar Days in the Interim Role`
+**For more information:** See the Annual Compensation Review Guide on Loop for detailed information about the process, eligibility, guidelines, and resources.
 
-For team members on an OTE (On Target Earnings) compensation plan in Go-to-Market roles, interim compensation will generally be based on results achieved by the interim team in the interim period:
+### Promotion Cycles
 
-* Interim leaders will dotted-line manage the new team, meaning they will not assume direct management of the team in Workday, but will instead act as a temporary leader. As such, quotas will not change during the interim period.
-* When interim managing a lateral team:
-  * The interim bonus will be calculated based on Net ARR closed during the period x a representative BCR (base commission rate), calculated based on the leader's OTI and the interim role's annual quota
-* When interim covering for a higher leadership position:
-  * The interim bonus will be calculated based on Net ARR closed during the period x a representative BCR (base commission rate) for the higher leadership position
-* Standard commissions payments will continue for the duration of the interim role
-* All in-plan (within OTI) components are eligible to be included in an interim bonus calculation for a GTM role, e.g. Net ARR, New Logo, Professional Services Bookings, etc.
-* For teams measured on pooled compensation plans (e.g. SAs and CSMs), interim bonuses will be based on OTE for the interim role while in seat instead of performance: (Annual OTE in local currency/365) / x .10 (10%) x # of Calendar Days in the Interim Role
-* All people managers in GTM roles are candidates for interim management assignments, outside of members of the CRO or CMO leadership teams, i.e. direct reports of the CRO or CMO
-* Total bonus payments for GTM team members in an interim management role shall not exceed $50,000 USD for a single interim leadership assignment
+GitLab conducts formal promotion reviews twice per year. Promotions recognize team members who have demonstrated they are already operating at the next level.
 
-**The interim bonus should be calculated based on the team member's salary during the interim period, not the salary after the interim period.** If your compensation changes during the interim period (for example, relocation, country conversion, etc.), we will calculate the interim bonus based on the pay rate of each calendar day.
+#### Cycle Timing
 
-### Tracking and Submitting Interim Bonuses
+- **Q2 Cycle:** Promotions effective May 1
+- **Q4 Cycle:** Promotions effective November 1
 
-#### Tracking
+When promoted, compensation is adjusted to align with the market range for the new role and level. This may include changes to Total Target Cash (TTC), equity grants, and variable pay structure.
 
-Interim/acting roles should be tracked in Workday, in some cases the process is initiated in Greenhouse or may also be tracked by the manager by completing a Submission of Acting Role for a Team Member [form](https://forms.gle/KdB4TBtfuHxgGLzE8).
+**For more information:** See [Promotions and Transfers handbook page](/handbook/people-group/promotions-transfers/) for more details.
 
-Guidance on different processes can be found below:
+### Internal Moves
 
-| Greenhouse | Acting/Interim Tracker |
-| -------- | ---------------------- |
-| All interim roles that have gone through our Greenhouse interview process | Lateral acting role in the same job family |
-| More senior acting/interim role in the same job family | Lateral acting roles in different job families |
+Team members may change roles within GitLab through open positions posted in Greenhouse or through off-cycle moves due to organizational structure changes. Compensation is evaluated during internal moves and may be adjusted.
 
-Greenhouse - Acting/Interim Tracker examples:
+Compensation changes from internal moves are effective on the date of the move and are processed outside of the regular ACR and promotion cycles.
 
-* Engineering Manager takes on an acting role as a Product Designer
-* Engineering Manager takes on another Engineering Manager role simultaneously in a different group
+## Job Architecture
 
-Workday examples:
+Job Architecture is the structural framework that organizes all roles at GitLab using standardized job families, levels, and career tracks. It enables consistency in how roles are defined and leveled, clear career progression pathways, market alignment, and internal equity.
 
-* An Engineering Manager takes on an interim role as a Senior Engineering Manager
-* A Product Manager takes on an interim role as a Senior Backend Engineer (after having gone through an interview process)
+### How it Works
 
-The process for tracking interim/acting roles is as follows:
+The framework organizes roles using four elements:
 
-1. **(For Acting)**, Managers will align with their Manager and People Business Partner and align on the following:
-   * Whether the role is interim or acting
-   * Whether the role is in a new job family or the same job family
-   * Whether the interim/acting role is lateral or a higher level
-   * The effective start date of the interim/acting period
-   * Once agreed and approved, Managers will submit the [Submission of Acting Role for a Team Member form](https://docs.google.com/forms/d/e/1FAIpQLSd5CkHvcDYx6oaNzrAm8QqFZpCVLcoDrcTpaAl-cuKCUERc2A/viewform).
-1. **(For Interim)** People Business Partner will submit a [Job Change - Change Job Details](https://docs.google.com/document/d/1hpPikG0STncYKamaY8XlfMTwYdoszP-0Xogvpp5hyZ4/edit?usp=sharing) request in Workday. Job title should not be changed, as compensation and job family are not altered as part of the interim/acting process. Only a modification to the team member's `Business Title` is required. This step is only done for interim positions as acting positions are not tracked in Workday.
+- **Job Family Group:** Major areas of expertise based on how work is organized in the marketplace (e.g., R&D, Marketing, Sales, Data Analytics & Management)
+- **Job Family:** Specific areas of expertise within a job function (e.g., Demand Generation, Software Engineering, Brand Marketing)
+- **Career Track:** Categories based on career path - Management (M), Professional (P), Engineering (P with engineering-specific levels), or Support (S)
+- **Level:** Relative scope, complexity, and contribution of the role (e.g., P4 Senior, M3 Manager, P6 Principal)
 
-#### Submitting
+### Job Profile vs Business Title
 
-When the interim/acting period ends, the following process should be followed to submit the interim bonus request:
+GitLab separates internal job classification from external-facing titles:
 
-* **(For Acting bonuses)** The manager references the start/end dates Acting period as initially submitted through the Acting form for the bonus calculation.
-* **(For Interim bonuses)** The manager references the Workday `Job` tab and clicks into `Job History` and review the 'Business Title' column to confirm the start date of the interim period
-* Once confirmed, the Manager submits the bonus in Workday. Follow the [Request a One-Time Payment job-aid](https://docs.google.com/document/d/15_cqMAIoqkxNhoCTL42X3XUpr0E9fNZXFmY3Yitk2LQ/edit?usp=sharing) to submit an OTP. Manager must also provide the start and end date of the of interim period in Workday under the **Additional Information** section in Workday
+- **Job Profile:** Standardized internal classification in Workday that indicates job family and level. Determines compensation range. 
+- **Business Title:** Customizable, public-facing title for networking, business cards, and LinkedIn. Can include specialization, team, or role nuance. Does not need to match the job profile.
 
-**Note:** The team member must be an active team member of GitLab at the end of the interim role period to be eligible to receive a bonus payment. If a team member leaves GitLab during the interim role period, they will not be eligible for a prorated payment.
+This separation provides compensation consistency while allowing flexibility in how roles are presented externally.
 
-### Examples of the Interim Bonus Calculations below
+### Market-Aligned Compensation Ranges
 
-* Senior Engineer has a base salary of $125,000. She has taken on the interim role of Engineering Mgr for 3 months (Jan-March) which is a total of 90 days. The bonus for this interim role would be `($125,000/365) x .10 x 90 = $3,082.19`
-* Finance Business Partner has a base salary of $100,000. He has taken on an interim role covering multiple teams while his coworker is on leave for 4.5 weeks which is a total of 31 days. The bonus for this interim role would be `($100,000/365) x .10 x 31 = $849.32` so we would round up for this bonus and process as a discretionary award.
-* Area Sales Manager interim manages a lateral team after a peer ASM has been promoted. The ASM has a base commission rate of 1% for Net ARR and $3,000.00 per New Logo.  During their interim coverage the Area closes $1,000,000.00 of nARR and 2 First Order new logos.  The bonus calculation would be ($1,000,000.00 x .01) + (2 x $3,000.00) = $16,000.00.
-* Area Sales Manager interim manages an entire Region after an AVP leaves GitLab. AVP base commission rates are 0.3% for Net ARR and $800 per New Logo. During the interim coverage period, the team closes $5M of Net ARR and 4 New Logos. The bonus calculation would be ($5,000,000.00 x 0.003) + (4 x $800.00) = $18,200.00.
+GitLab pays local market rates based on cost of labor, not cost of living. This approach supports our globally distributed workforce by ensuring compensation is competitive in each region and enables us to recruit and retain talent worldwide.
+
+GitLab uses country-specific market data from Radford to create compensation ranges in local currencies. This approach:
+
+- Uses local market data that reflects what software companies actually pay in each location
+- Eliminates location factor calculations and foreign exchange conversions
+- Provides compensation ranges directly comparable to the local software market
+
+#### How GitLab Benchmarks Roles
+
+GitLab's job architecture is strategically designed around Radford's job families and levels to ensure direct market competitiveness with major technology companies. The benchmarking process includes:
+
+1. **Job Matching:** GitLab roles are matched to Radford's standardized job descriptions based on responsibilities and scope, not job titles. Roles should align with at least 70-75% of Radford's job content.
+2. **Functional Leader Validation:** Department heads confirm accurate market mapping to ensure roles are matched appropriately.
+3. **Scope-Based Leveling:** Levels are determined based on decision-making authority, technical complexity, and scope of work.
+
+#### Market Data Segmentation
+
+To ensure relevant and accurate compensation benchmarks, GitLab applies specific filters to market data:
+
+- **Industry:** Software Products & Services - filters data to software companies competing for the same talent pool
+- **Geography:**
+  - **US team members:** Three geographic zones. See details about regions. 
+  - **Non-US team members:** Major metropolitan area data for each country, creating one country-wide range
+- **Market Percentile:** Most roles target the 50th percentile, while critical technical roles target the 75th percentile for premium positioning
+
+#### Understanding Compensation Ranges
+
+The competitive market rate based on the data segmentation becomes the midpoint of the range. The full pay range is built by setting a floor and ceiling around that midpoint. GitLab's compensation ranges typically span from -20% to +20% of the midpoint (0.80 to 1.20 compa-ratio).
+
+For example, if GitLab is targeting the 50th percentile and the market data shows the 50th percentile is $100,000, the midpoint for the range is set at $100,000:
+
+- Minimum: $80,000 (0.80 compa-ratio)
+- Midpoint: $100,000 (1.00 compa-ratio)
+- Maximum: $120,000 (1.20 compa-ratio)
+
+#### What is Compa-Ratio?
+
+Compa-ratio measures how a team member's base salary or Total Target Cash (TTC) compares to the midpoint of their compensation range. It's calculated as:
+
+**Compa-ratio = Team member's salary ÷ Midpoint of compensation range**
+
+For example:
+
+- A salary of $90,000 with a midpoint of $100,000 = 0.90 compa-ratio
+- A salary of $110,000 with a midpoint of $100,000 = 1.10 compa-ratio
+
+Compa-ratio provides insight into where a team member is positioned relative to GitLab's targeted market position:
+
+- **Below 0.80:** Below GitLab’s targeted market position for the role. Team members in this range may receive market adjustments during ACR to bring them to the minimum if budget is available.
+- **0.80 to 1.00:** Positioned between the minimum and the market midpoint. Team members have room for growth within the range through performance-based increases.
+- **1.00 to 1.20:** Positioned between the market midpoint and the maximum. Team members are competitively positioned and still have room for increases based on performance.
+- **Above 1.20:** Well-positioned relative to the market. Team members are being paid above GitLab's targeted market positioning for the role.
+
+### Viewing Compensation Ranges
+
+As of May 1, 2026, all team members at GitLab, regardless of location, have visibility to their compensation range in Workday. This range represents the market-based pay for the role and level in that location.
+
+For more details on GitLab's commitment to pay transparency, follow along on The Loop.
+
+**For more information:** Team members can access detailed information about role frameworks, career levels, job profiles vs business titles, how to view compensation ranges in Workday, and what compa-ratio means on the Job Architecture Information Guide on The Loop.
 
 ## Exchange Rates
 
 {{< people-group/exchange-rates >}}
 
-### Paid in your local currency
-
-The compensation calculator is updated using the February 1 point in time exchange rates according to what is shared by Finance. We are using the point in time exchange rate due to significant lag when utilizing an average exchange rate.
-
-Adjustments to existing team members' compensation who are paid in local currency are made **only during** the applicable [compensation review cycle](/handbook/total-rewards/compensation/compensation-review-cycle/).  We only adjust compensation during the review cycle since being paid in local currency means that your local purchasing power does not change.
-
-#### Exchange Rates for Bonus Processing
+### Exchange Rates for Bonus Processing
 
 All [one-time bonuses](/handbook/total-rewards/incentives/) including Discretionary, Referral, and Working Group Bonuses where the intended value is awarded in USD will be converted to local currency using the set exchange rates above. This is a reversion of the prior policy put in place to use monthly rates with the reversion going into effect as of September 1, 2023. In the future, when we are able to put an efficient process in place for maintaining more up-to-date conversion rates in Workday, we will further revise this policy to use more current rates.
 
@@ -257,121 +209,8 @@ If a team member is currently paid in a non-local currency, they may request to 
 
 Please reach out to People Operations via [HelpLab](https://helplab.gitlab.systems/esc?id=emp_taxonomy_topic&topic_id=c4b7f789474c069067429ee0026d4362) in order to understand if you are eligible to update your currency to USD or EUR and to initiate this process.
 
-## Hourly Employees
+## Questions and Support
 
-GitLab is committed to following all applicable wage and working hours laws and regulations. To help ensure that all work performed for GitLab is compensated correctly, team members compensated on the basis of hours worked must [report and record time](/handbook/finance/#timesheets-for-hourly-employees) accurately.
-
-## Sales Compensation
-
-Sales and Sales Development roles at GitLab that are subject to quota and paid commission based on the [Sales Compensation Plan](/handbook/finance/sales-comp-plan/) are not located in the [compensation calculator](/handbook/total-rewards/compensation/compensation-calculator/). This includes roles in the following departments:
-
-* Channel
-* Commercial Sales
-* Enterprise Sales
-* Sales Development
-
-These roles are still [benchmarked using market data](/handbook/total-rewards/compensation/compensation-calculator/#sf-benchmark) and are assigned to a pay differential zone based on their [location factor](/handbook/total-rewards/compensation/compensation-calculator/#location-factor) according to the following table:
-
-| Zone | Location Factor Range | Zone Differential |
-| ---- | --------------------- | ----------------- |
-| Zone 4 | 0.01 - 0.49 | 0.60 |
-| Zone 3 | 0.50 - 0.69 | 0.75 |
-| Zone 2 | 0.70 - 0.85 | 0.85 |
-| Zone 1 | 0.86 - 1.00+ | 1.00 |
-
-Exchange rates for commissions payments are as defined per the terms of the Sales Incentive Compensation Plan. Please reach out to the Sales Commissions team for further information.
-
-## Director Compensation
-
-Director compensation is determined as part of the [GitLab Compensation Calculator](/handbook/total-rewards/compensation/compensation-calculator/) and is comprised of base salary and bonus. The location factors for Directors have a floor built in where the location factor for a team member is subject to either the US Director Minimum location factor of 0.8 or Global Director Minimum location factor of 0.7. If someone is in a location with a higher location factor then this minimum does not apply and the higher location factor will be used.
-
-Directors who are not already enrolled in the Sales Compensation Plan or other performance incentive plan are eligible for a 15% bonus of current base salary. More information on the bonus plan can be found in the [Company Director and above Bonus Plan](#company-director-and-above-bonus-plan) section.
-
-## Executive Compensation
-
-Executive Compensation (VP and above) is derived outside of the GitLab Compensation Calculator using the following process:
-
-1. The Total Rewards team collects survey data to review against current compensation to ensure alignment in cash (base/variable) and equity refresh values.
-   * Survey Data from the GitLab peer group: GitLab will analyze the peer group data from Radford against peer group data from Compensia.
-1. The Total Rewards team will advise on an increase.
-1. The recommendation will be reviewed by the e-group leader for VPs and above. The final approval for VP compensation is the Compensation Group. Total Rewards will work with finance to ensure alignment to budget.
-1. E-Group compensation is reviewed in partnership with Compensia based on the peer group data provided. The CEO will recommend increases and refresh grants for his direct reports to the Compensation Leadership Development Committee for approval.
-1. The Total Rewards team will then notify the CEO or direct manager of the increase who will then communicate it to the individual.
-
-As each Executive has an individual market assessment upon hire, we expect compensation to be aligned to market at each compensation review. If there are large changes in the market for a specific role, those will be addressed.
-
-## Company Director and above Bonus Plan
-
-Directors and above are eligible for the Company Bonus Plan.
-
-**Communication**
-
-* Prior to the bonus payment and after Compensation & Leadership Development Committee approval, the CFO will confirm the achievement % of the bonus plan in the #director-and-above slack channel.
-
-**Timing:**
-
-* Payments expected to occur 60 days after the end of the fiscal period but are dependent on the accounting close process and committee approval.
-
-**Payout:**
-
-* The bonus will be paid out semi-annually.
-* The first semi-annual payment will be funded up to a maximum of 80% of target bonus amount for the period of February through July. Any full plan year adjustments will be made as part of the final bonus payout.
-  * Example: A director who has been eligible for the bonus plan from February 1 has an annual target of 30,000 USD. Their target bonus amount for the first half of the fiscal year, February through July, is 15,000 USD. Therefore, they will receive 80% of 15,000 USD or 12,000 USD for their first semi-annual payment.
-* The final bonus payout will be based on actual performance against plan less amount paid at the semi-annual payout.
-* If the first semi-annual bonus is achieved but Company performance falls below the annual threshold the second half bonus will not be achieved but the first half bonus will not be rescinded or otherwise payable back to the Company.
-
-**Approvals:**
-
-* The bonus plan is approved by the [Compensation Leadership Development Committee](/handbook/board-meetings/#compensation-and-leadership-development-committee) of the Board of Directors.
-* Performance against Plan targets is reviewed and approved by the [Audit Committee](/handbook/board-meetings/#audit-committee) of the Board of Directors.
-* Bonus payouts are recommended by the CFO and approved by the Compensation Leadership Development Committee of the Board of Directors.
-
-**Proration and Eligibility:**
-
-* The Director bonus will be prorated for team members who start or are promoted into the Director bonus pool between February 1 and July 31 (first half bonus), or start or are promoted between August 1 and January 31 (second half bonus).
-* In addition, the team member must be actively employed by GitLab at the time of payout.
-
-GitLab reserves the right to change or discontinue the bonus program at any time. All bonus payouts are discretionary and require the achieving of specific company results that will be communicated each year.
-
-[Sales Commissions handbook page](/handbook/sales/commissions/).
-
-### Bonus Payout Approvals
-
-The Compensation Leadership Development Committee approves all bonus payouts for direct reports to the CEO and overall bonus funding at the end of each Fiscal Year. The Compensation Group internally at GitLab approves all other bonus payouts.
-
-1. The Finance team will generate a calculation of the total bonus payout for the Fiscal Year within 30 days of the last day of the fiscal year including: Employee #, Name, Reporting to, Division, Department, Title, Hire Date, Total Eligible, Total Payout.
-1. The Total Rewards Team will audit the calculation and eligibility list.
-1. The final payout amounts will be approved by the VP, Total Rewards and VP, Finance.
-1. The Total Rewards Team will collaborate with the Finance team to include the total spend for the bonus plan, attainment, and executive specific payout for the Compensation Leadership Development Committee meeting. Approval of the bonus plan would be captured in the Committee meeting minutes.
-1. Once approved by the Compensation Leadership Development Committee, the Total Rewards team will notify Payroll that the bonuses are ready for processing.
-
-## Learning GitLab's Compensation Framework
-
-As part of our Q1 OKR, we will be working on ensuring there are materials for a compensation certification. The following are the initial questions to generate the certification.
-
-### The Why Questions
-
-* [Why do we have the compensation framework we have now?](#gitlabs-compensation-principles)
-* [Why does GitLab aim to pay a competitive rate?](#competitive-rate)
-* [Why does GitLab pay local rates?](#paying-local-rates)
-* [Why does GitLab have a Compensation Calculator?](/handbook/total-rewards/compensation/compensation-calculator/#the-compensation-calculator)
-
-### The What Questions
-
-* [What is the foundation of GitLab's compensation framework?](/handbook/total-rewards/compensation/compensation-calculator/#the-compensation-calculator)
-* [What is the formula of the Compensation Calculator or otherwise known as the Calculator "Inputs" or "Factors"?](/handbook/total-rewards/compensation/compensation-calculator/#the-compensation-calculator-formula)
-* [What does the SF Benchmark mean on the Compensation Calculator?](/handbook/total-rewards/compensation/compensation-calculator/#sf-benchmark)
-* [What does the Location Factor mean on the Compensation Calculator?](/handbook/total-rewards/compensation/compensation-calculator/#location-factor)
-* [What does the Exchange Rate mean on the Compensation Calculator?](#exchange-rates)
-
-### The How Questions
-
-* [How do we continue to make sure that our team members are compensated according to their skill level and receive equitable pay?](/handbook/total-rewards/compensation/compensation-review-cycle/)
-* [How do we make sure that the different Compensation Calculator inputs remain relevant and competitive to market?](/handbook/total-rewards/compensation/compensation-review-cycle/#annual-compensation-review)
-* [How does the Total Rewards team carry out the Annual Compensation Review?](/handbook/total-rewards/compensation/compensation-review-cycle/#annual-compensation-review-timeline)
-
-## Knowledge Assessment
-
-You can test your knowledge on our compensation by taking the [GitLab Compensation Knowledge Assessment](https://docs.google.com/forms/d/e/1FAIpQLSe7cf8j9EMk3raWY7nHwSSVSdO0eE7bSHZ8TxSbm-L7hgQvuw/viewform) quiz.
-
-If you have questions about compensation or the content in the Knowledge Assessment, please reach out to the [Total Rewards](/handbook/people-group/#how-to-reach-the-right-member-of-the-people-group) team.
+**For compensation questions:** Contact HelpLab\
+**For career conversations:** Connect with manager or People Business Partner\
+**For detailed program information:** Visit Compensation resources on Loop
