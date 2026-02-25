@@ -10,6 +10,8 @@ The Knowledge Base is a searchable repository of Solutions to customer problems,
 - [US Public Sector support knowledge base](https://federal-support.gitlab.com/hc/en-us/sections/29015014994068-Knowledge-Base)
 - [Global support knowledge base](https://support.gitlab.com/hc/en-us/sections/15215649512604-Knowledge-Base)
 
+![Knowledge Management](/images/support/assets/usg_kb.jpg)
+
  **Benefits**:
 
 - Deflects ticket creation.
