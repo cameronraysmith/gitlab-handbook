@@ -540,7 +540,7 @@ When the interim period comes to a close, one of two outcomes can occur:
   - The People Business Partner at the request of the Manager should submit a [Workday Change Job Process and Approval Flow](https://docs.google.com/document/d/1hpPikG0STncYKamaY8XlfMTwYdoszP-0Xogvpp5hyZ4/edit) in Workday to revert the team member's job title once the interim period comes to an end.
   - Not successfully completing the interim period *does not* mean the team member can not move into a similar role in the future
 
-Regardless of the outcome, when the interim period ends, the manager should review the [Criteria For Eligibility](/handbook/total-rewards/compensation/#criteria-for-eligibility) for the [Interim Bonus](/handbook/total-rewards/compensation/#calculation-of-interim-bonus) and [submit an interim bonus request](/handbook/total-rewards/compensation/#submitting) for the team member. Please ensure that the full bonus calculation is laid out in a comment of the bonus submission.
+Regardless of the outcome, when the interim period ends, the manager should review the [Criteria For Eligibility](/handbook/total-rewards/incentives/#criteria-for-eligibility) for the [Interim Bonus](/handbook/total-rewards/incentives/#calculation-of-interim-bonus) and [submit an interim bonus request](/handbook/total-rewards/incentives/#submitting) for the team member. Please ensure that the full bonus calculation is laid out in a comment of the bonus submission.
 
 #### Updating Interim Movements in Workday
 
@@ -566,7 +566,7 @@ A person "acting" in the role is someone who occupies a role temporarily and wil
 - The hiring manager will determine the most suitable team member for the acting role.
 - *Please make sure that the department head is in the loop and supportive of the acting period and candidate selected before moving forward.*
 
-*When the acting period ends, the manager should review the [Criteria For Eligibility](/handbook/total-rewards/compensation/#criteria-for-eligibility) for the [Interim Bonus](/handbook/total-rewards/compensation/#calculation-of-interim-bonus) and [submit an interim bonus request](/handbook/total-rewards/compensation/#submitting) for the team member.*
+*When the acting period ends, the manager should review the [Criteria For Eligibility](/handbook/total-rewards/incentives/#criteria-for-eligibility) for the [Interim Bonus](/handbook/total-rewards/incentives/#calculation-of-interim-bonus) and [submit an interim bonus request](/handbook/total-rewards/incentives/#submitting) for the team member.*
 
 ### Acting Roles and Internal Mobility
 

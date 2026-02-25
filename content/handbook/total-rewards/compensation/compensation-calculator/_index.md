@@ -3,7 +3,7 @@ title: The Compensation Calculator
 description: "On this page, we explain the different factors that make up our Compensation Calculator and its alignment to GitLab's values and Compensation Principles."
 ---
 
-<span style="color:red">_**Notice: The below information is subject to change in accordance with the Job Architecture Project. For more information, please read the [Job Architecture Project](/handbook/total-rewards/compensation/#job-architecture-project-update) handbook section.**_</span>
+<span style="color:red">_**Notice: The below information is subject to change in accordance with the Job Architecture Project. For more information, please read the [Job Architecture Project](/handbook/total-rewards/compensation/) handbook section.**_</span>
 
 ## Introduction
 
@@ -28,7 +28,7 @@ For any questions relating to the compensation calculator, reach out to [Total R
 
 ## The Compensation Calculator
 
-As a natural extension of the [Compensation Principles](/handbook/total-rewards/compensation/#gitlabs-compensation-principles) and our commitment to transparency, sharing, efficiency, directness, and boring solutions (see our [values](/handbook/values/)) we developed a Compensation Calculator.
+As a natural extension of the [Compensation Principles](/handbook/total-rewards/compensation/) and our commitment to transparency, sharing, efficiency, directness, and boring solutions (see our [values](/handbook/values/)) we developed a Compensation Calculator.
 The compensation of executives and anyone on a quota is not set with the calculator. We use a Compensation Calculator because it helps us align compensation to our values:
 
 1. **Transparency** - The calculator is open to GitLab team members and candidates in the pipeline. This means that at the time of hiring, candidates don't have to blindly negotiate compensation. They simply need to enter the individual inputs on the Compensation Calculator and it comes up with a band consistent with the individual's circumstance - where they live, level, currency, etc. When team members move across levels, departments and locations during their time at GitLab, they'll also be able to see the appropriate band for the change.
@@ -45,9 +45,9 @@ The goals of the calculator are:
 1. Calculate compensation for 200+ regions all over the world.
 1. Based on a simple formula.
 1. People with the same attributes should earn the same.
-1. The adjustment for [paying local rates](/handbook/total-rewards/compensation/#paying-local-rates) should be the same if you are in the same location.
+1. The adjustment for [paying local rates](/handbook/total-rewards/compensation/) should be the same if you are in the same location.
 1. You should be able to calculate your compensation in case you know or made an assumption about your level.
-1. That it is as close to a [competitive rate](/handbook/total-rewards/compensation/#competitive-rate) as possible given the other constraints.
+1. That it is as close to a [competitive rate](/handbook/total-rewards/compensation/) as possible given the other constraints.
 1. Be able to calculate compensation for most of our offers without involving a compensation specialist.
 
 ### The Compensation Calculator Formula
@@ -143,7 +143,7 @@ Each new job family will be assigned a [job code](#job-codes) and evaluated thro
 
 #### Benchmark Adjustment
 
-As stated in [competitive rate](/handbook/total-rewards/compensation/#competitive-rate) we want to recruit and retain people who meet our requirements.
+As stated in [competitive rate](/handbook/total-rewards/compensation/) we want to recruit and retain people who meet our requirements.
 If any one, or a combination of, the following statistics is met, a benchmark review can be requested to address any concerns around the benchmark:
 
 * An open role is open for longer than 100 days
@@ -203,7 +203,7 @@ All current job codes can be found by the Total Rewards team in the "Job Codes" 
 
 ### Introduction
 
-Location Factor is [calculated](#calculating-location-factors) using multiple data sources to conduct a market analysis of compensation rates globally: Economic Research Institute (ERI), Comptryx, Radford. This is _not_ a cost of living analysis, but instead a **cost of labor market** evaluation compared to San Francisco. The Total Rewards team will use their best judgement in determining the input per location based on our [Compensation Principles](/handbook/total-rewards/compensation/#gitlabs-compensation-principles).
+Location Factor is [calculated](#calculating-location-factors) using multiple data sources to conduct a market analysis of compensation rates globally: Economic Research Institute (ERI), Comptryx, Radford. This is _not_ a cost of living analysis, but instead a **cost of labor market** evaluation compared to San Francisco. The Total Rewards team will use their best judgement in determining the input per location based on our [Compensation Principles](/handbook/total-rewards/compensation/).
 
 #### In Workday
 

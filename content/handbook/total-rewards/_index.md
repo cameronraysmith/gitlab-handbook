@@ -4,7 +4,7 @@ title: GitLab's Guide to Total Rewards
 
 {{% cardpane %}}
 {{% card header="**Compensation**" %}}
-**Why:** [Our Compensation Principle](/handbook/total-rewards/compensation/#gitlabs-compensation-principles)
+**Why:** [Our Compensation Principle](/handbook/total-rewards/compensation/)
 
 **What:** [Compensation Calculator Inputs](/handbook/total-rewards/compensation/compensation-calculator/)
 

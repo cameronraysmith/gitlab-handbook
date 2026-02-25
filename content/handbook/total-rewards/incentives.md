@@ -1,12 +1,101 @@
 ---
 title: "Incentives at GitLab"
 description: "The page contains information about incentives available for GitLab team members."
-date: 2025-10-24
+date: 2026-02-18
 ---
 
 Can't find what you're looking for? Try the main [People Operations page](/handbook/people-group/).
 
 The following incentives are available for GitLab team members. Also see our separate page on [benefits](/handbook/total-rewards/benefits/) available to GitLab team members.
+
+## Compensation for Acting and Interim Roles
+
+Effective Q2 of FY 2021, we have established a one time bonus payment process for team members that are asked to step into an acting or interim management role. Team Members in an acting or interim management role should review [the expectations of an individual in the management group](/handbook/company/structure/#management-group).
+
+### Criteria for Eligibility
+
+* For an interim role to be considered, the need for coverage would need to be longer than a 30 day time period.
+* The interim role has to be at a higher level than the current role of the team member.
+  * If a team member assumes 100% of the workload of a lateral role for 60 days or more **in addition to their permanent full time role,** an interim bonus may be considered by the [People Business Partner](/handbook/people-group/people-business-partners/#people-business-partner-alignments) and leader of the group.
+  * Effective 2023-02-01, interim bonuses in Go-to-Market roles (CRO Organization, Sales Development) will be available to people managers temporarily occupying a lateral or higher management position **in addition to their permanent full time role.**
+* In case the interim role is within another job family, team members will also be eligible for the interim compensation on a lateral level.
+
+**Since Acting roles do not typically end in promotion, the decision on whether the acting role meets the eligible criteria rests with the Hiring Manager and the Department head.**
+
+### Calculation of Interim Bonus
+
+The formula for the bonus recognizes the length of time that the team member is playing the interim role. Payment of the one time bonus would occur at the completion of the interim role. The bonus would be calculated using the following formula:
+
+The greater value of the standard discretionary bonus amount ($1,000 at the current exchange rate) OR the following calculation:
+
+For team members on a base salary compensation plan, your bonus will be an additional 10% of your salary for the duration of the interim role period. The calculation is as follows:
+
+* `(Annual Base Salary in Local Currency/365) x .10 (10%) x # of Calendar Days in the Interim Role`
+
+For team members on an OTE (On Target Earnings) compensation plan in Go-to-Market roles, interim compensation will generally be based on results achieved by the interim team in the interim period:
+
+* Interim leaders will dotted-line manage the new team, meaning they will not assume direct management of the team in Workday, but will instead act as a temporary leader. As such, quotas will not change during the interim period.
+* When interim managing a lateral team:
+  * The interim bonus will be calculated based on Net ARR closed during the period x a representative BCR (base commission rate), calculated based on the leader's OTI and the interim role's annual quota
+* When interim covering for a higher leadership position:
+  * The interim bonus will be calculated based on Net ARR closed during the period x a representative BCR (base commission rate) for the higher leadership position
+* Standard commissions payments will continue for the duration of the interim role
+* All in-plan (within OTI) components are eligible to be included in an interim bonus calculation for a GTM role, e.g. Net ARR, New Logo, Professional Services Bookings, etc.
+* For teams measured on pooled compensation plans (e.g. SAs and CSMs), interim bonuses will be based on OTE for the interim role while in seat instead of performance: (Annual OTE in local currency/365) / x .10 (10%) x # of Calendar Days in the Interim Role
+* All people managers in GTM roles are candidates for interim management assignments, outside of members of the CRO or CMO leadership teams, i.e. direct reports of the CRO or CMO
+* Total bonus payments for GTM team members in an interim management role shall not exceed $50,000 USD for a single interim leadership assignment
+
+**The interim bonus should be calculated based on the team member's salary during the interim period, not the salary after the interim period.** If your compensation changes during the interim period (for example, relocation, country conversion, etc.), we will calculate the interim bonus based on the pay rate of each calendar day.
+
+### Tracking and Submitting Interim Bonuses
+
+#### Tracking
+
+Interim/acting roles should be tracked in Workday, in some cases the process is initiated in Greenhouse or may also be tracked by the manager by completing a Submission of Acting Role for a Team Member [form](https://forms.gle/KdB4TBtfuHxgGLzE8).
+
+Guidance on different processes can be found below:
+
+| Greenhouse | Acting/Interim Tracker |
+| -------- | ---------------------- |
+| All interim roles that have gone through our Greenhouse interview process | Lateral acting role in the same job family |
+| More senior acting/interim role in the same job family | Lateral acting roles in different job families |
+
+Greenhouse - Acting/Interim Tracker examples:
+
+* Engineering Manager takes on an acting role as a Product Designer
+* Engineering Manager takes on another Engineering Manager role simultaneously in a different group
+
+Workday examples:
+
+* An Engineering Manager takes on an interim role as a Senior Engineering Manager
+* A Product Manager takes on an interim role as a Senior Backend Engineer (after having gone through an interview process)
+
+The process for tracking interim/acting roles is as follows:
+
+1. **(For Acting)**, Managers will align with their Manager and People Business Partner and align on the following:
+   * Whether the role is interim or acting
+   * Whether the role is in a new job family or the same job family
+   * Whether the interim/acting role is lateral or a higher level
+   * The effective start date of the interim/acting period
+   * Once agreed and approved, Managers will submit the [Submission of Acting Role for a Team Member form](https://docs.google.com/forms/d/e/1FAIpQLSd5CkHvcDYx6oaNzrAm8QqFZpCVLcoDrcTpaAl-cuKCUERc2A/viewform).
+1. **(For Interim)** People Business Partner will submit a [Job Change - Change Job Details](https://docs.google.com/document/d/1hpPikG0STncYKamaY8XlfMTwYdoszP-0Xogvpp5hyZ4/edit?usp=sharing) request in Workday. Job title should not be changed, as compensation and job family are not altered as part of the interim/acting process. Only a modification to the team member's `Business Title` is required. This step is only done for interim positions as acting positions are not tracked in Workday.
+
+#### Submitting
+
+When the interim/acting period ends, the following process should be followed to submit the interim bonus request:
+
+* **(For Acting bonuses)** The manager references the start/end dates Acting period as initially submitted through the Acting form for the bonus calculation.
+* **(For Interim bonuses)** The manager references the Workday `Job` tab and clicks into `Job History` and review the 'Business Title' column to confirm the start date of the interim period
+* Once confirmed, the Manager submits the bonus in Workday. Follow the [Request a One-Time Payment job-aid](https://docs.google.com/document/d/15_cqMAIoqkxNhoCTL42X3XUpr0E9fNZXFmY3Yitk2LQ/edit?usp=sharing) to submit an OTP. Manager must also provide the start and end date of the of interim period in Workday under the **Additional Information** section in Workday
+
+**Note:** The team member must be an active team member of GitLab at the end of the interim role period to be eligible to receive a bonus payment. If a team member leaves GitLab during the interim role period, they will not be eligible for a prorated payment.
+
+### Examples of the Interim Bonus Calculations below
+
+* Senior Engineer has a base salary of $125,000. She has taken on the interim role of Engineering Mgr for 3 months (Jan-March) which is a total of 90 days. The bonus for this interim role would be `($125,000/365) x .10 x 90 = $3,082.19`
+* Finance Business Partner has a base salary of $100,000. He has taken on an interim role covering multiple teams while his coworker is on leave for 4.5 weeks which is a total of 31 days. The bonus for this interim role would be `($100,000/365) x .10 x 31 = $849.32` so we would round up for this bonus and process as a discretionary award.
+* Area Sales Manager interim manages a lateral team after a peer ASM has been promoted. The ASM has a base commission rate of 1% for Net ARR and $3,000.00 per New Logo.  During their interim coverage the Area closes $1,000,000.00 of nARR and 2 First Order new logos.  The bonus calculation would be ($1,000,000.00 x .01) + (2 x $3,000.00) = $16,000.00.
+* Area Sales Manager interim manages an entire Region after an AVP leaves GitLab. AVP base commission rates are 0.3% for Net ARR and $800 per New Logo. During the interim coverage period, the team closes $5M of Net ARR and 4 New Logos. The bonus calculation would be ($5,000,000.00 x 0.003) + (4 x $800.00) = $18,200.00.
 
 ## Discretionary Bonuses
 
@@ -19,7 +108,7 @@ The following incentives are available for GitLab team members. Also see our sep
 1. We are fixing this amount at $1,000 thoughtfully and purposefully. We want the focus to be on the value and the behavior, not on the perceived monetary impact to GitLab. This is about recognition.
 1. A general guideline is that 1 in 10 team members might receive a discretionary bonus each month. This can vary greatly as we don't give out bonuses just to hit a quota, nor would we hold one back because a certain number had already been awarded.
 1. There is no limit to the frequency with which someone can receive a bonus. If someone deserves a bonus a day after being nominated for one we should do a second one.
-   - *Note: If you received the same nomination twice (for the same person and the same reason), you must reject one. See more details in section for [multiple discretionary bonuses](#multiple-discretionary-bonuses)*
+   * *Note: If you received the same nomination twice (for the same person and the same reason), you must reject one. See more details in section for [multiple discretionary bonuses](#multiple-discretionary-bonuses)*
 1. As with other bonuses, only active GitLab team members can be nominated and can nominate other GitLab team members to receive discretionary bonuses.
   Should a nominated team member leave GitLab, they will not receive a discretionary bonus.
   It's at the discretion of the manager if they still want to publicly recognize the team member's behavior for the nomination.
@@ -32,38 +121,38 @@ Discretionary bonuses are to celebrate team members that live by our values. To 
 
 *Valid bonus criteria*
 
-- Going above and beyond what is expected in regard to the team member's role description.
-- Truly exceptional work.  Good and great is already expected in a team member's work and performance.
-- Providing additional coverage or project load for other team members.
-- Team member's work results in higher productivity or improved processes that create efficiencies and results. This may also result in identifying cost saving initiatives.
+* Going above and beyond what is expected in regard to the team member's role description.
+* Truly exceptional work.  Good and great is already expected in a team member's work and performance.
+* Providing additional coverage or project load for other team members.
+* Team member's work results in higher productivity or improved processes that create efficiencies and results. This may also result in identifying cost saving initiatives.
 
 *Invalid bonus criteria*
 
-- Supplement to income
-- For being nice, helpful and friendly
-- Doing a project or task that is core to their role
-- For help onboarding a new GitLab team member
-- Hitting sales target or quota
-- Providing customer insight
-- Partnering or collaborating with other groups within GitLab
-- Working long hours or on weekends
+* Supplement to income
+* For being nice, helpful and friendly
+* Doing a project or task that is core to their role
+* For help onboarding a new GitLab team member
+* Hitting sales target or quota
+* Providing customer insight
+* Partnering or collaborating with other groups within GitLab
+* Working long hours or on weekends
 
 **Examples of a valid discretionary bonus**
 
-- The reason for the bonus is that this person (X, a Technical Writer) has single-handedly stepped in to act as a part-time documentation engineer in the absence of a full-time engineer.
+* The reason for the bonus is that this person (X, a Technical Writer) has single-handedly stepped in to act as a part-time documentation engineer in the absence of a full-time engineer.
 The person's history of contributions is plain to see here: (Nominator included links to boards, issues or merge requests)
 In particular, X's implementation of a Global Navigation and GitLab iconography for documentation are real highlights of X's impact for end-users. For developers, they have modernized the codebase and continue to work toward making `gitlab-docs` just like any other GitLab project for developers. X's dedication to the Technical Writing team over a long period of time motivates me to do more than just thank X in `#thanks` channel. X has specifically: Been active to see the Technical Writing team to [succeed](/handbook/values/#see-others-succeed). X delivers for the team in lots of [MVCs](/handbook/values/#minimal-valuable-change-mvc), so we can get early value. For example, making iconography available using Markdown first, and planning to deliver other implementations later. X solutions are [boring](/handbook/values/#boring-solutions), in that X aims to reuse as much GitLab code as possible, and raising instances where that isn't the case as technical debt. For example, docs icons are the same library as icons in the product.
-- I'd like to nominate X for a discretionary bonus for exhibiting the values for results, efficiency, and collaboration. While the whole backend engineers in the X team were OOO, despite it wasn't his team, X stepped in and handled a problem (link) that was blocking a deploy. X was able to debug the problem, not an easy one by the way, communicate it to the different counterparts, and also fix it. X also spotted that it could affect other features and provide a way to fix them as well.
-- I am nominating X for the values efficiency and results for the Nominator Bot. This bot assists us to nominate a team member for Discretionary Bonus without logging into Workday. This new bot speeds up the process probably by half the time it took to get approvals (for both me that administers the process and managers for approval) and directly now impacts our PI to increase discretionary bonuses. X is managing all the debugging and going above and beyond to solve any problems, without anyone asking X or having to follow up and this is out of scope of "just building a nominator" bot.
+* I'd like to nominate X for a discretionary bonus for exhibiting the values for results, efficiency, and collaboration. While the whole backend engineers in the X team were OOO, despite it wasn't his team, X stepped in and handled a problem (link) that was blocking a deploy. X was able to debug the problem, not an easy one by the way, communicate it to the different counterparts, and also fix it. X also spotted that it could affect other features and provide a way to fix them as well.
+* I am nominating X for the values efficiency and results for the Nominator Bot. This bot assists us to nominate a team member for Discretionary Bonus without logging into Workday. This new bot speeds up the process probably by half the time it took to get approvals (for both me that administers the process and managers for approval) and directly now impacts our PI to increase discretionary bonuses. X is managing all the debugging and going above and beyond to solve any problems, without anyone asking X or having to follow up and this is out of scope of "just building a nominator" bot.
 You can read more about the process in [our handbook](#nominator-bot-process)
 
 **Examples of invalid discretionary bonus**
 
-- "X has been an integral part to my onboarding experience, working tirelessly to help me get access and answers questions.  X truly embodies GitLab's value of efficiency, collaboration and results"
-- "X has continually met or exceeding their sales quota for 3 months"
-- "X is always willing to jump in even at the last moments to help out a team member"
-- "X has helped to update handbook pages, keeping the handbook alive"
-- "I find the team member is doing very inspiring work and easy to collaborate with"
+* "X has been an integral part to my onboarding experience, working tirelessly to help me get access and answers questions.  X truly embodies GitLab's value of efficiency, collaboration and results"
+* "X has continually met or exceeding their sales quota for 3 months"
+* "X is always willing to jump in even at the last moments to help out a team member"
+* "X has helped to update handbook pages, keeping the handbook alive"
+* "I find the team member is doing very inspiring work and easy to collaborate with"
 
 **What does 'going above and beyond' mean?**
 
@@ -73,9 +162,9 @@ What do we normally expect of a GitLab team member? As an example, a senior Fron
 
 Some tips for knowing if someone is going above and beyond:
 
-- Look at other successfully approved bonuses in that person's stage. Is this work similar?
-- Look at the level above the person's current job responsibilities. Do their actions exceed their current role?
-- Look at the impact of the person's work across the wider organization. Does the work have a large-scale impact outside of their team or stage?
+* Look at other successfully approved bonuses in that person's stage. Is this work similar?
+* Look at the level above the person's current job responsibilities. Do their actions exceed their current role?
+* Look at the impact of the person's work across the wider organization. Does the work have a large-scale impact outside of their team or stage?
 
 Any bonus submitted that does not include clear and valid reasons for submission may be denied and the nominator / manager will be asked to provide further content and details.
 
@@ -85,12 +174,12 @@ If you received the same nomination twice (for the same person and the same reas
 
 **For example:**
 
-- Person A submits a valid nomination for Project X on 2021-01-01
-- Manager approves and it progresses in the approval process
-- Person B submits a valid nomination for Project X (same project) on 2021-01-02
-- Manager copies the nomination (because Nominator Bot may not save the message), reaches out to let Person B know, and rejects Person B's nomination.
-- Person A's nomination is fully approved
-- Manager shares in `#thanks` Slack channel, mentioning nomination by both Person A and Person B and with the descriptions from both
+* Person A submits a valid nomination for Project X on 2021-01-01
+* Manager approves and it progresses in the approval process
+* Person B submits a valid nomination for Project X (same project) on 2021-01-02
+* Manager copies the nomination (because Nominator Bot may not save the message), reaches out to let Person B know, and rejects Person B's nomination.
+* Person A's nomination is fully approved
+* Manager shares in `#thanks` Slack channel, mentioning nomination by both Person A and Person B and with the descriptions from both
 
 ### Process for Recommending a Team Member for a Discretionary Bonus
 
@@ -115,8 +204,8 @@ If you received the same nomination twice (for the same person and the same reas
 1. When you decide to reject, click the reject button. The nomination will be updated as `rejected_by_manager`. The bot will ask you to reach out to the nominator as to make sure they understand why the nomination was not approved.
 1. If the next level approver is on an extended leave and unable to respond to the nomination in a reasonable timeframe (more than 2 weeks), please create a case for the People Operations team in [HelpLab](https://helplab.gitlab.systems/esc?id=sc_cat_item&sys_id=ff7a26094784069067429ee0026d4337) with who the nomination is for, so it can be manually moved to the next level manager to be processed.
 1. When everyone else has approved, the bot will reach out to you so you can share this with the team member, in the [#thanks](https://gitlab.slack.com/archives/C038E3Q6L) Slack channel, and make sure the team member's direct peers can easily see it:
-    - For example, cross-post to the team member's group channel
-    - For Support, add it to the [Support Week in Review](/handbook/support/#support-week-in-review) as a "Team Member Update" item
+    * For example, cross-post to the team member's group channel
+    * For Support, add it to the [Support Week in Review](/handbook/support/#support-week-in-review) as a "Team Member Update" item
 
 ##### Approval flow
 
@@ -170,8 +259,8 @@ As a general rule, the nominated team member's direct manager should be the only
 
 The exception to this rule could be for working group bonuses if a single person nominated a group. If the nominator would like to announce on behalf of the group, they should:
 
-- **Confirm that all bonuses have gone through all layers of approval**
-- Confirm with each nominees direct manager that it is ok for them to announce on behalf of the group
+* **Confirm that all bonuses have gone through all layers of approval**
+* Confirm with each nominees direct manager that it is ok for them to announce on behalf of the group
 
 ### Discretionary bonus reporting
 
@@ -187,8 +276,8 @@ In honor of our valued co-founder, [Dmitriy Zaporozhets "DZ"](https://university
 
 The DZ award details:
 
-- The recipient of The DZ award will receive a one time cash bonus equivalent to $10,000 USD at using the local exchange rate. This is designed to honor DZ's 10 years of contributions to GitLab and the recipient's role in continuing DZ's legacy.
-- Special designed GitLab Award and Headphone Stand
+* The recipient of The DZ award will receive a one time cash bonus equivalent to $10,000 USD at using the local exchange rate. This is designed to honor DZ's 10 years of contributions to GitLab and the recipient's role in continuing DZ's legacy.
+* Special designed GitLab Award and Headphone Stand
 
 #### Criteria for The DZ Award
 
@@ -196,16 +285,16 @@ Potential nominees should be any team members who solved a challenging problem b
 
 **Criteria used to calibrate:**
 
-- OKR results and outcomes
-- Significant business result/impact from the boring solution in this Fiscal Year.
-- Contributions outside the general scope of the role (e.g. this award would not be granted for business as usual boring solutions)
+* OKR results and outcomes
+* Significant business result/impact from the boring solution in this Fiscal Year.
+* Contributions outside the general scope of the role (e.g. this award would not be granted for business as usual boring solutions)
 
 **Criteria not used to calibrate:**
 
-- The team member holding a technical role or creating a solution to a technical problem is not a requirement to be nominated for this award.
-- Level within the business - this award is not intended to be granted to only leaders, but instead available to all team members.
-- [Talent Assessment](/handbook/people-group/talent-assessment) - while we want to ensure we continue our pay for performance compensation philosophy, team members can be eligible for this award regardless of the output of the last review cycle.
-- The only criteria is that the team member would need to be in good standing (e.g. not on a PIP/recently received a Written warning).
+* The team member holding a technical role or creating a solution to a technical problem is not a requirement to be nominated for this award.
+* Level within the business - this award is not intended to be granted to only leaders, but instead available to all team members.
+* [Talent Assessment](/handbook/people-group/talent-assessment) - while we want to ensure we continue our pay for performance compensation philosophy, team members can be eligible for this award regardless of the output of the last review cycle.
+* The only criteria is that the team member would need to be in good standing (e.g. not on a PIP/recently received a Written warning).
 
 ### The Values Awards
 
@@ -213,9 +302,9 @@ The Values Awards honor those who embody and employ the GitLab values which are 
 
 The Values Awards details:
 
-- There are six awards, one for: Collaboration, Results, Efficiency, Diversity, Inclusion and Belonging, Iteration and Transparency.
-- The recipient of each value award will receive a one time cash bonus equivalent to $5,000 USD at the exchange rate.
-- Special designed GitLab Awards medal.
+* There are six awards, one for: Collaboration, Results, Efficiency, Diversity, Inclusion and Belonging, Iteration and Transparency.
+* The recipient of each value award will receive a one time cash bonus equivalent to $5,000 USD at the exchange rate.
+* Special designed GitLab Awards medal.
 
 #### Values Award Descriptions
 
@@ -245,12 +334,12 @@ By making information public, we can reduce the threshold to contribution and ma
 
 #### Criteria for value awards
 
-- Significant contribution or display of GitLab Value in this Fiscal year.
-- The contribution or display of GitLab Value led to tangible results.
-- The contribution or display was visible to team members outside of their direct team, customers, users or investors.
-- Contribution or display was outside the general scope of their role/Job Family responsibilities
-- ​​Truly exceptional work. Good and great is already expected in a team member's work and performance
-- Team member is in good standing with the company (e.g. not on a PIP/recently received a Written warning).
+* Significant contribution or display of GitLab Value in this Fiscal year.
+* The contribution or display of GitLab Value led to tangible results.
+* The contribution or display was visible to team members outside of their direct team, customers, users or investors.
+* Contribution or display was outside the general scope of their role/Job Family responsibilities
+* ​​Truly exceptional work. Good and great is already expected in a team member's work and performance
+* Team member is in good standing with the company (e.g. not on a PIP/recently received a Written warning).
 
 ### Nomination process for awards
 
@@ -258,13 +347,13 @@ All team members can make nominations for both The DZ Award and Values Awards. W
 
 #### Overview of the nomination process
 
-- When the nomination window opens all team members can submit both Values Award and DZ Award nominations through [this form](https://forms.gle/euX4hSmcpcwvfCPR8).
-- The People Communications and Engagement DRI will create a document looping in the nominator's manager and Department Head to review the nomination.
-- When the nomination window closes the People Communications and Engagement DRI will ensure all nomination documents are completed before calibration.
-- The People Communications and Engagement DRI and People Business Partners will then calibrate between department nominations with the E-group leader to select one team member nomination for The DZ Award and up to one team member per Value for the Values Awards.
-- Engineering and Sales will be able to nominate two team members for The DZ Award.
-- The nominations are finalized and E-group will discuss the nominees from each group and select the award winners.
-- The award winners will be announced.
+* When the nomination window opens all team members can submit both Values Award and DZ Award nominations through [this form](https://forms.gle/euX4hSmcpcwvfCPR8).
+* The People Communications and Engagement DRI will create a document looping in the nominator's manager and Department Head to review the nomination.
+* When the nomination window closes the People Communications and Engagement DRI will ensure all nomination documents are completed before calibration.
+* The People Communications and Engagement DRI and People Business Partners will then calibrate between department nominations with the E-group leader to select one team member nomination for The DZ Award and up to one team member per Value for the Values Awards.
+* Engineering and Sales will be able to nominate two team members for The DZ Award.
+* The nominations are finalized and E-group will discuss the nominees from each group and select the award winners.
+* The award winners will be announced.
 
 ## CTO DevSecOps Innovation Award
 
@@ -276,16 +365,16 @@ More details about this award can be seen on the [internal handbook page](https:
 
 Chances are that if you work at GitLab, you have great friends and peers who would be fantastic additions to our [Team](/handbook/company/team/) and who may be interested in joining our team. To help us grow with exceptional people, we have a [Referral Bonus](/handbook/hiring/referral-process/) that work as follows:
 
-- We offer a referral bonus once the new team member has been employed with the company for 3 months.
-- In the past, we had a tiered system of referral bonuses, but we've simplified the structure to add a flat bonus amount.
-- [$1,500](/handbook/total-rewards/compensation/#exchange-rates) base referral bonus for a new hire.
+* We offer a referral bonus once the new team member has been employed with the company for 3 months.
+* In the past, we had a tiered system of referral bonuses, but we've simplified the structure to add a flat bonus amount.
+* [$1,500](/handbook/total-rewards/compensation/#exchange-rates) base referral bonus for a new hire.
 
 ### Q4 Account Executive Referral Incentive (December 8, 2025 - February 23, 2026)
 
 During this limited period, referral bonuses for Account Executive positions will be increased to:
 
-- $7,000 for referrals hired to Commercial or New Business Account Executive roles
-- $10,000 for referrals hired to Strategic or Major Account Executive roles
+* $7,000 for referrals hired to Commercial or New Business Account Executive roles
+* $10,000 for referrals hired to Strategic or Major Account Executive roles
 These enhanced bonuses apply to any Account Executive referral with a hire date between **December 8, 2025, and February 23, 2026**, and will follow all company referral and payout policies.
 
 We encourage and support [diversity](/handbook/values/#diversity-inclusion) on our team and in our hiring practices and encourage team members to consider whether there are potential candidates in their networks who identify as members of underrepresented groups in tech.
@@ -298,17 +387,17 @@ For information regarding the program details and team member eligibility and un
 
 ### Exceptions
 
-- no bonus for hiring people who report to you directly or are in your direct reporting chain,
-- no bonus if you refer current team members,
-- no bonus for referring a Boomerang Team Member (returning team member),
-- no bonus if the referring Team Member is a part of the Talent Acquisition team - they are not eligible given the nature of their position is to engage candidates.
-- no bonus if there's a perceived conflict of interest.
-- no bonus for VP level or the [Executive Group](/handbook/company/structure/#executives).
-- no bonus if the referral is an intern. You will be paid a referral bonus if the referral(intern) is converted to a full-time, intermediate-level team member.
-- no bonus for a referring team member will be applicable if the team members employment is terminated prior to the referral bonus payout date. You need to be an active team member.
-- In the event that more than one GitLab employee refers the same team member for the same role the People Ops team will ask the new team member to confirm who they were referred by (who should get the credit). If they mention two or more people then the bonus will be split between them.
-- In the event that someone wants to refer another candidate to GitLab before they have started, the referring party must have a signed contract at the time of the new candidate's application.
-- In the event that a GitLab sourcer adds a candidate to GreenHouse and the recruiter screens the candidate a referring party cannot be added to their profile after. The candidate source would be Prospecting by the GitLab sourcer.
+* no bonus for hiring people who report to you directly or are in your direct reporting chain,
+* no bonus if you refer current team members,
+* no bonus for referring a Boomerang Team Member (returning team member),
+* no bonus if the referring Team Member is a part of the Talent Acquisition team - they are not eligible given the nature of their position is to engage candidates.
+* no bonus if there's a perceived conflict of interest.
+* no bonus for VP level or the [Executive Group](/handbook/company/structure/#executives).
+* no bonus if the referral is an intern. You will be paid a referral bonus if the referral(intern) is converted to a full-time, intermediate-level team member.
+* no bonus for a referring team member will be applicable if the team members employment is terminated prior to the referral bonus payout date. You need to be an active team member.
+* In the event that more than one GitLab employee refers the same team member for the same role the People Ops team will ask the new team member to confirm who they were referred by (who should get the credit). If they mention two or more people then the bonus will be split between them.
+* In the event that someone wants to refer another candidate to GitLab before they have started, the referring party must have a signed contract at the time of the new candidate's application.
+* In the event that a GitLab sourcer adds a candidate to GreenHouse and the recruiter screens the candidate a referring party cannot be added to their profile after. The candidate source would be Prospecting by the GitLab sourcer.
 
 ### Referral Bonus Processing
 
