@@ -190,6 +190,10 @@ Comprehensive workplace injury protection across all Australian states and terri
 
 </details>
 
+### **Novated Leasing & Salary Packaging**
+
+GitLab has reviewed novated leasing and salary packaging programs for Australian team members and has decided not to offer these benefits at this time. This is a company-wide position that applies across all regions. For full details on the rationale, see the [Vehicle Salary Sacrifice & Novated Leasing Programs](/handbook/total-rewards/benefits/general-and-entity-benefits/#vehicle-salary-sacrifice--novated-leasing-programs) section on the General Benefits page.
+
 ### **Life Insurance**
 
 Australians can access [government payments and services](https://www.servicesaustralia.gov.au/living-with-disability) if they get ill, injured or have a disability. Most Australians who choose to have life insurance take out cover from their super fund.
