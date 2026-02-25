@@ -25,7 +25,7 @@ KCS and Knowledge arent just about efficiency (although its important!) it's abo
 
 Our Goal is to not only create efficiencies with knowledge and KCS but to help our Customers, help our internal support team members!
 
-![Knowledge Management](/images/support/assets/kb_lifecycle.jpg)
+![Knowledge Management](/images/support/assets/kb_lifecycle.png)
 
 ### Content and Links for KCS
 
