@@ -235,11 +235,11 @@
 /content/handbook/enterprise-data/ @amiebright
 
 ^[entity]
-/content/handbook/entity/ @hdevlin @sszepietowska @Rkole @lyndemeiers @sarahrogers @cgudgenov @rallen3
+/content/handbook/entity/ @hdevlin @sszepietowska @Rkole @lyndemeiers @sarahrogers @rallen3 @JohnnieJones
 
 [Entity required approvals]
-/content/handbook/entity/iberia-srl-spain.md @hdevlin @sszepietowska @Rkole @lyndemeiers @sarahrogers @cgudgenov @gitlab-com/content-sites @gitlab-com/egroup @rallen3
-/content/handbook/entity/israel-ltd.md @hdevlin @sszepietowska @Rkole @lyndemeiers @sarahrogers @cgudgenov @gitlab-com/content-sites @gitlab-com/egroup @rallen3
+/content/handbook/entity/iberia-srl-spain.md @hdevlin @sszepietowska @Rkole @lyndemeiers @sarahrogers @gitlab-com/content-sites @gitlab-com/egroup @rallen3 @JohnnieJones
+/content/handbook/entity/israel-ltd.md @hdevlin @sszepietowska @Rkole @lyndemeiers @sarahrogers @gitlab-com/content-sites @gitlab-com/egroup @rallen3 @JohnnieJones
 
 ^[finance]
 /content/handbook/finance/ @james.shen
@@ -248,7 +248,7 @@
 /content/handbook/finance/growth-and-development/cfo-shadow-program.md @james.shen @dtadich
 /content/handbook/finance/procurement/ @RendiMiller @james.shen
 /content/handbook/finance/spending-company-money.md @james.shen
-/content/handbook/finance/timekeeping/ @cgudgenov @simon-mundy
+/content/handbook/finance/timekeeping/ @simon-mundy @JohnnieJones
 /content/handbook/finance/internal-audit/ @atoomer @james.shen
 /content/handbook/finance/readmes/yyugitlab.md @yyugitlab
 /content/handbook/finance/tax/ @jgladen
@@ -389,20 +389,20 @@
 /content/handbook/company/structure.md @rallen3 @dparsonage @glucchesi @carlierussell
 /content/handbook/hiring/ @rallen3 @jdallmar @jakefoster1 @jconnors3
 /content/handbook/leadership/underperformance.md @rallen3 @glucchesi
-/content/handbook/people-group/ @rallen3 @cgudgenov
+/content/handbook/people-group/ @rallen3 @JohnnieJones
 /content/handbook/people-group/employment-branding/ @jdallmar @cchiodo @krevans
 /content/handbook/people-group/engagement.md @drogozinski
 /content/handbook/people-group/employment-solutions.md @hdevlin @rallen3
 /content/handbook/people-group/general-onboarding/ @rallen3
 /content/handbook/people-group/offboarding/ @johnniejones @shensiek @Mowry @rallen3
 /content/handbook/people-group/people-business-partners/_index.md @rallen3
-/content/handbook/people-group/people-compliance/ @cgudgenov @rallen3
+/content/handbook/people-group/people-compliance/ @rallen3 @JohnnieJones
 /content/handbook/people-group/people-ops-tech-analytics/people-analytics/ @drogozinski @aperez349 @mccormack514
 /content/handbook/people-group/promotions-transfers.md @amccrank @stalat19
 /content/handbook/people-group/talent-assessment.md @smahlebjian @jallen16 @lcairns @mqgillespie
 /content/handbook/people-policies/ @emilyplotkin @rallen3
-/content/handbook/people-policies/leave-of-absence/ @dgoodgame @teranay @JacquelineG @cgudgenov @rallen3
-/content/handbook/people-policies/leave-of-absence/us.md @dgoodgame @teranay @JacquelineG @cgudgenov @rallen3
+/content/handbook/people-policies/leave-of-absence/ @dgoodgame @teranay @JacquelineG @rallen3 @JohnnieJones
+/content/handbook/people-policies/leave-of-absence/us.md @dgoodgame @teranay @JacquelineG @rallen3 @JohnnieJones
 /content/handbook/total-rewards/incentives.md @rallen3 @Rkole @amccrank
 /content/handbook/total-rewards/stock-options.md @rallen3 @amccrank
 /content/handbook/finance/travel/ @rallen3
@@ -458,14 +458,14 @@ content/handbook/people-group/time-off-and-absence/ @amccrank @dparsonage @vanes
 
 ## Approval required pages. See also "Controlled Documents" for more from this section.
 [People Group required approvals]
-/content/handbook/labor-and-employment-notices/ @rallen3 @cgudgenov @gitlab-com/content-sites @gitlab-com/egroup
-/content/handbook/people-group/anti-harassment.md @rallen3 @emilyplotkin @cgudgenov @gitlab-com/content-sites @gitlab-com/egroup
+/content/handbook/labor-and-employment-notices/ @rallen3 @gitlab-com/content-sites @gitlab-com/egroup @JohnnieJones
+/content/handbook/people-group/anti-harassment.md @rallen3 @emilyplotkin @gitlab-com/content-sites @gitlab-com/egroup @JohnnieJones
 /content/handbook/people-group/relocation.md @rallen3 @gitlab-com/content-sites @gitlab-com/egroup
 
 ## Approval required pages. See also "Controlled Documents" for more from this section.
 [People Policies required approvals]
-/content/handbook/people-policies/ireland-ltd/ @cgudgenov @emilyplotkin @rallen3 @gitlab-com/egroup @gitlab-com/content-sites
-/content/handbook/people-policies/france-sas/ @cgudgenov @emilyplotkin @rallen3 @gitlab-com/egroup @gitlab-com/content-sites
+/content/handbook/people-policies/ireland-ltd/ @emilyplotkin @rallen3 @gitlab-com/egroup @gitlab-com/content-sites @JohnnieJones
+/content/handbook/people-policies/france-sas/ @emilyplotkin @rallen3 @gitlab-com/egroup @gitlab-com/content-sites @JohnnieJones
 
 ^[product]
 /content/handbook/product/ @manav-gl
@@ -738,7 +738,7 @@ content/handbook/people-group/time-off-and-absence/ @amccrank @dparsonage @vanes
 /content/handbook/legal/gitlab-code-of-business-conduct-and-ethics.md @robin @ktesh @m_taylor @gitlab-com/egroup @gitlab-com/content-sites
 /content/handbook/people-group/acceptable-use-policy.md @jlongo_gitlab @tdilbeck @cynthiamiller @gitlab-com/egroup @gitlab-com/content-sites
 /content/handbook/people-group/offboarding/offboarding_standards.md @boconnor @gitlab-com/egroup @gitlab-com/content-sites
-/content/handbook/people-policies/_index.md @cgudgenov @emilyplotkin @rallen3 @gitlab-com/egroup @gitlab-com/content-sites
+/content/handbook/people-policies/_index.md @emilyplotkin @rallen3 @gitlab-com/egroup @gitlab-com/content-sites @JohnnieJones
 /content/handbook/security/controlled-document-procedure.md @joshlemos @jlongo_gitlab @juliedavila @gitlab-com/egroup @gitlab-com/content-sites
 /content/handbook/security/corporate/end-user-services/access-requests/_index.md @ccurato @mnarayan-gl @mbeee @gitlab-com/egroup @gitlab-com/content-sites @smanzuik
 /content/handbook/security/isms.md @joshlemos @jlongo_gitlab @juliedavila @corey-oas @cynthiamiller @gitlab-com/egroup @gitlab-com/content-sites
