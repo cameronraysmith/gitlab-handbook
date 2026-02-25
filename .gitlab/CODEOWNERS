@@ -261,7 +261,7 @@
 /content/handbook/company/infrastructure-standards/ @gitlab-com/gl-security/identity/infra
 
 ^[it]
-/content/handbook/it/ @mbeee @dzhu-gl @smanzuik @joshlemos
+/content/handbook/it/ @dzhu-gl @smanzuik @joshlemos
 
 ^[legal]
 /content/handbook/company/esg.md @robin @slcline @craigpatrick
@@ -573,7 +573,11 @@ content/handbook/people-group/time-off-and-absence/ @amccrank @dparsonage @vanes
 
 ^[security]
 /content/handbook/security/ @joshlemos @jlongo_gitlab @juliedavila @cibericua @jdicken
-/content/handbook/security/corporate/ @smanzuik @dzhu-gl @mbeee
+/content/handbook/security/corporate/ @smanzuik @dzhu-gl
+/content/handbook/security/corporate/systems/okta/ @gitlab-com/gl-security/identity @smanzuik
+/content/handbook/security/corporate/systems/google/ @gitlab-com/gl-security/identity @smanzuik
+/content/handbook/security/corporate/systems/lumos/ @gitlab-com/gl-security/identity @smanzuik
+/content/handbook/security/corporate/systems/slack/ @gitlab-com/gl-security/identity @smanzuik
 /content/handbook/security/customer-support-operations/ @jcolyer @dtragjasi
 /content/handbook/security/identity/ @gitlab-com/gl-security/identity
 /content/handbook/security/product-security/ @juliedavila
@@ -740,7 +744,7 @@ content/handbook/people-group/time-off-and-absence/ @amccrank @dparsonage @vanes
 /content/handbook/people-group/offboarding/offboarding_standards.md @boconnor @gitlab-com/egroup @gitlab-com/content-sites
 /content/handbook/people-policies/_index.md @emilyplotkin @rallen3 @gitlab-com/egroup @gitlab-com/content-sites @JohnnieJones
 /content/handbook/security/controlled-document-procedure.md @joshlemos @jlongo_gitlab @juliedavila @gitlab-com/egroup @gitlab-com/content-sites
-/content/handbook/security/corporate/end-user-services/access-requests/_index.md @ccurato @mnarayan-gl @mbeee @gitlab-com/egroup @gitlab-com/content-sites @smanzuik
+/content/handbook/security/corporate/end-user-services/access-requests/_index.md @ccurato @mnarayan-gl @gitlab-com/egroup @gitlab-com/content-sites @smanzuik
 /content/handbook/security/isms.md @joshlemos @jlongo_gitlab @juliedavila @corey-oas @cynthiamiller @gitlab-com/egroup @gitlab-com/content-sites
 /content/handbook/security/policies_and_standards/cryptographic-standard.md @joshlemos @jlongo_gitlab @juliedavila @mloveless @gitlab-com/egroup @gitlab-com/content-sites
 /content/handbook/security/policies_and_standards/data-classification-standard.md @joshlemos @jlongo_gitlab @juliedavila @tdilbeck @emccrann @gitlab-com/egroup @gitlab-com/content-sites
