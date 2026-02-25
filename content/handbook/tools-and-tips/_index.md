@@ -67,7 +67,7 @@ Don't forget to update your username in the following places:
 
 - [team page](https://gitlab.com/gitlab-com/www-gitlab-com/blob/master/data/team.yml)
 - If you're part of Marketing, [Marketing Handbook](https://gitlab.com/gitlab-com/www-gitlab-com/blob/master/source/handbook/marketing/index.html.md)
-- Workday - GitLab Username under 'Additional Data' > 'View all' in your profile actions
+- Workday - GitLab Username under 'Additional Data' > 'Edit Effective-Dated Custom Object' in your profile actions
 
 #### STEP 6: Set up your notifications
 
