@@ -288,3 +288,39 @@
   term: Large Language Model
   info: |
     See [LLM in GitLab Duo Glossary](https://docs.gitlab.com/development/ai_features/glossary/#llm).
+
+- acronym: PS
+  term: Professional Services
+  info: |
+    [The Professional Services team](https://handbook.gitlab.com/handbook/customer-success/professional-services-engineering/) at GitLab is a part of the Customer Success department helping customers achieve value faster.
+
+- acronym: CX
+  term: Customer Experience
+  info: |
+    See [CX in Customer Experience page](https://handbook.gitlab.com/handbook/customer-experience/).
+
+- acronym: SWIR
+  term: Support Week In Review
+  info: |
+    See [Support Week In Review project](https://gitlab.com/gitlab-com/support/readiness/support-week-in-review).
+
+- acronym: CS
+  term: Customer Success
+  info: |
+    Often used to refer to [Customer Success team](https://handbook.gitlab.com/handbook/customer-success/csm/segment/).
+
+- acronym: RWT
+  term: Requester wait time
+  info: |
+    See [Metrics definition](https://handbook.gitlab.com/handbook/security/customer-support-operations/zendesk/metrics-definitions/).
+
+- acronym: MBR
+  term: Monthly Business Review
+  info: |
+    See [Support Monthly Business Review](https://handbook.gitlab.com/handbook/support/#support-monthly-business-review-mbr).
+
+- acronym: CSAT
+  term: Customer Satisfaction Score
+  info: |
+    See [Customer Satisfaction Surveys](https://handbook.gitlab.com/handbook/sales/field-operations/customer-success-operations/cs-ops-programs/nps-csat-scores/).
+
