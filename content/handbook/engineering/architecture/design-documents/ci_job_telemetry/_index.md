@@ -136,6 +136,24 @@ These metrics help identify problems early and assess impact without manually di
   This is distinct from CI Function telemetry, which uses structured APIs provided by the step-runner.
 - **In-product visualization**: Initial delivery focuses on data collection; UI dashboards in GitLab are post-MVC scope
 
+### Key definitions
+
+The following terms are used throughout this document. Implementation details (such as which
+ID maps to which OTEL concept) are defined here once to keep the rest of the document
+resilient to future changes.
+
+| Term | Definition |
+|------|-----------|
+| **Job trace** | The top-level unit of telemetry for a single CI job. Represented as an OTEL trace. |
+| **Trace ID** | A 128-bit identifier that groups all spans for a given job. Deterministically derived from the CI job ID (see [trace context initialization](#multi-source-trace-coordination)). |
+| **Root span** | The first span in a job trace, representing the overall job execution lifecycle. Created by Rails when the job becomes pending. |
+| **Parent span ID** | The span ID of the root span, passed to the Runner in the job payload so it can attach child spans under the correct parent. |
+| **Trace context** | A W3C Trace Context-compatible structure (`trace_id` + `parent_span_id`) propagated from Rails to Runner via the job payload (see [job payload changes](#job-payload-changes-feature-negotiation--trace-context)). |
+| **Feature negotiation** | The mechanism by which Rails signals to the Runner (via the `features` object in `/api/v4/jobs/request`) that telemetry is enabled for a given job. |
+| **OTEL Collector** | The OpenTelemetry Collector instance managed by the Observability team that receives, processes, and exports spans to ClickHouse. |
+| **`otel_traces`** | The service-agnostic ClickHouse table where the OTEL Collector writes raw spans. Follows the standard OTEL schema and is shared across all instrumented services. |
+| **`ci_job_telemetry_traces`** | A ClickHouse [Materialized View](https://clickhouse.com/docs/en/sql-reference/statements/create/view#materialized-view) that projects CI-specific columns from `otel_traces` into a query-optimized schema. This is the primary table queried by the [query layer](https://gitlab.com/gitlab-org/gitlab/-/issues/590589). |
+
 ## Proposal
 
 Implement a telemetry submission endpoint using **OpenTelemetry Protocol (OTLP)**.
@@ -258,8 +276,8 @@ against a [Rails endpoint](#token-based-authentication-gateway) before forwardin
 #### Common architecture
 
 **Direct push architecture**: Each component uses standard OTEL exporters to push telemetry
-directly to a single, well-known OTEL Collector endpoint. A shared `trace_id` (initialized by Rails
-when a job becomes pending) stitches all traces together across components. The endpoint address
+directly to a single, well-known [OTEL Collector](#key-definitions) endpoint. A shared
+[Trace ID](#key-definitions) stitches all traces together across components. The endpoint address
 is a static infrastructure configuration on each runner manager — it is not passed per-job,
 keeping the job payload simple and avoiding coupling between the Rails API
 and the telemetry infrastructure topology.
@@ -1091,7 +1109,7 @@ can attach its spans to the correct trace:
 
 | Field | Type | Description |
 |-------|------|-------------|
-| `trace_id` | String (32-char hex) | Deterministically derived from `job_id`. All spans for this job share this trace ID. |
+| `trace_id` | String (32-char hex) | The [Trace ID](#key-definitions) for this job. All spans for this job share this value. |
 | `parent_span_id` | String (16-char hex) | The span ID of the Rails-created `job_lifecycle` span (Phase 3). For MVC this is a placeholder root — the Runner's `job_execution` span becomes the trace root and will be re-parented once Phase 3 adds the Rails `job_lifecycle` span. |
 
 ### GitLab Runner changes
@@ -1687,8 +1705,8 @@ becomes the true root span, with Job Router and Runner spans as children.
 Rails tracing should build on the Observability team's [LabKit OTEL integration](https://gitlab.com/gitlab-org/ruby/gems/labkit-ruby/-/merge_requests/228),
 which is adding trace collection to Rails. The `job_lifecycle` span would be created when the job is created
 and completed when the job reaches a terminal state. The `job_queued` span captures the initial queue time before
-the job becomes pending. The `trace_id` is passed to the Runner in the job payload, ensuring all spans share the
-same trace.
+the job becomes pending. The [trace context](#key-definitions) is passed to the Runner in the job payload, ensuring
+all spans share the same trace.
 
 > **Note**: Past attempts at adding tracing to Rails have stumbled on data volume and instrumentation overhead.
 > [Sampling](https://opentelemetry.io/docs/concepts/sampling/) will be essential — starting with a low
@@ -1965,9 +1983,10 @@ The following questions (non-exhaustive) need team discussion before finalizing 
 
 1. **Trace ID coordination with GitLab Observability** (post-MVC): GitLab Observability's
    [pipeline export](https://docs.gitlab.com/operations/observability/#automatic-cicd-pipeline-instrumentation)
-   generates its own `trace_id` using `SecureRandom.hex(16)`. CI Job Telemetry derives `trace_id` from the job ID.
+   generates its own `trace_id` using `SecureRandom.hex(16)`. CI Job Telemetry uses a deterministic
+   [Trace ID](#key-definitions) derived from the job.
    For true correlation between the two systems, they would need to use the same trace ID. Should GitLab Observability
-   adopt the job-derived trace ID, or should both systems coordinate on a shared trace context?
+   adopt the same derivation, or should both systems coordinate on a shared trace context?
 
 1. **Overlap with GitLab Observability pipeline export** (post-MVC): GitLab Observability already exports pipeline
    and job spans when pipelines complete (through `GITLAB_OBSERVABILITY_EXPORT`). Once CI Job Telemetry includes
@@ -2160,7 +2179,7 @@ The following questions (non-exhaustive) need team discussion before finalizing 
    - Each component (Runner, Job Router, Rails) pushes directly to telemetry backend using standard OTEL exporters
    - Replaced KAS telemetry proxy with a lightweight authentication gateway that validates tokens and forwards to backend
    - Removed `FollowSpan()` API from step-runner (spans flow through Runner's OTEL exporter)
-   - Shared `trace_id` stitches traces from all sources together
+   - Shared [Trace ID](#key-definitions) stitches traces from all sources together
    - Auth gateway design and ownership is an open question
 
 1. **Service-agnostic telemetry backend** (per @igorwwwwwwwwwwwwwwwwwwww, @reprazent, @lmcandrew feedback):
@@ -2245,7 +2264,7 @@ The following questions (non-exhaustive) need team discussion before finalizing 
 1. **Add job payload schema specification**:
    - New "Job payload changes" section documenting the exact `/api/v4/jobs/request` response additions
    - `features.job_telemetry` (boolean): binary enablement signal from project-level feature flag
-   - `trace_context.trace_id` (32-char hex): deterministically derived from `job_id`
+   - `trace_context.trace_id` (32-char hex): the [Trace ID](#key-definitions) for this job
    - `trace_context.parent_span_id` (16-char hex): placeholder root for MVC, re-parented in Phase 3
    - Explicitly notes that OTEL Collector endpoint is not in the payload (static runner manager config)
 1. Add MVC timeline estimates and sequencing:
@@ -2262,6 +2281,12 @@ The following questions (non-exhaustive) need team discussion before finalizing 
     - Tail sampling: collector keeps traces for failed/slow jobs, drops routine healthy traces
     - Referenced [LabKit MR !280](https://gitlab.com/gitlab-org/labkit/-/merge_requests/280)
       which integrates an OTel collector directly into LabKit with sensible sampling/batching defaults
+
+1. **Key definitions section** (per @fabiopitino feedback):
+    - Added [Key Definitions](#key-definitions) section with canonical definitions of Trace ID,
+      Root Span, Parent Span ID, Trace Context, Feature Negotiation, and OTEL Collector
+    - Replaced repeated implementation details (e.g. "derived from job_id") throughout the
+      document with references to the definitions, making future changes easier
 
 1. **Key definitions section** (per @fabiopitino feedback):
     - Added [Key Definitions](#key-definitions) section with canonical definitions of Trace ID,
