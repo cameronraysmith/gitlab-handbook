@@ -1128,12 +1128,32 @@ Key implementation points:
 1. **OTEL SDK exporter via LabKit**: Configure the [LabKit tracing](https://gitlab.com/gitlab-org/labkit/-/blob/master/tracing/initialization_options.go) connection string on each runner manager to push spans to the OTEL Collector endpoint as CI Functions complete. This is a static runner manager configuration — the endpoint is not passed per-job. The Observability team is [integrating an OTel collector directly into LabKit](https://gitlab.com/gitlab-org/labkit/-/merge_requests/280), which will provide sensible defaults on sampling and batching out of the box.
 1. **Timing collection**: Runner already tracks section start/end for trace log output; extend this to stream structured span data. The trace context (`trace_id`, `span_id`) enables future [correlation with CI job logs](#ci-job-log-correlation).
 1. **Metadata enrichment**: Add relevant context (image names, cache keys, Git parameters) from the job configuration
-1. **Graceful degradation**: Telemetry is best-effort. If the stream fails, buffer spans locally and retry with backoff. Spans that cannot be sent before a timeout (for example, 60 seconds after job completion) are dropped. Do not fail the job for telemetry issues.
+1. **Graceful degradation**: Telemetry is best-effort and never affects job outcome. See [Failure handling](#failure-handling) for details.
 1. **Feature negotiation**: Runner checks for the [`features.tracing`](#key-definitions) object in the `/api/v4/jobs/request` response. When present, the Runner instruments the job using the included `trace_id` and `span_parent_id`. When absent, telemetry is skipped. Controlled by a project-level feature flag for gradual rollout. Runner instruments every enabled job; sampling is handled at the OTEL Collector level (see [Sampling strategy](#sampling-strategy)).
 1. **CI Functions support**: As the Runner adopts CI Functions, each function becomes a streamed span
 1. **Connection lifecycle**: Stream closes gracefully after `job_execution` span is sent (after `after_script` and artifact upload)
 
 NOTE: Runner implementation details are tracked in [epic &20633](https://gitlab.com/groups/gitlab-org/-/epics/20633).
+
+#### Failure handling
+
+Telemetry is strictly best-effort — it must never cause a job to fail, slow down, or
+change behavior. The OTEL SDK (via LabKit) provides built-in resilience, and the Runner
+adds additional safeguards:
+
+| Scenario | Runner behavior |
+|----------|----------------|
+| **Collector unreachable** | The OTLP exporter retries transient errors with [exponential backoff and jitter](https://opentelemetry.io/docs/specs/otel/protocol/exporter/#retry). Unrecoverable export errors are [reported to the global `otel.ErrorHandler`](https://opentelemetry.io/docs/specs/otel/error-handling/#configuring-error-handlers), which the Runner uses to increment Prometheus counters. Job execution proceeds normally. |
+| **Sustained outage** | Spans buffer in the [`BatchSpanProcessor`](https://opentelemetry.io/docs/specs/otel/trace/sdk/#batching-processor) queue (bounded by [`MaxQueueSize`](https://pkg.go.dev/go.opentelemetry.io/otel/sdk/trace#BatchSpanProcessorOptions), default 2048). When the queue is full, **new** spans are dropped on enqueue (not oldest). The Runner detects drops via the [`otel.ErrorHandler`](https://opentelemetry.io/docs/specs/otel/error-handling/#configuring-error-handlers) and increments the `ci_telemetry_spans_dropped_total` Prometheus metric. |
+| **Post-job flush timeout** | Runner calls [`TracerProvider.Shutdown(ctx)`](https://opentelemetry.io/docs/specs/otel/trace/sdk/#shutdown) with a deadline (default: 30 seconds). Shutdown [reports whether it succeeded, failed, or timed out](https://opentelemetry.io/docs/specs/otel/trace/sdk/#shutdown). Undelivered spans are dropped and a warning is logged. |
+| **Malformed/rejected spans** | Collector returns `400 Bad Request` (a non-transient error per the [OTLP spec](https://opentelemetry.io/docs/specs/otlp/#failures-1)). The OTLP exporter does not retry; the error is reported to [`otel.ErrorHandler`](https://opentelemetry.io/docs/specs/otel/error-handling/#configuring-error-handlers). |
+| **Auth failure (401/403)** | Runner logs the error and disables telemetry export for the remainder of the job. Job proceeds normally. |
+
+**Design principles**:
+
+- **No job impact**: Telemetry failures are invisible to the job. Exit code, artifacts, and logs are unaffected.
+- **No disk I/O**: Spans are buffered in memory only. No on-disk persistence — if the Runner process crashes, buffered spans are lost. This is acceptable because telemetry gaps result in missing dashboard data, not broken pipelines.
+- **Observability of telemetry itself**: The Runner exposes Prometheus metrics for telemetry health (`ci_telemetry_spans_exported_total`, `ci_telemetry_spans_dropped_total`, `ci_telemetry_export_errors_total`), enabling operators to monitor telemetry pipeline health independently of job health.
 
 #### Step-runner telemetry integration
 
