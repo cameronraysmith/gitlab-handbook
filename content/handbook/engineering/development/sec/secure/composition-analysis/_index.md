@@ -519,6 +519,10 @@ and follow the included directions.
 - [Dependency Scanning analyzers metrics](https://10az.online.tableau.com/#/site/gitlab/workbooks/3648287/views)
 - [Multi Container Scanning metrics](https://10az.online.tableau.com/#/site/gitlab/views/PDSecMetricHub/StandardView?:iid=1)
 
+## Related resources
+
+- [List of controllers, API endpoints, Sidekiq workers and Database tables for CA team](https://gitlab-com.gitlab.io/gl-infra/platform/stage-groups-index/composition-analysis.html)
+
 ## Runbooks
 
 See our [Composition Analysis Runbooks](runbooks/) page.
