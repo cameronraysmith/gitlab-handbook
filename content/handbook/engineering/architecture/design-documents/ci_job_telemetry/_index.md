@@ -1669,6 +1669,13 @@ See [open question on ClickHouse JSON columns](#open-questions) for timeline det
 
 This section details the post-MVC phases outlined in [Scope and Phases](#post-mvc-phases).
 
+NOTE:
+Because the architecture uses a standard OTEL Collector, customers can route telemetry to their own
+OTLP-compatible backends (Datadog, Grafana Cloud, New Relic, etc.) by adding exporters to the Collector
+pipeline configuration. This requires no additional implementation — the Collector natively supports
+fan-out to multiple destinations, so GitLab's ClickHouse and a customer-configured endpoint can receive
+telemetry simultaneously.
+
 ### Phase 2: Rails integration
 
 Rails will emit spans that capture the full job lifecycle from creation to completion. The `job_lifecycle` span
