@@ -137,7 +137,7 @@ These metrics help identify problems early and assess impact without manually di
   and partially addressed by the existing [`metrics_reports` feature](https://docs.gitlab.com/ci/testing/metrics_reports/).
   This is distinct from CI Function telemetry, which uses structured APIs provided by the step-runner.
 - **In-product visualization in MVC**: The MVC focuses on data collection and Grafana dashboards;
-  in-product UI visualization in GitLab is planned for [Phase 8](#phase-8---in-product-visualization) and beyond
+  in-product UI visualization in GitLab is planned for Phase 8 and beyond
 
 ### Key definitions
 
@@ -361,8 +361,8 @@ MVC data being in ClickHouse and does not need to wait for Phase 2 or 3.
 1. **Phase 3 - Job Router integration**: Add telemetry from KAS Job Router (scheduling spans: `router_job_pending`, `router_job_routing`, `router_job_admitted`, `router_job_assigned`, `router_job_running`)
 1. **Phase 4a - Self-managed runners on GitLab.com**: Extend telemetry collection to self-managed runners reporting to GitLab.com (requires token-based auth gateway)
 1. **Phase 4b - Self-Managed and Dedicated instances**: Deploy OTEL Collector and ClickHouse for self-managed environments (Dedicated through GET/Instrumentor; Self-Managed depends on [OAK](/handbook/engineering/architecture/design-documents/selfmanaged_segmentation/))
-1. **Phase 5 - Data consumable by users**: Expose telemetry through GraphQL API and GLQL integration, enabling customers to query their own CI telemetry data. Duo AI/DAP integration comes naturally at this stage. Can start as soon as MVC data lands in ClickHouse.
-1. **Phase 6 - Alerting**: Implement aggregated metrics and baseline alerting
+1. **Phase 5 - Data consumable by users**: Aggregated metrics (MVs for p50/p95 durations, cache hit rates), GraphQL API, GLQL integration, and Duo AI/DAP. Can start as soon as MVC data lands in ClickHouse.
+1. **Phase 6 - Alerting**: Baseline alerting on metric deviations (builds on Phase 5 aggregated metrics)
 1. **Phase 7 - CI Functions DAG**: Support nested spans for CI Functions calling other functions
 1. **Phase 8 - In-product visualization**: Build GitLab UI dashboards for pipeline performance insights
 
@@ -1909,7 +1909,23 @@ Related work is tracked under the [PREP work item](https://gitlab.com/gitlab-org
 
 ### Phase 5: Data consumable by users
 
-**Goal**: Expose CI telemetry data to customers through GraphQL API and GLQL integration, enabling self-service querying. Duo AI/DAP integration comes naturally at this stage.
+**Goal**: Make CI telemetry data consumable by users and systems — aggregated metrics, GraphQL API, GLQL integration, and Duo AI/DAP. This phase can start as soon as MVC data lands in ClickHouse.
+
+#### Aggregated metrics
+
+The MVC stores raw telemetry rows, which works for ad-hoc queries but doesn't scale for
+dashboards. Pre-aggregated data in ClickHouse is needed:
+
+1. **Materialized Views**: Create ClickHouse materialized views that aggregate metrics at useful granularities:
+   - Hourly/daily cache hit rates per project
+   - p50/p95 span durations per span name and project
+
+These queries aggregate by `traversal_path` and `span_name`, making them independent of span nesting depth.
+Full trace reconstruction with span hierarchies (using `trace_id`, `span_id`, `parent_span_id`) is a separate,
+more complex use case — see [GitLab Observability Backend traces querying](https://gitlab.com/gitlab-org/opstrace/opstrace/-/blob/main/go/pkg/query-api/traces/traces.go)
+for reference patterns if this becomes a requirement.
+
+#### User-facing query layer
 
 The MVC establishes the data foundation for AI-powered CI/CD optimization. The long-term vision involves a
 three-layer integration:
@@ -1949,31 +1965,16 @@ Steps required:
 Once CI telemetry is exposed through GraphQL/GLQL, Duo agents can automatically leverage it through the existing
 `run_glql_query` tool without additional AI-specific integration work.
 
-### Phase 6: Aggregated metrics for alerting
+### Phase 6: Alerting
 
-To enable automated alerting on metric deviations (a stated goal), we'll need pre-aggregated data in ClickHouse.
-The MVC stores raw telemetry rows, which works for ad-hoc queries but doesn't scale for continuous alert evaluation.
+Builds on Phase 5's aggregated metrics to enable automated alerting on metric deviations.
 
-**Future approach**:
-
-1. **Materialized Views**: Create ClickHouse materialized views that aggregate metrics at useful granularities:
-   - Hourly/daily cache hit rates per project
-   - p50/p95 span durations per span name and project
-   - Rolling averages for trend detection
-
-1. **Baseline tables**: Store computed baselines (for example, 7-day rolling averages) that alerts can compare against
+1. **Baseline tables**: Store computed baselines (e.g. 7-day rolling averages) that alerts can compare against
 
 1. **Alert integration**: Integrate with GitLab's existing alerting infrastructure or external systems (Prometheus Alertmanager, PagerDuty) to trigger notifications when:
    - Cache hit rate drops below threshold
    - Artifact upload times exceed baseline by X%
    - New span types appear (potential misconfiguration)
-
-These alerting queries aggregate by `traversal_path` and `span_name`, making them independent of span nesting depth.
-Full trace reconstruction with span hierarchies (using `trace_id`, `span_id`, `parent_span_id`) is a separate,
-more complex use case - see [GitLab Observability Backend traces querying](https://gitlab.com/gitlab-org/opstrace/opstrace/-/blob/main/go/pkg/query-api/traces/traces.go)
-for reference patterns if this becomes a requirement.
-
-This aggregation strategy will be designed in detail when we implement the alerting goal post-MVC.
 
 ### Other future enhancements
 
