@@ -1130,10 +1130,10 @@ CI job telemetry. This is the contract between Rails and Runner:
 
 - **Presence** of `features.tracing` signals that telemetry is enabled for the job.
   When absent, the Runner skips all telemetry instrumentation.
-- **Enablement** is controlled by a project-level feature flag and the presence of a
-  configured OTEL Collector endpoint URL on the runner manager. Both conditions must be
-  true for `features.tracing` to be included. The object does not carry sampling
-  configuration (sampling is handled entirely at the [OTEL Collector level](#sampling-strategy)).
+- **Enablement** is controlled by a project-level feature flag and the availability of an
+  OTEL Collector endpoint. Both conditions must be true for `features.tracing` to be
+  included. The object does not carry sampling configuration (sampling is handled entirely
+  at the [OTEL Collector level](#sampling-strategy)).
 
 ### GitLab Runner changes
 
@@ -1146,7 +1146,7 @@ Key implementation points:
 1. **Timing collection**: Runner already tracks section start/end for trace log output; extend this to stream structured span data. The trace context (`trace_id`, `span_id`) enables future [correlation with CI job logs](#ci-job-log-correlation).
 1. **Metadata enrichment**: Add relevant context (image names, cache keys, Git parameters) from the job configuration
 1. **Graceful degradation**: Telemetry is best-effort and never affects job outcome. See [Failure handling](#failure-handling) for details.
-1. **Feature negotiation**: Runner checks for the [`features.tracing`](#key-definitions) object in the `/api/v4/jobs/request` response. When present, the Runner instruments the job using the included `trace_id` and `span_parent_id`. When absent, telemetry is skipped. Controlled by a project-level feature flag and the presence of a configured OTEL Collector endpoint on the runner manager. Runner instruments every enabled job; sampling is handled at the OTEL Collector level (see [Sampling strategy](#sampling-strategy)).
+1. **Feature negotiation**: Runner checks for the [`features.tracing`](#key-definitions) object in the `/api/v4/jobs/request` response. When present, the Runner instruments the job using the included `trace_id` and `span_parent_id`. When absent, telemetry is skipped. Controlled by a project-level feature flag and the availability of an OTEL Collector endpoint. Runner instruments every enabled job; sampling is handled at the OTEL Collector level (see [Sampling strategy](#sampling-strategy)).
 1. **CI Functions support**: As the Runner adopts CI Functions, each function becomes a streamed span
 1. **Connection lifecycle**: Stream closes gracefully after `job_execution` span is sent (after `after_script` and artifact upload)
 
@@ -2024,6 +2024,15 @@ The following questions have been resolved during design review:
 ## Open Questions
 
 The following questions (non-exhaustive) need team discussion before finalizing the design.
+
+### OTEL Collector endpoint configuration
+
+Where is the OTEL Collector endpoint URL configured? For the MVC, it is a static runner
+manager setting (environment variable or `config.toml`). However, in Phase 2 Rails itself
+becomes a telemetry producer and also needs the endpoint URL to send lifecycle spans. This
+suggests the endpoint configuration may migrate to a Rails application setting, with Rails
+optionally passing the URL to runners in `features.tracing` (removing the need for static
+runner-side configuration). To be decided before Phase 2.
 
 ### ClickHouse schema
 
