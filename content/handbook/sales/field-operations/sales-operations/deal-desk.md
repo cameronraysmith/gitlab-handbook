@@ -943,6 +943,14 @@ To learn more about the SuperSonics Billing and Subscription Management experien
   - Cost Estimate (COGS) spreadsheet (Link provided by the PS team)
   - A supporting Purchase Order (PO), or email from the Customer stating that a PO is not required for invoicing
 
+### PS Travel & Expense Process (Effective February 6th, 2026)
+
+- As all standard PS SKUs now include a reference to our online [T&E policy](https://about.gitlab.com/professional-services/skus/travel-and-expense/) directly in the online service descriptions (example: https://about.gitlab.com/professional-services/skus/cicd-workshop/). 
+- T&E is no longer required on a PS quote in order to bill T&E - this SKU has been hidden as of today. GitLab will continue to bill customers in arrears based on actual expenses from the PS team's monthly/quarterly reports (this has always been our practice)
+- All custom SOWs should include the T&E billing language - this is up to the PS engagement manager to manage when drafting the SOW.
+- Exceptions: if a customer requires the T&E SKU on an Order Form for PO purposes when selling standard packaged SKUs (not a custom SOW that includes the T&E amount), please use the "Request Support" workflow on the Opportunity Object to create a case for Deal Desk. Deal Desk will edit the Order Form to include the following language: "For purposes of this Order Form, a Travel and Expense (T&E) budget of [$X,XXX.00] is included and should be reflected in the Customer's corresponding Purchase Order. Additional terms governing travel and expenses are available at: https://about.gitlab.com/professional-services/skus/travel-and-expense/"
+- To avoid this manual lift in the future, Professional Services is working cross-functionally with the QTC teams to create a new Travel & Expense Budget SKU with the correct quoting and billing settings. 
+
 ### My Customer Bought the wrong Product
 
 If a deal was booked with SaaS but the customer wanted Self Managed (vice versa), you will need to build an Add On Opp and Amendment quote to make the change to the subscription.
