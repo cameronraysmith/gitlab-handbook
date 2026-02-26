@@ -85,14 +85,6 @@ Resources that every GitLab partner should be familiar with.
 
 Information about what GitLab is and how it compares to other DevSecOps solutions on the market.
 
-* [**What is GitLab? YouTube video**](https://www.youtube.com/watch?v=0pOvg8QkKiw)
-
-  High level overview video of GitLab.
-
-* [**GitLab Duo YouTube video**](https://youtu.be/DQH_ragSAvs)
-
-  High level overview video of GitLab's collection of AI features, [GitLab Duo](https://about.gitlab.com/gitlab-duo/).
-
 * **GitLab Overview for Partners**
 
   Assets from a 1-hour-long training session delivered on 2024-12-13.
@@ -102,6 +94,12 @@ Information about what GitLab is and how it compares to other DevSecOps solution
   * [Video recording](https://partners.gitlab.com/prm/api/objects/v1/asset/f1ieucalmjef/_view)
 
   * [Slide deck](https://partners.gitlab.com/prm/api/objects/v1/asset/jemg8nqkecvc/_view)
+
+* **GitLab Duo Agent Platform for Partners**
+
+  You can find all necessary information about GitLab's agentic AI platform on [this site of the Partner Portal](https://partners.gitlab.com/px/-/gitlab-duo).
+
+  For a multi-chapter slide deck that you can use to both enable yourself and your customers, search for "GitLab Duo Agent Platform for Partners" on that site.
 
 ## 3. Selling GitLab
 
@@ -167,8 +165,6 @@ Get a deeper technical understanding of GitLab in order to be able to execute an
   * Use SaaS to do demos, because it's an always stable environment.
 
   * Use self-managed to learn how to install and operate a GitLab instance, because you'll have full admin access there. For setting up a self-managed GitLab instance, please refer to [this section](/handbook/resellers/partner-enablement/partner-implementation-services/#implementing-a-gitlab-instance) of our Partner Implementation Services Handbook page.
-
-  * **Warning:** Duo Enterprise NFR licenses are 5 seats/partner IN TOTAL. This means you have to decide when requesting them about how you would like to distribute those seats amongst your SaaS and self-managed NFR licenses. We generally recommend going with something like 3 for SaaS and 2 for self-managed (or the other way around), so you can use it for demoing (SaaS) as well as testing [self-hosted model](https://docs.gitlab.com/administration/gitlab_duo_self_hosted/) installations and other admin tasks (self-managed).
 
 * In order to have a standardized level of technical expertise in your organization, each technical team member of our partners is advised to get the **GitLab Professional Services Engineer (PSE) accreditation**.
 
