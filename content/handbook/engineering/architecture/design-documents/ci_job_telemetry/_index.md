@@ -134,7 +134,8 @@ These metrics help identify problems early and assess impact without manually di
 - **User-level telemetry**: Custom metrics from arbitrary user scripts (test coverage, custom timings) are out of scope
   and partially addressed by the existing [`metrics_reports` feature](https://docs.gitlab.com/ci/testing/metrics_reports/).
   This is distinct from CI Function telemetry, which uses structured APIs provided by the step-runner.
-- **In-product visualization**: Initial delivery focuses on data collection; UI dashboards in GitLab are post-MVC scope
+- **In-product visualization in MVC**: The MVC focuses on data collection and Grafana dashboards;
+  in-product UI visualization in GitLab is planned for [Phase 7](#phase-7---in-product-visualization) and beyond
 
 ### Key definitions
 
@@ -210,11 +211,11 @@ sequenceDiagram
     Runner->>Collector: OTLP: ... more spans
     Runner->>Collector: OTLP: job_execution span (end)
 
-    Note over JR,Collector: Job Router pushes directly (Phase 2)
-    JR->>Collector: OTLP + workload identity: job_pending, job_routing, job_assigned spans
-
-    Note over Rails,Collector: Rails pushes directly (Phase 3)
+    Note over Rails,Collector: Rails pushes directly (Phase 2)
     Rails->>Collector: OTLP + workload identity: job_lifecycle, job_queued spans
+
+    Note over JR,Collector: Job Router pushes directly (Phase 3)
+    JR->>Collector: OTLP + workload identity: job_pending, job_routing, job_assigned spans
 
     Collector->>CH: Insert into otel_traces
 ```
@@ -282,8 +283,8 @@ keeping the job payload simple and avoiding coupling between the Rails API
 and the telemetry infrastructure topology.
 
 - **Runner** (MVC): Pushes CI Function spans (prepare, pull_image, get_sources, etc.)
-- **Job Router** (Phase 2): Pushes job routing spans (pending → routing → admitted → assigned → running)
-- **Rails** (Phase 3): Pushes job lifecycle spans (`job_lifecycle`, `job_queued` for queue time)
+- **Rails** (Phase 2): Pushes job lifecycle spans (`job_lifecycle`, `job_queued` for queue time) — prioritized because it covers bridge jobs and external jobs out-of-the-box, giving customers a more complete pipeline picture
+- **Job Router** (Phase 3): Pushes job routing spans (pending → routing → admitted → assigned → running)
 
 **Why direct push** (vs. routing through a single proxy like KAS):
 
@@ -331,8 +332,8 @@ The MVC focuses on establishing the core telemetry pipeline for GitLab.com:
 
 **MVC explicitly excludes**:
 
-- Job Router telemetry (KAS spans) - Phase 2
-- Rails job lifecycle spans - Phase 3
+- Rails job lifecycle spans - Phase 2
+- Job Router telemetry (KAS spans) - Phase 3
 - Self-managed runners reporting to GitLab.com - Phase 4a
 - Self-Managed and Dedicated instance deployment - Phase 4b
 - In-product UI visualization
@@ -342,8 +343,8 @@ The MVC focuses on establishing the core telemetry pipeline for GitLab.com:
 
 ### Post-MVC phases
 
-1. **Phase 2 - Job Router integration**: Add telemetry from KAS Job Router (scheduling spans: `job_pending`, `job_routing`, `job_admitted`, `job_assigned`, `job_running`)
-1. **Phase 3 - Rails integration**: Add job lifecycle spans from Rails (`job_lifecycle`, `job_queued` for queue time, wrap-up processing)
+1. **Phase 2 - Rails integration**: Add job lifecycle spans from Rails (`job_lifecycle`, `job_queued` for queue time, wrap-up processing) — prioritized over Job Router because Rails lifecycle spans cover bridge jobs and external jobs out-of-the-box, giving customers a more complete picture of their pipeline
+1. **Phase 3 - Job Router integration**: Add telemetry from KAS Job Router (scheduling spans: `job_pending`, `job_routing`, `job_admitted`, `job_assigned`, `job_running`)
 1. **Phase 4a - Self-managed runners on GitLab.com**: Extend telemetry collection to self-managed runners reporting to GitLab.com (requires token-based auth gateway)
 1. **Phase 4b - Self-Managed and Dedicated instances**: Deploy OTEL Collector and ClickHouse for self-managed environments (Dedicated through GET/Instrumentor; Self-Managed depends on [OAK](/handbook/engineering/architecture/design-documents/selfmanaged_segmentation/))
 1. **Phase 5 - Alerting**: Implement aggregated metrics and baseline alerting
@@ -362,8 +363,8 @@ This initiative requires coordination across multiple teams. MVC work items can 
 | **CI Platform** (Verify)         | [Rails auth endpoint](#token-based-authentication-gateway) (`POST /api/v4/internal/ci/telemetry/auth`)                                                                    | Post-MVC     | Not started (~1 week)    |
 | **Observability**                | ClickHouse instance hosting for `otel_traces` and `ci_job_telemetry_traces` tables on the [Observability ClickHouse instance](https://gitlab.com/gitlab-com/gl-infra/observability/clickhouse-cloud/-/merge_requests/102) | Yes (MVC)    | Coordination needed      |
 | **CI Platform** (Verify)         | ClickHouse schema: `otel_traces` table + `ci_job_telemetry_traces` Materialized View ([ClickStack schema pattern](#clickhouse-schema)) | Yes (MVC)    | Not started              |
-| **Runner Core** (Verify)         | [Job Router telemetry integration](#phase-2-job-router-telemetry)                                                                                                       | No (Phase 2) | Future                   |
-| **Pipeline Execution** (Verify)  | [Rails job lifecycle telemetry](#phase-3-rails-integration)                                                                                                             | No (Phase 3) | Future                   |
+| **Pipeline Execution** (Verify)  | [Rails job lifecycle telemetry](#phase-2-rails-integration)                                                                                                             | No (Phase 2) | Future                   |
+| **Runner Core** (Verify)         | [Job Router telemetry integration](#phase-3-job-router-telemetry)                                                                                                       | No (Phase 3) | Future                   |
 | **Observability**                | OTEL Collector deployment and management ([collaboration path](#relationship-to-gitlab-observability)); potential integration with GitLab Observability tracing infrastructure | Yes (MVC)    | Coordination needed      |
 | **Distribution**                 | [Self-Managed/Dedicated packaging](#phase-4b-self-managed-and-dedicated-instances)                                                                                      | No (Phase 4b) | Future                   |
 
@@ -427,7 +428,7 @@ See [pricing calculator](https://clickhouse.com/pricing?plan=enterprise&provider
 
 Each telemetry source uses a standard OTEL exporter to push spans to the OTEL Collector endpoint.
 For MVC (GitLab.com), runners authenticate via OIDC directly to the Collector — no custom auth gateway
-is needed. For MVC, only Runner telemetry is in scope; Job Router telemetry is Phase 2.
+is needed. For MVC, only Runner telemetry is in scope; Rails lifecycle spans are Phase 2 and Job Router telemetry is Phase 3.
 
 The Runner uses the OpenTelemetry Go SDK (`go.opentelemetry.io/otel`) to create spans and export them
 through OTLP/HTTP or OTLP/gRPC. The OTEL SDK handles batching (default: 5-second intervals or max span count,
@@ -1073,8 +1074,8 @@ NOTE:
 Spans are streamed when they **complete** (with full duration), not at start and end.
 This diagram shows the MVC scenario (Runner telemetry only). Post-MVC phases will add:
 
-- **Phase 2**: Job Router (KAS) spans (`job_pending`, `job_routing`, `job_admitted`, `job_assigned`, `job_running`)
-- **Phase 3**: Rails job lifecycle span wrapping the entire job duration
+- **Phase 2**: Rails job lifecycle span wrapping the entire job duration
+- **Phase 3**: Job Router (KAS) spans (`job_pending`, `job_routing`, `job_admitted`, `job_assigned`, `job_running`)
 
 ### Job payload changes {#job-payload-changes-feature-negotiation--trace-context}
 
@@ -1397,7 +1398,7 @@ rather than compete with it:
    can emit traces into the same table, with their own Materialized Views for domain-specific queries.
 3. **Rails tracing via LabKit**: The Observability team is adding OTEL trace collection to Rails through
    [LabKit](https://gitlab.com/gitlab-org/ruby/gems/labkit-ruby/-/merge_requests/228) (@hmerscher).
-   Phase 3 (Rails lifecycle spans) should build on this work rather than introducing separate instrumentation.
+   Phase 2 (Rails lifecycle spans) should build on this work rather than introducing separate instrumentation.
    Past attempts at Rails tracing have stumbled on data volume and instrumentation overhead, so careful
    sampling configuration will be essential.
 4. **No duplicate visualization**: For the MVC, CI telemetry is consumed through Grafana dashboards querying
@@ -1664,29 +1665,12 @@ See [open question on ClickHouse JSON columns](#open-questions) for timeline det
 
 This section details the post-MVC phases outlined in [Scope and Phases](#post-mvc-phases).
 
-### Phase 2: Job Router telemetry
-
-The [Job Router](/handbook/engineering/architecture/design-documents/runner_job_router/) (KAS Job Router Module)
-pushes its own spans directly to the telemetry backend through the authentication gateway, using the same pattern as Runner.
-
-Job Router spans would capture the [job state transitions](/handbook/engineering/architecture/design-documents/runner_job_router/#phase-3-full-job-orchestration):
-
-- `job_pending`: Time waiting in queue
-- `job_routing`: Capability fingerprint matching and runner selection
-- `job_admitted`: Admission controller processing (instance → group → project)
-- `job_assigned`: Final assignment to specific runner
-- `job_running`: Duration of Runner execution phase
-
-Since the Job Router runs in trusted infrastructure, it has direct access to the OTEL Collector. Service-scoped authentication may be sufficient for this trusted component.
-
-**Open question**: Should the `job_running` Job Router span be the parent of the Runner's `job_execution` span? This would
-create a clear hierarchy where Job Router spans wrap Runner spans. Job Router passes its `span_id` to the
-Runner as the `span_parent_id` in the `features.tracing` payload.
-
-### Phase 3: Rails integration
+### Phase 2: Rails integration
 
 Rails will emit spans that capture the full job lifecycle from creation to completion. The `job_lifecycle` span
 becomes the [job span](#key-definitions), re-parenting Runner and Job Router spans as children.
+This phase is prioritized over Job Router telemetry because Rails lifecycle spans cover bridge jobs and
+external jobs out-of-the-box, giving customers a more complete picture of their pipeline.
 
 **Rails spans**:
 
@@ -1711,6 +1695,25 @@ all spans in the pipeline share the same [Trace ID](#key-definitions).
 > **Note**: Past attempts at adding tracing to Rails have stumbled on data volume and instrumentation overhead.
 > [Sampling](https://opentelemetry.io/docs/concepts/sampling/) will be essential — starting with a low
 > probabilistic sampling rate and increasing it based on observed overhead and storage costs.
+
+### Phase 3: Job Router telemetry
+
+The [Job Router](/handbook/engineering/architecture/design-documents/runner_job_router/) (KAS Job Router Module)
+pushes its own spans directly to the telemetry backend through the authentication gateway, using the same pattern as Runner.
+
+Job Router spans would capture the [job state transitions](/handbook/engineering/architecture/design-documents/runner_job_router/#phase-3-full-job-orchestration):
+
+- `job_pending`: Time waiting in queue
+- `job_routing`: Capability fingerprint matching and runner selection
+- `job_admitted`: Admission controller processing (instance → group → project)
+- `job_assigned`: Final assignment to specific runner
+- `job_running`: Duration of Runner execution phase
+
+Since the Job Router runs in trusted infrastructure, it has direct access to the OTEL Collector. Service-scoped authentication may be sufficient for this trusted component.
+
+**Open question**: Should the `job_running` Job Router span be the parent of the Runner's `job_execution` span? This would
+create a clear hierarchy where Job Router spans wrap Runner spans. Job Router passes its `span_id` to the
+Runner as the `span_parent_id` in the `features.tracing` payload.
 
 ### Phase 4: Beyond GitLab.com hosted runners
 
