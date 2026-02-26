@@ -576,12 +576,12 @@ content/handbook/people-group/time-off-and-absence/ @amccrank @dparsonage @vanes
 ^[security]
 /content/handbook/security/ @joshlemos @jlongo_gitlab @juliedavila @cibericua @jdicken
 /content/handbook/security/corporate/ @smanzuik @dzhu-gl
-/content/handbook/security/corporate/systems/okta/ @gitlab-com/gl-security/identity @smanzuik
-/content/handbook/security/corporate/systems/google/ @gitlab-com/gl-security/identity @smanzuik
-/content/handbook/security/corporate/systems/lumos/ @gitlab-com/gl-security/identity @smanzuik
-/content/handbook/security/corporate/systems/slack/ @gitlab-com/gl-security/identity @smanzuik
+/content/handbook/security/corporate/systems/okta/ @gitlab-com/gl-security/corp/identity @smanzuik @dzhu-gl
+/content/handbook/security/corporate/systems/google/ @gitlab-com/gl-security/corp/identity @smanzuik @dzhu-gl
+/content/handbook/security/corporate/systems/lumos/ @gitlab-com/gl-security/corp/identity @smanzuik @dzhu-gl
+/content/handbook/security/corporate/systems/slack/ @gitlab-com/gl-security/corp/identity @smanzuik @dzhu-gl
 /content/handbook/security/customer-support-operations/ @jcolyer @dtragjasi
-/content/handbook/security/identity/ @gitlab-com/gl-security/identity
+/content/handbook/security/identity/ @gitlab-com/gl-security/corp/identity @smanzuik @dzhu-gl
 /content/handbook/security/product-security/ @juliedavila
 /content/handbook/security/product-security/infrastructure-security/ @jacobjernigan
 /content/handbook/security/product-security/data-security/ @jacobjernigan @boconnor @jcamgl
