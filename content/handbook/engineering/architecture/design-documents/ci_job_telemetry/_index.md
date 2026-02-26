@@ -510,7 +510,7 @@ is a span with:
 
 - **Span name**: The function name (for example, `pull_image`, `restore_cache`)
 - **Trace ID**: The pipeline's [Trace ID](#key-definitions) (shared across all jobs in the pipeline)
-- **Span ID**: Derived deterministically from job context (for example, hash of `job_id + span_name + start_time`) to ensure uniqueness for each span
+- **Span ID**: Randomly generated 16-byte ID by the [OpenTelemetry SDK](https://opentelemetry.io/docs/specs/otel/trace/sdk/#id-generators), ensuring uniqueness even for parallel spans with the same name (e.g., multiple concurrent `download_artifact` spans)
 - **Parent span ID**: The parent span's ID (for example, CI Function spans reference `job_execution` as parent)
 - **Timestamps**: `start_time` and `end_time` as OTLP timestamps (see [Open Question: Clock synchronization](#open-questions))
 - **Status**: Uses the standard OTLP `StatusCode` (`STATUS_CODE_OK`, `STATUS_CODE_ERROR`, `STATUS_CODE_UNSET`) and `StatusMessage` (error details for failed operations)
