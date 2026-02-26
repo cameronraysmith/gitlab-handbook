@@ -135,7 +135,7 @@ These metrics help identify problems early and assess impact without manually di
   and partially addressed by the existing [`metrics_reports` feature](https://docs.gitlab.com/ci/testing/metrics_reports/).
   This is distinct from CI Function telemetry, which uses structured APIs provided by the step-runner.
 - **In-product visualization in MVC**: The MVC focuses on data collection and Grafana dashboards;
-  in-product UI visualization in GitLab is planned for [Phase 7](#phase-7---in-product-visualization) and beyond
+  in-product UI visualization in GitLab is planned for [Phase 8](#phase-8---in-product-visualization) and beyond
 
 ### Key definitions
 
@@ -347,10 +347,10 @@ The MVC focuses on establishing the core telemetry pipeline for GitLab.com:
 1. **Phase 3 - Job Router integration**: Add telemetry from KAS Job Router (scheduling spans: `router_job_pending`, `router_job_routing`, `router_job_admitted`, `router_job_assigned`, `router_job_running`)
 1. **Phase 4a - Self-managed runners on GitLab.com**: Extend telemetry collection to self-managed runners reporting to GitLab.com (requires token-based auth gateway)
 1. **Phase 4b - Self-Managed and Dedicated instances**: Deploy OTEL Collector and ClickHouse for self-managed environments (Dedicated through GET/Instrumentor; Self-Managed depends on [OAK](/handbook/engineering/architecture/design-documents/selfmanaged_segmentation/))
-1. **Phase 5 - Alerting**: Implement aggregated metrics and baseline alerting
-1. **Phase 6 - CI Functions DAG**: Support nested spans for CI Functions calling other functions
-1. **Phase 7 - In-product visualization**: Build GitLab UI dashboards for pipeline performance insights
-1. **Phase 8 - AI agent integration**: Expose telemetry through GraphQL/GLQL for GitLab Duo integration
+1. **Phase 5 - Data consumable by users**: Expose telemetry through GraphQL API and GLQL integration, enabling customers to query their own CI telemetry data. Duo AI/DAP integration comes naturally at this stage.
+1. **Phase 6 - Alerting**: Implement aggregated metrics and baseline alerting
+1. **Phase 7 - CI Functions DAG**: Support nested spans for CI Functions calling other functions
+1. **Phase 8 - In-product visualization**: Build GitLab UI dashboards for pipeline performance insights
 
 ## Cross-Team Dependencies
 
@@ -1862,7 +1862,49 @@ header, avoiding repeated auth requests during a telemetry session.
 
 Related work is tracked under the [PREP work item](https://gitlab.com/gitlab-org/architecture/readiness/-/work_items/13).
 
-### Phase 5: Aggregated metrics for alerting
+### Phase 5: Data consumable by users
+
+**Goal**: Expose CI telemetry data to customers through GraphQL API and GLQL integration, enabling self-service querying. Duo AI/DAP integration comes naturally at this stage.
+
+The MVC establishes the data foundation for AI-powered CI/CD optimization. The long-term vision involves a
+three-layer integration:
+
+1. **GraphQL API**: Expose aggregated telemetry metrics through GraphQL queries (for example, average artifact fetch duration,
+   cache hit rates by project, slowest build stages). This provides a structured, permission-aware interface to
+   ClickHouse telemetry data.
+
+2. **GLQL integration**: Make telemetry metrics queryable through [GitLab Query Language (GLQL)](https://docs.gitlab.com/api/glql/).
+   [GLQL compiles to GraphQL](/handbook/engineering/architecture/design-documents/glql/) queries, enabling users and
+   AI agents to query CI telemetry without writing raw SQL. GLQL is currently Work Item-centric, but its
+   [extensibility roadmap](/handbook/engineering/architecture/design-documents/glql/#key-extensibility-features) includes
+   expanding to "CI/CD pipelines, deployment histories, user activity" - CI telemetry fits naturally into this vision.
+
+3. **Duo Agent Platform**: Leverage GLQL through the [`run_glql_query` tool](https://gitlab.com/gitlab-org/modelops/applied-ml/code-suggestions/ai-assist/-/blob/main/duo_workflow_service/tools/run_glql_query.py)
+   to enable AI-powered CI/CD analysis and recommendations. Adding CI telemetry to the GLQL schema makes it automatically
+   available to [foundational agents](https://docs.gitlab.com/user/duo_agent_platform/agents/foundational_agents/).
+
+**Example use cases**:
+
+- *"Why is my pipeline slow?"* → Duo queries telemetry to identify the slowest stages and suggests optimizations
+- *"How can I improve my cache hit rate?"* → Duo analyzes cache patterns and recommends key adjustments
+- *"What changed since last week?"* → Duo compares telemetry across time ranges to identify regressions
+- *"Which projects have the worst artifact upload times?"* → Duo aggregates across projects for organizational insights
+
+**Implementation path**:
+
+The integration follows the existing DAP architecture:
+`DAP → run_glql_query tool → GLQL API (POST /api/v4/glql) → GLQL compiler → GraphQL → GitLab data`
+
+Steps required:
+
+1. Extend the GraphQL schema with CI telemetry types and resolvers that query ClickHouse
+2. Add GLQL syntax support for telemetry queries
+3. Coordinate with the Analytics and AI teams on query patterns
+
+Once CI telemetry is exposed through GraphQL/GLQL, Duo agents can automatically leverage it through the existing
+`run_glql_query` tool without additional AI-specific integration work.
+
+### Phase 6: Aggregated metrics for alerting
 
 To enable automated alerting on metric deviations (a stated goal), we'll need pre-aggregated data in ClickHouse.
 The MVC stores raw telemetry rows, which works for ad-hoc queries but doesn't scale for continuous alert evaluation.
@@ -1915,48 +1957,6 @@ This would enable:
 - **Cross-signal queries**: "Show me logs for all failed `upload_artifacts` spans in this project"
 
 This correlation is a natural extension once CI job logs are ingested into an OTLP-compatible system.
-
-### Phase 8: AI agent integration
-
-**Goal**: Enable GitLab Duo to provide intelligent CI/CD insights using telemetry data.
-
-The MVC establishes the data foundation for AI-powered CI/CD optimization. The long-term vision involves a
-three-layer integration:
-
-1. **GraphQL API**: Expose aggregated telemetry metrics through GraphQL queries (for example, average artifact fetch duration,
-   cache hit rates by project, slowest build stages). This provides a structured, permission-aware interface to
-   ClickHouse telemetry data.
-
-2. **GLQL integration**: Make telemetry metrics queryable through [GitLab Query Language (GLQL)](https://docs.gitlab.com/api/glql/).
-   [GLQL compiles to GraphQL](/handbook/engineering/architecture/design-documents/glql/) queries, enabling users and
-   AI agents to query CI telemetry without writing raw SQL. GLQL is currently Work Item-centric, but its
-   [extensibility roadmap](/handbook/engineering/architecture/design-documents/glql/#key-extensibility-features) includes
-   expanding to "CI/CD pipelines, deployment histories, user activity" - CI telemetry fits naturally into this vision.
-
-3. **Duo Agent Platform**: Leverage GLQL through the [`run_glql_query` tool](https://gitlab.com/gitlab-org/modelops/applied-ml/code-suggestions/ai-assist/-/blob/main/duo_workflow_service/tools/run_glql_query.py)
-   to enable AI-powered CI/CD analysis and recommendations. Adding CI telemetry to the GLQL schema makes it automatically
-   available to [foundational agents](https://docs.gitlab.com/user/duo_agent_platform/agents/foundational_agents/).
-
-**Example use cases**:
-
-- *"Why is my pipeline slow?"* → Duo queries telemetry to identify the slowest stages and suggests optimizations
-- *"How can I improve my cache hit rate?"* → Duo analyzes cache patterns and recommends key adjustments
-- *"What changed since last week?"* → Duo compares telemetry across time ranges to identify regressions
-- *"Which projects have the worst artifact upload times?"* → Duo aggregates across projects for organizational insights
-
-**Implementation path**:
-
-The integration follows the existing DAP architecture:
-`DAP → run_glql_query tool → GLQL API (POST /api/v4/glql) → GLQL compiler → GraphQL → GitLab data`
-
-Steps required:
-
-1. Extend the GraphQL schema with CI telemetry types and resolvers that query ClickHouse
-2. Add GLQL syntax support for telemetry queries
-3. Coordinate with the Analytics and AI teams on query patterns
-
-Once CI telemetry is exposed through GraphQL/GLQL, Duo agents can automatically leverage it through the existing
-`run_glql_query` tool without additional AI-specific integration work.
 
 ## Design Decisions
 
@@ -2181,9 +2181,9 @@ The following questions (non-exhaustive) need team discussion before finalizing 
    - Accept that clock drift may cause visual oddities in trace UIs
    - Leverage backend clock skew adjusters
 
-1. **Phase 8 - AI agent integration**:
-   - Added new phase for GitLab Duo integration through DAP → `run_glql_query` → GLQL API → GraphQL pipeline
-   - Documented example use cases (pipeline optimization, cache analysis, regression detection)
+1. **Phase 5 - Data consumable by users** (previously Phase 8 - AI agent integration):
+   - Moved earlier per reviewer feedback — users need to query their data as soon as they produce it
+   - Covers GraphQL API, GLQL integration, and Duo AI/DAP as a natural consumer
    - Referenced GLQL architecture and Duo Agent Platform foundational agents
 
 1. **Expanded Alternative Solutions** (per @ash2k feedback):
