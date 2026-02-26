@@ -51,6 +51,8 @@ We need to proactively identify languages, testing questions and teams with them
 
 We need to make sure the customer has gone through the AI hands-on [workshop](/handbook/solutions-architects/tools-and-resources/workshop/) to have a great experience with AI POV. We also recommend building a [Customer Success Plan](/handbook/solutions-architects/sa-practices/customer-success-plan/) and getting agreement from your customer before the POV start.
 
+Ensure all [SA Rules of Engagement](/handbook/solutions-architects/rules-of-engagement/) prerequisites are met (Stage 2+, MEDDPPICC populated, Champion engaged). For general POV guidance including qualification criteria, SFDC tracking, and approval processes, see the [POV parent page](/handbook/solutions-architects/tools-and-resources/pov/).
+
 ### Input to the POV
 
 - Example Customer [template1](https://docs.google.com/presentation/d/1m1u65qa8oj0_hHTklnhWAjyHxR8euQ14/edit?usp=sharing&ouid=113388956697042742039&rtpof=true&sd=true)
@@ -202,7 +204,30 @@ DAP customer trials use **evaluation credits**, not seat-based licenses like Duo
 2. Conduct thorough [discovery](#dap-trial-discovery-questions) to identify high-value use cases
 3. Complete the DAP Trial Evaluation Plan with the customer (required for credit approval)
 
-DAP customer trials are only available to **existing customers** with an active subscription. Prospects cannot leverage trial credits ([see tracking work item](https://gitlab.com/groups/gitlab-org/-/work_items/20168)).
+DAP customer trials are only available to **existing customers** with an active subscription. Prospects cannot receive evaluation credits ([see tracking work item](https://gitlab.com/groups/gitlab-org/-/work_items/20168)) but can access a self-serve Ultimate trial with included credits.
+
+#### Trial eligibility quick reference
+
+Before requesting evaluation credits, verify the customer's eligibility path:
+
+| Customer Type | Trial Path | Key Constraints |
+|---|---|---|
+| **Prospect / Free (SaaS)** | Self-serve Ultimate trial + 24 credits/user | 100 user cap, 30 days, no extensions |
+| **Prospect / Free (Self-Managed)** | Self-serve Ultimate trial + 24 credits/user | Requires 18.9+, no user cap on Self-Managed |
+| **Existing Paid (Premium/Ultimate)** | Evaluation credits through [Fulfillment request](https://gitlab.com/gitlab-org/fulfillment/meta/-/issues/new?description_template=trial_credit_requests&issue%5Btitle%5D=%5BA-XXXXXX%5D%20%5BSubscription%20Name%5D,%20%5BCustomer%20Name%5D,%20%5BTotal%20Credits%20Requested%5D,%20%5BDate%20Requested%20For%5D) | One-time only, must not be opted into on-demand billing, cloud licensing required |
+| **Dedicated** | Same as existing paid | Must be on **18.8.4+** — wait until Feb 18 maintenance window before requesting trials |
+| **Air-gapped / Offline License** | NOT eligible for credit trials | Seat-based DAP self-hosted through $0 Deal Desk order + leadership approval |
+| **OSS / EDU / Startup** | NOT eligible | — |
+| **Dedicated for Government** | NOT eligible | — |
+| **GitLab Duo with Amazon Q** | NOT eligible | — |
+
+{{% alert title="Dedicated customers: timing matters" color="warning" %}}
+Dedicated instances receive updates on a delayed schedule. Ensure your Dedicated customer is on **18.8.4+** before allocating trial credits. The February 18 maintenance window is the earliest most Dedicated instances will receive the required patch. Confirm patch status before submitting a credit request.
+{{% /alert %}}
+
+{{% alert title="Credits are one-time only" color="warning" %}}
+Evaluation credits can only be issued **once** per subscription — no extensions, no re-issuing. In specific circumstances, a second trial may be approved with CXO approval. Ensure the customer is fully prepared and has completed the [DAP Trial Evaluation Plan](#dap-trial-evaluation-plan) before requesting credits.
+{{% /alert %}}
 
 #### Key constraints
 
@@ -212,6 +237,33 @@ DAP customer trials are only available to **existing customers** with an active 
 | Maximum users | 100 | More than this is unmanageable and risks "unused credits" perception |
 | Credits per user | 100 | Sufficient to demonstrate value without overcommitment |
 
+#### Credit consumption reality check
+
+There is no fixed "credits per task" — consumption varies by flow complexity, number of tool calls, and the LLM model used. Set this expectation with customers early.
+
+This [Metric: LLM Call Efficiency Dashboard](https://10az.online.tableau.com/#/site/gitlab/views/DuoAgentPlatformMonetizationMetrics/DuoAgentPlatformMonetizationInsights?:iid=1) allows LLM calls per task to be seen by selecting Flow Type and then looking at Average, which will give you an approximation of GitLab Credit consumption if you take that LLM Call count and divide it by the [credit multipliers](https://docs.gitlab.com/subscriptions/gitlab_credits/#models).
+
+These are medians — individual invocations can vary significantly based on prompt complexity, context size, and model used.
+
+The above dashboard's Tokens per Flow Histogram allows you to dig into credit consumption averages based on token consumption per flow.
+
+**Key billing behaviors:**
+
+- **Failed requests do NOT consume credits** — whether in trials or normal usage
+- **Billing latency: ~90 minutes** — there is up to a 90-minute delay between credit consumption and access cutoff. During this window, flows may complete even after credits are depleted
+- If the customer has **not** accepted on-demand billing, they will **not** be charged for small overages during this latency period
+- If the customer **has** accepted on-demand billing, they will be charged for any overage beyond included credits, including during the latency window
+- GitLab is working to reduce this latency over time
+
+**Credit consumption hierarchy** (consumed in this order):
+
+1. **Included Credits** — per-user basis, refresh monthly (Premium: 12/user, Ultimate: 24/user)
+2. **Monthly Commitment Pool** — shared org-wide, refresh monthly
+3. **Monthly Credit Waivers** — free buffer, shared, refresh monthly (if applicable)
+4. **On-Demand Credits** — pay-as-you-go at $1/credit
+
+Direct customers to the [Prompt Library](https://about.gitlab.com/gitlab-duo/prompt-library/) for use case examples that help them get the most value from their credits.
+
 #### 8-step trial process
 
 1. Deliver an [AI Strategy Workshop](https://docs.google.com/presentation/d/11rZCDA7BZaiSA9tEvblpRdYSYZVRmdwiriVlsEdqd-A/edit?slide=id.g3b4cfe06b69_7_1642#slide=id.g3b4cfe06b69_7_1642) pre-trial (as needed). Use output (value stream bottlenecks, identified use cases, sizing, adoption plan) as input to the trial.
@@ -219,9 +271,32 @@ DAP customer trials are only available to **existing customers** with an active 
 3. Complete the [DAP Trial Evaluation Plan](#dap-trial-evaluation-plan) with your customer.
 4. Work with your AE to [submit a fulfillment trial request](https://gitlab.com/gitlab-org/fulfillment/meta/-/issues/new?description_template=trial_credit_requests&issue%5Btitle%5D=%5BA-XXXXXX%5D%20%5BSubscription%20Name%5D,%20%5BCustomer%20Name%5D,%20%5BTotal%20Credits%20Requested%5D,%20%5BDate%20Requested%20For%5D). If an AI Strategy Workshop was conducted, include it with your request.
 5. Lead [four 60-minute weekly working sessions](https://docs.google.com/presentation/d/1VW2xdRVoW-KkIBRFLqIhMccARKVtSpvew7n_tJZvc9Y/edit?slide=id.g3bccdb4fbbe_0_0#slide=id.g3bccdb4fbbe_0_0) with all trial participants. Dedicate high-energy time to evangelize, train, and support the customer throughout the 30-day trial.
-6. Conduct cadenced status checks outside the working sessions to maintain urgency (as needed). Provide hands-on support via a dedicated Slack channel.
+6. Conduct cadenced status checks outside the working sessions to maintain urgency (as needed). Provide hands-on support through a dedicated Slack channel.
 7. Send the [DAP Trial Survey](#dap-trial-survey) at the midpoint and conclusion of the trial.
 8. Submit the [DAP Evaluation Form](https://docs.google.com/forms/d/e/1FAIpQLSfbJeY_dDVsFz2F8cmww3VlHtzVWEymIueXEDQcY3qabaxEDg/viewform) at the conclusion. Assist the customer in sizing and securing budget for company-wide adoption.
+
+#### Trial credit approval thresholds
+
+Rely on the [Fulfilmment Issue Request Process's table](https://gitlab.com/gitlab-org/fulfillment/meta/-/issues/new?description_template=trial_credit_requests) for Trial Credit approval requirements.
+
+**Request process:**
+
+1. Validate subscription details (cloud licensing, not opted into on-demand billing)
+2. Create an issue under the [Fulfillment epic](https://gitlab.com/gitlab-org/fulfillment/meta/-/issues/new?description_template=trial_credit_requests&issue%5Btitle%5D=%5BA-XXXXXX%5D%20%5BSubscription%20Name%5D,%20%5BCustomer%20Name%5D,%20%5BTotal%20Credits%20Requested%5D,%20%5BDate%20Requested%20For%5D)
+3. Post the issue link to `#trial-credits-requests` in Slack — this channel automatically tags the appropriate approvers
+4. **SLA: 1 business day** after approval, the Fulfillment team processes the request
+
+Any account team member can submit the request, but **SAs should always be engaged** in trial planning.
+
+{{% alert title="On-demand billing: the #1 field pain point" color="warning" %}}
+**Understand this before any billing conversation with customers.**
+
+- Customers with a Monthly Commitment **must still accept on-demand billing terms** as part of the purchase flow
+- Consumption Controls will be shared in the [DAP Governance - Q1 epic](https://gitlab.com/groups/gitlab-operating-model/-/work_items/744)
+- If a customer accepted on-demand billing to self-start a trial and wants to undo it, you can communicate that GitLab is working on a solution
+
+**What to tell customers:** Monthly commitment pricing provides significant cost savings (up to 30% vs on-demand at $1/credit). On-demand billing is a safety net ensuring uninterrupted service — it only activates after included credits, committed credits, and any waiver credits are exhausted. Usage caps are on the roadmap (targeting 18.11) to provide additional spend controls.
+{{% /alert %}}
 
 **Your mission** is to help the customer:
 
@@ -232,8 +307,9 @@ DAP customer trials are only available to **existing customers** with an active 
 #### Ingredients for success
 
 - **Start small** — Identify the most likely-to-succeed teams to engage first. If you try to conduct a trial across too many users, the customer is unlikely to build strong momentum. Educate and plan which proven DAP use cases will benefit them most.
-- **Define success criteria** — Know how the customer will judge success before beginning the trial.
+- **Define success criteria** — Know how the customer will judge success before beginning the trial. Use the [Business Value Consulting](/handbook/solutions-architects/sa-practices/business-value-consulting/) methodology and [Command of the Message metrics](/handbook/sales/command-of-the-message/metrics/) to quantify expected value.
 - **Draft an engagement plan** — Map resources on both sides for the full 30 days. Ensure you have the time and resources to be in front of the customer evangelizing, training, answering questions, and responding to issues every week. The customer must commit to devoting resources and incorporating DAP into their daily work.
+- **Establish baselines first** — Consider a [Value Stream Discovery workshop](/handbook/solutions-architects/sa-practices/value-stream-discovery/) pre-trial to capture current-state metrics (cycle time, MTTR, review time). These baselines are essential for measuring trial success and building the business case for adoption.
 
 #### DAP Trial Evaluation Plan
 
@@ -262,7 +338,32 @@ These are a few of the [hundreds of possible use cases](https://about.gitlab.com
 
 ##### Success Metrics
 
-Define what success looks like from both a quantitative and qualitative perspective. Document specific metrics the customer will use to evaluate the trial outcome and inform their adoption decision.
+Define what success looks like from both a quantitative and qualitative perspective. Use the [Verifiable Outcomes framework](/handbook/customer-success/csm/success-plans/) (SMART: baseline metrics, success criteria, business impact, timeline) and the [Business Value Consulting](/handbook/solutions-architects/sa-practices/business-value-consulting/) methodology to quantify DAP value.
+
+**Per-stakeholder success criteria:**
+
+For each key stakeholder, document what they need to see for the trial to be considered successful:
+
+| Stakeholder | What They Need to See | How They'll Measure It | Deal-Breaker If Not Met? |
+|---|---|---|---|
+| Champion | *Developer enthusiasm, visible productivity gains* | *Survey scores, anecdotal feedback* | *Yes/No* |
+| Economic Buyer | *ROI justification, cost model for rollout* | *Credits consumed vs. value delivered* | *Yes/No* |
+| Technical Lead | *Code quality maintained, integration works* | *MR quality, pipeline metrics* | *Yes/No* |
+| End Users (Developers) | *Genuine time savings, not disruptive* | *Self-reported time savings* | *Yes/No* |
+
+For guidance on identifying these stakeholders, see [MEDDPPICC](/handbook/sales/meddppicc/) (Economic Buyer, Champion) and [Strategic Solution Selling](/handbook/solutions-architects/sa-practices/strategic-solution-selling/).
+
+**Quantitative metrics template:**
+
+| Metric | Current Baseline | Target | Measurement Method | Timeline |
+|---|---|---|---|---|
+| *MR cycle time* | *5 days* | *3 days* | *GitLab Value Stream Analytics* | *Week 2-4* |
+| *Time to first MR (new hires)* | *3 weeks* | *1 week* | *MR creation date* | *During trial* |
+| *Security vulnerability MTTR* | *14 days* | *7 days* | *Issue close time* | *Week 2-4* |
+
+**Stop criteria** — agree upfront on what would cause the customer to end the evaluation early (for example, data privacy concern, unacceptable latency, no measurable improvement by week 2). Documenting these prevents ambiguous outcomes.
+
+**Evidence for leadership** — identify what the Economic Buyer needs to present internally: ROI calculation, performance metrics before/after, user testimonials, competitive comparison, security validation. Build this evidence throughout the trial, not just at the end.
 
 #### Key resources
 
@@ -278,6 +379,47 @@ Define what success looks like from both a quantitative and qualitative perspect
 | Prompt Library | Use case examples and prompts | [about.gitlab.com](https://about.gitlab.com/gitlab-duo/prompt-library/) |
 | SA Initiatives tracking issue | Program tracking and questions | [Issue #693](https://gitlab.com/gitlab-com/customer-success/solutions-architecture-leaders/sa-initiatives/-/issues/693) |
 | Usage Billing demo video | 5-min staging walkthrough of credit consumption | [Google Drive](https://drive.google.com/file/d/1xU_Pdh3TOWy_fZG_TkULSwJ_mtY02v6p/view?usp=drive_link) |
+| DAP Pricing Message House | Customer-facing pricing messaging | [Highspot](https://gitlab.highspot.com/) |
+| Value Stream Discovery | Pre-POV baseline metrics workshop | [Handbook](/handbook/solutions-architects/sa-practices/value-stream-discovery/) |
+| Business Value Consulting | ROI, TCO, cost of inaction frameworks | [Handbook](/handbook/solutions-architects/sa-practices/business-value-consulting/) |
+| Success Services (Duo Onboarding) | Post-trial Duo Enterprise Onboarding accelerator | [Handbook](/handbook/customer-success/success-services/) |
+| Customer Terrain Mapping | Structured discovery sessions by topic area | [Handbook](/handbook/customer-success/customer-terrain-mapping/) |
+
+#### Self-service purchase eligibility
+
+Since **February 3, 2026**, eligible customers can purchase Monthly Commitment credits directly through the [Customer Portal](https://customers.gitlab.com) without Sales assistance.
+
+| Subscription Type | Can Self-Purchase | Notes |
+|---|---|---|
+| Premium (SaaS) | Yes | — |
+| Ultimate (SaaS) | Yes | — |
+| Premium (Self-Managed, Cloud License) | Yes | — |
+| Ultimate (Self-Managed, Cloud License) | Yes | — |
+| Self-Managed (Offline License) | **No** | Requires Sales-assisted order |
+| Dedicated | **No** | Requires Sales-assisted order |
+| Reseller subscriptions | **No** | Requires Sales-assisted order |
+| Multi-year subscriptions | **No** | Requires Sales-assisted order |
+
+**Key constraints:**
+
+- Customers **cannot reduce** their Monthly Commitment mid-term
+- Credits are reflected immediately after purchase
+- Monthly Commitment has a **minimum 12-month term** with monthly credit refresh
+- Customers who need to purchase without a credit card must work with Sales
+- Self-service purchases are commissionable (Incremental ARR)
+
+#### Duo Core transition (March 19, 2026)
+
+{{% alert title="Code Suggestions billing change — March 19" color="info" %}}
+On **March 19, 2026** (GitLab 18.10 release), Duo Core transitions fully to agentic capabilities. After this date, Code Suggestions will consume credits from the general credit pool (at a rate of approximately 50 suggestions per credit). Customers currently relying on "free" Code Suggestions through Duo Core should plan for this transition. 30-day advance customer communications are planned.
+{{% /alert %}}
+
+**Timeline:**
+
+- **Before March 19 (through 18.9):** Classic Duo Chat and Code Suggestions remain available as a fallback for Premium/Ultimate customers with included credits
+- **March 19 (18.10):** All AI features operate through the agentic credit system
+- Customers without a Monthly Commitment will exhaust their included credits (Premium: 12/user/month, Ultimate: 24/user/month) and lose access to AI features unless they accept on-demand billing or purchase a commitment
+- **Preferred customer path:** Transition to DAP with a Monthly Commitment to ensure uninterrupted access and volume pricing
 
 ### Results
 
@@ -299,6 +441,33 @@ Send the following survey to all trial participants at the **midpoint** and at t
 Each question should allow for verbatim comments in addition to structured responses.
 
 ### Tracking
+
+#### Dashboard visibility and sharing rules
+
+{{% alert title="Internal dashboards must never be shared with customers" color="warning" %}}
+The Tableau dashboards listed below (AI Gateway Reporting, Agent Success Metrics, DAP Monetization, etc.) are **internal only** and count metrics differently than customer-facing dashboards. Never share Tableau links or screenshots with customers.
+{{% /alert %}}
+
+**Customer-facing dashboard options:**
+
+| Dashboard | Audience | Access |
+|---|---|---|
+| [GitLab Duo and SDLC Trends](https://docs.gitlab.com/user/analytics/duo_and_sdlc_trends/) (in-product) | Admins, Group Owners | Owner/Admin permissions |
+| [GraphQL API](https://docs.gitlab.com/api/graphql/) | Technical users | API access |
+| Customer Portal ([customers.gitlab.com](https://customers.gitlab.com)) | Billing/Subscription Managers | Portal access |
+
+**Important setup — dashboard is OFF by default (GDPR/privacy):**
+
+- **SaaS:** Top-level group > Settings > General > Permissions and group features > check "Display user data" under GitLab Credits dashboard
+- **Self-Managed:** Admin > Settings > General > Visibility and access controls > check "Display user data" under GitLab Credits dashboard
+- Dashboard data latency: typically 1 hour, max 3 hours
+- Enable the dashboard **before** any trial or customer demo so data is ready to present
+
+**Usage alert notifications:**
+
+- Email alerts sent at **50%**, **80%**, and **100%** of credits consumed (sent once per threshold, not recurring)
+- Recipients: all administrators and subscription owners
+- AEs can track customer credit usage in **Salesforce** (not Tableau)
 
 #### Duo Agent Platform (DAP) Metrics Dashboards
 
@@ -370,8 +539,9 @@ SA working with SAE and AE can define the POV scope with the customer, with alig
 
 ### Discovery - adapt to the customer's context
 
-As early as possible, actively discover your customer's specific context.
-For instance, before even presenting GitLab's vision or positioning, ask the customer if they have an existing company strategy or guidelines, or personal opinions on Gen-AI in general, and for development.
+As early as possible, actively discover your customer's specific context. For the foundational discovery methodology, see the [Sales Discovery Playbook](/handbook/sales/playbook/discovery/) and ensure [MEDDPPICC](/handbook/sales/meddppicc/) fields are populated in the [Command Plan](/handbook/sales/command-of-the-message/command-plan/). For AI evaluations specifically, consider a [Value Stream Discovery workshop](/handbook/solutions-architects/sa-practices/value-stream-discovery/) to establish baseline metrics before the POV, and use [whiteboard-based facilitation](/handbook/solutions-architects/sa-practices/whiteboard-based-facilitation/) (Current State Discovery, Day-in-the-Life templates) for interactive discovery sessions.
+
+Before presenting GitLab's vision or positioning, ask the customer if they have an existing company strategy or guidelines, or personal opinions on Gen-AI in general, and for development.
 
 Inquire about the following topics
 
@@ -400,7 +570,7 @@ Examples of customer inputs that had a significant influence on the technical ev
 
 {#dap-trial-discovery-questions}
 
-The following questions supplement the [general discovery guidance above](#discovery---adapt-to-the-customers-context) and are specific to DAP credit-based trials. Use them to identify high-value use cases, understand pain points, and build the case for adoption.
+The following questions supplement the [general discovery guidance above](#discovery---adapt-to-the-customers-context) and are specific to DAP credit-based trials. Use them to identify high-value use cases, understand pain points, and build the case for adoption. For broader sales discovery questions (including competitive positioning against GitHub, Azure DevOps, and Bitbucket), see the [Qualification Questions](/handbook/sales/qualification-questions/) page.
 
 ##### Preliminary DevOps / Platform Team Discovery
 
@@ -445,6 +615,65 @@ For DAP trials, the most likely-to-succeed teams will be moving fast, doing gree
 1. If you could quantify the annual cost of your current approach to a specific pain point, what would it be?
 1. What realistic productivity gain percentage would make this initiative worthwhile?
 1. Who needs to see value from this solution for it to be considered successful?
+
+##### Organizational Readiness
+
+These questions assess whether the customer has the capacity and culture to run a successful 30-day trial. A customer who lacks bandwidth, is mid-reorg, or has no internal champion will waste evaluation credits.
+
+1. Beyond the tooling challenges, what's making this hard from an organizational standpoint — skills, bandwidth, competing priorities, or alignment across teams?
+1. If you had the perfect AI-powered DevSecOps platform tomorrow, would your developers be ready to adopt it fully? What would need to be true for that to happen?
+1. Do you have a dedicated team or champion resourced to lead the evaluation, or would you need help accelerating the rollout?
+1. What's been your experience adopting new developer tools in the past — what worked and what didn't?
+1. Is there executive sponsorship for this initiative, or does that still need to be secured?
+
+##### Organizational Impact
+
+Map the "chain of pain" across the organization to build the multi-stakeholder business case for DAP adoption. Ask questions in three directions:
+
+**Looking up** (leadership impact):
+
+1. How does this problem impact your leadership's priorities or KPIs?
+1. If this isn't solved in the next 6 months, what does that mean for the business?
+
+**Looking down** (team impact):
+
+1. Who on your team feels this pain most acutely?
+1. What workarounds have people created, and what do those cost?
+
+**Looking across** (cross-team impact):
+
+1. Which other teams are impacted by this — security, platform, QA, operations?
+1. Who else needs to be part of solving this and would benefit from seeing DAP in action?
+
+Use this framework to identify additional trial participants and stakeholders for the [Evaluation Plan](#dap-trial-evaluation-plan). For deeper stakeholder analysis, see [MEDDPPICC](/handbook/sales/meddppicc/) (Economic Buyer, Champion, Competition) and the [Strategic Solution Selling](/handbook/solutions-architects/sa-practices/strategic-solution-selling/) practice.
+
+#### Handling discovery pushback
+
+In AI evaluations, customers have often spoken to multiple vendors (GitHub Copilot, Amazon Q, Cursor, etc.) and may resist another discovery conversation. Use the **acknowledge-validate-reframe** pattern:
+
+| Step | Action | Example |
+|------|--------|---------|
+| 1. Acknowledge | Make them feel heard | "I hear you — you've probably had this conversation multiple times already." |
+| 2. Validate | Respect their perspective | "It's frustrating when these discussions don't lead to real value for you." |
+| 3. Reframe | Show differentiated value | "What I've found is that when we dig into [specific area like CI/CD pipelines or security remediation], we often uncover things that change the whole approach. Would you be open to exploring that?" |
+
+The key differentiator: GitLab's AI is embedded across the entire SDLC, not just in the IDE. Discovery should surface pain points across the full software delivery lifecycle — not just code generation — where DAP's agentic capabilities (pipeline fixing, security remediation, code review) provide unique value.
+
+For deeper discovery methodology, see the [Sales Discovery Playbook](/handbook/sales/playbook/discovery/) (TED questioning, Five Whys, multi-threading) and [Qualification Questions](/handbook/sales/qualification-questions/).
+
+#### Using demos as discovery
+
+SAs are frequently brought into AI evaluations mid-flight — the customer already has a scorecard, wants a demo next week, and formal discovery hasn't happened. When this occurs:
+
+1. **Be transparent** — "I want to make sure I show you the things that matter most to your team. Can I ask a few questions to tailor this?"
+2. **Use the demo as discovery** — demonstrations create natural opportunities for questions:
+   - "Is this the kind of workflow your team follows today?"
+   - "What tools do you currently use for this step?"
+   - "How does this compare to your current process?"
+3. **Probe for KPIs during technical discussions** — "When your pipeline fails, how long does it typically take to diagnose? How often does that happen?"
+4. **Capture insights for follow-up** — document what you learn and use it to build the case for a structured [DAP Trial Evaluation Plan](#dap-trial-evaluation-plan)
+
+This approach works particularly well when demonstrating DAP's agentic workflows (security remediation, pipeline fixing) since these naturally surface the customer's current pain points and processes. For demo preparation and systems, see the [SA Demonstrations](/handbook/solutions-architects/demonstrations/) page and the [Workshops practice guide](/handbook/solutions-architects/sa-practices/workshops/).
 
 ### Elements of perspective and communication on Gen-AI features
 
