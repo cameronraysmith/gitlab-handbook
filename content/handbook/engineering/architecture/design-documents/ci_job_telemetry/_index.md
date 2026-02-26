@@ -33,12 +33,13 @@ and cannot capture operations that happen after the `after_script` block.
 
 Multiple sources contribute spans for the same CI job:
 
-1. **Rails**: Job lifecycle spans (full lifecycle from created, queue time, wrap-up processing)
+1. **Rails**: Job lifecycle spans (`job_lifecycle`, `job_pending`, `job_running`)
 1. **Job Router**: Scheduling and routing metrics (pending→accepted, admission control)
 1. **Runner**: Execution-level metrics (CI Functions, resource operations)
 
 Each component pushes telemetry directly to the backend
-using standard OTEL exporters, through an authentication gateway that validates tokens.
+using standard OTEL exporters, authenticated via OIDC/workload identity (MVC) or a
+token-based gateway (long-term).
 See [Open Question: Job Router telemetry](#open-questions) for Job Router integration details.
 CI Functions are the unified abstraction for all timed operations within a job, encompassing:
 
@@ -59,6 +60,8 @@ This section summarizes the components required for CI Job Telemetry and their c
 |-----------|-------|--------|----------|-------|
 | Feature negotiation + trace context | CI Platform | Not started | ~1 week | Rails job payload changes: `features.tracing` ([&20945](https://gitlab.com/groups/gitlab-org/-/epics/20945)) |
 | Runner instrumentation | Runner Core | [In progress](https://gitlab.com/groups/gitlab-org/-/epics/20633) | ~3 weeks (Phases 1+2: ~1w, Phase 3: ~2w) | Collects telemetry spans, pushes to OTEL Collector with OIDC auth. Blocked on feature negotiation + trace context. |
+| Rails lifecycle spans | CI Platform | Not started | Post-MVC (Phase 2) | `job_lifecycle`, `job_pending`, `job_running` spans from Rails state machine ([Phase 2](#phase-2-rails-integration)) |
+| Job Router telemetry | Runner Core | Not started | Post-MVC (Phase 3) | Scheduling spans from KAS Job Router (`router_job_pending` through `router_job_running`) ([Phase 3](#phase-3-job-router-integration)) |
 | OTEL Collector | Observability | Production-ready | Available | Standard OTEL Collector with ClickHouse exporter — writes to `otel_traces`. Uses [loadbalancing exporter](https://github.com/open-telemetry/opentelemetry-collector-contrib/tree/main/exporter/loadbalancingexporter) for trace-ID-based routing at scale. |
 | CI telemetry Materialized View | CI Platform | Not started | ~1 week | `ci_job_telemetry_traces` MV over auto-created `otel_traces` table ([schema](#clickhouse-schema)). Can run in parallel with Runner work. |
 | ClickHouse instance | Observability | Needs enablement | TBD (Observability team) | Shared ClickHouse instance for all distributed traces ([MR](https://gitlab.com/gitlab-com/gl-infra/observability/clickhouse-cloud/-/merge_requests/102)) |
@@ -75,9 +78,8 @@ This section summarizes the components required for CI Job Telemetry and their c
 - **Blocking dependencies**:
   - ClickHouse instance enablement for CI telemetry (TBD, depends on Observability team prioritization)
   - OTEL Collector deployment (standard component, managed by Observability; single well-known endpoint for all telemetry sources)
-- **Post-MVC**: Expand to all GitLab.com runners, then self-managed runners on GitLab.com, then Self-Managed (depends on [OAK](/handbook/engineering/architecture/design-documents/selfmanaged_segmentation/)) and Dedicated (requires GET/Instrumentor integration)
 
-See [Cross-Team Dependencies](#cross-team-dependencies) for detailed breakdown and [Phase 4](#phase-4-beyond-gitlabcom-hosted-runners) for Self-Managed/Dedicated deployment approach.
+See [Cross-Team Dependencies](#cross-team-dependencies) for detailed breakdown. For the post-MVC roadmap (Rails lifecycle spans, Job Router telemetry, customer-owned runners, Self-Managed/Dedicated), see the [phased rollout plan](#phased-rollout-plan).
 
 ## Motivation
 
