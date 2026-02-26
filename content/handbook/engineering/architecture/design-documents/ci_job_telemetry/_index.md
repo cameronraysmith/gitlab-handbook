@@ -212,10 +212,10 @@ sequenceDiagram
     Runner->>Collector: OTLP: job_execution span (end)
 
     Note over Rails,Collector: Rails pushes directly (Phase 2)
-    Rails->>Collector: OTLP + workload identity: job_lifecycle, job_queued spans
+    Rails->>Collector: OTLP + workload identity: job_lifecycle, job_pending, job_running spans
 
     Note over JR,Collector: Job Router pushes directly (Phase 3)
-    JR->>Collector: OTLP + workload identity: router_job_pending, router_job_routing, router_job_assigned spans
+    JR->>Collector: OTLP + workload identity: router_job_pending, router_job_routing, router_job_assigned, router_job_running spans
 
     Collector->>CH: Insert into otel_traces
 ```
@@ -260,10 +260,10 @@ sequenceDiagram
     GW->>Collector: Forward OTLP
 
     Note over JR,GW: Job Router pushes via Auth Gateway
-    JR->>GW: OTLP: router_job_pending, router_job_routing, router_job_assigned spans
+    JR->>GW: OTLP: router_job_pending, router_job_routing, router_job_assigned, router_job_running spans
 
     Note over Rails,GW: Rails pushes via Auth Gateway
-    Rails->>GW: OTLP: job_lifecycle, job_queued spans
+    Rails->>GW: OTLP: job_lifecycle, job_pending, job_running spans
 
     GW->>Collector: Forward OTLP
     Collector->>CH: Insert into otel_traces
@@ -283,7 +283,7 @@ keeping the job payload simple and avoiding coupling between the Rails API
 and the telemetry infrastructure topology.
 
 - **Runner** (MVC): Pushes CI Function spans (prepare, pull_image, get_sources, etc.)
-- **Rails** (Phase 2): Pushes job lifecycle spans (`job_lifecycle`, `job_queued` for queue time) — prioritized because it covers bridge jobs and external jobs out-of-the-box, giving customers a more complete pipeline picture
+- **Rails** (Phase 2): Pushes job lifecycle spans (`job_lifecycle`, `job_pending`, `job_running`) — prioritized because it covers bridge jobs and external jobs out-of-the-box, giving customers a more complete pipeline picture
 - **Job Router** (Phase 3): Pushes job routing spans (pending → routing → admitted → assigned → running)
 
 **Why direct push** (vs. routing through a single proxy like KAS):
@@ -343,7 +343,7 @@ The MVC focuses on establishing the core telemetry pipeline for GitLab.com:
 
 ### Post-MVC phases
 
-1. **Phase 2 - Rails integration**: Add job lifecycle spans from Rails (`job_lifecycle`, `job_queued` for queue time, wrap-up processing) — prioritized over Job Router because Rails lifecycle spans cover bridge jobs and external jobs out-of-the-box, giving customers a more complete picture of their pipeline
+1. **Phase 2 - Rails integration**: Add job lifecycle spans from Rails (`job_lifecycle`, `job_pending`, `job_running`) — prioritized over Job Router because Rails lifecycle spans cover bridge jobs and external jobs out-of-the-box, giving customers a more complete picture of their pipeline
 1. **Phase 3 - Job Router integration**: Add telemetry from KAS Job Router (scheduling spans: `router_job_pending`, `router_job_routing`, `router_job_admitted`, `router_job_assigned`, `router_job_running`)
 1. **Phase 4a - Self-managed runners on GitLab.com**: Extend telemetry collection to self-managed runners reporting to GitLab.com (requires token-based auth gateway)
 1. **Phase 4b - Self-Managed and Dedicated instances**: Deploy OTEL Collector and ClickHouse for self-managed environments (Dedicated through GET/Instrumentor; Self-Managed depends on [OAK](/handbook/engineering/architecture/design-documents/selfmanaged_segmentation/))
@@ -836,15 +836,19 @@ The following diagram illustrates the span hierarchy for a typical job:
 
 ```mermaid
 gantt
-    title CI Job Telemetry - Span Hierarchy Example (Job #12345)
+    title CI Job Telemetry - Span Hierarchy Example (Job)
     dateFormat HH:mm:ss
     axisFormat %H:%M:%S
 
     section Depth 1 - Rails
     job_lifecycle (root)           :crit, rails, 00:00:00, 3m
 
-    section Depth 2 - Job Router
-    router_job_pending              :active, jr1, 00:00:00, 3s
+    section Depth 2 - Rails
+    job_pending                    :rp, 00:00:00, 8s
+    job_running                    :rrun, 00:00:08, 170s
+
+    section Depth 3 - Job Router
+    router_job_pending             :active, jr1, 00:00:00, 3s
     router_job_routing             :active, jr2, after jr1, 2s
     router_job_admitted            :active, jr3, after jr2, 2s
     router_job_assigned            :active, jr4, after jr3, 1s
@@ -864,7 +868,7 @@ gantt
     upload_artifacts (coverage)    :up2, after up1, 5s
 ```
 
-The Job Router spans align with the [job state machine](/handbook/engineering/architecture/design-documents/runner_job_router/#phase-3-full-job-orchestration): `pending → routing → admitted → assigned → running`. The Runner's `job_execution` span runs within the Job Router's `router_job_running` state and owns all CI Function spans as children.
+The Rails `job_lifecycle` span is the root span for each job, with `job_pending` and `job_running` as children mapping to the [Rails job state machine](https://gitlab.com/gitlab-org/gitlab/-/blob/master/app/models/concerns/ci/has_status.rb). Queue time (created→pending) can be derived from ClickHouse timestamps rather than requiring a dedicated span — this also avoids creating spans for jobs that never activate (manual jobs, skipped jobs, `when: on_failure` jobs). The Job Router spans (`router_job_pending` through `router_job_assigned`) nest under the Rails `job_pending` span since routing occurs while the job is in pending state. The `router_job_running` span nests under the Rails `job_running` span, alongside the Runner's `job_execution` span which owns all CI Function spans as children.
 
 The hierarchy depth is extensible. As CI Functions mature, nested function calls (for example, `step_run` invoking `step_action`) would add deeper levels to the trace.
 
@@ -1675,8 +1679,8 @@ external jobs out-of-the-box, giving customers a more complete picture of their 
 **Rails spans**:
 
 - `job_lifecycle`: Full job duration from `created` to final state (`success`, `failed`, `canceled`) — becomes the top-level [job span](#key-definitions) for each job, with Runner and Job Router spans re-parented as children
-- `job_queued`: Duration from `created` to `pending` (time waiting to be picked up by the scheduler)
-- `job_wrap_up`: Post-execution processing (status updates, downstream triggers)
+- `job_pending`: Duration in `pending` state until `running` (time waiting for a Runner to pick up the job — Job Router spans nest under this span)
+- `job_running`: Duration in `running` state until execution complete (time the job is actively executing on a Runner — Runner's `job_execution` span nests under this span)
 
 NOTE:
 There is no pipeline-level root span. All job spans share the same Trace ID (derived from the root
@@ -1688,9 +1692,14 @@ in the future if explicit parent-child hierarchy is needed.
 
 Rails tracing should build on the Observability team's [LabKit OTEL integration](https://gitlab.com/gitlab-org/ruby/gems/labkit-ruby/-/merge_requests/228),
 which is adding trace collection to Rails. The `job_lifecycle` span would be created when the job is created
-and completed when the job reaches a terminal state. The `job_queued` span captures the initial queue time before
-the job becomes pending. The [trace context](#key-definitions) is passed to the Runner in the job payload, ensuring
+and completed when the job reaches a terminal state. The `job_pending` span captures the time waiting for a Runner.
+Queue time (created→pending) is derived from ClickHouse timestamps on the `job_lifecycle` span attributes rather
+than a dedicated span, avoiding noise from jobs that are never activated (manual, skipped, `when: on_failure`). The [trace context](#key-definitions) is passed to the Runner in the job payload, ensuring
 all spans in the pipeline share the same [Trace ID](#key-definitions).
+
+**Parent-child relationship**: Rails sets the `job_pending` span's `span_id` as the `span_parent_id` for Job Router
+spans, and the `job_running` span's `span_id` as the `span_parent_id` in the `features.tracing` job payload for
+the Runner's `job_execution` span, producing the hierarchy shown in the [span hierarchy diagram](#span-hierarchy).
 
 > **Note**: Past attempts at adding tracing to Rails have stumbled on data volume and instrumentation overhead.
 > [Sampling](https://opentelemetry.io/docs/concepts/sampling/) will be essential — starting with a low
@@ -1707,13 +1716,12 @@ Job Router spans would capture the [job state transitions](/handbook/engineering
 - `router_job_routing`: Capability fingerprint matching and runner selection
 - `router_job_admitted`: Admission controller processing (instance → group → project)
 - `router_job_assigned`: Final assignment to specific runner
-- `router_job_running`: Duration of Runner execution phase
+- `router_job_running`: Duration of Runner execution phase (nests under Rails `job_running`)
 
 Since the Job Router runs in trusted infrastructure, it has direct access to the OTEL Collector. Service-scoped authentication may be sufficient for this trusted component.
 
-**Open question**: Should the `router_job_running` Job Router span be the parent of the Runner's `job_execution` span? This would
-create a clear hierarchy where Job Router spans wrap Runner spans. Job Router passes its `span_id` to the
-Runner as the `span_parent_id` in the `features.tracing` payload.
+Job Router scheduling spans (`router_job_pending` through `router_job_assigned`) nest under the Rails `job_pending` span, which passes its `span_id` as the parent context.
+The `router_job_running` span nests under the Rails `job_running` span, alongside the Runner's `job_execution` span.
 
 ### Phase 4: Beyond GitLab.com hosted runners
 
