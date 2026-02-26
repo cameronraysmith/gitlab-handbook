@@ -62,7 +62,7 @@ This section summarizes the components required for CI Job Telemetry and their c
 | Runner instrumentation | Runner Core | [In progress](https://gitlab.com/groups/gitlab-org/-/epics/20633) | ~3 weeks (Phases 1+2: ~1w, Phase 3: ~2w) | Collects telemetry spans, pushes to OTEL Collector with OIDC auth. Blocked on feature negotiation + trace context. |
 | Rails lifecycle spans | CI Platform | Not started | Post-MVC (Phase 2) | `job_lifecycle`, `job_pending`, `job_running` spans from Rails state machine ([Phase 2](#phase-2-rails-integration)) |
 | Job Router telemetry | Runner Core | Not started | Post-MVC (Phase 3) | Scheduling spans from KAS Job Router (`router_job_pending` through `router_job_running`) ([Phase 3](#phase-3-job-router-telemetry)) |
-| OTEL Collector | Observability | Production-ready | Available | Standard OTEL Collector with ClickHouse exporter — writes to `otel_traces`. Uses [loadbalancing exporter](https://github.com/open-telemetry/opentelemetry-collector-contrib/tree/main/exporter/loadbalancingexporter) for trace-ID-based routing at scale. |
+| OTEL Collector | Observability | Production-ready | Available | Standard OTEL Collector with ClickHouse exporter — writes to `otel_traces`. Uses [loadbalancing exporter](https://github.com/open-telemetry/opentelemetry-collector-contrib/tree/main/exporter/loadbalancingexporter) for trace-ID-based routing at scale. See [open question](#otel-collector-deployment-and-fan-out) on deployment topology and fan-out. |
 | CI telemetry Materialized View | CI Platform | Not started | ~1 week | `ci_job_telemetry_traces` MV over auto-created `otel_traces` table ([schema](#clickhouse-schema)). Can run in parallel with Runner work. |
 | ClickHouse instance | Observability | Needs enablement | TBD (Observability team) | Shared ClickHouse instance for all distributed traces ([MR](https://gitlab.com/gitlab-com/gl-infra/observability/clickhouse-cloud/-/merge_requests/102)) |
 | Authentication gateway | TBD | Not started | Post-MVC (Phase 4a) | Long-term standard auth for all runners; replaces MVC's OIDC shortcut |
@@ -139,7 +139,7 @@ These metrics help identify problems early and assess impact without manually di
 - **In-product visualization in MVC**: The MVC focuses on data collection and Grafana dashboards;
   in-product UI visualization in GitLab is planned for Phase 8 and beyond
 
-### Key definitions
+## Key definitions
 
 The following terms are used throughout this document. Implementation details (such as which
 ID maps to which OTEL concept) are defined here once to keep the rest of the document
@@ -159,7 +159,7 @@ resilient to future changes.
 | **Resource attributes** | OTLP resource-level key-value pairs describing the entity producing telemetry (for example, `ci.pipeline.id`, `ci.job.id`, `ci.project.id`). Stored in `otel_traces.ResourceAttributes`. Stable per TracerProvider instance — in this design, per job. |
 | **Span attributes** | OTLP span-level key-value pairs describing a specific operation (for example, cache key, artifact name, transfer bytes). Stored in `otel_traces.SpanAttributes` and denormalized into typed columns in `ci_job_telemetry_traces`. |
 | **`traversal_path`** | A denormalized namespace hierarchy key (for example, `0/…/group_id/project_id/`) computed at insert time through a ClickHouse dictionary lookup, enabling efficient org/group/project-level aggregation queries. |
-| **OTEL Collector** | The OpenTelemetry Collector instance managed by the Observability team that receives, processes, and exports spans to ClickHouse. |
+| **OTEL Collector** | An [OpenTelemetry Collector](https://opentelemetry.io/docs/collector/) instance that receives, processes, and exports spans to ClickHouse. For the MVC, managed by the Observability team; long-term ownership and deployment topology are [open questions](#otel-collector-deployment-and-fan-out). |
 | **`otel_traces`** | The service-agnostic ClickHouse table where the OTEL Collector writes raw spans. Follows the standard OTEL schema and is shared across all instrumented services. |
 | **`ci_job_telemetry_traces`** | A ClickHouse [Materialized View](https://clickhouse.com/docs/en/sql-reference/statements/create/view#materialized-view) that projects CI-specific columns from `otel_traces` into a query-optimized schema. Fires on insert into `otel_traces`, filtering by `ServiceName`. This is the primary table queried by the [query layer](https://gitlab.com/gitlab-org/gitlab/-/issues/590589). |
 | **Job Router** | The [KAS](https://docs.gitlab.com/ee/administration/clusters/kas/) module responsible for CI job scheduling and runner assignment. Emits routing spans (`router_job_pending` through `router_job_running`) in Phase 3. |
@@ -286,7 +286,8 @@ against a [Rails endpoint](#token-based-authentication-gateway) before forwardin
 #### Common architecture
 
 **Direct push architecture**: Each component uses standard OTEL exporters to push telemetry
-directly to a single, well-known [OTEL Collector](#key-definitions) endpoint. A shared
+directly to a single, well-known [OTEL Collector](#key-definitions) endpoint (a logical address —
+the [deployment topology](#otel-collector-deployment-and-fan-out) behind it is an open question). A shared
 [Trace ID](#key-definitions) stitches all traces together across components. The endpoint address
 is a static infrastructure configuration on each runner manager — it is not passed per-job,
 keeping the job payload simple and avoiding coupling between the Rails API
@@ -389,8 +390,10 @@ This initiative requires coordination across multiple teams. MVC work items can 
   writes OTLP data directly to the `otel_traces` table. A ClickHouse Materialized View handles CI-specific
   transformation into `ci_job_telemetry_traces` at insert time. See [ClickHouse schema](#clickhouse-schema) for details.
 - **ClickHouse instance**: The [Observability team's ClickHouse instance](https://gitlab.com/gitlab-com/gl-infra/observability/clickhouse-cloud/-/merge_requests/102)
-  hosts the `otel_traces` and `ci_job_telemetry_traces` tables. All distributed traces across GitLab's services should be in
-  the same ClickHouse instance to enable cross-service trace correlation.
+  hosts the `otel_traces` and `ci_job_telemetry_traces` tables for MVC. All distributed traces across GitLab's services
+  should be in the same ClickHouse instance to enable cross-service trace correlation. Post-MVC, a
+  [fan-out](#otel-collector-deployment-and-fan-out) to the main production CH instance is planned so
+  Rails can query `ci_job_telemetry_traces` through `ClickHouse::Client`.
 - **Observability collaboration**: The Observability team is building distributed tracing infrastructure for all GitLab
   services (see [epic 1517](https://gitlab.com/groups/gitlab-com/gl-infra/-/epics/1517)). They may provide the OTEL Collector
   deployment and ClickHouse hosting as part of their `tenant-observability-stack`. See [Relationship to GitLab Observability](#relationship-to-gitlab-observability).
@@ -1433,7 +1436,7 @@ Observability team as part of their `tenant-observability-stack`, with domain te
 
 ### Collaboration with Observability team
 
-The Observability team is the natural long-term owner of GitLab's tracing infrastructure. Their
+The Observability team is the natural long-term owner of GitLab's shared tracing infrastructure. Their
 [distributed tracing initiative](https://gitlab.com/groups/gitlab-org/-/epics/1517) aims to provide a
 company-wide OTEL platform for all GitLab services. This proposal is designed to converge with that work
 rather than compete with it:
@@ -1457,7 +1460,9 @@ rather than compete with it:
 
 CI job telemetry addresses an immediate need for sub-job performance data. The architecture intentionally
 stays close to the default OTEL stack so that ownership can transfer to the Observability team's
-infrastructure when it reaches production readiness.
+infrastructure when it reaches production readiness. The exact ownership boundaries — particularly
+for CI-specific fan-out to the production ClickHouse instance — are an
+[open question](#otel-collector-deployment-and-fan-out).
 
 ## Alternative Solutions
 
@@ -1714,11 +1719,12 @@ See [open question on ClickHouse JSON columns](#open-questions) for timeline det
 This section details the post-MVC phases outlined in [Scope and Phases](#post-mvc-phases).
 
 NOTE:
-Because the architecture uses a standard OTEL Collector, customers can route telemetry to their own
+Because the architecture uses a standard OTEL Collector, customers could route telemetry to their own
 OTLP-compatible backends (Datadog, Grafana Cloud, New Relic, etc.) by adding exporters to the Collector
-pipeline configuration. This requires no additional implementation — the Collector natively supports
-fan-out to multiple destinations, so GitLab's ClickHouse and a customer-configured endpoint can receive
-telemetry simultaneously.
+pipeline configuration. The Collector natively supports fan-out to multiple destinations, so GitLab's
+ClickHouse and a customer-configured endpoint could receive telemetry simultaneously. The exact
+deployment layer where this fan-out is configured is an
+[open question](#otel-collector-deployment-and-fan-out).
 
 ### Phase 2: Rails integration
 
@@ -1816,7 +1822,7 @@ cross deployment boundaries:
 
 | Deployment | OTEL Collector | ClickHouse | Data Isolation |
 |------------|----------------|------------|----------------|
-| GitLab.com | Shared instance | Shared (PRD) | Per-organization through `traversal_path` |
+| GitLab.com | Shared instance | Observability team's instance (MVC); fan-out to production CH post-MVC | Per-organization through `traversal_path` |
 | Dedicated | Per-tenant instance | Per-tenant | Full tenant isolation |
 | Self-Managed | Customer-deployed | Customer-deployed | Full instance isolation |
 
@@ -2014,17 +2020,38 @@ The following questions have been resolved during design review:
 | **Authentication approach** | Token-based auth gateway (long-term standard); OIDC/workload identity (MVC interim) | Token-based auth is the standard path for all runners. MVC uses OIDC/workload identity as an interim shortcut for GitLab.com hosted runners to ship faster. Long-term, token-based auth replaces OIDC to reduce operational complexity and ensure dogfooding. ([discussion](https://gitlab.com/gitlab-com/content-sites/handbook/-/merge_requests/17980#note_3078583475), [follow-up](https://gitlab.com/gitlab-com/content-sites/handbook/-/merge_requests/17980#note_3079360806)) |
 | **Auth gateway for self-managed** | Telemetry unavailable if auth gateway not deployed | Phase 4a/4b scope. Auth gateway must be included in Self-Managed/Dedicated deployment. Long-term, self-managed OIDC token issuance could eliminate the gateway. |
 | **Capability fingerprint as metadata** | Yes, include in Phase 2 | Available in job payload, enables valuable queries like "which capability groups have slow cache restores?" |
-| **ClickHouse instance** | Observability team's instance (MVC) | The [Observability team's ClickHouse instance](https://gitlab.com/gitlab-com/gl-infra/observability/clickhouse-cloud/-/merge_requests/102) hosts the `otel_traces` table; the OTEL Collector writes to it directly. Post-MVC, the Collector can fan out to the production CH instance for in-product queries through `ClickHouse::Client`. ([discussion](https://gitlab.com/gitlab-com/content-sites/handbook/-/merge_requests/17980#note_3078667261)) |
+| **ClickHouse instance** | Observability team's instance (MVC) | The [Observability team's ClickHouse instance](https://gitlab.com/gitlab-com/gl-infra/observability/clickhouse-cloud/-/merge_requests/102) hosts the `otel_traces` table; the OTEL Collector writes to it directly. Post-MVC, the Collector can fan out to the production CH instance for in-product queries through `ClickHouse::Client`. Deployment topology and ownership of the fan-out are [open questions](#otel-collector-deployment-and-fan-out). ([discussion](https://gitlab.com/gitlab-com/content-sites/handbook/-/merge_requests/17980#note_3078667261)) |
 | **Telemetry coverage measurement** | Use Service Ping | Report ratio of jobs with telemetry spans vs total jobs completed in a given period. |
 | **Memory management for spans** | Non-issue with OTEL SDK batching | OTEL SDK batches spans (default 5-second intervals or max count) and exports them. Spans are not accumulated indefinitely in memory. |
 | **Resource usage metrics** | Yes, post-MVC using "span filters" | Collected by step-runner through Platform Services plugins; environment-specific (Docker API, Kubernetes Metrics Server, `/proc` parsing). See [Step-runner telemetry integration](#step-runner-telemetry-integration). |
 | **Authentication grace period TTL** | Fixed at 60 seconds, not configurable | Allows buffered spans to flush after job completion. Uses `Ci::JobAuthFinder` with grace period parameter for expired JWTs ([discussion](https://gitlab.com/gitlab-com/content-sites/handbook/-/merge_requests/17980#note_3069246489)). |
 | **Clock synchronization** | Trust durations and parent-child relationships | CI Functions can be delegated to step runners on different hosts with clock drift. Based on [Jaeger prior art](https://github.com/jaegertracing/jaeger/issues/722):<br/>• Trust durations from monotonic clocks<br/>• Use `trace_id`/`span_id`/`parent_span_id` for hierarchy, not timestamp ordering<br/>• Accept visual oddities in trace UIs<br/>• Leverage backend clock skew adjusters |
-| **ClickHouse instance for Rails queries** | OTEL Collector fan-out to production CH | The OTEL Collector writes to the Observability CH instance for MVC. Post-MVC (Phase 5), the Collector fans out to also write to the main production CH instance, so Rails can query through the existing `ClickHouse::Client`. No data replication or sync lag needed. ([discussion](https://gitlab.com/gitlab-com/content-sites/handbook/-/merge_requests/17980#note_3112470636)) |
+| **ClickHouse instance for Rails queries** | OTEL Collector fan-out to production CH | The OTEL Collector writes to the Observability CH instance for MVC. Post-MVC (Phase 5), the Collector fans out to also write to the main production CH instance, so Rails can query `ci_job_telemetry_traces` through the existing `ClickHouse::Client`. No data replication or sync lag needed. Who owns and operates this fan-out pipeline is an [open question](#otel-collector-deployment-and-fan-out). ([discussion](https://gitlab.com/gitlab-com/content-sites/handbook/-/merge_requests/17980#note_3112470636)) |
 
 ## Open Questions
 
 The following questions (non-exhaustive) need team discussion before finalizing the design.
+
+### OTEL Collector deployment and fan-out
+
+The Observability team operates an OTEL Collector that writes to their ClickHouse instance,
+but several questions remain about how it serves CI Job Telemetry:
+
+1. **Is this the same Collector instance that CI telemetry will use?** Or does CI telemetry
+   need a dedicated Collector deployment (separate scaling, configuration, SLOs)?
+1. **Fan-out to production ClickHouse**: The [design decision](#design-decisions) states
+   that post-MVC the Collector fans out to also write to the main production CH instance
+   (so Rails can query through `ClickHouse::Client`). Is the Observability team's Collector
+   expected to own this fan-out, or does CI Platform need to deploy a separate Collector
+   pipeline stage?
+1. **Collector ownership boundary**: For MVC the Observability team manages the Collector.
+   When fan-out is added, does ownership of the CI-specific exporter pipeline shift to
+   CI Platform, or does Observability continue to manage the full pipeline?
+1. **BYO destination (post-MVC)**: The design mentions customers configuring their own OTLP
+   destination. Does this fan-out also happen at the same Collector, or at a different layer?
+
+These questions need alignment between `~group::ci platform` and `~group::Observability`
+before Phase 2 (Rails integration) and Phase 5 (data consumable by users).
 
 ### OTEL Collector endpoint configuration
 
