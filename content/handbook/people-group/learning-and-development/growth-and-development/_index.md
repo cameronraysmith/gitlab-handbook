@@ -265,19 +265,27 @@ For resources related to Wellbeing and Mental Wellness, please take a look at Gi
 
 ## Bulk Applications
 
-If you're submitting a bulk application, where multiple team members are applying for the same opportunity, at the same time, please consider the following:
+If multiple team members are applying for the same opportunity (e.g., attending the same conference or completing the same training), please follow these guidelines:
 
-- If multiple team members are doing the same training or attending the same conference, please open one issue.
-- Each team member should pay for their own expenses and process their own reimbursement through Navan. Team Members or Managers should not cover the expenses of other team members, as any reimbursements will count against their Growth and Development allowance.
-- All bulk applications should still follow the reimbursement workflow via Navan where expenses can be claimed after completing the course or attending the conference. They should not be paid for by any other methods.
+**Application Process:**
 
-### Company-directed Learning Opportunities
+- Submit one issue for the group rather than individual applications for each person.
 
-The Growth and Development policy is meant to further team members' learning and growth. Company-directed learning opportunities, such as mandatory conferences or training required to fulfill job duties, aren't within the scope for G&D and should be budgeted for outside the policy.
+**Payment and Reimbursement:**
 
-### I'm a manager who would like to use the G&D Fund for a training for my whole team, is that allowed?
+- Each team member must pay for their own expenses and process their own reimbursement through Navan.
+- Managers or colleagues should not cover expenses on behalf of others, as reimbursements count against each individual's Growth and Development allowance.
+- All expenses must be claimed through the standard Navan reimbursement workflow after completing the course or attending the conference.
 
-The G&D Fund is primarily designed for individual use, and each team member is entitled to use the Fund for their own career development. However, if each individual in a team has G&D allowance remaining, there may be instances where a team-based or manager led opportunity is suitable. Please reach out in the #learninganddevelopment channel to discuss the suitability of the opportunity you are recommending. The team will review these on a case by case basis.
+## Company-Directed Learning Opportunities
+
+The Growth and Development policy supports individual career development chosen by team members. Company-directed learning, such as mandatory conferences or training required to fulfill job duties, falls outside the scope of this policy and should be budgeted separately through appropriate department channels.
+
+## FAQ: Team-Wide Training
+
+**Can I use the G&D Fund to arrange training for my entire team?**
+
+No. The G&D Fund is designed for individual career development, and each team member has their own allocation to use as they see fit. If you want to arrange training for your whole team, this should be budgeted outside the G&D Fund. Please discuss this with your manager and your department's FP&A Partner to explore appropriate funding options.
 
 ## Policy Notes / FAQs
 
