@@ -183,6 +183,26 @@ To UPDATE an existing issue in Slack, use this command in Slack
 
 - /gitlab gitlab-com/support/articles issue comment  Work item number (shift + Enter) Add the comment
 
+## To VIEW INTERNAL Knowledge Articles 
+
+Request a **Zendesk Global light agent account** 
+
+Send an email to: <contact-project+gitlab-com-gl-security-corp-cust-support-ops-zendesk-global-lig-68900149-issue-@incoming.gitlab.com>
+
+> NOTE: You must send your request from your GitLab Google / Gmail account. No other addresses will work.
+
+The Subject should be along the lines of “**Light Agent Provisioning**”.
+
+The Body should state “**Light Agent Provisioning**”.
+
+> This will create an issue through Service Desk (which you will be notified about). An automated process will take it from there to set up the Zendesk light agent account.
+
+Once set up,  it takes up to 24 hours for your account to be assigned to Zendesk Global in Okta.
+
+Once you're all set up, go to https://support.gitlab.com/hc/en-us/categories/360002276159-Knowledge-Articles make sure you are LOGGED IN. 
+
+> Internal Knowledge articles have a **Lock** Icon next to them.
+
 ### Roles and Permissions
 
 There are three roles: Support Engineer, Knowledge Champions and Knowledge Admins.
