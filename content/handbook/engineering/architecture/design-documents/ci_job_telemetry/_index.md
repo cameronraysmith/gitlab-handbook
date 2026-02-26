@@ -62,7 +62,7 @@ This section summarizes the components required for CI Job Telemetry and their c
 | OTEL Collector | Observability | Production-ready | Available | Standard OTEL Collector with ClickHouse exporter — writes to `otel_traces`. Uses [loadbalancing exporter](https://github.com/open-telemetry/opentelemetry-collector-contrib/tree/main/exporter/loadbalancingexporter) for trace-ID-based routing at scale. |
 | CI telemetry Materialized View | CI Platform | Not started | ~1 week | `ci_job_telemetry_traces` MV over auto-created `otel_traces` table ([schema](#clickhouse-schema)). Can run in parallel with Runner work. |
 | ClickHouse instance | Observability | Needs enablement | TBD (Observability team) | Shared ClickHouse instance for all distributed traces ([MR](https://gitlab.com/gitlab-com/gl-infra/observability/clickhouse-cloud/-/merge_requests/102)) |
-| Authentication gateway | TBD | Not started | Post-MVC (Phase 4a) | Token-based auth for self-managed runners where OIDC is unavailable |
+| Authentication gateway | TBD | Not started | Post-MVC (Phase 4a) | Long-term standard auth for all runners; replaces MVC's OIDC shortcut |
 
 ### MVC timeline constraints
 
@@ -269,7 +269,7 @@ sequenceDiagram
     Collector->>CH: Insert into otel_traces
 ```
 
-For self-managed deployments where workload identity and OIDC are unavailable,
+For self-managed deployments, and as the long-term standard for all runners,
 a lightweight token-based authentication gateway validates runner and job tokens
 against a [Rails endpoint](#token-based-authentication-gateway) before forwarding OTLP requests.
 
@@ -359,7 +359,7 @@ This initiative requires coordination across multiple teams. MVC work items can 
 | Team/Domain                      | Responsibility                                                                                                                                                          | Blocking     | Status                   |
 | -------------------------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ------------ | ------------------------ |
 | **Runner Core** (Verify)         | [Instrument Runner to collect and push telemetry spans](https://gitlab.com/gitlab-com/content-sites/handbook/-/merge_requests/17980#note_3022842795) using standard OTEL exporter | Yes (MVC)    | Design phase             |
-| **TBD**                          | [Authentication gateway](#token-based-authentication-gateway) (token validation, OTEL forwarding) — only needed for self-managed runners (Phase 4a/4b)                     | No (Phase 4) | Not started              |
+| **TBD**                          | [Authentication gateway](#token-based-authentication-gateway) (token validation, OTEL forwarding) — standard auth for all runners (Phase 4a/4b); MVC uses OIDC as interim shortcut | No (Phase 4) | Not started              |
 | **CI Platform** (Verify)         | [Rails auth endpoint](#token-based-authentication-gateway) (`POST /api/v4/internal/ci/telemetry/auth`)                                                                    | Post-MVC     | Not started (~1 week)    |
 | **Observability**                | ClickHouse instance hosting for `otel_traces` and `ci_job_telemetry_traces` tables on the [Observability ClickHouse instance](https://gitlab.com/gitlab-com/gl-infra/observability/clickhouse-cloud/-/merge_requests/102) | Yes (MVC)    | Coordination needed      |
 | **CI Platform** (Verify)         | ClickHouse schema: `otel_traces` table + `ci_job_telemetry_traces` Materialized View ([ClickStack schema pattern](#clickhouse-schema)) | Yes (MVC)    | Not started              |
@@ -472,9 +472,16 @@ with zero-trust principles. For trusted internal components (Job Router, Rails),
 workload identity is sufficient instead of per-job token validation
 ([discussion](https://gitlab.com/gitlab-com/content-sites/handbook/-/merge_requests/17980#note_3075176238)).
 
-For **self-managed** and Dedicated deployments where OIDC/workload identity may not be available,
+For **self-managed** and Dedicated deployments, and as the long-term standard for all runners,
 a [token-based authentication gateway](#token-based-authentication-gateway) is planned for
-[Phase 4](#phase-4-beyond-gitlabcom-hosted-runners).
+[Phase 4](#phase-4-beyond-gitlabcom-hosted-runners), replacing the MVC's OIDC shortcut.
+
+NOTE:
+While OIDC/workload identity is the pragmatic choice for the MVC (GitLab.com hosted runners), token-based
+authentication is the standard path for the majority of deployments (self-managed and Dedicated runners).
+Long-term, we should converge on token-based auth as the single authentication mechanism to reduce operational
+complexity and ensure we dogfood the same auth path that customers use. OIDC can be retired once the
+token-based gateway is proven at scale.
 
 **Authentication responsibility by path**:
 
@@ -1744,7 +1751,7 @@ components need to be deployed by the customer.
 
 The primary challenge is **authentication**: these runners are outside infrastructure
 we control, so OIDC/workload identity (which relies on our identity infrastructure)
-may not be available. The [token-based authentication gateway](#token-based-authentication-gateway) provides a fallback for these runners.
+may not be available. The [token-based authentication gateway](#token-based-authentication-gateway) provides authentication for these runners and is the long-term standard auth mechanism for all runners.
 
 Additional considerations:
 
@@ -1804,7 +1811,7 @@ introduces challenges that do not apply to GitLab.com:
   not all Self-Managed deployments have it enabled. Telemetry should gracefully degrade
   when ClickHouse is unavailable.
 - **Authentication**: GitLab.com uses OIDC/workload identity, which assumes infrastructure
-  we control. Self-managed instances need the [token-based auth gateway](#token-based-authentication-gateway) as a fallback, adding another component.
+  we control. Self-managed instances use the [token-based auth gateway](#token-based-authentication-gateway), which is the long-term standard for all deployments.
 - **Network topology**: On Self-Managed instances, runners may be on different networks
   than the GitLab instance. The OTEL Collector endpoint must be reachable from runner
   infrastructure, which may require firewall or proxy configuration.
@@ -1816,9 +1823,10 @@ introduces challenges that do not apply to GitLab.com:
 
 #### Token-based authentication gateway
 
-For self-managed runners reporting to GitLab.com (Phase 4a), and for Self-Managed/Dedicated
-instances (Phase 4b), where OIDC/workload identity may not be available, a token-based
-authentication gateway sits in front of the OTEL Collector.
+A token-based authentication gateway sits in front of the OTEL Collector for
+self-managed runners reporting to GitLab.com (Phase 4a) and for Self-Managed/Dedicated
+instances (Phase 4b). This is the long-term standard authentication mechanism for all
+deployments, replacing the MVC's interim OIDC/workload identity shortcut once proven at scale.
 
 **Authentication flow (self-managed)**:
 
@@ -1854,10 +1862,10 @@ header, avoiding repeated auth requests during a telemetry session.
 
 - **Gateway implementation**: Whether to implement as a standalone lightweight service, an OTEL Collector
   extension/processor, or leverage an existing component. The gateway must be easy to operate and maintain.
-- **Auth for self-managed runners**: OIDC/workload identity works well for GitLab.com runners under our control,
-  but [may not address](https://gitlab.com/gitlab-com/content-sites/handbook/-/merge_requests/17980#note_3079360806)
-  the long-term use case of accepting traces from self-managed runners. The token-based auth gateway provides a
-  fallback, but a longer-term solution for self-managed environments remains an open question.
+- **Auth convergence**: OIDC/workload identity is an MVC shortcut for GitLab.com hosted runners but
+  [does not address](https://gitlab.com/gitlab-com/content-sites/handbook/-/merge_requests/17980#note_3079360806)
+  self-managed runners. The token-based auth gateway is the long-term standard for all deployments.
+  Once proven at scale, OIDC should be retired to reduce operational complexity and ensure dogfooding.
 - **Team ownership**: The CI Platform team (Verify) will build the Rails auth endpoint. Ownership of the gateway component itself is TBD — candidates include CI Platform, Observability, or Distribution.
 
 Related work is tracked under the [PREP work item](https://gitlab.com/gitlab-org/architecture/readiness/-/work_items/13).
@@ -1965,7 +1973,7 @@ The following questions have been resolved during design review:
 | Decision | Resolution | Rationale |
 |----------|------------|-----------|
 | **CI Function limit per job** | No limit for MVC | CI Functions map to existing build stages which are already unbounded. Monitor in production and introduce limits only if needed. |
-| **Authentication approach** | OIDC/workload identity for GitLab.com; token-based auth gateway for self-managed | Use standard OTel Collector [authentication extensions](https://opentelemetry.io/docs/collector/configuration/#authentication) on GitLab.com — avoids custom proxy, leverages OIDC/workload identity/IAP. Self-managed falls back to token-based auth gateway (Phase 4). ([discussion](https://gitlab.com/gitlab-com/content-sites/handbook/-/merge_requests/17980#note_3078583475), [follow-up](https://gitlab.com/gitlab-com/content-sites/handbook/-/merge_requests/17980#note_3079360806)) |
+| **Authentication approach** | Token-based auth gateway (long-term standard); OIDC/workload identity (MVC interim) | Token-based auth is the standard path for all runners. MVC uses OIDC/workload identity as an interim shortcut for GitLab.com hosted runners to ship faster. Long-term, token-based auth replaces OIDC to reduce operational complexity and ensure dogfooding. ([discussion](https://gitlab.com/gitlab-com/content-sites/handbook/-/merge_requests/17980#note_3078583475), [follow-up](https://gitlab.com/gitlab-com/content-sites/handbook/-/merge_requests/17980#note_3079360806)) |
 | **Auth gateway for self-managed** | Telemetry unavailable if auth gateway not deployed | Phase 4a/4b scope. Auth gateway must be included in Self-Managed/Dedicated deployment. Long-term, self-managed OIDC token issuance could eliminate the gateway. |
 | **Capability fingerprint as metadata** | Yes, include in Phase 2 | Available in job payload, enables valuable queries like "which capability groups have slow cache restores?" |
 | **ClickHouse instance** | Observability team's instance | The [Observability team's ClickHouse instance](https://gitlab.com/gitlab-com/gl-infra/observability/clickhouse-cloud/-/merge_requests/102) hosts the `otel_traces` table; the OTEL Collector writes to it directly. All distributed traces should be co-located to enable cross-service trace correlation. ([discussion](https://gitlab.com/gitlab-com/content-sites/handbook/-/merge_requests/17980#note_3078667261)) |
