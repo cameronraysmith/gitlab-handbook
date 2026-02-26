@@ -147,14 +147,22 @@ resilient to future changes.
 
 | Term | Definition |
 |------|-----------|
+| **OTLP** | [OpenTelemetry Protocol](https://opentelemetry.io/docs/specs/otel/protocol/); the wire format used by all components (Runner, Rails, Job Router) to export spans to the OTEL Collector over HTTP or gRPC. |
+| **Span** | A single timed operation within a trace, identified by a unique **Span ID** (randomly generated 64-bit value). Child spans reference their parent via `parent_span_id`, forming a tree. |
+| **CI Function** | A discrete, timed operation within a CI job — built-in stages (`pull_image`, `restore_cache`, `upload_artifacts`, `step_script`), and future declarative [steps](https://docs.gitlab.com/ci/steps/). Each CI Function is represented as a span under the job's parent span. |
 | **Pipeline trace** | All spans sharing the same Trace ID, representing a CI pipeline hierarchy's execution. There is no explicit pipeline root span — jobs are top-level spans grouped by a shared Trace ID. Not to be confused with an OTEL "trace" resource — this is simply the collection of spans that share the same Trace ID. |
 | **Trace ID** | A 128-bit identifier that groups all spans for a pipeline hierarchy. Deterministically derived from the **root** pipeline ID (see [trace context initialization](#multi-source-trace-coordination)). All jobs across parent and child pipelines share this value. |
 | **Job span** | A span representing a single job's execution lifecycle. In the root pipeline, job spans are root-level spans (no parent). In child pipelines, job spans are children of the trigger (bridge) job's span. |
 | **Parent span ID** | The span ID of the job's span, passed to the Runner in the job payload so it can attach child spans (CI Functions, build stages) under the correct job. |
 | **`features.tracing`** | A unified object in the `/api/v4/jobs/request` response that combines feature negotiation and trace context. Its presence signals that telemetry is enabled; it contains `trace_id` (pipeline) and `span_parent_id` (job). See [job payload changes](#job-payload-changes-feature-negotiation--trace-context). |
+| **`ServiceName`** | The OTEL [service name](https://opentelemetry.io/docs/specs/semconv/resource/#service) resource attribute identifying the emitting component (e.g. `gitlab-ci-runner`, `gitlab-ci-job-router`, `gitlab-ci-rails`). Used to filter and route spans into domain-specific Materialized Views. |
+| **Resource attributes** | OTLP resource-level key-value pairs describing the entity producing telemetry (e.g. `ci.pipeline.id`, `ci.job.id`, `ci.project.id`). Stored in `otel_traces.ResourceAttributes`. Stable per TracerProvider instance — in this design, per job. |
+| **Span attributes** | OTLP span-level key-value pairs describing a specific operation (e.g. cache key, artifact name, transfer bytes). Stored in `otel_traces.SpanAttributes` and denormalized into typed columns in `ci_job_telemetry_traces`. |
+| **`traversal_path`** | A denormalized namespace hierarchy key (e.g. `0/…/group_id/project_id/`) computed at insert time via ClickHouse dictionary lookup, enabling efficient org/group/project-level aggregation queries. |
 | **OTEL Collector** | The OpenTelemetry Collector instance managed by the Observability team that receives, processes, and exports spans to ClickHouse. |
 | **`otel_traces`** | The service-agnostic ClickHouse table where the OTEL Collector writes raw spans. Follows the standard OTEL schema and is shared across all instrumented services. |
-| **`ci_job_telemetry_traces`** | A ClickHouse [Materialized View](https://clickhouse.com/docs/en/sql-reference/statements/create/view#materialized-view) that projects CI-specific columns from `otel_traces` into a query-optimized schema. This is the primary table queried by the [query layer](https://gitlab.com/gitlab-org/gitlab/-/issues/590589). |
+| **`ci_job_telemetry_traces`** | A ClickHouse [Materialized View](https://clickhouse.com/docs/en/sql-reference/statements/create/view#materialized-view) that projects CI-specific columns from `otel_traces` into a query-optimized schema. Fires on insert into `otel_traces`, filtering by `ServiceName`. This is the primary table queried by the [query layer](https://gitlab.com/gitlab-org/gitlab/-/issues/590589). |
+| **Job Router** | The [KAS](https://docs.gitlab.com/ee/administration/clusters/kas/) module responsible for CI job scheduling and runner assignment. Emits routing spans (`router_job_pending` through `router_job_running`) in Phase 3. |
 
 ## Proposal
 
