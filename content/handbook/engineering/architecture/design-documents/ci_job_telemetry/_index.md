@@ -38,7 +38,7 @@ Multiple sources contribute spans for the same CI job:
 1. **Runner**: Execution-level metrics (CI Functions, resource operations)
 
 Each component pushes telemetry directly to the backend
-using standard OTEL exporters, authenticated via OIDC/workload identity (MVC) or a
+using standard OTEL exporters, authenticated through OIDC/workload identity (MVC) or a
 token-based gateway (long-term).
 See [Open Question: Job Router telemetry](#open-questions) for Job Router integration details.
 CI Functions are the unified abstraction for all timed operations within a job, encompassing:
@@ -148,17 +148,17 @@ resilient to future changes.
 | Term | Definition |
 |------|-----------|
 | **OTLP** | [OpenTelemetry Protocol](https://opentelemetry.io/docs/specs/otel/protocol/); the wire format used by all components (Runner, Rails, Job Router) to export spans to the OTEL Collector over HTTP or gRPC. |
-| **Span** | A single timed operation within a trace, identified by a unique **Span ID** (randomly generated 64-bit value). Child spans reference their parent via `parent_span_id`, forming a tree. |
+| **Span** | A single timed operation within a trace, identified by a unique **Span ID** (randomly generated 64-bit value). Child spans reference their parent through `parent_span_id`, forming a tree. |
 | **CI Function** | A discrete, timed operation within a CI job — built-in stages (`pull_image`, `restore_cache`, `upload_artifacts`, `step_script`), and future declarative [steps](https://docs.gitlab.com/ci/steps/). Each CI Function is represented as a span under the job's parent span. |
 | **Pipeline trace** | All spans sharing the same Trace ID, representing a CI pipeline hierarchy's execution. There is no explicit pipeline root span — jobs are top-level spans grouped by a shared Trace ID. Not to be confused with an OTEL "trace" resource — this is simply the collection of spans that share the same Trace ID. |
 | **Trace ID** | A 128-bit identifier that groups all spans for a pipeline hierarchy. Deterministically derived from the **root** pipeline ID (see [trace context initialization](#multi-source-trace-coordination)). All jobs across parent and child pipelines share this value. |
 | **Job span** | A span representing a single job's execution lifecycle. In the root pipeline, job spans are root-level spans (no parent). In child pipelines, job spans are children of the trigger (bridge) job's span. |
 | **Parent span ID** | The span ID of the job's span, passed to the Runner in the job payload so it can attach child spans (CI Functions, build stages) under the correct job. |
 | **`features.tracing`** | A unified object in the `/api/v4/jobs/request` response that combines feature negotiation and trace context. Its presence signals that telemetry is enabled; it contains `trace_id` (pipeline) and `span_parent_id` (job). See [job payload changes](#job-payload-changes). |
-| **`ServiceName`** | The OTEL [service name](https://opentelemetry.io/docs/specs/semconv/resource/#service) resource attribute identifying the emitting component (e.g. `gitlab-ci-runner`, `gitlab-ci-job-router`, `gitlab-ci-rails`). Used to filter and route spans into domain-specific Materialized Views. |
-| **Resource attributes** | OTLP resource-level key-value pairs describing the entity producing telemetry (e.g. `ci.pipeline.id`, `ci.job.id`, `ci.project.id`). Stored in `otel_traces.ResourceAttributes`. Stable per TracerProvider instance — in this design, per job. |
-| **Span attributes** | OTLP span-level key-value pairs describing a specific operation (e.g. cache key, artifact name, transfer bytes). Stored in `otel_traces.SpanAttributes` and denormalized into typed columns in `ci_job_telemetry_traces`. |
-| **`traversal_path`** | A denormalized namespace hierarchy key (e.g. `0/…/group_id/project_id/`) computed at insert time via ClickHouse dictionary lookup, enabling efficient org/group/project-level aggregation queries. |
+| **`ServiceName`** | The OTEL [service name](https://opentelemetry.io/docs/specs/semconv/resource/#service) resource attribute identifying the emitting component (for example, `gitlab-ci-runner`, `gitlab-ci-job-router`, `gitlab-ci-rails`). Used to filter and route spans into domain-specific Materialized Views. |
+| **Resource attributes** | OTLP resource-level key-value pairs describing the entity producing telemetry (for example, `ci.pipeline.id`, `ci.job.id`, `ci.project.id`). Stored in `otel_traces.ResourceAttributes`. Stable per TracerProvider instance — in this design, per job. |
+| **Span attributes** | OTLP span-level key-value pairs describing a specific operation (for example, cache key, artifact name, transfer bytes). Stored in `otel_traces.SpanAttributes` and denormalized into typed columns in `ci_job_telemetry_traces`. |
+| **`traversal_path`** | A denormalized namespace hierarchy key (for example, `0/…/group_id/project_id/`) computed at insert time through a ClickHouse dictionary lookup, enabling efficient org/group/project-level aggregation queries. |
 | **OTEL Collector** | The OpenTelemetry Collector instance managed by the Observability team that receives, processes, and exports spans to ClickHouse. |
 | **`otel_traces`** | The service-agnostic ClickHouse table where the OTEL Collector writes raw spans. Follows the standard OTEL schema and is shared across all instrumented services. |
 | **`ci_job_telemetry_traces`** | A ClickHouse [Materialized View](https://clickhouse.com/docs/en/sql-reference/statements/create/view#materialized-view) that projects CI-specific columns from `otel_traces` into a query-optimized schema. Fires on insert into `otel_traces`, filtering by `ServiceName`. This is the primary table queried by the [query layer](https://gitlab.com/gitlab-org/gitlab/-/issues/590589). |
@@ -394,7 +394,7 @@ This initiative requires coordination across multiple teams. MVC work items can 
 - **Observability collaboration**: The Observability team is building distributed tracing infrastructure for all GitLab
   services (see [epic 1517](https://gitlab.com/groups/gitlab-com/gl-infra/-/epics/1517)). They may provide the OTEL Collector
   deployment and ClickHouse hosting as part of their `tenant-observability-stack`. See [Relationship to GitLab Observability](#relationship-to-gitlab-observability).
-- For MVC (GitLab.com), runners authenticate via OIDC/workload identity directly to the OTEL Collector, avoiding the need for a custom auth proxy.
+- For MVC (GitLab.com), runners authenticate with OIDC/workload identity directly to the OTEL Collector, avoiding the need for a custom auth proxy.
   For self-managed (post-MVC), a [token-based authentication gateway](#token-based-authentication-gateway) validates runner and job tokens.
 
 **Key coordination points for MVC**:
@@ -441,7 +441,7 @@ See [pricing calculator](https://clickhouse.com/pricing?plan=enterprise&provider
 ### Telemetry ingestion endpoint
 
 Each telemetry source uses a standard OTEL exporter to push spans to the OTEL Collector endpoint.
-For MVC (GitLab.com), runners authenticate via OIDC directly to the Collector — no custom auth gateway
+For MVC (GitLab.com), runners authenticate with OIDC directly to the Collector — no custom auth gateway
 is needed. For MVC, only Runner telemetry is in scope; Rails lifecycle spans are Phase 2 and Job Router telemetry is Phase 3.
 
 The Runner uses the OpenTelemetry Go SDK (`go.opentelemetry.io/otel`) to create spans and export them
@@ -531,7 +531,7 @@ is a span with:
 
 - **Span name**: The function name (for example, `pull_image`, `restore_cache`)
 - **Trace ID**: The pipeline's [Trace ID](#key-definitions) (shared across all jobs in the pipeline)
-- **Span ID**: Randomly generated 16-byte ID by the [OpenTelemetry SDK](https://opentelemetry.io/docs/specs/otel/trace/sdk/#id-generators), ensuring uniqueness even for parallel spans with the same name (e.g., multiple concurrent `download_artifact` spans)
+- **Span ID**: Randomly generated 16-byte ID by the [OpenTelemetry SDK](https://opentelemetry.io/docs/specs/otel/trace/sdk/#id-generators), ensuring uniqueness even for parallel spans with the same name (for example, multiple concurrent `download_artifact` spans)
 - **Parent span ID**: The parent span's ID (for example, CI Function spans reference `job_execution` as parent)
 - **Timestamps**: `start_time` and `end_time` as OTLP timestamps (see [Open Question: Clock synchronization](#open-questions))
 - **Status**: Uses the standard OTLP `StatusCode` (`STATUS_CODE_OK`, `STATUS_CODE_ERROR`, `STATUS_CODE_UNSET`) and `StatusMessage` (error details for failed operations)
@@ -1142,7 +1142,7 @@ Each component uses [LabKit](https://gitlab.com/gitlab-org/labkit) (GitLab's Go 
 which wraps the standard OTEL SDK) to push spans to the OTEL Collector.
 Key implementation points:
 
-1. **OTEL SDK exporter via LabKit**: Configure the [LabKit tracing](https://gitlab.com/gitlab-org/labkit/-/blob/master/tracing/initialization_options.go) connection string on each runner manager to push spans to the OTEL Collector endpoint as CI Functions complete. This is a static runner manager configuration — the endpoint is not passed per-job. The Observability team is [integrating an OTel collector directly into LabKit](https://gitlab.com/gitlab-org/labkit/-/merge_requests/280), which will provide sensible defaults on sampling and batching out of the box.
+1. **OTEL SDK exporter through LabKit**: Configure the [LabKit tracing](https://gitlab.com/gitlab-org/labkit/-/blob/master/tracing/initialization_options.go) connection string on each runner manager to push spans to the OTEL Collector endpoint as CI Functions complete. This is a static runner manager configuration — the endpoint is not passed per-job. The Observability team is [integrating an OTel collector directly into LabKit](https://gitlab.com/gitlab-org/labkit/-/merge_requests/280), which will provide sensible defaults on sampling and batching out of the box.
 1. **Timing collection**: Runner already tracks section start/end for trace log output; extend this to stream structured span data. The trace context (`trace_id`, `span_id`) enables future [correlation with CI job logs](#ci-job-log-correlation).
 1. **Metadata enrichment**: Add relevant context (image names, cache keys, Git parameters) from the job configuration
 1. **Graceful degradation**: Telemetry is best-effort and never affects job outcome. See [Failure handling](#failure-handling) for details.
@@ -1155,13 +1155,13 @@ NOTE: Runner implementation details are tracked in [epic &20633](https://gitlab.
 #### Failure handling
 
 Telemetry is strictly best-effort — it must never cause a job to fail, slow down, or
-change behavior. The OTEL SDK (via LabKit) provides built-in resilience, and the Runner
+change behavior. The OTEL SDK (through LabKit) provides built-in resilience, and the Runner
 adds additional safeguards:
 
 | Scenario | Runner behavior |
 |----------|----------------|
 | **Collector unreachable** | The OTLP exporter retries transient errors with [exponential backoff and jitter](https://opentelemetry.io/docs/specs/otel/protocol/exporter/#retry). Unrecoverable export errors are [reported to the global `otel.ErrorHandler`](https://opentelemetry.io/docs/specs/otel/error-handling/#configuring-error-handlers), which the Runner uses to increment Prometheus counters. Job execution proceeds normally. |
-| **Sustained outage** | Spans buffer in the [`BatchSpanProcessor`](https://opentelemetry.io/docs/specs/otel/trace/sdk/#batching-processor) queue (bounded by [`MaxQueueSize`](https://pkg.go.dev/go.opentelemetry.io/otel/sdk/trace#BatchSpanProcessorOptions), default 2048). When the queue is full, **new** spans are dropped on enqueue (not oldest). The Runner detects drops via the [`otel.ErrorHandler`](https://opentelemetry.io/docs/specs/otel/error-handling/#configuring-error-handlers) and increments the `ci_telemetry_spans_dropped_total` Prometheus metric. |
+| **Sustained outage** | Spans buffer in the [`BatchSpanProcessor`](https://opentelemetry.io/docs/specs/otel/trace/sdk/#batching-processor) queue (bounded by [`MaxQueueSize`](https://pkg.go.dev/go.opentelemetry.io/otel/sdk/trace#BatchSpanProcessorOptions), default 2048). When the queue is full, **new** spans are dropped on enqueue (not oldest). The Runner detects drops through the [`otel.ErrorHandler`](https://opentelemetry.io/docs/specs/otel/error-handling/#configuring-error-handlers) and increments the `ci_telemetry_spans_dropped_total` Prometheus metric. |
 | **Post-job flush timeout** | Runner calls [`TracerProvider.Shutdown(ctx)`](https://opentelemetry.io/docs/specs/otel/trace/sdk/#shutdown) with a deadline (default: 30 seconds). Shutdown [reports whether it succeeded, failed, or timed out](https://opentelemetry.io/docs/specs/otel/trace/sdk/#shutdown). Undelivered spans are dropped and a warning is logged. |
 | **Malformed/rejected spans** | Collector returns `400 Bad Request` (a non-transient error per the [OTLP spec](https://opentelemetry.io/docs/specs/otlp/#failures-1)). The OTLP exporter does not retry; the error is reported to [`otel.ErrorHandler`](https://opentelemetry.io/docs/specs/otel/error-handling/#configuring-error-handlers). |
 | **Auth failure (401/403)** | Runner logs the error and disables telemetry export for the remainder of the job. Job proceeds normally. |
@@ -1199,8 +1199,8 @@ sequenceDiagram
 
 **Key architectural points**:
 
-1. **Standard OTEL export via LabKit**: Runner uses [LabKit](https://gitlab.com/gitlab-org/labkit) to push spans to the
-   OTEL Collector (directly with OIDC on GitLab.com, or via the authentication gateway for self-managed runners).
+1. **Standard OTEL export through LabKit**: Runner uses [LabKit](https://gitlab.com/gitlab-org/labkit) to push spans to the
+   OTEL Collector (directly with OIDC on GitLab.com, or through the authentication gateway for self-managed runners).
    LabKit wraps the standard OTEL SDK, providing consistent tracing configuration across all GitLab Go services.
 
 1. **Step-runner span collection**: Step-runner collects spans from CI Functions and forwards them to Runner.
@@ -1266,7 +1266,7 @@ at the OTEL Collector. The **client decides** which traces to sample at creation
 ensuring minimal overhead on the runner side and preventing the Collector from being
 overwhelmed with traffic that would be dropped in most cases.
 
-1. Start with a low sampling rate (e.g., 10%) to validate the pipeline works correctly
+1. Start with a low sampling rate (for example, 10%) to validate the pipeline works correctly
 1. Gradually increase the rate as we confirm storage and query performance are acceptable
 1. Target higher rates (up to 100%) for the Customer0 scope once the pipeline is proven,
    since this is a low-volume subset of overall CI traffic
@@ -1281,7 +1281,7 @@ defaults on sampling and batching, simplifying the initial rollout.
 Move probabilistic sampling decisions to the Collector for more flexibility. This allows
 adjusting sampling rates centrally without reconfiguring runner managers:
 
-1. Reset to a low sampling rate (e.g., 1-5%) when expanding beyond CI Functions
+1. Reset to a low sampling rate (for example, 1-5%) when expanding beyond CI Functions
 1. Gradually increase the percentage as we validate at higher volumes
 1. CI Functions may retain a higher sampling rate than general job traces, since they produce
    richer span hierarchies
@@ -1390,7 +1390,7 @@ This section analyzes security considerations for the telemetry endpoint.
 
 | Control          | Implementation                           |
 | ---------------- | ---------------------------------------- |
-| Authentication   | OIDC/workload identity (MVC); CI job and runner token via auth gateway (post-MVC) |
+| Authentication   | OIDC/workload identity (MVC); CI job and runner token through auth gateway (post-MVC) |
 | Authorization    | Runner-to-job assignment verification    |
 | Input validation | Schema validation, allowlists            |
 | Rate limiting    | Per-stream rate limit, max spans per job |
@@ -1444,7 +1444,7 @@ rather than compete with it:
    schema and Materialized Views remain the same.
 2. **Shared schema**: The service-agnostic `otel_traces` table is designed for multi-service use. Other teams
    can emit traces into the same table, with their own Materialized Views for domain-specific queries.
-3. **Rails tracing via LabKit**: The Observability team is adding OTEL trace collection to Rails through
+3. **Rails tracing through LabKit**: The Observability team is adding OTEL trace collection to Rails through
    [LabKit](https://gitlab.com/gitlab-org/ruby/gems/labkit-ruby/-/merge_requests/228) (@hmerscher).
    Phase 2 (Rails lifecycle spans) should build on this work rather than introducing separate instrumentation.
    Past attempts at Rails tracing have stumbled on data volume and instrumentation overhead, so careful
@@ -1644,7 +1644,7 @@ ClickHouse Materialized View — no custom Collector processors are needed. The 
 
 The OTEL Collector ClickHouse exporter auto-creates an `otel_traces` table whose core columns
 (names, types, ordering) closely match the ClickStack schema, though minor differences exist
-(e.g., `Nested` vs `Array` syntax for Events/Links, codec parameters, ClickStack-specific indexes).
+(for example, `Nested` vs `Array` syntax for Events/Links, codec parameters, ClickStack-specific indexes).
 See [Alternative 6](#alternative-6-clickstack) for the full comparison and migration path.
 
 ### Alternative 6: ClickStack
@@ -1809,7 +1809,7 @@ The Observability team's
 provides a distribution path for these components — in particular, the `k8s-monitoring-stack` Helm chart
 includes an OTEL Collector. This approach ships observability **alongside** GitLab as a separately
 installable component rather than bundling it into GitLab itself, avoiding licensing issues
-(e.g., Grafana).
+(for example, Grafana).
 
 **Data topology**: Each deployment type has its own isolated ClickHouse instance — telemetry data does not
 cross deployment boundaries:
@@ -1825,11 +1825,11 @@ cross deployment boundaries:
 - **Dedicated**: Requires adding OTEL Collector and ClickHouse configuration into
   [GET](https://gitlab.com/gitlab-com/gl-infra/gitlab-environment-toolkit)/[Instrumentor](https://gitlab.com/gitlab-com/gl-infra/gitlab-dedicated/instrumentor)
   for each Dedicated instance.
-- **Self-Managed**: The OTEL Collector is available via the Tenant Observability Stack's
+- **Self-Managed**: The OTEL Collector is available through the Tenant Observability Stack's
   `k8s-monitoring-stack` Helm chart. For Omnibus deployments,
   [OAK (Omnibus Alternative Kit)](/handbook/engineering/architecture/design-documents/selfmanaged_segmentation/)
   provides an alternative delivery path. In both cases, the component is **disabled by default**
-  and enabled via configuration.
+   and enabled through configuration.
 
 #### Beyond-MVP challenges
 
@@ -1837,14 +1837,14 @@ Deploying the telemetry stack on Self-Managed and Dedicated instances
 ([discussion](https://gitlab.com/gitlab-com/content-sites/handbook/-/merge_requests/17980#note_3079154001))
 introduces challenges that do not apply to GitLab.com:
 
-- **New infrastructure component**: The OTEL Collector is available via the Observability team's
+- **New infrastructure component**: The OTEL Collector is available through the Observability team's
   [Tenant Observability Stack](https://gitlab-com.gitlab.io/gl-infra/terraform-modules/observability/tenant-observability-stack/)
   (`k8s-monitoring-stack` Helm chart) or through
   [OAK](/handbook/engineering/architecture/design-documents/selfmanaged_segmentation/)
   for Omnibus deployments. Integrating CI telemetry configuration into these distribution
   paths adds operational complexity for administrators.
 - **ClickHouse dependency**: Self-Managed telemetry requires a ClickHouse instance. While
-  GitLab already uses ClickHouse for other features (e.g., error tracking, analytics),
+  GitLab already uses ClickHouse for other features (for example, error tracking, analytics),
   not all Self-Managed deployments have it enabled. Telemetry should gracefully degrade
   when ClickHouse is unavailable.
 - **Authentication**: GitLab.com uses OIDC/workload identity, which assumes infrastructure
@@ -1969,7 +1969,7 @@ Once CI telemetry is exposed through GraphQL/GLQL, Duo agents can automatically 
 
 Builds on Phase 5's aggregated metrics to enable automated alerting on metric deviations.
 
-1. **Baseline tables**: Store computed baselines (e.g. 7-day rolling averages) that alerts can compare against
+1. **Baseline tables**: Store computed baselines (for example, 7-day rolling averages) that alerts can compare against
 
 1. **Alert integration**: Integrate with GitLab's existing alerting infrastructure or external systems (Prometheus Alertmanager, PagerDuty) to trigger notifications when:
    - Cache hit rate drops below threshold
@@ -2014,13 +2014,13 @@ The following questions have been resolved during design review:
 | **Authentication approach** | Token-based auth gateway (long-term standard); OIDC/workload identity (MVC interim) | Token-based auth is the standard path for all runners. MVC uses OIDC/workload identity as an interim shortcut for GitLab.com hosted runners to ship faster. Long-term, token-based auth replaces OIDC to reduce operational complexity and ensure dogfooding. ([discussion](https://gitlab.com/gitlab-com/content-sites/handbook/-/merge_requests/17980#note_3078583475), [follow-up](https://gitlab.com/gitlab-com/content-sites/handbook/-/merge_requests/17980#note_3079360806)) |
 | **Auth gateway for self-managed** | Telemetry unavailable if auth gateway not deployed | Phase 4a/4b scope. Auth gateway must be included in Self-Managed/Dedicated deployment. Long-term, self-managed OIDC token issuance could eliminate the gateway. |
 | **Capability fingerprint as metadata** | Yes, include in Phase 2 | Available in job payload, enables valuable queries like "which capability groups have slow cache restores?" |
-| **ClickHouse instance** | Observability team's instance (MVC) | The [Observability team's ClickHouse instance](https://gitlab.com/gitlab-com/gl-infra/observability/clickhouse-cloud/-/merge_requests/102) hosts the `otel_traces` table; the OTEL Collector writes to it directly. Post-MVC, the Collector can fan out to the production CH instance for in-product queries via `ClickHouse::Client`. ([discussion](https://gitlab.com/gitlab-com/content-sites/handbook/-/merge_requests/17980#note_3078667261)) |
+| **ClickHouse instance** | Observability team's instance (MVC) | The [Observability team's ClickHouse instance](https://gitlab.com/gitlab-com/gl-infra/observability/clickhouse-cloud/-/merge_requests/102) hosts the `otel_traces` table; the OTEL Collector writes to it directly. Post-MVC, the Collector can fan out to the production CH instance for in-product queries through `ClickHouse::Client`. ([discussion](https://gitlab.com/gitlab-com/content-sites/handbook/-/merge_requests/17980#note_3078667261)) |
 | **Telemetry coverage measurement** | Use Service Ping | Report ratio of jobs with telemetry spans vs total jobs completed in a given period. |
 | **Memory management for spans** | Non-issue with OTEL SDK batching | OTEL SDK batches spans (default 5-second intervals or max count) and exports them. Spans are not accumulated indefinitely in memory. |
 | **Resource usage metrics** | Yes, post-MVC using "span filters" | Collected by step-runner through Platform Services plugins; environment-specific (Docker API, Kubernetes Metrics Server, `/proc` parsing). See [Step-runner telemetry integration](#step-runner-telemetry-integration). |
 | **Authentication grace period TTL** | Fixed at 60 seconds, not configurable | Allows buffered spans to flush after job completion. Uses `Ci::JobAuthFinder` with grace period parameter for expired JWTs ([discussion](https://gitlab.com/gitlab-com/content-sites/handbook/-/merge_requests/17980#note_3069246489)). |
 | **Clock synchronization** | Trust durations and parent-child relationships | CI Functions can be delegated to step runners on different hosts with clock drift. Based on [Jaeger prior art](https://github.com/jaegertracing/jaeger/issues/722):<br/>• Trust durations from monotonic clocks<br/>• Use `trace_id`/`span_id`/`parent_span_id` for hierarchy, not timestamp ordering<br/>• Accept visual oddities in trace UIs<br/>• Leverage backend clock skew adjusters |
-| **ClickHouse instance for Rails queries** | OTEL Collector fan-out to production CH | The OTEL Collector writes to the Observability CH instance for MVC. Post-MVC (Phase 5), the Collector fans out to also write to the main production CH instance, so Rails can query via the existing `ClickHouse::Client`. No data replication or sync lag needed. ([discussion](https://gitlab.com/gitlab-com/content-sites/handbook/-/merge_requests/17980#note_3112470636)) |
+| **ClickHouse instance for Rails queries** | OTEL Collector fan-out to production CH | The OTEL Collector writes to the Observability CH instance for MVC. Post-MVC (Phase 5), the Collector fans out to also write to the main production CH instance, so Rails can query through the existing `ClickHouse::Client`. No data replication or sync lag needed. ([discussion](https://gitlab.com/gitlab-com/content-sites/handbook/-/merge_requests/17980#note_3112470636)) |
 
 ## Open Questions
 
@@ -2281,8 +2281,8 @@ runner-side configuration). To be decided before Phase 2.
    - Removed stale "~3 weeks from prioritization" estimate
 
 1. **Sampling strategy** (per @reprazent feedback):
-   - MVC: Start with low sampling rate (e.g., 10%), ramp up as pipeline is validated
-   - Broader rollout: Head-based probabilistic sampling via OTEL Collector's `probabilisticsamplerprocessor`
+   - MVC: Start with low sampling rate (for example, 10%), ramp up as pipeline is validated
+   - Broader rollout: Head-based probabilistic sampling through OTEL Collector's `probabilisticsamplerprocessor`
 
 1. **Expand Phase 4 self-managed deployment model** (per @ahegyi and @ankitbhatnagar feedback):
    - Clarified that OTEL Collector is a new additional component for self-managed
@@ -2290,7 +2290,7 @@ runner-side configuration). To be decided before Phase 2.
      network connectivity, auth without OIDC, Dedicated/GET integration, and upgrade path
 
 1. **Reference Tenant Observability Stack for self-managed deployment** (per @reprazent feedback):
-   - Phase 4b: OTEL Collector is available via the Observability team's
+   - Phase 4b: OTEL Collector is available through the Observability team's
      [Tenant Observability Stack](https://gitlab-com.gitlab.io/gl-infra/terraform-modules/observability/tenant-observability-stack/)
      (`k8s-monitoring-stack` Helm chart) rather than being shipped inside GitLab itself
    - Updated beyond-MVP challenges to reflect the new distribution path
@@ -2321,53 +2321,53 @@ runner-side configuration). To be decided before Phase 2.
    - Presence of `features.tracing` = enabled; absence = disabled (no separate boolean flag)
    - Explicitly notes that OTEL Collector endpoint is not in the payload (static runner manager config)
 1. Add MVC timeline estimates and sequencing:
-    - CI Platform feature negotiation + trace context: ~1 week (prerequisite for Runner)
-    - Runner Phases 1+2 (feature negotiation + first span + built-in stages): ~1 week (started)
-    - CI Platform Materialized View: ~1 week (parallel with Runner)
-    - Runner Phase 3 (CI Functions): ~2 weeks (conservative)
-    - Critical path: ~4-5 weeks end-to-end
+   - CI Platform feature negotiation + trace context: ~1 week (prerequisite for Runner)
+   - Runner Phases 1+2 (feature negotiation + first span + built-in stages): ~1 week (started)
+   - CI Platform Materialized View: ~1 week (parallel with Runner)
+   - Runner Phase 3 (CI Functions): ~2 weeks (conservative)
+   - Critical path: ~4-5 weeks end-to-end
 
 1. **Phased sampling strategy and LabKit OTel collector** (per @reprazent feedback):
-    - Restructured sampling strategy into three phases: head sampling (MVC) → collector-based
-      probabilistic (broader rollout) → tail sampling (future)
-    - Head sampling: client decides, minimal overhead, prevents overwhelming the collector
-    - Tail sampling: collector keeps traces for failed/slow jobs, drops routine healthy traces
-    - Referenced [LabKit MR !280](https://gitlab.com/gitlab-org/labkit/-/merge_requests/280)
-      which integrates an OTel collector directly into LabKit with sensible sampling/batching defaults
+   - Restructured sampling strategy into three phases: head sampling (MVC) → collector-based
+     probabilistic (broader rollout) → tail sampling (future)
+   - Head sampling: client decides, minimal overhead, prevents overwhelming the collector
+   - Tail sampling: collector keeps traces for failed/slow jobs, drops routine healthy traces
+   - Referenced [LabKit MR !280](https://gitlab.com/gitlab-org/labkit/-/merge_requests/280)
+     which integrates an OTel collector directly into LabKit with sensible sampling/batching defaults
 
 1. **Key definitions section** (per @fabiopitino feedback):
-    - Added [Key Definitions](#key-definitions) section with canonical definitions of Trace ID,
-      Job Span, Parent Span ID, `features.tracing`, OTEL Collector,
-      and ClickHouse tables (`otel_traces`, `ci_job_telemetry_traces`)
-    - Replaced repeated implementation details throughout the document with references
-      to the definitions, making future changes easier
+   - Added [Key Definitions](#key-definitions) section with canonical definitions of Trace ID,
+     Job Span, Parent Span ID, `features.tracing`, OTEL Collector,
+     and ClickHouse tables (`otel_traces`, `ci_job_telemetry_traces`)
+   - Replaced repeated implementation details throughout the document with references
+     to the definitions, making future changes easier
 
 1. **Pipeline as trace, jobs as spans** (per @fabiopitino feedback):
-    - Changed trace hierarchy: Trace ID is now derived from pipeline ID (not job ID),
-      making the pipeline the top-level trace with each job as a top-level span
-    - Enables full pipeline view in tracing UI and cross-pipeline drill-down via span links
-    - Updated Key Definitions, trace context initialization, span hierarchy, job payload,
-      and all references throughout the document
+   - Changed trace hierarchy: Trace ID is now derived from pipeline ID (not job ID),
+     making the pipeline the top-level trace with each job as a top-level span
+   - Enables full pipeline view in tracing UI and cross-pipeline drill-down through span links
+   - Updated Key Definitions, trace context initialization, span hierarchy, job payload,
+     and all references throughout the document
 
 1. **Unified `features.tracing` payload** (per @fabiopitino feedback):
-    - Merged separate `features.job_telemetry` (boolean) and `trace_context` (object) into a single
-      `features.tracing` object: `{ trace_id, span_parent_id }`
-    - Presence of `features.tracing` = enabled; absence = disabled (no separate boolean flag)
-    - Renamed `parent_span_id` → `span_parent_id` in the job payload to follow OTEL naming conventions
-    - Updated Key Definitions, job payload changes, Runner changes, sequence diagram,
-      component availability table, and timeline references
+   - Merged separate `features.job_telemetry` (boolean) and `trace_context` (object) into a single
+     `features.tracing` object: `{ trace_id, span_parent_id }`
+   - Presence of `features.tracing` = enabled; absence = disabled (no separate boolean flag)
+   - Renamed `parent_span_id` → `span_parent_id` in the job payload to follow OTEL naming conventions
+   - Updated Key Definitions, job payload changes, Runner changes, sequence diagram,
+     component availability table, and timeline references
 
 1. **No pipeline root span; child pipeline nesting**:
-    - Removed pipeline-level root span — job spans are root-level spans grouped by shared Trace ID
-    - Trace ID is derived from the **root** pipeline ID, so child pipelines inherit the parent's trace
-    - Child pipeline jobs use the trigger (bridge) job's span ID as `span_parent_id`, nesting
-      them under the trigger job in the trace tree
-    - A pipeline root span can be added in the future if needed
+   - Removed pipeline-level root span — job spans are root-level spans grouped by shared Trace ID
+   - Trace ID is derived from the **root** pipeline ID, so child pipelines inherit the parent's trace
+   - Child pipeline jobs use the trigger (bridge) job's span ID as `span_parent_id`, nesting
+     them under the trigger job in the trace tree
+   - A pipeline root span can be added in the future if needed
 
 1. **Key definitions section** (per @fabiopitino feedback):
-    - Added [Key Definitions](#key-definitions) section with canonical definitions of Trace ID,
-      Root Span, Parent Span ID, Trace Context, Feature Negotiation, and OTEL Collector
-    - Replaced repeated implementation details (e.g. "derived from job_id") throughout the
-      document with references to the definitions, making future changes easier
+   - Added [Key Definitions](#key-definitions) section with canonical definitions of Trace ID,
+     Root Span, Parent Span ID, Trace Context, Feature Negotiation, and OTEL Collector
+   - Replaced repeated implementation details (for example, "derived from job_id") throughout the
+     document with references to the definitions, making future changes easier
 
 </details>
