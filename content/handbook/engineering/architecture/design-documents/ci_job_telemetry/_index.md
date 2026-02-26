@@ -61,7 +61,7 @@ This section summarizes the components required for CI Job Telemetry and their c
 | Feature negotiation + trace context | CI Platform | Not started | ~1 week | Rails job payload changes: `features.tracing` ([&20945](https://gitlab.com/groups/gitlab-org/-/epics/20945)) |
 | Runner instrumentation | Runner Core | [In progress](https://gitlab.com/groups/gitlab-org/-/epics/20633) | ~3 weeks (Phases 1+2: ~1w, Phase 3: ~2w) | Collects telemetry spans, pushes to OTEL Collector with OIDC auth. Blocked on feature negotiation + trace context. |
 | Rails lifecycle spans | CI Platform | Not started | Post-MVC (Phase 2) | `job_lifecycle`, `job_pending`, `job_running` spans from Rails state machine ([Phase 2](#phase-2-rails-integration)) |
-| Job Router telemetry | Runner Core | Not started | Post-MVC (Phase 3) | Scheduling spans from KAS Job Router (`router_job_pending` through `router_job_running`) ([Phase 3](#phase-3-job-router-integration)) |
+| Job Router telemetry | Runner Core | Not started | Post-MVC (Phase 3) | Scheduling spans from KAS Job Router (`router_job_pending` through `router_job_running`) ([Phase 3](#phase-3-job-router-telemetry)) |
 | OTEL Collector | Observability | Production-ready | Available | Standard OTEL Collector with ClickHouse exporter — writes to `otel_traces`. Uses [loadbalancing exporter](https://github.com/open-telemetry/opentelemetry-collector-contrib/tree/main/exporter/loadbalancingexporter) for trace-ID-based routing at scale. |
 | CI telemetry Materialized View | CI Platform | Not started | ~1 week | `ci_job_telemetry_traces` MV over auto-created `otel_traces` table ([schema](#clickhouse-schema)). Can run in parallel with Runner work. |
 | ClickHouse instance | Observability | Needs enablement | TBD (Observability team) | Shared ClickHouse instance for all distributed traces ([MR](https://gitlab.com/gitlab-com/gl-infra/observability/clickhouse-cloud/-/merge_requests/102)) |
@@ -79,7 +79,7 @@ This section summarizes the components required for CI Job Telemetry and their c
   - ClickHouse instance enablement for CI telemetry (TBD, depends on Observability team prioritization)
   - OTEL Collector deployment (standard component, managed by Observability; single well-known endpoint for all telemetry sources)
 
-See [Cross-Team Dependencies](#cross-team-dependencies) for detailed breakdown. For the post-MVC roadmap (Rails lifecycle spans, Job Router telemetry, customer-owned runners, Self-Managed/Dedicated), see the [phased rollout plan](#phased-rollout-plan).
+See [Cross-Team Dependencies](#cross-team-dependencies) for detailed breakdown. For the post-MVC roadmap (Rails lifecycle spans, Job Router telemetry, customer-owned runners, Self-Managed/Dedicated), see the [post-MVC phases](#post-mvc-phases).
 
 ## Motivation
 
@@ -154,7 +154,7 @@ resilient to future changes.
 | **Trace ID** | A 128-bit identifier that groups all spans for a pipeline hierarchy. Deterministically derived from the **root** pipeline ID (see [trace context initialization](#multi-source-trace-coordination)). All jobs across parent and child pipelines share this value. |
 | **Job span** | A span representing a single job's execution lifecycle. In the root pipeline, job spans are root-level spans (no parent). In child pipelines, job spans are children of the trigger (bridge) job's span. |
 | **Parent span ID** | The span ID of the job's span, passed to the Runner in the job payload so it can attach child spans (CI Functions, build stages) under the correct job. |
-| **`features.tracing`** | A unified object in the `/api/v4/jobs/request` response that combines feature negotiation and trace context. Its presence signals that telemetry is enabled; it contains `trace_id` (pipeline) and `span_parent_id` (job). See [job payload changes](#job-payload-changes-feature-negotiation--trace-context). |
+| **`features.tracing`** | A unified object in the `/api/v4/jobs/request` response that combines feature negotiation and trace context. Its presence signals that telemetry is enabled; it contains `trace_id` (pipeline) and `span_parent_id` (job). See [job payload changes](#job-payload-changes). |
 | **`ServiceName`** | The OTEL [service name](https://opentelemetry.io/docs/specs/semconv/resource/#service) resource attribute identifying the emitting component (e.g. `gitlab-ci-runner`, `gitlab-ci-job-router`, `gitlab-ci-rails`). Used to filter and route spans into domain-specific Materialized Views. |
 | **Resource attributes** | OTLP resource-level key-value pairs describing the entity producing telemetry (e.g. `ci.pipeline.id`, `ci.job.id`, `ci.project.id`). Stored in `otel_traces.ResourceAttributes`. Stable per TracerProvider instance — in this design, per job. |
 | **Span attributes** | OTLP span-level key-value pairs describing a specific operation (e.g. cache key, artifact name, transfer bytes). Stored in `otel_traces.SpanAttributes` and denormalized into typed columns in `ci_job_telemetry_traces`. |
@@ -1105,7 +1105,7 @@ This diagram shows the MVC scenario (Runner telemetry only). Post-MVC phases wil
 - **Phase 2**: Rails job lifecycle span wrapping the entire job duration
 - **Phase 3**: Job Router (KAS) spans (`router_job_pending`, `router_job_routing`, `router_job_admitted`, `router_job_assigned`, `router_job_running`)
 
-### Job payload changes {#job-payload-changes-feature-negotiation--trace-context}
+### Job payload changes {#job-payload-changes}
 
 The `/api/v4/jobs/request` response includes a unified `features.tracing` object for
 CI job telemetry. This is the contract between Rails and Runner:
