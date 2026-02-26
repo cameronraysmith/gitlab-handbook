@@ -1999,7 +1999,7 @@ The following questions have been resolved during design review:
 | **Authentication approach** | Token-based auth gateway (long-term standard); OIDC/workload identity (MVC interim) | Token-based auth is the standard path for all runners. MVC uses OIDC/workload identity as an interim shortcut for GitLab.com hosted runners to ship faster. Long-term, token-based auth replaces OIDC to reduce operational complexity and ensure dogfooding. ([discussion](https://gitlab.com/gitlab-com/content-sites/handbook/-/merge_requests/17980#note_3078583475), [follow-up](https://gitlab.com/gitlab-com/content-sites/handbook/-/merge_requests/17980#note_3079360806)) |
 | **Auth gateway for self-managed** | Telemetry unavailable if auth gateway not deployed | Phase 4a/4b scope. Auth gateway must be included in Self-Managed/Dedicated deployment. Long-term, self-managed OIDC token issuance could eliminate the gateway. |
 | **Capability fingerprint as metadata** | Yes, include in Phase 2 | Available in job payload, enables valuable queries like "which capability groups have slow cache restores?" |
-| **ClickHouse instance** | Observability team's instance | The [Observability team's ClickHouse instance](https://gitlab.com/gitlab-com/gl-infra/observability/clickhouse-cloud/-/merge_requests/102) hosts the `otel_traces` table; the OTEL Collector writes to it directly. All distributed traces should be co-located to enable cross-service trace correlation. ([discussion](https://gitlab.com/gitlab-com/content-sites/handbook/-/merge_requests/17980#note_3078667261)) |
+| **ClickHouse instance** | Observability team's instance (MVC) | The [Observability team's ClickHouse instance](https://gitlab.com/gitlab-com/gl-infra/observability/clickhouse-cloud/-/merge_requests/102) hosts the `otel_traces` table; the OTEL Collector writes to it directly. Post-MVC, the Collector can fan out to the production CH instance for in-product queries via `ClickHouse::Client`. ([discussion](https://gitlab.com/gitlab-com/content-sites/handbook/-/merge_requests/17980#note_3078667261)) |
 | **Telemetry coverage measurement** | Use Service Ping | Report ratio of jobs with telemetry spans vs total jobs completed in a given period. |
 | **Memory management for spans** | Non-issue with OTEL SDK batching | OTEL SDK batches spans (default 5-second intervals or max count) and exports them. Spans are not accumulated indefinitely in memory. |
 | **Resource usage metrics** | Yes, post-MVC using "span filters" | Collected by step-runner through Platform Services plugins; environment-specific (Docker API, Kubernetes Metrics Server, `/proc` parsing). See [Step-runner telemetry integration](#step-runner-telemetry-integration). |
@@ -2050,17 +2050,11 @@ The following questions (non-exhaustive) need team discussion before finalizing 
    For the query layer (gitlab-org/gitlab#590589) and the future Pipeline Optimization Agent, Rails needs to
    read trace data.
 
-   **MVC approach**: Rails connects directly to the Observability CH instance (new connection config).
-   This is the simplest path — single source of truth, no data duplication, and the instance already
-   exists. Provisioning a ClickHouse exporter for the main production database can be explored later
-   if cross-instance queries or `ClickHouse::Client` compatibility become a requirement.
-
-   Other options considered:
-
-   - **Replicate data to the main CH instance**: Fits existing Rails `ClickHouse::Client` patterns,
-     but introduces data duplication, sync lag, and operational overhead.
-   - **API/service layer**: Observability exposes a query API that Rails calls. Clean separation of
-     concerns, but adds latency and another service to maintain.
+   **MVC approach**: The OTEL Collector writes trace data to the Observability CH instance.
+   Post-MVC, in-product features (Phase 5) will need the data available in the main production
+   CH instance so Rails can query via the existing `ClickHouse::Client`. The OTEL Collector
+   natively supports fan-out to multiple exporters, so it can be configured to write to both
+   the Observability and production CH instances without data replication or sync lag.
 
    Pending [discussion with Observability team](https://gitlab.com/gitlab-com/content-sites/handbook/-/merge_requests/17980#note_3112470636).
 
