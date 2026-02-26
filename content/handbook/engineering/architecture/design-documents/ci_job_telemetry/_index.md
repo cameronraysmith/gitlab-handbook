@@ -725,6 +725,7 @@ typed columns optimized for CI-specific queries:
 ```sql
 CREATE TABLE ci_job_telemetry_traces
 (
+    pipeline_id UInt64 CODEC(DoubleDelta, LZ4) DEFAULT 0,
     build_id UInt64 CODEC(DoubleDelta, LZ4) DEFAULT 0,
     project_id UInt64 CODEC(DoubleDelta, LZ4) DEFAULT 0,
     runner_id UInt64 CODEC(DoubleDelta, LZ4) DEFAULT 0,
@@ -761,6 +762,7 @@ TO ci_job_telemetry_traces
 AS SELECT
     -- Extract CI-specific resource attributes into typed columns for efficient querying.
     -- Map values are strings; toUInt64OrZero/toUInt8OrZero coerce to native types.
+    toUInt64OrZero(ResourceAttributes['ci.pipeline.id']) AS pipeline_id,
     toUInt64OrZero(ResourceAttributes['ci.job.id']) AS build_id,
     toUInt64OrZero(ResourceAttributes['ci.project.id']) AS project_id,
     toUInt64OrZero(ResourceAttributes['ci.runner.id']) AS runner_id,
@@ -934,6 +936,7 @@ Each streamed span results in a ClickHouse row.
   "resourceSpans": [{
     "resource": {
       "attributes": [
+        { "key": "ci.pipeline.id", "value": { "intValue": "98765" } },
         { "key": "ci.job.id", "value": { "intValue": "12345" } },
         { "key": "ci.project.id", "value": { "intValue": "67890" } },
         { "key": "ci.runner.id", "value": { "intValue": "1001" } },
@@ -1012,7 +1015,7 @@ VALUES
    '00000000000000000000000000003039', 'EEE19B7EC3C1B174', 'DDD19B7EC3C1B173',
    'restore_cache', 'SPAN_KIND_INTERNAL',
    'gitlab-ci',
-   {'ci.job.id': '12345', 'ci.project.id': '67890', 'ci.runner.id': '1001', 'ci.runner_manager.system_xid': 'r_vMRp4ZzJkLy2'},
+    {'ci.pipeline.id': '98765', 'ci.job.id': '12345', 'ci.project.id': '67890', 'ci.runner.id': '1001', 'ci.runner_manager.system_xid': 'r_vMRp4ZzJkLy2'},
    'gitlab-runner', {'ci.resource.type': 'cache', 'ci.resource.key': 'ruby-gems-a1b2c3d4', 'ci.resource.operation': 'restore', 'ci.resource.hit': 'true', 'ci.network.rx_bytes': '52428800'},
    3200000000, 'STATUS_CODE_OK', ''),
   -- ... (additional spans follow the same pattern)
