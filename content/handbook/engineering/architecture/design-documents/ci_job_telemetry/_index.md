@@ -1909,7 +1909,7 @@ Related work is tracked under the [PREP work item](https://gitlab.com/gitlab-org
 
 ### Phase 5: Data consumable by users
 
-**Goal**: Make CI telemetry data consumable by users and systems — aggregated metrics, GraphQL API, GLQL integration, and Duo AI/DAP. This phase can start as soon as MVC data lands in ClickHouse.
+**Goal**: Expose CI telemetry metrics to customers — aggregated metrics (p50/p95 durations, cache hit rates) served through a GraphQL API, with GLQL integration and Duo AI/DAP on top. This phase can start as soon as MVC data lands in ClickHouse.
 
 #### Aggregated metrics
 
