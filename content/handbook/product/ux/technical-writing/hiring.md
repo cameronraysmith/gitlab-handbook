@@ -9,7 +9,7 @@ process is important for a consistent hiring process.
 
 General resources:
 
-- [Interviewing at GitLab](/handbook/hiring/interviewing/#conducting-a-gitlab-interview)
+- [Interviewing at GitLab](/handbook/hiring/interviewing/)
 - [Technical Writing Manager job family](/job-families/product/technical-writing-manager/)
 - [Technical Writing job family](/job-families/product/technical-writer/)
 

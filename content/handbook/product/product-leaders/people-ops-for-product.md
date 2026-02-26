@@ -6,10 +6,10 @@ title: People Group for Product Management
 
 Generally, the entire organization will be applied to the product function with some adjustments related to specific timing. This page will provide a SSOT for the Product organization and PBP relations.
 
-Other related infromation to People Processes include:
+Other related information to People Processes include:
 
-- [Product Management Role](/handbook/product-management/product-manager-role)
-- [Product Management Leadership](/handbook/product/product-leadership)
+- [Product Management Role](/job-families/product/product-manager/)
+- [Product Management Leadership](/handbook/product/product-leaders/product-leadership/)
 
 For any questions or updates, please assign `gl-product-leadership`.
 
@@ -37,7 +37,7 @@ For Product specifically, we will calibrate:
 1. Anyone in Box 9 who has been with GitLab longer than 3 months (_Note: 3 months is measured from the kick off of the Talent Assessment cycle on 2023-10-16_)
 1. Anyone assessed as `Exceeding` for Performance (I.E. Box 1, 2, 5)
 1. Anyone hired in the last 3 months **not** assessed as [Too New To Rate](/handbook/people-group/talent-assessment/#too-new-to-rate)
-1. Anyone promoted in the [Q3 promotion cycle](/handbook/people-group/promotions-transfers/#fy24-q3) (August 1st effective) or later **not** assessed as [Too New To Rate](/handbook/people-group/talent-assessment/#too-new-to-rate)
+1. Anyone promoted in the Q3 promotion cycle (August 1st effective) or later **not** assessed as [Too New To Rate](/handbook/people-group/talent-assessment/#too-new-to-rate)
 1. Anyone identified as Key Talent
 
 It's important to note that while these will be our focus areas for calibration sessions, leaders should feel free to raise any team member's assessment up for discussions if they have any questions or concerns. Calibrating outliers is not a limitation, but rather a structural adjustment to ensure this process is scalable and focused.
@@ -76,7 +76,7 @@ Calibration session attendees will be organized by leadership layer within the P
 
 ### Annual Compensation Review
 
-The SSOT timeline for the upcoming Annual Compensation Review can be found [here](/handbook/total-rewards/compensation/compensation-review-cycle/#january). Below you will find additional dates specific to the Product division to ensure all levels have time to review as we move through the process.
+The SSOT timeline for the upcoming Annual Compensation Review can be found [here](/handbook/total-rewards/compensation/compensation-review-cycle/). Below you will find additional dates specific to the Product division to ensure all levels have time to review as we move through the process.
 
 - TBA - Manager/GMP level finalizes comp recommendations
 - TBA - Sr Mgr (or next level up if no Sr Mgr) finalize comp recommendations

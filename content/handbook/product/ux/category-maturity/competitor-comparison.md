@@ -42,7 +42,7 @@ A Product Manager will lead their quad team, in collaboration with a Product Mar
   - We also need to be mindful of the acceptable use policies of the competitors we're evaluating.  It's often difficult to understand the acceptable use policies of the competitors you're about to evaluate.  Rather than try to interpret it yourself, ask your question on the #legal Slack channel before proceeding with the competitor comparison.
 
 - **Step 3 - Decide on the JTBDs to focus on**
-  - The JTBDs should align directly with the Category Maturity Scorecard testing you're also evaluating (or already have evaluated). The process on how to identify JTBDs is outlined [here](/handbook/product/ux/category-maturity/category-maturity-scorecards/#setup).
+  - The JTBDs should align directly with the Category Maturity Scorecard testing you're also evaluating (or already have evaluated). The process on how to identify JTBDs is outlined [here](/handbook/product/ux/category-maturity/category-maturity-scorecards/#step-0-jobs-to-be-done-jtbd).
   - Sometimes, the scope of a JTBD can span across multiple stage groups, resulting in tighter collaboration across different teams.  One suggestion on how to best approach that scenario is to hold an async workshop to land on a set of agreed-upon JTBDs while also discussing the division of labor and timing considerations for the competitor comparison.
 
 - **Step 4 - Identify the top competitor(s)**

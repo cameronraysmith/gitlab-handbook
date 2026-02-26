@@ -128,7 +128,7 @@ The Product Manager is a [grade 7](/handbook/total-rewards/compensation/compensa
 
 #### Requirements
 
-Beyond the [base requirements](#base-pm-requirements), Product Manager requirements are:
+Beyond the [base requirements](#base-requirements-across-all-levels), Product Manager requirements are:
 
 - Make regular updates and manage the direction of assigned product areas
 - Prioritize the most impactful scope and work with counterparts using the right sensing mechanisms to deliver value for users, customers, and the community
@@ -186,7 +186,7 @@ The Senior Product Manager is a [grade 8](/handbook/total-rewards/compensation/c
 
 #### Requirements
 
-Beyond the [base requirements](#base-pm-requirements), Senior Product Manager requirements are:
+Beyond the [base requirements](#base-requirements-across-all-levels), Senior Product Manager requirements are:
 
 - Independently manages and proactively identifies direction updates related to product areas
 - Create annual and quarterly plans to align product group to roadmap deliverables
@@ -246,7 +246,7 @@ The Principal Product Manager is a [grade 9](/handbook/total-rewards/compensatio
 
 #### Requirements
 
-Beyond the [base requirements](#base-pm-requirements) and Senior Product Manager Requirements, Principal Product Manager requirements are:
+Beyond the [base requirements](#base-requirements-across-all-levels) and Senior Product Manager Requirements, Principal Product Manager requirements are:
 
 - Operational affluence in annual, quarterly, and monthly planning
 - Adept at user journey mapping
@@ -324,7 +324,7 @@ The Senior Principal Product Manager is a [grade 10](/handbook/total-rewards/com
 
 ##### Requirements
 
-Beyond the [base requirements](#base-pm-requirements), Senior Principal Product Manager requirements are:
+Beyond the [base requirements](#base-requirements-across-all-levels), Senior Principal Product Manager requirements are:
 
 - Represent GitLab and its values in public communication around specific projects and community contributions.
 - In addition to being an individual contributor product manager of one (or more) of the groups, the Senior Principal PM should be designated as the product collaborator for one (or more) [SEG](/handbook/company/structure/#single-engineer-groups)s.
@@ -335,7 +335,7 @@ Beyond the [base requirements](#base-pm-requirements), Senior Principal Product 
 
 #### Requirements
 
-Beyond the [base requirements](#base-pm-requirements), Senior Principal Product Manager requirements are outlined in the [Product Management Career Development Framework](/handbook/product/product-management/product-cdf-competencies/).
+Beyond the [base requirements](#base-requirements-across-all-levels), Senior Principal Product Manager requirements are outlined in the [Product Management Career Development Framework](/handbook/product/product-management/product-cdf-competencies/).
 
 #### Example Behaviors
 

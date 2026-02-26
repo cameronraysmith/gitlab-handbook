@@ -74,7 +74,7 @@ To avoid excessive context-switching, and better distribute the workload, our te
 
 Neither engineer should be allocated to work on Features or critical deliverables. In the context of [Cross-functional milestone planning](/handbook/product/product-processes/cross-functional-prioritization/#cross-functional-milestone-planning), their allocation counts towards the bugs and maintenance ratio.
 
-The [rotation schedule](https://gitlab.com/groups/gitlab-org/secure/-/epics/2#schedule) follows the development cycle, which means using the start/end dates from the GitLab [product milestones](/handbook/product/milestones/). When creating the schedule, the Engineering Manager should aim to minimize the number of back-to-back rotations that engineers do.
+The [rotation schedule](https://gitlab.com/groups/gitlab-org/secure/-/epics/2#schedule) follows the development cycle, which means using the start/end dates from the GitLab [product milestones](/handbook/product/product-processes/#understanding-milestones-and-releases). When creating the schedule, the Engineering Manager should aim to minimize the number of back-to-back rotations that engineers do.
 
 Please keep track of the actions you're doing during your rotation and add notes in the corresponding issue (e.g., copying tools command executed locally, sharing relevant changes to projects and processes, etc.),
 You can use the [Reaction Rotation issue template](https://gitlab.com/gitlab-org/secure/general/-/blob/master/.gitlab/issue_templates/Reaction%20Rotation%20SCA.md?ref_type=heads) for this purpose.
