@@ -838,11 +838,35 @@ US Government customers with 12x5 support packages are permitted to use the glob
 
 ### GitLab Dedicated Emergencies
 
-Emergencies from [GitLab Dedicated](https://docs.gitlab.com/subscriptions/gitlab_dedicated/) come through the Customer Emergency On Call rotation. The [GitLab Dedicated Handbook](/handbook/support/workflows/dedicated) has information about [working with logs](/handbook/support/workflows/dedicated_logs) and viewing [observability dashboards](/handbook/support/workflows/dedicated_instance_health/).
+Emergencies from [GitLab Dedicated](https://docs.gitlab.com/subscriptions/gitlab_dedicated/) come through the Customer Emergency On Call rotation. You can follow this workflow to ensure proper escalation and handoff:
 
-Consider using the `@spt_focus-dedicated` Slack handle to ping members of the GitLab Support team who focus on GitLab Dedicated for additional assistance.
+#### Assessment
 
-As appropriate, you can use the section on [escalating emergency issues](/handbook/support/workflows/dedicated#raise-a-dedicated-incident) to engage the Site Reliability Engineer (SRE) on Call for GitLab Dedicated.
+1. Acknowledge the emergency and assign yourself as the DRI
+1. Evaluate the nature of the issue (infrastructure, availability, performance degradation)
+1. Review the [GitLab Dedicated Handbook](/handbook/support/workflows/dedicated) for information about [working with logs](/handbook/support/workflows/dedicated_logs) and viewing [observability dashboards](/handbook/support/workflows/dedicated_instance_health/)
+1. Determine if customer troubleshooting steps can resolve the issue or if Dedicated SRE expertise is required. Consider using the `@spt_focus-dedicated` Slack handle to ping members of the GitLab Support team who focus on GitLab Dedicated for additional assistance
+
+#### Engage Dedicated Team
+
+1. If the issue requires Dedicated SRE involvement, follow the [escalation process](/handbook/support/workflows/dedicated#raise-a-dedicated-incident) to engage the Site Reliability Engineer (SRE) on Call
+1. Provide the SRE with:
+   - Clear description of the customer's issue and impact
+   - Any logs, screenshots, or diagnostic information you've gathered
+   - Customer's current status and expectations
+
+#### Handoff to GDCMOC
+
+1. Once the Dedicated SRE team is actively engaged and taking ownership of the incident:
+   - Confirm with the SRE that they have all necessary information
+   - Notify the [GitLab Dedicated Communications Manager on Call (GDCMOC)](/handbook/support/workflows/dedicated_cmoc#engaging-the-gdcmoc) if customer [communication](/handbook/support/workflows/dedicated_cmoc#modes-of-communication) is needed
+   - If you are already on a call with the customer, let them know you will be ending the call and that the GDCMOC will provide further updates asynchronously if needed
+   - Document the handoff in the ticket with internal notes
+1. Close the emergency ticket once the SRE confirms they are the active DRI
+1. The GDCMOC becomes responsible for:
+   - Keeping the customer informed of progress
+   - Sending status updates via Switchboard or Zendesk
+   - Managing customer communication while the SRE team works on resolution
 
 ### Supporting 24/7 Coverage for Customers on the Advanced or Signature Success Tier  - Phase 1
 
