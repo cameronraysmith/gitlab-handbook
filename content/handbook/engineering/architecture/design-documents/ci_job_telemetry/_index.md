@@ -353,11 +353,15 @@ The MVC focuses on establishing the core telemetry pipeline for GitLab.com:
 
 ### Post-MVC phases
 
+Phase numbers indicate logical grouping, not strict sequential ordering. Several phases
+can proceed in parallel — for example, Phase 5 (exposing data to users) only depends on
+MVC data being in ClickHouse and does not need to wait for Phase 2 or 3.
+
 1. **Phase 2 - Rails integration**: Add job lifecycle spans from Rails (`job_lifecycle`, `job_pending`, `job_running`) — prioritized over Job Router because Rails lifecycle spans cover bridge jobs and external jobs out-of-the-box, giving customers a more complete picture of their pipeline
 1. **Phase 3 - Job Router integration**: Add telemetry from KAS Job Router (scheduling spans: `router_job_pending`, `router_job_routing`, `router_job_admitted`, `router_job_assigned`, `router_job_running`)
 1. **Phase 4a - Self-managed runners on GitLab.com**: Extend telemetry collection to self-managed runners reporting to GitLab.com (requires token-based auth gateway)
 1. **Phase 4b - Self-Managed and Dedicated instances**: Deploy OTEL Collector and ClickHouse for self-managed environments (Dedicated through GET/Instrumentor; Self-Managed depends on [OAK](/handbook/engineering/architecture/design-documents/selfmanaged_segmentation/))
-1. **Phase 5 - Data consumable by users**: Expose telemetry through GraphQL API and GLQL integration, enabling customers to query their own CI telemetry data. Duo AI/DAP integration comes naturally at this stage.
+1. **Phase 5 - Data consumable by users**: Expose telemetry through GraphQL API and GLQL integration, enabling customers to query their own CI telemetry data. Duo AI/DAP integration comes naturally at this stage. Can start as soon as MVC data lands in ClickHouse.
 1. **Phase 6 - Alerting**: Implement aggregated metrics and baseline alerting
 1. **Phase 7 - CI Functions DAG**: Support nested spans for CI Functions calling other functions
 1. **Phase 8 - In-product visualization**: Build GitLab UI dashboards for pipeline performance insights
