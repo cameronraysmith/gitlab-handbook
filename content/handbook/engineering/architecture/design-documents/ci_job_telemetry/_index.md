@@ -378,7 +378,7 @@ This initiative requires coordination across multiple teams. MVC work items can 
   hosts the `otel_traces` and `ci_job_telemetry_traces` tables. All distributed traces across GitLab's services should be in
   the same ClickHouse instance to enable cross-service trace correlation.
 - **Observability collaboration**: The Observability team is building distributed tracing infrastructure for all GitLab
-  services (see [epic 1517](https://gitlab.com/groups/gitlab-org/-/epics/1517)). They may provide the OTEL Collector
+  services (see [epic 1517](https://gitlab.com/groups/gitlab-com/gl-infra/-/epics/1517)). They may provide the OTEL Collector
   deployment and ClickHouse hosting as part of their `tenant-observability-stack`. See [Relationship to GitLab Observability](#relationship-to-gitlab-observability).
 - For MVC (GitLab.com), runners authenticate via OIDC/workload identity directly to the OTEL Collector, avoiding the need for a custom auth proxy.
   For self-managed (post-MVC), a [token-based authentication gateway](#token-based-authentication-gateway) validates runner and job tokens.
