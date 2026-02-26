@@ -2020,6 +2020,7 @@ The following questions have been resolved during design review:
 | **Resource usage metrics** | Yes, post-MVC using "span filters" | Collected by step-runner through Platform Services plugins; environment-specific (Docker API, Kubernetes Metrics Server, `/proc` parsing). See [Step-runner telemetry integration](#step-runner-telemetry-integration). |
 | **Authentication grace period TTL** | Fixed at 60 seconds, not configurable | Allows buffered spans to flush after job completion. Uses `Ci::JobAuthFinder` with grace period parameter for expired JWTs ([discussion](https://gitlab.com/gitlab-com/content-sites/handbook/-/merge_requests/17980#note_3069246489)). |
 | **Clock synchronization** | Trust durations and parent-child relationships | CI Functions can be delegated to step runners on different hosts with clock drift. Based on [Jaeger prior art](https://github.com/jaegertracing/jaeger/issues/722):<br/>• Trust durations from monotonic clocks<br/>• Use `trace_id`/`span_id`/`parent_span_id` for hierarchy, not timestamp ordering<br/>• Accept visual oddities in trace UIs<br/>• Leverage backend clock skew adjusters |
+| **ClickHouse instance for Rails queries** | OTEL Collector fan-out to production CH | The OTEL Collector writes to the Observability CH instance for MVC. Post-MVC (Phase 5), the Collector fans out to also write to the main production CH instance, so Rails can query via the existing `ClickHouse::Client`. No data replication or sync lag needed. ([discussion](https://gitlab.com/gitlab-com/content-sites/handbook/-/merge_requests/17980#note_3112470636)) |
 
 ## Open Questions
 
@@ -2065,22 +2066,6 @@ runner-side configuration). To be decided before Phase 2.
    and job spans when pipelines complete (through `GITLAB_OBSERVABILITY_EXPORT`). Once CI Job Telemetry includes
    Rails `job_lifecycle` spans (Phase 2), there may be redundant data. Should GitLab Observability continue
    exporting pipeline/job spans independently, or should it rely on CI Job Telemetry for this data?
-
-### ClickHouse instance access from Rails
-
-1. **Which ClickHouse instance should Rails query for trace data?** The MVC ingestion pipeline writes
-   traces to the [Observability team's ClickHouse instance](https://gitlab.com/gitlab-com/gl-infra/k8s-workloads/gitlab-helmfiles/-/merge_requests/102),
-   which is separate from the main production ClickHouse instance that Rails queries via `ClickHouse::Client`.
-   For the query layer (gitlab-org/gitlab#590589) and the future Pipeline Optimization Agent, Rails needs to
-   read trace data.
-
-   **MVC approach**: The OTEL Collector writes trace data to the Observability CH instance.
-   Post-MVC, in-product features (Phase 5) will need the data available in the main production
-   CH instance so Rails can query via the existing `ClickHouse::Client`. The OTEL Collector
-   natively supports fan-out to multiple exporters, so it can be configured to write to both
-   the Observability and production CH instances without data replication or sync lag.
-
-   Pending [discussion with Observability team](https://gitlab.com/gitlab-com/content-sites/handbook/-/merge_requests/17980#note_3112470636).
 
 ## References
 
