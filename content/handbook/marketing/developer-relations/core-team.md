@@ -82,10 +82,10 @@ details summary * {
 - cfp
 - community-programs
 - competition
-- developer-relations-engineering
 - core
 - dev-advocacy-team
 - developer-relations
+- developer-relations-community-contributions
 - developer-relations-hangout
 - development
 - docs
