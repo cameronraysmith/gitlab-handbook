@@ -40,7 +40,7 @@ Multiple sources contribute spans for the same CI job:
 Each component pushes telemetry directly to the backend
 using standard OTEL exporters, authenticated through OIDC/workload identity (MVC) or a
 token-based gateway (long-term).
-See [Open Question: Job Router telemetry](#open-questions) for Job Router integration details.
+See [Phase 3: Job Router telemetry](#phase-3-job-router-telemetry) for Job Router integration details.
 CI Functions are the unified abstraction for all timed operations within a job, encompassing:
 
 - Traditional job sections (`prepare`, `script`, `after_script`)
@@ -269,13 +269,11 @@ sequenceDiagram
     Runner->>GW: OTLP: prepare_executor, pull_image, ...
     GW->>Collector: Forward OTLP
 
-    Note over JR,GW: Job Router pushes via Auth Gateway
-    JR->>GW: OTLP: router_job_pending, router_job_routing, router_job_assigned, router_job_running spans
+    Note over JR,Collector: Job Router pushes directly (trusted infra)
+    JR->>Collector: OTLP: router_job_pending, router_job_routing, router_job_assigned, router_job_running spans
 
-    Note over Rails,GW: Rails pushes via Auth Gateway
-    Rails->>GW: OTLP: job_lifecycle, job_pending, job_running spans
-
-    GW->>Collector: Forward OTLP
+    Note over Rails,Collector: Rails pushes directly (trusted infra)
+    Rails->>Collector: OTLP: job_lifecycle, job_pending, job_running spans
     Collector->>CH: Insert into otel_traces
 ```
 
@@ -536,12 +534,13 @@ is a span with:
 - **Trace ID**: The pipeline's [Trace ID](#key-definitions) (shared across all jobs in the pipeline)
 - **Span ID**: Randomly generated 16-byte ID by the [OpenTelemetry SDK](https://opentelemetry.io/docs/specs/otel/trace/sdk/#id-generators), ensuring uniqueness even for parallel spans with the same name (for example, multiple concurrent `download_artifact` spans)
 - **Parent span ID**: The parent span's ID (for example, CI Function spans reference `job_execution` as parent)
-- **Timestamps**: `start_time` and `end_time` as OTLP timestamps (see [Open Question: Clock synchronization](#open-questions))
+- **Timestamps**: `start_time` and `end_time` as OTLP timestamps (see [Design Decision: Clock synchronization](#design-decisions))
 - **Status**: Uses the standard OTLP `StatusCode` (`STATUS_CODE_OK`, `STATUS_CODE_ERROR`, `STATUS_CODE_UNSET`) and `StatusMessage` (error details for failed operations)
 - **Attributes**:
   - Resource: `ci.resource.type`, `ci.resource.key`, `ci.resource.operation`, `ci.resource.hit`
   - Network: `ci.network.rx_bytes`, `ci.network.tx_bytes`
   - Operation: `ci.operation.retry_count`
+  - Job: `ci.job.status` (CI job outcome: `success`, `failed`, `canceled`, `skipped` — set on the `job_execution` span by the Runner at completion, or on the `job_lifecycle` span by Rails in Phase 2 for jobs that never run)
   - Extended: function-specific attributes (see [Metadata attributes by function type](#metadata-attributes-by-function-type))
 
 NOTE: The `ci.resource.*` attributes describe the **CI Function's target resource** (cache, artifact, image, repository) — not the OTLP
@@ -753,6 +752,7 @@ CREATE TABLE ci_job_telemetry_traces
     traversal_path String CODEC(ZSTD(3)) DEFAULT '0/',
     span_name LowCardinality(String) DEFAULT '',
     service_name LowCardinality(String) DEFAULT '',
+    job_status LowCardinality(String) DEFAULT '',
     status_code LowCardinality(String) DEFAULT '',
     status_message String CODEC(ZSTD(1)) DEFAULT '',
     start_time DateTime64(9, 'UTC') CODEC(Delta, ZSTD(1)) DEFAULT 0,
@@ -799,7 +799,9 @@ AS SELECT
     SpanName AS span_name,
     -- Denormalized from otel_traces to avoid joins when filtering by source component.
     ServiceName AS service_name,
-    -- Standard OTLP status fields (no custom ci.span.status needed).
+    -- CI job outcome (success/failed/canceled/skipped); set on job_execution or job_lifecycle spans.
+    SpanAttributes['ci.job.status'] AS job_status,
+    -- Standard OTLP status fields for span-level outcome.
     StatusCode AS status_code,
     StatusMessage AS status_message,
     Timestamp AS start_time,
@@ -830,7 +832,12 @@ Notes:
   reconstructing span hierarchies for CI Functions DAG execution, where functions can call other functions.
 - `service_name` is denormalized from `otel_traces.ServiceName` to distinguish which component
   (Runner, Job Router, Rails) produced each span without joining back to `otel_traces`.
-- `status` captures span outcome: `success`, `failed`, or `skipped`. Enables filtering for failed operations.
+- `job_status` captures the CI job outcome (`success`, `failed`, `canceled`, `skipped`) as a span attribute on
+  `job_execution` (Runner) or `job_lifecycle` (Rails, Phase 2) spans. Enables filtering for failed or skipped jobs.
+  Only populated on job-level spans, not on individual CI Function spans.
+- `status_code` captures the OTLP span outcome: `STATUS_CODE_OK`, `STATUS_CODE_ERROR`, or `STATUS_CODE_UNSET`.
+  Present on every span (both job-level and CI Function spans). Use this to find failed individual operations
+  (for example, a failed `restore_cache` within an otherwise successful job).
 - `retry_count` tracks retry attempts for operations that support retries (cache, artifact operations).
 - `runner_id` and `runner_manager_system_xid` enable runner-level performance analysis without joining to `ci_finished_builds`.
 - `traversal_path` enables org/group/project level reporting using
@@ -922,7 +929,7 @@ resolution.
 The ingestion layer writes standard OTLP data and has no knowledge of CI-specific semantics.
 The Materialized View handles CI-specific transformation:
 
-- Filters by `ServiceName = 'gitlab-ci'`
+- Filters by `ServiceName IN ('gitlab-ci-runner', 'gitlab-ci-job-router', 'gitlab-ci-rails')`
 - Extracts denormalized columns from `ResourceAttributes` and `SpanAttributes` maps
 - Computes `traversal_path` from `project_id` through a ClickHouse dictionary lookup
 
@@ -953,9 +960,9 @@ Each streamed span results in a ClickHouse row.
   "resourceSpans": [{
     "resource": {
       "attributes": [
-        { "key": "ci.pipeline.id", "value": { "intValue": "98765" } },
-        { "key": "ci.job.id", "value": { "intValue": "12345" } },
-        { "key": "ci.project.id", "value": { "intValue": "67890" } },
+        { "key": "ci.pipeline.id", "value": { "intValue": "12345" } },
+        { "key": "ci.job.id", "value": { "intValue": "67890" } },
+        { "key": "ci.project.id", "value": { "intValue": "11111" } },
         { "key": "ci.runner.id", "value": { "intValue": "1001" } },
         { "key": "ci.runner_manager.system_xid", "value": { "stringValue": "r_vMRp4ZzJkLy2" } }
       ]
@@ -1031,8 +1038,8 @@ VALUES
   ('2025-01-12 14:30:08.900000000',
    '00000000000000000000000000003039', 'EEE19B7EC3C1B174', 'DDD19B7EC3C1B173',
    'restore_cache', 'SPAN_KIND_INTERNAL',
-   'gitlab-ci',
-    {'ci.pipeline.id': '98765', 'ci.job.id': '12345', 'ci.project.id': '67890', 'ci.runner.id': '1001', 'ci.runner_manager.system_xid': 'r_vMRp4ZzJkLy2'},
+    'gitlab-ci-runner',
+     {'ci.pipeline.id': '12345', 'ci.job.id': '67890', 'ci.project.id': '11111', 'ci.runner.id': '1001', 'ci.runner_manager.system_xid': 'r_vMRp4ZzJkLy2'},
    'gitlab-runner', {'ci.resource.type': 'cache', 'ci.resource.key': 'ruby-gems-a1b2c3d4', 'ci.resource.operation': 'restore', 'ci.resource.hit': 'true', 'ci.network.rx_bytes': '52428800'},
    3200000000, 'STATUS_CODE_OK', ''),
   -- ... (additional spans follow the same pattern)
@@ -1041,19 +1048,19 @@ VALUES
 **3. Materialized View automatically populates `ci_job_telemetry_traces`:**
 
 At insert time, the [`ci_job_telemetry_traces_mv`](#clickhouse-schema) Materialized View filters for
-`ServiceName = 'gitlab-ci'` and extracts denormalized columns from the `Map` attributes. For the spans
+`ServiceName IN ('gitlab-ci-runner', 'gitlab-ci-job-router', 'gitlab-ci-rails')` and extracts denormalized columns from the `Map` attributes. For the spans
 above, the MV produces:
 
-| `build_id` | `span_name`        | `status`     | `duration_ns`  | `retry_count` | `resource_type` | `resource_key`       | `resource_hit` |
+| `build_id` | `span_name`        | `status_code`     | `duration_ns`  | `retry_count` | `resource_type` | `resource_key`       | `resource_hit` |
 | ---------- | ------------------ | ------------ | -------------- | ------------- | --------------- | -------------------- | -------------- |
-| 12345      | `restore_cache`    | `STATUS_CODE_OK`    | 3200000000     | 0             | `cache`         | `ruby-gems-a1b2c3d4` | `true`         |
-| 12345      | `step_script`      | `STATUS_CODE_OK`    | 120000000000   | 0             |                 |                      |                |
-| 12345      | `upload_artifacts` | `STATUS_CODE_OK`    | 3500000000     | 0             | `artifact`      | `junit-report`       |                |
-| 12345      | `upload_artifacts` | `STATUS_CODE_ERROR` | 2600000000     | 2             | `artifact`      | `coverage-html`      |                |
+| 67890      | `restore_cache`    | `STATUS_CODE_OK`    | 3200000000     | 0             | `cache`         | `ruby-gems-a1b2c3d4` | `true`         |
+| 67890      | `step_script`      | `STATUS_CODE_OK`    | 120000000000   | 0             |                 |                      |                |
+| 67890      | `upload_artifacts` | `STATUS_CODE_OK`    | 3500000000     | 0             | `artifact`      | `junit-report`       |                |
+| 67890      | `upload_artifacts` | `STATUS_CODE_ERROR` | 2600000000     | 2             | `artifact`      | `coverage-html`      |                |
 
 The MV handles all field extraction (see the [`SELECT` definition](#clickhouse-schema) for the complete mapping).
-The `traversal_path` column is computed automatically by ClickHouse using the `DEFAULT` expression
-that looks up the project's namespace hierarchy from `project_traversal_paths_dict`.
+The `traversal_path` column is computed by the Materialized View's `SELECT` expression,
+which looks up the project's namespace hierarchy from `project_traversal_paths_dict`.
 
 ### Multi-source trace coordination
 
@@ -1177,7 +1184,6 @@ adds additional safeguards:
 
 #### Step-runner telemetry integration
 
-When using the step-runner for CI Functions execution, telemetry flows through a `FollowSpan()` streaming API
 Each component in the job execution pipeline uses a standard OTEL exporter to push spans
 to the telemetry backend:
 
@@ -1261,7 +1267,7 @@ The sampling strategy follows a **phased approach**, starting simple and adding 
 as we gain confidence
 ([discussion](https://gitlab.com/gitlab-com/content-sites/handbook/-/merge_requests/17980#note_3109467086)):
 
-#### Phase 1: Probabilistic head sampling (MVC)
+#### Stage 1: Probabilistic head sampling (MVC)
 
 Use the standard
 [probabilistic sampler processor](https://github.com/open-telemetry/opentelemetry-collector-contrib/tree/main/processor/probabilisticsamplerprocessor)
@@ -1279,7 +1285,7 @@ The Runner's OTEL SDK integration through
 [LabKit](https://gitlab.com/gitlab-org/labkit/-/merge_requests/280) provides sensible
 defaults on sampling and batching, simplifying the initial rollout.
 
-#### Phase 2: Collector-based probabilistic sampling (broader rollout)
+#### Stage 2: Collector-based probabilistic sampling (broader rollout)
 
 Move probabilistic sampling decisions to the Collector for more flexibility. This allows
 adjusting sampling rates centrally without reconfiguring runner managers:
@@ -1289,7 +1295,7 @@ adjusting sampling rates centrally without reconfiguring runner managers:
 1. CI Functions may retain a higher sampling rate than general job traces, since they produce
    richer span hierarchies
 
-#### Phase 3: Tail sampling (future)
+#### Stage 3: Tail sampling (future)
 
 The ideal long-term strategy is
 [tail sampling](https://opentelemetry.io/docs/concepts/sampling/#tail-sampling),
@@ -1751,7 +1757,7 @@ Rails tracing should build on the Observability team's [LabKit OTEL integration]
 which is adding trace collection to Rails. The `job_lifecycle` span would be created when the job is created
 and completed when the job reaches a terminal state. The `job_pending` span captures the time waiting for a Runner.
 Queue time (created→pending) is derived from ClickHouse timestamps on the `job_lifecycle` span attributes rather
-than a dedicated span, avoiding noise from jobs that are never activated (manual, skipped, `when: on_failure`). The [trace context](#key-definitions) is passed to the Runner in the job payload, ensuring
+than a dedicated span, avoiding noise from jobs that are never activated (manual, skipped, `when: on_failure`). The [`features.tracing`](#job-payload-changes) context is passed to the Runner in the job payload, ensuring
 all spans in the pipeline share the same [Trace ID](#key-definitions).
 
 **Parent-child relationship**: Rails sets the `job_pending` span's `span_id` as the `span_parent_id` for Job Router
@@ -1765,7 +1771,7 @@ the Runner's `job_execution` span, producing the hierarchy shown in the [span hi
 ### Phase 3: Job Router telemetry
 
 The [Job Router](/handbook/engineering/architecture/design-documents/runner_job_router/) (KAS Job Router Module)
-pushes its own spans directly to the telemetry backend through the authentication gateway, using the same pattern as Runner.
+pushes its own spans directly to the OTEL Collector using workload identity (internal trust), since it runs in trusted infrastructure.
 
 Job Router spans would capture the [job state transitions](/handbook/engineering/architecture/design-documents/runner_job_router/#phase-3-full-job-orchestration):
 
