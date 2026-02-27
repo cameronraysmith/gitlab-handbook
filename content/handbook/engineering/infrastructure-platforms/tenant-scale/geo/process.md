@@ -200,6 +200,34 @@ We use the following Issue Templates:
 
 *Note: Many sections in a template should be treated as optional if there is no relevant information to be added.*
 
+### Issue Labels and Metadata
+
+The Geo team uses a consistent labeling system to organize, prioritize, and track work across the project. Understanding these labels helps ensure issues are properly categorized and can be efficiently triaged and scheduled.
+
+#### Group and Category Labels
+
+- **group::geo**: Applied to all Geo team work items. This is the primary label that identifies an issue as belonging to the Geo team and is used to filter issues across all Kanban boards.
+- **Category:Geo**: The product category label that indicates the issue relates to the Geo feature area. This label is used for product management and roadmap tracking.
+- **Category:Backup/Restore of GitLab instances**: The product category label that indicates issues related to Backup and Restore feature area, including backup creation, restoration procedures, and backup management.
+- **Category:Geo Replication**: Applied to issues related to Geo replication functionality, including data synchronization, consistency, and replication lag improvements.
+- **Category:Disaster Recovery**: Applied to issues related to disaster recovery capabilities, failover mechanisms, and recovery procedures.
+
+#### Priority and Severity Labels
+
+We follow GitLab's standards on Priority and Severity labels.
+
+#### Weight
+
+Weight represents the estimated effort required to complete an issue, measured in "best work days" (days with no interruptions or distractions). We use the set [1, 2, 3, 4, 5, 10]:
+
+- **1-3**: Small issues suitable for community contributions or quick wins.
+- **4-5**: Medium-sized issues requiring focused effort.
+- **10**: Issues that are too large and should be broken down into smaller pieces or promoted to epics.
+
+#### Additional Labels
+
+- **Seeking Community contributions**: Applied to refined issues with weights 1-3 that have implementation guides and are suitable for community contributors.
+
 ### Addressing new issues quickly
 
 When new issues arise (through testing, customer support issues, or other means) we still want to be able to address them
@@ -226,7 +254,7 @@ If any issue is weighted above a 3, we should ask ourselves if it can be further
 
 ### Backlog Refinement Process
 
-Backlog refinement equals moving issues from Status `New` and `workflow::validation backlog` through each stage toward Status `Ready for Development`. Engineers will follow instructions provided in a weekly assigned "refinement issue", which generally aligns with [Product Development Flow](/handbook/product-development/how-we-work/product-development-flow/). 
+Backlog refinement equals moving issues from Status `New` and `workflow::validation backlog` through each stage toward Status `Ready for Development`. Engineers will follow instructions provided in a weekly assigned "refinement issue", which generally aligns with [Product Development Flow](/handbook/product-development/how-we-work/product-development-flow/).
 
 Issues in the [GitLab.org group](https://gitlab.com/groups/gitlab-org/-/issues) labeled `~"group::geo`, `workflow::validation backlog` will be refined.
 Each week 3 issues will be randomly selected by a bot and refined by the team. Bugs will be prioritized over feature requests and a go/no go will be given.
