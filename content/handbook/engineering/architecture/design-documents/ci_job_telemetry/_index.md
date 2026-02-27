@@ -190,6 +190,19 @@ Spans are submitted in near-real-time batches (the OTEL SDK batches every 5 seco
 1. **Future integration**: Enables potential integration with GitLab Observability (SigNoz) and external platforms
 1. **Semantic conventions**: Rich, standardized attributes for CI/CD telemetry
 
+**Backend-agnostic design**:
+
+The telemetry backend is designed as a **general-purpose OTEL traces store**, not a CI-specific pipeline.
+All telemetry lands in a standard `otel_traces` table following the
+[ClickStack traces schema](https://clickhouse.com/docs/use-cases/observability/clickstack/ingesting-data/schemas#traces).
+CI-specific views (for example, `ci_job_telemetry_spans`) are populated through Materialized Views filtered by `service_name`.
+This approach:
+
+1. **Enables reuse**: Other GitLab components can emit traces to the same backend without schema changes
+1. **Follows standards**: The `otel_traces` schema aligns with industry-standard OTEL storage patterns
+1. **Simplifies ingestion**: No custom transformation logic in the ingestion path - standard OTEL Collector writes directly to ClickHouse
+1. **Decouples concerns**: CI-specific denormalization and query optimization happen in the MV layer, not the ingestion layer
+
 ### High-level architecture
 
 The telemetry pipeline uses a standard OTEL Collector with the
