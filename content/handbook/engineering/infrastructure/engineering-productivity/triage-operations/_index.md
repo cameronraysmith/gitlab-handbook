@@ -100,7 +100,7 @@ to update the generated files as well.
 
 ### Community-related triage reports
 
-These reports are owned by the [Contributor Success team](/handbook/marketing/developer-relations/engineering/).
+These reports are owned by the [Developer Relations Engineering team](/handbook/marketing/developer-relations/engineering/).
 
 #### Newly created community merge requests
 
@@ -119,7 +119,7 @@ The goal is for coaches to add type, stage, and group labels, so that the releva
 This report contains community merge requests that may require some attention from GitLab team members.
 
 * Frequency: Weekly.
-* Assignees: [Contributor Success team](/handbook/marketing/developer-relations/engineering) + volunteer wider community members.
+* Assignees: [Developer Relations Engineering team](/handbook/marketing/developer-relations/engineering) + volunteer wider community members.
 * Listed merge requests (all awaiting GitLab response):
   1. Merge requests from new contributors idle for 7 days.
   1. Merge requests idle for 21 days (excluding ~group::runner).
