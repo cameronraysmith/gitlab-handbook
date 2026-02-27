@@ -108,7 +108,6 @@ The EAB is an invitation-only cohort of 12-15 VP+ level executives from select G
 
 > Other [advisory and executive customer programs](https://docs.google.com/presentation/d/1T0OVie9fjBcjlR_v20xa1X_AB_XzUUTzr0DUYuplcQA/edit?slide=id.g2746b382564_0_218#slide=id.g2746b382564_0_218) managed by other teams at GitLab include:
 >
-> - **Product Customer Advisory Board** - Select manager+ level champions from strategic accounts, focused on technical discussions (DRI: Michaela Seferian-Jenkins, Product)
 > - **Federal Customer Advisory Board** - Invitation-only cohort of executives from PubSec customer accounts (Interim DRI: Liz Burrows, PMM PubSec)
 > - **Federal Advisory Board** - Forum of 5-7 paid consultants across the government (Interim DRI: Liz Burrows, PMM PubSec)
 > - **Executive Sponsorship Program** - Pairs strategic customer executives with GitLab senior leadership for regular 1x1 engagement (Interim DRI: Aileen Lu, Sales)

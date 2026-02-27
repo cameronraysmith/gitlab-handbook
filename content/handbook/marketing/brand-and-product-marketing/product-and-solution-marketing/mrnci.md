@@ -17,7 +17,7 @@ title: "Market Strategy and Insights"
 **How We Do It**
 
 - [**Customer Reference Program**](/handbook/marketing/brand-and-product-marketing/product-and-solution-marketing/customer-advocacy/)
-  - [Customer Advisory Board](/handbook/marketing/brand-and-product-marketing/product-and-solution-marketing/customer-advocacy/)
+  - [Advisory and Executive customer programs](/handbook/marketing/brand-and-product-marketing/product-and-solution-marketing/customer-advocacy/#executive-advisory-board-eab-program)
   - [Customer Case Studies](https://about.gitlab.com/customers/)
   - [Peer Review Site Management](/handbook/marketing/brand-and-product-marketing/product-and-solution-marketing/peer-reviews/) (Gartner Peer Insights, G2, Trust Radius, etc.)
   - [Customer Insight Portraits](/handbook/marketing/brand-and-product-marketing/product-and-solution-marketing/customer-advocacy/customer-insight/)
@@ -37,6 +37,6 @@ title: "Market Strategy and Insights"
 - Listed below are areas of responsibility within the Market Research and Customer Insight team:
 
   - [Ryan](/handbook/company/team/#ryanragozzine), Staff Analyst Relations Manager
-  - [Fiona](/handbook/company/team/#fokeeffe), Senior Reference Program Manager; Regional Lead: EMEA and APAC; Program Lead: Customer Advisory Board, Customer Speaking Requests, Industry Analyst Relations Requests
+  - [Fiona](/handbook/company/team/#fokeeffe), Senior Reference Program Manager; Regional Lead: EMEA and APAC; Program Lead: Customer Speaking Requests, Industry Analyst Relations Requests
   - [Traci](/handbook/company/team/#tracirobinson), Principal Market Insights Manager
   - [Laura](/handbook/company/team/#lclymer), Director, Market Strategy and Insights

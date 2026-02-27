@@ -62,7 +62,7 @@ Our customers get the most value out of the GitLab product when they use multipl
 |<span style="color: orange">Decision/Purchase</span>       | Dollar amount in contract                                                | Sales, Finance, Legal | Sign our paper/submit PO                          |
 | Adoption           | Usage ping of different DevOps stages                                                                  | Customer Success      |                                                   |
 | Reference          | Scale of reference-ability: e.g. more points for video; then blog; public reference; private reference | Customer Advocates    | Published material or entry to reference database |
-| Contribute         | More than a reference, the customer contributes to the GitLab project or community                     | Community Advocates   | Code; feature requests; Customer Advisory Boards  |
+| Contribute         | More than a reference, the customer contributes to the GitLab project or community                     | Community Advocates   | Code; feature requests; [Advisory and Executive customer programs](/handbook/marketing/brand-and-product-marketing/product-and-solution-marketing/customer-advocacy/#executive-advisory-board-eab-program)  |
 
 ### Buyer's journey content stages
 
