@@ -296,7 +296,6 @@ The metadata file holds the following information:
 - `instance_enterprise`: Whether or not the source instance was enterprise edition.
 - `export_prefix`: Prefix for all files included in the current export. This allows multiple exports of the same entities to exist in object storage at the same time.
 - `source_hostname`: Source hostname specified by the user.
-- `batched`: Whether or not relations were exported in batches. In the current architecture, either all relations are exported in batches or none is exported. There is no way to batch some relations but not others.
 - `entities_mapping`: Hash of entity full paths as keys to its object storage entity prefix. This shortens full paths into a short key to avoid excessively long object storage keys. It has no effect on the order that entities are imported or on the hierarchy of the entities. Entity prefixes are the entity type and its ID (for example, `project_52` or `group_28`).
 
 Example metadata file:
@@ -307,7 +306,6 @@ Example metadata file:
   "instance_enterprise":true,
   "export_prefix":"export_2025-09-18_1hrwkrv",
   "source_hostname":"https://offline-environment-gitlab.example.com",
-  "batched":true,
   "entities_mapping":
   {
     "top_level_group":"group_1",
@@ -366,7 +364,6 @@ config:
 classDiagram
     class OfflineExport["Import::Offline::Export"] {
       +Enum status(created, started, finished, timed out, failed, canceled)
-      +Boolean batched
       +Boolean has_failures
       +String source_hostname
       +update_has_failures
