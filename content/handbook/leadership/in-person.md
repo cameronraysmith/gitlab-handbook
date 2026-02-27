@@ -108,21 +108,34 @@ Regardless of what your team is working on during time in person \- whether it b
 
 ### Inclusion and remote participation
 
-It’s inevitable that some team members won’t make it to an onsite. It’s critical to think about how you’ll include remote participation to ensure that folks aren’t missing out on key conversations and team building.
+It’s inevitable that some team members won’t be able to attend an onsite. It’s critical to think about how you’ll include remote participation to ensure that folks aren’t missing out on key conversations and team building. It’s also important to avoid *“interrogations on why not”* or any other form of guilt-tripping (direct or indirect) for those who may not be physically present.
 
-1. Find out in advance who cannot attend. It’s important to know this information early so you can plan a successful event.  
-1. Plan key team discussions in timezones where remote participants can call in.  
-1. Engaged remote participants in discussion \- don’t just ask them to listen.  
-1. Use technology to set yourself up for success \- tools like Mural can mimic whiteboards and allow multiple ways to contribute.  
-1. Ask for consistent feedback. Ensure the structure is working for remote participants and adapt as needed.  
-1. Set clear boundaries so remote participants don’t feel like they need to ‘cover’ for everyone who is in person.
+## Best Practices for Including Remote Participants
+
+1. Find out in advance who cannot attend. Knowing this early helps you plan a more inclusive and successful event.
+2. Plan key team discussions across time zones. Schedule sessions when remote participants can reasonably join.
+3. Actively engage remote participants. Don’t just ask them to listen — create opportunities for them to contribute.
+4. Use technology to set yourself up for success.Tools like Mural can mimic whiteboards and allow multiple ways to collaborate.
+5. Ask for consistent feedback. Ensure the structure is working for remote participants and adapt as needed.
+6. Set clear boundaries. Make sure remote participants don’t feel pressure to “cover” for those who are in person.
 
 ### Outdoor events
 
 It’s challenging to include remote participants in team building, especially in an outdoor space. Here are a few special considerations for this:
 
-1. Plan team building that allows for remote participation. For example, in a cooking or painting class, you could accommodate with a Zoom set up so remote participants can follow along. [WithConfetti](https://www.withconfetti.com/) is a great resource for sessions and ideas.  
-1. Encourage, and provide budget, for remote participants to get together with other remote participants. This could look like a Zoom happy hour, or a shared meal for all remote participants.
+1. Plan team building that allows for remote participation: For example, in a cooking or painting class, you could accommodate remote participants with a Zoom setup so they can follow along. [WithConfetti](https://www.withconfetti.com/) is a great resource for sessions and ideas.
+2. Encourage and provide budget for remote participants to connect with each other: This could look like a Zoom happy hour or a shared meal for all remote participants.
+3. Plan for weather contingencies. Weather can be difficult to predict; having an *indoor pivot* and/or a *rain date* can save your event if conditions make the original plan uncomfortable or unsafe.
+
+### Additional Factors
+
+It’s wise to consider the following factors prior to planning an event:
+
+1. Higher-risk times for communicable diseases (e.g., flu season)
+2. Societal instability in the region (e.g., news-reported violence or protests)
+3. Peak tourism seasons (e.g., larger crowds, higher lodging and travel costs)
+4. Harsh local weather for some participants  
+   (e.g., unsafe driving or flying conditions affecting arrival timelines)
 
 ## Ready to get planning?
 
