@@ -18,7 +18,7 @@ This design document proposes a **service-agnostic OTLP telemetry backend for Gi
 with **CI Job Telemetry as its first application**.
 
 The backend stores traces in a generic [`otel_traces`](#clickhouse-schema) table
-(following the [ClickStack `otel_traces` schema](https://clickhouse.com/docs/use-cases/observability/clickstack/ingesting-data/schemas#traces)),
+(auto-created by the [OTEL Collector ClickHouse exporter](https://github.com/open-telemetry/opentelemetry-collector-contrib/tree/main/exporter/clickhouseexporter)),
 while domain-specific [Materialized Views](#clickhouse-schema) route data into
 purpose-built tables filtered by `ServiceName`.
 This architecture allows any GitLab component to emit standard OTLP traces
@@ -58,25 +58,25 @@ This section summarizes the components required for CI Job Telemetry and their c
 
 | Component | Owner | Status | Timeline | Notes |
 |-----------|-------|--------|----------|-------|
-| Feature negotiation + trace context | CI Platform | Not started | ~1 week | Rails job payload changes: `features.tracing` ([&20945](https://gitlab.com/groups/gitlab-org/-/epics/20945)) |
-| Runner instrumentation | Runner Core | [In progress](https://gitlab.com/groups/gitlab-org/-/epics/20633) | ~3 weeks (Phases 1+2: ~1w, Phase 3: ~2w) | Collects telemetry spans, pushes to OTEL Collector with OIDC auth. Blocked on feature negotiation + trace context. |
-| Rails lifecycle spans | CI Platform | Not started | Phase 2 | `job_lifecycle`, `job_pending`, `job_running` spans from Rails state machine ([Rails integration](#workstream-rails-integration)) |
-| Job Router telemetry | Runner Core | Not started | Phase 2 | Scheduling spans from KAS Job Router (`router_job_pending` through `router_job_running`) ([Job Router telemetry](#workstream-job-router-telemetry)) |
 | OTEL Collector | Observability | Production-ready | Available | Standard OTEL Collector with ClickHouse exporter — writes to `otel_traces`. Uses [loadbalancing exporter](https://github.com/open-telemetry/opentelemetry-collector-contrib/tree/main/exporter/loadbalancingexporter) for trace-ID-based routing at scale. See [open question](#otel-collector-deployment-and-fan-out) on deployment topology and fan-out. |
-| CI telemetry Materialized View | CI Platform | Not started | ~1 week | `ci_job_telemetry_traces` MV over auto-created `otel_traces` table ([schema](#clickhouse-schema)). Can run in parallel with Runner work. |
-| ClickHouse instance | Observability | Needs enablement | TBD (Observability team) | Shared ClickHouse instance for all distributed traces ([MR](https://gitlab.com/gitlab-com/gl-infra/observability/clickhouse-cloud/-/merge_requests/102)) |
-| Authentication gateway | TBD | Not started | Phase 2 (Beyond GitLab.com workstream) | Long-term standard auth for all runners; replaces MVC's OIDC shortcut |
+| ClickHouse instance | Observability | Enabled | [Phase 1](#phase-1-mvc-gitlabcom-hosted-runners) | Shared ClickHouse instance for all distributed traces ([MR](https://gitlab.com/gitlab-com/gl-infra/observability/clickhouse-cloud/-/merge_requests/102), merged 2026-02-12) |
+| Feature negotiation + trace context | CI Platform | Not started | [Phase 1](#phase-1-mvc-gitlabcom-hosted-runners): ~1 week | Rails job payload changes: `features.tracing` ([&20945](https://gitlab.com/groups/gitlab-org/-/epics/20945)) |
+| Runner instrumentation | Runner Core | [In progress](https://gitlab.com/groups/gitlab-org/-/epics/20633) | [Phase 1](#phase-1-mvc-gitlabcom-hosted-runners): ~3 weeks (basic instrumentation: ~1w, CI Functions spans: ~2w) | Collects telemetry spans, pushes to OTEL Collector with OIDC auth. Blocked on feature negotiation + trace context. |
+| CI telemetry Materialized View | CI Platform | Not started | [Phase 1](#phase-1-mvc-gitlabcom-hosted-runners): ~1 week | `ci_job_telemetry_traces` MV over auto-created `otel_traces` table ([schema](#clickhouse-schema)). Can run in parallel with Runner work. |
+| Rails lifecycle spans | CI Platform | Not started | [Phase 2](#phase-2-complete-telemetry-pipeline) | `job_lifecycle`, `job_pending`, `job_running` spans from Rails state machine ([Rails integration](#workstream-rails-integration)) |
+| Job Router telemetry | Runner Core | Not started | [Phase 2](#phase-2-complete-telemetry-pipeline) | Scheduling spans from KAS Job Router (`router_job_pending` through `router_job_running`) ([Job Router telemetry](#workstream-job-router-telemetry)) |
+| Authentication gateway | TBD | Not started | [Phase 2](#phase-2-complete-telemetry-pipeline) (Beyond GitLab.com workstream) | Long-term standard auth for all runners; replaces MVC's OIDC shortcut |
 
 ### MVC timeline constraints
 
 - **Target**: GitLab.com private runners building `gitlab-org` projects only (Customer 0 use case)
 - **Estimated effort**: ~4-5 weeks end-to-end (critical path), with some parallelism possible
   - CI Platform: `features.tracing` payload (~1 week) → unblocks Runner
-  - Runner Phases 1+2: `features.tracing` consumption + first `job_execution` span + built-in stage spans (~1 week, started) → depends on CI Platform payload changes
+  - Runner basic instrumentation: `features.tracing` consumption + first `job_execution` span + built-in stage spans (~1 week, started) → depends on CI Platform payload changes
   - CI Platform: Materialized View (~1 week) → can run in parallel with Runner work
-  - Runner Phase 3: CI Functions spans (~2 weeks, conservative) → after Phases 1+2
+  - Runner CI Functions spans: (~2 weeks, conservative) → after basic instrumentation
 - **Blocking dependencies**:
-  - ClickHouse instance enablement for CI telemetry (TBD, depends on Observability team prioritization)
+  - ~~ClickHouse instance enablement for CI telemetry~~ (done — [MR](https://gitlab.com/gitlab-com/gl-infra/observability/clickhouse-cloud/-/merge_requests/102) merged 2026-02-12)
   - OTEL Collector deployment (standard component, managed by Observability; single well-known endpoint for all telemetry sources)
 
 See [Cross-Team Dependencies](#cross-team-dependencies) for detailed breakdown. For the post-MVC roadmap (Rails lifecycle spans, Job Router telemetry, customer-owned runners, Self-Managed/Dedicated), see [Phase 2](#phase-2-complete-telemetry-pipeline) and [Phase 3](#phase-3-insights-layer).
@@ -307,8 +307,8 @@ and the telemetry infrastructure topology.
 **Service-agnostic telemetry backend**:
 
 The telemetry backend uses a service-agnostic storage layer, following the
-[ClickStack schema](https://clickhouse.com/docs/use-cases/observability/clickstack/ingesting-data/schemas#traces)
-pattern:
+[OTEL Collector ClickHouse exporter](https://github.com/open-telemetry/opentelemetry-collector-contrib/tree/main/exporter/clickhouseexporter)
+schema pattern:
 
 - A **generic `otel_traces` table** stores all OTLP traces from any service using standard Map-based attributes
 - A **Materialized View** filters by `ServiceName` and denormalizes CI-specific attributes into `ci_job_telemetry_traces`
@@ -335,7 +335,7 @@ The MVC focuses on establishing the core telemetry pipeline for GitLab.com:
 1. **Telemetry backend**: Deploy OTEL Collector with a single well-known endpoint for all telemetry sources.
    At scale, the [loadbalancing exporter](https://github.com/open-telemetry/opentelemetry-collector-contrib/tree/main/exporter/loadbalancingexporter)
    routes spans by trace ID to backend collectors, ensuring all spans for a job land on the same instance.
-1. **ClickHouse schema**: Create `otel_traces` table following the [ClickStack schema](https://clickhouse.com/docs/use-cases/observability/clickstack/ingesting-data/schemas#traces),
+1. **ClickHouse schema**: Create `otel_traces` table using the [OTEL Collector ClickHouse exporter](https://github.com/open-telemetry/opentelemetry-collector-contrib/tree/main/exporter/clickhouseexporter) auto-created schema,
    with a Materialized View populating `ci_job_telemetry_traces` for CI-specific queries
 1. **Internal dashboards**: Enable the DevExp team (Customer 0) to build Grafana dashboards for GitLab.com CI/CD performance
 
@@ -380,7 +380,7 @@ This initiative requires coordination across multiple teams. MVC work items can 
 | **TBD**                          | [Authentication gateway](#token-based-authentication-gateway) (token validation, OTEL forwarding) — standard auth for all runners (Phase 2, Beyond GitLab.com workstream); MVC uses OIDC as interim shortcut | No (Phase 2) | Not started              |
 | **CI Platform** (Verify)         | [Rails auth endpoint](#token-based-authentication-gateway) (`POST /api/v4/internal/ci/telemetry/auth`)                                                                    | Post-MVC     | Not started (~1 week)    |
 | **Observability**                | ClickHouse instance hosting for `otel_traces` and `ci_job_telemetry_traces` tables on the [Observability ClickHouse instance](https://gitlab.com/gitlab-com/gl-infra/observability/clickhouse-cloud/-/merge_requests/102) | Yes (MVC)    | Coordination needed      |
-| **CI Platform** (Verify)         | ClickHouse schema: `otel_traces` table + `ci_job_telemetry_traces` Materialized View ([ClickStack schema pattern](#clickhouse-schema)) | Yes (MVC)    | Not started              |
+| **CI Platform** (Verify)         | ClickHouse schema: `otel_traces` table + `ci_job_telemetry_traces` Materialized View ([OTEL exporter schema](#clickhouse-schema)) | Yes (MVC)    | Not started              |
 | **Pipeline Execution** (Verify)  | [Rails job lifecycle telemetry](#workstream-rails-integration)                                                                                                           | No (Phase 2) | Future                   |
 | **Runner Core** (Verify)         | [Job Router telemetry integration](#workstream-job-router-telemetry)                                                                                                     | No (Phase 2) | Future                   |
 | **Observability**                | OTEL Collector deployment and management ([collaboration path](#relationship-to-gitlab-observability)); potential integration with GitLab Observability tracing infrastructure | Yes (MVC)    | Coordination needed      |
@@ -665,8 +665,8 @@ and keeps the schema simple (one row = one resource operation).
 ### ClickHouse schema
 
 The telemetry storage uses a **two-table architecture**: a service-agnostic `otel_traces` table that
-follows the [ClickStack schema](https://clickhouse.com/docs/use-cases/observability/clickstack/ingesting-data/schemas#traces)
-exactly, and a CI-specific `ci_job_telemetry_traces` table populated by a Materialized View.
+uses the [OTEL Collector ClickHouse exporter](https://github.com/open-telemetry/opentelemetry-collector-contrib/tree/main/exporter/clickhouseexporter) auto-created schema
+(functionally compatible with [ClickStack](https://clickhouse.com/docs/use-cases/observability/clickstack/ingesting-data/schemas#traces)), and a CI-specific `ci_job_telemetry_traces` table populated by a Materialized View.
 This design decouples the OTLP ingestion layer from domain-specific concerns, allowing other GitLab
 components to emit traces to the same `otel_traces` table in the future.
 
@@ -2374,9 +2374,9 @@ runner-side configuration). To be decided before the Phase 2 Rails integration w
    - Explicitly notes that OTEL Collector endpoint is not in the payload (static runner manager config)
 1. Add MVC timeline estimates and sequencing:
    - CI Platform feature negotiation + trace context: ~1 week (prerequisite for Runner)
-   - Runner Phases 1+2 (feature negotiation + first span + built-in stages): ~1 week (started)
+   - Runner basic instrumentation (feature negotiation + first span + built-in stages): ~1 week (started)
    - CI Platform Materialized View: ~1 week (parallel with Runner)
-   - Runner Phase 3 (CI Functions): ~2 weeks (conservative)
+   - Runner CI Functions spans: ~2 weeks (conservative)
    - Critical path: ~4-5 weeks end-to-end
 
 1. **Phased sampling strategy and LabKit OTel collector** (per @reprazent feedback):
