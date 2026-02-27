@@ -40,7 +40,7 @@ Multiple sources contribute spans for the same CI job:
 Each component pushes telemetry directly to the backend
 using standard OTEL exporters, authenticated through OIDC/workload identity (MVC) or a
 token-based gateway (long-term).
-See [Phase 3: Job Router telemetry](#phase-3-job-router-telemetry) for Job Router integration details.
+See [Job Router telemetry](#workstream-job-router-telemetry) for Job Router integration details.
 CI Functions are the unified abstraction for all timed operations within a job, encompassing:
 
 - Traditional job sections (`prepare`, `script`, `after_script`)
@@ -60,12 +60,12 @@ This section summarizes the components required for CI Job Telemetry and their c
 |-----------|-------|--------|----------|-------|
 | Feature negotiation + trace context | CI Platform | Not started | ~1 week | Rails job payload changes: `features.tracing` ([&20945](https://gitlab.com/groups/gitlab-org/-/epics/20945)) |
 | Runner instrumentation | Runner Core | [In progress](https://gitlab.com/groups/gitlab-org/-/epics/20633) | ~3 weeks (Phases 1+2: ~1w, Phase 3: ~2w) | Collects telemetry spans, pushes to OTEL Collector with OIDC auth. Blocked on feature negotiation + trace context. |
-| Rails lifecycle spans | CI Platform | Not started | Post-MVC (Phase 2) | `job_lifecycle`, `job_pending`, `job_running` spans from Rails state machine ([Phase 2](#phase-2-rails-integration)) |
-| Job Router telemetry | Runner Core | Not started | Post-MVC (Phase 3) | Scheduling spans from KAS Job Router (`router_job_pending` through `router_job_running`) ([Phase 3](#phase-3-job-router-telemetry)) |
+| Rails lifecycle spans | CI Platform | Not started | Phase 2 | `job_lifecycle`, `job_pending`, `job_running` spans from Rails state machine ([Rails integration](#workstream-rails-integration)) |
+| Job Router telemetry | Runner Core | Not started | Phase 2 | Scheduling spans from KAS Job Router (`router_job_pending` through `router_job_running`) ([Job Router telemetry](#workstream-job-router-telemetry)) |
 | OTEL Collector | Observability | Production-ready | Available | Standard OTEL Collector with ClickHouse exporter — writes to `otel_traces`. Uses [loadbalancing exporter](https://github.com/open-telemetry/opentelemetry-collector-contrib/tree/main/exporter/loadbalancingexporter) for trace-ID-based routing at scale. See [open question](#otel-collector-deployment-and-fan-out) on deployment topology and fan-out. |
 | CI telemetry Materialized View | CI Platform | Not started | ~1 week | `ci_job_telemetry_traces` MV over auto-created `otel_traces` table ([schema](#clickhouse-schema)). Can run in parallel with Runner work. |
 | ClickHouse instance | Observability | Needs enablement | TBD (Observability team) | Shared ClickHouse instance for all distributed traces ([MR](https://gitlab.com/gitlab-com/gl-infra/observability/clickhouse-cloud/-/merge_requests/102)) |
-| Authentication gateway | TBD | Not started | Post-MVC (Phase 4a) | Long-term standard auth for all runners; replaces MVC's OIDC shortcut |
+| Authentication gateway | TBD | Not started | Phase 2 (Beyond GitLab.com workstream) | Long-term standard auth for all runners; replaces MVC's OIDC shortcut |
 
 ### MVC timeline constraints
 
@@ -79,7 +79,7 @@ This section summarizes the components required for CI Job Telemetry and their c
   - ClickHouse instance enablement for CI telemetry (TBD, depends on Observability team prioritization)
   - OTEL Collector deployment (standard component, managed by Observability; single well-known endpoint for all telemetry sources)
 
-See [Cross-Team Dependencies](#cross-team-dependencies) for detailed breakdown. For the post-MVC roadmap (Rails lifecycle spans, Job Router telemetry, customer-owned runners, Self-Managed/Dedicated), see the [post-MVC phases](#post-mvc-phases).
+See [Cross-Team Dependencies](#cross-team-dependencies) for detailed breakdown. For the post-MVC roadmap (Rails lifecycle spans, Job Router telemetry, customer-owned runners, Self-Managed/Dedicated), see [Phase 2](#phase-2-complete-telemetry-pipeline) and [Phase 3](#phase-3-insights-layer).
 
 ## Motivation
 
@@ -137,7 +137,7 @@ These metrics help identify problems early and assess impact without manually di
   and partially addressed by the existing [`metrics_reports` feature](https://docs.gitlab.com/ci/testing/metrics_reports/).
   This is distinct from CI Function telemetry, which uses structured APIs provided by the step-runner.
 - **In-product visualization in MVC**: The MVC focuses on data collection and Grafana dashboards;
-  in-product UI visualization in GitLab is planned for Phase 8 and beyond
+  in-product UI visualization in GitLab is planned for [Phase 3](#phase-3-insights-layer)
 
 ## Key definitions
 
@@ -162,7 +162,7 @@ resilient to future changes.
 | **OTEL Collector** | An [OpenTelemetry Collector](https://opentelemetry.io/docs/collector/) instance that receives, processes, and exports spans to ClickHouse. For the MVC, managed by the Observability team; long-term ownership and deployment topology are [open questions](#otel-collector-deployment-and-fan-out). |
 | **`otel_traces`** | The service-agnostic ClickHouse table where the OTEL Collector writes raw spans. Follows the standard OTEL schema and is shared across all instrumented services. |
 | **`ci_job_telemetry_traces`** | A ClickHouse [Materialized View](https://clickhouse.com/docs/en/sql-reference/statements/create/view#materialized-view) that projects CI-specific columns from `otel_traces` into a query-optimized schema. Fires on insert into `otel_traces`, filtering by `ServiceName`. This is the primary table queried by the [query layer](https://gitlab.com/gitlab-org/gitlab/-/issues/590589). |
-| **Job Router** | The [KAS](https://docs.gitlab.com/ee/administration/clusters/kas/) module responsible for CI job scheduling and runner assignment. Emits routing spans (`router_job_pending` through `router_job_running`) in Phase 3. |
+| **Job Router** | The [KAS](https://docs.gitlab.com/ee/administration/clusters/kas/) module responsible for CI job scheduling and runner assignment. Emits routing spans (`router_job_pending` through `router_job_running`) in [Phase 2](#phase-2-complete-telemetry-pipeline). |
 
 ## Proposal
 
@@ -221,10 +221,10 @@ sequenceDiagram
     Runner->>Collector: OTLP: ... more spans
     Runner->>Collector: OTLP: job_execution span (end)
 
-    Note over Rails,Collector: Rails pushes directly (Phase 2)
+    Note over Rails,Collector: Rails pushes directly (Phase 2, Rails workstream)
     Rails->>Collector: OTLP + workload identity: job_lifecycle, job_pending, job_running spans
 
-    Note over JR,Collector: Job Router pushes directly (Phase 3)
+    Note over JR,Collector: Job Router pushes directly (Phase 2, Job Router workstream)
     JR->>Collector: OTLP + workload identity: router_job_pending, router_job_routing, router_job_assigned, router_job_running spans
 
     Collector->>CH: Insert into otel_traces
@@ -292,8 +292,8 @@ keeping the job payload simple and avoiding coupling between the Rails API
 and the telemetry infrastructure topology.
 
 - **Runner** (MVC): Pushes CI Function spans (prepare, pull_image, get_sources, etc.)
-- **Rails** (Phase 2): Pushes job lifecycle spans (`job_lifecycle`, `job_pending`, `job_running`) — prioritized because it covers bridge jobs and external jobs out-of-the-box, giving customers a more complete pipeline picture
-- **Job Router** (Phase 3): Pushes job routing spans (pending → routing → admitted → assigned → running)
+- **Rails** (Phase 2, [Rails integration](#workstream-rails-integration) workstream): Pushes job lifecycle spans (`job_lifecycle`, `job_pending`, `job_running`) — prioritized because it covers bridge jobs and external jobs out-of-the-box, giving customers a more complete pipeline picture
+- **Job Router** (Phase 2, [Job Router telemetry](#workstream-job-router-telemetry) workstream): Pushes job routing spans (pending → routing → admitted → assigned → running)
 
 **Why direct push** (vs. routing through a single proxy like KAS):
 
@@ -326,7 +326,7 @@ OTLP data into `otel_traces`, and the Materialized View handles CI-specific tran
 
 ## Scope and Phases
 
-### MVC (Minimum Viable Change)
+### Phase 1: MVC (GitLab.com hosted runners)
 
 The MVC focuses on establishing the core telemetry pipeline for GitLab.com:
 
@@ -339,31 +339,36 @@ The MVC focuses on establishing the core telemetry pipeline for GitLab.com:
    with a Materialized View populating `ci_job_telemetry_traces` for CI-specific queries
 1. **Internal dashboards**: Enable the DevExp team (Customer 0) to build Grafana dashboards for GitLab.com CI/CD performance
 
-**MVC explicitly excludes**:
+**MVC explicitly excludes** (all deferred to Phase 2 or Phase 3):
 
-- Rails job lifecycle spans - Phase 2
-- Job Router telemetry (KAS spans) - Phase 3
-- Self-managed runners reporting to GitLab.com - Phase 4a
-- Self-Managed and Dedicated instance deployment - Phase 4b
+- Rails job lifecycle spans
+- Job Router telemetry (KAS spans)
+- Self-managed runners reporting to GitLab.com
+- Self-Managed and Dedicated instance deployment
 - In-product UI visualization
 - Automated alerting
 - Resource usage metrics (CPU, memory, disk I/O)
 - CI Functions DAG telemetry (nested function calls)
 
-### Post-MVC phases
+### Phase 2: Complete telemetry pipeline
 
-Phase numbers indicate logical grouping, not strict sequential ordering. Several phases
-can proceed in parallel — for example, Phase 5 (exposing data to users) only depends on
-MVC data being in ClickHouse and does not need to wait for Phase 2 or 3.
+After the MVC ships, multiple workstreams can proceed **in parallel** to complete the
+telemetry pipeline across all components and deployment targets:
 
-1. **Phase 2 - Rails integration**: Add job lifecycle spans from Rails (`job_lifecycle`, `job_pending`, `job_running`) — prioritized over Job Router because Rails lifecycle spans cover bridge jobs and external jobs out-of-the-box, giving customers a more complete picture of their pipeline
-1. **Phase 3 - Job Router integration**: Add telemetry from KAS Job Router (scheduling spans: `router_job_pending`, `router_job_routing`, `router_job_admitted`, `router_job_assigned`, `router_job_running`)
-1. **Phase 4a - Self-managed runners on GitLab.com**: Extend telemetry collection to self-managed runners reporting to GitLab.com (requires token-based auth gateway)
-1. **Phase 4b - Self-Managed and Dedicated instances**: Deploy OTEL Collector and ClickHouse for self-managed environments (Dedicated through GET/Instrumentor; Self-Managed depends on [OAK](/handbook/engineering/architecture/design-documents/selfmanaged_segmentation/))
-1. **Phase 5 - Data consumable by users**: Aggregated metrics (MVs for p50/p95 durations, cache hit rates), GraphQL API, GLQL integration, and Duo AI/DAP. Can start as soon as MVC data lands in ClickHouse.
-1. **Phase 6 - Alerting**: Baseline alerting on metric deviations (builds on Phase 5 aggregated metrics)
-1. **Phase 7 - CI Functions DAG**: Support nested spans for CI Functions calling other functions
-1. **Phase 8 - In-product visualization**: Build GitLab UI dashboards for pipeline performance insights
+1. **Workstream: [Rails integration](#workstream-rails-integration)**: Add job lifecycle spans from Rails (`job_lifecycle`, `job_pending`, `job_running`) — prioritized because it covers bridge jobs and external jobs out-of-the-box, giving customers a more complete pipeline picture. **Unlocks Phase 3.**
+1. **Workstream: [Job Router telemetry](#workstream-job-router-telemetry)**: Add telemetry from KAS Job Router (scheduling spans: `router_job_pending`, `router_job_routing`, `router_job_admitted`, `router_job_assigned`, `router_job_running`)
+1. **Workstream: [Beyond GitLab.com hosted runners](#workstream-beyond-gitlabcom-hosted-runners)**: Extend telemetry collection to self-managed runners on GitLab.com (requires token-based auth gateway) and deploy for Self-Managed/Dedicated environments (Dedicated through GET/Instrumentor; Self-Managed depends on [OAK](/handbook/engineering/architecture/design-documents/selfmanaged_segmentation/))
+1. **Workstream: [CI Functions DAG](#workstream-ci-functions-dag)**: Support nested spans for CI Functions calling other functions
+
+### Phase 3: Insights layer
+
+Gated on the **Rails integration** workstream from Phase 2, which provides the full job
+lifecycle data (queue time, job duration, bridge job visibility) needed for meaningful
+user-facing features. Multiple workstreams can proceed **in parallel** within this phase:
+
+1. **Workstream: [Data consumable by users](#workstream-data-consumable-by-users)**: Aggregated metrics (MVs for p50/p95 durations, cache hit rates), GraphQL API, GLQL integration, and Duo AI/DAP
+1. **Workstream: [Alerting](#workstream-alerting)**: Baseline alerting on metric deviations (depends on aggregated metrics)
+1. **Workstream: [In-product visualization](#workstream-in-product-visualization)**: Build GitLab UI dashboards for pipeline performance insights (depends on GraphQL API)
 
 ## Cross-Team Dependencies
 
@@ -372,14 +377,14 @@ This initiative requires coordination across multiple teams. MVC work items can 
 | Team/Domain                      | Responsibility                                                                                                                                                          | Blocking     | Status                   |
 | -------------------------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ------------ | ------------------------ |
 | **Runner Core** (Verify)         | [Instrument Runner to collect and push telemetry spans](https://gitlab.com/gitlab-com/content-sites/handbook/-/merge_requests/17980#note_3022842795) using standard OTEL exporter | Yes (MVC)    | Design phase             |
-| **TBD**                          | [Authentication gateway](#token-based-authentication-gateway) (token validation, OTEL forwarding) — standard auth for all runners (Phase 4a/4b); MVC uses OIDC as interim shortcut | No (Phase 4) | Not started              |
+| **TBD**                          | [Authentication gateway](#token-based-authentication-gateway) (token validation, OTEL forwarding) — standard auth for all runners (Phase 2, Beyond GitLab.com workstream); MVC uses OIDC as interim shortcut | No (Phase 2) | Not started              |
 | **CI Platform** (Verify)         | [Rails auth endpoint](#token-based-authentication-gateway) (`POST /api/v4/internal/ci/telemetry/auth`)                                                                    | Post-MVC     | Not started (~1 week)    |
 | **Observability**                | ClickHouse instance hosting for `otel_traces` and `ci_job_telemetry_traces` tables on the [Observability ClickHouse instance](https://gitlab.com/gitlab-com/gl-infra/observability/clickhouse-cloud/-/merge_requests/102) | Yes (MVC)    | Coordination needed      |
 | **CI Platform** (Verify)         | ClickHouse schema: `otel_traces` table + `ci_job_telemetry_traces` Materialized View ([ClickStack schema pattern](#clickhouse-schema)) | Yes (MVC)    | Not started              |
-| **Pipeline Execution** (Verify)  | [Rails job lifecycle telemetry](#phase-2-rails-integration)                                                                                                             | No (Phase 2) | Future                   |
-| **Runner Core** (Verify)         | [Job Router telemetry integration](#phase-3-job-router-telemetry)                                                                                                       | No (Phase 3) | Future                   |
+| **Pipeline Execution** (Verify)  | [Rails job lifecycle telemetry](#workstream-rails-integration)                                                                                                           | No (Phase 2) | Future                   |
+| **Runner Core** (Verify)         | [Job Router telemetry integration](#workstream-job-router-telemetry)                                                                                                     | No (Phase 2) | Future                   |
 | **Observability**                | OTEL Collector deployment and management ([collaboration path](#relationship-to-gitlab-observability)); potential integration with GitLab Observability tracing infrastructure | Yes (MVC)    | Coordination needed      |
-| **Distribution**                 | [Self-Managed/Dedicated packaging](#phase-4b-self-managed-and-dedicated-instances)                                                                                      | No (Phase 4b) | Future                   |
+| **Distribution**                 | [Self-Managed/Dedicated packaging](#self-managed-and-dedicated-instances)                                                                                                | No (Phase 2) | Future                   |
 
 **Notes**:
 
@@ -443,7 +448,7 @@ See [pricing calculator](https://clickhouse.com/pricing?plan=enterprise&provider
 
 Each telemetry source uses a standard OTEL exporter to push spans to the OTEL Collector endpoint.
 For MVC (GitLab.com), runners authenticate with OIDC directly to the Collector — no custom auth gateway
-is needed. For MVC, only Runner telemetry is in scope; Rails lifecycle spans are Phase 2 and Job Router telemetry is Phase 3.
+is needed. For MVC, only Runner telemetry is in scope; Rails lifecycle spans and Job Router telemetry are Phase 2 workstreams.
 
 The Runner uses the OpenTelemetry Go SDK (`go.opentelemetry.io/otel`) to create spans and export them
 through OTLP/HTTP or OTLP/gRPC. The OTEL SDK handles batching (default: 5-second intervals or max span count,
@@ -489,7 +494,7 @@ workload identity is sufficient instead of per-job token validation
 
 For **self-managed** and Dedicated deployments, and as the long-term standard for all runners,
 a [token-based authentication gateway](#token-based-authentication-gateway) is planned for
-[Phase 4](#phase-4-beyond-gitlabcom-hosted-runners), replacing the MVC's OIDC shortcut.
+[Phase 2 (Beyond GitLab.com workstream)](#workstream-beyond-gitlabcom-hosted-runners), replacing the MVC's OIDC shortcut.
 
 NOTE:
 While OIDC/workload identity is the pragmatic choice for the MVC (GitLab.com hosted runners), token-based
@@ -540,7 +545,7 @@ is a span with:
   - Resource: `ci.resource.type`, `ci.resource.key`, `ci.resource.operation`, `ci.resource.hit`
   - Network: `ci.network.rx_bytes`, `ci.network.tx_bytes`
   - Operation: `ci.operation.retry_count`
-  - Job: `ci.job.status` (CI job outcome: `success`, `failed`, `canceled`, `skipped` — set on the `job_execution` span by the Runner at completion, or on the `job_lifecycle` span by Rails in Phase 2 for jobs that never run)
+  - Job: `ci.job.status` (CI job outcome: `success`, `failed`, `canceled`, `skipped` — set on the `job_execution` span by the Runner at completion, or on the `job_lifecycle` span by Rails in [Phase 2](#workstream-rails-integration) for jobs that never run)
   - Extended: function-specific attributes (see [Metadata attributes by function type](#metadata-attributes-by-function-type))
 
 NOTE: The `ci.resource.*` attributes describe the **CI Function's target resource** (cache, artifact, image, repository) — not the OTLP
@@ -833,7 +838,7 @@ Notes:
 - `service_name` is denormalized from `otel_traces.ServiceName` to distinguish which component
   (Runner, Job Router, Rails) produced each span without joining back to `otel_traces`.
 - `job_status` captures the CI job outcome (`success`, `failed`, `canceled`, `skipped`) as a span attribute on
-  `job_execution` (Runner) or `job_lifecycle` (Rails, Phase 2) spans. Enables filtering for failed or skipped jobs.
+  `job_execution` (Runner) or `job_lifecycle` (Rails, [Phase 2](#workstream-rails-integration)) spans. Enables filtering for failed or skipped jobs.
   Only populated on job-level spans, not on individual CI Function spans.
 - `status_code` captures the OTLP span outcome: `STATUS_CODE_OK`, `STATUS_CODE_ERROR`, or `STATUS_CODE_UNSET`.
   Present on every span (both job-level and CI Function spans). Use this to find failed individual operations
@@ -1110,10 +1115,10 @@ sequenceDiagram
 
 NOTE:
 Spans are streamed when they **complete** (with full duration), not at start and end.
-This diagram shows the MVC scenario (Runner telemetry only). Post-MVC phases will add:
+This diagram shows the MVC scenario (Runner telemetry only). Phase 2 workstreams will add:
 
-- **Phase 2**: Rails job lifecycle span wrapping the entire job duration
-- **Phase 3**: Job Router (KAS) spans (`router_job_pending`, `router_job_routing`, `router_job_admitted`, `router_job_assigned`, `router_job_running`)
+- **Phase 2, Rails workstream**: Rails job lifecycle span wrapping the entire job duration
+- **Phase 2, Job Router workstream**: Job Router (KAS) spans (`router_job_pending`, `router_job_routing`, `router_job_admitted`, `router_job_assigned`, `router_job_running`)
 
 ### Job payload changes {#job-payload-changes}
 
@@ -1247,7 +1252,7 @@ and enables extensible telemetry collection without coupling the step-runner to 
   standard cloud-native identity mechanisms (OIDC tokens, certificates) provide strong authentication
   without a custom proxy. Depending on the ACL granularity required, [Identity-Aware Proxy (IAP)](https://cloud.google.com/iap)
   may also be viable.
-- **Self-managed/Dedicated (Phase 4a/4b)**: Falls back to token-based authentication through an auth gateway that
+- **Self-managed/Dedicated (Phase 2, Beyond GitLab.com workstream)**: Falls back to token-based authentication through an auth gateway that
   validates both runner token and job token (dual authentication):
   - Runner token validates the runner is authorized (long-lived token)
   - Job token (JWT) validates the job was recently executed by this runner, using `Ci::JobAuthFinder`
@@ -1345,7 +1350,7 @@ This section analyzes security considerations for the telemetry endpoint.
 - **GitLab.com**: OIDC/workload identity authentication through OTel Collector's built-in
   [authentication extensions](https://opentelemetry.io/docs/collector/configuration/#authentication)
   ensures only trusted runners can submit traces. IAP can provide additional network-level access control.
-- **Self-managed (Phase 4a/4b)**: Dual authentication required — both job token and runner token.
+- **Self-managed (Phase 2, Beyond GitLab.com workstream)**: Dual authentication required — both job token and runner token.
   Job token validated against the specific job ID; runner token validated against the runner
   assigned to the job (`Ci::Build#runner_id`).
 
@@ -1455,7 +1460,7 @@ rather than compete with it:
    can emit traces into the same table, with their own Materialized Views for domain-specific queries.
 3. **Rails tracing through LabKit**: The Observability team is adding OTEL trace collection to Rails through
    [LabKit](https://gitlab.com/gitlab-org/ruby/gems/labkit-ruby/-/merge_requests/228) (@hmerscher).
-   Phase 2 (Rails lifecycle spans) should build on this work rather than introducing separate instrumentation.
+   The Phase 2 Rails integration workstream should build on this work rather than introducing separate instrumentation.
    Past attempts at Rails tracing have stumbled on data volume and instrumentation overhead, so careful
    sampling configuration will be essential.
 4. **No duplicate visualization**: For the MVC, CI telemetry is consumed through Grafana dashboards querying
@@ -1722,7 +1727,7 @@ See [open question on ClickHouse JSON columns](#open-questions) for timeline det
 
 ## Future Considerations
 
-This section details the post-MVC phases outlined in [Scope and Phases](#post-mvc-phases).
+This section details the Phase 2 and Phase 3 workstreams outlined in [Scope and Phases](#scope-and-phases).
 
 NOTE:
 Because the architecture uses a standard OTEL Collector, customers could route telemetry to their own
@@ -1732,7 +1737,7 @@ ClickHouse and a customer-configured endpoint could receive telemetry simultaneo
 deployment layer where this fan-out is configured is an
 [open question](#otel-collector-deployment-and-fan-out).
 
-### Phase 2: Rails integration
+### Workstream: Rails integration
 
 Rails will emit spans that capture the full job lifecycle from creation to completion. The `job_lifecycle` span
 becomes the [job span](#key-definitions), re-parenting Runner and Job Router spans as children.
@@ -1768,7 +1773,7 @@ the Runner's `job_execution` span, producing the hierarchy shown in the [span hi
 > [Sampling](https://opentelemetry.io/docs/concepts/sampling/) will be essential — starting with a low
 > probabilistic sampling rate and increasing it based on observed overhead and storage costs.
 
-### Phase 3: Job Router telemetry
+### Workstream: Job Router telemetry
 
 The [Job Router](/handbook/engineering/architecture/design-documents/runner_job_router/) (KAS Job Router Module)
 pushes its own spans directly to the OTEL Collector using workload identity (internal trust), since it runs in trusted infrastructure.
@@ -1786,13 +1791,13 @@ Since the Job Router runs in trusted infrastructure, it has direct access to the
 Job Router scheduling spans (`router_job_pending` through `router_job_assigned`) nest under the Rails `job_pending` span, which passes its `span_id` as the parent context.
 The `router_job_running` span nests under the Rails `job_running` span, alongside the Runner's `job_execution` span.
 
-### Phase 4: Beyond GitLab.com hosted runners
+### Workstream: Beyond GitLab.com hosted runners
 
 The MVC targets GitLab.com hosted runners, where both the OTEL Collector and
 ClickHouse are centrally operated. Extending beyond this scope involves two distinct
 stages with different challenges.
 
-#### Phase 4a: Self-managed runners reporting to GitLab.com
+#### Self-managed runners reporting to GitLab.com
 
 In this stage, customers bring their own runners but traces are still reported to
 GitLab.com's centrally operated infrastructure (OTEL Collector, ClickHouse). No new
@@ -1811,7 +1816,7 @@ Additional considerations:
   Trace data must be validated and rate-limited to prevent abuse from untrusted sources.
 - **Sampling**: As self-managed runner volume grows, [probabilistic sampling](#sampling-strategy) becomes important to manage storage costs.
 
-#### Phase 4b: Self-Managed and Dedicated instances
+#### Self-Managed and Dedicated instances
 
 Deploying CI job telemetry on Self-Managed and Dedicated GitLab instances requires
 the telemetry stack (OTEL Collector, ClickHouse) to be available in the customer's environment.
@@ -1873,8 +1878,8 @@ introduces challenges that do not apply to GitLab.com:
 #### Token-based authentication gateway
 
 A token-based authentication gateway sits in front of the OTEL Collector for
-self-managed runners reporting to GitLab.com (Phase 4a) and for Self-Managed/Dedicated
-instances (Phase 4b). This is the long-term standard authentication mechanism for all
+self-managed runners reporting to GitLab.com and for Self-Managed/Dedicated
+instances (Phase 2, [Beyond GitLab.com](#workstream-beyond-gitlabcom-hosted-runners) workstream). This is the long-term standard authentication mechanism for all
 deployments, replacing the MVC's interim OIDC/workload identity shortcut once proven at scale.
 
 **Authentication flow (self-managed)**:
@@ -1919,7 +1924,7 @@ header, avoiding repeated auth requests during a telemetry session.
 
 Related work is tracked under the [PREP work item](https://gitlab.com/gitlab-org/architecture/readiness/-/work_items/13).
 
-### Phase 5: Data consumable by users
+### Workstream: Data consumable by users
 
 **Goal**: Expose CI telemetry metrics to customers — aggregated metrics (p50/p95 durations, cache hit rates) served through a GraphQL API, with GLQL integration and Duo AI/DAP on top. This phase can start as soon as MVC data lands in ClickHouse.
 
@@ -1977,9 +1982,9 @@ Steps required:
 Once CI telemetry is exposed through GraphQL/GLQL, Duo agents can automatically leverage it through the existing
 `run_glql_query` tool without additional AI-specific integration work.
 
-### Phase 6: Alerting
+### Workstream: Alerting
 
-Builds on Phase 5's aggregated metrics to enable automated alerting on metric deviations.
+Builds on the [Data consumable by users](#workstream-data-consumable-by-users) workstream's aggregated metrics to enable automated alerting on metric deviations.
 
 1. **Baseline tables**: Store computed baselines (for example, 7-day rolling averages) that alerts can compare against
 
@@ -1987,6 +1992,20 @@ Builds on Phase 5's aggregated metrics to enable automated alerting on metric de
    - Cache hit rate drops below threshold
    - Artifact upload times exceed baseline by X%
    - New span types appear (potential misconfiguration)
+
+### Workstream: CI Functions DAG
+
+Support nested spans for CI Functions calling other functions. As CI Functions mature
+(through declarative [steps](https://docs.gitlab.com/ci/steps/)), a `step_run` function
+may invoke child functions (for example, `step_action`), adding deeper levels to the trace
+hierarchy. The span hierarchy is already extensible — this workstream formalizes the nesting
+contract and adds tooling support (trace viewers, aggregation queries that respect depth).
+
+### Workstream: In-product visualization
+
+Build GitLab UI dashboards for pipeline performance insights, replacing the MVC's
+Grafana-only approach. Depends on the GraphQL API from the
+[Data consumable by users](#workstream-data-consumable-by-users) workstream.
 
 ### Other future enhancements
 
@@ -2024,15 +2043,15 @@ The following questions have been resolved during design review:
 |----------|------------|-----------|
 | **CI Function limit per job** | No limit for MVC | CI Functions map to existing build stages which are already unbounded. Monitor in production and introduce limits only if needed. |
 | **Authentication approach** | Token-based auth gateway (long-term standard); OIDC/workload identity (MVC interim) | Token-based auth is the standard path for all runners. MVC uses OIDC/workload identity as an interim shortcut for GitLab.com hosted runners to ship faster. Long-term, token-based auth replaces OIDC to reduce operational complexity and ensure dogfooding. ([discussion](https://gitlab.com/gitlab-com/content-sites/handbook/-/merge_requests/17980#note_3078583475), [follow-up](https://gitlab.com/gitlab-com/content-sites/handbook/-/merge_requests/17980#note_3079360806)) |
-| **Auth gateway for self-managed** | Telemetry unavailable if auth gateway not deployed | Phase 4a/4b scope. Auth gateway must be included in Self-Managed/Dedicated deployment. Long-term, self-managed OIDC token issuance could eliminate the gateway. |
-| **Capability fingerprint as metadata** | Yes, include in Phase 2 | Available in job payload, enables valuable queries like "which capability groups have slow cache restores?" |
+| **Auth gateway for self-managed** | Telemetry unavailable if auth gateway not deployed | Phase 2 (Beyond GitLab.com workstream) scope. Auth gateway must be included in Self-Managed/Dedicated deployment. Long-term, self-managed OIDC token issuance could eliminate the gateway. |
+| **Capability fingerprint as metadata** | Yes, include in Phase 2 (Rails workstream) | Available in job payload, enables valuable queries like "which capability groups have slow cache restores?" |
 | **ClickHouse instance** | Observability team's instance (MVC) | The [Observability team's ClickHouse instance](https://gitlab.com/gitlab-com/gl-infra/observability/clickhouse-cloud/-/merge_requests/102) hosts the `otel_traces` table; the OTEL Collector writes to it directly. Post-MVC, the Collector can fan out to the production CH instance for in-product queries through `ClickHouse::Client`. Deployment topology and ownership of the fan-out are [open questions](#otel-collector-deployment-and-fan-out). ([discussion](https://gitlab.com/gitlab-com/content-sites/handbook/-/merge_requests/17980#note_3078667261)) |
 | **Telemetry coverage measurement** | Use Service Ping | Report ratio of jobs with telemetry spans vs total jobs completed in a given period. |
 | **Memory management for spans** | Non-issue with OTEL SDK batching | OTEL SDK batches spans (default 5-second intervals or max count) and exports them. Spans are not accumulated indefinitely in memory. |
 | **Resource usage metrics** | Yes, post-MVC using "span filters" | Collected by step-runner through Platform Services plugins; environment-specific (Docker API, Kubernetes Metrics Server, `/proc` parsing). See [Step-runner telemetry integration](#step-runner-telemetry-integration). |
 | **Authentication grace period TTL** | Fixed at 60 seconds, not configurable | Allows buffered spans to flush after job completion. Uses `Ci::JobAuthFinder` with grace period parameter for expired JWTs ([discussion](https://gitlab.com/gitlab-com/content-sites/handbook/-/merge_requests/17980#note_3069246489)). |
 | **Clock synchronization** | Trust durations and parent-child relationships | CI Functions can be delegated to step runners on different hosts with clock drift. Based on [Jaeger prior art](https://github.com/jaegertracing/jaeger/issues/722):<br/>• Trust durations from monotonic clocks<br/>• Use `trace_id`/`span_id`/`parent_span_id` for hierarchy, not timestamp ordering<br/>• Accept visual oddities in trace UIs<br/>• Leverage backend clock skew adjusters |
-| **ClickHouse instance for Rails queries** | OTEL Collector fan-out to production CH | The OTEL Collector writes to the Observability CH instance for MVC. Post-MVC (Phase 5), the Collector fans out to also write to the main production CH instance, so Rails can query `ci_job_telemetry_traces` through the existing `ClickHouse::Client`. No data replication or sync lag needed. Who owns and operates this fan-out pipeline is an [open question](#otel-collector-deployment-and-fan-out). ([discussion](https://gitlab.com/gitlab-com/content-sites/handbook/-/merge_requests/17980#note_3112470636)) |
+| **ClickHouse instance for Rails queries** | OTEL Collector fan-out to production CH | The OTEL Collector writes to the Observability CH instance for MVC. Post-MVC (Phase 3, Data consumable by users workstream), the Collector fans out to also write to the main production CH instance, so Rails can query `ci_job_telemetry_traces` through the existing `ClickHouse::Client`. No data replication or sync lag needed. Who owns and operates this fan-out pipeline is an [open question](#otel-collector-deployment-and-fan-out). ([discussion](https://gitlab.com/gitlab-com/content-sites/handbook/-/merge_requests/17980#note_3112470636)) |
 
 ## Open Questions
 
@@ -2057,16 +2076,16 @@ but several questions remain about how it serves CI Job Telemetry:
    destination. Does this fan-out also happen at the same Collector, or at a different layer?
 
 These questions need alignment between `~group::ci platform` and `~group::Observability`
-before Phase 2 (Rails integration) and Phase 5 (data consumable by users).
+before Phase 2 (Rails integration workstream) and Phase 3 (Data consumable by users workstream).
 
 ### OTEL Collector endpoint configuration
 
 Where is the OTEL Collector endpoint URL configured? For the MVC, it is a static runner
-manager setting (environment variable or `config.toml`). However, in Phase 2 Rails itself
+manager setting (environment variable or `config.toml`). However, in Phase 2 (Rails integration workstream) Rails itself
 becomes a telemetry producer and also needs the endpoint URL to send lifecycle spans. This
 suggests the endpoint configuration may migrate to a Rails application setting, with Rails
 optionally passing the URL to runners in `features.tracing` (removing the need for static
-runner-side configuration). To be decided before Phase 2.
+runner-side configuration). To be decided before the Phase 2 Rails integration workstream.
 
 ### ClickHouse schema
 
@@ -2083,7 +2102,7 @@ runner-side configuration). To be decided before Phase 2.
    [stores the most frequently used paths as native sub-columns](https://clickhouse.com/docs/sql-reference/data-types/newjson#handling-paths-with-shared-data-structure), is only
    [production-ready from **ClickHouse v25.3**](https://clickhouse.com/docs/sql-reference/data-types/newjson).
    A schema difference for GitLab.com only is feasible short-term; CH 25 as the minimum version is
-    targeted for GitLab 19.0. This aligns with the Self-Managed/Dedicated deployment timeline (Phase 4b),
+    targeted for GitLab 19.0. This aligns with the Self-Managed/Dedicated deployment timeline (Phase 2, Beyond GitLab.com workstream),
    which is not expected before GitLab 19.0.
 
 ### Observability
@@ -2097,7 +2116,7 @@ runner-side configuration). To be decided before Phase 2.
 
 1. **Overlap with GitLab Observability pipeline export** (post-MVC): GitLab Observability already exports pipeline
    and job spans when pipelines complete (through `GITLAB_OBSERVABILITY_EXPORT`). Once CI Job Telemetry includes
-   Rails `job_lifecycle` spans (Phase 2), there may be redundant data. Should GitLab Observability continue
+   Rails `job_lifecycle` spans (Phase 2, Rails integration workstream), there may be redundant data. Should GitLab Observability continue
    exporting pipeline/job spans independently, or should it rely on CI Job Telemetry for this data?
 
 ## References
@@ -2402,5 +2421,28 @@ runner-side configuration). To be decided before Phase 2.
      Root Span, Parent Span ID, Trace Context, Feature Negotiation, and OTEL Collector
    - Replaced repeated implementation details (for example, "derived from job_id") throughout the
      document with references to the definitions, making future changes easier
+
+1. **Phase restructure into Phases + Workstreams**:
+   - Replaced Phase 1-8 sequential numbering with three-phase structure:
+     Phase 1 (MVC), Phase 2 (Complete telemetry pipeline), Phase 3 (Insights layer)
+   - Phase 2 workstreams (all parallel after MVC): Rails integration, Job Router telemetry,
+     Beyond GitLab.com hosted runners, CI Functions DAG
+   - Phase 3 workstreams (gated on Rails integration): Data consumable by users, Alerting,
+     In-product visualization
+   - "Phase" = sequential milestone; "Workstream" = parallel track within a phase
+   - Renamed sampling Phase 1/2/3 to Stage 1/2/3 to avoid collision with main phases
+   - Added `ci.job.status` span attribute and `job_status` column for filtering by CI job outcome
+
+1. **Consistency fixes**:
+   - Fixed ServiceName value: `gitlab-ci` → correct `IN (...)` with 3 service names
+   - Fixed `status` column → `status_code` with OTLP values
+   - Fixed stale cross-references (`#open-questions` → correct anchors)
+   - Removed orphaned `FollowSpan()` reference
+   - Fixed example data: `ci.pipeline.id` now matches traceId hex
+   - Fixed Job Router auth: "through auth gateway" → "workload identity (trusted infra)"
+   - Fixed Post-MVC diagram: JR and Rails push directly to Collector
+   - Fixed `traversal_path` description: DEFAULT → MV SELECT expression
+   - Added OTEL Collector deployment open question and fixed cross-document consistency
+   - Promoted Key definitions from `###` to `##` (was incorrectly nested under Motivation)
 
 </details>
