@@ -1,11 +1,13 @@
 ---
 title: "GitLab for Education Program Workflows"
 description: "Details on program-specific workflows related to the GitLab for Education Program"
+aliases:
+  - /handbook/marketing/developer-relations/strategy-programs/education-program/edu-program-workflows/
 ---
 
 ## Overview
 
-This page contains details regarding workflows specific to issuing complimentary GitLab Ultimate licenses through the [GitLab for Education Program](/handbook/marketing/developer-relations/strategy-programs/education-program/).
+This page contains details regarding workflows specific to issuing complimentary GitLab Ultimate licenses through the [GitLab for Education Program](/handbook/marketing/developer-relations/programs/education-program/).
 Program members apply directly through the [GitLab Customers Portal](https://customers.gitlab.com/subscriptions/community_program/coupons/new?program=EDU) and are verified through a third party, [Proxi.id](https://proxi.id/).
 Successfully verified users receive an email sent via `education@gitlab.com` with a coupon code and instructions to claim the subscription.
 
@@ -148,7 +150,7 @@ This is a common request. Use the comment template called **Any program ask for 
 
 ### Multiple GitLab subscriptions
 
-Program members may ask for multiple subscriptions so that they can run more than one instance of GitLab. This is unusual and requires approval from the Strategy Programs team. A clear justification for this should be requested from the program member and discussion on the #strategy-programs Slack channel to agree on the approval. If a decision is made to grant this, a manual process is required to provision the second instance. It is not possible for the member to add or renew a second instance through the customer account portal. Use the manual codes or renewal codes processes on this page so that the member can set up a second subscription. Use the message template "Manual Voucher Code" for the reply.
+Program members may ask for multiple subscriptions so that they can run more than one instance of GitLab. This is unusual and requires approval from the Developer Relations Programs team. A clear justification for this should be requested from the program member and discussion on the #developer-relations-programs Slack channel to agree on the approval. If a decision is made to grant this, a manual process is required to provision the second instance. It is not possible for the member to add or renew a second instance through the customer account portal. Use the manual codes or renewal codes processes on this page so that the member can set up a second subscription. Use the message template "Manual Voucher Code" for the reply.
 
 ### Handling common issues
 
@@ -200,7 +202,7 @@ The "Change of account ownership" comment template can be used to respond to thi
 
 Each renewal code email suggests add-ons like Duo. When customers express interest:
 
-1. Start a Slack thread in `#strategy-programs` with:
+1. Start a Slack thread in `#developer-relations-programs` with:
    * Short description of the opportunity
    * Customer contact information
    * Support issue link
@@ -209,7 +211,7 @@ Each renewal code email suggests add-ons like Duo. When customers express intere
 
 ### Escalation workflow
 
-For non-standard cases or when uncertain how to proceed, reach out to the `#strategy-programs-confidential` Slack channel. Provide:
+For non-standard cases or when uncertain how to proceed, reach out to the `#contributor-success-and-strategy-programs-confidential` Slack channel. Provide:
 
 * What the case is about (brief summary)
 * Link to support issue

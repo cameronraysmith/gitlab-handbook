@@ -1,6 +1,8 @@
 ---
-title: "Contributor Success Team - Code Contributor User Journey"
+title: "DevRel Engineering Team - Code Contributor User Journey"
 description: "Code Contributor User Journey"
+aliases:
+  - /handbook/marketing/developer-relations/contributor-success/user-journey/
 ---
 
 ## Journey Map
@@ -148,8 +150,8 @@ flowchart TB
         id2_box3("Community Pairing")
         id2_box4("Hackathons")
 
-        click id2_box2 "https://handbook.gitlab.com/handbook/marketing/developer-relations/contributor-success/#community-office-hours"
-        click id2_box3 "https://handbook.gitlab.com/handbook/marketing/developer-relations/contributor-success/community-pairing-sessions.html"
+        click id2_box2 "https://handbook.gitlab.com/handbook/marketing/developer-relations/engineering/#community-office-hours"
+        click id2_box3 "https://handbook.gitlab.com/handbook/marketing/developer-relations/engineering/community-pairing-sessions.html"
         click id2_box4 "https://handbook.gitlab.com/handbook/company/culture/all-remote/informal-communication/#coffee-chats"
         click id2_box5 "https://about.gitlab.com/community/hackathon/"
 

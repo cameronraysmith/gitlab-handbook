@@ -8,7 +8,7 @@ description: "Learn about the GitLab Contributors Program from the Contributor S
 The GitLab Contributors Program drives strategic growth of our open source contributor community to deliver measurable product improvements and a sustainable pipeline of contributing end users.
 By converting users into active contributors and then champions of GitLab, we create a scalable model where contributors solve real challenges, deepen their knowledge of GitLab, and tackle larger intiatives that impact millions of users.
 
-The [Contributor Success team](/handbook/marketing/developer-relations/contributor-success/) implements targeted outreach strategies to existing GitLab users, customers, learners, and partners to funnel top contributors into the program on the [Contributors platform](https://contributors.gitlab.com/).
+The [Developer Relations Engineering team](/handbook/marketing/developer-relations/engineering/) implements targeted outreach strategies to existing GitLab users, customers, learners, and partners to funnel top contributors into the program on the [Contributors platform](https://contributors.gitlab.com/).
 The program's dual focus on code and non-code contributions ensures comprehensive platform enhancement, from technical improvements to documentation, translation, design and user experience.
 
 ## Key Objectives
@@ -30,7 +30,7 @@ We supplement this with targeted outreach to learners and hackathon participants
 * Highest potential for meaningful contributions due to platform experience and issues to scratch
 * Training customer contributors through Co-Create
   * [Co-Create success stories & benefits](https://about.gitlab.com/community/co-create/)
-  * [Co-Create handbook overview](/handbook/marketing/developer-relations/strategy-programs/cocreate/)
+  * [Co-Create handbook overview](/handbook/marketing/developer-relations/programs/cocreate/)
   * Targeted outreach of contribution opportunities for all GitLab end users
 * Utilize ecosystem partners and hyperscalers to accelerate innovative changes
   * Collaborate with GitLab's Strategy & Ecosystem teams

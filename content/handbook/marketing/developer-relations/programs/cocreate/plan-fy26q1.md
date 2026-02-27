@@ -1,5 +1,7 @@
 ---
 title: "Co-Create Action Plan - FY26Q1"
+aliases:
+  - /handbook/marketing/developer-relations/strategy-programs/cocreate/plan-fy26q1/
 ---
 
 ## Overview
