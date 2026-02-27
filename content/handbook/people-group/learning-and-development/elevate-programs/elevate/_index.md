@@ -27,7 +27,7 @@ In Elevate, participants will:
 
 1. Practice the [Manager & Leadership competencies](/handbook/people-group/competencies/#manager-and-leadership-competencies)
 1. Build cross-functional relationships with coaching cohort members
-1. Demonstrate leadership competency by completing the Elevate Leadership Certification
+1. Receive an Elevate Leadership Certificate of Completion (after completing the 4 learning modules, not including Practice Labs)
 
 ## How is the program structured?
 
