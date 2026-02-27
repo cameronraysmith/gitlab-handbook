@@ -86,7 +86,7 @@ You can also create your own content, ensuring alignment with GitLab's brand gui
 
 Check the program pages to find each program specific resources. Generally:
 
-* Canva assets can be found in the [Strategy Programs folder](https://www.canva.com/folder/FAF1v0Ohby4). Please tag as draft WIP resources or not yet approved.
+* Canva assets can be found in the [Developer Relations Programs folder](https://www.canva.com/folder/FAF1v0Ohby4). Please tag as draft WIP resources or not yet approved.
 * Design assets for the programs can be found in the [Corporate Marketing Project](https://gitlab.com/gitlab-com/marketing/corporate_marketing/corporate-marketing/-/tree/master/design) using the 'find file' feature and searching for the name of the program.
 
 ## Measurement
@@ -183,9 +183,9 @@ Licenses are provisioned directly during process through the WebDirect flow and 
 
 ### Compliance
 
-Sales-Support and Billing Ops handle compliance-related issues. This stage results in granting the license and notifying the customer of how to access the licenses. The Strategy Programs team ensures compliance with Program Agreements.
+Sales-Support and Billing Ops handle compliance-related issues. This stage results in granting the license and notifying the customer of how to access the licenses. The Developer Relations Programs team ensures compliance with Program Agreements.
 
-In cases where the Strategy Programs team believes a program member's actions violate the terms of a Program Agreement, team members will report the suspected violation by opening a [Legal and Compliance issue](https://gitlab.com/gitlab-com/legal-and-compliance/-/issues/). The Strategy Programs team will then collaborate with GitLab's Legal team to determine the most appropriate method of assessing the issue.
+In cases where the Developer Relations Programs team believes a program member's actions violate the terms of a Program Agreement, team members will report the suspected violation by opening a [Legal and Compliance issue](https://gitlab.com/gitlab-com/legal-and-compliance/-/issues/). The Developer Relations Programs team will then collaborate with GitLab's Legal team to determine the most appropriate method of assessing the issue.
 
 #### Redress
 
@@ -247,7 +247,7 @@ Open Support Ticket [`Issues with billing, purchasing, subscriptions, or license
 * Incorrect number of seats or incorrect hosting type (self-managed or Saas) chosen, and the license has already been granted, the application will need to obtain an [add on quote to change](/handbook/sales/field-operations/sales-operations/deal-desk/#a--add-on-quote-creation) the license parameters<br>
 Contact `education@gitlab.com` or `opensource@gitlab.com`
 
-The Strategy Programs team is responsible for all processes involved in issuing licenses for GitLab's Strategy Programs including GitLab for Education and GitLab for Open Source.
+The Developer Relations Programs team is responsible for all processes involved in issuing licenses for Developer Relations Programs including GitLab for Education and GitLab for Open Source.
 {{% /details %}}
 
 ## Salesforce

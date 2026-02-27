@@ -4,7 +4,7 @@ aliases:
   - /handbook/marketing/developer-relations/strategy-programs/operational-guidelines/
 ---
 
-These operational guidelines define how the Strategy Programs team operates, collaborates, and executes our work. They provide the structural foundation and shared processes that enable us to deliver consistent, high-quality programs for the Education, Open Source, and Contributors ecosystems. We cultivate a deep understanding of our own product by using GitLab to manage our planning, collaboration, and execution.
+These operational guidelines define how the Developer Relations Programs team operates, collaborates, and executes our work. They provide the structural foundation and shared processes that enable us to deliver consistent, high-quality programs for the Education, Open Source, and Contributors ecosystems. We cultivate a deep understanding of our own product by using GitLab to manage our planning, collaboration, and execution.
 
 ## Structure
 
@@ -12,7 +12,7 @@ Our activities and related resources are in the [Strategy Program](https://gitla
 
 ```mermaid
 graph TD
-    A[Strategy Programs]
+    A[Developer Relations Programs]
 
     A --> B[Education]
     A --> C[Open Source]
@@ -35,7 +35,7 @@ graph TD
 
 ### Team activities
 
-Operational tasks that are not specific to a program are logged with issues in [Strategy Programs team-task](https://gitlab.com/gitlab-org/developer-relations/strategy-programs/team-task). This [issue board](https://gitlab.com/gitlab-org/developer-relations/strategy-programs/team-task/-/boards) allows to see our operational workload by status.
+Operational tasks that are not specific to a program are logged with issues in [Developer Relations Programs team-task](https://gitlab.com/gitlab-org/developer-relations/strategy-programs/team-task). This [issue board](https://gitlab.com/gitlab-org/developer-relations/strategy-programs/team-task/-/boards) allows to see our operational workload by status.
 
 ### Program activities
 
@@ -118,6 +118,6 @@ Issues can be closed as:
 
 Epics are labeled with `FYXX::QX` - Corresponding to Fiscal Year and Quarter when activity is expected to be complete.
 
-Issues and epics are labeled with specific program labels such as `Strategy Programs::GitLab for Education` or  `Strategy programs::Co-Create`. When it doesn't fall into a specific program, use `Strategy Programs`.
+Issues and epics are labeled with specific program labels such as `Strategy Programs::GitLab for Education` or  `Strategy programs::Co-Create`. When it doesn't fall into a specific program, use the `Strategy Programs` label.
 
 OKRs are labeled with `OKR` as well as the corresponding `FYXX::QX`

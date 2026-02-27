@@ -387,7 +387,7 @@ A bonus in this context is not a monetary grant. These bonus points can only be 
 
 #### Process
 
-Once an issue with a community bonus label is closed, it appears on [a triage report](https://gitlab.com/gitlab-org/developer-relations/contributor-success/team-task/-/issues/960). A Contributor Success team member will:
+Once an issue with a community bonus label is closed, it appears on [a triage report](https://gitlab.com/gitlab-org/developer-relations/contributor-success/team-task/-/issues/960). A Developer Relations Engineering team member will:
 
 ##### Verify the contribution
 
