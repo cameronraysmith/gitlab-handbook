@@ -59,7 +59,7 @@ This guide provides practical advice for making your on-site engagement successf
 - **Adapt your teaching style**: Some learn best by doing, others by explanation - be flexible
 - **Regular check-ins**: Ensure everyone feels included and that progress is on track
 - **Plan for future contributions**: Schedule a discussion about continued contribution plans on the second-to-last day of the on-site
-- **Build personal connections**: Consider opportunities for informal interaction outside of work hours, such as team dinners or local activities, which can strengthen relationships and collaboration (these can be expensed - check with the Contributor Success team)
+- **Build personal connections**: Consider opportunities for informal interaction outside of work hours, such as team dinners or local activities, which can strengthen relationships and collaboration (these can be expensed - check with the Developer Relations Engineering team)
 
 ## Managing Common Challenges
 
@@ -149,7 +149,7 @@ This guide provides practical advice for making your on-site engagement successf
 - **Co-Create Project Manager**: Available for process questions, scheduling, and escalations
 - **Product Managers**: For feature alignment and roadmap questions
 - **Engineering Managers**: For technical architecture and code review guidance
-- **Contributor Success Team**: For community and ongoing support questions
+- **Developer Relations Engineering Team**: For community and ongoing support questions
 
 ### For Customers
 

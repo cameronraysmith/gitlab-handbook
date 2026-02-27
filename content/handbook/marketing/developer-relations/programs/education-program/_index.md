@@ -16,7 +16,7 @@ The GitLab for Education program enables institutions to equip their educators, 
 
 ### Program health metrics (KPIs)
 
-The Strategy Programs team tracks the health of the GitLab for Education program through these metrics:
+The Developer Relations Programs team tracks the health of the GitLab for Education program through these metrics:
 
 1. Monthly active education institutions (active = 1 active user)
 1. Monthly active education users (active = ping received)
@@ -87,7 +87,7 @@ GitLab does not issue licenses to institutions in China. Contact [JiHu](https://
 
 ### Team
 
-Strategy Programs team lead: [@ihuerga](https://gitlab.com/ihuerga)
+Developer Relations Programs team lead: [@ihuerga](https://gitlab.com/ihuerga)
 
 GitLab for Education program DRI: [@rburns](https://gitlab.com/rodburns-gitlab)
 
@@ -96,7 +96,7 @@ GitLab for Education program DRI: [@rburns](https://gitlab.com/rodburns-gitlab)
 * Promote awareness and expand reach with outreach campaigns
 * Nurture program members through onboarding, engagement, and feedback collection
 * Direct sales-assisted inquiries
-* Pipeline members into other Strategy Programs
+* Pipeline members into other Developer Relations Programs
 * Create compelling case studies with universities and GitLab advocates
 * Collaborate cross-functionally with GitLab teams and dependencies to ensure program operations and growth efforts
 * Program operations
@@ -134,7 +134,7 @@ GitLab for Education program DRI: [@rburns](https://gitlab.com/rodburns-gitlab)
 
 * Email: `education@gitlab.com`
   * Automatically opens a new confidential issue in GitLab Service Desk
-  * Issues are triaged by the Strategy Programs team
+  * Issues are triaged by the Developer Relations Programs team
   * Response time SLO: 3 business days
 
 **For technical support** (license activation, setup, platform issues):
@@ -166,7 +166,7 @@ See [Program Resources and Workflows](/handbook/marketing/developer-relations/pr
 
 ### Support
 
-The Strategy Programs team uses GitLab issues and labels to manage all education programs support:
+The Developer Relations Programs team uses GitLab issues and labels to manage all education programs support:
 
 * Issues are [triaged on GitLab](https://gitlab.com/gitlab-com/marketing/developer-relations/meta/-/issues/61) using GLQL views
 * All GitLab for Education Program issues are labeled and tracked with new inquiries and updated replies

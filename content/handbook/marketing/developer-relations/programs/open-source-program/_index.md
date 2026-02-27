@@ -223,7 +223,7 @@ GitLab's Developer Relations team maintains a small budget for sponsorship of ev
 We typically allocate this budget for local and regional community-driven events that GitLab's corporate events and field marketing teams have not already agreed to sponsor and staff.
 We prefer to sponsor events at which multiple open source projects and communities are present.
 
-The open source program team tracks event participation in the [Strategy Programs project on GitLab](https://gitlab.com/groups/gitlab-org/developer-relations/strategy-programs/-/epic_boards/2073660?label_name[]=Events&label_name[]=Strategy%20Programs%3A%3AGitLab%20for%20Open%20Source).
+The open source program team tracks event participation in the [Developer Relations Programs project on GitLab](https://gitlab.com/groups/gitlab-org/developer-relations/strategy-programs/-/epic_boards/2073660?label_name[]=Events&label_name[]=Strategy%20Programs%3A%3AGitLab%20for%20Open%20Source).
 To suggest an open source event sponsorship, open an issue in this project and use the `event` issue template to file your request.
 
 Event organizers and consortium leads working with GitLab will find GitLab's brand-related assets (such as logo files, press release boilerplate, and trademark information) in [GitLab's press kit](https://about.gitlab.com/press/press-kit/).
