@@ -44,7 +44,7 @@ Three boards are used to monitor this process
 #### Plan
 
 We use the [Kanban Plan board](https://gitlab.com/groups/gitlab-org/-/boards/1181258)
-to triage issues that are not yet planned for a milestone. Issues in this board are labeled "group::geo" and use the Statuses and workflow labels "Validation Backlog", "Problem Validation", "Solution Validation",  "Planning Breakdown", "workflow::scheduling" and "workflow::refinement".
+to triage issues that are not yet planned for a milestone. Issues in this board are labeled "group::geo" and use the Statuses "Validation Backlog", "Problem Validation", "Solution Validation",  "Planning Breakdown", and "Refinement".
 
 The Engineering Manager owns this board and uses it to advance issues through to becoming feasible Epics. When work leaves this
 board, it is in a fit state for the engineering team to implement the issue.
@@ -226,22 +226,22 @@ If any issue is weighted above a 3, we should ask ourselves if it can be further
 
 ### Backlog Refinement Process
 
-Backlog refinement equals moving issues from `workflow::validation backlog` through each stage toward `workflow::ready for development`. Engineers will follow instructions provided in a weekly assigned "refinement issue", which generally aligns with [Product Development Flow](/handbook/product-development/how-we-work/product-development-flow/).
+Backlog refinement equals moving issues from Status `New` and `workflow::validation backlog` through each stage toward Status `Ready for Development`. Engineers will follow instructions provided in a weekly assigned "refinement issue", which generally aligns with [Product Development Flow](/handbook/product-development/how-we-work/product-development-flow/). 
 
 Issues in the [GitLab.org group](https://gitlab.com/groups/gitlab-org/-/issues) labeled `~"group::geo`, `workflow::validation backlog` will be refined.
 Each week 3 issues will be randomly selected by a bot and refined by the team. Bugs will be prioritized over feature requests and a go/no go will be given.
 
 1. Refinement issue is created and assigned to engineers. It contains instructions for what to do with each issue and is the source of truth for this part of the process. The rest of the steps below are an overview.
-2. Phase 1: Engineers will select 1-3 issues each and put the label `~"workflow::problem validation` on when they start taking a look.
+2. Phase 1: Engineers will select 1-3 issues each and put the Status `Problem Validation` on when they start taking a look.
    1. If the issue doesn't have the right issue template/enough details, it will be sent back to the author/PM for clarification
-   2. If the issue is a go, move to `~"workflow::refinement` for Phase 2. See below how to decide if an issue is a "go" or "no-go".
-3. Phase 2: Engineers will add an implementation guide, the right labels and weights for the issue. Once that is ready, move it to `~"workflow::ready for development` for the PM/EM to schedule.
+   2. If the issue is a go, move to Status `Refinement` for Phase 2. See below how to decide if an issue is a "go" or "no-go".
+3. Phase 2: Engineers will add an implementation guide, the right labels and weights for the issue. Once that is ready, move it to the Status `Ready for Development` for the PM/EM to schedule.
    1. For bug issues, the bug first needs to be reproduced as a part of the refinement process. If the bug issue isn't reproducible, the issue can be closed off. Bug issues also need to be assigned a priority/severity in addition to the regular labels.
-   1. For features/maintenance issues, a timebox of 1 hour or so is expected per issue and for bugs this could take 2-3 hours as we need to reproduce it before adding implementation details
-   1. Please also label as `~"Seeking Community contributions"` if an implementation guide has been added and weights are 1-3.
-   1. If this issue has a weight of 1-3 and could be easy enough for a community contributor, it should also be relatively easy to write up the implementation guide. Timebox to 30 mins - 1 hour.
-   1. If the issue is very complex, stop investigating as soon as you’ve realized that it’s going to take > 1 hour to reproduce/write the implementation guide.
-   1. If an issue takes too long or you think is not aligned with our current roadmap, be vocal about pushing back on it and discuss it on the refinement issue.
+   2. For features/maintenance issues, a timebox of 1 hour or so is expected per issue and for bugs this could take 2-3 hours as we need to reproduce it before adding implementation details
+   3. Please also label as `~"Seeking Community contributions"` if an implementation guide has been added and weights are 1-3.
+   4. If this issue has a weight of 1-3 and could be easy enough for a community contributor, it should also be relatively easy to write up the implementation guide. Timebox to 30 mins - 1 hour.
+   5. If the issue is very complex, stop investigating as soon as you’ve realized that it’s going to take > 1 hour to reproduce/write the implementation guide.
+   6. If an issue takes too long or you think is not aligned with our current roadmap, be vocal about pushing back on it and discuss it on the refinement issue.
 
 #### Phase 1: How to decide if an issue is a "go" or "no-go"
 
