@@ -316,11 +316,11 @@ Developer Relations drives platform awareness and adoption by reaching deep into
 Handbook Links
 {.h4}
 
-- [Contributor Success](/handbook/marketing/developer-relations/contributor-success/)
+- [Developer Relations Engineering](/handbook/marketing/developer-relations/engineering/)
 - [Developer Advocacy](/handbook/marketing/developer-relations/developer-advocacy/)
-- [Strategy Programs](/handbook/marketing/developer-relations/strategy-programs/)
-  - [Education Program](/handbook/marketing/developer-relations/strategy-programs/education-program/)
-  - [Open Source Program](/handbook/marketing/developer-relations/strategy-programs/open-source-program/)
+- [Developer Relations Programs](/handbook/marketing/developer-relations/programs/)
+  - [Education Program](/handbook/marketing/developer-relations/programs/education-program/)
+  - [Open Source Program](/handbook/marketing/developer-relations/programs/open-source-program/)
 
 ### Corporate Communications
 
