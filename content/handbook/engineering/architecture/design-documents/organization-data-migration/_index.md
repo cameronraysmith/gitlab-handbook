@@ -110,4 +110,4 @@ Cohort Naming Convention: We use 0 for the test cohort because it must complete 
 
 ## Migration Design Documentation
 
-1. _Migration documents (DMS, Cohorts, etc) will be added here_
+1. [Cohort 0 Migration](cohort0.md)
