@@ -24,7 +24,7 @@ For comprehensive documentation on what Glean is, see the [Glean End User Guide]
 - Join [#glean-community](https://gitlab.enterprise.slack.com/archives/C0A897TSKNG) for questions
 
 <div style="padding:56.25% 0 0 0;position:relative;">
-  <iframe src="https://drive.google.com/file/d/1tzOp8K7w1kTJN7Cwk_VBlmOfKP_juXz3/preview"
+  <iframe src="https://www.youtube.com/embed/Tkult5xOEk0" 
     frameborder="0"
     allow="autoplay; fullscreen; picture-in-picture"
     style="position:absolute;top:0;left:0;width:100%;height:100%;"
@@ -39,12 +39,18 @@ For comprehensive documentation on what Glean is, see the [Glean End User Guide]
 - When to use Assistant/Chat (getting AI-generated answers and summaries)
 - Examples of each in action
 
-**Video:** Search vs Assistant - Know the Difference
-
 **Quick Tips:**
 
 - Use Search when you know what you're looking for: "AMER swag process", customer names, specific documents
 - Use Assistant when you want an answer: "How do I submit expenses?", "What's my Parental Leave policy?"
+
+<div style="padding:56.25% 0 0 0;position:relative;">
+  <iframe src="https://www.youtube.com/embed/dZY47FKcVfc" 
+    frameborder="0"
+    allow="autoplay; fullscreen; picture-in-picture"
+    style="position:absolute;top:0;left:0;width:100%;height:100%;"
+    title="Search vs Assistant - Know the Difference"></iframe>
+</div>
 
 ## Advanced Search Techniques
 
@@ -71,11 +77,6 @@ For comprehensive documentation on what Glean is, see the [Glean End User Guide]
 
 - Understanding the three modes and when to use each
 - How to switch between modes
-- Fast Mode: Your default for most tasks (instant responses)
-- Thinking Mode: For complex multi-step reasoning (slower, deeper)
-- Deep Research: For comprehensive, cited reports combining multiple sources
-
-**Video:** Understanding Glean Modes
 
 **Quick Tips:**
 
@@ -85,6 +86,14 @@ For comprehensive documentation on what Glean is, see the [Glean End User Guide]
   - _"Compare Q3 and Q4 approaches and recommend changes with trade-offs"_
 - **Deep Research:** Use when you need a comprehensive report from multiple sources
   - _"Analyze our sales strategy across all customer segments and provide comprehensive recommendations"_
+
+<div style="padding:56.25% 0 0 0;position:relative;">
+  <iframe src="https://www.youtube.com/embed/FaRFgF39W5Y" 
+    frameborder="0"
+    allow="autoplay; fullscreen; picture-in-picture"
+    style="position:absolute;top:0;left:0;width:100%;height:100%;"
+    title="Descriptive Video Title"></iframe>
+</div>
 
 ## Tips & Best Practices
 
