@@ -15,9 +15,20 @@ toc_hide: true
 ## Summary
 
 This design document proposes a **service-agnostic OTLP telemetry backend for GitLab**,
-with **CI Job Telemetry as its first application**.
+with **CI Job Telemetry as its first product feature**.
+CI Job Telemetry gives DevOps engineers visibility into CI job execution performance —
+including CI Functions (steps), resource usage, and error diagnostics —
+using OpenTelemetry (OTLP) standards.
 
-The backend stores traces in a generic [`otel_traces`](#clickhouse-schema) table
+While the MVC serves internal teams (DevExp as Customer 0) through Grafana dashboards,
+the long-term goal is a **product feature available to all GitLab customers** on GitLab.com,
+Self-Managed, and Dedicated. Users will be able to analyze pipeline behavior, identify
+optimization opportunities, and leverage AI to improve their pipelines.
+MVC shortcuts (for example, OIDC auth, Grafana-only visualization) are chosen specifically
+because they are compatible with the long-term product path.
+
+The telemetry backend is built on a **service-agnostic OTLP traces store**:
+traces land in a generic [`otel_traces`](#clickhouse-schema) table
 (auto-created by the [OTEL Collector ClickHouse exporter](https://github.com/open-telemetry/opentelemetry-collector-contrib/tree/main/exporter/clickhouseexporter)),
 while domain-specific [Materialized Views](#clickhouse-schema) route data into
 purpose-built tables filtered by `ServiceName`.
@@ -116,11 +127,12 @@ These metrics help identify problems early and assess impact without manually di
 
 ### Goals
 
+- **Product goal**: Enable DevOps engineers to analyze their CI/CD pipeline performance, identify bottlenecks, and leverage AI to optimize their pipelines — on GitLab.com, Self-Managed, and Dedicated
+- **MVC goal**: Provide the DevExp team (as Customer 0) with data to build Grafana dashboards, validating the telemetry pipeline before exposing it to all customers
 - Provide a service-agnostic OTLP telemetry backend that any GitLab component can emit traces to
 - Enable GitLab Runner to report structured telemetry data for each stage and CI Function executed during a job
 - Design a flexible schema that supports all executor types, current job stages, and the CI Functions model
 - Store telemetry in ClickHouse for efficient querying and trend analysis
-- Provide the DevExp team (as Customer 0) with data to build Grafana dashboards
 - Enable automated alerting when metrics deviate from baselines or show degradation trends
   (for example, cache hit rate drops, artifact upload times increase)
 - Enable users and AI agents to identify optimization opportunities:
@@ -2155,6 +2167,7 @@ runner-side configuration). To be decided before the Phase 2 Rails integration w
 - [Platform Services spike](https://gitlab.com/gitlab-org/gitlab-runner/-/work_items/39216) - Plugin-based services for step-runner
 - [Runner Technical Vision](https://gitlab.com/gitlab-com/content-sites/handbook/-/merge_requests/18194) - Long-term Runner architecture direction
 - [Fleeting metrics](https://gitlab.com/gitlab-org/fleeting/fleeting/-/merge_requests/16) - Resource metrics collection for autoscaling
+- [The New Auth Stack (GATE)](/handbook/engineering/architecture/design-documents/new_auth_stack/) - Consolidating GitLab authentication around zero-trust, workload identity, and ambient credentials ([epic &17711](https://gitlab.com/groups/gitlab-org/-/epics/17711))
 
 ---
 
