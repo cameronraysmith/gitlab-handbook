@@ -7,7 +7,11 @@ title: "Developer Relations Workflows and Tools"
 <!-- Keep this incoming anchor for compatibility -->
 <a id="community-response-workflows"></a>
 
-### Team Workflows
+### Team objectives
+
+For more information on how objectives are set and managed in GitLab today please review the internal only [GitLab Operating Model](https://internal.gitlab.com/handbook/company/gitlab-operating-model/) Handbook page. Developer Relations objectives are labeled with [the `Owner::DevRel-Strategy` label](https://gitlab.com/groups/gitlab-operating-model/-/work_items?sort=created_date&state=opened&label_name%5B%5D=Owner%3A%3ADevRel-Strategy&type%5B%5D=epic&first_page_size=50) in an internal only group.
+
+### Team workflows
 
 - [Code of Conduct Enforcement](/handbook/marketing/developer-relations/workflows-tools/code-of-conduct-enforcement/)
 - [Team Budgets](/handbook/marketing/developer-relations/workflows-tools/team-budgets)
