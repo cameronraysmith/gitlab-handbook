@@ -831,7 +831,7 @@ Should you prefer to continue to contribute to an issue under active development
 
 ### Notable Contributor
 
-The Contributor Success team owns the process for nominating, selecting and adding the GitLab Notable Contributor (formerly MVP) for the release post. See the Contributor Success [GitLab Notable Contributor Selection Process](/handbook/marketing/developer-relations/contributor-success/notable-contributor-process/).
+The Contributor Success team owns the process for nominating, selecting and adding the GitLab Notable Contributor (formerly MVP) for the release post. See the Contributor Success [GitLab Notable Contributor Selection Process](/handbook/marketing/developer-relations/engineering/notable-contributor-process/).
 
 The Release Post Manager no longer has any Notable Contributor related tasks.
 
