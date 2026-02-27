@@ -9,7 +9,7 @@ job: "Director of Contributor Success"
 - [GitLab profile](https://gitlab.com/nick_vh)
 - [LinkedIn profile](https://www.linkedin.com/in/nickveenhof/)
 - [Twitter](https://twitter.com/Nick_vh)
-- [Function profile](/job-families/marketing/contributor-success/management/#director-contributor-success)
+- [Function profile](/job-families/marketing/director-of-developer-relations/)
 
 ## About me
 
