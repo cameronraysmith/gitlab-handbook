@@ -44,17 +44,17 @@ Three boards are used to monitor this process
 #### Plan
 
 We use the [Kanban Plan board](https://gitlab.com/groups/gitlab-org/-/boards/1181258)
-to triage issues that are not yet planned for a milestone. Issues in this board are labeled "group::geo" and use the workflow labels "workflow::validation backlog", "workflow::problem validation", "workflow::design", "workflow::solution validation",  "workflow::planning breakdown" and "workflow::scheduling".
+to triage issues that are not yet planned for a milestone. Issues in this board are labeled "group::geo" and use the Statuses and workflow labels "Validation Backlog", "Problem Validation", "Solution Validation",  "Planning Breakdown", "workflow::scheduling" and "workflow::refinement".
 
-The Product Manager(PM) owns this board and uses it to advance issues through to becoming feasible Epics. When work leaves this
+The Engineering Manager owns this board and uses it to advance issues through to becoming feasible Epics. When work leaves this
 board, it is in a fit state for the engineering team to implement the issue.
 
-In this stage, the PM establishes new work that they would like to see in the Geo feature. The planning process is as follows:
+In this stage, the EM establishes new work that they would like to see in the Geo feature. The planning process is as follows:
 
 ##### Problem validation
 
-The PM tries to establish that the issue describes a problem with the Geo feature that is customer-relevant (internal and external),
-or has some other clear merit (e.g. a technical improvement in the backend). The PM will draw on other group members, customers and the UX organisation where necessary.
+The EM tries to establish that the issue describes a problem with the Geo feature that is customer-relevant (internal and external),
+or has some other clear merit (e.g. a technical improvement in the backend). The EM will draw on other group members, customers and the UX organisation where necessary.
 If the problem is validated, the issue is moved forward to the next stage, otherwise it is closed with a short explanation on *why* the problem will not be considered. This explanation should also contain
 a link [to the category strategy](/handbook/product/product-processes/#category-direction).
 
@@ -95,9 +95,9 @@ The original issue should remain open and blocked on the FF rollout issue until 
 
 #### Schedule
 
-On an ongoing basis, the PM and EM will meet to discuss the work that is currently active, and queue prepared items for development.
+On an ongoing basis, the EM will queue prepared items for development.
 
-In this process, prepared items will be given the milestone label along with `workflow::ready for development`, which will pull items into the Build board.
+In this process, prepared items will be given the milestone label along with the Status `Ready For Development`, which will pull items into the Build board.
 
 Part of the ongoing prioritization and scheduling effort includes providing answers to these questions
 
@@ -108,7 +108,7 @@ Part of the ongoing prioritization and scheduling effort includes providing answ
 1. Bugs list
 1. Technical debt items arising
 
-The outcome of these scheduling activities are reflected in an [Outlook Issue](https://gitlab.com/gitlab-org/geo-team/discussions/-/issues/?search=Geo%20Outlook&sort=due_date&state=all&first_page_size=100) that the PM prepares and which encapsulates the direction and scope of the upcoming iteration.
+The outcome of these scheduling activities are reflected in an [Outlook Issue](https://gitlab.com/gitlab-org/geo-team/discussions/-/issues/?search=Geo%20Outlook&sort=due_date&state=all&first_page_size=100) that the EM prepares and which encapsulates the direction and scope of the upcoming iteration.
 
 #### Build
 
@@ -118,14 +118,14 @@ to look at issues that have the `%Started` milestone in combination with the `gr
 The Engineering Manager(EM) owns this board and uses it to facilitate building out the Epics and issues that the team have decided
 are ready for development.
 
-Issues are added in the "ready for development" column in priority order. When an engineer is open, they can pick
-unassigned issues from the top of this list. As their work progresses, they advance the issue through the "in dev" and
-"in review" columns. Engineers need to keep the issues aligned with the status of the corresponding merge requests.
+Issues are added in the "Ready for Development" column in priority order. When an engineer is open, they can pick
+unassigned issues from the top of this list. As their work progresses, they advance the issue through the "In Dev" and
+"In Review" columns. Engineers need to keep the issues aligned with the status of the corresponding merge requests.
 
-When an issue is "in review", the MR should be assigned to both the original engineer and the reviewer so that it is
+When an issue is "In Review", the MR should be assigned to both the original engineer and the reviewer so that it is
 clear that the merge request has an active reviewer. This helps the EM to see how much work is allocated to each person.
 
-The column for "verification" is where the owner of the Epic, or the PM will ensure that the issue fits into the context
+The column for "Verification" is where the owner of the Epic, or the EM will ensure that the issue fits into the context
 of the solution. This is also where we confirm if a release note is required for this issue, and assign the correct
 milestone.
 
@@ -210,7 +210,7 @@ If you think a new issue needs to be worked on immediately:
 enough context to review your work
 2. Make sure there is a weight
 3. Assign it into the current milestone
-4. Add the `workflow::STATUS`, `group::geo` and the `unplanned` label
+4. Add the `group::geo` label and set the Status.
 5. Assign it to yourself
 
 ### Weights
@@ -356,10 +356,6 @@ Flags exceeding retention limits require team lead approval with documented just
 
 - [Team Feature Flag Analysis](https://docs.google.com/spreadsheets/d/1pbPwUQC30gkaueqy_f4m2KRK0Smta3YCHCvh-kEJbi0/edit?gid=1801934973#gid=1801934973)
 - [GitLab Feature Flag Documentation](https://docs.gitlab.com/development/feature_flags/)
-
-## Backlog Cleanup (Trial Phase)
-
-We will start to label issues `~closed:stale` to mark issues that are in our backlog that's not on [the roadmap](https://gitlab.com/groups/gitlab-org/-/roadmap?state=all&sort=START_DATE_ASC&layout=WEEKS&timeframe_range_type=CURRENT_QUARTER&label_name[]=group::geo&label_name[]=type::feature&label_name[]=backend&progress=WEIGHT&show_progress=true&show_milestones=true&milestones_type=ALL&show_labels=true) but could be good ideas.
 
 ### AI Prompts used by the team
 
