@@ -429,3 +429,34 @@ SELECT count(*) from compare
 #### Review
 
 One of the code owners was assigned as a reviewer.  The code owner was also a maintainer and performed both reviews finally merging the changes.
+
+### Model Deployment Checklist
+
+### Pre-Review Checklist
+
+Before requesting a review, Analytics Engineers should consider the following:
+
+- [ ] Have the changes' impact on performance been evaluated?
+- [ ] Have Masking Policies on columns and their dependencies been considered?
+- [ ] Has the impact on downstream tables and reports been considered?
+- [ ] Has [Atlan domain metadata](https://developer.atlan.com/snippets/common-examples/domain-assignment/#add-an-asset-to-a-domain) been added to EDM models in `schema.yml` files? (Must use one of: Marketing, Product, Sales, People, Finance)
+
+### Accuracy and Effects Review
+
+To be completed by Stakeholders, Subject Matter Experts, and Code Owners. Items may be added for user acceptance testing as needed.
+
+- [ ] Verify data accuracy
+- [ ] Confirm business logic alignment
+- [ ] Complete user acceptance testing (if applicable)
+
+### Maintainer Review Checklist
+
+To be completed by Maintainers:
+
+- [ ] Checked if pipelines have been run and passed
+- [ ] Checked for proper documentation
+  - [ ] Checked that Atlan domain metadata has been added to EDM models
+- [ ] Checked for impact on performance
+- [ ] Checked changes for alignment to SQL style and structure
+- [ ] Checked if the stated testing has been performed
+- [ ] Reviewed for security and compliance considerations
