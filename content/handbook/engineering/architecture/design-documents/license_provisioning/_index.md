@@ -81,7 +81,7 @@ This integration will serve as a long-term solution that improves developer expe
 
 - Automatic license generation for community contributors because they don't have access to staging CustomersDot
 and require creating a [request](https://gitlab.com/gitlab-org/developer-relations/contributor-success/team-task/-/issues/new?issuable_template=contributor_ee_license_request)
-to obtain a license as outlined [here](/handbook/marketing/developer-relations/contributor-success/community-contributors-workflows/#contributing-to-the-gitlab-enterprise-edition-ee)
+to obtain a license as outlined [here](/handbook/marketing/developer-relations/engineering/community-contributors-workflows/#contributing-to-the-gitlab-enterprise-edition-ee)
 - Streamline the purchase flow for customers
 
 ## Proposal
