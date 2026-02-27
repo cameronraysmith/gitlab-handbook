@@ -25,7 +25,7 @@ description: "Operations, Procedures, Documentation"
 - `#it_help`
 - `#marketing_programs`
 - `#marketing`
-- `#community-programs`
+- `#developer-relations-programs`
 
 ## Glossary
 
