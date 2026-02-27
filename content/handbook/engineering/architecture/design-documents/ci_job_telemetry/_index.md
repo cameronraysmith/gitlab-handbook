@@ -152,9 +152,9 @@ resilient to future changes.
 | **CI Function** | A discrete, timed operation within a CI job — built-in stages (`pull_image`, `restore_cache`, `upload_artifacts`, `step_script`), and future declarative [steps](https://docs.gitlab.com/ci/steps/). Each CI Function is represented as a span under the job's parent span. |
 | **Pipeline trace** | All spans sharing the same Trace ID, representing a CI pipeline hierarchy's execution. There is no explicit pipeline root span — jobs are top-level spans grouped by a shared Trace ID. Not to be confused with an OTEL "trace" resource — this is simply the collection of spans that share the same Trace ID. |
 | **Trace ID** | A 128-bit identifier that groups all spans for a pipeline hierarchy. Deterministically derived from the **root** pipeline ID (see [trace context initialization](#multi-source-trace-coordination)). All jobs across parent and child pipelines share this value. |
-| **Job span** | A span representing a single job's execution lifecycle. In the root pipeline, job spans are root-level spans (no parent). In child pipelines, job spans are children of the trigger (bridge) job's span. |
-| **Parent span ID** | The span ID of the job's span, passed to the Runner in the job payload so it can attach child spans (CI Functions, build stages) under the correct job. |
-| **`features.tracing`** | A unified object in the `/api/v4/jobs/request` response that combines feature negotiation and trace context. Its presence signals that telemetry is enabled; it contains `trace_id` (pipeline) and `span_parent_id` (job). See [job payload changes](#job-payload-changes). |
+| **Job span** | A span representing a single job's execution lifecycle. In the root pipeline, job spans are root-level spans (no parent). In child pipelines, job spans are children of the trigger (bridge) job's span. In Phase 1, there is no explicit job span — the Runner's `job_execution` span serves this role. Phase 2 (Rails integration) introduces proper Rails-created job lifecycle spans. |
+| **Parent span ID** | The span ID passed to the Runner in the job payload (`span_parent_id`) so it can attach child spans under the correct job. **Phase 1**: Only present for child pipeline jobs — derived from the bridge job's database ID (`format('%016x', bridge.id)`). Absent for top-level pipeline jobs, where the Runner creates root-level spans. **Phase 2** (Rails integration): Will contain a Rails-generated span ID for all jobs. |
+| **`features.tracing`** | A unified object in the `/api/v4/jobs/request` response that combines feature negotiation and trace context. Its presence signals that telemetry is enabled; it always contains `trace_id` (pipeline) and optionally `span_parent_id` (present only for child pipeline jobs in Phase 1). See [job payload changes](#job-payload-changes). |
 | **`ServiceName`** | The OTEL [service name](https://opentelemetry.io/docs/specs/semconv/resource/#service) resource attribute identifying the emitting component (for example, `gitlab-ci-runner`, `gitlab-ci-job-router`, `gitlab-ci-rails`). Used to filter and route spans into domain-specific Materialized Views. |
 | **Resource attributes** | OTLP resource-level key-value pairs describing the entity producing telemetry (for example, `ci.pipeline.id`, `ci.job.id`, `ci.project.id`). Stored in `otel_traces.ResourceAttributes`. Stable per TracerProvider instance — in this design, per job. |
 | **Span attributes** | OTLP span-level key-value pairs describing a specific operation (for example, cache key, artifact name, transfer bytes). Stored in `otel_traces.SpanAttributes` and denormalized into typed columns in `ci_job_telemetry_traces`. |
@@ -1098,7 +1098,7 @@ traces across these sources:
    to display the full pipeline execution as a single trace, with each job as a top-level span.
 
 1. **Child pipeline nesting**: Child pipelines inherit the root pipeline's Trace ID. Jobs in a child
-   pipeline use the trigger (bridge) job's `span_id` as their `span_parent_id`, so child pipeline
+   pipeline use the trigger (bridge) job's span ID as their `span_parent_id` (derived from the bridge job's database ID in Phase 1), so child pipeline
    spans appear nested under the trigger job in the trace tree. This applies recursively for
    multi-level pipeline hierarchies (child of child).
 
@@ -1113,7 +1113,7 @@ sequenceDiagram
 
     Runner->>Rails: Request job
     Rails->>Rails: Set job status to running
-    Rails-->>Runner: Job payload + features.tracing<br/>(trace_id, span_parent_id = job span)
+    Rails-->>Runner: Job payload + features.tracing<br/>(trace_id, span_parent_id for child pipeline jobs)
 
     Note over Runner: Runner executes job, streams spans as they complete
     Runner->>Collector: Stream prepare_executor span
@@ -1139,11 +1139,21 @@ The `/api/v4/jobs/request` response includes a unified `features.tracing` object
 CI job telemetry. This is the contract between Rails and Runner:
 
 ```json
+// Top-level pipeline job (no bridge parent):
+{
+  "features": {
+    "tracing": {
+      "trace_id": "000000000000000000000000001e240a"
+    }
+  }
+}
+
+// Child pipeline job (triggered by bridge job with ID 1981190):
 {
   "features": {
     "tracing": {
       "trace_id": "000000000000000000000000001e240a",
-      "span_parent_id": "a1b2c3d4e5f60718"
+      "span_parent_id": "00000000001e3b66"
     }
   }
 }
@@ -1152,7 +1162,7 @@ CI job telemetry. This is the contract between Rails and Runner:
 | Field | Type | Description |
 |-------|------|-------------|
 | `trace_id` | String (32-char hex) | The [Trace ID](#key-definitions) derived from the **root** pipeline ID. All jobs across the pipeline hierarchy (parent and child pipelines) share this value. |
-| `span_parent_id` | String (16-char hex) | The span ID of the Rails-created [job span](#key-definitions). The Runner attaches its spans (CI Functions, build stages) as children of this span. For child pipeline jobs, this is the trigger (bridge) job's span ID. |
+| `span_parent_id` | String (16-char hex), optional | **Phase 1**: Only present for child pipeline jobs — derived deterministically from the trigger (bridge) job's database ID (`format('%016x', bridge.id)`). For top-level pipeline jobs, this field is absent and the Runner creates root-level spans grouped by the shared `trace_id`. **Phase 2** (Rails integration workstream): Once Rails creates job lifecycle spans, this field will contain a proper Rails-generated span ID for all jobs. |
 
 **Semantics:**
 
@@ -1174,7 +1184,7 @@ Key implementation points:
 1. **Timing collection**: Runner already tracks section start/end for trace log output; extend this to stream structured span data. The trace context (`trace_id`, `span_id`) enables future [correlation with CI job logs](#ci-job-log-correlation).
 1. **Metadata enrichment**: Add relevant context (image names, cache keys, Git parameters) from the job configuration
 1. **Graceful degradation**: Telemetry is best-effort and never affects job outcome. See [Failure handling](#failure-handling) for details.
-1. **Feature negotiation**: Runner checks for the [`features.tracing`](#key-definitions) object in the `/api/v4/jobs/request` response. When present, the Runner instruments the job using the included `trace_id` and `span_parent_id`. When absent, telemetry is skipped. Controlled by a project-level feature flag and the availability of an OTEL Collector endpoint. Runner instruments every enabled job; sampling is handled at the OTEL Collector level (see [Sampling strategy](#sampling-strategy)).
+1. **Feature negotiation**: Runner checks for the [`features.tracing`](#key-definitions) object in the `/api/v4/jobs/request` response. When present, the Runner instruments the job using the included `trace_id` and optional `span_parent_id` (present only for child pipeline jobs in Phase 1). When `span_parent_id` is absent, the Runner creates root-level spans. When `features.tracing` is absent entirely, the Runner skips all telemetry instrumentation. Controlled by a project-level feature flag and the availability of an OTEL Collector endpoint. Runner instruments every enabled job; sampling is handled at the OTEL Collector level (see [Sampling strategy](#sampling-strategy)).
 1. **CI Functions support**: As the Runner adopts CI Functions, each function becomes a streamed span
 1. **Connection lifecycle**: Stream closes gracefully after `job_execution` span is sent (after `after_script` and artifact upload)
 
@@ -2382,7 +2392,7 @@ runner-side configuration). To be decided before the Phase 2 Rails integration w
    - New "Job payload changes" section documenting the exact `/api/v4/jobs/request` response additions
    - `features.tracing` (object): unified structure combining feature negotiation and trace context
    - `features.tracing.trace_id` (32-char hex): the [Trace ID](#key-definitions) for this pipeline
-   - `features.tracing.span_parent_id` (16-char hex): placeholder root for MVC, re-parented in Phase 3
+   - `features.tracing.span_parent_id` (16-char hex, optional): present only for child pipeline jobs in Phase 1 (derived from bridge job DB ID); all jobs in Phase 2+ (Rails-generated span ID)
    - Presence of `features.tracing` = enabled; absence = disabled (no separate boolean flag)
    - Explicitly notes that OTEL Collector endpoint is not in the payload (static runner manager config)
 1. Add MVC timeline estimates and sequencing:
