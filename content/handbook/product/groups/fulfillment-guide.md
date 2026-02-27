@@ -234,7 +234,7 @@ There's an automated process (Zuora Workflow) that sets `Subscription.TurnOnAuto
 - [Renewing a subscription](https://docs.gitlab.com/subscriptions/manage_subscription/#renew-subscription)
 - [Automatic subscription renewal](https://docs.gitlab.com/subscriptions/manage_subscription/#renew-automatically)
 - [Auto-renewals FAQ](https://about.gitlab.com/pricing/faq-improved-billing-and-subscription-management/#auto-renewals)
-- [Strategy programs renewal workflow](/handbook/marketing/developer-relations/strategy-programs/program-resources/#renewal)
+- [Developer Relations Programs renewal workflow](/handbook/marketing/developer-relations/programs/program-resources/#renewal)
 
 #### Developer docs
 
