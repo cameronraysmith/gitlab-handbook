@@ -60,7 +60,7 @@ If your experience is a good fit for the role, we will be in touch soon. Please 
 
 Scammers often target job seekers by impersonating companies like GitLab, using the GitLab name and GitLab team member names. Scammers have been observed requesting job seekers pay thousands of dollars for "technology equipment" after job seekers completed an in-depth, fake job application interview process.
 
-Check out the ["What to know about a fake job scam impersonating GitLab"](https://about.gitlab.com/blog/2023/06/29/fake-gitlab-job-scam/) blog post for warning signs and tips on how to protect yourself.
+Check out the ["What to know about a fake job scam impersonating GitLab"](https://about.gitlab.com/blog/new-wave-of-fake-job-scams-impersonating-recruiters/) blog post for warning signs and tips on how to protect yourself.
 
 ## Screening Call
 
