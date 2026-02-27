@@ -453,7 +453,7 @@ In addition to the [beta details](https://docs.gitlab.com/policy/development_sta
 - Shouldn’t be used as a way to get feedback on something that is broken.
 - Shouldn’t be used to release a feature early.
 - Have a high likelihood of becoming GA.
-- Project leads should consider using the CAB, EAP to recruit beta users.
+- Project leads should consider using [Advisory and Executive customer programs](/handbook/marketing/brand-and-product-marketing/product-and-solution-marketing/customer-advocacy/#executive-advisory-board-eab-program) and EAP to recruit beta users.
 - Project leads should consider how external contributors can participate in betas.
 - Project leads running betas should define beta exit criteria, ideally before work begins and after discussion with UX and Engineering.
 - TODO: [DRI needed] Telemetry requirements should be added or linked to here.
