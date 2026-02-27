@@ -1,14 +1,14 @@
 ---
-title: "Lee Tickett - Fullstack Engineer, Contributor Success - README"
-description: "Learn more about working with Lee Tickett, Fullstack Engineer, Contributor Success at GitLab."
-job: "Fullstack Engineer, Contributor Success"
+title: "Lee Tickett - Fullstack Engineer, Developer Relations Engineering - README"
+description: "Learn more about working with Lee Tickett, Fullstack Engineer, Developer Relations Engineering at GitLab."
+job: "Fullstack Engineer, Developer Relations Engineering"
 ---
 
 ![Lee Tickett's contribution stats](https://contributors.gitlab.com/users/leetickett-gitlab/banner.svg)
 
 ## About me
 
-I'm Lee Tickett, a Fullstack Engineer in the [Contributor Success team](/handbook/marketing/developer-relations/contributor-success/).
+I'm Lee Tickett, a Fullstack Engineer in the [Developer Relations Engineering team](/handbook/marketing/developer-relations/engineering/).
 I joined GitLab in October 2022 after being a customer, contributor, and [core team member](https://about.gitlab.com/community/core-team/).
 
 I live near London in Southend-on-Sea, UK.

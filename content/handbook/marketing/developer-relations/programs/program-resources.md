@@ -19,7 +19,7 @@ The team uses the following Slack channels:
 |cocreate-initiative|Public|For open discussion of the Co-Create program|
 |cocreate-initiative-confidential|Private|For discussion of confidential topics related to the Co-Create program|
 |developer-relations-community-contributions|Public|For open discussion of topics related to the Developer Relations Engineering team|
-|contributor-success-and-strategy-programs-confidential|Private|For discussion of confidential topics related to the Developer Relations Engineering and Developer Relations Programs teams|
+|developer-relations-eng-and-programs-confidential|Private|For discussion of confidential topics related to the Developer Relations Engineering and Developer Relations Programs teams|
 |strategy-programs-sustainability|Private|For discussion of confidential topics related to the programs managed by Developer Relations Programs and ESG teams|
 
 ### E-mail
