@@ -523,8 +523,6 @@ _Please contribute your favorite resources here_
 
 #### Examples
 
-- [Example CAB Presentation](https://docs.google.com/presentation/d/11YI6zj3qMeTwXTmdovuZLEM2i3D-eNMdNXcQgc9coc8/edit#slide=id.g85b09e34a4_0_5)
-
 <br>
 <br>
 
