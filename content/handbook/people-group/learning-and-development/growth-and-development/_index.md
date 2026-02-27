@@ -209,6 +209,14 @@ Please use the [Other G&D Types](https://gitlab.com/gitlab-com/people-group/lear
 
 ### Coaching
 
+> **Update | February 2026**
+>
+> We are currently in the process of re-evaluating our G&D coaching vendors to ensure we are partnering with the best possible platforms for our team members. As part of this review, coaching engagements are temporarily paused while we work through an expedited RFP process. We anticipate relaunching the coaching program in Q2 2026.
+>
+> Interested in coaching? We do not want you to lose your spot! Please fill out the [Coaching Interest Form](https://docs.google.com/forms/d/e/1FAIpQLSfnGW3FE5Ebv-Wel1-tsy9wxueo5AManSy2uuAwNjjiNie8Mw/viewform) and we will make sure you are first in line when the program relaunches. A member of the Growth & Impact team will follow up with you directly.
+>
+> We appreciate your patience and are excited to come back with an even stronger coaching experience.
+
 Please note, using G&D for coaching is only available for managers and leaders grade 8+. Team members job grade 4-7 can receive external coaching from [Modern Health](/handbook/total-rewards/benefits/modern-health/#understanding-your-options).
 
 #### Coaching Right Now
