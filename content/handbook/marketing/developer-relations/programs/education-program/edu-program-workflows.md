@@ -211,7 +211,7 @@ Each renewal code email suggests add-ons like Duo. When customers express intere
 
 ### Escalation workflow
 
-For non-standard cases or when uncertain how to proceed, reach out to the `#contributor-success-and-strategy-programs-confidential` Slack channel. Provide:
+For non-standard cases or when uncertain how to proceed, reach out to the `#developer-relations-eng-and-programs-confidential` Slack channel. Provide:
 
 * What the case is about (brief summary)
 * Link to support issue
