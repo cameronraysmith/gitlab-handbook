@@ -156,17 +156,6 @@ Don't defend a point to win an argument or double-down on a mistake.
 You are not your work; you don't have to defend your point.
 You do have to search for the right answer with help from others.
 
-In a GitLab Unfiltered [interview](https://youtu.be/n9Gfe9p1tmA), GitLab Head of Remote Darren M. adds context on this operating principle.
-
-> In many organizations, there's a subtle, low-level, persistent pressure to continually prove your worth.
-> And I believe that this fuels imposter syndrome and wreaks havoc on [mental health](/handbook/company/culture/all-remote/mental-health/).
->
-> What's so troubling to me is how often perception is reality.
-> In other words, those who have mastered the art of being perceived as elite reap benefits, though this has nothing to do with actual results.
->
-> At GitLab, "no ego" means that we foster and support an environment where results matter, and you're given agency to approach your work in the way that makes sense to you.
-> Instead of judging people for not approaching work in an agreed-upon way, "no ego" encourages people to glean inspiration from watching others approach work in new and different ways.
-
 ##### See others succeed
 
 A candidate who has talked to a lot of people inside GitLab said that, compared to other companies, one thing stood out the most: everyone here mentioned wanting to see each other succeed.
