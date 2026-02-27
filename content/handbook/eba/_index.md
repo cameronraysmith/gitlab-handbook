@@ -24,7 +24,7 @@ This page details processes and general guidelines specific to the Executive Bus
 | [Marketing](/handbook/marketing/)| **Linsea O'Shea**<br>Sr EBA |Laura Fagan (VP, Regional Marketing)<br>Özer Dondurmacioǧlu (VP, Product Marketing)<br>Andy Ramirez (VP, Growth Marketing) |
 | [Marketing](/handbook/marketing/)| **Jazmin Cox**<br>Sr EBA | Emilio Salvador (VP of Developer Relations & Growth)<br>Lisa Boughner (VP of Corporate Communications)<br>Christine Lee (VP of Marketing Ops & Analytics) |
 | [People](/handbook/people-group/) | **Jenn Quinn**<br>Sr EBA | Rob Allen (CPO) <br> Marcy Tavano (VP of People Business Partners and Team Member Relations) |
-| [People](/handbook/people-group/) | **Open**<br> | Allia McCrank (VP of Total Rewards)<br> Sherida McMullan (VP of Diversity, Inclusion and Belonging) |
+| [People](/handbook/people-group/) | **Open**<br> | Allia McCrank (VP of Total Rewards)<br> Sherida McMullan (VP of Diversity, Inclusion and Belonging)<br> Jessica Dallmer (VP of Talent Acquisition)<br> Devin Rogozinski (VP of People Strategy and Engagement) |
 | [Product](/handbook/product/) & [Marketing](/handbook/marketing/) |**Heather Hardowa**<br>Sr EBA | Manav Khurana (CPMO)|
 | [Product](/handbook/product/) | **Lindsey Beyl**<br>Sr EBA | Fabian Zimmer (Sr. Director, Product Management)<br> Jonah Sterling (Chief Design Officer)<br> Anand Ahire (VP of Product, Core DevOps) |
 | [Product](/handbook/product/) | **Liz Costello**<br>EBA | Omer Azaria (VP of Product, Security & Compliance)<br> Stuart Moncada (VP of Product, AI) |
