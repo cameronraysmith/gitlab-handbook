@@ -1,17 +1,19 @@
 ---
 title: "GitLab Community Hackathons"
+aliases:
+  - /handbook/marketing/developer-relations/contributor-success/community-hackathons/
 ---
 
 **DRI:** Arianna Haradon
 
 ### About
 
-GitLab Hackathons bring our community together to improve GitLab. These quarterly events support Contributor Success by providing structured opportunities for community engagement and contribution.
+GitLab Hackathons bring our community together to improve GitLab. These quarterly events support Developer Relations Engineering by providing structured opportunities for community engagement and contribution.
 For more information and live tracking, please visit the [hackathon page](https://about.gitlab.com/community/hackathon/).
 
 ### Workflow
 
-- Owned by the [Contributor Success team](/handbook/marketing/developer-relations/contributor-success/).
+- Owned by the [Developer Relations Engineering team](/handbook/marketing/developer-relations/engineering/).
 - Typically occurs once per quarter.
 - Hackathons run for 7 days (UTC). Any MR opened during the hackathon week must be merged by 31 days after the hackathon week.
   - During the 7 day hackathon period, all `community contribution` MRs are automatically tagged with the `hackathon` label and count towards the hackathon.
@@ -22,7 +24,7 @@ For more information and live tracking, please visit the [hackathon page](https:
 
 ### Collaboration Opportuntites
 
-Contributor Success welcomes new ideas/themes for the hackathon. Please reach out to us on `#contributor-success` on Slack for internal discussion.
+Developer Relations Engineering welcomes new ideas/themes for the hackathon. Please reach out to us on `#developer-relations-community-contributions` on Slack for internal discussion.
 
 ### Experiments and results
 

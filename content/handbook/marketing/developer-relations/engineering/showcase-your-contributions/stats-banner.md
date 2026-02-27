@@ -1,6 +1,8 @@
 ---
 title: "Contributor Stats Banner"
 description: "Contributor Stats Banner"
+aliases:
+  - /handbook/marketing/developer-relations/contributor-success/showcase-your-contributions/stats-banner/
 ---
 
 Add a dynamic stats banner to your GitLab profile README, personal website, or anywhere else you can embed an SVG.

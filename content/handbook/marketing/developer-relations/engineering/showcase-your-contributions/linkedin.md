@@ -1,6 +1,8 @@
 ---
 title: "LinkedIn"
 description: "Guidance for adding your GitLab contributions to LinkedIn as a community member"
+aliases:
+  - /handbook/marketing/developer-relations/contributor-success/showcase-your-contributions/linkedin/
 ---
 
 Your contributions to GitLab are a valuable part of your professional portfolio and you should proudly showcase them. Here's how we recommend you highlight your contributions on LinkedIn.

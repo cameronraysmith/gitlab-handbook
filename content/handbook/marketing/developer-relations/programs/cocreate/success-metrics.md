@@ -1,5 +1,7 @@
 ---
 title: "Co-Create Program Success Metrics"
+aliases:
+  - /handbook/marketing/developer-relations/strategy-programs/cocreate/success-metrics/
 ---
 
 ## Overview

@@ -1,5 +1,7 @@
 ---
 title: "Program Resources and Workflows"
+aliases:
+  - /handbook/marketing/developer-relations/strategy-programs/program-resources/
 ---
 
 This page contains the tools and workflows used to drive awareness, engagement, retention and advocacy of our programs.
@@ -12,13 +14,13 @@ The team uses the following Slack channels:
 
 |Channel|Access|Description|
 |---|---|---|
-|strategy-programs|Public|For open discussion of GitLab for Open Source and GitLab for Education programs|
-|strategy-programs-confidential|Private|For discussion of confidential topics related or relevant to the Strategy Programs team|
+|developer-relations-programs|Public|For open discussion of GitLab for Open Source and GitLab for Education programs|
+|strategy-programs-confidential|Private|For discussion of confidential topics related or relevant to the Developer Relations Programs team|
 |cocreate-initiative|Public|For open discussion of the Co-Create program|
 |cocreate-initiative-confidential|Private|For discussion of confidential topics related to the Co-Create program|
-|contributor-success|Public|For open discussion of topics related to the Contributor Success team|
-|contributor-success-and-strategy-programs-confidential|Private|For discussion of confidential topics related to the Contributor Success and Strategy Programs teams|
-|strategy-programs-sustainability|Private|For discussion of confidential topics related to the programs managed by Strategy Programs and ESG teams|
+|developer-relations-community-contributions|Public|For open discussion of topics related to the Developer Relations Engineering team|
+|contributor-success-and-strategy-programs-confidential|Private|For discussion of confidential topics related to the Developer Relations Engineering and Developer Relations Programs teams|
+|strategy-programs-sustainability|Private|For discussion of confidential topics related to the programs managed by Developer Relations Programs and ESG teams|
 
 ### E-mail
 
@@ -105,23 +107,23 @@ We use this process for:
 
 * Manual credit card validation for program members
 
-## Contributor Success requests
+## Developer Relations Engineering requests
 
-The Strategy Programs team requests specific tasks from the wider Contributor Success team.
-Apply the `~"strategy-engineering-request"` label to a new or existing issue within the `gitlab-org` group and ping `@gitlab-org/developer-relations/contributor-success` to notify the Contributor Success team.
-The Contributor Success team monitor the requests in the [Contributor Success Attention Required](https://gitlab.com/gitlab-org/developer-relations/contributor-success/team-task/-/work_items/960) issue.
+The Developer Relations Programs team requests specific tasks from the Developer Relations Engineering team.
+Apply the `~"strategy-engineering-request"` label to a new or existing issue within the `gitlab-org` group and ping `@gitlab-org/developer-relations/contributor-success` to notify the Developer Relations Engineering team.
+The Developer Relations Engineering team monitor the requests in the [Developer Relations Engineering Attention Required](https://gitlab.com/gitlab-org/developer-relations/contributor-success/team-task/-/work_items/960) issue.
 
 ## License grants
 
 ### Automated application workflow
 
-1. [Application](/handbook/marketing/developer-relations/strategy-programs/program-resources/#application):  An applicant initiates verification process in the Customer portal for eligibility verification.
-1. [Verification](/handbook/marketing/developer-relations/strategy-programs/program-resources/#verification): Proxi.id, the Customers portal and/or the strategy programs team verify applicant's eligibility.
-1. [Booking](/handbook/marketing/developer-relations/strategy-programs/program-resources/#booking): Successfully verified applicants receive an email with instructions for activating a complimentary GitLab license. Applicants receive a coupon code and enter this code during checkout at a program-specific checkout page in the GitLab Customers Portal.
-1. [Provisioning](/handbook/marketing/developer-relations/strategy-programs/program-resources/#provisioning): A subscription license is provisioned through the web direct process on the GitLab Customers Portal.
-1. [Compliance](/handbook/marketing/developer-relations/strategy-programs/program-resources/#compliance): Stage handled by Sales-Support and Billing Ops teams.
-1. [Renewal](/handbook/marketing/developer-relations/strategy-programs/program-resources/#renewal): Program members receive notifications when their subscriptions are due to expire. They also receive instructions for renewing those subscriptions.
-1. [Support](/handbook/marketing/developer-relations/strategy-programs/program-resources/#common-issues): New applicants and renewing members can seek support for issues with the application process and other program requests.
+1. [Application](/handbook/marketing/developer-relations/programs/program-resources/#application):  An applicant initiates verification process in the Customer portal for eligibility verification.
+1. [Verification](/handbook/marketing/developer-relations/programs/program-resources/#verification): Proxi.id, the Customers portal and/or the Developer Relations Programs team verify applicant's eligibility.
+1. [Booking](/handbook/marketing/developer-relations/programs/program-resources/#booking): Successfully verified applicants receive an email with instructions for activating a complimentary GitLab license. Applicants receive a coupon code and enter this code during checkout at a program-specific checkout page in the GitLab Customers Portal.
+1. [Provisioning](/handbook/marketing/developer-relations/programs/program-resources/#provisioning): A subscription license is provisioned through the web direct process on the GitLab Customers Portal.
+1. [Compliance](/handbook/marketing/developer-relations/programs/program-resources/#compliance): Stage handled by Sales-Support and Billing Ops teams.
+1. [Renewal](/handbook/marketing/developer-relations/programs/program-resources/#renewal): Program members receive notifications when their subscriptions are due to expire. They also receive instructions for renewing those subscriptions.
+1. [Support](/handbook/marketing/developer-relations/programs/program-resources/#common-issues): New applicants and renewing members can seek support for issues with the application process and other program requests.
 
 {{% details summary="Expand detailed workflow" %}}
 
@@ -138,8 +140,8 @@ The GitLab for Education program uses [Proxi.id](https://www.proxi.id/) to verif
 
 The verification process differs by program. See these handbook pages for more detail:
 
-* [GitLab for Education workflows](/handbook/marketing/developer-relations/strategy-programs/education-program/edu-program-workflows)
-* [GitLab for Open Source workflows](/handbook/marketing/developer-relations/strategy-programs/open-source-program/oss-program-workflows)
+* [GitLab for Education workflows](/handbook/marketing/developer-relations/programs/education-program/edu-program-workflows)
+* [GitLab for Open Source workflows](/handbook/marketing/developer-relations/programs/open-source-program/oss-program-workflows)
 
 Upon successful verification, applicants receive an email with instructions for obtaining their licenses. These instructions include a unique coupon code generated by the fulfillment team at GitLab (via a coupon code generator). The DRI for the coupon code generator is the [fulfillment team](https://about.gitlab.com/direction/fulfillment/).
 

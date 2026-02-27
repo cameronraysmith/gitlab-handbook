@@ -89,7 +89,7 @@ Email: [leadingorganizations AT gitlab DOT com](mailto:leadingorganizations@gitl
 Contribution Help:
 
 - [Developer Relations team](/handbook/marketing/developer-relations/)
-- [Contributor Success team](/handbook/marketing/developer-relations/contributor-success/)
+- [Developer Relations Engineering team](/handbook/marketing/developer-relations/engineering/)
 - [Core team](https://about.gitlab.com/community/core-team/)
 - [MR Coaches](/job-families/expert/merge-request-coach/)
 

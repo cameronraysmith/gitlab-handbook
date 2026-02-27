@@ -60,9 +60,9 @@ Ensuring everyone can contribute requires a conscious effort to ensure the commu
 #### Community Programs
 
 * Free community programs:
-  * [OSS](/handbook/marketing/developer-relations/strategy-programs/open-source-program/)
+  * [OSS](/handbook/marketing/developer-relations/programs/open-source-program/)
   * [Developer Evangelism](/handbook/marketing/developer-relations/developer-advocacy/)
-  * [Education Program](/handbook/marketing/developer-relations/strategy-programs/education-program/)
+  * [Education Program](/handbook/marketing/developer-relations/programs/education-program/)
 * [GitLab Diversity Scholarship program](https://about.gitlab.com/community/sponsorship/)
 
 #### Education Program at GitLab
@@ -89,7 +89,7 @@ Building an inclusive and transparent community is a top-most priority for the C
 The community team has always partnered with internal and external teams to empower the community and we are always seeking collaboration to do more. Every community program has an Issue board where you can create an issue to kickstart a collaboration of if you are a GitLab team member and unsure of where to start, you can always drop by the `#developer-relations` channel on slack.
 
 * How to collaborate with the Developer Relations team
-  * [Strategy Programs](/handbook/marketing/developer-relations/strategy-programs/operational-guidelines/)
+  * [Developer Relations Programs](/handbook/marketing/developer-relations/programs/operational-guidelines/)
   * [Community Response](/handbook/marketing/developer-relations/developer-advocacy/community-response/)
 * Get started contributing to GitLab
   * [Developer Portal](https://developer.gitlab.com/)

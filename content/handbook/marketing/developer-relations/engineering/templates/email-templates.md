@@ -1,5 +1,8 @@
 ---
 title: "Code Contributor Program Email templates"
+aliases:
+  - /handbook/marketing/developer-relations/contributor-success/templates/email-templates.html/
+  - /handbook/marketing/developer-relations/devrel-engineering/templates/email-templates/
 ---
 
 ### Direct email messaging

@@ -39,7 +39,7 @@ which runs via a scheduled pipeline to injest data.
 
 ### Supporting GitLab Contributors and Super Users
 
-**DRI**: [Contributor Success team](/handbook/marketing/developer-relations/contributor-success/)
+**DRI**: [Developer Relations Engineering team](/handbook/marketing/developer-relations/engineering/)
 
 **Description**:
 
@@ -98,11 +98,11 @@ which runs via a scheduled pipeline to injest data.
 
 ### Identifying Opportunities for Open Source Program
 
-**DRI**: [Strategy Programs](/handbook/marketing/developer-relations/strategy-programs/)
+**DRI**: [Developer Relations Programs](/handbook/marketing/developer-relations/programs/)
 
 **Description**:
 
-* Monitor potential organizations for the [Open Source program](/handbook/marketing/developer-relations/strategy-programs/open-source-program/).
+* Monitor potential organizations for the [Open Source program](/handbook/marketing/developer-relations/programs/open-source-program/).
 * Review the activities, trending keywords, and sentiment of existing partners (via segment) to identify potential collaborations.
 
 **KPI**:

@@ -1,6 +1,8 @@
 ---
 title: Innovation Pitch Competion
 description: Information and guidelines about the Innovation Pitch Competition
+aliases:
+  - /handbook/marketing/developer-relations/contributor-success/innovation-pitch-competition/
 ---
 
 ---
