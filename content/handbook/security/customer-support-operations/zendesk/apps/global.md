@@ -1,7 +1,7 @@
 ---
 title: 'Global apps'
 description: 'Documentation on Zendesk Global apps'
-date: 2026-02-09
+date: 2026-02-28
 ---
 
 This guide covers the Zendesk apps currently used in the Global Zendesk instance.
@@ -368,46 +368,6 @@ A plugin controlled app that can do several things Zendesk related
   - Support APAC
   - Support EMEA
 - This application was developed in-house and can be found [Zendesk Super App project](https://gitlab.com/gitlab-support-readiness/zendesk-global/apps/zendesk-super-app).
-
-{{% /alert %}}
-
-## ZenDuo
-
-<sup>*Introduced via [support-team-meta#6689](https://gitlab.com/gitlab-com/support/support-team-meta/-/issues/6689)*</sup>
-
-The ZenDuo application enables Duo Chat to work with Zendesk tickets.
-
-You can choose from:
-
-- two pre-defined prompts
-  - Summarize conversation
-  - Suggest KB article
-- define up to two custom prompts
-
-For each custom prompt, you configure:
-
-- Title: this is shown in the prompt dropdown list
-- Button: the text shown on the action button
-- Prompt: the actual prompt. Use the `<<ticket-content>>` placeholder, which will be replaced by the ticket content.
-
-When you run a prompt, the application will send the ticket content (excluding file attachments) to Duo Chat and show its reply.
-
-Note that large tickets have to be sent in multiple parts, so it can take a while before Duo Chat replies.
-
-Once you’ve received a reply, you can choose:
-
-- Copy to clipboard: copy the complete conversation (prompts and replies) to the clipboard.
-- Chat: continue the conversation with Duo Chat.
-- Done: hide the conversation, and be ready to start a new one.
-
-When you send the initial prompt, a fresh conversation is always started, so there is no need to instruct Duo Chat to forget previous conversations.
-
-The conversations you have with Duo Chat also show up in the GitLab Duo Chat history on e.g. GitLab.com as ZenDuo `<ticket#> <prompt>`. You can use this history to look up previous conversations, or continue on an old conversation.
-
-{{% alert title="Technical Details" color="primary" %}}
-
-- Location: Ticket sidebar
-- This application was developed in-house and can be found [ZenDuo project](https://gitlab.com/gitlab-support-readiness/zendesk-global/apps/zenduo).
 
 {{% /alert %}}
 
