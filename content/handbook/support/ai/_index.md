@@ -155,7 +155,7 @@ You'll know AI is hurting when:
 
 ### Tool selection
 
-When using AI, it is crucial to select the right AI tools and models for your work, whether you need an LLM like Claude Sonnet 4 or integrated tools like GitLab Duo Chat and ZenDuo.
+When using AI, it is crucial to select the right AI tools and models for your work, whether you need an LLM like Claude Sonnet 4 or integrated tools like GitLab Duo Chat and Glean.
 
 See [AI tool selection](./ai-tool-selection.md).
 
@@ -163,9 +163,9 @@ See [AI tool selection](./ai-tool-selection.md).
 
 The following use cases demonstrate practical applications of AI tools in GitLab Support workflows. Each example includes the specific tool used and workflow context to help you identify similar opportunities in your own work.
 
-1. Ticket Summarization with ZenDuo
+1. Ticket Summarization with Glean
 
-   Support Engineers can use [ZenDuo](../../security/customer-support-operations/zendesk/apps/global/#zenduo) (Duo integration in Zendesk) to automatically summarize long customer tickets. [For example, a complex ticket about token expiry notifications was summarized](https://gitlab.com/gitlab-com/support/support-team-meta/-/issues/6302) into 8 key points with next steps, saving significant time for handovers and reviews.
+   Support Engineers can use [Glean](../../security/customer-support-operations/zendesk/apps/global/#glean) to automatically summarize long customer tickets. [For example, a complex ticket about token expiry notifications was summarized](https://gitlab.com/gitlab-com/support/support-team-meta/-/issues/6302) into 8 key points with next steps, saving significant time for handovers and reviews.
 
 1. Knowledge Base Article Generation
 

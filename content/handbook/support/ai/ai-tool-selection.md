@@ -15,7 +15,7 @@ GitLab Support provides access to various AI tools with different capabilities a
 | [GitLab Duo Chat](https://docs.gitlab.com/user/gitlab_duo_chat/) | GitLab-specific questions, code analysis | Fast | ✅ Safe | Product knowledge |
 | [GitLab Duo Agentic Chat](https://docs.gitlab.com/user/gitlab_duo_chat/agentic_chat/) | Complex research, multi-step analysis | Slow | ✅ Safe | Full ecosystem access |
 | [Claude Sonnet 4](https://www.anthropic.com/claude/sonnet) | Fast reasoning, communication, everyday tasks | Fastest | ⚠️ Requires sanitization | None |
-| [ZenDuo](../../security/customer-support-operations/zendesk/apps/global/#zenduo) | Summarizing Zendesk tickets, suggesting KB articles | Fast | ✅ Safe | Product knowledge (via Duo Chat) |
+| [Glean](../../security/customer-support-operations/zendesk/apps/global/#glean) | Summarizing Zendesk tickets, suggesting KB articles | Fast | ✅ Safe | Product knowledge (via Duo Chat) |
 
 ## Tool Comparison
 
@@ -81,7 +81,7 @@ GitLab Support provides access to various AI tools with different capabilities a
 - Creative problem-solving and brainstorming
 - General reasoning tasks that don't require GitLab-specific knowledge
 
-### ZenDuo
+### Glean
 
 **Ideal for:** Summarizing Zendesk ticket conversations and suggesting relevant GitLab KB articles
 
@@ -91,8 +91,6 @@ GitLab Support provides access to various AI tools with different capabilities a
 
 - Built directly into the Zendesk ticket sidebar
 - Safe for customer data processing
-- Powered by [GitLab Duo Chat](#gitlab-duo-chat), leveraging its product knowledge to analyze ticket content
-- Supports both predefined and customizable prompts
 - Ticket-linked history makes it easy to continue or revisit past conversations
 
 **Best use cases:**

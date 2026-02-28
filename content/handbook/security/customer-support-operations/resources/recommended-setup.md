@@ -316,7 +316,7 @@ Since I'm often working out of our namespace and the gitlab-com namespace, I mad
     └── gitlab-support-readiness
 ```
 
-From here, I followed the natural path of our namespace pathing. So as an example, the pathing to the [Zendesk Global ZenDuo app](https://gitlab.com/gitlab-support-readiness/zendesk-global/apps/zenduo) on my filesystem looks like this:
+From here, I followed the natural path of our namespace pathing. So as an example, the pathing to the [Zendesk Global Support Ops Super app](https://gitlab.com/gitlab-support-readiness/zendesk-global/apps/support-ops-super-app) on my filesystem looks like this:
 
 ```plaintext
 .
