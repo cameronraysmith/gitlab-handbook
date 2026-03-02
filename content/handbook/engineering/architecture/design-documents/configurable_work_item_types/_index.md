@@ -229,7 +229,7 @@ of the downgraded tier and is in line with downgrade behavior of the status and 
 
 ### Custom type limits
 
-We enforce a limit of `30` custom types (excluding system-defined types) per root namespace/organization for the Premium tier.
+`40` active work item types limit is enforced across custom and system defined work item types, per top level namespace or organization for the Premium tier.
 
 ### Future tier differentiation
 
@@ -243,6 +243,27 @@ In most cases, this requires at least a maintainer+ role.
 - `create_work_item_type`
 - `update_work_item_type`
 - `configure_work_item_type`
+
+### Work item type states
+
+1. Enabled - Default for any work item type
+1. Locked - A system type that cannot be renamed, disabled, or deleted.
+1. Archived - Alternative for deletion. The optimal workflow was to delete a type and migrate to a new type, however since that wasn't possible, we added this "Archive" type
+   1. Should not be available in filters (does not depend on any cascading settings since only happens at root level)
+   1. No rename and edit icon allowed
+1. Disabled
+   1. Should not be available in filters in the projects/groups it is disabled for (if inheriting from parent then continue the same permissions)
+   1. Should not be allowed to be created
+   1. Rename and edit icon allowed
+
+### Work item type sections
+
+We have separate sections on the work item settings page
+
+1. "Work item types" - This is where types are defined, created, and managed globally.
+2. "Enabled work item types" - This is purely local configuration, where we can toggle the availability
+
+Depending on the context and requirement, we have separate combinations for both the above section on work item settings pages.
 
 ## Feature flags
 
@@ -297,6 +318,18 @@ postponing custom widget definition and hierarchy restriction table creation unt
 
    System-defined work item types use IDs 1-1000 while custom work item types use IDs 1001 and above, with a new sequence starting at 1001
    for the `work_item_custom_types` table to prevent any overlap between the two categories.
+
+1. All available work item types will be visible at all levels i.e organization level/top level groups, subgroup level and project level
+
+1. Epics are shown as a work item type at project level with explanation tooltip that it's disabled for projects, because Epics are currently only available at group level. Note: that is subject to change in future iterations.
+
+1. We can only create/edit a work item type at the organization level/top level group.
+
+1. In addition to "Work item types" section , we will have a separate section "Enabled work item types" [which will also be visible on top level groups](https://gitlab.com/gitlab-org/gitlab/-/issues/585643#note_3080703281)
+
+1. Subgroups and projects will only have the "Enabled work item types" section.
+
+1. Archived types are visible at organization level/top level group as split button view but not visible on the project and subgroup level.
 
 ## Resources
 
