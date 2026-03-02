@@ -6,6 +6,8 @@ description: "The purpose of this page is to act as the homepage of the sales de
 
 Welcome to the Sales Development Organization at GitLab! We are a team designed to drive [results for customers](/handbook/values/#results) through both inbound and outbound strategies. Our structure is designed to maximize efficiency, responsiveness, and creativity in our outreach efforts.
 
+Please find a quick Roadshow presentation of our organization [in the slides here](https://docs.google.com/presentation/d/1SHal9oaX1C_eaVjIMACWjkK9RZZNtnTXTZVuIKR4TgA/edit)
+
 **1. Sales Development Representatives (SDRs) - Inbound Focused**
 
 **Key Attributes:**
