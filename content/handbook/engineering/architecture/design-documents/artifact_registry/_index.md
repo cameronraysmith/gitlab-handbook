@@ -248,7 +248,11 @@ directory as the `index.md` for the proposal.
 
 ### Architecture Overview
 
-The Artifact Registry is implemented within a satellite service, leveraging [GitLab's Runway](https://docs.runway.gitlab.com/) while maintaining clear boundaries for the new SKU. Key architectural decisions:
+The Artifact Registry is implemented as a separate service.
+
+Deployment is Kubernetes-only through [Runway GKE](https://docs.runway.gitlab.com/runtimes/kubernetes/getting-started/).
+
+Key architectural decisions:
 
 - TBD
 
