@@ -43,7 +43,7 @@ There are four options:
 1. [set up a cluster on Azure Container Service (ACS)](../acs-setup/)
 1. [Offline local demo environment with Minikube](https://gitlab.com/charts/charts.gitlab.io/blob/add-minikube-support/minikube.md)
 
-If you need to use a license, GitLab team-members can [request a license](/handbook/engineering/developer-onboarding/#working-on-gitlab-ee-developer-licenses).
+If you need to use a license, GitLab team-members can [request a license](/handbook/engineering/workflow/developer-onboarding/#working-on-gitlab-ee-developer-licenses).
 
 <!--### Enable Auto DevOps
 

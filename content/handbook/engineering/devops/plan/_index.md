@@ -340,7 +340,7 @@ In both the summary comment and video the DRI should be particularly careful to 
 
 Regressions contribute to the impression that the product is brittle and unreliable. They are a form of waste, requiring the original (lost) effort to be compounded further with a fix or a reversion and reimplementation of the intended behavior.
 
-Engineering Managers are strongly encouraged to conduct a simple [Root Cause Analysis](/handbook/engineering/root-cause-analysis/#what-is-a-root-cause-analysis) (RCA) when a regression takes place in a feature owned by their group, in order to:
+Engineering Managers are strongly encouraged to conduct a simple [Root Cause Analysis](/handbook/engineering/workflow/root-cause-analysis/#what-is-a-root-cause-analysis) (RCA) when a regression takes place in a feature owned by their group, in order to:
 
 - Inform the author and reviewers of the original MR that it caused a regression.
 - Define corrective actions that might prevent or reduce the likelihood of a similar regression in future.

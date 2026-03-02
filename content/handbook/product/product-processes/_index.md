@@ -583,7 +583,7 @@ for increased prioritization of your now soft dependencies.
 
 Execution of a Global prioritization can take many forms.  This is worked with both Product and Engineering Leadership engaged.  Either party can activate a proposal in this area.  The options available and when to use them are the following:
 
-- [Strategic Priority Codes](/handbook/engineering/strategic-priority-codes/) - use when critical situations require immediate attention from various stakeholders across the Engineering Division
+- [Strategic Priority Codes](/handbook/engineering/workflow/strategic-priority-codes/) - use when critical situations require immediate attention from various stakeholders across the Engineering Division
 - [Borrow](/handbook/product/product-processes/pm-procedures/#borrow) - use when a temporary assignment (less than 6 months) to a team is required to help resolve an issue/epic
 - [Scope Reassignment](/handbook/product/product-processes/pm-procedures/#scope-reassignment) - use when scope that will take longer than 6 months to deliver is a high priority and the team member reporting structure does not need to change to accomplish the effort.
 - [Realignment](/handbook/people-group/promotions-transfers/#department-transfers-manager-initiated) - use when a permanent assignment to a team is required to resolve ongoing challenges. This has the highest impact to team members and should be considered if other options cannot achieve the desired goal. We strive to hire team members in the groups that will need them most.

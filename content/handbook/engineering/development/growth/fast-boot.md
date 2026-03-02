@@ -3,7 +3,7 @@ title: Growth Fast Boot September 2019
 description: "Growth groups met in September 2019 for a fast boot to discuss, plan, and begin implementing a Growth strategy at GitLab"
 ---
 
-The Acquisition, Expansion, Conversion and Retention groups took part in a [Fast Boot](/handbook/engineering/fast-boot/) in September 2019.  [The planning issue](https://gitlab.com/gitlab-org/growth/product/issues/1) contains the proposal for Fast Boot, and this page documents our discussions and outcomes.
+The Acquisition, Expansion, Conversion and Retention groups took part in a [Fast Boot](/handbook/engineering/workflow/fast-boot/) in September 2019.  [The planning issue](https://gitlab.com/gitlab-org/growth/product/issues/1) contains the proposal for Fast Boot, and this page documents our discussions and outcomes.
 
 ## Day 1
 

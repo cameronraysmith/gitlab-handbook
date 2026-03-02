@@ -1,4 +1,6 @@
 ---
+aliases:
+  - /handbook/engineering/workflow/development-processes/follow-the-sun-coverage/
 title: "Follow the Sun Coverage - Development Department"
 description: "How the development department uses follow the sun coverage and pairing"
 ---

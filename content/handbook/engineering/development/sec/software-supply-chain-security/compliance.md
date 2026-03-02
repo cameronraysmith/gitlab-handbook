@@ -44,7 +44,7 @@ Because this group works on components of the application that have a [far-reach
 
 1. Compliance merge requests use feature flags where it makes sense to reduce risk. We follow the [Feature Flag Lifecycle](/handbook/product-development/how-we-work/product-development-flow/feature-flag-lifecycle/) as closely as possible. For extended or multi–merge request development, all work should remain behind a dedicated feature flag. This approach allows incremental changes to be merged safely, keeping incomplete functionality off for production users.
 
-1. If a feature flag is used, a [feature flag rollout plan](/handbook/engineering/development/processes/rollout-plans/) issue should be created and added to the appropriate epic. Support (`#support_gitlab-com`) will also be [notified](https://gitlab.com/gitlab-org/gitlab/-/blob/master/.gitlab/issue_templates/Feature%20Flag%20Roll%20Out.md?plain=1#L94) if necessary.
+1. If a feature flag is used, a [feature flag rollout plan](/handbook/engineering/workflow/development-processes/rollout-plans/) issue should be created and added to the appropriate epic. Support (`#support_gitlab-com`) will also be [notified](https://gitlab.com/gitlab-org/gitlab/-/blob/master/.gitlab/issue_templates/Feature%20Flag%20Roll%20Out.md?plain=1#L94) if necessary.
 
 1. Once the feature is ready for testing, the directly responsible individual (DRI) should enable the feature flag on the staging environment and announce availability to relevant stakeholders (PM, EM, designer, wider team) via Slack and commenting in the rollout issue. This ensures prompt feedback, thorough validation, and keeps everyone in the loop.
 
@@ -343,7 +343,7 @@ In some cases it may be appropriate for the MR author to verify the change thems
 
 #### Demos
 
-During the `workflow::verification` process, we determine whether the Issue requires a demo. If unsure, work with PM to determine if a demo is required. Demos are great for showcasing progress and help users quickly understand how to use a features and its benefits. Our process for this is similar to [Single Engineer Groups Demo](/handbook/engineering/demos/#single-engineer-groups-demo):
+During the `workflow::verification` process, we determine whether the Issue requires a demo. If unsure, work with PM to determine if a demo is required. Demos are great for showcasing progress and help users quickly understand how to use a features and its benefits. Our process for this is similar to [Single Engineer Groups Demo](/handbook/engineering/workflow/demos/#single-engineer-groups-demo):
 
 - Record a video on your computer or via Zoom livestream of the working software. You can also use [loom](/handbook/tools-and-tips/other-apps/#loom) for recording demos.
 - Upload to the [GitLab Unfiltered Channel](https://www.youtube.com/channel/UCMtZ0sc1HHNtGGWZFDRTh5A) and add to the [Compliance Group - Product Playlist](https://www.youtube.com/playlist?list=PL05JrBw4t0KqWds1BN41IJxLd1AvpZxGu)

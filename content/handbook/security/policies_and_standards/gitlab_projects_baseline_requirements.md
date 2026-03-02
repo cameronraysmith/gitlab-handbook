@@ -89,6 +89,6 @@ The Security Compliance team has also implemented live monitoring using [detecti
 
 ## References
 
-- [GitLab Repositories](/handbook/engineering/gitlab-repositories/#creating-a-new-project) (for guidance on creating a new project)
+- [GitLab Repositories](/handbook/engineering/workflow/gitlab-repositories/#creating-a-new-project) (for guidance on creating a new project)
 - [Change Management Policy](/handbook/security/security-and-technology-policies/change-management-policy/)
 - [GCF Security Control Lifecycle](/handbook/security/security-assurance/security-compliance/security-control-lifecycle/)

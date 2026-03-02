@@ -1,4 +1,6 @@
 ---
+aliases:
+  - /handbook/engineering/workflow/development-processes/hiring-contractors/
 title: "Hiring Contingent Workers - Development Department"
 description: "How the development department hires engineers as contingent workers"
 ---
@@ -48,7 +50,7 @@ For the interview, you will have a lot of agency to structure interviews as an e
 
 ## Contracting and invoicing
 
-Once you have identified the candidate that you want to hire (either directly or through an agency), the actual process of contracting is based on the professional services [procurement process](/handbook/finance/procurement/#--what-is-procurement) outlined by the finance department.
+Once you have identified the candidate that you want to hire (either directly or through an agency), the actual process of contracting is based on the professional services [procurement process](/handbook/finance/procurement/) outlined by the finance department.
 
 You can read more in the handbook section above, but roughly the steps involved are as follows:
 

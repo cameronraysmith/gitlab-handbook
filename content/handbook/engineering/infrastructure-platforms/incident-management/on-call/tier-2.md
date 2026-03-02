@@ -216,8 +216,8 @@ Please do not escalate for general Rails concerns.
 - On weekends, first response SLO is 15 minutes. If no response within the first 5 minutes, the requesting team will call the engineer's phone number on the schedule sheet.
 - Development engineers do 4-hour shifts.
 - Engineering managers do monthly shifts as scheduling coordinators.
-- Check out [process description and on-call workflow](/handbook/engineering/development/processes/infra-dev-escalation/process/) when escalating GitLab.com operational issue(s).
-- Check out more detail for [general information](/handbook/engineering/development/processes/infra-dev-escalation/) of the escalation process.
+- Check out [process description and on-call workflow](/handbook/engineering/workflow/development-processes/infra-dev-escalation/process/) when escalating GitLab.com operational issue(s).
+- Check out more detail for [general information](/handbook/engineering/workflow/development-processes/infra-dev-escalation/) of the escalation process.
 
 ## Coverage expectations
 

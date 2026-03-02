@@ -123,7 +123,7 @@ In order to better inform a decision, the manager should privately reach out to 
 
 After merging, the manager should:
 
-1. Announce this change in the applicable channels listed under [Slack section of the engineering communications handbook](/handbook/engineering/engineering-comms/#slack) and `#backend_maintainers`/`#frontend_maintainers` and `#backend`/`#frontend`.
+1. Announce this change in the applicable channels listed under [Slack section of the engineering communications handbook](/handbook/engineering/workflow/engineering-comms/#slack) and `#backend_maintainers`/`#frontend_maintainers` and `#backend`/`#frontend`.
 1. Post an update in the **Engineering Week-in-Review document**. The agenda is internal only, please search in Google Drive for 'Engineering Week-in-Review'.
 
 ### Additional steps for approved project maintainers
