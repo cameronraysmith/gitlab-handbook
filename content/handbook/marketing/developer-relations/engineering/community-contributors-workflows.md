@@ -364,7 +364,7 @@ Every time a contributor is opening a merge request to a GitLab namespace for th
 
 ### Working with the Core Team
 
-More information on the [Core Team](https://about.gitlab.com/community/core-team/) is available in the [Core Team handbook page](/handbook/marketing/developer-relations/core-team/).
+More information on the [Core Team](https://about.gitlab.com/community/core-team/) is available in the [Core Team handbook page](/handbook/marketing/developer-relations/engineering/core-team/).
 
 ### GitLab Duo for Contributors
 

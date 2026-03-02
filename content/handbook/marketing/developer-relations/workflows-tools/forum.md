@@ -316,7 +316,7 @@ Administrators can promote team members to trust level 4 manually, for example w
 
 ##### Core team members trust level
 
-Core team members can be added to the [core-team](https://forum.gitlab.com/g/core-team) group through the [Core team onboarding process](/handbook/marketing/developer-relations/core-team/#becoming-a-core-team-member). This action grants [trust level 3](/handbook/marketing/developer-relations/workflows-tools/forum/#user-trust-levels). This group does not trigger any @-mention notifications in forum posts.
+Core team members can be added to the [core-team](https://forum.gitlab.com/g/core-team) group through the [Core team onboarding process](/handbook/marketing/developer-relations/engineering/core-team/#becoming-a-core-team-member). This action grants [trust level 3](/handbook/marketing/developer-relations/workflows-tools/forum/#user-trust-levels). This group does not trigger any @-mention notifications in forum posts.
 
 #### Categories
 
