@@ -26,7 +26,7 @@ This includes:
 - [Issue triage](/handbook/product-development/how-we-work/issue-triage/)
 - [Infradev triage](#triaging-vulnerabilities)
 - [Wider Community Merge Request Triage](/handbook/engineering/infrastructure/engineering-productivity/merge-request-triage/)
-- [Retrospectives](/handbook/engineering/management/group-retrospectives/)
+- [Retrospectives](/handbook/engineering/careers/management/group-retrospectives/)
 
 #### Indicating Status and Raising Risk
 

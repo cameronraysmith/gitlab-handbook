@@ -1,10 +1,12 @@
 ---
 title: "Engineering Management Project Management"
 description: "Project Management information and process to follow for Engineering Managers at GitLab."
+aliases:
+  - /handbook/engineering/management/project-management/
 ---
 
 [Product](/handbook/product/) is responsible for guiding the direction of our
-product, and [technical leaders](../#how-engineering-management-works-at-gitlab)
+product, and [technical leaders](./#how-engineering-management-works-at-gitlab)
 are responsible for guiding the technical architecture to meet those
 requirements. Engineering Managers [should participate in both of those conversations](/handbook/product-development/how-we-work/product-development-flow/#build-phase-1-plan).
 In concert with those conversations,  Engineering Managers primary responsibility lies in project management:

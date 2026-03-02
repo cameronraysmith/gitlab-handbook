@@ -206,7 +206,7 @@ For more information and how to add additional policies see [the project README.
 ## Retrospectives
 
 At the end of the quarter, or the completion of a large deliverable, teams should perform a retrospective to capture learnings.
-There is no set format for the retrospective though Engineering Managers should be aware of the [GitLab Retrospective Guidelines](/handbook/engineering/management/group-retrospectives/).
+There is no set format for the retrospective though Engineering Managers should be aware of the [GitLab Retrospective Guidelines](/handbook/engineering/careers/management/group-retrospectives/).
 The retrospective DRI identifies a list of actions which they consolidate in the Summary of Actions section in the issue description.
 
 Process to identify actions:

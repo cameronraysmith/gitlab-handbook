@@ -1,5 +1,7 @@
 ---
 title: "Engineering Management"
+aliases:
+  - /handbook/engineering/management/
 ---
 
 ## How Engineering Management Works at GitLab
@@ -26,7 +28,7 @@ confidence with your manager:
 - [1-1s](/handbook/leadership/1-1/)
 - [Providing regular feedback](/handbook/leadership/#giving-feedback)
 - [Dealing with underperformance](/handbook/leadership/underperformance/)
-- [Engineering manager role explained](/handbook/engineering/training/em-role/)
+- [Engineering manager role explained](/handbook/engineering/careers/training/em-role/)
 
 ## Engineering Manager Onboarding
 
@@ -74,14 +76,14 @@ The sections below aim to inform you of the responsibilities that an
 engineering manager has at GitLab. It will provide you with the necessary context,
 information, and process to follow.
 
-- [Hiring](/handbook/engineering/management/hiring/)
-- [Career Development](/handbook/engineering/management/career-development/)
-- [Project Management](/handbook/engineering/management/project-management/)
-- [Team Retrospectives](/handbook/engineering/management/group-retrospectives/)
+- [Hiring](/handbook/engineering/careers/management/hiring/)
+- [Career Development](/handbook/engineering/careers/management/management-career-development/)
+- [Project Management](/handbook/engineering/careers/management/project-management/)
+- [Team Retrospectives](/handbook/engineering/careers/management/group-retrospectives/)
 
 ## Management Roles
 
-The convention at GitLab is to display [Manager](/handbook/company/structure/#manager) roles as:
+The convention at GitLab is to display Manager roles as:
 
 - `Manager, Brand Growth Manager` in the Marketing Division
 - `Manager, IT` in the Finance Division

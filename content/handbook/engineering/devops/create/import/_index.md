@@ -445,7 +445,7 @@ all stable counterparts who have worked with that team during the milestone.
 Participation by our team members is highly encouraged for every milestone.
 
 These are confidential during the initial discussion, then made public in time
-for each month's [GitLab retrospective](/handbook/engineering/management/group-retrospectives/). For more information, see [group retrospectives](/handbook/engineering/management/group-retrospectives/).
+for each month's [GitLab retrospective](/handbook/engineering/careers/management/group-retrospectives/). For more information, see [group retrospectives](/handbook/engineering/careers/management/group-retrospectives/).
 
 #### Per Project
 

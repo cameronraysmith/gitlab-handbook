@@ -250,7 +250,7 @@ There are five departments within the Engineering Division:
 - [Engineering Career Development](/handbook/engineering/careers/)
 - [Engineering Career Mobility Principles](/handbook/engineering/careers/#mobility-principles)
 - [Emerging Talent @ GitLab](/handbook/hiring/)
-- [Engineering Management](/handbook/engineering/management/)
+- [Engineering Management](/handbook/engineering/careers/management/)
 
 ### Cross-Functional Prioritization
 

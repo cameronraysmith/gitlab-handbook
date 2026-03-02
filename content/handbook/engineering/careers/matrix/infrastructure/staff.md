@@ -7,7 +7,7 @@ description: "The expected team member competencies in the Infrastructure depart
 
 ## Staff
 
-Staff-level engineers in infrastructure significantly drive the department's results and culture by enabling teams to succeed. Staff engineers are [seen as a partner](/handbook/engineering/ic-leadership/#the-four-archetypes-at-gitlab) of their Engineering Manager and are expected to balance the day-to-day details needed to keep their team unblocked with a longer-term view to anticipate changes needed for future success. Achieving this balance will often mean doing less of the hands-on work compared to previous levels, instead finding ways to enhance the results of the entire team.  Staff engineers primarily focus on a team but work across the entire department to maintain relationships and share information.
+Staff-level engineers in infrastructure significantly drive the department's results and culture by enabling teams to succeed. Staff engineers are [seen as a partner](/handbook/engineering/careers/ic-leadership/#the-four-archetypes-at-gitlab) of their Engineering Manager and are expected to balance the day-to-day details needed to keep their team unblocked with a longer-term view to anticipate changes needed for future success. Achieving this balance will often mean doing less of the hands-on work compared to previous levels, instead finding ways to enhance the results of the entire team.  Staff engineers primarily focus on a team but work across the entire department to maintain relationships and share information.
 
 ## Accountability
 

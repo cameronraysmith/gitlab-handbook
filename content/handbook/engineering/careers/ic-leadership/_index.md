@@ -1,5 +1,7 @@
 ---
 title: "Engineering IC Leadership"
+aliases:
+  - /handbook/engineering/ic-leadership/
 ---
 
 ## Engineering IC Leadership at GitLab: going beyond Senior level
@@ -58,7 +60,7 @@ Much of what each engineer said overlapped, but each had a unique perspective ba
 
 There are [four common archetypes of Staff-plus roles in the industry](https://staffeng.com/guides/staff-archetypes/) that could explain this variability their perspective:
 
-- The **Tech Lead** guides the approach and execution of a particular project. Most frequently they partner closely with a single manager, but sometimes they partner with two or three managers within a focused area. At GitLab, Tech Lead is not only an archetype, but it is also a [role](/handbook/engineering/ic-leadership/tech-lead)
+- The **Tech Lead** guides the approach and execution of a particular project. Most frequently they partner closely with a single manager, but sometimes they partner with two or three managers within a focused area. At GitLab, Tech Lead is not only an archetype, but it is also a [role](/handbook/engineering/careers/ic-leadership/tech-lead)
 - The **Architect** is responsible for the direction, quality and approach within a critical area, both today and stretching into the multi-year future horizon. They combine a deep knowledge of technical constraints, user needs, and organization level leadership.
 - The **Solver** digs deep into arbitrarily complex problems and finds an appropriate path forward. Some focus on a given area for long periods, others bounce from hotspot to hotspot as guided by organizational leadership.
 - The **Right Hand** is a partner and an extension of an executive-level manager, borrowing their scope and authority to operate particularly complex organizations. They provide additional leadership bandwidth to leaders of large-scale organizations.
@@ -72,7 +74,7 @@ There are [four common archetypes of Staff-plus roles in the industry](https://s
 The most common archetype for a new Staff Engineer is the Tech Lead, as a
 Senior Engineer may start showing Staff level behaviors emerging from their
 team. At GitLab, this is not only an archetype but also a role assigned to
-engineers on per-project basis. Read more about this on a dedicated [Tech Lead Handbook page](/handbook/engineering/ic-leadership/tech-lead).
+engineers on per-project basis. Read more about this on a dedicated [Tech Lead Handbook page](/handbook/engineering/careers/ic-leadership/tech-lead).
 
 A Staff Engineer partners with the Engineering Manager and the Product Manager
 for milestone planning and helps teammates address complexity with their

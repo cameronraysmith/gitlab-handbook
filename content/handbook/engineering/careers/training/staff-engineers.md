@@ -1,5 +1,7 @@
 ---
 title: Staff Engineers
+aliases:
+  - /handbook/engineering/training/staff-engineers/
 ---
 
 ## Staff Engineers

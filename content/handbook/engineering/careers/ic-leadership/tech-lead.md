@@ -1,10 +1,12 @@
 ---
 title: "Tech Lead at GitLab"
+aliases:
+  - /handbook/engineering/ic-leadership/tech-lead/
 ---
 
 ## Tech Lead at GitLab
 
-At GitLab, Tech Lead is an [archetype](/handbook/engineering/ic-leadership) and a role. When we think
+At GitLab, Tech Lead is an [archetype](/handbook/engineering/careers/ic-leadership) and a role. When we think
 about "Tech Lead" as an archetype we mean that Staff+ Engineers at GitLab are
 supposed to exhibit patterns of behavior that make them act as technical
 leaders, who partner with Engineering Managers and Product Managers to support
