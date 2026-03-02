@@ -113,7 +113,7 @@ In the future this section will include detailed project plan templates for team
 
 ## Phase 3: Feedback
 
-Once the new feature or service has launched, the Business Owner and Program Manager should organize a [retrospective](/handbook/engineering/management/group-retrospectives/). This will inform future NPI projects so we can continue to iterate and improve.
+Once the new feature or service has launched, the Business Owner and Program Manager should organize a [retrospective](/handbook/engineering/careers/management/group-retrospectives/). This will inform future NPI projects so we can continue to iterate and improve.
 
 Teams should also follow up post-launch with input on customer perspective/feedback, as needed.
 

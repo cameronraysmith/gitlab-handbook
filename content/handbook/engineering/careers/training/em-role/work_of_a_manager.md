@@ -1,5 +1,7 @@
 ---
 title: Work Of A Manager
+aliases:
+  - /handbook/engineering/training/em-role/work_of_a_manager/
 ---
 
 * TOC

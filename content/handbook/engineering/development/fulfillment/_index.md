@@ -586,7 +586,7 @@ Fulfillment leaders in product management and engineering will subscribe to the 
 
 #### Monthly retrospectives
 
-After the `8th`, the Fulfillment team conducts an [asynchronous retrospective](/handbook/engineering/management/group-retrospectives/). You can find current and past retrospectives for Fulfillment in [https://gitlab.com/gl-retrospectives/fulfillment/issues/](https://gitlab.com/gl-retrospectives/fulfillment/issues/).
+After the `8th`, the Fulfillment team conducts an [asynchronous retrospective](/handbook/engineering/careers/management/group-retrospectives/). You can find current and past retrospectives for Fulfillment in [https://gitlab.com/gl-retrospectives/fulfillment/issues/](https://gitlab.com/gl-retrospectives/fulfillment/issues/).
 
 ##### Retrospective Contributions
 
@@ -628,7 +628,7 @@ Iteration Retrospectives should be conducted quarterly.
 
 Engineering Manager(s) or Other team members should review current or previous milestones to find a good, challenging candidate issue for the Iteration Retrospective. Choose one (or two if related) from the suggestions, then create a retrospective issue.
 
-Review [these rules](/handbook/engineering/management/group-retrospectives/) for an effective retrospective.
+Review [these rules](/handbook/engineering/careers/management/group-retrospectives/) for an effective retrospective.
 
 **Participation**
 
@@ -686,7 +686,7 @@ In the threads below consider the following:
 - How did the example not meet the definition of an [MVC](/handbook/product/product-principles/#the-minimal-valuable-change-mvc)? In what ways could you have iterated differently? List specific examples.
 - Identify areas of improvement for the team that can be incorporated into our processes and workflows.
 
-Follow [these rules](/handbook/engineering/management/group-retrospectives/) for an effective retrospective.
+Follow [these rules](/handbook/engineering/careers/management/group-retrospectives/) for an effective retrospective.
 
 Check your name off the completed list when all tasks are complete.
 

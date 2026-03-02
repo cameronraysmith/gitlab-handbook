@@ -1,6 +1,8 @@
 ---
 title: "Engineering Manager Hiring"
 description: "Hiring information and process to follow for Engineering Managers at GitLab."
+aliases:
+  - /handbook/engineering/management/hiring/
 ---
 
 - **Hiring is a priority.** GitLab is a fast-growing company, and paying

@@ -1,5 +1,7 @@
 ---
 title: "Resources for Staff+ roles"
+aliases:
+  - /handbook/engineering/training/staff-plus-role/
 ---
 
 ## Overview

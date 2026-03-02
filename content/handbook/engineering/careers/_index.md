@@ -65,7 +65,7 @@ Career mobility is a part of career development, we support and encourage develo
 
 Most important is the fork between purely technical work and managing teams. It's important that Engineering Managers self-select into that track and don't feel pressured. We believe that management is a craft like any other and requires dedication. We also believe that everyone deserves a manager that is passionate about their craft.
 
-Once someone reaches a Senior-level role, and wants to progress, they will need to decide whether they want to remain purely technical or pursue managing technical teams. Their manager can provide opportunities to try tasks from both tracks if they wish. Staff-level roles and Engineering Manager roles are equivalent in terms of base compensation and prestige. Learn more about what it means to be a Staff-level engineer at GitLab in an [Engineering IC Leadership page](/handbook/engineering/ic-leadership/).
+Once someone reaches a Senior-level role, and wants to progress, they will need to decide whether they want to remain purely technical or pursue managing technical teams. Their manager can provide opportunities to try tasks from both tracks if they wish. Staff-level roles and Engineering Manager roles are equivalent in terms of base compensation and prestige. Learn more about what it means to be a Staff-level engineer at GitLab in an [Engineering IC Leadership page](/handbook/engineering/careers/ic-leadership/).
 
 ### Trying the Management Track
 
@@ -152,6 +152,20 @@ Once the Interim Manager's first new hire has been at GitLab for 30 days, or oth
 On top of the success criteria we require that before moving into fulltime positions, interim managers begin the [Becoming A Manager](https://gitlab.com/gitlab-com/people-group/Training/-/blob/master/.gitlab/issue_templates/becoming-a-gitlab-manager.md) training. While up to 3 months in an interim position with hands on experience is helpful in determining whether people management track is right for team members, many situations and processes that people managers drive are not covered in this time period. The `Becoming A Manager` issue helps ensure that potential managers have a fuller picture in terms of policies, processes, and situations managers work through as part of their roles. The `Becoming A Manager` training is structured to be spread over the course of 3 months. Given that interim periods should last a maximum of 3 months, it may not be viable to fully complete the training before the interim period ends. The requirement is that the training issue is open and well underway before we move to permanent positions, and that it is finished aligned with the 3 month training timeframe.
 
 For more details on logistics of ending an interim or acting period please refer to the [promotions and transfers page](/handbook/people-group/promotions-transfers/#interim-and-acting-roles).
+
+## Career Development Resources
+
+### Training and Learning
+
+Explore our [training resources](/handbook/engineering/careers/training/) including secure coding best practices, Ruby on Rails performance, frontend development, GraphQL, and resources for Engineering Managers and Staff+ engineers.
+
+### IC Leadership
+
+Learn about [Engineering IC Leadership](/handbook/engineering/careers/ic-leadership/) at GitLab, including the four archetypes of Staff+ roles and the [Tech Lead role](/handbook/engineering/careers/ic-leadership/tech-lead/).
+
+### Engineering Management
+
+Discover resources for [Engineering Management](/handbook/engineering/careers/management/) including hiring, career development, project management, and team retrospectives.
 
 ## Roles
 

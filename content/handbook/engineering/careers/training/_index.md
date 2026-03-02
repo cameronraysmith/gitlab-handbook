@@ -1,5 +1,7 @@
 ---
 title: Development Department Learning and Development
+aliases:
+  - /handbook/engineering/training/
 ---
 
 ## Resources
@@ -50,12 +52,12 @@ You can read more information about GraphQL at GitLab here:
 
 One of the paths for engineers to progress in their career is a Management path. To explain more about the role
 of Engineering Managers in GitLab, there is a series of conversations with team members explaining details of their work and their experience transitioning to management
-[here](/handbook/engineering/training/em-role/).
+[here](/handbook/engineering/careers/training/em-role/).
 
 ### IC Leadership
 
 Staff+ engineers and ICs aspiring to become Staff can benefit from resources and recommendations described
-[here](/handbook/engineering/training/staff-plus-role/).
+[here](/handbook/engineering/careers/training/staff-plus-role/).
 
 ## GitLab LevelUp
 

@@ -144,7 +144,7 @@ graph TD;
 
 ### Executing on the Roadmap
 
-Every Roadmap commitment has a Directly Responsible Individual (DRI) for its delivery, which is typically a [Tech Lead](/handbook/engineering/ic-leadership/tech-lead/#the-tech-lead-role) who leads project management activities such as clarifying scope, coordinating dependencies, and communicating progress. If no engineer in the group has the capacity to assume a Tech Lead role, the Engineering Manager (EM) may step in. The EM is ultimately accountable for overall roadmap execution and cross-team coordination in either case.
+Every Roadmap commitment has a Directly Responsible Individual (DRI) for its delivery, which is typically a [Tech Lead](/handbook/engineering/careers/ic-leadership/tech-lead/#the-tech-lead-role) who leads project management activities such as clarifying scope, coordinating dependencies, and communicating progress. If no engineer in the group has the capacity to assume a Tech Lead role, the Engineering Manager (EM) may step in. The EM is ultimately accountable for overall roadmap execution and cross-team coordination in either case.
 
 The project manager clarifies scope, identifies dependent work, appoints DRIs for work streams, and ensures risks and blockers are prioritized.
 

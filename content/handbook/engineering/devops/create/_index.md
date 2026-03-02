@@ -65,8 +65,8 @@ If there is an area you are interested in learning more about, please reach out 
 
 - [Professional Development](/handbook/engineering/devops/create/engineers/professional-development/)
 - [Recommended Books](/handbook/engineering/devops/create/engineers/books/)
-- [Training Materials](/handbook/engineering/training/)
-- [Transitioning from an Individual Contributor to a Manager](/handbook/engineering/training/ic-to-manager)
+- [Training Materials](/handbook/engineering/careers/training/)
+- [Transitioning from an Individual Contributor to a Manager](/handbook/engineering/careers/training/ic-to-manager)
 - [Skip-level Meetings](/handbook/engineering/devops/create/engineers/skip-level/)
 - [Iteration](/handbook/engineering/devops/create/engineers/iteration/)
 

@@ -307,7 +307,7 @@ retrospectives.
 
 We have [milestone retrospectives issues](https://gitlab.com/gl-retrospectives/enablement-section/tenant-scale/-/issues).
 These include the EM, PM, engineers, UX, and all stable counterparts.
-Participation is highly encouraged for every milestone. For more information, see [group retrospectives](/handbook/engineering/management/group-retrospectives/) created on the 26th of each
+Participation is highly encouraged for every milestone. For more information, see [group retrospectives](/handbook/engineering/careers/management/group-retrospectives/) created on the 26th of each
 month, for the currently running milestone.
 
 #### Per Project

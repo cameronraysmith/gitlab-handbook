@@ -1,5 +1,7 @@
 ---
 title: Engineering manager role explained
+aliases:
+  - /handbook/engineering/training/em-role/
 ---
 
 ## Engineering manager role explained

@@ -131,5 +131,5 @@ In this process, GTM Enablement is integrated as main liaison to field enablemen
 ### **Post-Launch Evaluation:**
 
 1. GTM Enablement delivers closed-loop reporting on all enablement activities and engagement aligned to the GTM Enablement Framework.
-2. GTM Enablement participates in [retrospectives](/handbook/engineering/management/group-retrospectives/) upstream and downstream (merging where possible) with various working groups and engages in feedback loops to assess the launch's success and identify areas for improvement, ensuring continuous enhancement of the NPI and enablement processes.  
+2. GTM Enablement participates in [retrospectives](/handbook/engineering/careers/management/group-retrospectives/) upstream and downstream (merging where possible) with various working groups and engages in feedback loops to assess the launch's success and identify areas for improvement, ensuring continuous enhancement of the NPI and enablement processes.  
 3. Field Enablement reinforce & sustain motions begin.
