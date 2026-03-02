@@ -31,7 +31,8 @@ This page documents Dedicated-specific workflows, tools, and procedures for Engi
 
 1. In PagerDuty incident, click **"Escalate"** → Select **Level 2**
 2. Pages **GitLab Dedicated Platform Leadership Escalation** schedule
-3. IMOC acknowledges within 30 minutes
+
+3. IMOC acknowledges within 15 minutes, hands on keyboard within 30 minutes
 
 ## Incident Lead Responsibilities (Dedicated Context)
 
@@ -60,7 +61,7 @@ As Incident Lead for Dedicated incidents, the IMOC provides coordination and dec
 
 **Critical Timing:**
 
-- **S1**: The Comms Lead sends customer updates **every 60 minutes maximum**. Incident.io has a reminder for this. Updates may be sent through GDCMOC zendesk ticket or Switchboard Incident Comms.
+- **S1**: IMOC provides incident channel updates every 30 minutes (aligned with .com). GDCMOC sends customer updates every 60 minutes. Incident.io has a reminder for incident channel updates.
 - **S2**: Regular updates based on impact level
 - **Emergency maintenance**: Customer **informed** (not approval-gated) before changes
 
@@ -70,7 +71,7 @@ As Incident Lead for Dedicated incidents, the IMOC provides coordination and dec
 - Provide clear status updates GDCMOC can relay to customers
 - Review external RCAs before customer delivery
 - Engage with customers as needed, as specified in [Communications Lead Role in Customer Calls](/handbook/engineering/infrastructure-platforms/incident-management/roles/communications-lead/#communications-lead-role-in-customer-calls)
-- Approve cost-impacting mitigations as needed (follow [Incident Mitigation process](https://gitlab.com/gitlab-com/gl-infra/gitlab-dedicated/team/-/blob/main/runbooks/incident-mitigation-and-approvals.md))
+- Approve cost-impacting mitigations for S1 incidents when the action will restore service (follow [Incident Mitigation process](https://gitlab.com/gitlab-com/gl-infra/gitlab-dedicated/incident-management/-/blob/main/procedures/incident-mitigation-approvals.md))
 
 ### 3. Technical Decision-Making
 
@@ -78,7 +79,7 @@ As Incident Lead for Dedicated incidents, the IMOC provides coordination and dec
 | ------------------------------ | ---------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------ |
 | **Geo Failover**               | S1 outage, Geo-enabled tenant      | IMOC decision                                                                                                                                                |
 | **Emergency Maintenance**      | Changes outside maintenance window | EM+ (IMOC)                                                                                                                                                   |
-| **Cost-Impacting Mitigations** | Infrastructure scaling             | Follow [Incident Mitigation process](https://gitlab.com/gitlab-com/gl-infra/gitlab-dedicated/team/-/blob/main/runbooks/incident-mitigation-and-approvals.md) |
+| **Cost-Impacting Mitigations** | Infrastructure scaling             | Follow [Incident Mitigation process](https://gitlab.com/gitlab-com/gl-infra/gitlab-dedicated/incident-management/-/blob/main/procedures/incident-mitigation-approvals.md) |
 | **Severity Adjustment**        | Impact level changes               | IMOC + GDEOC                                                                                                                                                 |
 
 **Emergency Maintenance Protocol:**
@@ -93,7 +94,7 @@ As IMOC, you have several escalation paths available to resolve incidents quickl
 
 #### GDCMOC (GitLab Dedicated Communications Manager On Call)
 
-- **When**: S1/S2 customer impact, emergency maintenance, any customer notification needed
+- **When**: S1 incidents, customer-impacting S2 incidents, emergency maintenance, any customer notification needed
 - **How**: `/pd trigger` → Service: "Incident Management - GDCMOC"
 
 #### Dedicated Group Technical Escalation
@@ -110,7 +111,7 @@ As IMOC, you have several escalation paths available to resolve incidents quickl
 #### Tier 2 / Dev Escalation
 
 - **When**: GitLab app bugs (Database, Gitaly, Rails)
-- **How**: `/inc escalate` → tier2: [team] OR `/devoncall <incident-url>` in #dev-escalation
+- **How**: [`/inc escalate`](https://gitlab-com.gitlab.io/gl-infra/gitlab-dedicated/team/runbooks/on-call.html#escalating-internally-gitlab-teams) → tier2: [team] in incident Slack channel
 
 #### SIRT (Security Incident Response Team)
 
@@ -174,7 +175,9 @@ As IMOC, you have several escalation paths available to resolve incidents quickl
 
 #### incident.io (same as .com)
 
-- All incidents except Dedicated for Gov (PubSec)
+- Used by both .com and Dedicated
+- Not used by Dedicated for Government (PubSec) due to FedRAMP compliance       
+  - PagerDuty only
 - Automatic Slack channel and GitLab issue creation
 - Works alongside PagerDuty for paging and escalations
 
@@ -246,7 +249,7 @@ As IMOC, you have several escalation paths available to resolve incidents quickl
 
 ### S1 Incidents
 
-- GDCMOC sends customer updates **every 60 minutes maximum**. Updates may be sent through GDCMOC zendesk ticket or Switchboard Incident Comms.
+- IMOC provides incident channel updates every 30 minutes. GDCMOC sends customer updates every 60 minutes. Updates may be sent through GDCMOC zendesk ticket or Switchboard Incident Comms.
 - Include: Current status, actions, ETA if available
 - Follow template comms style in Switchboard for updates. For manual updates to GDCMOC avoid internal details, give an impact directed statement.
 - Escalate to GitLab Dedicated Director if: >1 hour without a mitigation in sight, or significant coordination needed, or customer escalation
@@ -267,14 +270,14 @@ As IMOC, you have several escalation paths available to resolve incidents quickl
 ### S1 Incident Checklist
 
 ```plaintext
-☐ Acknowledge PagerDuty within 30 min
+☐ Acknowledge PagerDuty within 15 min (hands on keyboard within 30 min)
 ☐ Engage GDCMOC immediately
 
 ☐ Confirm severity and impact with GDEOC
 ☐ Ask: "What is the mitigation plan? What do you need?"
 ☐ For outage: "Geo-enabled? Consider failover?"
 ☐ Make critical decisions (failover, emergency maintenance, costs)
-☐ Ensure GDCMOC gets 60-min updates
+☐ Provide incident channel updates every 30 min
 ☐ Approve emergency changes (EM+ authority)
 ☐ If >1 hour without mitigation: Escalate to Dedicated Director
 ☐ Post-incident: RCA within 1 week + external RCA
@@ -287,7 +290,7 @@ As IMOC, you have several escalation paths available to resolve incidents quickl
 | Customer communication | GDCMOC                         | `/pd trigger` → "Incident Management - GDCMOC" |
 | Dedicated tech help    | Dedicated Technical Escalation | PagerDuty escalation                           |
 | AWS infrastructure     | AWS Enterprise Support         | AWS Support Sheet                              |
-| GitLab app bug         | Tier 2 / Dev Escalation        | `/inc escalate` or `/devoncall`                |
+| GitLab app bug         | Tier 2 / Dev Escalation        | [`/inc escalate`](https://gitlab-com.gitlab.io/gl-infra/gitlab-dedicated/team/runbooks/on-call.html#escalating-internally-gitlab-teams) → tier2: [team] in incident Slack channel                |
 | Security vulnerability | SIRT                           | They engage you                                |
 | Management support     | Dedicated Management           | @fviegas, @o-lluch, @denhams, @nitinduttsharma |
 
@@ -314,7 +317,7 @@ As IMOC, you have several escalation paths available to resolve incidents quickl
 
 ## Common Pitfalls
 
-**Not engaging GDCMOC early:** Engage within 10 min for S1/S2 customer impact
+**Not engaging GDCMOC early:** Engage within 10 min for S1 and customer-impacting S2 incidents
 
 **Waiting for perfect info:** Make decisions with 70% information - speed matters
 
