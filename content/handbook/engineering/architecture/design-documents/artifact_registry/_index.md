@@ -438,7 +438,9 @@ Some ADRs include an **Open Questions** section capturing details not yet decide
 3. [ADR-003: System Requirements](decisions/003_system_requirements.md) - Infrastructure requirements and performance constraints
 <!--
 4. [ADR-005: Implementation Architecture](decisions/005_implementation_architecture.md) - Rails monolith vs satellite service decision
-5. [ADR-006: Technology Stack](decisions/006_technology_stack.md) - Technology choices based on requirements and architecture
+-->
+1. [ADR-006: Technology Stack](decisions/006_technology_stack.md) - Technology choices based on requirements and architecture
+<!--
 6. [ADR-007: Database Schema](decisions/007_database_schema.md) - Data tables organization for the registry
 7. [ADR-008: Content-Addressable Storage](decisions/008_content_addressable_storage.md) - SHA256-based identification for deduplication and integrity verification
 8. [ADR-009: API Design](decisions/009_api_design.md) - API endpoints organization for the registry

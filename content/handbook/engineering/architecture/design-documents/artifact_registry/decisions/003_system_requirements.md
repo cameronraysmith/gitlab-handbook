@@ -18,7 +18,7 @@ The registry must support:
 - **Distributed caching** for frequently accessed data, rate limiting, and session management
 - **Event-driven architecture** for real-time notifications and platform integration
 
-<!-- Technology choices fulfilling these requirements are documented in [ADR-006](006_technology_stack.md), based on the decision to build within the Rails monolith ([ADR-005](005_implementation_architecture.md)). -->
+Technology choices fulfilling these requirements are documented in [ADR-006](006_technology_stack.md)<!-- , based on the decision to build within the Rails monolith ([ADR-005](005_implementation_architecture.md)) -->.
 
 ## Decision
 
@@ -161,5 +161,5 @@ Detailed infrastructure sizing, deployment topologies, and environment-specific 
 - [ADR-002: Storage Deduplication Scope](002_storage_deduplication_scope.md) - Deduplication scoped to organizations
 <!-- - [ADR-008: Content-Addressable Storage](008_content_addressable_storage.md) - Storage approach enabling deduplication -->
 <!-- - [ADR-005: Implementation Architecture](005_implementation_architecture.md) - Rails monolith decision -->
-<!-- - [ADR-006: Technology Stack](006_technology_stack.md) - Technology choices based on these requirements -->
+- [ADR-006: Technology Stack](006_technology_stack.md) - Technology choices based on these requirements
 <!-- - [ADR-010: Data Retention](010_data_retention.md) - Retention policies for artifacts, audit logs, and cached content -->
