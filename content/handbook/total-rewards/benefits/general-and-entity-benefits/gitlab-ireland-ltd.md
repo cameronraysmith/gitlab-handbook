@@ -114,7 +114,7 @@ GitLab offers a defined contribution pension scheme through Aviva, administered 
 
 - Starting January 1, 2026, Ireland's new Auto Enrolment pension scheme (called "My Future Fund") becomes mandatory. All eligible employees who are not already contributing to a workplace pension scheme will be automatically enrolled in this government-run pension program.
 - **Opportunity**: Team Members can join our superior company DC pension plan and avoid being automatically enrolled in the less beneficial government scheme.
-- **Key Advantages of our Company Plan**: 5% employer contribution (compared to 1.5% employer contribution in Auto Enrolment's first phase), complete contribution flexibility - contribute any amount 1% and above and still be exempt from Auto Enrolment - (compared to mandatory 1.5% employee contribution), Income tax relief on your contributions, reducing your actual cost, Flexible investment options with professional fund management, No mandatory waiting periods or restricted opt-out windows.
+- **Key Advantages of our Company Plan**: 5% employer contribution match (compared to 1.5% employer contribution in Auto Enrolment's first phase), complete contribution flexibility - contribute any amount 1.75% and above and still be exempt from Auto Enrolment, Income tax relief on your contributions, reducing your actual cost, Flexible investment options with professional fund management, No mandatory waiting periods or restricted opt-out windows.
 - See the [Ireland Auto Enrolment Pension Transition FAQ](https://docs.google.com/document/d/1m2wG90cXvKGB7IK4IR22sbfp5GzTntZw/edit?usp=sharing&ouid=108025801343696146787&rtpof=true&sd=true) for detailed information
 
 </details>
@@ -122,7 +122,7 @@ GitLab offers a defined contribution pension scheme through Aviva, administered 
 <details markdown="1">
 <summary> GitLab Pension Scheme Coverage </summary>
 
-- New hires are automatically enrolled under the Aviva plan, with a 1.5% Employee and Employer contribution
+- New hires are automatically enrolled under the Aviva plan, with a 1.75% Employee and Employer contribution
 - Team members can increase their contribution and GitLab matches up to 5% of annual base salary
 - Option for team members to make Additional Voluntary Contributions (AVCs)
 - Professional administration through NFP Ireland
