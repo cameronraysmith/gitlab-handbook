@@ -24,7 +24,7 @@ our community. In order to achieve that, we've [outlined a strategy](growth-stra
 
 ## Creating an open source project
 
-See [Creating a new project](../gitlab-repositories/#creating-a-new-project) for the instructions.
+See [Creating a new project](/handbook/engineering/workflow/gitlab-repositories/#creating-a-new-project) for the instructions.
 
 ## Contributing to a third-party project on behalf of GitLab
 

@@ -540,7 +540,7 @@ on what existing testing does and how to develop features for Auto DevOps.
 - [Tips and Troubleshooting](https://gitlab.com/gitlab-org/gitlab-development-kit/-/blob/main/doc/howto/kubernetes/tips_and_troubleshooting.md)
 - [Useful Commands](https://gitlab.com/gitlab-org/gitlab-development-kit/-/blob/main/doc/howto/kubernetes/useful_commands.md)
 - [How to work with slow connections](https://gitlab.com/gitlab-org/gitlab-development-kit/-/blob/main/doc/howto/kubernetes/tips_and_troubleshooting.md#qa)
-- [Enabling premium features for development purposes](/handbook/engineering/developer-onboarding/#working-on-gitlab-ee-developer-licenses)
+- [Enabling premium features for development purposes](/handbook/engineering/workflow/developer-onboarding/#working-on-gitlab-ee-developer-licenses)
 - [Grafana query for complete Auto DevOps pipelines](https://dashboards.gitlab.net/goto/Jn7bY_aHg?orgId=1)
 
 ### Shared Cloud Infrastructure

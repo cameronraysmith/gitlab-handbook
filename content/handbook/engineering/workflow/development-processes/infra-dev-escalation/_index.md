@@ -1,4 +1,6 @@
 ---
+aliases:
+  - /handbook/engineering/workflow/development-processes/infra-dev-escalation/
 title: General Information of Development Escalation Process
 ---
 
@@ -26,19 +28,19 @@ This new process will need development engineers on-call based on a rotation sch
 
 The on-call process was designed with the following goals in mind -
 
-* Clear expectations, responsibility, and accountability.
-* Full 24x7 coverage to shadow the Infrastructure team.
-* Layered escalations to ensure SLO.
-* Balanced on-duty hours of each engineer per day.
-* Any individual minimally loaded throughout a calendar year.
-* Flexibility of just-in-time adjustments.
-* Leaving engineers in control of their own working schedules
+- Clear expectations, responsibility, and accountability.
+- Full 24x7 coverage to shadow the Infrastructure team.
+- Layered escalations to ensure SLO.
+- Balanced on-duty hours of each engineer per day.
+- Any individual minimally loaded throughout a calendar year.
+- Flexibility of just-in-time adjustments.
+- Leaving engineers in control of their own working schedules
 
 ## Success Criteria
 
-* Meet development's SLO of timely response to infrastructure escalations.
-* No on-call engineer is burned out.
-* Planned development work is minimally impacted.
+- Meet development's SLO of timely response to infrastructure escalations.
+- No on-call engineer is burned out.
+- Planned development work is minimally impacted.
 
 ## Implementation
 
@@ -52,9 +54,9 @@ We want to be sure to show our appreciation for those who take support rotations
 
 The reasons for doing this:
 
-* It is not readily apparent how many weekend support rotations are taken by each engineer unless reviewed over a long time period.
-* It is easy to forget to periodically do this over a long time-period unless it is part of a documented process.
-* Doing this manually vs. via automation makes it more personalized and shows genuine appreciation.
+- It is not readily apparent how many weekend support rotations are taken by each engineer unless reviewed over a long time period.
+- It is easy to forget to periodically do this over a long time-period unless it is part of a documented process.
+- Doing this manually vs. via automation makes it more personalized and shows genuine appreciation.
 
 ## Q&A
 
@@ -74,9 +76,9 @@ The reasons for doing this:
 
 **A:** In theory, yes. However, there are a few things to keep in mind.
 
-* What if a majority of volunteers are concentrated in nearby time zones?
-* If ALL volunteers are called upfront, what if this ends up with a very small group?
-* If volunteers are called dynamically e.g. before next rotation or month, there is ongoing administrative overhead and things can fall into cracks easily. What if no volunteer for a specific week? What if it ends up with always the same small group of people?
+- What if a majority of volunteers are concentrated in nearby time zones?
+- If ALL volunteers are called upfront, what if this ends up with a very small group?
+- If volunteers are called dynamically e.g. before next rotation or month, there is ongoing administrative overhead and things can fall into cracks easily. What if no volunteer for a specific week? What if it ends up with always the same small group of people?
 
 For weekends and holidays, we currently use a volunteer first model, and unfilled shifts are assigned. We encourage engineers to volunteer for shifts so they have more control over their schedule.
 
@@ -150,7 +152,7 @@ Mute all other channels but the escalation channel during a specific time period
 
 **Q: Isn't this more about discipline of seeing incidents through to resolution, not just how quickly we respond to them? It feels the on-call process addresses the latter, but not former.**
 
-**A:** It's actually both and we are working to address both.  We have also added a Infra/Dev issue board to track concerns to see through to resolution and make sure we have the right priority and severity on them.  It's likely that oncall escalations will end up with follow on items for [this board](https://gitlab.com/groups/gitlab-org/-/boards/1193197?scope=all&utf8=%E2%9C%93&state=opened&label_name[]=gitlab.com&label_name[]=infradev). [This page](/handbook/engineering/development/#continuous-delivery-and-infrastructure-collaboration) gives the description.
+**A:** It's actually both and we are working to address both.  We have also added a Infra/Dev issue board to track concerns to see through to resolution and make sure we have the right priority and severity on them.  It's likely that oncall escalations will end up with follow on items for [this board](https://gitlab.com/groups/gitlab-org/-/boards/1193197?scope=all&utf8=%E2%9C%93&state=opened&label_name[]=gitlab.com&label_name[]=infradev). [This page](/handbook/engineering/development/) gives the description.
 
 **Q: How should the infrastructure member make international phone calls to page engineers?**
 

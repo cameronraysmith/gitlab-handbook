@@ -1,5 +1,7 @@
 ---
 title: GitLab Repositories
+aliases:
+  - /handbook/engineering/workflow/gitlab-repositories/
 ---
 
 GitLab consists of many subprojects. A curated list of GitLab projects can be found at the [GitLab Engineering projects](/handbook/engineering/projects/) page.
@@ -45,7 +47,7 @@ When creating a new project, please follow these steps:
 1. If the repository is public, set up a [security mirror](https://gitlab.com/gitlab-org/release/docs/blob/master/general/security/mirrors.md).
    This is necessary to address security vulnerabilities without disclosing them before they are fixed.
 
-When changing the settings in an existing repository, it's important to keep [communication](/handbook/engineering/engineering-comms/#communication) in mind. In addition to discussing the change in an issue and announcing it in relevant chat channels (e.g., `#development`), consider announcing the change in the [Engineering Week-in-Review document](/handbook/engineering/engineering-comms/#communication). This is particularly important for changes to the [GitLab](https://gitlab.com/gitlab-org/gitlab) repository.
+When changing the settings in an existing repository, it's important to keep [communication](/handbook/engineering/workflow/engineering-comms/#communication) in mind. In addition to discussing the change in an issue and announcing it in relevant chat channels (e.g., `#development`), consider announcing the change in the [Engineering Week-in-Review document](/handbook/engineering/workflow/engineering-comms/#communication). This is particularly important for changes to the [GitLab](https://gitlab.com/gitlab-org/gitlab) repository.
 
 ### CI/CD configuration
 
@@ -97,7 +99,7 @@ If a job requires the usage of Windows, SaaS runners on Windows should be used. 
 
 ### Publishing a Project
 
-To publish a project to a package repository, please follow [these directions](/handbook/engineering/developer-onboarding/#ruby-gems).
+To publish a project to a package repository, please follow [these directions](/handbook/engineering/workflow/developer-onboarding/#ruby-gems).
 
 ### Further Security Recommendations
 

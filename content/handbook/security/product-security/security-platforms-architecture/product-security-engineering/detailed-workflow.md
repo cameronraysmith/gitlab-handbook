@@ -40,7 +40,7 @@ Like [Single Engineer Groups](/handbook/company/structure/#single-engineer-group
 - We use the labels, outcomes, and activities described [Product Development Flow](/handbook/product-development/how-we-work/product-development-flow/), but have the flexibility to skip the process where it's not needed
 - All Product Security Engineering team members can contribute to validation, refinement, and solution design
 - All Product Security Engineering team members can contribute to the prioritization, but the Security Engineering Manager is DRI
-- New projects should follow the ["Creating a new project"](/handbook/engineering/gitlab-repositories/#creating-a-new-project) engineering guidance
+- New projects should follow the ["Creating a new project"](/handbook/engineering/workflow/gitlab-repositories/#creating-a-new-project) engineering guidance
 - Unless the effort is AppSec automation, the workflow ends by handing over the feature to a Product team
 
 ### Refinement Cadence

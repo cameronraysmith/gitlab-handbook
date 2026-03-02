@@ -1,4 +1,6 @@
 ---
+aliases:
+  - /handbook/engineering/workflow/development-processes/infra-dev-escalation/process/
 title: Development Escalation Process (Discontinued)
 ---
 
@@ -16,7 +18,7 @@ For escalations requiring subject matter expert support, please use the **[Tier 
 
 For non-urgent issues, you can:
 
-1. Label with `security` and mention the `@gitlab-com/security/appsec` team to be notified as part of the [Application Security Triage rotation](/handbook/security/#triage-rotation)
+1. Label with `security` and mention the `@gitlab-com/security/appsec` team to be notified as part of the [Application Security Triage rotation](/handbook/security/product-security/security-platforms-architecture/application-security/)
 1. Label with `infradev` which will be raised to the [Infra/Dev triage board](https://gitlab.com/groups/gitlab-org/-/boards/1193197?label_name[]=gitlab.com&label_name[]=infradev)
 1. Raise to the respective product stage/group Slack channel
 1. Ask the [#is-this-known](/handbook/communication/#asking-is-this-known) Slack channel

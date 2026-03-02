@@ -1,4 +1,6 @@
 ---
+aliases:
+  - /handbook/engineering/development/processes/talent-assessment/
 title: Development Talent Assessment Process
 ---
 

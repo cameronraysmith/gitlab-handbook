@@ -88,8 +88,8 @@ Our approach to quality will evolve in 3 phases, ultimately targeting ease of us
 Welcome to GitLab! We are excited for you to join us.
 Here are some curated resources to get you started:
 
-- [Joining as an Engineer](/handbook/engineering/developer-onboarding/)
-- [Joining as an Engineering Manager](/handbook/engineering/development/onboarding/manager/)
+- [Joining as an Engineer](/handbook/engineering/workflow/developer-onboarding/)
+- [Joining as an Engineering Manager](/handbook/engineering/workflow/development-onboarding/manager/)
 - [Core DevOps GitLab Project](https://gitlab.com/gitlab-org/core-devops)
 - [Core DevOps Google Calendar](https://calendar.google.com/calendar/u/0?cid=Y19jYjBhZmU1Y2Y4MTZiYmI3Mzk4OTM0MTQ3MGIwMzFkZDY3NjNjYWQ3MTI3MGQ1MjllYTA3YjM3NzAyMGRjYzdkQGdyb3VwLmNhbGVuZGFyLmdvb2dsZS5jb20)
 
@@ -116,7 +116,7 @@ To better measure our goals and vision, we are tracking [Performance Indicators 
 1. [Promotions](/handbook/people-group/promotions-transfers)
    - [Calibration preparation](/handbook/people-group/promotions-transfers/#calibration)
 1. [Talent Assessments](/handbook/people-group/talent-assessment/)
-1. [Hiring Contractors](/handbook/engineering/development/processes/hiring-contractors)
+1. [Hiring Contractors](/handbook/engineering/workflow/development-processes/hiring-contractors)
 1. [Recognition and Awards](/handbook/engineering/recognition/)
 1. [Learning and Development](/handbook/people-group/learning-and-development/)
    - [Mentoring at GitLab](/handbook/people-group/learning-and-development/mentor/)
@@ -157,7 +157,7 @@ At times when cross-functional, or cross-departmental architectural collaboratio
 
 #### Follow the Sun Coverage
 
-When cross-functional collaboration is required across global regions and time zones, it is recommended to adopt the [Follow the Sun Coverage](/handbook/engineering/development/processes/follow-the-sun-coverage/) approach to ensure seamless global collaboration.
+When cross-functional collaboration is required across global regions and time zones, it is recommended to adopt the [Follow the Sun Coverage](/handbook/engineering/workflow/development-processes/follow-the-sun-coverage/) approach to ensure seamless global collaboration.
 
 #### Security Vulnerability Handling
 
@@ -278,9 +278,9 @@ Far-reaching work is work that has wide-ranging, diffuse implications, and inclu
 1. potentially have legal, security, or compliance consequences
 1. potentially impact revenue
 
-If your group, product area, feature, or merge request fits within one of the descriptions above, you must seek to understand your impact and how to reduce it. When releasing far-reaching work, use a [rollout plan](/handbook/engineering/development/processes/rollout-plans). You might additionally need to consider creating a one-off process for those types of changes, such as:
+If your group, product area, feature, or merge request fits within one of the descriptions above, you must seek to understand your impact and how to reduce it. When releasing far-reaching work, use a [rollout plan](/handbook/engineering/workflow/development-processes/rollout-plans). You might additionally need to consider creating a one-off process for those types of changes, such as:
 
-- [Creating a rollout plan procedure](/handbook/engineering/development/processes/rollout-plans)
+- [Creating a rollout plan procedure](/handbook/engineering/workflow/development-processes/rollout-plans)
   - Consider how to reduce the risk in your rollout plan
   - Document how to monitor the rollout while in progress
   - Describe the metrics you will use to determine the success of the rollout

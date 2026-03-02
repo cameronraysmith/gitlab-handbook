@@ -48,7 +48,7 @@ Work in the 40% time budget should be coordinated and prioritized by the Enginee
 
 ### Engineering Innovation
 
-Engineering Innovation is a new process geared toward individual or small-team collaboration that encourages engineers to explore new ideas and Proof-of-Concepts. These projects are typically lean, time-boxed, iterative, and designed to validate whether an idea has the potential to evolve into a viable experimental feature or product.  See the [Innovation at GitLab Guide](./engineering-innovation.md).
+Engineering Innovation is a new process geared toward individual or small-team collaboration that encourages engineers to explore new ideas and Proof-of-Concepts. These projects are typically lean, time-boxed, iterative, and designed to validate whether an idea has the potential to evolve into a viable experimental feature or product.  See the [Innovation at GitLab Guide](./workflow/engineering-innovation.md).
 
 ### Technical Roadmaps
 
@@ -204,32 +204,36 @@ There are five departments within the Engineering Division:
 ## Other Related Pages
 
 - [CTO Leadership Team](/handbook/engineering/cto-leadership-team/)
-- [Strategic Priority Codes](/handbook/engineering/strategic-priority-codes/)
 - [Database Engineering](/handbook/engineering/development/database/)
 - [Development Principles](/handbook/engineering/development/principles/)
-- [Engineering Automation](/handbook/engineering/automation/)
 - [Engineering Metrics](/handbook/product/groups/product-analysis/engineering/dashboards/)
 - [Engineering READMEs](/handbook/engineering/readmes/)
 - [Frequently Used Projects](/handbook/engineering/projects/)
 - [GitLab Innovation Program](/handbook/legal/patent-program/), managed by the GitLab Legal Team
-- [Hiring](/handbook/engineering/hiring/)
 - [Mentorship](/handbook/people-group/learning-and-development/mentor/)
 - [Pajamas Design System](/handbook/product/ux/pajamas-design-system/)
 - [R&D Tax Credit Applications](/handbook/engineering/tax-credits)
 
 ### Workflows
 
-- [Developer onboarding](/handbook/engineering/developer-onboarding/)
-- [Engineering Demo Process](/handbook/engineering/demos/)
 - [Engineering Workflow](/handbook/engineering/workflow/)
   - [Code Review](/handbook/engineering/workflow/code-review/)
   - [Security Issues](/handbook/engineering/workflow/#security-issues)
   - [Architecture Design](/handbook/engineering/architecture/workflow/)
-- [GitLab Repositories](/handbook/engineering/gitlab-repositories/)
+  - [Root Cause Analysis](/handbook/engineering/workflow/root-cause-analysis/)
+  - [Strategic Priority Codes](/handbook/engineering/workflow/strategic-priority-codes/)
+  - [Automation](/handbook/engineering/workflow/automation/)
+  - [GitLab Repositories](/handbook/engineering/workflow/gitlab-repositories/)
+  - [Hiring](/handbook/engineering/workflow/hiring/)
+  - [Demos](/handbook/engineering/workflow/demos/)
+  - [Cross-Functional Prioritization](/handbook/engineering/workflow/cross-functional-prioritization/)
+  - [Developer Onboarding](/handbook/engineering/workflow/developer-onboarding/)
+  - [Engineering Communication](/handbook/engineering/workflow/engineering-comms/)
+  - [Development Processes](/handbook/engineering/workflow/development-processes/)
+  - [Development Onboarding](/handbook/engineering/workflow/development-onboarding/)
 - [Issue Triage Policies](/handbook/product-development/how-we-work/issue-triage/)
 - [Contributing to Go projects](https://docs.gitlab.com/ee/development/go_guide/index.html)
 - [Wider Community Merge Request Triage Policies](/handbook/engineering/infrastructure/engineering-productivity/merge-request-triage/)
-- [Root Cause Analysis](/handbook/engineering/root-cause-analysis/)
 - [Unplanned Critical Patch releases](/handbook/engineering/releases/patch-releases/#patch-release-types)
 - [Incident Management](/handbook/engineering/infrastructure-platforms/incident-management/)
 
@@ -250,7 +254,7 @@ There are five departments within the Engineering Division:
 
 ### Cross-Functional Prioritization
 
-See the [Cross-Functional Prioritization page](/handbook/engineering/cross-functional-prioritization) for more information.
+See the [Cross-Functional Prioritization page](/handbook/engineering/workflow/cross-functional-prioritization) for more information.
 
 ### SaaS Availability Weekly Standup
 

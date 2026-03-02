@@ -1,6 +1,8 @@
 ---
 title: "Developer Onboarding"
 description: "Awesome! You're about to become a GitLab developer! Here you'll find everything you need to start developing."
+aliases:
+  - /handbook/engineering/workflow/developer-onboarding/
 ---
 
 Awesome! You're about to become a GitLab developer!

@@ -88,8 +88,8 @@
 
 ^[engineering]
 /content/handbook/engineering/ @bill_staples
-/content/handbook/engineering/cross-functional-prioritization.md @bill_staples
-/content/handbook/engineering/developer-onboarding.md @jeromezng @timzallmann
+/content/handbook/engineering/workflow/cross-functional-prioritization.md @bill_staples
+/content/handbook/engineering/workflow/developer-onboarding.md @jeromezng @timzallmann
 /content/handbook/engineering/open-source/ @rymai @nick_vh @bill_staples
 /content/handbook/engineering/on-call.md @jscarborough @marin @fviegas @rnienaber @bill_staples
 /content/handbook/engineering/performance.md @timzallmann
@@ -136,7 +136,7 @@
 /content/handbook/engineering/development/fulfillment/provision.md @ppalanikumar @jeromezng
 /content/handbook/engineering/development/fulfillment/utilization/ @jameslopez @courtmeddaugh
 /content/handbook/engineering/development/growth/ @jeromezng
-/content/handbook/engineering/development/processes/infra-dev-escalation/ @jameslopez
+/content/handbook/engineering/workflow/development-processes/infra-dev-escalation/ @jameslopez
 /content/handbook/engineering/development/sec/ @rvider @mmishaev @maw
 /content/handbook/engineering/development/sec/software-supply-chain-security/ @adil.farrukh @ajaythomasinc @nrosandich @mmishaev
 /content/handbook/engineering/development/sec/software-supply-chain-security/anti-abuse.md @jayswain
@@ -202,7 +202,7 @@
 /content/handbook/engineering/gitlab-com/policies/ @marin @bill_staples
 
 ^[Eng-Developer-Experience-department]
-/content/handbook/engineering/automation.md @rymai @marin
+/content/handbook/engineering/workflow/automation.md @rymai @marin
 /content/handbook/engineering/infrastructure-platforms/developer-experience/onboarding.md @pjphillips @mgamea @marin @amyphillips @ndenisenko
 /content/handbook/engineering/infrastructure-platforms/developer-experience/development-analytics/ @pjphillips
 /content/handbook/engineering/infrastructure-platforms/developer-experience/development-tooling/ @mgamea

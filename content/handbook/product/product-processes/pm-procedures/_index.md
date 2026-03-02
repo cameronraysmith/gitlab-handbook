@@ -138,7 +138,7 @@ In addition to making the appropriate changes listed above to ensure that the ca
 
 ### Rapid Action
 
-**Note: The Rapid Action process has been replaced by the [Strategic Priority Codes](/handbook/engineering/strategic-priority-codes/) framework for critical situations requiring immediate attention from various stakeholders across the Engineering Division.**
+**Note: The Rapid Action process has been replaced by the [Strategic Priority Codes](/handbook/engineering/workflow/strategic-priority-codes/) framework for critical situations requiring immediate attention from various stakeholders across the Engineering Division.**
 
 ### Borrow
 

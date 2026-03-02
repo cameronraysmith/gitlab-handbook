@@ -55,7 +55,7 @@ Any engineer on the team can work on the issues contained in the Epic, as self-a
 
 ## Team Milestone Planning Process
 
-Custom Models follows the [Product Development Flow](/handbook/product-development/how-we-work/product-development-flow/) and [Cross Functional Prioritization](/handbook/engineering/cross-functional-prioritization/). The team uses a planning issue and boards to manage the planning process. [Planning automation](https://gitlab.com/gitlab-org/ai-powered/custom-models/custom-models/-/blob/main/doc/planning/index.md) scripts are available to make this process easier.
+Custom Models follows the [Product Development Flow](/handbook/product-development/how-we-work/product-development-flow/) and [Cross Functional Prioritization](/handbook/engineering/workflow/cross-functional-prioritization/). The team uses a planning issue and boards to manage the planning process. [Planning automation](https://gitlab.com/gitlab-org/ai-powered/custom-models/custom-models/-/blob/main/doc/planning/index.md) scripts are available to make this process easier.
 [Planning issues](https://gitlab.com/groups/gitlab-org/-/epics/13440) for each milestone are created by the PM and are used to coordinate upcoming work between the PM, EM and stable counterparts.
 
 During each milestone, planning is completed for the next milestone. The following activities are undertaken:

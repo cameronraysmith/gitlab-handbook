@@ -50,7 +50,7 @@ The following resources provide guidance for common development patterns across 
 
 Keeping our projects organized is very important for productivity and maintainability.
 
-- To setup a new project we follow the [company-wide Engineering guidelines](/handbook/engineering/gitlab-repositories/).
+- To setup a new project we follow the [company-wide Engineering guidelines](/handbook/engineering/workflow/gitlab-repositories/).
 - Sec projects should be organized into one of
   - [https://gitlab.com/gitlab-org/secure](https://gitlab.com/gitlab-org/secure)
   - [https://gitlab.com/gitlab-org/software-supply-chain-security](https://gitlab.com/gitlab-org/software-supply-chain-security)

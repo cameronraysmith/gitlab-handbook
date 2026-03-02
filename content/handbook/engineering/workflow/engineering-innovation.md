@@ -1,5 +1,7 @@
 ---
 title: "Innovation at GitLab"
+aliases:
+  - /handbook/engineering/engineering-innovation/
 ---
 
 This guide serves as a comprehensive handbook for GitLab team members (engineers, product managers, and designers) who want to create innovations (proofs-of-concept) and share them internally—and eventually, with the public—in a transparent and collaborative way.
@@ -147,11 +149,11 @@ Within the Epic, create the following issues:
 
 ### Step 4: Consider Confidentiality
 
-- **Public by Default:** In alignment with GitLab's [Public by Default](../values/_index.md#public-by-default) value, innovations should be public from the start if possible. This promotes:
+- **Public by Default:** In alignment with GitLab's [Public by Default](/handbook/values/#public-by-default) value, innovations should be public from the start if possible. This promotes:
   - Enhanced trust and transparency with our community
   - Potential community collaboration opportunities
 
-- **Review Confidentiality Guidelines:** Before making your innovation public, review the [Confidentiality Levels](../communication/confidentiality-levels.md#not-public) guidelines to determine if your innovation contains any sensitive information that should not be public, such as:
+- **Review Confidentiality Guidelines:** Before making your innovation public, review the [Confidentiality Levels](/handbook/communication/confidentiality-levels/#not-public) guidelines to determine if your innovation contains any sensitive information that should not be public, such as:
   - Potentially patentable innovations (consult with Legal Team)
   - Strategic initiatives that require temporary confidentiality
 
@@ -175,7 +177,7 @@ Once you have gathered initial feedback and validated the potential of your inno
 
       - If your innovation is [external](#external-innovations) facing, collect input from Product and UX peers.
 
-      - If your innovation involves other product areas, lean into our [short toes](../values/_index.md#short-toes) value by involving the correct teams early on.
+      - If your innovation involves other product areas, lean into our [short toes](/handbook/values/#short-toes) value by involving the correct teams early on.
 
 2. **Share Your Innovation!**
 
@@ -189,9 +191,9 @@ Once you have gathered initial feedback and validated the potential of your inno
 
 4. **If Confidential, Transition The Epic to Public:**
 
-    - In line with GitLab's [Public by Default](../values/_index.md#public-by-default) value, work with the corresponding Product and UX team to make your innovation public as soon as possible once you've validated its potential. If your innovation contains potentially patentable information, work with your manager and the Legal Team to see if it meets [patent requirements](../legal/patent-program.md#conditions-of-participation).
+    - In line with GitLab's [Public by Default](/handbook/values/#public-by-default) value, work with the corresponding Product and UX team to make your innovation public as soon as possible once you've validated its potential. If your innovation contains potentially patentable information, work with your manager and the Legal Team to see if it meets [patent requirements](/handbook/legal/patent-program/#conditions-of-participation).
 
-    - Ensure the transition aligns with GitLab's Company Strategy and [Values](../values/), and collaborate with Product and UX when publicly communicating the innovation.
+    - Ensure the transition aligns with GitLab's Company Strategy and [Values](/handbook/values/), and collaborate with Product and UX when publicly communicating the innovation.
 
 ## Completing the Innovation process
 
@@ -206,11 +208,11 @@ An innovation can be closed out in a few ways:
 
 ## Additional Resources
 
-- **GitLab Engineering Handbook:** Refer to the [GitLab Engineering Handbook](../_index.md) for further context on engineering best practices and standards.
+- **GitLab Engineering Handbook:** Refer to the [GitLab Engineering Handbook](/handbook/engineering/) for further context on engineering best practices and standards.
 
-- **GitLab Values:** Understand more about our core principles in the [GitLab Values](../values/_index.md) page.
+- **GitLab Values:** Understand more about our core principles in the [GitLab Values](/handbook/values/) page.
 
-- **Architecture Design Workflow:** Architectural innovation usually follows our [Architecture Design Workflow](./architecture/workflow/index.md)
+- **Architecture Design Workflow:** Architectural innovation usually follows our [Architecture Design Workflow](/handbook/engineering/architecture/workflow/)
 
 ---
 

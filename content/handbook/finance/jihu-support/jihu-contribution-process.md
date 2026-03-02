@@ -39,7 +39,7 @@ Example upstream planning issue: TBD
 Bigger product feature contributions should follow GitLab
 [iteration strategies](/handbook/product/product-processes/#iteration-strategies).
 
-[Iteration training](/handbook/engineering/development/onboarding/manager/#iteration-training) is available to coach on GitLab's value of iteration. This can be helpful to understand the expectations of GitLab product teams for feature iteration.
+[Iteration training](/handbook/engineering/workflow/development-onboarding/manager/#iteration-training) is available to coach on GitLab's value of iteration. This can be helpful to understand the expectations of GitLab product teams for feature iteration.
 
 Not every features can follow the same strategy, but the first strategy we
 try should be [crafting the minimal valuable change](/handbook/product/product-processes/#writing-about-features), and for creating

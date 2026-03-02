@@ -94,7 +94,7 @@ If a broken `master` is blocking your team before auto-escalation (such as creat
 
 1. See if there is a non-resolved [broken `master` incident](https://gitlab.com/gitlab-org/quality/engineering-productivity/master-broken-incidents/-/issues) with a DRI assigned and check discussions there.
 1. Check discussions on the failure notification in the triage DRI's group Slack channel to see if anyone is investigating the incident you are looking at. See [Triage broken master](#triage-broken-master) for information on who the triage DRI is.
-1. If there is not a clear DRI or action to resolve, use the [dev escalation](/handbook/engineering/development/processes/infra-dev-escalation/process/) process to solicit help in the broken `master` incident.
+1. If there is not a clear DRI or action to resolve, use the [dev escalation](/handbook/engineering/workflow/development-processes/infra-dev-escalation/process/) process to solicit help in the broken `master` incident.
 
 **Note:** Stable branch failures follow the same process as described here, but incidents are tracked in [gitlab-org/release/tasks](https://gitlab.com/gitlab-org/release/tasks). See [stable branches documentation](/handbook/engineering/releases/stable_branches/#broken-stable-branches) for details.
 
@@ -549,8 +549,8 @@ All other important dates for a milestone are relative to the release date:
   - Draft of the issues that will be included in the next release (released next month).
   - Start capacity and technical discussions with engineering/UX.
   - Assess error budgets to determine feature/reliability balance.
-  - Development engineering manager provides product manager with prioritization input for `~type::maintenance` issues per [cross-functional prioritization](/handbook/engineering/cross-functional-prioritization/)
-  - [Quality](/handbook/engineering/cross-functional-prioritization/) provides product manager with prioritization input for `~type::bug` issues per [cross-functional prioritization](/handbook/engineering/cross-functional-prioritization/)
+  - Development engineering manager provides product manager with prioritization input for `~type::maintenance` issues per [cross-functional prioritization](/handbook/engineering/workflow/cross-functional-prioritization/)
+  - [Quality](/handbook/engineering/workflow/cross-functional-prioritization/) provides product manager with prioritization input for `~type::bug` issues per [cross-functional prioritization](/handbook/engineering/workflow/cross-functional-prioritization/)
 - **Monday, 12 days before the milestone begins**:
   - Product manager, taking into consideration prioritization input from development EM, Quality, and UX to create a plan of issues for the upcoming milestone.
   - Release scope is finalized. In-scope issues marked with milestone `%x.y`; label `~deliverable` applied.
@@ -562,7 +562,7 @@ All other important dates for a milestone are relative to the release date:
   - [Company Kickoff](#kickoff) call live streamed.
   - Development on milestone begins.
 - **Monday, 9 days after the milestone begins**:
-  - The development lead for each stage/section coordinates a stage/section level review with the quad [cross-functional dashboard review process](/handbook/engineering/cross-functional-prioritization/#cross-functional-dashboard-reviews). After the stages/section level reviews are complete, the VP of Development coordinates a summary review with the CTO, VP of Product, VP of UX, and VP of Quality.
+  - The development lead for each stage/section coordinates a stage/section level review with the quad [cross-functional dashboard review process](/handbook/product/product-processes/cross-functional-prioritization/#cross-functional-dashboard-reviews). After the stages/section level reviews are complete, the VP of Development coordinates a summary review with the CTO, VP of Product, VP of UX, and VP of Quality.
 - **Wednesday, 11 days after the milestone begins**:
   - GitLab Bot opens [Group Retrospective](/handbook/engineering/management/group-retrospectives/) issue for the current milestone.
 - **Friday, the day the milestone ends**:
@@ -660,7 +660,7 @@ To help with prioritization and decision-making process here, we recommend think
 
 Technical debt is prioritized like [other technical decisions](/handbook/engineering/development/principles/#prioritizing-technical-decisions) in [product groups](/handbook/company/structure/#product-groups) by [product management](/handbook/product/product-processes/cross-functional-prioritization/).
 
-For technical debt which might span, or fall in gaps between groups they should be brought up for a [globally optimized](/handbook/values/#efficiency-for-the-right-group) prioritization in [retrospectives](/handbook/engineering/management/group-retrospectives/) or directly with the appropriate member of the [Product Leadership team](/handbook/product/product-leaders/product-leadership/). Additional avenues for addressing technical debt outside of product groups are [Strategic Priority Codes](/handbook/engineering/strategic-priority-codes/) and [working groups](/handbook/company/working-groups/).
+For technical debt which might span, or fall in gaps between groups they should be brought up for a [globally optimized](/handbook/values/#efficiency-for-the-right-group) prioritization in [retrospectives](/handbook/engineering/management/group-retrospectives/) or directly with the appropriate member of the [Product Leadership team](/handbook/product/product-leaders/product-leadership/). Additional avenues for addressing technical debt outside of product groups are [Strategic Priority Codes](/handbook/engineering/workflow/strategic-priority-codes/) and [working groups](/handbook/company/working-groups/).
 
 ## Deferred UX
 
