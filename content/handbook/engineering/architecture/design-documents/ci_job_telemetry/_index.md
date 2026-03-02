@@ -168,7 +168,7 @@ resilient to future changes.
 | **Parent span ID** | The span ID passed to the Runner in the job payload (`span_parent_id`) so it can attach child spans under the correct job. **Phase 1**: Only present for child pipeline jobs — derived from the bridge job's database ID (`format('%016x', bridge.id)`). Absent for top-level pipeline jobs, where the Runner creates root-level spans. **Phase 2** (Rails integration): Will contain a Rails-generated span ID for all jobs. |
 | **`features.tracing`** | A unified object in the `/api/v4/jobs/request` response that combines feature negotiation and trace context. Its presence signals that telemetry is enabled; it always contains `trace_id` (pipeline) and optionally `span_parent_id` (present only for child pipeline jobs in Phase 1). See [job payload changes](#job-payload-changes). |
 | **`ServiceName`** | The OTEL [service name](https://opentelemetry.io/docs/specs/semconv/resource/#service) resource attribute identifying the emitting component (for example, `gitlab-ci-runner`, `gitlab-ci-job-router`, `gitlab-ci-rails`). Used to filter and route spans into domain-specific Materialized Views. |
-| **Resource attributes** | OTLP resource-level key-value pairs describing the entity producing telemetry (for example, `ci.pipeline.id`, `ci.job.id`, `ci.project.id`). Stored in `otel_traces.ResourceAttributes`. Stable per TracerProvider instance — in this design, per job. |
+| **Resource attributes** | OTLP resource-level key-value pairs describing the entity producing telemetry (for example, `ci.pipeline.id`, `ci.job.id`, `ci.project.id`, `ci.pipeline.source`). Stored in `otel_traces.ResourceAttributes`. Stable per TracerProvider instance — in this design, per job. |
 | **Span attributes** | OTLP span-level key-value pairs describing a specific operation (for example, cache key, artifact name, transfer bytes). Stored in `otel_traces.SpanAttributes` and denormalized into typed columns in `ci_job_telemetry_traces`. |
 | **`traversal_path`** | A denormalized namespace hierarchy key (for example, `0/…/group_id/project_id/`) computed at insert time through a ClickHouse dictionary lookup, enabling efficient org/group/project-level aggregation queries. |
 | **OTEL Collector** | An [OpenTelemetry Collector](https://opentelemetry.io/docs/collector/) instance that receives, processes, and exports spans to ClickHouse. For the MVC, managed by the Observability team; long-term ownership and deployment topology are [open questions](#otel-collector-deployment-and-fan-out). |
@@ -444,7 +444,7 @@ This initiative requires coordination across multiple teams. MVC work items can 
 | Bytes per span (uncompressed) | ~500 | Fixed columns + variable metadata |
 | Compression ratio | ~3x | LZ4 compression |
 | Bytes per span (compressed) | ~170 | After compression |
-| Retention period | 180 days | 6 months |
+| Retention period | 30 days | 1 month (initial; extend only if the value justifies the cost) |
 
 ### Storage calculation
 
@@ -452,20 +452,20 @@ This initiative requires coordination across multiple teams. MVC work items can 
 |--------|-------------|--------|
 | Daily spans | 7.2M jobs × 8 spans | 57.6M spans/day |
 | Daily storage | 57.6M × 170 bytes | ~9.8 GB/day |
-| Total storage | 9.8 GB × 180 days | **~1.8 TB** |
+| Total storage | 9.8 GB × 30 days | **~294 GB** |
 
 ### Cost breakdown
 
 | Component | Estimate | Notes |
 |-----------|----------|-------|
-| ClickHouse storage | ~$40/month | 1.8 TB at $22/TB/month |
+| ClickHouse storage | ~$7/month | 294 GB at $22/TB/month |
 | Ingestion compute | Shared | OTEL Collector (autoscaled) |
 | Query compute | Shared | Existing ClickHouse instance |
 | Data ingress | Free | Runners, OTEL Collector, and ClickHouse all on GCP |
 | Data egress | ~$1/month | 30 GB inter-region at $0.036/GB (dashboard queries) |
 
 Cost assumes CI telemetry shares the [Observability team's ClickHouse instance](https://gitlab.com/gitlab-com/gl-infra/observability/clickhouse-cloud/-/merge_requests/102), so incremental cost is storage and egress only.
-See [pricing calculator](https://clickhouse.com/pricing?plan=enterprise&provider=gcp&region=gcp-us-east1&useCase=observability&hours=24&computeMinSize=8&computeMaxSize=8&replicas=3&storage=1800GB&storageCompressed=true&backupFrequency=24&backupRetention=30&estimateBackup=true&fullBackup=1.8TB&incrementalBackup=18GB&transfers[0][type]=inter-region&transfers[0][value]=30GB&transfers[0][region]=gcp-us-central1) for detailed assumptions (ClickHouse Cloud Enterprise, GCP).
+See [pricing calculator](https://clickhouse.com/pricing?plan=enterprise&provider=gcp&region=gcp-us-east1&useCase=observability&hours=24&computeMinSize=8&computeMaxSize=8&replicas=3&storage=300GB&storageCompressed=true&backupFrequency=24&backupRetention=30&estimateBackup=true&fullBackup=300GB&incrementalBackup=10GB&transfers[0][type]=inter-region&transfers[0][value]=30GB&transfers[0][region]=gcp-us-central1) for detailed assumptions (ClickHouse Cloud Enterprise, GCP).
 
 ## Design and implementation details
 
@@ -758,8 +758,8 @@ Notes:
 - `ResourceAttributes` and `SpanAttributes` use `Map(LowCardinality(String), String)` with bloom filter
   indexes for efficient lookups on arbitrary attributes.
 - `Duration` is in nanoseconds (UInt64), following the OTLP convention.
-- 30-day TTL follows the ClickStack default. Domain-specific Materialized Views (such as `ci_job_telemetry_traces`)
-  define their own longer retention as needed.
+- 30-day TTL follows the ClickStack default. Both `otel_traces` and `ci_job_telemetry_traces` use 30-day
+  retention initially.
 - ORDER BY starts with `ServiceName` to enable efficient filtering by service — this is critical for
   the Materialized View to process only CI-related spans efficiently.
 
@@ -772,6 +772,7 @@ typed columns optimized for CI-specific queries:
 CREATE TABLE ci_job_telemetry_traces
 (
     pipeline_id UInt64 CODEC(DoubleDelta, LZ4) DEFAULT 0,
+    pipeline_source LowCardinality(String) DEFAULT '',
     build_id UInt64 CODEC(DoubleDelta, LZ4) DEFAULT 0,
     project_id UInt64 CODEC(DoubleDelta, LZ4) DEFAULT 0,
     runner_id UInt64 CODEC(DoubleDelta, LZ4) DEFAULT 0,
@@ -799,7 +800,7 @@ CREATE TABLE ci_job_telemetry_traces
 ENGINE = MergeTree
 PARTITION BY toDate(start_time)
 ORDER BY (traversal_path, build_id, span_name, start_time)
-TTL toDate(start_time) + toIntervalDay(180)
+TTL toDate(start_time) + toIntervalDay(30)
 SETTINGS index_granularity = 8192, ttl_only_drop_parts = 1;
 ```
 
@@ -810,6 +811,7 @@ AS SELECT
     -- Extract CI-specific resource attributes into typed columns for efficient querying.
     -- Map values are strings; toUInt64OrZero/toUInt8OrZero coerce to native types.
     toUInt64OrZero(ResourceAttributes['ci.pipeline.id']) AS pipeline_id,
+    ResourceAttributes['ci.pipeline.source'] AS pipeline_source,
     toUInt64OrZero(ResourceAttributes['ci.job.id']) AS build_id,
     toUInt64OrZero(ResourceAttributes['ci.project.id']) AS project_id,
     toUInt64OrZero(ResourceAttributes['ci.runner.id']) AS runner_id,
@@ -890,7 +892,7 @@ Notes:
 - `traversal_path` is first in ORDER BY to optimize queries filtering by project or namespace hierarchy.
 - End time can be computed as `start_time + duration_ns` when needed; storing only `start_time` reduces storage.
 - `duration_ns` is materialized for efficient filtering and aggregation without computing from timestamps.
-- 180-day TTL matches existing time spans available in the GitLab dashboards.
+- 30-day initial retention (see [Cost Estimation](#cost-estimation-gitlabcom) for rationale).
 - Compression codecs on `ci_job_telemetry_traces` are based on [preliminary research](https://gitlab.com/gitlab-org/analytics-section/siphon/-/issues/172) and should be validated with representative data before table creation.
 
 #### Span hierarchy
@@ -991,6 +993,7 @@ Each streamed span results in a ClickHouse row.
     "resource": {
       "attributes": [
         { "key": "ci.pipeline.id", "value": { "intValue": "12345" } },
+        { "key": "ci.pipeline.source", "value": { "stringValue": "push" } },
         { "key": "ci.job.id", "value": { "intValue": "67890" } },
         { "key": "ci.project.id", "value": { "intValue": "11111" } },
         { "key": "ci.runner.id", "value": { "intValue": "1001" } },
@@ -1069,7 +1072,7 @@ VALUES
    '00000000000000000000000000003039', 'EEE19B7EC3C1B174', 'DDD19B7EC3C1B173',
    'restore_cache', 'SPAN_KIND_INTERNAL',
     'gitlab-ci-runner',
-     {'ci.pipeline.id': '12345', 'ci.job.id': '67890', 'ci.project.id': '11111', 'ci.runner.id': '1001', 'ci.runner_manager.system_xid': 'r_vMRp4ZzJkLy2'},
+     {'ci.pipeline.id': '12345', 'ci.pipeline.source': 'push', 'ci.job.id': '67890', 'ci.project.id': '11111', 'ci.runner.id': '1001', 'ci.runner_manager.system_xid': 'r_vMRp4ZzJkLy2'},
    'gitlab-runner', {'ci.resource.type': 'cache', 'ci.resource.key': 'ruby-gems-a1b2c3d4', 'ci.resource.operation': 'restore', 'ci.resource.hit': 'true', 'ci.network.rx_bytes': '52428800'},
    3200000000, 'STATUS_CODE_OK', ''),
   -- ... (additional spans follow the same pattern)
@@ -1345,6 +1348,9 @@ intelligent filtering based on trace outcomes:
 1. Collect a baseline sample (1–10%) of all executions for general visibility
 1. **Always retain** traces for jobs that failed during setup, or took abnormally long to start
 1. **Always retain** traces with error spans (failed artifact uploads, cache misses on critical paths)
+1. **Sample by pipeline source**: Use `ci.pipeline.source` as a sampling dimension — for example, retain
+   all traces from `merge_request_event` pipelines (high signal) while sampling `schedule`-triggered
+   pipelines at a lower rate
 1. Drop routine, healthy traces above the baseline to manage storage costs
 
 Tail sampling requires the
@@ -1399,6 +1405,31 @@ This section analyzes security considerations for the telemetry endpoint.
 - Span names validated against known function types (built-in Runner functions and registered CI Functions)
 - Metadata field validation (type checking, length limits)
 - ClickHouse Exporter handles type conversion and escaping during batch insertion
+
+#### T2b: Untrusted self-hosted runner data
+
+**Threat**: Self-hosted runners are untrusted data sources — operators can fabricate or corrupt
+spans, potentially polluting telemetry data across pipelines or tenants.
+
+**Design decision**: The authentication gateway performs **trace_id validation** on every span:
+the Rails auth endpoint returns the expected `trace_id` for the authenticated job, and the
+gateway rejects any span whose `trace_id` does not match. This prevents cross-pipeline and
+cross-tenant data pollution. The gateway does **not** validate `span_parent_id` relationships
+because spans arrive incrementally in near-real-time — child spans may arrive before parents,
+and the gateway has no visibility into the full span tree. `span_parent_id` correctness is the
+runner operator's responsibility and only affects their own data quality.
+
+**Mitigations**:
+
+- Gateway validates `trace_id` on every span against the expected value for the authenticated job
+- Customers corrupting their own trace data only affect their own project's data
+  (no cross-tenant impact due to `trace_id` scoping to pipeline ID + project isolation)
+- Strict schema validation and span size/count limits (see T2, T3) apply regardless of trust level
+
+**Alternative considered and rejected** (Rails-mediated span generation): Runner sends raw JSON
+to Rails, Rails validates and generates OTLP spans. Rejected because: (a) unacceptable Rails
+load at scale, and (b) Rails becomes a single point of failure — any Rails downtime causes
+span loss, defeating the near-real-time ingestion goal.
 
 #### T3: Denial of service through excessive streaming
 
@@ -1917,12 +1948,21 @@ self-managed runners reporting to GitLab.com and for Self-Managed/Dedicated
 instances (Phase 2, [Beyond GitLab.com](#workstream-beyond-gitlabcom-hosted-runners) workstream). This is the long-term standard authentication mechanism for all
 deployments, replacing the MVC's interim OIDC/workload identity shortcut once proven at scale.
 
-**Authentication flow (self-managed)**:
+The gateway must be **completely transparent** — it validates and forwards OTLP requests but
+does **not transform** the data. This ensures self-managed runners can alternatively point at
+other OTEL-compatible targets (BYO destinations) without the gateway interfering with the
+data format. See [T2b: Untrusted self-hosted runner data](#t2b-untrusted-self-hosted-runner-data)
+for the data trust model.
+
+**Authentication and validation flow (self-managed)**:
 
 1. Component includes runner token and job token in OTLP request headers
 1. Auth gateway validates tokens against Rails internal endpoint
-1. On success, gateway forwards the OTLP request to the backend (OTEL Collector or ClickStack)
-1. On failure, gateway returns `401 Unauthorized`
+1. Rails returns the expected `trace_id` for the authenticated job
+1. Gateway validates that every span in the OTLP request carries the expected `trace_id`
+   (prevents cross-pipeline/cross-tenant data pollution — see [T2b](#t2b-untrusted-self-hosted-runner-data))
+1. On success, gateway forwards the unmodified OTLP request to the backend (OTEL Collector or ClickStack)
+1. On failure, gateway returns `401 Unauthorized` (bad tokens) or `400 Bad Request` (trace_id mismatch)
 
 **Rails auth endpoint specification**
 ([discussion](https://gitlab.com/gitlab-org/gitlab/-/issues/589219#note_3070330639)):
@@ -1933,8 +1973,10 @@ deployments, replacing the MVC's interim OIDC/workload identity shortcut once pr
   - Job token header (JWT format — CI platform is migrating from
      `ci_builds.token_encrypted` to JWTs). Job ID is extracted from the JWT payload.
 - **Response**:
-  - `204 No Content` on success, with `Cache-Control: private, max-age=<seconds>` header
-     indicating how long the gateway can cache the authentication result for this token pair
+  - `200 OK` on success, with JSON body `{ "trace_id": "<expected_trace_id>" }` and
+     `Cache-Control: private, max-age=<seconds>` header indicating how long the gateway can
+     cache the authentication result for this token pair. The `trace_id` is used by the gateway
+     to validate that all spans in subsequent OTLP requests belong to the authenticated job's pipeline.
   - `401 Unauthorized` if tokens are invalid or job was not executed by this runner
 - **Validation**: Decode the job JWT, verify the job was/is being executed by the runner identified by the
   runner token.
@@ -2069,6 +2111,30 @@ This would enable:
 - **Cross-signal queries**: "Show me logs for all failed `upload_artifacts` spans in this project"
 
 This correlation is a natural extension once CI job logs are ingested into an OTLP-compatible system.
+
+## Risks
+
+### Data ingestion volume
+
+Scale is the primary risk for this system. Previous attempts at similar-scale telemetry at GitLab
+have failed due to data ingestion volume. At 7.2M jobs/day with ~8 spans each, the system must
+handle ~57.6M span inserts/day (~670 spans/second sustained, with peak bursts significantly higher).
+
+**Mitigations already in the design**:
+
+- **Conservative sampling**: Start at ~10% (MVC), ramp up only after validating the pipeline handles the load
+- **Phased rollout**: GitLab.com hosted runners first, then self-managed — each phase validates scale before expanding
+- **Short retention**: 30-day TTL limits storage accumulation
+- **OTEL Collector batching**: The Collector batches inserts to ClickHouse, smoothing burst traffic
+- **ClickHouse compression**: ~3x compression ratio keeps storage costs manageable
+- **Head-based sampling (MVC)**: Sampling decisions happen at the client (Runner/LabKit), preventing the Collector from being overwhelmed
+
+**Monitoring required during rollout**:
+
+- Ingestion rate vs Collector throughput capacity
+- ClickHouse insert latency and merge queue depth
+- Storage growth rate vs projected estimates
+- Collector memory usage (especially if tail sampling is introduced)
 
 ## Design Decisions
 
