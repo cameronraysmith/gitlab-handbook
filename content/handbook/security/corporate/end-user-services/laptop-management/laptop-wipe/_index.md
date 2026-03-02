@@ -22,3 +22,4 @@ Laptops must be wiped with [Jamf](/handbook/security/corporate/systems/jamf) for
 | AMER   | Alex Krusiec       | [Schedule a wipe](https://calendar.app.google/xsTHAQWxHmT3tpr86) |
 | AMER   | Jeff Ford          | [Schedule a wipe](https://calendar.app.google/Qc1wwN94q6RqEyGL9) |
 | AMER   | Mic Rohr           | [Schedule a wipe](https://calendar.app.google/QrBCkxhvAxkhA36M8) |
+| AMER   | Nitin Kumar Garg   | [Schedule a wipe](https://calendar.app.google/iWgex5oSdMVbpbTs9) |
