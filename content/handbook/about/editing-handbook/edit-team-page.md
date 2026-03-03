@@ -158,8 +158,7 @@ For more information on setting the `Export Name/Location to Team Page?` opt-in 
 
 Once the MR is created, and you have a passing pipeline:
 
-1. Look for the "View app" button in the pipeline widget on the "Overview" tab of the MR.
-1. If the "View app" button does not take you to the correct page, manually visit the URL.
+1. Look for the "View app" button in the pipeline widget on the "Overview" tab of the MR, which will provide you with the review app link. Add `company/team/` to the end of it.
    - For example, use the domain of the review app `https://your-branch.about.gitlab-review.app/` and add `company/team/` to form `https://your-branch.about.gitlab-review.app/company/team/` to preview your team page changes.
 1. If you make changes, ensure that the latest pipeline has passed before you look at the preview. Otherwise, the latest changes will not be present.
 
