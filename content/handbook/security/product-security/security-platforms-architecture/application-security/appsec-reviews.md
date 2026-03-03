@@ -85,24 +85,6 @@ risk, gives us a better
 understanding of the threat model of the given feature, and allows us to proactively
 mitigate vulnerabilities.
 
-## Roles & Responsibilities
-
-### Teams
-
-The team owning the feature should proactively involve the Stable Counterpart in
-Epics, Issues, and/or MRs which might require a review or their attention. This is primarily the responsibility of the team's Engineering Manager(s) and the Engineer(s) working on the Issue / MR. Ideal trigger points (in order of preference) are when the Epic/Issue/MR is created/updated, when an engineering proposal is updated, or when an engineer is working on the MR.
-
-Teams should have a bias towards involving the Stable Counterpart, to prevent potential
-security-sensitive changes from being overlooked.
-
-### Stable Counterparts
-
-One of the goals of the [stable counterpart](/handbook/security/product-security/security-platforms-architecture/application-security/stable-counterparts/) is to help identify features that
-need security review in the area to which they are assigned. Each week Stable Counterparts should
- review Issue boards and recorded weekly team meetings as part of this.
-
-An Application Security team member is on rotation each week to triage Application Security Reviews.
-
 ## What Should Be Reviewed?
 
 The application security review queue is a priority queue of application
@@ -173,12 +155,12 @@ threat modeling is further defined in its [own handbook page](runbooks/threat-mo
 ### Quantifying interactions
 
 The engineering team has created multiple labels with the purpose of quantifying
-interactions done by stable counterparts and tracking the status of these interactions.
-Stable counterparts should add the right label depending on the status of the interaction
+interactions done by application security team members and tracking the status of these interactions.
+Application security team members should add the right label depending on the status of the interaction
 following the conditions below:
 
 - `~sec-planning::in-progress`: The issue or MR is under review.
-- `~sec-planning::pending-followup`: Stable counterpart expects to follow up on the review.
+- `~sec-planning::pending-followup`: Application security expects to follow up on the review.
 - `~sec-planning::complete`: Review finished with comments.
 - `~sec-planning::no-action`: Review completed and no action required.
 

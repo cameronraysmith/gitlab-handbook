@@ -54,7 +54,6 @@ The following members of other functional teams are our stable counterparts:
 | Technical Writing | {{< member-by-name "Uma Chandran" >}}                                                |
 | UX                | TBD                                                                                  |
 | Support           | [TBD](/handbook/support/support-stable-counterparts/)                                |
-| AppSec            | [TBD](/handbook/security/product-security/security-platforms-architecture/application-security/stable-counterparts/) |
 
 ## How We Work
 

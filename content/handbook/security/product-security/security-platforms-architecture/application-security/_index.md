@@ -71,7 +71,6 @@ Review our [team organization](appsec-organization.md) to understand how we plan
 
 Team members can reach the AppSec team by:
 
-- Finding your Stable Counterpart on the [Product sections, stages, groups, and categories](/handbook/product/categories/) page
 - Mentioning `@gitlab-com/gl-security/product-security/appsec` on GitLab
 - Submit an issue in the [AppSec Team repository](https://gitlab.com/gitlab-com/gl-security/product-security/appsec/appsec-team/-/issues)
 - Asking in `#security_help` or mentioning `@appsec-team` on Slack
@@ -124,7 +123,7 @@ Please see the [Application Security Job Family page](/job-families/security/app
 - [Security issue board that tracks ongoing issues (hackerone and others)](https://gitlab.com/groups/gitlab-org/-/boards/1216545?label_name[]=security)
 - [The latest releases](https://gitlab.com/gitlab-org/gitlab/-/tags)
 - [Overview of a project member permissions](https://gitlab.com/help/user/permissions)
-- [The DevOps stages and their different groups](/handbook/product/categories/). This page contains information on the development teams, their areas of focus, and their team members as well as the AppSec stable counterparts. It is used to assign issues to the stable counterparts.
+- [The DevOps stages and their different groups](/handbook/product/categories/). This page contains information on the development teams, their areas of focus, and their team members.
 - [The product features listed by groups that own them](/handbook/product/categories/features/)
 - [List of merged security issues in `gitlab-org`](https://gitlab.com/groups/gitlab-org/-/merge_requests?scope=all&state=merged&label_name[]=security&milestone_title=%23upcoming). **Note:** It can include results from the security mirror `gitlab-org/security/`.
 - [Application Security KPIs & Other Metrics Dashboard (internal)](https://10az.online.tableau.com/#/site/gitlab/views/appsectest2rawdata/AppSec-ApplicationandContainerVulnerabilityDashboard?:iid=4), including Embedded KPIs which can be filtered by section, stage, or group.
@@ -133,7 +132,6 @@ The list above is not exhaustive and is subject to be modified as our processes 
 
 ## Key resources
 
-- [Application Security Stable Counterparts](/handbook/security/product-security/security-platforms-architecture/application-security/stable-counterparts/)
 - [Application Security Reviews](/handbook/security/product-security/security-platforms-architecture/application-security/appsec-reviews/)
 - [Root Cause Analysis for Critical Vulnerabilities](/handbook/security/root-cause-analysis)
 - [Application Security Engineer Runbooks index](runbooks)
