@@ -505,53 +505,65 @@ For information regarding Brand support, please visit the [Brand Design Handbook
 
 ### AMER Regional Marketing Swag
 
-The AMER Regional Marketing team utilizes GitLab's swag and fulfillment vendor [Brilliant](https://www.brilliantmade.com/) for all of our swag and event asset requirements. Brilliant is available to produce, ship, and store swag and event assets. Please do not order swag from any other vendor unless prior approval from Brand and procurement has been obtained.
+The AMER Regional Marketing team utilizes GitLab's swag and fulfillment vendor [Boundless](https://www.boundlessnetwork.com/) for all of our swag and event asset requirements. Boundless is available to produce, ship, and store swag and event assets. Please do not order swag from any other vendor unless prior approval from Brand and procurement has been obtained.
 
-#### Brilliant Store Portal
+#### Boundless Storefront
 
-Regional Marketers are responsible for accessing the [Brilliant store portal](https://app.brilliantmade.com/users/sign_in) utilizing their individual logins to order all swag and assets for their events.
+The Boundless storefront is accessible via Okta. The storefront is where regional marketers can view all inventory and order existing AMER swag and event assets for their events.
 
-##### Brilliant Store Portal Training
+#### Boundless Portal
 
-[**Watch Training Video Here**](https://youtu.be/YRqPeom_H-Q)  *(Note: You must be logged in to GitLab Unfiltered to view)*
+The Boundless portal is accessible via Okta (and is a different Okta tile from the storefront). The portal is where regional marketers can access invoices, order estimates, swag sourcing projects, etc.
 
-#### Brilliant Support
+#### Boundless Admin Site
 
-For Brilliant support, please see email addresses below. For any questions or concerns, please reach out to `@krogel`.
+The [Boundless admin site](https://my.liftoff.shop/inventory) is available for reporting and admin support. If you need access to this site, please reach out to `@krogel`.
 
-- `gitlab@brilliantmade.com` for net-new orders
-- `support@brilliantmade.com` for order/shipping support in North America
-- `international.support@brilliantmade.com` for order/shipping support in EMEA, UK and APJ
+#### Boundless Onboarding and Offboarding
+
+Onboarding and offboarding support is available via [Lumos](/handbook/security/corporate/systems/lumos/ar/).
+
+#### Boundless Support
+
+For new swag inquiries, portal/storefront/admin site support, or general questions, please email both:
+
+Savanah Alpert - salpert@boundlessnetwork.com  
+Joyce Ordiz - jordiz@boundlessnetwork.com  
+
+For urgent requests, please see additional options listed in the [FAQ section](https://gitlab.branded.shop/faq) of the Boundless storefront.
+
+#### Helpful Ordering and Shipping Information
+
+Please see the [FAQ section](https://gitlab.branded.shop/faq) of the Boundless storefront.
 
 #### Specialty Swag Orders, Invoicing, and Brand Approval
 
-- If you would like to order specialty swag for a specific event, please reach out to `gitlab@brilliantmade.com` and provide the following details:
+- If you would like to order specialty swag for a specific event, please reach out to Savanah and Joyce and provide the following details:
   - Item you are looking to source
   - Any links or pictures for reference
   - Budget
   - In-hand ETA
   - Where swag will be shipped (if swag is to be stored in the warehouse, please include `@krogel` on correspondence)
-- PLEASE NOTE: Every new swag order requires a PO number before Brilliant will submit the order to production. Please make sure to build this approval time into your overall timeline!
+- PLEASE NOTE: Every new swag order requires a PO number before Boundless will submit the order to production. Please make sure to build this approval time into your overall timeline!
 
-##### Approval Process through the Brilliant Store Portal
+##### Approval Process through the Boundless Portal
 
-- Brilliant will send the FMM an order estimate through the [Brilliant store portal](/handbook/marketing/field-marketing/#brilliant-store-portal) (FMM will receive an email notification). FMM to go to the order estimate and save the order to PDF and submit a [contract request](/handbook/marketing/field-marketing/#regional-marketing-contract-requests) to the FMC.
+- Boundless will email the FMM an order estimate. The FMM will then submit a [contract request](/handbook/marketing/field-marketing/#regional-marketing-contract-requests) to the FMC.
 - FMC to route the order through the procurement process.
-- Once the PO number is obtained, the FMM will log back into the Brilliant store portal, go to the order estimate, and click `approve`. An additional screen will pop up where the FMM will include the PO number and then submit.
-- Once the order is approved in the store portal, Brilliant will submit the order to the vendor.
+- Once the PO number is obtained, the FMM will email Boundless back with the PO number and confirm the order is ready to submit.
 - All new swag artwork (inlcuding logo placement) will be reviewed and approved by the Brand team.
-  - If the swag item chosen only requires a GitLab logo to be added, Brilliant will provide a proof to the FMM through the store portal (FMM will receive an email notification) and then once approved in the portaly by the FMM, the proof will be sent to the Brand team for final approval (within the Brilliant store portal as well).
+  - If the swag item chosen only requires a GitLab logo to be added, the FMM will submit the proof to the design team in the quarterly design review issue here. `TBD`
   - If the swag item chosen requires a full design, please follow the instructions to submit a design request [here](/handbook/marketing/brand-and-product-marketing/brand/merchandise-handling/#swag-program-owners).
-- Once the order has been shipped, Brilliant will submit the invoice through Coupa directly.
+- Once the order has been shipped, Boundless will submit the invoice through Coupa directly.
 
-#### Store Portal Orders and Shipping Charges
+#### Storefront Orders and Shipping Charges
 
-- Please see the homepage of the [Brilliant store portal](https://app.brilliantmade.com/users/sign_in) for specific ordering instructions and helpful details.
+- Please see the [FAQ section](https://gitlab.branded.shop/faq) of the Boundless storefront for specific ordering instructions and helpful details.
 - General swag items in the store have previously been ordered and paid for in bulk. You are not required to pay for these swag items from your individual budgets. The cost of the swag items are shown to help indicate the level of swag and how much should be utilized.
-- You are required to provide an Allocadia ID and event name for all Brilliant store orders. All charges related to shipping will be associated to your specific campaign and these charges will process through our monthly invoice. When you place your orders through the store, you will be provided a shipping estimate during checkout. If you are returning items, you can estimate the same return shipping and add that total to your forecast.
-  - PLEASE NOTE: Our monthly Brilliant invoice covers all charges for the previous month. Due to our prepaid policy, your shipping charges for the previous month will be reconciled in the following month, so please forecast accordingly. Example - You ship swag in August for an August event. Our August monthly invoice processes in September, so those August shipping charges should be forecasted in September.
+- You are required to provide an Allocadia ID and event name for all Boundless store orders. All charges related to shipping will be associated to your specific campaign and these charges will process through our monthly invoice. When you place your orders through the store, you will be provided a shipping estimate during checkout. If you are returning items, you can estimate the same return shipping and add that total to your forecast.
+  - PLEASE NOTE: Our monthly Boundless invoice covers all charges for the previous month. Due to our prepaid policy, your shipping charges for the previous month will be reconciled in the following month, so please forecast accordingly. Example - You ship swag in August for an August event. Our August monthly invoice processes in September, so those August shipping charges should be forecasted in September.
 - Item quantities are listed in the portal. Please select from the current items in stock for your event. If you need a larger quantity of an item over what is available, you intend to utilize the remaining stock for an item, or you are ordering over 500 pieces of an item, please reach out to `@krogel` for reordering.
-- Please be aware that ordering newly designed swag or placing reorders for existing items requires adequate lead time. Time frames vary greatly based on the items selected, design approval, and availability. General Lead Times: 6-8 weeks to produce a new item and 2-3 weeks to reorder current designs
+- Please be aware that ordering newly designed swag or placing reorders for existing items requires adequate lead time. Time frames vary greatly based on the items selected, design approval, and availability. As an example, the design team has a 4 week SLA for new designs, and custom items can take up to 90 days to produce. If you have a specific due date for an event, please reach out to Boundless and the design team ASAP to obtain an estimate on design, production, and shipping timelines.
 
 #### New swag ideas for bulk orders
 
@@ -563,20 +575,19 @@ Please coordinate with our Regional Marketing PubSec team with regards to swag c
 
 #### Event Assets
 
-Event assets utilized for shows (including backwalls, tablecloths, popup banners, event kits, etc.) are stocked at the Brilliant warehouse and can be ordered for events using the [Brilliant store portal](https://app.brilliantmade.com/users/sign_in). It is also recommended that each Field Marketer keep a separate GitLab tablecloth, popup banner and table runner with them at home for easy access and to be utilized for events.
+Event assets utilized for shows (including backwalls, tablecloths, popup banners, event kits, etc.) are stocked at the Boundless warehouse and can be ordered for events using the Boundless storefront. It is also recommended that each Regional Marketer keep a separate GitLab tablecloth, popup banner and table runner with them at home for easy access and to be utilized for events.
 
 #### Returning Event Assets and Swag
 
-It is the FMM's responsibility to not only ship assets to events, but to also ensure the onsite event DRI ships the items back within **3 days** of the end of the event. Every order placed through the Brilliant portal will include return labels (one return label per box) in a red envelope adhered to the inside flap of the box. The FMM is to make sure the onsite event DRI is aware of the location of the return shipping labels and of their responsibility to ship the items back.
+It is the FMM's responsibility to not only ship assets to events, but to also ensure the onsite event DRI ships the items back within **3 days** of the end of the event. Every order placed through the Boundless portal will include return labels (one return label per box) in a red envelope adhered to the inside flap of the box. The FMM is to make sure the onsite event DRI is aware of the location of the return shipping labels and of their responsibility to ship the items back.
 
-**PLEASE NOTE:** Trash and items not stored in the Brilliant warehouse should not be put in the return shipping boxes (this includes stickers, please see [below](/handbook/marketing/field-marketing/#stickers) for more sticker information). All event assets are to be folded neatly and packed up cleanly and securely in their original boxes. All tool kit items should be returned to the tool kits for future event use. Please do not send small numbers of swag back to the warehouse if the items were bundled, only send full bundles back to the warehouse for restock. Example: If pens come in bundles of ten, please do not send back 2 pens as these cannot be re-bundled. Feel free to keep small quantities of extra swag to give out to customers, if appropriate. Also, only open swag bundles as they are needed so items can be returned if not used. If you have any questions, please contact `@krogel`.
+**PLEASE NOTE:** Trash and items not stored in the Boundless warehouse should not be put in the return shipping boxes (this includes stickers, please see [below](/handbook/marketing/field-marketing/#stickers) for more sticker information). All event assets are to be folded neatly and packed up cleanly and securely in their original boxes. All tool kit items should be returned to the tool kits for future event use. Feel free to keep small quantities of extra swag to give out to customers, if appropriate. If you have any questions, please contact `@krogel`.
 
 #### Warehouse Address
 
-Brilliant Team, c/o GitLab  
-1605 S Waukegan Rd  
-Waukegan, IL 60085  
-415-980-4600  
+A51 / GitLab   
+8985 Lindell Rd.  
+Las Vegas, NV 89139  
 
 #### Stickers
 
@@ -588,7 +599,7 @@ In order to stay environmentally-friendly, we generally do not provide large qua
 
 #### Ordering Items from the GitLab Swag Shop
 
-If you would like to order an item(s) from the [GitLab Swag Shop](https://shop.gitlab.com/) for an event, Please reach out to Betsy Bula and let her know the item(s) you are interested in and the quantity and she will make sure she has enough in stock to spare. Then, please fill out [this Google form](https://docs.google.com/forms/d/e/1FAIpQLSfCeJSeJaafhh4Xxv2fC3mUSMEIWtQSOqy7S9ErwdX0iECk-Q/viewform) for the total $ amount of the item(s) and the Brilliant team will grant you a store credit for the shop. You will use that store credit to pay for the items(s) when you place the order. Please add the total cost for the item(s) to your forecast for the month you place the order and GitLab FP&A will add the cost for the order on the back end in Allocadia in actuals (like any other order) at the end of that month.
+The GitLab Swag Shop is managed by the Brand team and our other swag provider, Brilliant. If you would like to order an item(s) from the [GitLab Swag Shop](https://shop.gitlab.com/) for an event, Please reach out to Betsy Bula and let her know the item(s) you are interested in and the quantity and she will make sure she has enough in stock to spare. Then, please fill out [this Google form](https://docs.google.com/forms/d/e/1FAIpQLSfCeJSeJaafhh4Xxv2fC3mUSMEIWtQSOqy7S9ErwdX0iECk-Q/viewform) for the total $ amount of the item(s) and the Brilliant team will grant you a store credit for the shop. You will use that store credit to pay for the items(s) when you place the order. Please add the total cost for the item(s) to your forecast for the month you place the order and GitLab FP&A will add the cost for the order on the back end in Allocadia in actuals (like any other order) at the end of that month.
 
 **Note:** Order Code = Allocadia line item ID
 
