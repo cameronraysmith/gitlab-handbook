@@ -59,6 +59,7 @@ This process uses an automated workflow to generate rules. This is accomplished 
       1. Israel (notification to the Ministry of Finance required)
       1. Sweden
       1. Spain
+      1. Saudi Arabia
    1. Tax withholding requirements:
       1. Taiwan
       1. Singapore
