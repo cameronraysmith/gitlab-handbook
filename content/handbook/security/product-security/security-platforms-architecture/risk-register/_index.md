@@ -32,7 +32,7 @@ The PSRR tracks systemic weaknesses, inadequate design choices, or functional lo
 
 ## PSRR Issues and Dashboard
 
-You can find this list in the [STORM repository](https://gitlab.com/gitlab-com/gl-security/security-assurance/security-risk-team/storm-risk-register/-/issues/?sort=created_date&state=opened&label_name%5B%5D=Department%3A%3AProduct%20Security&first_page_size=20) (internal), or consult the following boards (internal):
+You can find this list in the [STORM repository](https://gitlab.com/gitlab-com/gl-security/security-assurance/security-risk-team/storm-risk-register/-/work_items?sort=created_date&state=opened&label_name%5B%5D=PSRR&first_page_size=100) (internal), or consult the following boards (internal):
 
 - [Board by workflow](https://gitlab.com/gitlab-com/gl-security/security-assurance/security-risk-team/storm-risk-register/-/boards/9959116) - To transition candidates to VP approved
 - [Board by Department/Section](https://gitlab.com/gitlab-com/gl-security/security-assurance/security-risk-team/storm-risk-register/-/boards/9234872) - Organize by organizational structure
