@@ -19,7 +19,6 @@ Our responsibility includes four of the five Secure Developer Experience (SDX) p
 ## Helpful Quicklinks
 
 - [**Application Security Reviews**](../appsec-reviews.md)
-- [**Application Security Stable Counterparts**](../stable-counterparts.md)
 - [**Threat modeling**](../threat-modeling/_index.md)
 - **Backlog reviews:** When necessary a backlog review can be initiated, please see the [Vulnerability Management Page](../vulnerability-management.md) for more details.
 - [**GitLab AppSec Inventory**](../inventory.md)

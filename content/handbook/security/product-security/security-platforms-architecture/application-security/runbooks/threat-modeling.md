@@ -12,8 +12,7 @@ AppSec wants to encourage teams to create their own threat models, and the team 
 ## Using the `threat model` scoped labels
 
 To assist in the creation of threat models the two labels `~threat model::needed` and `~threat model::done`
-should be used. Whenever a threat model for a particular issue or epic should be created the Appsec stable
-counterpart will apply the `~threat model::needed` label to the epic or issue. The Appsec stable counterpart
+should be used. Whenever a threat model for a particular issue or epic should be created the Appsec team member will apply the `~threat model::needed` label to the epic or issue. The Appsec team member
 will also create a dedicated threat modeling issue in the
 [`threat-models`](https://gitlab.com/gitlab-com/gl-security/product-security/appsec/threat-models/-/issues/new?issuable_template=Threat%20Model)(internal link) project.
 Within the issue the development and the application security team should collaborate on the creation

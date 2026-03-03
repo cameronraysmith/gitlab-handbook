@@ -10,7 +10,6 @@ The [**Application Security Subdepartment**](../../../security-platforms-archite
 ## Helpful Quicklinks for GitLab Engineers
 
 - [**Application Security Reviews**](../appsec-reviews.md)
-- [**Application Security Stable Counterparts**](../stable-counterparts.md)
 - [**Threat modeling**](../threat-modeling/_index.md)
 - **Backlog reviews:** When necessary a backlog review can be initiated, please see the [Vulnerability Management Page](../vulnerability-management.md) for more details.
 - [**GitLab AppSec Inventory**](../inventory.md)
@@ -56,7 +55,7 @@ AppSec team members should add any important information related to the work the
 - [Security issue board that tracks ongoing issues (HackerOne and others)](https://gitlab.com/groups/gitlab-org/-/boards/1216545?label_name[]=security)
 - [The latest releases](https://gitlab.com/gitlab-org/gitlab/-/tags)
 - [Overview of a project member permissions](https://gitlab.com/help/user/permissions)
-- [The DevOps stages and their different groups](/handbook/product/categories/). This page contains information on the development teams, their areas of focus, and their team members as well as the AppSec stable counterparts. It is used to assign issues to the stable counterparts.
+- [The DevOps stages and their different groups](/handbook/product/categories/). This page contains information on the development teams, their areas of focus, and their team members.
 - [The product features listed by groups that own them](/handbook/product/categories/features/)
 - [List of merged security issues in `gitlab-org`](https://gitlab.com/groups/gitlab-org/-/merge_requests?scope=all&state=merged&label_name[]=security&milestone_title=%23upcoming). **Note:** It can include results from the security mirror `gitlab-org/security/`.
 - Application Security KPIs & Other Metrics - [Embedded KPIs which can be filtered by section, stage, or group](https://10az.online.tableau.com/#/site/gitlab/views/appsectest2rawdata/AppSec-ApplicationandContainerVulnerabilityDashboard?:iid=4).
