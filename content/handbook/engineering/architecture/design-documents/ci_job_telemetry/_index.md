@@ -433,7 +433,7 @@ This initiative requires coordination across multiple teams. MVC work items can 
 | Bytes per span (uncompressed) | ~500 | Fixed columns + variable metadata |
 | Compression ratio | ~3x | LZ4 compression |
 | Bytes per span (compressed) | ~170 | After compression |
-| Retention period | 30 days | 1 month (initial; extend only if the value justifies the cost) |
+| Retention period | 30 days (post-MVC) | MVC uses 3-day retention (matching current Observability CH); extend to at least 30 days post-MVC |
 
 ### Storage calculation
 
@@ -511,11 +511,11 @@ a [token-based authentication gateway](#token-based-authentication-gateway) is p
 [Phase 2 (Beyond GitLab.com workstream)](#workstream-beyond-gitlabcom-hosted-runners), replacing the MVC's OIDC shortcut.
 
 NOTE:
-While OIDC/workload identity is the pragmatic choice for the MVC (GitLab.com hosted runners), token-based
-authentication is the standard path for the majority of deployments (self-managed and Dedicated runners).
-Long-term, we should converge on token-based auth as the single authentication mechanism to reduce operational
-complexity and ensure we dogfood the same auth path that customers use. OIDC can be retired once the
-token-based gateway is proven at scale.
+OIDC/workload identity is the MVC authentication approach for GitLab.com hosted runners.
+For self-managed and Dedicated runners, a [token-based authentication gateway](#token-based-authentication-gateway)
+is planned for Phase 2. Once self-managed auth is worked out, we should revisit whether OIDC
+can be kept as a preferred standard rather than replaced by the gateway
+([discussion](https://gitlab.com/gitlab-com/content-sites/handbook/-/merge_requests/17980#note_3128555041)).
 
 **Authentication responsibility by path**:
 
@@ -728,7 +728,7 @@ CREATE TABLE IF NOT EXISTS otel_traces
 ) ENGINE = MergeTree
 PARTITION BY toDate(Timestamp)
 ORDER BY (ServiceName, SpanName, toDateTime(Timestamp))
-TTL toDate(Timestamp) + toIntervalDay(30)
+TTL toDate(Timestamp) + toIntervalDay(3)
 SETTINGS index_granularity = 8192, ttl_only_drop_parts = 1;
 ```
 
@@ -744,7 +744,7 @@ Notes:
 - `ResourceAttributes` and `SpanAttributes` use `Map(LowCardinality(String), String)` with bloom filter
   indexes for efficient lookups on arbitrary attributes.
 - `Duration` is in nanoseconds (UInt64), following the OTLP convention.
-- 30-day TTL follows the ClickStack default. Both `otel_traces` and `ci_job_telemetry_traces` use 30-day
+- 3-day TTL matches the current Observability CH retention. Both `otel_traces` and `ci_job_telemetry_traces` use 3-day
   retention initially.
 - ORDER BY starts with `ServiceName` to enable efficient filtering by service — this is critical for
   the Materialized View to process only CI-related spans efficiently.
@@ -786,7 +786,7 @@ CREATE TABLE ci_job_telemetry_traces
 ENGINE = MergeTree
 PARTITION BY toDate(start_time)
 ORDER BY (traversal_path, build_id, span_name, start_time)
-TTL toDate(start_time) + toIntervalDay(30)
+TTL toDate(start_time) + toIntervalDay(3)
 SETTINGS index_granularity = 8192, ttl_only_drop_parts = 1;
 ```
 
@@ -878,7 +878,7 @@ Notes:
 - `traversal_path` is first in ORDER BY to optimize queries filtering by project or namespace hierarchy.
 - End time can be computed as `start_time + duration_ns` when needed; storing only `start_time` reduces storage.
 - `duration_ns` is materialized for efficient filtering and aggregation without computing from timestamps.
-- 30-day initial retention (see [Cost Estimation](#cost-estimation-gitlabcom) for rationale).
+- 3-day initial retention, matching current Observability CH retention (see [Cost Estimation](#cost-estimation-gitlabcom)).
 - Compression codecs on `ci_job_telemetry_traces` are based on [preliminary research](https://gitlab.com/gitlab-org/analytics-section/siphon/-/issues/172) and should be validated with representative data before table creation.
 
 #### Span hierarchy
@@ -1881,8 +1881,11 @@ no data source.
 
 The Observability team's
 [Tenant Observability Stack](https://gitlab-com.gitlab.io/gl-infra/terraform-modules/observability/tenant-observability-stack/)
-provides a distribution path for these components — in particular, the `k8s-monitoring-stack` Helm chart
-includes an OTEL Collector. This approach ships observability **alongside** GitLab as a separately
+provides a future distribution path for these components — in particular, the `k8s-monitoring-stack` Helm chart
+includes an OTEL Collector. However, this stack is **not yet configured to receive and store traces**;
+enabling trace ingestion requires additional configuration work
+([discussion](https://gitlab.com/gitlab-com/content-sites/handbook/-/merge_requests/17980#note_3128537575)).
+This approach ships observability **alongside** GitLab as a separately
 installable component rather than bundling it into GitLab itself, avoiding licensing issues
 (for example, Grafana).
 
@@ -1895,15 +1898,16 @@ cross deployment boundaries:
 | Dedicated | Per-tenant instance | Per-tenant | Full tenant isolation |
 | Self-Managed | Customer-deployed | Customer-deployed | Full instance isolation |
 
-**Deployment approach**:
+**Deployment approach** (planned — none of this infrastructure exists yet;
+[discussion](https://gitlab.com/gitlab-com/content-sites/handbook/-/merge_requests/17980#note_3128539895)):
 
-- **Dedicated**: Requires adding OTEL Collector and ClickHouse configuration into
+- **Dedicated**: Would require adding OTEL Collector and ClickHouse configuration into
   [GET](https://gitlab.com/gitlab-com/gl-infra/gitlab-environment-toolkit)/[Instrumentor](https://gitlab.com/gitlab-com/gl-infra/gitlab-dedicated/instrumentor)
   for each Dedicated instance.
-- **Self-Managed**: The OTEL Collector is available through the Tenant Observability Stack's
+- **Self-Managed**: The OTEL Collector would be available through the Tenant Observability Stack's
   `k8s-monitoring-stack` Helm chart. For Omnibus deployments,
   [OAK (Omnibus Alternative Kit)](/handbook/engineering/architecture/design-documents/selfmanaged_segmentation/)
-  provides an alternative delivery path. In both cases, the component is **disabled by default**
+  provides an alternative delivery path. In both cases, the component would be **disabled by default**
    and enabled through configuration.
 
 #### Beyond-MVP challenges
@@ -1921,8 +1925,9 @@ introduces challenges that do not apply to GitLab.com:
   GitLab already uses ClickHouse for other features (for example, error tracking, analytics),
   not all Self-Managed deployments have it enabled. Telemetry should gracefully degrade
   when ClickHouse is unavailable.
-- **Authentication**: GitLab.com uses OIDC/workload identity, which assumes infrastructure
-  we control. Self-managed instances use the [token-based auth gateway](#token-based-authentication-gateway), which is the long-term standard for all deployments.
+- **Authentication**: GitLab.com uses OIDC/workload identity.
+  Self-managed instances need the [token-based auth gateway](#token-based-authentication-gateway).
+  Once self-managed auth is worked out, revisit whether OIDC can be kept as a preferred standard.
 - **Network topology**: On Self-Managed instances, runners may be on different networks
   than the GitLab instance. The OTEL Collector endpoint must be reachable from runner
   infrastructure, which may require firewall or proxy configuration.
@@ -1984,10 +1989,11 @@ header, avoiding repeated auth requests during a telemetry session.
 
 - **Gateway implementation**: Whether to implement as a standalone lightweight service, an OTEL Collector
   extension/processor, or leverage an existing component. The gateway must be easy to operate and maintain.
-- **Auth convergence**: OIDC/workload identity is an MVC shortcut for GitLab.com hosted runners but
-  [does not address](https://gitlab.com/gitlab-com/content-sites/handbook/-/merge_requests/17980#note_3079360806)
-  self-managed runners. The token-based auth gateway is the long-term standard for all deployments.
-  Once proven at scale, OIDC should be retired to reduce operational complexity and ensure dogfooding.
+- **Auth convergence**: The token-based auth gateway is planned for self-managed runners where OIDC
+  [is not available](https://gitlab.com/gitlab-com/content-sites/handbook/-/merge_requests/17980#note_3079360806).
+  Once self-managed auth is worked out, revisit whether OIDC can be kept as a preferred standard
+  rather than being replaced by the gateway
+  ([discussion](https://gitlab.com/gitlab-com/content-sites/handbook/-/merge_requests/17980#note_3128555041)).
 - **Team ownership**: The CI Platform team (Verify) will build the Rails auth endpoint. Ownership of the gateway component itself is TBD — candidates include CI Platform, Observability, or Distribution.
 
 Related work is tracked under the [PREP work item](https://gitlab.com/gitlab-org/architecture/readiness/-/work_items/13).
@@ -2000,6 +2006,9 @@ Related work is tracked under the [PREP work item](https://gitlab.com/gitlab-org
 Customer-facing features require the OTEL Collector's production-CH exporter pipeline to be active,
 writing a filtered/sampled subset of `ci_job_telemetry_traces` to the main production ClickHouse
 instance. Rails queries this instance through `ClickHouse::Client`.
+Retention policies for customer data need separate consideration before this workstream begins —
+for MVC, the Observability CH uses 3-day retention
+([discussion](https://gitlab.com/gitlab-com/content-sites/handbook/-/merge_requests/17980#note_3128596516)).
 
 #### Aggregated metrics
 
@@ -2120,7 +2129,7 @@ handle ~57.6M span inserts/day (~670 spans/second sustained, with peak bursts si
 
 - **Conservative sampling**: Start at ~10% (MVC), ramp up only after validating the pipeline handles the load
 - **Phased rollout**: GitLab.com hosted runners first, then self-managed — each phase validates scale before expanding
-- **Short retention**: 30-day TTL limits storage accumulation
+- **Short retention**: 3-day TTL limits storage accumulation
 - **OTEL Collector batching**: The Collector batches inserts to ClickHouse, smoothing burst traffic
 - **ClickHouse compression**: ~3x compression ratio keeps storage costs manageable
 - **Head-based sampling (MVC)**: Sampling decisions happen at the client (Runner/LabKit), preventing the Collector from being overwhelmed
@@ -2139,8 +2148,8 @@ The following questions have been resolved during design review:
 | Decision | Resolution | Rationale |
 |----------|------------|-----------|
 | **CI Function limit per job** | No limit for MVC | CI Functions map to existing build stages which are already unbounded. Monitor in production and introduce limits only if needed. |
-| **Authentication approach** | Token-based auth gateway (long-term standard); OIDC/workload identity (MVC interim) | Token-based auth is the standard path for all runners. MVC uses OIDC/workload identity as an interim shortcut for GitLab.com hosted runners to ship faster. Long-term, token-based auth replaces OIDC to reduce operational complexity and ensure dogfooding. ([discussion](https://gitlab.com/gitlab-com/content-sites/handbook/-/merge_requests/17980#note_3078583475), [follow-up](https://gitlab.com/gitlab-com/content-sites/handbook/-/merge_requests/17980#note_3079360806)) |
-| **Auth gateway for self-managed** | Telemetry unavailable if auth gateway not deployed | Phase 2 (Beyond GitLab.com workstream) scope. Auth gateway must be included in Self-Managed/Dedicated deployment. Long-term, self-managed OIDC token issuance could eliminate the gateway. |
+| **Authentication approach** | OIDC/workload identity (MVC); token-based auth gateway (self-managed/Dedicated) | MVC uses OIDC/workload identity for GitLab.com hosted runners. Token-based auth gateway is planned for self-managed runners where OIDC is not available. Once self-managed auth is worked out, revisit whether OIDC can be kept as a preferred standard. ([discussion](https://gitlab.com/gitlab-com/content-sites/handbook/-/merge_requests/17980#note_3078583475), [follow-up](https://gitlab.com/gitlab-com/content-sites/handbook/-/merge_requests/17980#note_3079360806), [OIDC preference](https://gitlab.com/gitlab-com/content-sites/handbook/-/merge_requests/17980#note_3128555041)) |
+| **Auth gateway for self-managed** | Telemetry unavailable if auth gateway not deployed | Phase 2 (Beyond GitLab.com workstream) scope. Auth gateway must be included in Self-Managed/Dedicated deployment. Once worked out, revisit whether OIDC can replace the gateway if self-managed instances can issue OIDC tokens. |
 | **Self-managed Collector requirement** | Ship an OTEL Collector for in-product features | In-product CI telemetry features (GraphQL, GLQL, Duo) on self-managed require an OTEL Collector to ingest spans into ClickHouse. Distributed through the Observability team's [Tenant Observability Stack](https://gitlab-com.gitlab.io/gl-infra/terraform-modules/observability/tenant-observability-stack/) (`k8s-monitoring-stack` Helm chart) or [OAK](/handbook/engineering/architecture/design-documents/selfmanaged_segmentation/) for Omnibus. Disabled by default, enabled through configuration. |
 | **OTEL Collector endpoint configuration** | Rails application setting, sent in `features.tracing.otel_endpoints` | GitLab's Collector endpoint is a Rails application setting; an optional BYO OTLP endpoint can be configured per project/group. Both are passed to the Runner per-job in `otel_endpoints` (max 2). No static runner-side configuration (`config.toml`) is needed — the feature works automatically based on runner version and namespace plan. ([discussion](https://gitlab.com/gitlab-com/content-sites/handbook/-/merge_requests/17980#note_3112980648)) |
 | **Capability fingerprint as metadata** | Yes, include in Phase 2 (Rails workstream) | Available in job payload, enables valuable queries like "which capability groups have slow cache restores?" |
@@ -2211,346 +2220,3 @@ Resolved — see [design decision: OTEL Collector endpoint configuration](#desig
 - [Runner Technical Vision](https://gitlab.com/gitlab-com/content-sites/handbook/-/merge_requests/18194) - Long-term Runner architecture direction
 - [Fleeting metrics](https://gitlab.com/gitlab-org/fleeting/fleeting/-/merge_requests/16) - Resource metrics collection for autoscaling
 - [The New Auth Stack (GATE)](/handbook/engineering/architecture/design-documents/new_auth_stack/) - Consolidating GitLab authentication around zero-trust, workload identity, and ambient credentials ([epic &17711](https://gitlab.com/groups/gitlab-org/-/epics/17711))
-
----
-
-## Changelog (temporary, remove before merging)
-
-<details>
-<summary>Major direction changes during review</summary>
-
-1. **OTLP over custom JSON**: Changed from custom JSON payload format to OpenTelemetry Protocol (OTLP) with JSON encoding for industry-standard span hierarchy and future observability integration.
-
-1. **Resource abstraction**: Added generic `resource_type`, `resource_key`, `resource_operation`, `resource_hit` columns to handle diverse CI Functions (cache, artifacts, images, repositories) without function-specific metadata fields.
-
-1. **Separate sync service**: Changed from extending `CiFinishedBuildsSyncService` to a new `CiFinishedBuildsTelemetrySyncService` called by the parent service for better separation of concerns. *(Superseded by #8)*
-
-1. **`traversal_path` column**: Added Siphon-like hierarchy de-normalization to enable org/group/project level reporting in ClickHouse.
-
-1. **`spans` column**: Renamed PostgreSQL column from `functions` to `spans` to align with OTLP terminology and support future data sources like Job Router. *(Superseded by #8)*
-
-1. **Data Insights Platform consideration**: Added as open question - potential alternative to PostgreSQL staging that would use DIP's ingester → NATS → enricher → ClickHouse pipeline. Updated with feedback from the Platform Insights team: DIP is production-ready and an implementation of the OTEL ingester and ClickHouse exporter already exists from their previous work on Opstrace.
-
-1. **Alerting goal**: Added goal for automated alerting when metrics deviate from baselines, with future considerations section on aggregated metrics strategy.
-
-1. **Data Insights Platform adopted**: Replaced PostgreSQL staging approach with DIP pipeline. Workhorse acts as proxy to OTEL Ingester to avoid firewall issues for self-managed runners. Removed PostgreSQL schema and sync service sections.
-
-1. **Runner and trace context**: Added `runner_id`, `runner_manager_system_xid`, `trace_id`, `span_id`, and `parent_span_id` columns to ClickHouse schema. Trace context enables reconstructing span hierarchies for CI Functions DAG execution.
-
-1. **CI Functions terminology**: Renamed "CI/CD Functions" to "CI Functions" per Cameron's feedback. Added context about DAG execution model and automatic telemetry context propagation for custom metrics.
-
-1. **Resource usage open question**: Added open question about capturing resource consumption metrics (CPU, memory, disk I/O) to identify bottlenecks and optimization opportunities.
-
-1. **Fabio's feedback incorporated**:
-   - Expanded goals to include AI agent optimization opportunities (bottlenecks, parallelization, cache hits, cost reduction)
-   - Clarified multiple telemetry sources architecture (Rails, Job Router, Runner)
-   - Added trace context coordination discussion (Rails initializing trace ID for multi-source correlation)
-   - Added data access row to Observability comparison table (SigNoz UI vs. direct ClickHouse)
-   - Added custom executor consideration to Runner implementation open question
-
-1. **System-level metrics integration**: Aligned with [Epic &22](https://gitlab.com/groups/gitlab-org/quality/analytics/-/epics/22) requirements:
-   - Added `status` column (`success`/`failed`/`skipped`) to track span outcomes
-   - Added `retry_count` column for operations that support retries (cache, artifacts), sourced from `ci.operation.retry_count` attribute
-   - Added "Metadata attributes by function type" table documenting extended attributes:
-     - Git operations: `ci.git.depth`, `ci.git.filter`, `ci.git.strategy`
-     - Cache operations: `ci.cache.size_bytes`
-     - Artifact operations: `ci.artifact.size_bytes`, `ci.artifact.type`
-   - Added `ci.operation.*` namespace for operation-level attributes (`ci.operation.retry_count`, `ci.operation.error_message`)
-   - Updated data transformation example to show failed span with error in metadata
-
-1. **ClickHouse schema optimizations**:
-   - Added compression codecs based on [preliminary research](https://gitlab.com/gitlab-org/analytics-section/siphon/-/issues/172)
-   - Removed `finish_time` column (end time = `start_time + duration_ms`)
-   - Changed ORDER BY from `(project_id, ...)` to `(traversal_path, ...)` for efficient namespace hierarchy queries
-   - Updated rate limiting to allow multiple requests per job per source (Runner, Job Router, Rails) with streaming support
-   - Clarified alerting queries are independent of span nesting depth
-
-1. **CI job log correlation**: Added future consideration for correlating telemetry spans with CI job logs through shared trace context (`trace_id`, `span_id`)
-
-1. **Job Router alignment**:
-   - Updated span hierarchy to align with Job Router state machine (`pending → routing → admitted → assigned → running`)
-   - Fixed Job Router link to point to KAS Job Router Module design document
-   - Clarified that Job Router submits telemetry directly to Workhorse (parallel to Runner)
-   - Added open question about capturing capability fingerprint as telemetry metadata
-
-1. **Pivot to gRPC streaming**:
-   - Changed from HTTP batch endpoint to gRPC streaming for real-time telemetry collection
-   - Spans streamed as CI Functions complete, not batched at job end
-   - Both Runner and Job Router (KAS) stream through Workhorse to DIP
-   - Updated sequence diagram to show streaming flow from both sources
-   - Removed "real-time streaming" from non-goals (now a core feature)
-   - Updated rate limiting for streaming (per-span limits vs. per-request)
-
-1. **Cross-team dependencies and scope**:
-   - Added "Scope and Phases" section with MVC scope and post-MVC phases
-   - Added "Cross-Team Dependencies" table listing teams, responsibilities, blocking status
-   - Clarified Platform Insights scope: company-wide DIP instance, existing OTEL Ingester and ClickHouse Exporter components
-   - Clarified Workhorse auth: user authentication handled by Workhorse before forwarding to DIP
-   - Added Workhorse implementation scope section
-   - Simplified Self-Managed and Dedicated section (to be expanded by Platform Insights team)
-
-1. **Trace context coordination as design decision**:
-   - Added "Multi-source trace coordination" subsection under Design and implementation details
-   - Rails initializes trace context when job becomes pending, passes to Runner in job request payload
-   - Enables all sources to reference the same trace ID for unified traces
-   - Removed from Open Questions (now a firm design decision)
-
-1. **Document structure improvements**:
-   - Promoted "Scope and Phases" and "Cross-Team Dependencies" to top-level sections
-
-1. **Replace Workhorse with KAS as telemetry proxy**:
-   Address gRPC subpath routing limitation - gRPC clients cannot prepend a subpath to service paths
-   (for example, `/gitlab/a.b.c.Service/Method`).
-   KAS provides WebSocket encapsulation for subpath installations (production-proven with agentk).
-   Additional benefits: Runner Core team owns both Runner and KAS, and KAS supports future multiplexer architecture.
-
-1. **Step-runner telemetry integration** (based on @josephburnett feedback):
-   - Added `FollowSpan()` API pattern for step-runner to Runner span streaming
-   - Added span filters through Platform Services for resource metrics enrichment
-   - Documented plugin-based approach for environment-specific metrics (Docker, Kubernetes, shell)
-   - Added references to Platform Services spike, Runner Technical Vision, and Fleeting metrics MR
-
-1. **KAS-first approach for MVC** (based on @josephburnett and @vtak feedback):
-   - Changed from "Direct to DIP" MVC shortcut to KAS proxy from the start
-   - Rationale: Runner ↔ KAS plumbing already exists through Job Router, single integration point simplifies architecture
-   - KAS telemetry proxy moved from Phase 4 to MVC blocking dependency
-   - Updated architecture diagram, telemetry routing, MVC scope, and cross-team dependencies
-   - Simplified authentication model: KAS handles auth from day one, no network isolation fallback
-   - Restructured Phase 4 to focus on Self-Managed/Dedicated DIP deployment only
-
-1. **Closed open questions**:
-   - Added "Design Decisions" section documenting resolved questions
-   - CI Function limit: No limit for MVC, monitor in production
-   - KAS availability for self-managed: Telemetry unavailable if KAS disabled (Phase 4 scope)
-   - Capability fingerprint: Yes, include in Phase 2
-   - DIP timeline: Tracked in Platform Insights issue
-   - Telemetry coverage: Use Service Ping
-   - Memory management: Non-issue with gRPC streaming
-   - Resource usage metrics: Yes, post-MVC using span filters (per @josephburnett feedback)
-
-1. **JWT-based job token authentication** (per @fabiopitino feedback):
-   - Updated auth endpoint spec to note job tokens are migrating to JWT format
-   - Grace period for expired tokens can leverage `Ci::JobAuthFinder` with optional grace period parameter
-   - Removed Redis key approach from open questions (JWT expiry handles this)
-
-1. **Harmonized auth endpoint with Job Router pattern** (per @timofurrer feedback):
-   - Changed endpoint path from `/api/v4/internal/jobs/verify_telemetry_auth` to `/api/v4/internal/ci/telemetry/auth`
-   - Reuse `authenticate_gitlab_kas_request!` helper for KAS authentication
-   - Use `Gitlab-Agent-Api-Request` header for runner token (same as Job Router)
-   - Added new `Gitlab-Ci-Job-Token-Request` header for job JWT
-
-1. **Authentication grace period**: Fixed TTL at 60 seconds (not configurable), using `Ci::JobAuthFinder` with grace period.
-
-1. **Clock synchronization approach** (based on [Jaeger prior art](https://github.com/jaegertracing/jaeger/issues/722)):
-   - Trust durations (monotonic clocks), use parent-child relationships for hierarchy
-   - Accept that clock drift may cause visual oddities in trace UIs
-   - Leverage backend clock skew adjusters
-
-1. **Phase 5 - Data consumable by users** (previously Phase 8 - AI agent integration):
-   - Moved earlier per reviewer feedback — users need to query their data as soon as they produce it
-   - Covers GraphQL API, GLQL integration, and Duo AI/DAP as a natural consumer
-   - Referenced GLQL architecture and Duo Agent Platform foundational agents
-
-1. **Expanded Alternative Solutions** (per @ash2k feedback):
-   - Added Alternative 4: OTLP/HTTP instead of gRPC - simpler transport, works through proxies/Cloudflare
-   - Added Alternative 5: Off-the-shelf OTEL backends (OTEL Collector, Jaeger, Tempo) - documented tradeoffs around schema control and operational ownership
-   - Added Alternative 6: ClickStack - serious contender with current CH versions (Map queries,
-      MVs), further simplified with CH 25.3+ JSON type. Main open concerns are authentication
-      (OTEL Collector lacks native GitLab token validation) and operational ownership
-
-1. **Switch from KAS proxy to authentication gateway** (per @igorwwwwwwwwwwwwwwwwwwww feedback):
-   - Each component (Runner, Job Router, Rails) pushes directly to telemetry backend using standard OTEL exporters
-   - Replaced KAS telemetry proxy with a lightweight authentication gateway that validates tokens and forwards to backend
-   - Removed `FollowSpan()` API from step-runner (spans flow through Runner's OTEL exporter)
-   - Shared [Trace ID](#key-definitions) stitches traces from all sources together
-   - Auth gateway design and ownership is an open question
-
-1. **Service-agnostic telemetry backend** (per @igorwwwwwwwwwwwwwwwwwwww, @reprazent, @lmcandrew feedback):
-   - Adopted ClickStack `otel_traces` schema as service-agnostic foundation — any GitLab component can emit OTLP traces
-   - CI Job Telemetry becomes first consumer through a Materialized View filtered by `ServiceName`
-   - Renamed `ci_job_telemetry_spans` → `ci_job_telemetry_traces` to align with `otel_traces` naming
-   - Eliminated CI Telemetry Exporter — MV handles domain-specific transformation
-   - Simplified pipeline: OTEL Collector → ClickHouse directly (removed DIP NATS/Ingester dependency)
-   - Aligned custom attributes with standard OTLP fields (`StatusCode`/`StatusMessage` replace `ci.span.status`/`ci.operation.error_message`)
-   - Added clarification that `ci.resource.*` refers to CI Function targets, not OTLP Resource concept
-   - Broadened Motivation section to cover holistic CI job execution observability, not just CI Functions
-   - Added Observability team collaboration path for convergence with distributed tracing initiative (epic &1517)
-
-1. **Service-agnostic telemetry backend with ClickStack-aligned schema**:
-   - Replaced CI-specific `ci_job_telemetry_spans` table with a two-table architecture:
-     a service-agnostic `otel_traces` table following the [ClickStack schema](https://clickhouse.com/docs/use-cases/observability/clickstack/ingesting-data/schemas#traces),
-     and a CI-specific `ci_job_telemetry_traces` Materialized View target table populated by filtering on `ServiceName`
-   - Removed CI Telemetry Exporter component — OTEL Collector writes directly to `otel_traces`,
-     and the MV handles domain-specific transformation
-   - Renamed `ci_job_telemetry_spans` → `ci_job_telemetry_traces` to align with `otel_traces` naming
-   - Updated Alternative 6 (ClickStack) to reflect that the MV pattern is now the primary approach
-   - Updated open questions: ClickHouse JSON columns question now scoped to `otel_traces` schema evolution
-   - Dropped `ci.span.status` custom attribute — use standard OTLP `StatusCode`/`StatusMessage` instead
-   - Mapped `ci.operation.error_message` to OTLP `StatusMessage`
-   - Added clarification that `ci.resource.*` attributes describe CI Function targets, not the OTLP Resource concept
-
-1. **OIDC/workload identity authentication** (per @reprazent, @igorwwwwwwwwwwwwwwwwwwww feedback):
-   - GitLab.com: Use standard OTel Collector [authentication extensions](https://opentelemetry.io/docs/collector/configuration/#authentication)
-     (OIDC, workload identity, or IAP) instead of custom token proxy
-   - Self-managed: Falls back to token-based auth gateway (Phase 4) since OIDC infrastructure may not be available
-   - Updated rate limiting, threat model, security controls, and auth gateway sections
-   - Added Design Decision documenting the dual-track approach
-   - Moved GitLab.com OIDC auth details into Proposal section (MVC scope)
-   - Moved self-managed auth gateway into Phase 4 (post-MVC scope)
-   - Split high-level architecture into MVC and post-MVC diagrams
-
-1. **Formalize Alternative 5 as chosen approach**:
-   - Marked Alternative 5 (OTEL Collector → ClickHouse directly) as chosen, with DIP team raising no concerns
-   - Reframed Alternative 6 (ClickStack) as a future migration path, not a competing choice
-   - Replaced `otel_traces` schema with actual OTEL ClickHouse exporter DDL (was showing ClickStack schema)
-   - Corrected "follows ClickStack schema exactly" → "functionally compatible"
-
-1. **Use Observability team's ClickHouse instance** (per @reprazent feedback):
-   - All distributed traces across GitLab services should be co-located for cross-service correlation
-   - Switched from Platform Insights DIP instance to Observability team's instance
-     ([`clickhouse-cloud` MR !102](https://gitlab.com/gitlab-com/gl-infra/observability/clickhouse-cloud/-/merge_requests/102))
-   - Removed stale "~3 weeks from prioritization" estimate
-
-1. **Sampling strategy** (per @reprazent feedback):
-   - MVC: Start with low sampling rate (for example, 10%), ramp up as pipeline is validated
-   - Broader rollout: Head-based probabilistic sampling through OTEL Collector's `probabilisticsamplerprocessor`
-
-1. **Expand Phase 4 self-managed deployment model** (per @ahegyi and @ankitbhatnagar feedback):
-   - Clarified that OTEL Collector is a new additional component for self-managed
-   - Added beyond-MVP challenges subsection covering ClickHouse resource overhead,
-     network connectivity, auth without OIDC, Dedicated/GET integration, and upgrade path
-
-1. **Reference Tenant Observability Stack for self-managed deployment** (per @reprazent feedback):
-   - Phase 4b: OTEL Collector is available through the Observability team's
-     [Tenant Observability Stack](https://gitlab-com.gitlab.io/gl-infra/terraform-modules/observability/tenant-observability-stack/)
-     (`k8s-monitoring-stack` Helm chart) rather than being shipped inside GitLab itself
-   - Updated beyond-MVP challenges to reflect the new distribution path
-
-1. **Loadbalancing exporter and endpoint simplification** (per @reprazent, @nduff feedback):
-   - All telemetry sources point to a single, well-known OTEL Collector endpoint (static runner
-     manager config, not passed per-job)
-   - At scale, the OTEL Collector's
-     [loadbalancing exporter](https://github.com/open-telemetry/opentelemetry-collector-contrib/tree/main/exporter/loadbalancingexporter)
-     routes spans by trace ID using consistent hashing, ensuring all spans for a job land on the
-     same backend collector
-   - Removed authentication gateway as MVC blocker (MVC uses OIDC directly; auth gateway is Phase 4a/4b only)
-   - Feature negotiation (#590588) simplified: tells Runner whether to emit telemetry (yes/no),
-     not where to send it
-
-1. **Clarify OTEL Collector-only sampling** (per design discussion):
-   - Sampling is handled entirely at the OTEL Collector level using the probabilistic sampler
-     processor — `features.tracing` communicates only enablement + trace context (project-level feature flag),
-     not sampling rates
-   - Runner instruments every enabled job; the Collector decides which traces to keep
-   - Sampling rates are adjustable without any Runner or Rails changes
-
-1. **Add job payload schema specification**:
-   - New "Job payload changes" section documenting the exact `/api/v4/jobs/request` response additions
-   - `features.tracing` (object): unified structure combining feature negotiation and trace context
-   - `features.tracing.trace_id` (32-char hex): the [Trace ID](#key-definitions) for this pipeline
-   - `features.tracing.span_parent_id` (16-char hex, optional): present only for child pipeline jobs in Phase 1 (derived from bridge job DB ID); all jobs in Phase 2+ (Rails-generated span ID)
-   - Presence of `features.tracing` = enabled; absence = disabled (no separate boolean flag)
-   - Explicitly notes that OTEL Collector endpoint is not in the payload (static runner manager config)
-1. Add MVC timeline estimates and sequencing:
-   - CI Platform feature negotiation + trace context: ~1 week (prerequisite for Runner)
-   - Runner basic instrumentation (feature negotiation + first span + built-in stages): ~1 week (started)
-   - CI Platform Materialized View: ~1 week (parallel with Runner)
-   - Runner CI Functions spans: ~2 weeks (conservative)
-   - Critical path: ~4-5 weeks end-to-end
-
-1. **Phased sampling strategy and LabKit OTel collector** (per @reprazent feedback):
-   - Restructured sampling strategy into three phases: head sampling (MVC) → collector-based
-     probabilistic (broader rollout) → tail sampling (future)
-   - Head sampling: client decides, minimal overhead, prevents overwhelming the collector
-   - Tail sampling: collector keeps traces for failed/slow jobs, drops routine healthy traces
-   - Referenced [LabKit MR !280](https://gitlab.com/gitlab-org/labkit/-/merge_requests/280)
-     which integrates an OTel collector directly into LabKit with sensible sampling/batching defaults
-
-1. **Key definitions section** (per @fabiopitino feedback):
-   - Added [Key Definitions](#key-definitions) section with canonical definitions of Trace ID,
-     Job Span, Parent Span ID, `features.tracing`, OTEL Collector,
-     and ClickHouse tables (`otel_traces`, `ci_job_telemetry_traces`)
-   - Replaced repeated implementation details throughout the document with references
-     to the definitions, making future changes easier
-
-1. **Pipeline as trace, jobs as spans** (per @fabiopitino feedback):
-   - Changed trace hierarchy: Trace ID is now derived from pipeline ID (not job ID),
-     making the pipeline the top-level trace with each job as a top-level span
-   - Enables full pipeline view in tracing UI and cross-pipeline drill-down through span links
-   - Updated Key Definitions, trace context initialization, span hierarchy, job payload,
-     and all references throughout the document
-
-1. **Unified `features.tracing` payload** (per @fabiopitino feedback):
-   - Merged separate `features.job_telemetry` (boolean) and `trace_context` (object) into a single
-     `features.tracing` object: `{ trace_id, span_parent_id }`
-   - Presence of `features.tracing` = enabled; absence = disabled (no separate boolean flag)
-   - Renamed `parent_span_id` → `span_parent_id` in the job payload to follow OTEL naming conventions
-   - Updated Key Definitions, job payload changes, Runner changes, sequence diagram,
-     component availability table, and timeline references
-
-1. **No pipeline root span; child pipeline nesting**:
-   - Removed pipeline-level root span — job spans are root-level spans grouped by shared Trace ID
-   - Trace ID is derived from the **root** pipeline ID, so child pipelines inherit the parent's trace
-   - Child pipeline jobs use the trigger (bridge) job's span ID as `span_parent_id`, nesting
-     them under the trigger job in the trace tree
-   - A pipeline root span can be added in the future if needed
-
-1. **Key definitions section** (per @fabiopitino feedback):
-   - Added [Key Definitions](#key-definitions) section with canonical definitions of Trace ID,
-     Root Span, Parent Span ID, Trace Context, Feature Negotiation, and OTEL Collector
-   - Replaced repeated implementation details (for example, "derived from job_id") throughout the
-     document with references to the definitions, making future changes easier
-
-1. **Phase restructure into Phases + Workstreams**:
-   - Replaced Phase 1-8 sequential numbering with three-phase structure:
-     Phase 1 (MVC), Phase 2 (Complete telemetry pipeline), Phase 3 (Insights layer)
-   - Phase 2 workstreams (all parallel after MVC): Rails integration, Job Router telemetry,
-     Beyond GitLab.com hosted runners, CI Functions DAG
-   - Phase 3 workstreams (gated on Rails integration): Data consumable by users, Alerting,
-     In-product visualization
-   - "Phase" = sequential milestone; "Workstream" = parallel track within a phase
-   - Renamed sampling Phase 1/2/3 to Stage 1/2/3 to avoid collision with main phases
-   - Added `ci.job.status` span attribute and `job_status` column for filtering by CI job outcome
-
-1. **Consistency fixes**:
-   - Fixed ServiceName value: `gitlab-ci` → correct `IN (...)` with 3 service names
-   - Fixed `status` column → `status_code` with OTLP values
-   - Fixed stale cross-references (`#open-questions` → correct anchors)
-   - Removed orphaned `FollowSpan()` reference
-   - Fixed example data: `ci.pipeline.id` now matches traceId hex
-   - Fixed Job Router auth: "through auth gateway" → "workload identity (trusted infra)"
-   - Fixed Post-MVC diagram: JR and Rails push directly to Collector
-   - Fixed `traversal_path` description: DEFAULT → MV SELECT expression
-   - Added OTEL Collector deployment open question and fixed cross-document consistency
-   - Promoted Key definitions from `###` to `##` (was incorrectly nested under Motivation)
-
-1. **Resolve OTEL Collector fan-out open question** (per @bobvanderlinden feedback):
-   - Moved from Open Questions to Design Decisions: single Collector deployment, separate
-     exporter pipeline per ClickHouse instance with independent filters/sampling/retention
-   - Updated all stale references throughout (component table, key definitions, common
-     architecture, cross-team dependencies, relationship to observability, future considerations)
-
-1. **Two-instance ClickHouse model** (per @bobvanderlinden feedback):
-   - Observability CH: internal/operational use only (Grafana dashboards, cross-service
-     trace correlation) — not exposed to end-users
-   - Production CH: receives filtered/sampled subset for customer-facing features
-     (GraphQL, GLQL, Duo) — different retention and sampling policies
-   - Updated component availability table, cross-team dependencies, design decisions,
-     data topology table, and Data consumable by users workstream
-
-1. **Three deployment tiers** (per @bobvanderlinden feedback):
-   - Added deployment tiers summary table to Beyond GitLab.com section:
-     (a) GitLab.com hosted runners (turnkey, MVC),
-     (b) self-hosted runners on GitLab.com (auth gateway, Phase 2),
-     (c) self-managed/Dedicated (ship Collector, Phase 2)
-   - Added design decision: self-managed requires shipping an OTEL Collector for in-product features
-
-1. **OTEL endpoint from Rails** (per @fabiopitino feedback):
-   - Resolved open question: endpoint URL is a Rails application setting, sent in
-     `features.tracing.otel_endpoints` (array, max 2) — no static `config.toml` needed
-   - Added BYO OTLP destination support: optional customer-configured endpoint appended
-     as second entry; Runner exports to all endpoints in parallel
-   - Updated JSON examples, field table, key definitions, common architecture, Runner
-     changes, feature negotiation, design decisions, and future considerations
-
-</details>
