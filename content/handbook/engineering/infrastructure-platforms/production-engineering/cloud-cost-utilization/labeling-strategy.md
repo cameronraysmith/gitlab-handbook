@@ -22,6 +22,8 @@ A line item is considered *compliant* if it falls into one of these buckets (def
 
 1. Resource level `gl_service` label with a valid reference to the service catalog
 2. Project level `gl_service` label with a valid reference to the service catalog
+3. General Networking costs: `service.description = 'Networking'`
+4. Support costs: `service.description = 'Support'`
 
 Line items are evaluated in this precedence order — the first matching bucket wins.
 
@@ -43,7 +45,7 @@ Project-level labels provide a faster way to attribute all project costs to a si
 
 All projects with a clear mapping to a single service should have a project-level `gl_service` label. This also ensures non-resource costs (for example, networking) are attributed to the correct service.
 
-### How to implement
+#### How to implement
 
 All services should:
 
@@ -66,6 +68,17 @@ Values must reference an entry in the GitLab service catalog. Example values inc
 - `patroni-ci` - Patroni cluster for CI
 
 > Please consult the [service catalog](https://gitlab.com/gitlab-com/runbooks/-/blob/master/services/service-catalog.yml) for the complete list of valid service catalog entries. Consider [adding to the catalog](https://gitlab.com/gitlab-com/runbooks/-/blob/master/services/README.md?ref_type=heads) if a service is not represented yet.
+
+### Non-resource cost: Networking, Support
+
+Networking and Support-related cost can't have resource labels.
+
+It is possible to associate these cost with a service using a project-level `gl_service` label.
+However, for generic projects (e.g. `gitlab-production`), there is no 1:1 mapping between the project and a service in the catalog.
+
+For these cases, we capture Networking and Support cost using separate buckets (3, 4 in above list).
+
+These buckets are not associated with a service and don't have an explicit owner.
 
 ## Related Documentation
 
