@@ -261,7 +261,7 @@
 /content/handbook/company/infrastructure-standards/ @gitlab-com/gl-security/identity/infra
 
 ^[it]
-/content/handbook/it/ @dzhu-gl @smanzuik @joshlemos
+/content/handbook/it/ @dzhu-gl @smanzuik @bill_staples
 
 ^[legal]
 /content/handbook/company/esg.md @robin @slcline @craigpatrick
@@ -569,7 +569,7 @@ content/handbook/people-group/time-off-and-absence/ @amccrank @dparsonage @vanes
 /content/job-families/sales/ @dparsonage @glucchesi @carlierussell @isteward @amccrank @rallen3
 
 ^[security]
-/content/handbook/security/ @joshlemos @jlongo_gitlab @juliedavila @cibericua @jdicken
+/content/handbook/security/ @jlongo_gitlab @juliedavila @cibericua @jdicken @bill_staples
 /content/handbook/security/corporate/ @smanzuik @dzhu-gl
 /content/handbook/security/corporate/systems/okta/ @gitlab-com/gl-security/corp/identity @smanzuik @dzhu-gl
 /content/handbook/security/corporate/systems/google/ @gitlab-com/gl-security/corp/identity @smanzuik @dzhu-gl
@@ -593,12 +593,12 @@ content/handbook/people-group/time-off-and-absence/ @amccrank @dparsonage @vanes
 /content/handbook/security/threat-management/identity/ @gitlab-com/gl-security/identity
 /content/handbook/security/security-operations/red-team/ @cmoberly
 /content/handbook/security/security-operations/threat-intelligence/ @cmoberly
-/content/job-families/security/ @joshlemos @jlongo_gitlab @juliedavila @glucchesi @carlierussell @JennyBurns @jessdurbin @ltepper @cibericua @dweiskopf @mtavano4
-/content/job-families/chief-information-security-officer/chief-information-security-officer.md @joshlemos @robin @brianwald @glucchesi @carlierussell @JennyBurns @jessdurbin @ltepper @dweiskopf @mtavano4
+/content/job-families/security/ @jlongo_gitlab @juliedavila @glucchesi @carlierussell @JennyBurns @jessdurbin @ltepper @cibericua @dweiskopf @mtavano4 @bill_staples
+/content/job-families/chief-information-security-officer/chief-information-security-officer.md @robin @brianwald @glucchesi @carlierussell @JennyBurns @jessdurbin @ltepper @dweiskopf @mtavano4 @bill_staples
 
 ## Approval required pages. See also "Controlled Documents" for more from this section.
 [Security Operations]
-/content/handbook/security/policies_and_standards/security-logging-standard.md @mcoons @joshlemos @gitlab-com/egroup @gitlab-com/content-sites
+/content/handbook/security/policies_and_standards/security-logging-standard.md @mcoons @gitlab-com/egroup @gitlab-com/content-sites @bill_staples
 
 ^[solutions-architects]
 /content/handbook/solutions-architects/ @jfullam
@@ -740,23 +740,23 @@ content/handbook/people-group/time-off-and-absence/ @amccrank @dparsonage @vanes
 /content/handbook/people-group/acceptable-use-policy.md @jlongo_gitlab @tdilbeck @cynthiamiller @gitlab-com/egroup @gitlab-com/content-sites
 /content/handbook/people-group/offboarding/offboarding_standards.md @boconnor @gitlab-com/egroup @gitlab-com/content-sites
 /content/handbook/people-policies/_index.md @emilyplotkin @rallen3 @gitlab-com/egroup @gitlab-com/content-sites @JohnnieJones
-/content/handbook/security/controlled-document-procedure.md @joshlemos @jlongo_gitlab @juliedavila @gitlab-com/egroup @gitlab-com/content-sites
+/content/handbook/security/controlled-document-procedure.md @jlongo_gitlab @juliedavila @gitlab-com/egroup @gitlab-com/content-sites @bill_staples
 /content/handbook/security/corporate/end-user-services/access-requests/_index.md @ccurato @mnarayan-gl @gitlab-com/egroup @gitlab-com/content-sites @smanzuik
-/content/handbook/security/isms.md @joshlemos @jlongo_gitlab @juliedavila @corey-oas @cynthiamiller @gitlab-com/egroup @gitlab-com/content-sites
-/content/handbook/security/policies_and_standards/cryptographic-standard.md @joshlemos @jlongo_gitlab @juliedavila @mloveless @gitlab-com/egroup @gitlab-com/content-sites
-/content/handbook/security/policies_and_standards/data-classification-standard.md @joshlemos @jlongo_gitlab @juliedavila @tdilbeck @emccrann @gitlab-com/egroup @gitlab-com/content-sites
-/content/handbook/security/policies_and_standards/password-standard.md @joshlemos @jlongo_gitlab @juliedavila @gitlab-com/egroup @gitlab-com/content-sites
-/content/handbook/security/policies_and_standards/physical-security-standard-for-company-assets.md @joshlemos @jlongo_gitlab @juliedavila @jdicken @gitlab-com/egroup @gitlab-com/content-sites
-/content/handbook/security/policies_and_standards/records-retention-deletion.md @joshlemos @jlongo_gitlab @juliedavila @gitlab-com/egroup @gitlab-com/content-sites
-/content/handbook/security/policies_and_standards/software-development-lifecycle-standard.md @joshlemos @jlongo_gitlab @juliedavila @cibericua @jdicken @gitlab-com/egroup @gitlab-com/content-sites
+/content/handbook/security/isms.md @jlongo_gitlab @juliedavila @corey-oas @cynthiamiller @gitlab-com/egroup @gitlab-com/content-sites @bill_staples
+/content/handbook/security/policies_and_standards/cryptographic-standard.md @jlongo_gitlab @juliedavila @mloveless @gitlab-com/egroup @gitlab-com/content-sites @bill_staples
+/content/handbook/security/policies_and_standards/data-classification-standard.md @jlongo_gitlab @juliedavila @tdilbeck @emccrann @gitlab-com/egroup @gitlab-com/content-sites @bill_staples
+/content/handbook/security/policies_and_standards/password-standard.md @jlongo_gitlab @juliedavila @gitlab-com/egroup @gitlab-com/content-sites @bill_staples
+/content/handbook/security/policies_and_standards/physical-security-standard-for-company-assets.md @jlongo_gitlab @juliedavila @jdicken @gitlab-com/egroup @gitlab-com/content-sites @bill_staples
+/content/handbook/security/policies_and_standards/records-retention-deletion.md @jlongo_gitlab @juliedavila @gitlab-com/egroup @gitlab-com/content-sites @bill_staples
+/content/handbook/security/policies_and_standards/software-development-lifecycle-standard.md @jlongo_gitlab @juliedavila @cibericua @jdicken @gitlab-com/egroup @gitlab-com/content-sites @bill_staples
 /content/handbook/security/product-security/vulnerability-management/_index.md @juliedavila @estrike @gitlab-com/egroup @gitlab-com/content-sites
 /content/handbook/security/product-security/vulnerability-management/encryption-policy.md @juliedavila @jlongo_gitlab @gitlab-com/egroup @gitlab-com/content-sites
-/content/handbook/security/security-and-technology-policies/access-management-policy.md @joshlemos @jlongo_gitlab @juliedavila @gitlab-com/egroup @gitlab-com/content-sites
-/content/handbook/security/security-and-technology-policies/audit-logging-policy.md @joshlemos @jlongo_gitlab @juliedavila @gitlab-com/egroup @gitlab-com/content-sites
-/content/handbook/security/security-and-technology-policies/change-management-policy.md @joshlemos @jlongo_gitlab @juliedavila @gitlab-com/egroup @gitlab-com/content-sites @jdicken
-/content/handbook/security/security-and-technology-policies/penetration-testing-policy.md @joshlemos @jlongo_gitlab @juliedavila @gitlab-com/egroup @gitlab-com/content-sites @jdicken
+/content/handbook/security/security-and-technology-policies/access-management-policy.md @jlongo_gitlab @juliedavila @gitlab-com/egroup @gitlab-com/content-sites @bill_staples
+/content/handbook/security/security-and-technology-policies/audit-logging-policy.md @jlongo_gitlab @juliedavila @gitlab-com/egroup @gitlab-com/content-sites @bill_staples
+/content/handbook/security/security-and-technology-policies/change-management-policy.md @jlongo_gitlab @juliedavila @gitlab-com/egroup @gitlab-com/content-sites @jdicken @bill_staples
+/content/handbook/security/security-and-technology-policies/penetration-testing-policy.md @jlongo_gitlab @juliedavila @gitlab-com/egroup @gitlab-com/content-sites @jdicken @bill_staples
 /content/handbook/security/security-and-technology-policies/security-and-technology-policies-management.md @tdilbeck @corey-oas @jlongo_gitlab @cynthiamiller @gitlab-com/egroup @gitlab-com/content-sites
-/content/handbook/security/security-and-technology-policies/software-development-lifecycle-policy.md @jlongo_gitlab @joshlemos @juliedavila @gitlab-com/egroup @gitlab-com/content-sites
+/content/handbook/security/security-and-technology-policies/software-development-lifecycle-policy.md @jlongo_gitlab @juliedavila @gitlab-com/egroup @gitlab-com/content-sites @bill_staples
 /content/handbook/security/security-assurance/governance/sec-training.md @cynthiamiller @tdilbeck @corey-oas @jlongo_gitlab @gitlab-com/egroup @gitlab-com/content-sites
 /content/handbook/security/security-assurance/security-compliance/access-reviews.md @cynthiamiller @tdilbeck @corey-oas @jlongo_gitlab @gitlab-com/egroup @gitlab-com/content-sites
 /content/handbook/security/security-assurance/security-compliance/pci-charter.md @cynthiamiller @tdilbeck @corey-oas @jlongo_gitlab @gitlab-com/egroup @gitlab-com/content-sites
@@ -765,8 +765,8 @@ content/handbook/people-group/time-off-and-absence/ @amccrank @dparsonage @vanes
 /content/handbook/security/security-assurance/security-risk/storm-program/ @cynthiamiller @tdilbeck @corey-oas @jlongo_gitlab @gitlab-com/egroup @gitlab-com/content-sites
 /content/handbook/security/security-assurance/security-risk/storm-program/critical-systems.md @cynthiamiller @corey-oas @jlongo_gitlab @gitlab-com/egroup @gitlab-com/content-sites
 /content/handbook/security/security-assurance/security-risk/third-party-risk-management.md @cynthiamiller @tdilbeck @corey-oas @jlongo_gitlab @gitlab-com/egroup @gitlab-com/content-sites
-/content/handbook/security/security-operations/sirt/sec-incident-response.md @joshlemos @cibericua @mcoons @cmoberly @rdickson1 @mjozenazemian @gitlab-com/egroup @gitlab-com/content-sites
-/content/handbook/security/security-operations/sirt/security-incident-communication-plan.md @joshlemos @cibericua @mcoons @cmoberly @rdickson1 @mjozenazemian @gitlab-com/egroup @gitlab-com/content-sites
-/content/handbook/security/security-operations/sirt/severity-matrix.md @joshlemos @cibericua @mcoons @cmoberly @rdickson1 @mjozenazemian @gitlab-com/egroup @gitlab-com/content-sites
+/content/handbook/security/security-operations/sirt/sec-incident-response.md @cibericua @mcoons @cmoberly @rdickson1 @mjozenazemian @gitlab-com/egroup @gitlab-com/content-sites @bill_staples
+/content/handbook/security/security-operations/sirt/security-incident-communication-plan.md @cibericua @mcoons @cmoberly @rdickson1 @mjozenazemian @gitlab-com/egroup @gitlab-com/content-sites @bill_staples
+/content/handbook/security/security-operations/sirt/severity-matrix.md @cibericua @mcoons @cmoberly @rdickson1 @mjozenazemian @gitlab-com/egroup @gitlab-com/content-sites @bill_staples
 /content/handbook/support/workflows/account_deletion_access_request_workflows.md @lyle @BronwynBarnett @gitlab-com/egroup @gitlab-com/content-sites
 /content/handbook/support/workflows/personal_data_access_account_deletion.md @lyle @gitlab-com/egroup @gitlab-com/content-sites
