@@ -100,17 +100,19 @@ shared accounts, and make decisions as a group.
 
 #### Pod alpha
 
-- {{< member-by-gitlab "harishsr" >}} - 4 accounts - United States
-- {{< member-by-gitlab "dbass90" >}} - 1 accounts - Canada
-- {{< member-by-gitlab "erisrenee" >}} - 0 accounts - United States
+- {{< member-by-gitlab "michwalker" >}} - 4 accounts - United States
+- {{< member-by-gitlab "dbass90" >}} - 4 accounts - Canada
+- {{< member-by-gitlab "erisrenee" >}} - 1 accounts - United States
 
 #### Pod beta
 
 - {{< member-by-gitlab "klang" >}} - 4 accounts - United States
 - {{< member-by-gitlab "adamlauzon" >}} - 4 accounts - Canada
-- {{< member-by-gitlab "magomez3" >}} - 1 account - United States
+- {{< member-by-gitlab "magomez3" >}} - 3 accounts - United States
 
 #### Pod gamma
 
 - {{< member-by-gitlab "a.conrad" >}} - 4 accounts - United States
-- {{< member-by-gitlab "michwalker" >}} - 1 account - United States
+- {{< member-by-gitlab "pselva" >}} - 0 accounts - Canada
+- {{< member-by-gitlab "jessie" >}} - 1 account - United States
+- {{< member-by-gitlab "m_lussier" >}} - 1 account - United States
