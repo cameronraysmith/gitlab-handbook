@@ -97,6 +97,8 @@ New Zealand's retirement savings scheme designed to build your financial securit
 
 **Opting Out:** If you wish to opt out of KiwiSaver, follow the [process on IRD website](https://www.ird.govt.nz/kiwisaver/kiwisaver-individuals/opting-out-of-kiwisaver/opt-out-of-kiwisaver) within your first 56 days of employment.
 
+Note: Both employee and employer KiwiSaver contributions are calculated as a percentage of gross pay and shown on the payslip. However, [ESCT (Employer Superannuation Contribution Tax)](https://www.ird.govt.nz/employing-staff/deductions-from-income/employer-superannuation-contriibution-tax-esct) is applied to the employer contribution; that tax treatment can make the employer line look lower on the payslip or in the KiwiSaver transaction history.
+
 </details>
 
 ### **Life Insurance Information**
