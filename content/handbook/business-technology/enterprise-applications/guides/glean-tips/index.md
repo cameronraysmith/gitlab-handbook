@@ -62,8 +62,6 @@ For comprehensive documentation on what Glean is, see the [Glean End User Guide]
 - Using search filters to narrow results
 - Combining multiple filters for precision
 
-**Video:** Advanced Search Techniques
-
 **Quick Tips:**
 
 - Filter by source: `app:slack`, `app:gitlab`, `app:drive`
@@ -92,7 +90,59 @@ For comprehensive documentation on what Glean is, see the [Glean End User Guide]
     frameborder="0"
     allow="autoplay; fullscreen; picture-in-picture"
     style="position:absolute;top:0;left:0;width:100%;height:100%;"
-    title="Descriptive Video Title"></iframe>
+    title="Chat Modes"></iframe>
+</div>
+
+### GoLinks
+
+**What you'll learn:**
+
+- How to create custom shortcuts (GoLinks) for frequently accessed resources
+- Where GoLinks work (Glean search and browser address bar)
+- How to find and use existing GoLinks created by others
+- When GoLinks are most useful (frequently shared resources, common processes)
+
+**How to Create a GoLink**
+
+From a search result:
+
+- Search for the document or page
+- Click the three dots (⋮) on the result
+- Select "Create Go Link"
+- Choose your shortcut name
+- Expand "More options" if needed to set as "Unlisted" (Unlisted Go Links won’t appear for others anywhere in Glean. They can still be used by anyone you share the link with)
+- Create
+
+Create directly:
+
+- From the Glean homepage, click "New" in the top-right corner
+- Select "Go Link"
+- Enter the destination URL
+- Choose your shortcut name
+- Expand "More options" if needed to set as "Unlisted" (Unlisted Go Links won’t appear for others anywhere in Glean. They can still be used by anyone you share the link with)
+- Create
+
+**Quick Tips:**
+
+- Install the Glean browser extension to use GoLinks in your browser address bar
+- Use team conventions: if your team calls it "the playbook," make it go/playbook
+- Browse existing GoLinks before creating new ones to avoid duplicates - see the [complete list here](https://app.glean.com/knowledge/golinks)
+- GoLinks work in Glean search and your browser address bar (type go/expenses and press Enter)
+
+{{% alert color="warning" %}}
+**Important Guidelines:**
+
+- **Never point GoLinks to Slack threads or posts** - Slack content expires after 90 days and your GoLink will break.
+- **Work content only** - Don't create GoLinks for memes, YouTube videos, personal content, or non-work resources.
+- **Be specific and clear** - Future you (and related team members) should immediately understand what the GoLink leads to.
+{{% /alert %}}
+
+<div style="padding:56.25% 0 0 0;position:relative;">
+  <iframe src="https://www.youtube.com/embed/dh4K5-fTmf0"
+    frameborder="0"
+    allow="autoplay; fullscreen; picture-in-picture"
+    style="position:absolute;top:0;left:0;width:100%;height:100%;"
+    title="GoLinks"></iframe>
 </div>
 
 ## Tips & Best Practices
