@@ -6,7 +6,7 @@ job: "Manager, IT Compliance - Enterprise Application's Team"
 
 ### About Me
 
-I'm Derek Isla, the [Manager of IT Compliance](/job-families/finance/information-technology/it-compliance/#manager-it-compliance) within the Enterprise Applications team, bringing about 10 years of diverse experience to the role. My expertise spans SOC 1 and 2 certifications, ISO 27001 certification, and extensive work in Sarbanes-Oxley (SOX) compliance.  My career in IT compliance has evolved from external auditing to in-house roles across various industries. I've been involved in numerous SOX audits and implementations, consistently ensuring robust compliance frameworks.
+I'm Derek Isla, the [Manager of IT Compliance](/job-description-library/finance/information-technology/it-compliance/#manager-it-compliance) within the Enterprise Applications team, bringing about 10 years of diverse experience to the role. My expertise spans SOC 1 and 2 certifications, ISO 27001 certification, and extensive work in Sarbanes-Oxley (SOX) compliance.  My career in IT compliance has evolved from external auditing to in-house roles across various industries. I've been involved in numerous SOX audits and implementations, consistently ensuring robust compliance frameworks.
 Though I grew up in New Jersey, I've spent my entire adult life in South Florida, where I've built my professional career. In my free time,  I love to travel with my wife, exploring new parts of the world. As a foodie, I'm always eager to discover and savor diverse culinary experiences during our adventures.
 
 ### My GitLab Story

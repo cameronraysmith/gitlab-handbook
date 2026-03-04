@@ -32,19 +32,19 @@ Some high-priority initiatives for the team are:
 <tbody>
 <tr>
 <td>Julie Davila</td>
-<td><a href="/job-families/security/security-leadership#vice-president-vp-security">VP, Product Security</a></td>
+<td><a href="/job-description-library/security/security-leadership#vice-president-vp-security">VP, Product Security</a></td>
 </tr>
 <tr>
 <td>Jacob Jernigan</td>
-<td><a href="/job-families/security/security-leadership#senior-manager-infrastructure-security">Senior Manager, Infrastructure Security</a></td>
+<td><a href="/job-description-library/security/security-leadership#senior-manager-infrastructure-security">Senior Manager, Infrastructure Security</a></td>
 </tr>
 <tr>
 <td>Justin Cameron</td>
-<td><a href="/job-families/security/security-engineer/#staff-security-engineer">Staff Security Engineer, Data Security</a></td>
+<td><a href="/job-description-library/security/security-engineer/#staff-security-engineer">Staff Security Engineer, Data Security</a></td>
 </tr>
 <tr>
 <td>Brendan O'Connor</td>
-<td><a href="/job-families/security/security-engineer/#staff-security-engineer">Staff Security Engineer, Data Security</a></td>
+<td><a href="/job-description-library/security/security-engineer/#staff-security-engineer">Staff Security Engineer, Data Security</a></td>
 </tr>
 </tbody>
 </table>

@@ -16,7 +16,7 @@ Our department consists of:
 
 - [Security Incident Response Team (SIRT)](/handbook/security/security-operations/sirt/) - Security incident response and forensic analysis
 - [Trust & Safety](/handbook/security/security-operations/trustandsafety/) - Prevention and mitigation of abuse of the GitLab.com platform
-- [Red Team](/job-families/security/red-team/) - Adversary emulation
+- [Red Team](/job-description-library/security/red-team/) - Adversary emulation
 - [Threat Intelligence](/handbook/security/security-operations/threat-intelligence/) - Actionable insights on real-world threats
 - [Signals Engineering](/handbook/security/security-operations/signals-engineering/) - Detection Engineering
 - [Security Logging](/handbook/security/security-operations/security-logging/) - SIEM and logging management

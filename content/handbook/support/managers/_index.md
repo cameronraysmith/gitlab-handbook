@@ -16,7 +16,7 @@ As a Support Manager at GitLab, you will be focusing on the following things:
 You can read more about the role below:
 
 - [Support Manager Responsibilities](/handbook/support/managers/manager-responsibilities)
-- [Support Management Job Family](/job-families/engineering/support-management/)
+- [Support Management Job Family](/job-description-library/engineering/support-management/)
 
 ### Regional Variations
 

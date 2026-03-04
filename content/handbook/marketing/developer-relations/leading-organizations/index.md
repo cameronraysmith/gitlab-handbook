@@ -91,7 +91,7 @@ Contribution Help:
 - [Developer Relations team](/handbook/marketing/developer-relations/)
 - [Developer Relations Engineering team](/handbook/marketing/developer-relations/engineering/)
 - [Core team](https://about.gitlab.com/community/core-team/)
-- [MR Coaches](/job-families/expert/merge-request-coach/)
+- [MR Coaches](/job-description-library/expert/merge-request-coach/)
 
 ## Who
 

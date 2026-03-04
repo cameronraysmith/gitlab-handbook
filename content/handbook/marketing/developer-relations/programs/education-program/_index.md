@@ -114,7 +114,7 @@ GitLab for Education program DRI: [@rburns](https://gitlab.com/rodburns-gitlab)
 
 * **Customer Success**
   * [Customer Success](/handbook/customer-success/): Customer adoption, engagement support, and GitLab University platform
-  * [Digital Success](/job-families/sales/digital-success/): Digital customer programs and onboarding
+  * [Digital Success](/job-description-library/sales/digital-success/): Digital customer programs and onboarding
   * [Educational Services](/handbook/customer-success/education-services/gitlab-education-services-support/): GitLab University course content
 
 * **Support & Compliance**

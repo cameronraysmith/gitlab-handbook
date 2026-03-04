@@ -12,9 +12,9 @@ The High Velocity Solutions Architecture team is a part of the global [SA Organi
 
 ### Team Roles
 
-1. [Solutions Architects (SAs)](/job-families/sales/solutions-architect/)
-2. [Demo Architects](/job-families/sales/demo-architect/)
-3. [Solutions Architecture Managers](/job-families/sales/solutions-architect/#manager-solutions-architects)
+1. [Solutions Architects (SAs)](/job-description-library/sales/solutions-architect/)
+2. [Demo Architects](/job-description-library/sales/demo-architect/)
+3. [Solutions Architecture Managers](/job-description-library/sales/solutions-architect/#manager-solutions-architects)
 
 ## High Velocity Solutions Architecture Engagement Model
 

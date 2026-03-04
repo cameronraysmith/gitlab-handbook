@@ -391,15 +391,15 @@
 - avoid:
   - CPO as an abbreviation for Chief Product Officer
   use_instead:
-  - "[CProdO](https://handbook.gitlab.com/job-families/product/chief-product-officer/)"
-  reason: Avoid name collision with our [Chief People Officer](https://handbook.gitlab.com/job-families/people-group/chief-people-officer/).
+  - "[CProdO](https://handbook.gitlab.com/job-description-library/product/chief-product-officer/)"
+  reason: Avoid name collision with our [Chief People Officer](https://handbook.gitlab.com/job-description-library/people-group/chief-people-officer/).
   exclude_from_exports: false
 
 - avoid:
   - TAM as an abbreviation for Total Addressable Marketing
   use_instead:
   - "[TAMkt](https://internal.gitlab.com/handbook/product/investment/)"
-  reason: Avoid name collision with the job-family of [Technical Account Manager](https://handbook.gitlab.com/job-families/sales/customer-success-management/)
+  reason: Avoid name collision with the job-family of [Technical Account Manager](https://handbook.gitlab.com/job-description-library/sales/customer-success-management/)
   exclude_from_exports: false
 
 - avoid:

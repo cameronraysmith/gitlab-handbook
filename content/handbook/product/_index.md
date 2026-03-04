@@ -71,7 +71,7 @@ Learn about [GitLab as a product](/handbook/product/categories/gitlab-the-produc
 
 ### **Product Manager Responsibilities**
 
-Understand the [roles and responsibilities of product managers](/job-families/product/product-manager).
+Understand the [roles and responsibilities of product managers](/job-description-library/product/product-manager).
 
 ### **Being a Product Manager at GitLab**
 

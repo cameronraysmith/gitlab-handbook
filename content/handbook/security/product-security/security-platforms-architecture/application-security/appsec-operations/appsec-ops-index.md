@@ -32,7 +32,7 @@ Projects without the expected configurations can be found in the [inventory viol
 
 [**Application Security Engineer Runbooks**](../runbooks/)
 
-[**Application Security Engineer Job Families**](../../../../../../../content/job-families/security/application-security.md)
+[**Application Security Engineer Job Families**](../../../../../../../content/job-description-library/security/application-security.md)
 
 ### PTO
 

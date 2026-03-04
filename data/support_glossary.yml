@@ -87,7 +87,7 @@
    - Customer Effort Score
    - Candidate Experience Specialist
   info: |
-    In the support context, customer effort score is an approach to measuring customer satisfaction.  In the wider GitLab context, we also have [candidate experience specialists](https://handbook.gitlab.com/job-families/people-group/candidate-experience/) who are part of our recruiting team. 
+    In the support context, customer effort score is an approach to measuring customer satisfaction.  In the wider GitLab context, we also have [candidate experience specialists](https://handbook.gitlab.com/job-description-library/people-group/candidate-experience/) who are part of our recruiting team. 
 
 - acronym: DRI
   term: Directly Responsible Individual
@@ -122,7 +122,7 @@
 - acronym: SRE
   term: Site Reliability Engineer
   info: |
-    Site Reliability Engineers (SREs) are responsible for keeping all user-facing services and other GitLab production systems running smoothly. You can read more [here](https://handbook.gitlab.com/job-families/engineering/infrastructure/site-reliability-engineer/)
+    Site Reliability Engineers (SREs) are responsible for keeping all user-facing services and other GitLab production systems running smoothly. You can read more [here](https://handbook.gitlab.com/job-description-library/engineering/infrastructure/site-reliability-engineer/)
 
 - acronym: QBR
   term: Quarterly Business Review
@@ -242,7 +242,7 @@
 - acronym: T&S
   term: Trust and Safety
   info: |
-    A [team](https://handbook.gitlab.com/job-families/security/trust-and-safety/) responsible for maintaining platform safety, preventing abuse, and ensuring compliance with policies and regulations. T&S teams work to protect users and maintain platform integrity.
+    A [team](https://handbook.gitlab.com/job-description-library/security/trust-and-safety/) responsible for maintaining platform safety, preventing abuse, and ensuring compliance with policies and regulations. T&S teams work to protect users and maintain platform integrity.
 
 - acronym: BBM
   term: Batched Background Migrations

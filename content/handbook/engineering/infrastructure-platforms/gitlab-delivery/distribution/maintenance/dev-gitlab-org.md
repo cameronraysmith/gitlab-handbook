@@ -146,7 +146,7 @@ version.**
 
 If, for some reason, you need to apply a change to `/etc/gitlab/gitlab.rb`, this
 change needs to be introduced in the
-[dev-gitlab-org role](https://dev.gitlab.org/cookbooks/chef-repo/blob/fa6131d9d06299940a72c51cf60ea62c54fe3461/job-families/dev-gitlab-org.json).
+[dev-gitlab-org role](https://dev.gitlab.org/cookbooks/chef-repo/blob/fa6131d9d06299940a72c51cf60ea62c54fe3461/job-description-library/dev-gitlab-org.json).
 
 If you do not have access to this repository, but you need to do a hot-patch or
 configuration testing, the following steps can be performed:

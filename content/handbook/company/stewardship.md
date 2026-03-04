@@ -104,7 +104,7 @@ GitLab the product [plays well with others](/handbook/product/categories/gitlab-
 **Community Is Devalued.**
 Community is seen as a marketing tool instead of as participants working to make the product better together. -
 We care deeply about our community and depend on all team members to help us improve our product.
-We have [Merge Request Coaches](/job-families/expert/merge-request-coach/) who help contributors get their merge requests to meet the [contribution acceptance criteria](https://docs.gitlab.com/ee/development/contributing/merge_request_workflow.html#contribution-acceptance-criteria),
+We have [Merge Request Coaches](/job-description-library/expert/merge-request-coach/) who help contributors get their merge requests to meet the [contribution acceptance criteria](https://docs.gitlab.com/ee/development/contributing/merge_request_workflow.html#contribution-acceptance-criteria),
 and [wider community contributions per release](/handbook/marketing/developer-relations/performance-indicators/#wider-community-merged-mrs-per-release) is [a GitLab KPI](/handbook/company/kpis/#gitlab-kpis).
 
 **Deployment Constrained.**
@@ -137,7 +137,7 @@ When someone contributes an *existing* feature to open-source it, we weigh a num
 1. Is it a complete replacement of the source-available functionality?
 1. Does it meet the [contribution acceptance criteria](https://docs.gitlab.com/ee/development/contributing/merge_request_workflow.html#contribution-acceptance-criteria)?
 1. Is it [more relevant for mid-market organizations or larger](/handbook/marketing/brand-and-product-marketing/product-and-solution-marketing/tiers/)?
-1. Is the person or organization submitting this using GitLab in an [SMB](/handbook/sales/#market-segmentation)?
+1. Is the person or organization submitting this using GitLab in an [SMB](/handbook/sales/)?
 1. Did the person or organization submitting this contribute to GitLab before?
 1. Is it something that many of our existing customers chose our paid tiers for?
 1. Is it relevant for running a large open source forge?

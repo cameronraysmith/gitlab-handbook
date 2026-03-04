@@ -30,9 +30,9 @@ The following members of other functional teams are our stable counterparts:
 
 | **Name**                                                 | **Role** |
 | -------------------------------------------------------- | -------- |
-| [Mark Wood](/handbook/company/team#mjwood) | [Group Product Manager, Data Access](/job-families/product/product-manager) |
-| [Mark Nagle](/handbook/company/team#mnagle2) | [Support Engineer](/job-families/engineering/support-engineer/) |
-| [Chris Nightengale](/handbook/company/team#cnightingale) | [Support Engineer](/job-families/engineering/support-engineer/) |
+| [Mark Wood](/handbook/company/team#mjwood) | [Group Product Manager, Data Access](/job-description-library/product/product-manager) |
+| [Mark Nagle](/handbook/company/team#mnagle2) | [Support Engineer](/job-description-library/engineering/support-engineer/) |
+| [Chris Nightengale](/handbook/company/team#cnightingale) | [Support Engineer](/job-description-library/engineering/support-engineer/) |
 
 ### Stable Counterparts to other teams
 

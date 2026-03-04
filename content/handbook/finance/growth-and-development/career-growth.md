@@ -24,55 +24,57 @@ Welcome to Learning and Development for the Finance Department at GitLab! The re
 
 ### Accounting
 
-- [Accountant](/job-families/finance/accountant)
-- [Accounting and External Reporting](/job-families/finance/accounting-and-external-reporting-manager)
-- [Accounting Operations](/job-families/finance/accounting-operations-manager)
-- [Accounts Payable](/job-families/finance/accounts-payable)
-- [Accounts Receivable](/job-families/finance/accounts-receivable)
-- [Billing](/job-families/finance/billing)
-- [Corporate Controller](/job-families/finance/corporate-controller)
-- [GL Accounting](/job-families/finance/general-ledger-accounting)
-- [Internal Audit](/job-families/finance/internal-audit)
-- [Payroll](/job-families/finance/payroll)
-- [Revenue Accounting](/job-families/finance/revenue-accounting)
-- [Stock Administration](/job-families/finance/stock-administrator)
-- [Technical Accounting](/job-families/finance/technical-accounting)
+- [Accountant](/job-description-library/finance/corporate-controller/accountant/)
+- [Accounting and External Reporting](/job-description-library/finance/corporate-controller/accounting-and-external-reporting-manager/#manager-accounting-and-external-reporting)
+- [Accounting Operations](/job-description-library/finance/accounting-operations/accounting-operations-manager/)
+- [Accounts Payable](/job-description-library/finance/accounting-operations/accounts-payable/)
+- [Accounts Receivable](/job-description-library/finance/accounting-operations/accounts-receivable/)
+- [Billing](/job-description-library/finance/accounting-operations/billing/)
+- [Corporate Controller](/job-description-library/finance/corporate-controller/corporate-controller/)
+- [GL Accounting](/job-description-library/finance/corporate-controller/general-ledger-accounting/)
+- [Internal Audit](/job-description-library/finance/internal-audit)
+- [Payroll](/job-description-library/finance/accounting-operations/payroll/)
+- [Revenue Accounting](/job-description-library/finance/corporate-controller/revenue-accounting/)
+- [Stock Administration](/job-description-library/finance/accounting-operations/stock-administrator/)
+- [Technical Accounting](/job-description-library/finance/corporate-controller/technical-accounting/)
 - Principal Accounting Offier
 
 ### Tax
 
 - International Tax Manager
-- [Director of Tax](/job-families/finance/tax#director-tax)
+- [Director of Tax](/job-description-library/finance/tax/)
 
 ### FP&A
 
-- [FP&A](/job-families/finance/finance/finance-planning-and-analysis/)
-- [Data and Analytics](/job-families/finance/data-and-insights-executive)
-- [VP Finance](/job-families/finance/vp-finance)
+- [FP&A](/job-description-library/finance/finance/finance-planning-and-analysis/)
+- [Data and Analytics](/job-description-library/finance/finance/finance-planning-and-analysis/)
+- [VP Finance](/job-description-library/finance/finance/vp-finance/)
 
+<!--
 ### Data and Analytics
 
-- [Data Engineer](/job-families/finance/data-engineer)
-- [Data Analyst](/job-families/finance/data-analyst)
-- [Data Scientist](/job-families/finance/data-science)
-- [Data Manager](/job-families/finance/manager-data)
+- [Data Engineer](/job-description-library/finance/data-engineer)
+- [Data Analyst](/job-description-library/finance/data-analyst)
+- [Data Scientist](/job-description-library/finance/data-science)
+- [Data Manager](/job-description-library/finance/manager-data)
+-->
 
 ### Procurement
 
-- [Procurement Operations](/job-families/finance/procurement-operations)
+- [Procurement Operations](/job-description-library/finance/accounting-operations/procurement-operations/)
 
 ### Enterprise Applications
 
-- [Business System Analyst](/job-families/finance/business-system-analyst)
-- [Finance Systems Administrator](/job-families/finance/finance-systems-administrator)
-- [Integrations Engineer](/job-families/finance/integrations-engineer)
-- [Sr. Dir. Enterprise Applications](/job-families/finance/senior-director-enterprise-applications)
-- [VP IT](/job-families/finance/VP-Information-Technology)
+- [Business System Analyst](/job-description-library/finance/information-technology/business-system-analyst/)
+- [Finance Systems Administrator](/job-description-library/finance/information-technology/finance-systems-administrator/)
+- [Integrations Engineer](/job-description-library/finance/integrations-engineer/)
+- [Sr. Dir. Enterprise Applications](/job-description-library/finance/information-technology/senior-director-enterprise-applications/)
+- [VP IT](/job-description-library/finance/information-technology/vp-information-technology/)
 
 ### IT
 
-- [IT Compliance](/job-families/finance/it-compliance)
-- [IT Heldesk Analyst](/job-families/finance/it-helpdesk-analyst)
-- [IT Operations System Engineer](/job-families/finance/it-operations-system-engineer)
-- [IT Systems Engineer](/job-families/finance/it-systems-engineer)
-- [IT Manager](/job-families/finance/manager-it)
+- [IT Compliance](/job-description-library/finance/information-technology/it-compliance/)
+- [IT Heldesk Analyst](/job-description-library/finance/information-technology/it-helpdesk-analyst/)
+- [IT Operations System Engineer](/job-description-library/finance/information-technology/it-operations-system-engineer/)
+- [IT Systems Engineer](/job-description-library/finance/information-technology/it-systems-engineer/)
+- [IT Manager](/job-description-library/finance/information-technology/manager-it/)

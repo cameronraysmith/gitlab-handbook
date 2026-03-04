@@ -4,7 +4,7 @@ title: "Infrastructure Product Management"
 
 ## Responsibilities
 
-The responsibilities of the Infrastructure Product Manager are [documented in the job-families page](/job-families/product/product-manager/).
+The responsibilities of the Infrastructure Product Manager are [documented in the job-families page](/job-description-library/product/product-manager/).
 
 ## Engagement Model
 

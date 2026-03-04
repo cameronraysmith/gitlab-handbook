@@ -10,7 +10,7 @@ This page details processes and general guidelines specific to the Executive Bus
 
 | ORG |  EBA / SR EBA  | EXECUTIVE  |
 | --- | --- | --- |
-| [CEO](/job-families/chief-executive-officer/) | **Jeanne Rotenberry**<br>Staff EBA | Bill Staples (CEO) |
+| [CEO](/job-description-library/chief-executive-officer/) | **Jeanne Rotenberry**<br>Staff EBA | Bill Staples (CEO) |
 | [Engineering](/handbook/engineering/) | **Vange Ingan**<br>Sr EBA (on leave) <br> **Sara Jamieson** (interim coverage)| Siva Padisetty (CTO) |
 | [Engineering](/handbook/engineering/) | **Liki Simonot**<br>Sr EBA | Marin Jankovski (Sr. Director of Infrastructure)<br>Tim Zallmann (VP of Engineering, Core Development)<br>Michael Wildpaner (VP Engineering) |
 | [Engineering](/handbook/engineering/) | **Kyra Wright**<br>EBA | Johnny Scarborough (VP of Support)<br>Michelle Gill (Director of Engineering, DevOps)<br>Nitin Singhal (VP Data Eng & Monitization) |
@@ -215,7 +215,7 @@ To view members of Google Groups, reference the [Google Workspace group member r
 
 ## Performance Indicators (PI)
 
-More information can be found [here](/job-families/people-group/executive-business-administrator/#performance-indicator)
+More information can be found [here](/job-description-library/people-group/executive-business-administrator/#performance-indicator)
 
 ## Signature Request procedure
 

@@ -41,7 +41,7 @@
 
 # Handbook doesn't use .html style page locations so repoint these
 /handbook/*.html /handbook/:splat/ 301
-/job-families/*.html /job-families/:splat/ 301
+/job-description-library/*.html /job-description-library/:splat/ 301
 
 # Keep permanently as the old paths are used extensively externally
 /handbook/company/all-remote/ /handbook/company/culture/all-remote/
@@ -332,3 +332,7 @@ handbook/company/culture/inclusion/tmrg-gitlab-women/ /handbook/company/culture/
 # GitLab UX Research team name change to Experience Research - remove 2026-05-13
 /handbook/product/ux/ux-research/* /handbook/product/ux/experience-research/:splat 301
 /handbook/product/ux/ux-research-coordination/* /handbook/product/ux/research-operations/:splat 301
+
+# Rename job-families to job-description-library - remove 2026-08-25
+/handbook/job-families/ /handbook/job-description-library/ 301
+/handbook/job-families/* /handbook/job-description-library/:splat 301

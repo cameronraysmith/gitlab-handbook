@@ -58,7 +58,7 @@ See [Community-related reactive workflow automation](/handbook/engineering/infra
 
 ## Merge request coaches
 
-[Merge request coaches](/job-families/expert/merge-request-coach/) are available to help contributors with their MRs. This includes:
+[Merge request coaches](/job-description-library/expert/merge-request-coach/) are available to help contributors with their MRs. This includes:
 
 - Identifying reviewers for the MR.
 - Answering questions from contributors.

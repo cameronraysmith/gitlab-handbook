@@ -13,7 +13,7 @@ The purpose of the GitLab Inc. ("GitLab") Philanthropy Policy ("Policy") is to p
 
 ### Oversight Responsibility
 
-GitLab's [ESG Team](/job-families/legal-and-corporate-affairs/environmental-social-governance/) is responsible for all the ESG activities outlined below. Decisions to support Registered Nonprofit Organizations will be vetted by the ESG Team and will follow the approval matrix below:
+GitLab's [ESG Team](/job-description-library/legal-and-corporate-affairs/environmental-social-governance/) is responsible for all the ESG activities outlined below. Decisions to support Registered Nonprofit Organizations will be vetted by the ESG Team and will follow the approval matrix below:
 
 - In-kind product donations: vetted by the ESG Team and approved by GitLab's Chief Legal Officer
 - The aggregate annual amount of contributions made pursuant to this Policy will be established as part of GitLab's annual operating plan subject to approval by GitLab's Board of Directors (the "Board")

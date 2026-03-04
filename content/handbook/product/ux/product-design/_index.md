@@ -97,8 +97,8 @@ Our [design principles](https://design.gitlab.com/get-started/principles/) are o
 
 ### Team and career
 
-- [Product Designer career path](/job-families/product/product-designer/) - Career development and role responsibilities
-- [Product Design Management path](/job-families/product/product-design-management/) - Career development and role responsibilities
+- [Product Designer career path](/job-description-library/product/product-designer/) - Career development and role responsibilities
+- [Product Design Management path](/job-description-library/product/product-design-management/) - Career development and role responsibilities
 - [Hiring Product Designers](/handbook/product/ux/product-design/hiring-product-designers/) - Our hiring process
 
 ## Leadership

@@ -67,7 +67,7 @@ See [Data Team Internships](/handbook/enterprise-data/organization/internships/)
 
 ### Data Platform
 
-- [Data Engineering Job Family](/job-families/marketing/enterprise-data/data-engineer/)
+- [Data Engineering Job Family](/job-description-library/marketing/enterprise-data/data-engineer/)
 
 ```mermaid
   graph LR;
@@ -78,11 +78,11 @@ See [Data Team Internships](/handbook/enterprise-data/organization/internships/)
     supe:fde(Staff Data Engineer)-->supe:pde(Principal Data Engineer);
   end
 
-  click supe:jde "https://handbook.gitlab.com/job-families/marketing/enterprise-data/data-engineer/#junior-data-engineer";
-  click supe:de "https://handbook.gitlab.com/job-families/marketing/enterprise-data/data-engineer/";
-  click supe:sde "https://handbook.gitlab.com/job-families/marketing/enterprise-data/data-engineer/#senior-data-engineer";
-  click supe:fde "https://handbook.gitlab.com/job-families/marketing/enterprise-data/data-engineer/#staff-data-engineer";
-  click supe:pde "https://handbook.gitlab.com/job-families/marketing/enterprise-data/data-engineer/#prinicipal-data-engineer";
+  click supe:jde "https://handbook.gitlab.com/job-description-library/marketing/enterprise-data/data-engineer/#junior-data-engineer";
+  click supe:de "https://handbook.gitlab.com/job-description-library/marketing/enterprise-data/data-engineer/";
+  click supe:sde "https://handbook.gitlab.com/job-description-library/marketing/enterprise-data/data-engineer/#senior-data-engineer";
+  click supe:fde "https://handbook.gitlab.com/job-description-library/marketing/enterprise-data/data-engineer/#staff-data-engineer";
+  click supe:pde "https://handbook.gitlab.com/job-description-library/marketing/enterprise-data/data-engineer/#prinicipal-data-engineer";
 ```
 
 #### Intermediate and Senior Data Engineer Onboarding Timeline
@@ -95,7 +95,7 @@ See [Data Team Internships](/handbook/enterprise-data/organization/internships/)
 
 ### Data Analyst
 
-- [Data Analyst Job Family](/job-families/marketing/enterprise-data/data-analyst)
+- [Data Analyst Job Family](/job-description-library/marketing/enterprise-data/data-analyst)
 
 ```mermaid
   graph LR;
@@ -106,11 +106,11 @@ See [Data Team Internships](/handbook/enterprise-data/organization/internships/)
     supe:sda(Senior Data Analyst)-->supe:fda(Staff Data Analyst);
   end
 
-  click supe:ida "https://handbook.gitlab.com/job-families/marketing/enterprise-data/data-analyst#data-analyst-intern";
-  click supe:jda "https://handbook.gitlab.com/job-families/marketing/enterprise-data/data-analyst#junior-data-analyst";
-  click supe:da "https://handbook.gitlab.com/job-families/marketing/enterprise-data/data-analyst#data-analyst";
-  click supe:sda "https://handbook.gitlab.com/job-families/marketing/enterprise-data/data-analyst#senior-data-analyst";
-  click supe:fda "https://handbook.gitlab.com/job-families/marketing/enterprise-data/data-analyst#staff-data-analyst";
+  click supe:ida "https://handbook.gitlab.com/job-description-library/marketing/enterprise-data/data-analyst#data-analyst-intern";
+  click supe:jda "https://handbook.gitlab.com/job-description-library/marketing/enterprise-data/data-analyst#junior-data-analyst";
+  click supe:da "https://handbook.gitlab.com/job-description-library/marketing/enterprise-data/data-analyst#data-analyst";
+  click supe:sda "https://handbook.gitlab.com/job-description-library/marketing/enterprise-data/data-analyst#senior-data-analyst";
+  click supe:fda "https://handbook.gitlab.com/job-description-library/marketing/enterprise-data/data-analyst#staff-data-analyst";
 ```
 
 #### Intermediate and Senior Data Analyst Onboarding Timeline
@@ -122,7 +122,7 @@ See [Data Team Internships](/handbook/enterprise-data/organization/internships/)
 
 ### Data Science
 
-- [Data Science Job Family](/job-families/marketing/enterprise-data/data-science)
+- [Data Science Job Family](/job-description-library/marketing/enterprise-data/data-science)
 
 ```mermaid
   graph LR;
@@ -130,10 +130,10 @@ See [Data Team Internships](/handbook/enterprise-data/organization/internships/)
     supe:ds(Data Scientist)-->supe:sds(Senior Data Scientist)-->supe:stds(Staff Data Scientist)-->supe:pds(Principal Data Scientist);
   end
 
-  click supe:ds "https://handbook.gitlab.com/job-families/marketing/enterprise-data/data-science/#data-scientist-intermediate";
-  click supe:sds "https://handbook.gitlab.com/job-families/marketing/enterprise-data/data-science/#senior-data-scientist";
-  click supe:stds "https://handbook.gitlab.com/job-families/marketing/enterprise-data/data-science/#staff-data-scientist";
-  click supe:pds "https://handbook.gitlab.com/job-families/marketing/enterprise-data/data-science/#principal-data-scientist";
+  click supe:ds "https://handbook.gitlab.com/job-description-library/marketing/enterprise-data/data-science/#data-scientist-intermediate";
+  click supe:sds "https://handbook.gitlab.com/job-description-library/marketing/enterprise-data/data-science/#senior-data-scientist";
+  click supe:stds "https://handbook.gitlab.com/job-description-library/marketing/enterprise-data/data-science/#staff-data-scientist";
+  click supe:pds "https://handbook.gitlab.com/job-description-library/marketing/enterprise-data/data-science/#principal-data-scientist";
 ```
 
 #### Intermediate and Senior Data Scientist Onboarding Timeline
@@ -146,7 +146,7 @@ See [Data Team Internships](/handbook/enterprise-data/organization/internships/)
 
 ### Analytics Engineering
 
-- [Analytics Engineering Job Family](/job-families/marketing/enterprise-data/analytics-engineer)
+- [Analytics Engineering Job Family](/job-description-library/marketing/enterprise-data/analytics-engineer)
 
 ```mermaid
   graph LR;
@@ -157,11 +157,11 @@ See [Data Team Internships](/handbook/enterprise-data/organization/internships/)
     supe:fae(Staff Analytics Engineer)-->supe:pae(Principal Analytics Engineer);
   end
 
-  click supe:ae "https://handbook.gitlab.com/job-families/marketing/enterprise-data/analytics-engineer/#associate-analytics-engineer";
-  click supe:ae "https://handbook.gitlab.com/job-families/marketing/enterprise-data/analytics-engineer#analytics-engineer-intermediate";
-  click supe:sae "https://handbook.gitlab.com/job-families/marketing/enterprise-data/analytics-engineer#senior-analytics-engineer";
-  click supe:fae "https://handbook.gitlab.com/job-families/marketing/enterprise-data/analytics-engineer#staff-analytics-engineer";
-  click supe:pae "https://handbook.gitlab.com/job-families/marketing/enterprise-data/analytics-engineer#principal-analytics-engineer";
+  click supe:ae "https://handbook.gitlab.com/job-description-library/marketing/enterprise-data/analytics-engineer/#associate-analytics-engineer";
+  click supe:ae "https://handbook.gitlab.com/job-description-library/marketing/enterprise-data/analytics-engineer#analytics-engineer-intermediate";
+  click supe:sae "https://handbook.gitlab.com/job-description-library/marketing/enterprise-data/analytics-engineer#senior-analytics-engineer";
+  click supe:fae "https://handbook.gitlab.com/job-description-library/marketing/enterprise-data/analytics-engineer#staff-analytics-engineer";
+  click supe:pae "https://handbook.gitlab.com/job-description-library/marketing/enterprise-data/analytics-engineer#principal-analytics-engineer";
 ```
 
 #### Intermediate and Senior Analytics Engineer Onboarding Timeline
@@ -176,7 +176,7 @@ See [Data Team Internships](/handbook/enterprise-data/organization/internships/)
 
 #### Data Governance and Quality Analyst Job Family
 
-- [Data Governance and Quality Analyst Job Family](/job-families/marketing/enterprise-data/data-governance-and-quality-analyst)
+- [Data Governance and Quality Analyst Job Family](/job-description-library/marketing/enterprise-data/data-governance-and-quality-analyst)
 
 ```mermaid
   graph LR;
@@ -186,10 +186,10 @@ See [Data Team Internships](/handbook/enterprise-data/organization/internships/)
     supe:sdgq(Senior Data Governance and Quality Analyst)-->supe:sfdgq(Staff Data Governance and Quality Analyst);
   end
 
-  click supe:adgq "https://handbook.gitlab.com/job-families/marketing/enterprise-data/data-governance-and-quality-analyst/#data-governance-and-quality-analyst-associate";
-  click supe:dgq "https://handbook.gitlab.com/job-families/marketing/enterprise-data/data-governance-and-quality-analyst/#data-governance-and-quality-analyst-intermediate";
-  click supe:sdgq "https://handbook.gitlab.com/job-families/marketing/enterprise-data/data-governance-and-quality-analyst/#senior-data-governance-and-quality-analyst";
-  click supe:sfdgq "https://handbook.gitlab.com/job-families/marketing/enterprise-data/data-governance-and-quality-analyst/#staff-data-governance-and-quality-analyst";
+  click supe:adgq "https://handbook.gitlab.com/job-description-library/marketing/enterprise-data/data-governance-and-quality-analyst/#data-governance-and-quality-analyst-associate";
+  click supe:dgq "https://handbook.gitlab.com/job-description-library/marketing/enterprise-data/data-governance-and-quality-analyst/#data-governance-and-quality-analyst-intermediate";
+  click supe:sdgq "https://handbook.gitlab.com/job-description-library/marketing/enterprise-data/data-governance-and-quality-analyst/#senior-data-governance-and-quality-analyst";
+  click supe:sfdgq "https://handbook.gitlab.com/job-description-library/marketing/enterprise-data/data-governance-and-quality-analyst/#staff-data-governance-and-quality-analyst";
 ```
 
 #### Intermediate and Senior Data Governance and Quality Analyst Onboarding Timeline
@@ -202,7 +202,7 @@ See [Data Team Internships](/handbook/enterprise-data/organization/internships/)
 
 ### Data Governance and Quality Program Manager Job Family
 
-- [Data Governance and Quality Analyst Job Family](/job-families/marketing/enterprise-data/data-governance-and-quality-program-manager)
+- [Data Governance and Quality Analyst Job Family](/job-description-library/marketing/enterprise-data/data-governance-and-quality-program-manager)
 
 ```mermaid
   graph LR;
@@ -211,14 +211,14 @@ See [Data Team Internships](/handbook/enterprise-data/organization/internships/)
     supe:sdgqp(Senior Data Governance and Quality Program Manager)-->supe:sfdgqp(Staff Data Governance and Quality Program Manager);
   end
 
-  click supe:dgq "https://handbook.gitlab.com/job-families/marketing/enterprise-data/data-governance-and-quality-program-manager/#data-governance-and-quality-program-manager";
-  click supe:sdgq "https://handbook.gitlab.com/job-families/marketing/enterprise-data/data-governance-and-quality-program-manager/#senior-data-governance-and-quality-program-manager";
-  click supe:sfdgq "https://handbook.gitlab.com/job-families/marketing/enterprise-data/data-governance-and-quality-program-manager/#staff-data-governance-and-quality-program-manager";
+  click supe:dgq "https://handbook.gitlab.com/job-description-library/marketing/enterprise-data/data-governance-and-quality-program-manager/#data-governance-and-quality-program-manager";
+  click supe:sdgq "https://handbook.gitlab.com/job-description-library/marketing/enterprise-data/data-governance-and-quality-program-manager/#senior-data-governance-and-quality-program-manager";
+  click supe:sfdgq "https://handbook.gitlab.com/job-description-library/marketing/enterprise-data/data-governance-and-quality-program-manager/#staff-data-governance-and-quality-program-manager";
 ```
 
 ### Data Management
 
-- [Data Management Job Family](/job-families/marketing/enterprise-data/manager-data/)
+- [Data Management Job Family](/job-description-library/marketing/enterprise-data/manager-data/)
 
 ```mermaid
   graph LR;
@@ -228,10 +228,10 @@ See [Data Team Internships](/handbook/enterprise-data/organization/internships/)
     supe:dd(Director, Data)-->supe:sdd(Senior Director, Data);
   end
 
-  click supe:md "https://handbook.gitlab.com/job-families/marketing/enterprise-data/manager-data/#manager-data-intermediate";
-  click supe:smd "https://handbook.gitlab.com/job-families/marketing/enterprise-data/manager-data/#manager-data-intermediate";
-  click supe:dd "https://handbook.gitlab.com/job-families/marketing/enterprise-data/data-and-insights-executive/#director-data-and-insights";
-  click supe:sdd "https://handbook.gitlab.com/job-families/marketing/enterprise-data/data-and-insights-executive/#senior-director-data-and-insights";
+  click supe:md "https://handbook.gitlab.com/job-description-library/marketing/enterprise-data/manager-data/#manager-data-intermediate";
+  click supe:smd "https://handbook.gitlab.com/job-description-library/marketing/enterprise-data/manager-data/#manager-data-intermediate";
+  click supe:dd "https://handbook.gitlab.com/job-description-library/marketing/enterprise-data/data-and-insights-executive/#director-data-and-insights";
+  click supe:sdd "https://handbook.gitlab.com/job-description-library/marketing/enterprise-data/data-and-insights-executive/#senior-director-data-and-insights";
 ```
 
 #### Data Manager Onboarding Timeline

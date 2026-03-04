@@ -5,8 +5,8 @@ description: "Tips on how to prepare for your interview - Customer Support"
 
 ## Most common open roles in Customer Support
 
-- [Support Engineer](/job-families/engineering/support-engineer)
-- [Support Engineering Manager](/job-families/engineering/support-management)
+- [Support Engineer](/job-description-library/engineering/support-engineer)
+- [Support Engineering Manager](/job-description-library/engineering/support-management)
 
 ## Tips on how to prepare for your Support Engineer interview
 

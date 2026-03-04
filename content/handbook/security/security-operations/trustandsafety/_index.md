@@ -41,24 +41,24 @@ We want to make our corner of the internet a little safer, but also be the best 
 <tbody>
 <tr>
 <td>Matt Coons</td>
-<td><a href="/job-families/security/trust-and-safety">Trust and Safety Functional Leader</a></td>
+<td><a href="/job-description-library/security/trust-and-safety">Trust and Safety Functional Leader</a></td>
 </tr>
 <tr>
 <tr>
 <td>Joanna Rubi</td>
-<td><a href="/job-families/security/trust-and-safety">Security Engineer, Trust & Safety</a></td>
+<td><a href="/job-description-library/security/trust-and-safety">Security Engineer, Trust & Safety</a></td>
 </tr>
 <tr>
 <td>Shawn Sichak</td>
-<td><a href="/job-families/security/trust-and-safety">Security Engineer, Trust & Safety</a></td>
+<td><a href="/job-description-library/security/trust-and-safety">Security Engineer, Trust & Safety</a></td>
 </tr>
 <tr>
 <td>Westley van den Berg</td>
-<td><a href="/job-families/security/trust-and-safety">Security Analyst, Trust & Safety</a></td>
+<td><a href="/job-description-library/security/trust-and-safety">Security Analyst, Trust & Safety</a></td>
 </tr>
 <tr>
 <td>Ruby Nealon</td>
-<td><a href="/job-families/security/trust-and-safety">Security Engineer, Trust & Safety</a></td>
+<td><a href="/job-description-library/security/trust-and-safety">Security Engineer, Trust & Safety</a></td>
 </tr>
 <tr>
 </tbody>

@@ -27,7 +27,7 @@ The following teams are available through HelpLab:
 - [People Compliance](/handbook/people-group/people-compliance/)
 - [Background Checks](/handbook/people-group/contracts-probation-periods/#background-screenings)
 - [Global Benefits](/handbook/total-rewards/benefits/general-and-entity-benefits/)
-- [People Technology and Analytics](/job-families/people-group/people-systems-and-analytics/)
+- [People Technology and Analytics](/job-description-library/people-group/people-systems-and-analytics/)
 - [Team Member Relations](/handbook/people-group/team-member-relations/)
 - [Absence Management](/handbook/people-policies/leave-of-absence/) & [Paid Time Off](/handbook/people-group/time-off-and-absence/time-off-types/)
 - [Stock Admin](/handbook/total-rewards/stock-options/)

@@ -13,16 +13,16 @@ The account team works together to drive value, success, and growth for a custom
 
 An Enterprise account team is comprised of the following people:
 
-- [Strategic Account Executive (SAE)](/job-families/sales/strategic-account-executive/)
-- [Solutions Architect (SA)](/job-families/sales/solutions-architect/)
-- [Customer Success Manager (CSM)](/job-families/sales/customer-success-management/) for [qualifying accounts](/handbook/customer-success/csm/services/#csm-alignment)
+- [Strategic Account Executive (SAE)](/job-description-library/sales/enterprise-account-executive/#strategic-account-executive)
+- [Solutions Architect (SA)](/job-description-library/sales/solutions-architect/)
+- [Customer Success Manager (CSM)](/job-description-library/sales/customer-success-management/) for [qualifying accounts](/handbook/customer-success/csm/services/#csm-alignment)
 
 ### Commercial/Mid-Market
 
 A Mid-Market account team is comprised of the following people:
 
-- [Account Executive (AE)](/job-families/sales/account-executive/)
-- [Customer Success Manager (CSM)](/job-families/sales/customer-success-management/) for [qualifying accounts](/handbook/customer-success/csm/services/#csm-alignment)
+- [Account Executive (AE)](/job-description-library/sales/account-executive/)
+- [Customer Success Manager (CSM)](/job-description-library/sales/customer-success-management/) for [qualifying accounts](/handbook/customer-success/csm/services/#csm-alignment)
 
 In Mid-Market, Solutions Architects are pooled so they are not aligned with specific account teams.
 
@@ -174,7 +174,7 @@ Identify and flag risks to the appropriate teams while maintaining communication
   - Keep up to date with progress and current actions
   - Offer additional follow-up options, such as  [Expert Services](https://about.gitlab.com/services/catalog/))
 
-- **With [Renewal Managers](/job-families/sales/renewal-manager/)**
+- **With [Renewal Managers](/job-description-library/sales/renewal-manager/)**
   - Engaging with renewal manager 4 months before the renewal
   - Prepare and support renewal discussion with renewal manager
   - Actively working with [AE](/handbook/sales/) and renewal manager in case of risk
@@ -220,7 +220,7 @@ The account team should meet in order to drive strategic growth towards accounts
 
 As a recommendation to [make the most efficient use of everyone's time](/handbook/values/#be-respectful-of-others-time), these calls should not happen more than once a week, unless there is a specific and urgent need. There is no requirement to have recurring account team calls, but different regions and segments may approach account team alignments and engagement differently. For clarity on specific regions' or segments' approaches, reach out to the corresponding CSM Manager(s).
 
-Account teams may choose to include the [Sales Development Representative (SDR)](/job-families/marketing/sales-development-representative/) in their account meetings for any targeted growth or wider account expansion.
+Account teams may choose to include the [Sales Development Representative (SDR)](/job-description-library/marketing/sales-development-representative/) in their account meetings for any targeted growth or wider account expansion.
 
 ### Who Leads the Meeting?
 

@@ -25,7 +25,7 @@ description: "These are the expected competencies of an Intermediate Fullstack E
 
 #### Contributor Success
 
-Please refer to [Contributor Success Fullstack Engineer](/job-families/marketing/contributor-success/fullstack-engineer/#contributor-success-fullstack-engineer)
+Please refer to [Contributor Success Fullstack Engineer](/job-description-library/marketing/contributor-success/fullstack-engineer/#contributor-success-fullstack-engineer)
 
 ### Values Alignment
 

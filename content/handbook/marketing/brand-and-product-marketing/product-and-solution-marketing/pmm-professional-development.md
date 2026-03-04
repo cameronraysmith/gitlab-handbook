@@ -4,7 +4,7 @@ title: "Product Marketing Professional Development"
 
 ## The PMM Role
 
-The Handbook's [Product Marketing Manager Role Page](/job-families/marketing/product-marketing-manager/) outlines the key responsibilities of your role. This page will discuss the ways in which you can measure and improve your performance in that role and develop yourself as a Marketer and [GitLab Team Member](/handbook/communication/top-misused-terms/).
+The Handbook's [Product Marketing Manager Role Page](/job-description-library/marketing/product-marketing-manager/) outlines the key responsibilities of your role. This page will discuss the ways in which you can measure and improve your performance in that role and develop yourself as a Marketer and [GitLab Team Member](/handbook/communication/top-misused-terms/).
 
 ## Career Development Within Product Marketing
 

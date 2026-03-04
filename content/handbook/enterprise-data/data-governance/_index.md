@@ -21,23 +21,23 @@ The **mission** of the data governance program is to build data governance and d
 <tbody>
 <tr>
 <td>Krishna Priya Vasireddy</td>
-<td><a href="/job-families/marketing/enterprise-data/data-and-insights-executive/#director-data-governance-and-quality">Direction, Data and Analytics</a></td>
+<td><a href="/job-description-library/marketing/enterprise-data/data-and-insights-executive/#director-data-governance-and-quality">Direction, Data and Analytics</a></td>
 </tr>
 <tr>
 <td>Sushma N</td>
-<td><a href="/job-families/marketing/enterprise-data/data-governance-and-quality-analyst/#staff-data-governance-and-quality-analyst">Staff Data Governance and Quality Program Manager</a></td>
+<td><a href="/job-description-library/marketing/enterprise-data/data-governance-and-quality-analyst/#staff-data-governance-and-quality-analyst">Staff Data Governance and Quality Program Manager</a></td>
 </tr>
 <tr>
 <td>Jingsi Zhang</td>
-<td><a href="/job-families/marketing/enterprise-data/data-governance-and-quality-analyst/#senior-data-governance-and-quality-analyst">Senior Data Governance and Quality Analyst</a></td>
+<td><a href="/job-description-library/marketing/enterprise-data/data-governance-and-quality-analyst/#senior-data-governance-and-quality-analyst">Senior Data Governance and Quality Analyst</a></td>
 </tr>
 <tr>
 <td>Tejas Gupta</td>
-<td><a href="/job-families/marketing/enterprise-data/data-governance-and-quality-analyst/#data-governance-and-quality-analyst-associate">Associate Data Governance and Quality Analyst</a></td>
+<td><a href="/job-description-library/marketing/enterprise-data/data-governance-and-quality-analyst/#data-governance-and-quality-analyst-associate">Associate Data Governance and Quality Analyst</a></td>
 </tr>
 <tr>
 <td>Varun Maheshwari</td>
-<td><a href="/job-families/marketing/enterprise-data/data-governance-and-quality-analyst/#data-governance-and-quality-analyst-intermediate">Data Governance and Quality Analyst</a></td>
+<td><a href="/job-description-library/marketing/enterprise-data/data-governance-and-quality-analyst/#data-governance-and-quality-analyst-intermediate">Data Governance and Quality Analyst</a></td>
 </tr>
 </tbody>
 </table>

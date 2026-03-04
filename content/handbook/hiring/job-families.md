@@ -3,7 +3,7 @@ title: Job Families
 description: "Job families are organized by function at GitLab and we use them to inform candidates of roles and current team members to evaluate their performance."
 ---
 
-- Job families are [organized by function in directories in the `content-sites/handbook` repository](https://gitlab.com/gitlab-com/content-sites/handbook/-/tree/main/content/job-families).
+- Job families are [organized by function in directories in the `content-sites/handbook` repository](https://gitlab.com/gitlab-com/content-sites/handbook/-/tree/main/content/job-description-library/).
 - For any questions related to job families, please post in #job-family.
 
 ### Things to Keep in Mind
@@ -41,7 +41,7 @@ Anyone can create or edit a job family, but generally it is the responsibility o
 
 ## Templates for New Job Family
 
-There are two templates on this page. The first template is appropriate when the job family has 1 or 2 job titles and more levels (i.e. junior, intermediate, senior, manager, director) or specialties; [for example](/job-families/engineering/backend-engineer). There can be many levels for each of the titles. The second template is appropriate when there are many different job titles within the same family; [for example](/job-families/people-group/total-rewards).
+There are two templates on this page. The first template is appropriate when the job family has 1 or 2 job titles and more levels (i.e. junior, intermediate, senior, manager, director) or specialties; [for example](/job-description-library/engineering/backend-engineer). There can be many levels for each of the titles. The second template is appropriate when there are many different job titles within the same family; [for example](/job-description-library/people-group/total-rewards).
 
 {{< youtube "8cUTvSwUqVc" >}}
 
@@ -163,7 +163,7 @@ Additional details about our process can be found on our [hiring page]({{</* ref
 - Specialities may be relevant for some but not all levels. Clarify which specialties each level pertains to. If there are no specialties remove the section.
 - [Segment](/handbook/sales/field-operations/gtm-resources/): A Segment is something you will see with Sales based Job Families (Example, Enterprise, Mid-market, SMB, Public Sector). If there is no segment for the job family remove the section.
 - If performance indicators are the same for all the levels on the job family do not list them under the levels section, rather list them at the end of the entire job family. Remove either the performance indicator section in the level section or at the end of the template.
-- Career Ladder: The next job family. All levels should be on one job family, except when the next job family manages over multiple job families. For [example](/job-families/people-group/people-operations#career-ladder). Some teams added a Career Path: **Moving to and moving from*- which describes possible current and future roles which move to the job family and which the job family might move to. Here is [an example](/job-families/product/product-manager#moving-to-and-moving-from).
+- Career Ladder: The next job family. All levels should be on one job family, except when the next job family manages over multiple job families. For [example](/job-description-library/people-group/people-operations#career-ladder). Some teams added a Career Path: **Moving to and moving from*- which describes possible current and future roles which move to the job family and which the job family might move to. Here is [an example](/job-description-library/product/product-manager#moving-to-and-moving-from).
 - The **Compensation** and **About GitLab** sections will auto-populate because of the job family formatting.
 
 ### Job Family Template 2
@@ -260,7 +260,7 @@ Here is a brief [walkthrough](https://docs.google.com/presentation/d/1ZNsMLhk5ZB
 
 1. Go to the [`content-sites/handbook`](https://gitlab.com/gitlab-com/content-sites/handbook) project on `gitlab.com`
 1. Select the [content](https://gitlab.com/gitlab-com/content-sites/handbook/-/tree/main/content) directory
-1. Go to the [job-families](https://gitlab.com/gitlab-com/content-sites/handbook/-/tree/main/content/job-families) directory
+1. Go to the [job-description-library](https://gitlab.com/gitlab-com/content-sites/handbook/-/tree/main/content/job-description-library/) directory
 1. Select the department where you will be making the new job family (i.e. Marketing, Sales, etc)
 1. Once you are in the correct department directory, select the `+`
 1. From the drop down list, select `New file`
@@ -278,7 +278,7 @@ Here is a brief [walkthrough](https://docs.google.com/presentation/d/1ZNsMLhk5ZB
 
 ## Creating an Overview page
 
-In cases where a job family is quite large you may decide to create an overview page of the job family. This helps when we are actively sourcing for external candidates on a role. [Here](/job-families/people-group/recruiting-operations-insights/overview) is an example of a job family overview page.
+In cases where a job family is quite large you may decide to create an overview page of the job family. This helps when we are actively sourcing for external candidates on a role.
 
 {{< youtube "eECNGB-JkZE" >}}
 
@@ -288,12 +288,12 @@ In cases where a job family is quite large you may decide to create an overview 
 
 ### Format
 
-For every overview page we created, the page has the URL `/job-families/department/title/overview/` and should be
+For every overview page we created, the page has the URL `/job-description-library/department/title/overview/` and should be
 created starting from the template. There's only a few additions you should do with the template.
 
 ### New Job Family Overview creation
 
-1. Create the folder in `/job-families/[department]/[name-of-job-family]/overview`, being sure to use only lower case in naming your directory if it doesn't already exist, and add it to the correct department subdirectory.
+1. Create the folder in `/job-description-library/[department]/[name-of-job-family]/overview`, being sure to use only lower case in naming your directory if it doesn't already exist, and add it to the correct department subdirectory.
 1. The file type should be `_index.md`.
 1. Copy the template and add it to your new file
 1. Update all the places that need updates:
@@ -353,8 +353,8 @@ The following results lead to failure of the pipeline:
   - If the pipeline does fail, the first recommendation is to read the error. It will say what is wrong with the text. For example:
 
    ```text
-   1. ["ATTENTION: In /builds/gitlab-com/www-gitlab-com/sites/uncategorized/source/job-families/marketing/reference-program-manager/index.html.md you're using masculine gender-coded language", "Masculine coded words used: analyst, analytical, decision, driven, leader"]
-   2. ["ATTENTION: In /builds/gitlab-com/www-gitlab-com/sites/uncategorized/source/job-families/marketing/production-designer/index.html.md you're using fixed-coded language", "Fixed coded words used: established"]
+   1. ["ATTENTION: In /builds/gitlab-com/www-gitlab-com/sites/uncategorized/source/job-description-library/marketing/reference-program-manager/index.html.md you're using masculine gender-coded language", "Masculine coded words used: analyst, analytical, decision, driven, leader"]
+   2. ["ATTENTION: In /builds/gitlab-com/www-gitlab-com/sites/uncategorized/source/job-description-library/marketing/production-designer/index.html.md you're using fixed-coded language", "Fixed coded words used: established"]
    ```
 
    In this case, there are two job families that failed and each for a different reason. You can do two things now:
@@ -366,7 +366,7 @@ The following results lead to failure of the pipeline:
 {{< youtube "9EJkgBRUSDA" >}}
 
 - All job families should have performance indicators (PIs).
-- Performance indicators should tell you whether or not you're doing your job well or correctly. For example, our [Vice President, Investor Relations](/job-families/finance/investor-relations#vice-president-investor-relations) role has performance indicators that compare how we're being described by analysts to how we describe ourselves.
+- Performance indicators should tell you whether or not you're doing your job well or correctly. For example, our [Vice President, Investor Relations](/job-description-library/finance/investor-relations#vice-president-investor-relations) role has performance indicators that compare how we're being described by analysts to how we describe ourselves.
 - Performance indicators are important because people want to know that they're contributing.
 - Candidates want to know what success looks like in a role.
 - Team Members want to know how they're being measured for success.

@@ -5,7 +5,7 @@ description: "GitLab Partner Onboarding Workflow & Enablement Resource"
 
 This page is a collection of GitLab enablement resources targeted at partners. Its main goal is to onboard the technical pre-sales teams of partners into our [Channel Partner Program](/handbook/resellers/). But other sales professionals and services engineers can find a good deal of useful information in it too.
 
-For new partners, the intended usage is to go from top to bottom, following the numbered chapters in order, while being supported by an [Ecosystem Sales Manager](/job-families/sales/partner-account-manager/) and an [Ecosystem Solutions Architect](/job-families/sales/solutions-architect/#ecosystem-solutions-architect) along the way.
+For new partners, the intended usage is to go from top to bottom, following the numbered chapters in order, while being supported by an [Ecosystem Sales Manager](/job-description-library/sales/partner-account-manager/) and an [Ecosystem Solutions Architect](/job-description-library/sales/solutions-architect/#ecosystem-solutions-architect) along the way.
 
 ## 1. General Knowledge
 
@@ -128,7 +128,7 @@ GitLab is a complex product in the highly competitive market of development tool
 
 * [**Proof of Value (POV)**](/handbook/solutions-architects/tools-and-resources/pov/)
 
-  A collection of resources for conducting POVs. These are the same ones GitLab's own Solution Architects use in their day-to-day jobs. If some links lead you to a login screen, reach out to your [Ecosystem Solutions Architect](/job-families/sales/solutions-architect/#ecosystem-solutions-architect) for access.
+  A collection of resources for conducting POVs. These are the same ones GitLab's own Solution Architects use in their day-to-day jobs. If some links lead you to a login screen, reach out to your [Ecosystem Solutions Architect](/job-description-library/sales/solutions-architect/#ecosystem-solutions-architect) for access.
 
 * [**The DevSecOps Story: Official Customer Deck**](https://partners.gitlab.com/px/-/gitlab-platform-overview)
 
@@ -154,7 +154,7 @@ GitLab is a complex product in the highly competitive market of development tool
 
 * **Competitive Intelligence**
 
-  Please reach out to your [Ecosystem Sales Manager](/job-families/sales/partner-account-manager/) or [Ecosystem Solution Architect](/job-families/sales/solutions-architect/#ecosystem-solutions-architect) in case you need help with competitive situations against other vendors.
+  Please reach out to your [Ecosystem Sales Manager](/job-description-library/sales/partner-account-manager/) or [Ecosystem Solution Architect](/job-description-library/sales/solutions-architect/#ecosystem-solutions-architect) in case you need help with competitive situations against other vendors.
 
 ## 4. Demoing GitLab
 
@@ -173,18 +173,18 @@ Get a deeper technical understanding of GitLab in order to be able to execute an
 * Use the [**Tanuki Racing project's self-guided workshops**](https://gitlab.com/gitlab-learn-labs/sample-projects/tanuki-racing) to learn about more advanced scenarios and get hands-on experience with the product.
 
   Even though most of the content here is presented as workshops, you can use them as the basis of your own demos, depending on the customer use-case.
-  The content of this repository is being kept up to date on an ongoing basis by our [Demo Architect](/job-families/sales/demo-architect/) team.
+  The content of this repository is being kept up to date on an ongoing basis by our [Demo Architect](/job-description-library/sales/demo-architect/) team.
   Usage instructions are in the [README file](https://gitlab.com/gitlab-learn-labs/sample-projects/tanuki-racing/-/blob/main/README.md?ref_type=heads) in the root of the repository.
 
   At the time of writing this (2026-02-24), the **Duo Agent Platform** module is available in a separate repo, [this one](https://gitlab.com/gitlab-learn-labs/sample-projects/dap-swag-shop), with instructions stored [here](https://gitlab.com/gitlab-learn-labs/sample-projects/dap-swag-shop/-/blob/main/RunBooks/DAP-Workshop.md).
 
-  Make sure to involve your [Ecosystem Solutions Architect](/job-families/sales/solutions-architect/#ecosystem-solutions-architect) and ask them for help if needed.
+  Make sure to involve your [Ecosystem Solutions Architect](/job-description-library/sales/solutions-architect/#ecosystem-solutions-architect) and ask them for help if needed.
 
 ## 5. Building services
 
 Building a compelling service offering around GitLab for your customers is not a small task. To make it easier, our team has collected all the necessary technical resources to support you with that in [this Handbook page](/handbook/resellers/partner-enablement). We've dedicated a separate section just to partner services, which you can find [here](/handbook/resellers/partner-enablement/#4--post-sales-implementation-and-adoption-journey).
 
-In case you have a specific use-case with your customers that you can't find enough information about, then don't hesitate to contact your [Ecosystem Solutions Architect](/job-families/sales/solutions-architect/#ecosystem-solutions-architect).
+In case you have a specific use-case with your customers that you can't find enough information about, then don't hesitate to contact your [Ecosystem Solutions Architect](/job-description-library/sales/solutions-architect/#ecosystem-solutions-architect).
 
 ## 6. Staying up to date
 

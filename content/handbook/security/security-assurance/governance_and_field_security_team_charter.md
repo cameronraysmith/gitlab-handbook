@@ -12,7 +12,7 @@ The mission of the Security Enablement team is to: (i) drive the development of 
 
 Please refer to the following roles and responsibilities for Security Enablement team members. All three specialties (Governance, Field Security, Sec. Assurance Automation) can be found under each job grade:
 
-[Security Assurance team member roles and responsibilities](/job-families/security/security-assurance-job-family/)
+[Security Assurance team member roles and responsibilities](/job-description-library/security/security-assurance-job-family/)
 {.h4}
 
 ## High Level Core Competencies

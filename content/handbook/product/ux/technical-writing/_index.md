@@ -14,10 +14,10 @@ Anyone can contribute to the documentation. Follow our [GitLab documentation gui
 
 For more information on the team size and team members, see [Meet Our Team](/handbook/company/team/?departmentOrDivision=Technical+Writing), filtered by Technical Writing. The roles in our team include:
 
-- [Technical Writers](/job-families/product/technical-writer/) at Intermediate, Senior, and Staff levels.
-- [Technical Writing Managers](/job-families/product/technical-writing-manager/).
-- [Fullstack Engineers, Technical Writing](/job-families/product/ux-fullstack-engineer/).
-- A [Technical Writing Director](/job-families/product/technical-writing-manager/#director-technical-writing).
+- [Technical Writers](/job-description-library/product/technical-writer/) at Intermediate, Senior, and Staff levels.
+- [Technical Writing Managers](/job-description-library/product/technical-writing-manager/).
+- [Fullstack Engineers, Technical Writing](/job-description-library/product/ux-fullstack-engineer/).
+- A [Technical Writing Director](/job-description-library/product/technical-writing-manager/#director-technical-writing).
 
 ## Contact Us
 
@@ -255,7 +255,7 @@ Some Technical Writers are members of the [DocOps group](https://gitlab.com/gitl
 which is responsible for:
 
 - Maintaining content quality through testing and linting in CI/CD pipelines and on your local machine.
-- Assisting [Docs Engineers](/job-families/product/ux-fullstack-engineer/) with operations tasks when asked, or when
+- Assisting [Docs Engineers](/job-description-library/product/ux-fullstack-engineer/) with operations tasks when asked, or when
   those engineers are not online. For example, helping with Pages configuration, deployments, scheduled pipelines, and
   review apps.
 - Updating dependencies for linting tools, and rolling those updates out in upstream documentation projects.

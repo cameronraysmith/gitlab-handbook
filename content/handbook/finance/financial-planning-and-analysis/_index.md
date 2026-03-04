@@ -42,7 +42,7 @@ FP&A comprises five different sub-teams to support our FP&A goals:
 
 - [Finance Issue Tracker](https://gitlab.com/gitlab-com/finance/issues)
 - [Analytics Issue Tracker](https://gitlab.com/gitlab-data/analytics) for all data, dashboard, or reporting requests
-- [FP&A Job Ladder](/job-families/finance/finance/finance-planning-and-analysis/)
+- [FP&A Job Ladder](/job-description-library/finance/finance/finance-planning-and-analysis/)
 - [Adaptive Insights](adaptive-insights/)
 
 ### Key Slack Channels

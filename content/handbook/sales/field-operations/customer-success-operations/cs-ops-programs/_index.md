@@ -19,10 +19,10 @@ You can see more information about what we do and our strategy in the following 
 
 | Person | Role |
 | ------ | ------ |
-| [Brittney Sinq](https://gitlab.com/bsinq) | [Sr. Director, CS Strategy & Operations](/job-families/sales/director-customer-operations/) |
-| [Michelle Harris](https://gitlab.com/mharris3) | [Sr. Program Manager, Customer Programs](/job-families/sales/program-manager-customer-programs/#senior-program-manager-customer-programs) |
-| [Raluca Gorbanescu](https://gitlab.com/RGorbanescu) | [Sr. Program Manager, Scale](/job-families/sales/program-manager-customer-programs/?search=scale#senior-program-manager-customer-programs) |
-| [John Gamboa](https://gitlab.com/johnpgamboa) | [Program Manager, Customer Programs](/job-families/sales/program-manager-customer-programs) |
+| [Brittney Sinq](https://gitlab.com/bsinq) | [Sr. Director, CS Strategy & Operations](/job-description-library/sales/director-customer-operations/) |
+| [Michelle Harris](https://gitlab.com/mharris3) | [Sr. Program Manager, Customer Programs](/job-description-library/sales/program-manager-customer-programs/#senior-program-manager-customer-success-strategy--operations) |
+| [Raluca Gorbanescu](https://gitlab.com/RGorbanescu) | [Sr. Program Manager, Scale](/job-description-library/sales/program-manager-customer-programs/#senior-program-manager-customer-success-strategy--operations) |
+| [John Gamboa](https://gitlab.com/johnpgamboa) | [Program Manager, Customer Programs](/job-description-library/sales/program-manager-customer-programs) |
 
 ## Related Content
 

@@ -18,7 +18,7 @@ At GitLab we use Sustainability and ESG interchangeably. Both terms are relevant
 
 ## Team Overview & Vision
 
-The Sustainability [Team](/job-families/legal-and-corporate-affairs/environmental-social-governance/) creates and maintains GitLab's Corporate Sustainability strategy and programs by driving and integrating responsible business practices and ESG regulatory compliance.
+The Sustainability [Team](/job-description-library/legal-and-corporate-affairs/environmental-social-governance/) creates and maintains GitLab's Corporate Sustainability strategy and programs by driving and integrating responsible business practices and ESG regulatory compliance.
 
 The Sustainability team builds and maintains strong internal and external relationships to understand stakeholder expectations - including customer, investor and team members. This engagement allows us to remain customer centric and easy to do business with while meeting shareholder and team member expectations.
 

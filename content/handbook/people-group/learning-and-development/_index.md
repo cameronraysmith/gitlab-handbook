@@ -34,9 +34,9 @@ title: Talent Development
 We are a small team, but we've got a big role to play at GitLab!
 
 - Interim Head of Talent Management and Development: Marcy Tavano
-- [Senior Learning and Development Program Manager](/job-families/people-group/learning-development#intermediate-learning--development-program-manager): [Jamie Allen](/handbook/company/team/#jallen16)
-- [Senior Learning and Development Program Manager](/job-families/people-group/learning-development#intermediate-learning--development-program-manager): Lauren Cairns
-- [Senior Learning and Development Program Manager](/job-families/people-group/learning-development#intermediate-learning--development-program-manager): MQ Gillespie
+- [Senior Learning and Development Program Manager](/job-description-library/people-group/learning-development#intermediate-learning--development-program-manager): [Jamie Allen](/handbook/company/team/#jallen16)
+- [Senior Learning and Development Program Manager](/job-description-library/people-group/learning-development#intermediate-learning--development-program-manager): Lauren Cairns
+- [Senior Learning and Development Program Manager](/job-description-library/people-group/learning-development#intermediate-learning--development-program-manager): MQ Gillespie
 - Senior Manager, Talent Management: Sylvia Mahlebjian
 
 ## Team Member Resources

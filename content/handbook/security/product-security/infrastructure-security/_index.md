@@ -19,7 +19,7 @@ Some high-priority initiatives for the team are:
 - Identify and remediate Misconfiguration across our Cloud Environments
 - Creation and deployment of preventive controls (e.g., AWS/GCP Organization hardening, Terraform hardening)
 
-Further details can be found in the [job family description](/job-families/security/infrastructure-security).
+Further details can be found in the [job family description](/job-description-library/security/infrastructure-security).
 
 ## Team Members
 
@@ -33,39 +33,39 @@ Further details can be found in the [job family description](/job-families/secur
 <tbody>
 <tr>
 <td>Julie Davila</td>
-<td><a href="/job-families/security/security-leadership#vice-president-vp-security">VP, Product Security</a></td>
+<td><a href="/job-description-library/security/security-leadership#vice-president-vp-security">VP, Product Security</a></td>
 </tr>
 <tr>
 <td>Jacob Jernigan</td>
-<td><a href="/job-families/security/security-leadership#senior-manager-infrastructure-security">Senior Manager, Infrastructure Security</a></td>
+<td><a href="/job-description-library/security/security-leadership#senior-manager-infrastructure-security">Senior Manager, Infrastructure Security</a></td>
 </tr>
 <tr>
 <td>Dennis Salzmann</td>
-<td><a href="/job-families/security/security-leadership#senior-manager-infrastructure-security">Manager, Infrastructure Security</a></td>
+<td><a href="/job-description-library/security/security-leadership#senior-manager-infrastructure-security">Manager, Infrastructure Security</a></td>
 </tr>
 <tr>
 <td>Matt Morrison</td>
-<td><a href="/job-families/security/infrastructure-security#senior-infrastructure-security-engineer">Staff Security Engineer, Infrastructure Security</a></td>
+<td><a href="/job-description-library/security/infrastructure-security#senior-infrastructure-security-engineer">Staff Security Engineer, Infrastructure Security</a></td>
 </tr>
 <tr>
 <td>Dhruv Jain</td>
-<td><a href="/job-families/security/infrastructure-security#senior-infrastructure-security-engineer">Senior Security Engineer, Infrastructure Security</a></td>
+<td><a href="/job-description-library/security/infrastructure-security#senior-infrastructure-security-engineer">Senior Security Engineer, Infrastructure Security</a></td>
 </tr>
 <tr>
 <td>Lizzie Moratti</td>
-<td><a href="job-families/security/infrastructure-security/#infrastructure-security-engineer-intermediate">Intermediate Security Engineer, Infrastructure Security</a></td>
+<td><a href="/job-description-library/security/infrastructure-security/#infrastructure-security-engineer-intermediate">Intermediate Security Engineer, Infrastructure Security</a></td>
 </tr>
 <tr>
 <td>Justin Shields</td>
-<td><a href="job-families/security/infrastructure-security/#infrastructure-security-engineer-intermediate">Intermediate Security Engineer, Infrastructure Security</a></td>
+<td><a href="/job-description-library/security/infrastructure-security/#infrastructure-security-engineer-intermediate">Intermediate Security Engineer, Infrastructure Security</a></td>
 </tr>
 <tr>
 <td>Yang Lyu</td>
-<td><a href="job-families/security/infrastructure-security/#infrastructure-security-engineer-intermediate">Intermediate Security Engineer, Infrastructure Security</a></td>
+<td><a href="/job-description-library/security/infrastructure-security/#infrastructure-security-engineer-intermediate">Intermediate Security Engineer, Infrastructure Security</a></td>
 </tr>
 <tr>
 <td>Joey Wu</td>
-<td><a href="job-families/security/infrastructure-security/#infrastructure-security-engineer-intermediate">Intermediate Security Engineer, Infrastructure Security</a></td>
+<td><a href="/job-description-library/security/infrastructure-security/#infrastructure-security-engineer-intermediate">Intermediate Security Engineer, Infrastructure Security</a></td>
 </tr>
 </tbody>
 </table>

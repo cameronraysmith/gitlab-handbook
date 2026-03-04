@@ -446,7 +446,7 @@ Workflow labels are described in our [Development Documentation](https://gitlab.
 
 ## Working in Teams
 
-For larger issues or issues that contain many different moving parts, you'll be likely working in a team. This team will typically consist of a [backend engineer](/job-families/engineering/backend-engineer/), a [frontend engineer](/job-families/engineering/development/frontend/), a [Product Designer](/job-families/product/product-designer/) and a [product manager](/job-families/product/product-manager/).
+For larger issues or issues that contain many different moving parts, you'll be likely working in a team. This team will typically consist of a [backend engineer](/job-description-library/engineering/backend-engineer/), a [frontend engineer](/job-description-library/engineering/development/frontend/), a [Product Designer](/job-description-library/product/product-designer/) and a [product manager](/job-description-library/product/product-manager/).
 
 1. Teams have a shared responsibility to ship the issue in the planned release.
     1. If the team suspects that they might not be able to ship something in time, the team should escalate / inform others as soon as possible. A good start is informing your manager.
@@ -487,7 +487,7 @@ If you're in doubt about what to work on, ask your lead. They will be able to te
 
 ## Triaging and Reviewing Code from the rest of the Community
 
-It's every [developers' responsibilities](/job-families/engineering/backend-engineer/#responsibilities) to triage and review code contributed by the rest of the community, and work with them to get it ready for production.
+It's every [developers' responsibilities](/job-description-library/engineering/backend-engineer/#responsibilities) to triage and review code contributed by the rest of the community, and work with them to get it ready for production.
 
 Merge requests from the rest of the community should be labeled with the `Community contribution` label.
 

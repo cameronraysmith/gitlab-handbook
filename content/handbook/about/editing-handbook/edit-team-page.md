@@ -34,7 +34,7 @@ Choose the method below that feels most comfortable and have the following infor
   > - Name file `yournameinlowercase` with the appropriate file extension.
 - Story about your background and interests. (See other team member profiles for examples.)
 - Add your personal LinkedIn / Twitter / GitLab handles. When adding these handles, make sure to only include your username without any links or `@` in front of them, such as `LinkedIn: username`. (Some incorrect examples are: `LinkedIn: linkedin.com/in/username`, `LinkedIn: @username`.)
-- A relative link to your role. If your link is `https://handbook.gitlab.com/job-families/engineering/support-engineer/` use `/job-families/engineering/support-engineer/`. Refer to other entries for reference.
+- A relative link to your role. If your link is `https://handbook.gitlab.com/job-description-library/engineering/support-engineer/` use `/job-description-library/engineering/support-engineer/`. Refer to other entries for reference.
 
 {{% alert title="Note" color="primary" %}}
 For more information on setting the `Export Name/Location to Team Page?` opt-in mentioned below, search for the ["How to: Set Team Page Export Preferences" Google doc](https://drive.google.com/drive/search?q=how+to+Set+Team+Page+Export+Preferences) (internal).
@@ -53,7 +53,7 @@ For more information on setting the `Export Name/Location to Team Page?` opt-in 
    - `country` should be set to `Remote`
    - Verify your `role`
    - If your position title is incorrect or not filled in, navigate to `job_families.yml` and use `command-F` (macOS) or `ctrl-F` (nix) to search for your job title. You can search for files in the Web IDE using `command-P` (macOS) or `ctrl-P` (nix).
-   - Check that your role has a link to your job description. If not, add a link. For example, change `<a href="">Solutions Architect</a>` to `<a href="/job-families/sales/solutions-architect/">Solutions Architect</a>`.
+   - Check that your role has a link to your job description. If not, add a link. For example, change `<a href="">Solutions Architect</a>` to `<a href="/job-description-library/sales/solutions-architect/">Solutions Architect</a>`.
    - Verify `reports_to` lists your manager using the `slug` value from their team page entry. The filename (without the extension) is also the slug, meaning `aname.yml` has a slug of `aname`.
    - If you are a manager, verify the `reports_to` of your direct reports are referring to your `slug`.
    - If you're currently on a borrow request, add `borrow` and set the `to` and `end_date` keys, such as:

@@ -25,7 +25,7 @@ description: "These are the expected competencies of a Staff Fullstack Engineer,
 
 #### Contributor Success
 
-Please refer to [Staff Contributor Success Fullstack Engineer](/job-families/marketing/contributor-success/fullstack-engineer/#staff-contributor-success-fullstack-engineer)
+Please refer to [Staff Contributor Success Fullstack Engineer](/job-description-library/marketing/contributor-success/fullstack-engineer/#staff-contributor-success-fullstack-engineer)
 
 ### Values Alignment
 

@@ -10,8 +10,8 @@ process is important for a consistent hiring process.
 General resources:
 
 - [Interviewing at GitLab](/handbook/hiring/interviewing/)
-- [Technical Writing Manager job family](/job-families/product/technical-writing-manager/)
-- [Technical Writing job family](/job-families/product/technical-writer/)
+- [Technical Writing Manager job family](/job-description-library/product/technical-writing-manager/)
+- [Technical Writing job family](/job-description-library/product/technical-writer/)
 
 ## Interviews for Technical Writing
 

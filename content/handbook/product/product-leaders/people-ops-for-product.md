@@ -8,7 +8,7 @@ Generally, the entire organization will be applied to the product function with 
 
 Other related information to People Processes include:
 
-- [Product Management Role](/job-families/product/product-manager/)
+- [Product Management Role](/job-description-library/product/product-manager/)
 - [Product Management Leadership](/handbook/product/product-leaders/product-leadership/)
 
 For any questions or updates, please assign `gl-product-leadership`.
@@ -86,7 +86,7 @@ The SSOT timeline for the upcoming Annual Compensation Review can be found [here
 
 ### Span of Control Guidance
 
-We have added high level span of control guidance to our [Product leadership job families](/job-families/product/product-management-leadership/).
+We have added high level span of control guidance to our [Product leadership job families](/job-description-library/product/product-management-leadership/).
 We understand that different parts of the organization will require different structures and different reporting lines, so it is important to note that these are guidelines, not requirements.
 
 The primary goals of including span of control guidance are:

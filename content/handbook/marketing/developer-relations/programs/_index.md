@@ -26,7 +26,7 @@ Our main responsibilities are:
 * Oversee the GitLab Ultimate license entitlement process for the GitLab for Education|Open Source programs
 * Provide program support to the members of a program through Service Desk
 
-Please see the [Developer Relations Program Manager Job Family](/job-families/marketing/devrel-program-manager/) for more details about individual roles on the team.
+Please see the [Developer Relations Program Manager Job Family](/job-description-library/marketing/devrel-program-manager/) for more details about individual roles on the team.
 
 ## What are we working on?
 

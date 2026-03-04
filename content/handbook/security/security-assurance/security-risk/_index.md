@@ -68,11 +68,11 @@ Establishing a complete and accurate inventory of assets is key to the success o
 
 |Team Member|Role|
 |:----------:|:----------:|
-|[Ty Dilbeck](https://gitlab.com/tdilbeck)|[Senior Manager, Security Risk](/job-families/security/security-leadership/#senior-manager-security)|
-|[Nirmal Devarajan](https://gitlab.com/ndevarajan)|[Senior Security Risk Engineer](/job-families/security/security-assurance-job-family/#security-risk-1)|
-|[Eric Geving](https://gitlab.com/ericgeving)|[Senior Security Risk Engineer](/job-families/security/security-assurance-job-family/#security-risk-1)|
-|[Ryan Lawson](https://gitlab.com/rlawson1)|[Senior Security Risk Engineer](/job-families/security/security-assurance-job-family/#security-risk-1)|
-|[Kyle Smith](https://gitlab.com/kylesmith2)|[Staff Security Risk Engineer](/job-families/security/security-assurance-job-family/#security-risk-2)|
+|[Ty Dilbeck](https://gitlab.com/tdilbeck)|[Senior Manager, Security Risk](/job-description-library/security/security-leadership/#senior-manager-security)|
+|[Nirmal Devarajan](https://gitlab.com/ndevarajan)|[Senior Security Risk Engineer](/job-description-library/security/security-assurance-job-family/#security-risk-1)|
+|[Eric Geving](https://gitlab.com/ericgeving)|[Senior Security Risk Engineer](/job-description-library/security/security-assurance-job-family/#security-risk-1)|
+|[Ryan Lawson](https://gitlab.com/rlawson1)|[Senior Security Risk Engineer](/job-description-library/security/security-assurance-job-family/#security-risk-1)|
+|[Kyle Smith](https://gitlab.com/kylesmith2)|[Staff Security Risk Engineer](/job-description-library/security/security-assurance-job-family/#security-risk-2)|
 
 ## Strategic Initiatives
 

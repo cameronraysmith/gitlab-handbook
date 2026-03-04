@@ -14,7 +14,7 @@ CSM Managers work with their team members, and with colleagues in other groups (
 
 ### Alignment between CSM Manager & Manager of Renewals
 
-On a weekly basis, the [CSM Manager](/job-families/sales/customer-success-management/#manager-csm) and [Manager of Renewals](/job-families/sales/renewal-manager/#manager-renewals) discuss and update details for upcoming renewals.
+On a weekly basis, the [CSM Manager](/job-description-library/sales/customer-success-management/#manager-customer-success-managers) and [Manager of Renewals](/job-description-library/sales/renewal-manager/#manager-renewals) discuss and update details for upcoming renewals.
 
 ### Regional field leaders risk & renewal review
 
@@ -30,7 +30,7 @@ The CRO organization conducts recurring reviews of at-risk accounts at several l
 
 **Cadence:** Weekly, alternating EMEA and APAC friendly times each week
 
-Direct reports to the [VP of Customer Success Management](/job-families/sales/customer-success-management/#vice-president-of-customer-success-management) provide updates and discuss action for at-risk customers with upcoming renewals. Focus is on the following:
+Direct reports to the [VP of Customer Success Management](/job-description-library/sales/customer-success-leadership/#vice-president-of-customer-success) provide updates and discuss action for at-risk customers with upcoming renewals. Focus is on the following:
 
 1. Largest all-time customers by ARR
 1. Top at-risk customers by ARR for current & next quarter

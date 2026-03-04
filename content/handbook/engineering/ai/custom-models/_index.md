@@ -25,7 +25,7 @@ The following members of other functional teams are our stable counterparts:
 
 | **Name**                                                 | **Role** |
 | ---------------------------------------------------------| ------------------------------------------------------------------------------- |
-| [Jordan Janes](/handbook/company/team#jordanjanes  )     | [Principal Product Manager](/job-families/product/product-manager/) |
+| [Jordan Janes](/handbook/company/team#jordanjanes  )     | [Principal Product Manager](/job-description-library/product/product-manager/) |
 
 ### How to reach us
 

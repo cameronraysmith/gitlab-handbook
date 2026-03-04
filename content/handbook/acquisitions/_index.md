@@ -25,7 +25,7 @@ We are looking for companies interested in helping deliver on our [vision](https
 Below is a set of general, yet not strict, characteristics of companies that are a potential fit for our acquisition process:
 
 - Have built features or functionalities which are aligned with GitLab's [long term strategy](https://about.gitlab.com/direction/)
-- Engineers that meet our [standard hiring guidelines](/job-families/engineering/backend-engineer/)
+- Engineers that meet our [standard hiring guidelines](/job-description-library/engineering/backend-engineer/)
 - Ideally bring a solution which accelerates our maturity in a product category or fits into the new categories on our roadmap.
 - R&D team size under 30 people
 - Willing to [reimplement products into GitLab](/handbook/product/categories/gitlab-the-product/single-application/) in Ruby and Go

@@ -19,7 +19,7 @@ All GitLab engineers can, and are encouraged to, perform a code review on merge 
 
 You can find someone to review your merge requests by looking on the [team page](/handbook/company/team/), or on the list of [GitLab Engineering Projects](/handbook/engineering/projects/), both of which are fed by YAML files under `data/team_members/person/*`.
 
-You can also help community contributors get their merge requests ready, by becoming a [Merge Request Coach](/job-families/expert/merge-request-coach/).
+You can also help community contributors get their merge requests ready, by becoming a [Merge Request Coach](/job-description-library/expert/merge-request-coach/).
 
 Note that while all engineers can review all merge requests, the ability to *accept* merge requests is restricted to maintainers.
 
@@ -353,7 +353,7 @@ fast tracked.
 
 Projects may adopt these guidelines for maintainership to help grow maintainers in projects where there are not enough maintainers.
 
-- All team members should consult the [engineering development roles](/job-families/engineering/development/) and become a reviewer or maintainer.
+- All team members should consult the [engineering development roles](/job-description-library/engineering/development/) and become a reviewer or maintainer.
 - Add a project specific maintainer process under [How to become a project maintainer](#how-to-become-a-project-maintainer). A [lightweight template](#maintainer-process-template) is provided.
 - Enable Danger Review using [`simple_roulette`](https://gitlab.com/gitlab-org/ruby/gems/gitlab-dangerfiles/-/tree/master#simple_roulette) within the project to identify MR reviewers.
 - Reduce the number of Merge Request reviews required to be considered a maintainer.
