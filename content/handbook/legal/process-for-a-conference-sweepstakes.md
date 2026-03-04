@@ -121,7 +121,7 @@ This process uses an automated workflow to generate rules. This is accomplished 
 
 ## Standard Promotional Rules and Abbreviated Rules
 
-- There is a set of official rules which applies for every sweepstakes offered and is permanently hosted [here](/handbook/legal/conference-sweepstakes-rules/). The official rules are structured and formatted so that they apply to every sweepstakes. The details which apply to a specific sweepstakes are outlined in the abbreviated rules - generated through the automated workflow of the Google form.
+- There is a set of official English language rules which applies to every sweepstakes offered and is permanently hosted [here](/handbook/legal/conference-sweepstakes-rules/). A German language version of the official rules is permanently hosted [here](/handbook/legal/conference-sweepstakes-rules-german-version/). The official rules are structured and formatted so that they apply to every sweepstakes.  The details which apply to a specific sweepstakes are outlined in the abbreviated rules - generated through the automated workflow of the Google form.
 - If any changes are needed to the abbreviated rules before the sweepstakes begins and before any advertising has been launched, reach out to [`@LeeFalc`](https://gitlab.com/LeeFalc).
 
 Abbreviated rules will generate upon submission of the Google Form and will look similar to this:
