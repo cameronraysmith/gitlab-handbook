@@ -60,7 +60,7 @@ We strive to be as transparent as possible, but these sections are only availabl
 
 ## Additional Resources
 
-- [Overview of Job Families](/handbook/hiring/job-families/)
+- [Overview of Job Descriptions](/handbook/hiring/job-description-library/)
 - [Background checks](/handbook/people-group/contracts-probation-periods/#background-screenings)
 - [Benefits](/handbook/total-rewards/benefits/)
 - [Compensation](/handbook/total-rewards/compensation/)

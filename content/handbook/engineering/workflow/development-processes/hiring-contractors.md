@@ -42,7 +42,7 @@ One thing you can do is to ask GitLab recruiters to help you and be on the looko
 
 Going with a staff augmentation or recruitment agency can save you time on sourcing efforts, but you need to invest some additional overhead on vetting the agency itself. In this case, you may want to ask the Finance department and explore agencies already working with GitLab first. You will need to work with the selected agency to understand their policies and the way they work with companies to source and interview candidates.
 
-In either case, you need a job description (JD). If you are hiring for a temporary backfill, you will want to have your JD be as close as possible to the [job family](/handbook/hiring/job-families/) of the role. Otherwise, be as specific about the technical and job requirements as possible. You also want to highlight the cultural norms and [values](/handbook/values) that make GitLab unique since contingent workers will still need to be aware of and adapt to these norms.
+In either case, you need a job description (JD). If you are hiring for a temporary backfill, you will want to have your JD be as close as possible to the [job description](/handbook/hiring/job-description-library/) of the role. Otherwise, be as specific about the technical and job requirements as possible. You also want to highlight the cultural norms and [values](/handbook/values) that make GitLab unique since contingent workers will still need to be aware of and adapt to these norms.
 
 ## Interview Process
 
