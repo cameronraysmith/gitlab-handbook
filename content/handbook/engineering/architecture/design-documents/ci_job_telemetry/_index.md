@@ -80,7 +80,8 @@ This section summarizes the components required for CI Job Telemetry and their c
 
 ### MVC timeline constraints
 
-- **Target**: GitLab.com private runners building `gitlab-org` projects only (Customer 0 use case)
+- **Target**: GitLab internal runners building `gitlab-org` projects only (Customer 0 use case).
+  Once validated, expand to all GitLab.com Hosted Runners (same trust model and network access, higher volume).
 - **Estimated effort**: ~4-5 weeks end-to-end (critical path), with some parallelism possible
   - CI Platform: `features.tracing` payload (~1 week) → unblocks Runner
   - Runner basic instrumentation: `features.tracing` consumption + first `job_execution` span + built-in stage spans (~1 week, started) → depends on CI Platform payload changes
@@ -349,6 +350,10 @@ The MVC focuses on establishing the core telemetry pipeline for GitLab.com:
 1. **ClickHouse schema**: Create `otel_traces` table using the [OTEL Collector ClickHouse exporter](https://github.com/open-telemetry/opentelemetry-collector-contrib/tree/main/exporter/clickhouseexporter) auto-created schema,
    with a Materialized View populating `ci_job_telemetry_traces` for CI-specific queries
 1. **Internal dashboards**: Enable the DevExp team (Customer 0) to build Grafana dashboards for GitLab.com CI/CD performance
+
+Once validated with internal runners, telemetry expands to **all GitLab.com Hosted Runners**
+(customer projects). This requires no architectural changes — the same trust model (OIDC),
+network access, and Collector infrastructure apply. The only difference is ingestion volume.
 
 **MVC explicitly excludes** (all deferred to Phase 2 or Phase 3):
 
@@ -1842,11 +1847,13 @@ ClickHouse are centrally operated. Three deployment tiers define the progression
 
 | Tier | Runners | Infrastructure | Auth | Phase |
 |------|---------|----------------|------|-------|
-| **(a) GitLab.com hosted runners** | GitLab-managed | Centrally operated Collector + CH | OIDC / workload identity | [Phase 1](#phase-1-mvc-gitlabcom-hosted-runners) (MVC) |
+| **(a1) GitLab internal runners** | GitLab-managed (`gitlab-org` projects) | Centrally operated Collector + CH | OIDC / workload identity | [Phase 1](#phase-1-mvc-gitlabcom-hosted-runners) (MVC) |
+| **(a2) All GitLab.com Hosted Runners** | GitLab-managed (all customer projects) | Centrally operated Collector + CH | OIDC / workload identity | [Phase 1](#phase-1-mvc-gitlabcom-hosted-runners) (after MVC validation) |
 | **(b) Self-hosted runners on GitLab.com** | Customer-managed | Centrally operated Collector + CH | [Token-based auth gateway](#token-based-authentication-gateway) | [Phase 2](#phase-2-complete-telemetry-pipeline) |
 | **(c) Self-Managed / Dedicated** | Customer-managed | Customer-deployed Collector + CH | Token-based auth gateway | [Phase 2](#phase-2-complete-telemetry-pipeline) |
 
-Tier (a) is turnkey — no customer deployment needed. Tier (b) requires the auth gateway
+Tiers (a1) and (a2) are turnkey — no customer deployment needed; the only difference is
+ingestion volume. Tier (b) requires the auth gateway
 (runners are outside GitLab-controlled infrastructure). Tier (c) additionally requires
 shipping an OTEL Collector alongside GitLab for in-product features.
 
@@ -2128,7 +2135,7 @@ handle ~57.6M span inserts/day (~670 spans/second sustained, with peak bursts si
 **Mitigations already in the design**:
 
 - **Conservative sampling**: Start at ~10% (MVC), ramp up only after validating the pipeline handles the load
-- **Phased rollout**: GitLab.com hosted runners first, then self-managed — each phase validates scale before expanding
+- **Phased rollout**: Internal runners first, then all Hosted Runners, then self-managed — each phase validates scale before expanding
 - **Short retention**: 3-day TTL limits storage accumulation
 - **OTEL Collector batching**: The Collector batches inserts to ClickHouse, smoothing burst traffic
 - **ClickHouse compression**: ~3x compression ratio keeps storage costs manageable
