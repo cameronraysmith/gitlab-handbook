@@ -44,7 +44,7 @@ For example, to add 1000 units to namespace with a total of 6000 Additional Comp
 
 *Previously known as: `Enable CI Minutes`*
 
-Remove the restrictions for using compute minutes for groups who are part of a sales assisted trial. This should not be confused with [credit card validation when creating a GitLab.com account](/handbook/support/workflows/reinstating-blocked-accounts/#accounts-unable-to-verify-with-a-credit-card-andor-phone-number). To remove the restriction, we add 10 additional compute minutes to the namespace if the namespace does not have any of the additional compute minutes.
+Remove the restrictions for using compute minutes for groups who are part of a sales assisted trial. This should not be confused with [identity verification when creating a GitLab.com account](/handbook/support/workflows/reinstating-blocked-accounts/#accounts-experiencing-problems-verifying-with-a-credit-card-andor-phone-number). To remove the restriction, we add 10 additional compute minutes to the namespace if the namespace does not have any of the additional compute minutes.
 
 - **Namespace ID/Path**: The customer namespace path as it appears in the URL or its ID.
 - **New minutes total**:
