@@ -183,14 +183,6 @@ Forrester reprint info (views, d/l, dwell)
 - Pathfactory
 - SM Issues Analysis
 - SM Budget Spend analysis
-- CAB Data (to consider)
-  - x% that have case studies
-  - y% are active in sales
-  - z% are speaking in events (GitLab, industry, etc) for/with GitLab
-  - a% are active in analyst reference calls
-  - b% provide messaging, positioning, and persona feedback
-  - c% "decline" for our requests?
-  - STRETCH Goal: Can we analyze if we have been able to sell more into these organizations since they joined the CAB
 
 ## Useful links
 

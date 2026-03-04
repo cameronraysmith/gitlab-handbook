@@ -116,7 +116,7 @@ Market Insights deliverables can be used to (and/or augment your efforts to):
    - Customer meetings, calls & Chorus, SFDC
    - Analyst publications, conversations & presentations (e.g. Gartner, Forrester, IDC, 451 Research, etc.)
    - Competitive intelligence reports
-   - CAB (product & C-level) feedback
+   - [Advisory and Executive customer programs](/handbook/marketing/brand-and-product-marketing/product-and-solution-marketing/customer-advocacy/#executive-advisory-board-eab-program) feedback
    - Peer review comments (e.g. [G2](https://www.g2.com/products/gitlab/reviews#survey-response-5271767))
    - Wider future market trends and tech & business-focused reports from industry leaders (e.g. Accenture, Deloitte, McKinsey, HBR, etc.)
    - Industry conferences

@@ -15,7 +15,7 @@ For MVC, we'll start with a handful of exclusive TOP level project labels in the
 | Topic  | Details  |  Label |
 |----|---|---|
 | Analyst Relations | briefings, reports, inquiry | pmm::AR |
-| Customer Relations | CAB, case studies | pmm::Cust |
+| Customer Relations | case studies | pmm::Cust |
 | Collateral | whitepapers, datasheets, roi models | pmm::Collateral |
 | Enablement | sales,xdr, partner, etc | pmm::Enable |
 | Events | Physical and virtual events: speaking, booth, writing abstracts, etc | pmm::Event |

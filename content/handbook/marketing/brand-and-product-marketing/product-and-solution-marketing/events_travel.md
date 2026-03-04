@@ -24,7 +24,6 @@ As a team, we need to help our team maintain a healthy work/life balance.  We of
 **Other scenarios / situations to think about:**
 
 - Partner events (same priority as industry events?)
-- CAB  (same as large Customer meetings)
 - QBR
 - Offsites / In person planning meetings
 - GitLab Contribute

@@ -104,7 +104,6 @@ Pay special attention to the [**coffee chats**](/handbook/company/culture/all-re
 | **Get to know our customers:** | Recordings |
 | ------ | ------ |
 |   1. Customer Reference Program overview  | [Recording](https://drive.google.com/open?id=18NpS5srpjqGik_WGs0BuT2GtPxk02ylF) |
-|   2. Customer Advisory Board overview     |  [Recording](https://drive.google.com/open?id=1-s9UMYQuoJ1AqY1AqRHdokZyuKgaHIlQ) |
 
 #### Learn About The Competition
 
