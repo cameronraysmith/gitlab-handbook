@@ -146,7 +146,12 @@ variables:
 
 .linting_notification_job:
   extends: .glab_job
-  needs: ["markdownlint", "handbooklint", "vale", "hugolint"]
+  needs:
+    - markdownlint
+    - handbooklint
+    - vale
+    - job: hugolint
+      optional: true
   stage: notify
   rules:
     # Skip if MR is authored by a project or group access token
@@ -351,7 +356,8 @@ hugolint:
     - <<: *build-and-test-only
     - <<: *is-fork
     - <<: *default-branch
-    - <<: *merge-request-or-tag
+    - if: '$CI_MERGE_REQUEST_IID && $CI_MERGE_REQUEST_TARGET_BRANCH_NAME == $CI_DEFAULT_BRANCH'
+    - if: '$CI_COMMIT_TAG'
   image:
     name: registry.gitlab.com/gitlab-com/content-sites/handbook-tools/hugolint:v${HUGOLINT_VERSION}
   before_script:
