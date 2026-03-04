@@ -158,7 +158,7 @@ A KPI or metric consists of multiple things:
     - Note: Please see [Infrastructure Hosting Cost per MAU](/handbook/engineering/infrastructure/performance-indicators/#infrastructure-hosting-cost-per-gitlab-com-monthly-active-users) as an example.
 1. Target: What we strive to be above, e.g. ARR has a target
 1. Cap: What we strive to be below, e.g. Turnover has a cap
-1. [Job family](/handbook/hiring/job-families/): link to job families with this as a performance indicator
+1. [Job description](/handbook/hiring/job-description-library/): link to job descriptions with this as a performance indicator
 1. Plan: what we have in our yearly plan
 1. Commit: the most negative it will be
 1. 50/50: the median estimate, 50% chance of being lower and higher

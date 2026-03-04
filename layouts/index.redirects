@@ -334,5 +334,6 @@ handbook/company/culture/inclusion/tmrg-gitlab-women/ /handbook/company/culture/
 /handbook/product/ux/ux-research-coordination/* /handbook/product/ux/research-operations/:splat 301
 
 # Rename job-families to job-description-library - remove 2026-08-25
-/handbook/job-families/ /handbook/job-description-library/ 301
-/handbook/job-families/* /handbook/job-description-library/:splat 301
+/job-families/ /job-description-library/ 301
+/job-families/* /job-description-library/:splat 301
+/handbook/hiring/job-families/ /handbook/hiring/job-description-library/ 301
