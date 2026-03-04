@@ -28,7 +28,7 @@ Note: Both volunteer groups have owner role to the `content-sites` group in orde
 ## What are the content websites?
 
 1. The public [`handbook.gitlab.com`](/) website:
-   1. While often referred to as "the handbook", this website also serves a wide variety of other content including the [job families](/job-families), and the [TeamOps](/teamops) pages.
+   1. While often referred to as "the handbook", this website also serves a wide variety of other content including the [job description library](/job-description-library/), and the [TeamOps](/teamops) pages.
    1. `handbook.gitlab.com` is primarily backed by the [`gitlab-com/content-sites/handbook`](https://gitlab.com/gitlab-com/content-sites/handbook/)  project and repo.
    1. Data (YML) files currently resides in the [`gitlab-com/www-gitlab-com`](https://gitlab.com/gitlab-com/www-gitlab-com) repository.
 1. The ["Internal Handbook" at `internal.gitlab.com`](https://internal.gitlab.com/):

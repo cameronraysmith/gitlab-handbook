@@ -43,7 +43,7 @@ While our work requires us to think and act like adversaries, we remain firmly g
 
 The Red Team is part of the Security Operations department. [See the GitLab organizational chart in Workday and meet our team members](https://www.myworkday.com/gitlab/d/home.htmld).
 
-Further details about Red Team roles can be found in the [job family description](/job-families/security/red-team).
+Further details about Red Team roles can be found in the [job family description](/job-description-library/security/red-team).
 
 ## Services We Offer
 

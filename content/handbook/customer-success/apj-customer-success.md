@@ -24,9 +24,9 @@ The WW ["Customer Success Vision Page"](/handbook/customer-success/customer-succ
 
 Currently the local APJ CS team has Solutions Architects & Customer Success Managers in the team. The team reports to the Manager, Solutions Architects and the Manager, Customer Success Manager respectively.
 
-- [Manager, Solutions Architects](/job-families/sales/solutions-architect/#manager-solutions-architects) responsibilities
+- [Manager, Solutions Architects](/job-description-library/sales/solutions-architect/#manager-solutions-architects) responsibilities
 - [Solutions Architect](/handbook/solutions-architects/) responsibilities
-- [Manager, Customer Success Manager](/job-families/sales/customer-success-management/#manager-csm) responsibilities
+- [Manager, Customer Success Manager](/job-description-library/sales/customer-success-management/#manager-customer-success-managers) responsibilities
 - [Customer Success Manager](/handbook/customer-success/csm/) responsibilities
 
 Starting from the GitLab [org chart](https://comp-calculator.gitlab.net/org_chart) the [Manager, Solutions Architects](/handbook/company/team/#adriansmolski) reports to the [WW Senior Director for Solutions Architecture](/handbook/company/team/#jfullam) who reports to the [Vice President, Customer Success](/handbook/company/team/#dsakamoto). The [Manager, Customer Success Manager](/handbook/company/team/#dthompson3) reports to the

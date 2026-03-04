@@ -26,8 +26,8 @@
 /content/handbook/about/handbook-usage.md @bill_staples @gitlab-com/content-sites
 /content/handbook/about/ @gitlab-com/content-sites
 
-# The higher level job-families directory needs to be outside of a section and near the top of this CODEOWNERS file as job-families require additional approvals beyond what's listed in other sections below
-/content/job-families/ @glucchesi @carlierussell @JennyBurns @jessdurbin @ltepper @gitlab-com/content-sites @gitlab-com/egroup @dweiskopf @mtavano4
+# The higher level job-description-library directory needs to be outside of a section and near the top of this CODEOWNERS file as job-description-library require additional approvals beyond what's listed in other sections below
+/content/job-description-library/ @glucchesi @carlierussell @JennyBurns @jessdurbin @ltepper @gitlab-com/content-sites @gitlab-com/egroup @dweiskopf @mtavano4
 
 ##
 ## Add handbook sections below in alphabetical order, except Controlled Documents
@@ -38,7 +38,7 @@
 
 ^[alliances]
 /content/handbook/alliances/ @bill_staples
-/content/job-families/alliances/ @bill_staples
+/content/job-description-library/alliances/ @bill_staples
 
 ^[business-technology]
 /content/handbook/business-technology/ @ccurato @mnarayan-gl
@@ -57,8 +57,8 @@
 /content/handbook/company/quote-to-cash.md @ppalanikumar @tgolubeva @courtmeddaugh @jeromezng @jameslopez @shreyasagarwal @jrabbits @mnarayan-gl @sbaranidharan @juliemalloy @annapiaseczna @simon-mundy @msubramanian @amiebright @manav-gl
 /content/handbook/company/stewardship.md @bill_staples
 /content/handbook/leadership/ @bill_staples
-/content/job-families/board-of-directors/ @bill_staples @robin
-/content/job-families/chief-executive-officer @bill_staples
+/content/job-description-library/board-of-directors/ @bill_staples @robin
+/content/job-description-library/chief-executive-officer @bill_staples
 
 ^[communication]
 /content/handbook/communication/ @drogozinski @kimhaile
@@ -93,8 +93,8 @@
 /content/handbook/engineering/open-source/ @rymai @nick_vh @bill_staples
 /content/handbook/engineering/on-call.md @jscarborough @marin @fviegas @rnienaber @bill_staples
 /content/handbook/engineering/performance.md @timzallmann
-/content/job-families/engineering/ @dparsonage @glucchesi @carlierussell @amccrank @rallen3 @bill_staples
-/content/job-families/engineering/incubation/ @jeromezng @dparsonage @glucchesi @carlierussell @amccrank @rallen3
+/content/job-description-library/engineering/ @dparsonage @glucchesi @carlierussell @amccrank @rallen3 @bill_staples
+/content/job-description-library/engineering/incubation/ @jeromezng @dparsonage @glucchesi @carlierussell @amccrank @rallen3
 
 ^[Eng-Architecture]
 /content/handbook/engineering/architecture/ @gitlab-org/architecture/coaches
@@ -252,7 +252,7 @@
 /content/handbook/finance/internal-audit/ @atoomer @james.shen
 /content/handbook/finance/readmes/yyugitlab.md @yyugitlab
 /content/handbook/finance/tax/ @jgladen
-/content/job-families/finance/ @james.shen @dparsonage @glucchesi @carlierussell @amccrank @rallen3
+/content/job-description-library/finance/ @james.shen @dparsonage @glucchesi @carlierussell @amccrank @rallen3
 
 [Finance required approvals]
 /content/handbook/finance/expenses.md @james.shen @RendiMiller @juliemalloy @gitlab-com/egroup @gitlab-com/content-sites
@@ -345,9 +345,9 @@
 /content/handbook/marketing/strategy-performance/google-tag-manager.md @dennischarukulvanich
 /content/handbook/marketing/team-member-social-media-policy.md @rchachra @robin @award4
 /content/handbook/marketing/utm-strategy.md @ikryzeviciene @aoetama @degan
-/content/job-families/marketing/ @dparsonage @glucchesi @carlierussell @manav-gl @amccrank @rallen3
+/content/job-description-library/marketing/ @dparsonage @glucchesi @carlierussell @manav-gl @amccrank @rallen3
 # The MR Coach speciality is owned by Contributor Success
-/content/job-families/expert/merge-request-coach.md @esalvadorp @nick_vh @gitlab-org/developer-relations/contributor-success
+/content/job-description-library/expert/merge-request-coach.md @esalvadorp @nick_vh @gitlab-org/developer-relations/contributor-success
 
 ^[Marketing-Brand-and-Product-Marketing]
 /content/handbook/marketing/brand-and-product-marketing/ @rclayman @ozerdo
@@ -469,19 +469,19 @@ content/handbook/people-group/time-off-and-absence/ @amccrank @dparsonage @vanes
 /content/handbook/product/groups/fulfillment-guide.md @courtmeddaugh
 /content/handbook/product/groups/product-analysis/ @cbraza @manav-gl
 /content/handbook/product/groups/product-analysis/engineering/ @ddeng1 @lmai1 @cbraza
-/content/job-families/product/ @manav-gl @vkarnes @dparsonage @glucchesi @carlierussell
-/content/job-families/product/pricing.md @glucchesi @carlierussell @JennyBurns @jessdurbin @ltepper @dweiskopf @mtavano4
-/content/job-families/product/product-analyst.md @cbraza @glucchesi @carlierussell @JennyBurns @jessdurbin @ltepper @dweiskopf @mtavano4
-/content/job-families/product/product-design-management.md @vkarnes @glucchesi @carlierussell @JennyBurns @jessdurbin @ltepper @dweiskopf @mtavano4
-/content/job-families/product/product-designer.md @vkarnes @glucchesi @carlierussell @JennyBurns @jessdurbin @ltepper @dweiskopf @mtavano4
-/content/job-families/product/product-management-leadership.md @manav-gl @glucchesi @carlierussell @JennyBurns @jessdurbin @ltepper @dweiskopf @mtavano4
-/content/job-families/product/product-manager.md @manav-gl @fzimmer @glucchesi @carlierussell @JennyBurns @jessdurbin @ltepper @dweiskopf @mtavano4
-/content/job-families/product/technical-writer.md @dianalogan @glucchesi @carlierussell @JennyBurns @jessdurbin @ltepper @jonahsterling @dweiskopf @mtavano4
-/content/job-families/product/technical-writing-manager.md @dianalogan @glucchesi @carlierussell @JennyBurns @jessdurbin @ltepper @jonahsterling @dweiskopf @mtavano4
-/content/job-families/product/ux-fullstack-engineer.md @glucchesi @carlierussell @JennyBurns @jessdurbin @ltepper @jonahsterling @dweiskopf @mtavano4
-/content/job-families/product/ux-research-manager.md @glucchesi @carlierussell @JennyBurns @jessdurbin @ltepper @dweiskopf @mtavano4
-/content/job-families/product/ux-research-operations-specialist.md @glucchesi @carlierussell @JennyBurns @jessdurbin @ltepper @dweiskopf @mtavano4
-/content/job-families/product/ux-researcher.md @glucchesi @carlierussell @JennyBurns @jessdurbin @ltepper @dweiskopf @mtavano4
+/content/job-description-library/product/ @manav-gl @vkarnes @dparsonage @glucchesi @carlierussell
+/content/job-description-library/product/pricing.md @glucchesi @carlierussell @JennyBurns @jessdurbin @ltepper @dweiskopf @mtavano4
+/content/job-description-library/product/product-analyst.md @cbraza @glucchesi @carlierussell @JennyBurns @jessdurbin @ltepper @dweiskopf @mtavano4
+/content/job-description-library/product/product-design-management.md @vkarnes @glucchesi @carlierussell @JennyBurns @jessdurbin @ltepper @dweiskopf @mtavano4
+/content/job-description-library/product/product-designer.md @vkarnes @glucchesi @carlierussell @JennyBurns @jessdurbin @ltepper @dweiskopf @mtavano4
+/content/job-description-library/product/product-management-leadership.md @manav-gl @glucchesi @carlierussell @JennyBurns @jessdurbin @ltepper @dweiskopf @mtavano4
+/content/job-description-library/product/product-manager.md @manav-gl @fzimmer @glucchesi @carlierussell @JennyBurns @jessdurbin @ltepper @dweiskopf @mtavano4
+/content/job-description-library/product/technical-writer.md @dianalogan @glucchesi @carlierussell @JennyBurns @jessdurbin @ltepper @jonahsterling @dweiskopf @mtavano4
+/content/job-description-library/product/technical-writing-manager.md @dianalogan @glucchesi @carlierussell @JennyBurns @jessdurbin @ltepper @jonahsterling @dweiskopf @mtavano4
+/content/job-description-library/product/ux-fullstack-engineer.md @glucchesi @carlierussell @JennyBurns @jessdurbin @ltepper @jonahsterling @dweiskopf @mtavano4
+/content/job-description-library/product/ux-research-manager.md @glucchesi @carlierussell @JennyBurns @jessdurbin @ltepper @dweiskopf @mtavano4
+/content/job-description-library/product/ux-research-operations-specialist.md @glucchesi @carlierussell @JennyBurns @jessdurbin @ltepper @dweiskopf @mtavano4
+/content/job-description-library/product/ux-researcher.md @glucchesi @carlierussell @JennyBurns @jessdurbin @ltepper @dweiskopf @mtavano4
 /content/handbook/product/product-processes/planning-with-gitlab.md @johnhope @izzychu @gweaver
 /content/handbook/product/product-processes/dogfooding-for-r-d.md @johnhope @izzychu @gweaver
 
@@ -566,7 +566,7 @@ content/handbook/people-group/time-off-and-absence/ @amccrank @dparsonage @vanes
 /content/handbook/sales/training/sales-enablement-sessions/ @jblevins608
 /content/handbook/sales/training/sko/ @kdemarest @kagarrett
 /content/handbook/sales/understand-customer-gitlab-use.md @isteward
-/content/job-families/sales/ @dparsonage @glucchesi @carlierussell @isteward @amccrank @rallen3
+/content/job-description-library/sales/ @dparsonage @glucchesi @carlierussell @isteward @amccrank @rallen3
 
 ^[security]
 /content/handbook/security/ @jlongo_gitlab @juliedavila @cibericua @jdicken @bill_staples
@@ -593,8 +593,8 @@ content/handbook/people-group/time-off-and-absence/ @amccrank @dparsonage @vanes
 /content/handbook/security/threat-management/identity/ @gitlab-com/gl-security/identity
 /content/handbook/security/security-operations/red-team/ @cmoberly
 /content/handbook/security/security-operations/threat-intelligence/ @cmoberly
-/content/job-families/security/ @jlongo_gitlab @juliedavila @glucchesi @carlierussell @JennyBurns @jessdurbin @ltepper @cibericua @dweiskopf @mtavano4 @bill_staples
-/content/job-families/chief-information-security-officer/chief-information-security-officer.md @robin @brianwald @glucchesi @carlierussell @JennyBurns @jessdurbin @ltepper @dweiskopf @mtavano4 @bill_staples
+/content/job-description-library/security/ @jlongo_gitlab @juliedavila @glucchesi @carlierussell @JennyBurns @jessdurbin @ltepper @cibericua @dweiskopf @mtavano4 @bill_staples
+/content/job-description-library/chief-information-security-officer/chief-information-security-officer.md @robin @brianwald @glucchesi @carlierussell @JennyBurns @jessdurbin @ltepper @dweiskopf @mtavano4 @bill_staples
 
 ## Approval required pages. See also "Controlled Documents" for more from this section.
 [Security Operations]
@@ -717,9 +717,9 @@ content/handbook/people-group/time-off-and-absence/ @amccrank @dparsonage @vanes
 
 ## Job Families that require an approval, near the end to override any optional listing
 [Job Families]
-/content/job-families/legal-and-corporate-affairs/ @robin @glucchesi @carlierussell @JennyBurns @jessdurbin @ltepper @gitlab-com/egroup @gitlab-com/content-sites @dweiskopf @mtavano4
-/content/job-families/people-group/ @rallen3 @glucchesi @carlierussell @JennyBurns @jessdurbin @ltepper @gitlab-com/content-sites @gitlab-com/egroup @dweiskopf @mtavano4
-/content/job-families/people-group/candidate-experience.md @rallen3 @glucchesi @carlierussell @JennyBurns @jessdurbin @ltepper @gitlab-com/content-sites @gitlab-com/egroup @dweiskopf @mtavano4
+/content/job-description-library/legal-and-corporate-affairs/ @robin @glucchesi @carlierussell @JennyBurns @jessdurbin @ltepper @gitlab-com/egroup @gitlab-com/content-sites @dweiskopf @mtavano4
+/content/job-description-library/people-group/ @rallen3 @glucchesi @carlierussell @JennyBurns @jessdurbin @ltepper @gitlab-com/content-sites @gitlab-com/egroup @dweiskopf @mtavano4
+/content/job-description-library/people-group/candidate-experience.md @rallen3 @glucchesi @carlierussell @JennyBurns @jessdurbin @ltepper @gitlab-com/content-sites @gitlab-com/egroup @dweiskopf @mtavano4
 
 ## This section is for SOX related documents.
 [SOX-Documents]

@@ -76,7 +76,7 @@ The current roadmap is [this epic board](https://gitlab.com/groups/gitlab-org/-/
 
 ## Team
 
-[Responsibilities](/job-families/engineering/backend-engineer/#git) |
+[Responsibilities](/job-description-library/engineering/backend-engineer/#git) |
 [In the product hierarchy](/handbook/product/categories/#git-group)
 
 {{< team-by-departments "Git Team" >}}

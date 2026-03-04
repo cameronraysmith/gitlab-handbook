@@ -5,7 +5,7 @@ description: "A program enabling Solutions Architects (SA) to shadow a Solutions
 
 ## Overview
 
-The SA leadership shadow program is a 2-week immersion to experience the [skills required](/job-families/sales/solutions-architect/#manager-solutions-architects-responsibilities) to become an SA people leader structured around the four fundamental rules of Solutions Architecture leadership, referred to as the [3+1 Rules of Sales Engineering Leadership](https://wethesalesengineers.com/the-31-rules-of-sales-engineering-leadership/): Manage yourself, Develop and serve your people, Run your organization as a business, and Serve and delight your customers.
+The SA leadership shadow program is a 2-week immersion to experience the [skills required](/job-description-library/sales/solutions-architect/#manager-solutions-architects-responsibilities) to become an SA people leader structured around the four fundamental rules of Solutions Architecture leadership, referred to as the [3+1 Rules of Sales Engineering Leadership](https://wethesalesengineers.com/the-31-rules-of-sales-engineering-leadership/): Manage yourself, Develop and serve your people, Run your organization as a business, and Serve and delight your customers.
 
 ### Program Goals
 

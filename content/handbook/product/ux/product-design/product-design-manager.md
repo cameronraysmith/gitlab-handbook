@@ -45,7 +45,7 @@ Regular 1:1s focused on growth and development are essential for supporting desi
 
 - [Performance factor worksheets](/handbook/product/ux/product-design/operations/#talent-assessment) - Facilitate talent assessment and growth conversations
 - [Growth and Development Benefit](/handbook/people-group/learning-and-development/growth-and-development/) - Support team member development
-- [Product Design job families](/job-families/product/product-designer/) - Understand career progression paths
+- [Product Design job families](/job-description-library/product/product-designer/) - Understand career progression paths
 
 ## Working with Product Design leadership
 
@@ -64,4 +64,4 @@ Collaborate with your manager and leadership team on:
 - [Product Design landing page](/handbook/product/ux/product-design/) - Overview and strategic positioning
 - [Product Design operations](/handbook/product/ux/product-design/operations/) - Administrative tasks and procedures
 - [Hiring Product Designers](/handbook/product/ux/product-design/hiring-product-designers/) - Hiring process and guidelines
-- [Job family: Product Design Management](/job-families/product/product-design-management/) - Role requirements and responsibilities
+- [Job family: Product Design Management](/job-description-library/product/product-design-management/) - Role requirements and responsibilities

@@ -173,7 +173,7 @@ We use Slack internally as a communication tool. The Marketing channels are as f
 - `#brand`: Connect with Brand Strategy, Brand Marketing, and Brand Design here.
 - `#brand_video`: Video production and marketing support.
 - `#cfp`: All event call for papers will be posted here. Learn more in the [speaking resources](/handbook/marketing/corporate-communications/speaking-resources/) handbook.
-- `#cmo`: [CMO review requests](/job-families/chief-marketing-officer/) and content shares.
+- `#cmo`: [CMO review requests](/job-description-library/marketing/chief-marketing-officer/) and content shares.
 - `cmo-staff`: (Private) CMO's private staff discussion room
 - `#content`: Questions about blog posts, webcasts, the newsletter or other [marketing content](/handbook/marketing/brand-and-product-marketing/content/)? This is the place to ask.
 - `#developer-relations`: A channel for the [developer relations](/handbook/marketing/developer-relations/) team to collaborate.

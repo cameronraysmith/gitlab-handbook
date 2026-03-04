@@ -18,7 +18,7 @@ here are some important considerations for the Engineering team:
   fork in our career paths.
 - **Assess together.** Once you know where your Developer wants to go with their
   careers, it's time to assess their strengths and weaknesses for the position.
-  This is best done by reviewing the [responsibilities and requirements](/job-families/engineering/backend-engineer/) of the job they're
+  This is best done by reviewing the [responsibilities and requirements](/job-description-library/engineering/backend-engineer/) of the job they're
   interested in. If you both assess it separately, you can compare and contrast
   your results.
 - **Create a behavior-based plan.** Once you understand the Developer's

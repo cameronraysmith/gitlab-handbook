@@ -35,7 +35,7 @@ An Intermediate-level Support engineer uses strong communication techniques to u
 
 Recommendations to explore this path:
 
-- Read about the [Support Engineer role criteria](/job-families/engineering/support-engineer/#support-engineer).
+- Read about the [Support Engineer role criteria](/job-description-library/engineering/support-engineer/#support-engineer).
 - Read about the [Intermediate level competencies and framework requirements](/handbook/engineering/careers/matrix/support/intermediate/).
 - Watch or listen to the [Ask Us Anything - Being/Becoming a Senior Support Engineer sesssions from 2021-12](https://www.youtube.com/watch?v=jwjPvzz_f5g&list=PL05JrBw4t0KrQVEIzmhhQMR68JGBl3dDy).
 - Watch or listen to the [Async Staff Support Engineer AMA 2024](https://www.youtube.com/playlist?list=PL05JrBw4t0KrWFkNej77kXspfjem_UA1J).
@@ -54,7 +54,7 @@ A Senior-level Support engineer is a natural leader who has championed multiple 
 
 Recommendations to explore this path:
 
-- Read about the [Senior Support Engineer role criteria](/job-families/engineering/support-engineer/#senior-support-engineer).
+- Read about the [Senior Support Engineer role criteria](/job-description-library/engineering/support-engineer/#senior-support-engineer).
 - Read about the [Senior level competencies and framework requirements](/handbook/engineering/careers/matrix/support/senior/).
 - Watch or listen to the [Ask Us Anything - Being/Becoming a Senior Support Engineer sesssions from 2021-12](https://www.youtube.com/watch?v=jwjPvzz_f5g&list=PL05JrBw4t0KrQVEIzmhhQMR68JGBl3dDy).
 - Watch or listen to the [Async Staff Support Engineer AMA 2024](https://www.youtube.com/playlist?list=PL05JrBw4t0KrWFkNej77kXspfjem_UA1J).
@@ -76,7 +76,7 @@ Choosing to pursue a Staff-level role within the Support team involves an advanc
 Recommendations to explore this path:
 
 - Read about [what staff level means at GitLab](https://about.gitlab.com/blog/2020/02/18/staff-level-engineering-at-gitlab/).
-- Read about the [Staff Support Engineer role criteria](/job-families/engineering/support-engineer/#staff-support-engineer).
+- Read about the [Staff Support Engineer role criteria](/job-description-library/engineering/support-engineer/#staff-support-engineer).
 - Read about the [Staff level competencies and framework requirements](/handbook/engineering/careers/matrix/staff/).
 - Watch [this discussion about becoming a Staff engineer](https://www.youtube.com/watch?v=dN4LyA4nDg0).
 - Watch or listen to the [Group AMA - Being/Becoming a Staff Support Engineer - 2022-05-26](https://www.youtube.com/watch?v=68jzHfG8SwU).
@@ -100,9 +100,9 @@ Maintaining your technical skillsets becomes secondary, however you have the  au
 
 Recommendations to explore this path:
 
-- Read about [what you can expect in a Support Engineering Manager role](/job-families/engineering/support-management/#what-you-can-expect-in-a-manager-support-engineering-role-at-gitlab).
+- Read about [what you can expect in a Support Engineering Manager role](/job-description-library/engineering/support-management/#what-you-can-expect-in-a-manager-support-engineering-role-at-gitlab).
 - Read about the [Support Engineering Manager Responsibilities](/handbook/support/managers/manager-responsibilities).
-- Read about why [candidates should apply for a Support Manager role](/job-families/engineering/support-management/#you-should-apply-if) to understand general expectations of this role.
+- Read about why [candidates should apply for a Support Manager role](/job-description-library/engineering/support-management/#you-should-apply-if) to understand general expectations of this role.
 - Read [Transitioning from Individual Contributor to Manager](/handbook/engineering/careers/training/ic-to-manager/).
 - Read about [Individual Contribution vs. Management](/handbook/engineering/careers/#individual-contribution-vs-management) and [Trying the Management Track](/handbook/engineering/careers/#trying-the-management-track).
 - Read about the [Interim Manager](/handbook/engineering/careers/#interim-manager) role.
@@ -120,4 +120,4 @@ Considerations when building your path:
 
 ## Looking Beyond Staff, Manager, and Support Roles
 
-While this document is meant to primarily focus on career development opportunities for Support Engineering IC's, there are many other possible opportunities to pursue. This may include [transfer option examples](/handbook/engineering/careers/#transfer-options), or continued promotion opportunities that go beyond that of Staff and Support Engineering Manager, such as a [Principal Engineer](https://gitlab.com/gitlab-com/www-gitlab-com/-/merge_requests/74187) role, [Senior Engineering Manager](/job-families/engineering/development/management/senior-manager/) role, and [Promotions to Director and above](/handbook/people-group/promotions-transfers/#promotions-to-director-and-above).
+While this document is meant to primarily focus on career development opportunities for Support Engineering IC's, there are many other possible opportunities to pursue. This may include [transfer option examples](/handbook/engineering/careers/#transfer-options), or continued promotion opportunities that go beyond that of Staff and Support Engineering Manager, such as a [Principal Engineer](https://gitlab.com/gitlab-com/www-gitlab-com/-/merge_requests/74187) role, [Senior Engineering Manager](/job-description-library/engineering/development/management/senior-manager/) role, and [Promotions to Director and above](/handbook/people-group/promotions-transfers/#promotions-to-director-and-above).

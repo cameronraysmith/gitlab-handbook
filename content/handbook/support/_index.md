@@ -16,8 +16,8 @@ The GitLab Support Team provides technical support to GitLab.com and Self-Manage
 
 Know someone who might be a great fit for our team? Please refer them to the job-family descriptions below.
 
-- [Support Engineering Job Family](/job-families/engineering/support-engineer/)
-- [Support Management Job Family](/job-families/engineering/support-management/)
+- [Support Engineering Job Family](/job-description-library/engineering/support-engineer/)
+- [Support Management Job Family](/job-description-library/engineering/support-management/)
 
 ## What does the Support Team do?
 

@@ -50,11 +50,11 @@ Each sub-team has the following ceremonies. They can be at a cadence that makes 
 
 ## Analytics Engineering Leadership Roles
 
-- The Manager, Data provides leadership to the sub-teams as described in the [Senior Manager, Data Job Family](/job-families/marketing/enterprise-data/manager-data/#senior-manager-data)
+- The Manager, Data provides leadership to the sub-teams as described in the [Senior Manager, Data Job Family](/job-description-library/marketing/enterprise-data/manager-data/#senior-manager-data)
 
 - Lead Analytics Engineer (Stable Counterpart for the Business)
   
-  - The Lead Analytics Engineer fulfills the below responsibilities from the [Senior Analytics Engineer](/job-families/marketing/enterprise-data/analytics-engineer/#senior-analytics-engineer-responsibilities) Job Responsibilities:
+  - The Lead Analytics Engineer fulfills the below responsibilities from the [Senior Analytics Engineer](/job-description-library/marketing/enterprise-data/analytics-engineer/#senior-analytics-engineer-responsibilities) Job Responsibilities:
   - Own one or more stakeholder relationship in Go To Market, Research & Development, General & Administrative, Financial Analytics, or Engineering Analytics business functions.
   - Co-DRI of Key Results along with the Manager, Data.
   - Lead [work breakdown](/handbook/enterprise-data/how-we-work/planning/#work-breakdowns) sessions for OKRs.

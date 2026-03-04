@@ -132,7 +132,7 @@ Comments: (C),(I) - It will depend on the situation.
 
 Comments: (C), (C,I) - It will depend on the situation.
 
-For an additional overview of our CSE team-specific responsibilities, please reference our Job Family: [CSE Responsibilities & Requirements](/job-families/sales/customer-success-engineer/)
+For an additional overview of our CSE team-specific responsibilities, please reference our Job Family: [CSE Responsibilities & Requirements](/job-description-library/sales/customer-success-engineer/)
 
 ### <i class="fa-solid fa-book" style="color: #B197FC;"></i> **CSE Content Handbook**
 

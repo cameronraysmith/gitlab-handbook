@@ -110,7 +110,7 @@ AppSec team members should add any important information related to the work the
 
 ### Roles & Responsibilities
 
-Please see the [Application Security Job Family page](/job-families/security/application-security).
+Please see the [Application Security Job Family page](/job-description-library/security/application-security).
 
 ### Helpful Quicklinks
 

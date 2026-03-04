@@ -35,15 +35,15 @@ Information regarding growth and development benefits available to GitLab team m
     sec:sem(Manager, Security)-->sec:sms(Senior Manager, Security)
     sec:sms(Senior Manager, Security)-->sec:ds(Director of Security);
   end
-  click sec:s "/job-families/security/security-engineer#intern"
-  click sec:se "/job-families/security/security-engineer#intermediate-security-engineer";
-  click sec:sse "/job-families/security/security-engineer#senior-security-engineer";
-  click sec:stse "/job-families/security/security-engineer#staff-security-engineer";
-  click sec:pse "/job-families/security/security-engineer#principal-security-engineer";
-  click sec:dse "/job-families/security/security-engineer#distinguished-security-engineer";
-  click sec:sem "[security-leadership](/job-families/security/security-leadership/#security-leadership-roles-at-gitlab)";
-  click sec:sms "[security-leadership](/job-families/security/security-leadership/#senior-manager-security)";
-  click sec:ds "[security-leadership](/job-families/security/security-leadership/#security-leadership-roles-at-gitlab)";
+  click sec:s "/job-description-library/security/security-engineer#intern"
+  click sec:se "/job-description-library/security/security-engineer#intermediate-security-engineer";
+  click sec:sse "/job-description-library/security/security-engineer#senior-security-engineer";
+  click sec:stse "/job-description-library/security/security-engineer#staff-security-engineer";
+  click sec:pse "/job-description-library/security/security-engineer#principal-security-engineer";
+  click sec:dse "/job-description-library/security/security-engineer#distinguished-security-engineer";
+  click sec:sem "[security-leadership](/job-description-library/security/security-leadership/#security-leadership-roles-at-gitlab)";
+  click sec:sms "[security-leadership](/job-description-library/security/security-leadership/#senior-manager-security)";
+  click sec:ds "[security-leadership](/job-description-library/security/security-leadership/#security-leadership-roles-at-gitlab)";
 ```
 
 ## Security Internship

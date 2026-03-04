@@ -17,7 +17,7 @@ description: "Security Architects are the trusted security advisors of GitLab En
 
 ## Overview
 
-[Application Security Architects](/job-families/security/security-engineer#security-architect) are the
+[Application Security Architects](/job-description-library/security/security-engineer#security-architect) are the
 trusted security advisors of GitLab Engineering. Security Architecture is a natural extension of the
 greater [Architecture](/handbook/engineering/architecture/) initiative at GitLab. It is the
 preliminary and necessary work to build software with security considerations.

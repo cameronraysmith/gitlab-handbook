@@ -13,12 +13,12 @@ The Customer Success Strategy and Analytics team drives customer-centric growth 
 
 | Person | Role |
 | ------ | ------ |
-| [John Budreski](https://gitlab.com/jbudreski ) | [Senior Manager, CS Strategy & Analytics](/job-families/sales/sales-strategy/#sales-strategy-senior-manager) |
-| [Heather Kacmarski](https://gitlab.com/hkacmarski) | [Renewal Analytics Analyst](/job-families/sales/renewal-operations-analyst/) |
-| [Derek Gonzalez](https://gitlab.com/dgonzalez35) | [Customer Success Analytics Analyst](/job-families/sales/sales-analytics-analyst-jf/) |
-| [Iz Woodhouse](https://gitlab.com/IzWoodhouse) | [Customer Success Analytics Analyst](/job-families/sales/sales-analytics-analyst-jf/) |
-| [Brandon Butterfield](https://gitlab.com/bbutterfield) | [Customer Experience Analytics Analyst](/job-families/sales/sales-analytics-analyst-jf/) |
-| [Michael Arntz](https://gitlab.com/marntz) | [Customer Success Strategy Manager](/job-families/sales/sales-analytics-analyst-jf/) |
+| [John Budreski](https://gitlab.com/jbudreski ) | [Senior Manager, CS Strategy & Analytics](/job-description-library/sales/sales-strategy/#sales-strategy-senior-manager) |
+| [Heather Kacmarski](https://gitlab.com/hkacmarski) | [Renewal Analytics Analyst](/job-description-library/sales/renewal-operations-analyst/) |
+| [Derek Gonzalez](https://gitlab.com/dgonzalez35) | [Customer Success Analytics Analyst](/job-description-library/sales/sales-analytics-analyst-jf/) |
+| [Iz Woodhouse](https://gitlab.com/IzWoodhouse) | [Customer Success Analytics Analyst](/job-description-library/sales/sales-analytics-analyst-jf/) |
+| [Brandon Butterfield](https://gitlab.com/bbutterfield) | [Customer Experience Analytics Analyst](/job-description-library/sales/sales-analytics-analyst-jf/) |
+| [Michael Arntz](https://gitlab.com/marntz) | [Customer Success Strategy Manager](/job-description-library/sales/sales-analytics-analyst-jf/) |
 
 ## How We Work
 

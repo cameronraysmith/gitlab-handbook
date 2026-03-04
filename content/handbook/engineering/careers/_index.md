@@ -17,7 +17,7 @@ Specific coaching plan templates are listed here to help start the conversation:
 - (Others to come)
 
 We want to build these documents around the career matrix for Engineering. Since this career
-matrix is still being developed, these documents are currently based on the [job family requirements](/job-families/engineering/).
+matrix is still being developed, these documents are currently based on the [job family requirements](/job-description-library/engineering/).
 
 The first career matrix being developed is for [Individual Contributors in Engineering](/handbook/engineering/careers/matrix/).
 
@@ -178,86 +178,86 @@ Discover resources for [Engineering Management](/handbook/engineering/careers/ma
   graph LR;
   %% frontend roles
   eng:tfe(Intern Frontend Engineer);
-  click eng:tfe "https://handbook.gitlab.com/job-families/engineering/development/frontend/#intern-frontend-engineer";
+  click eng:tfe "https://handbook.gitlab.com/job-description-library/engineering/development/frontend/#intern-frontend-engineer";
 
   eng:afe(Associate Frontend Engineer);
-  click eng:afe "https://handbook.gitlab.com/job-families/engineering/development/frontend/#associate-frontend-engineer";
+  click eng:afe "https://handbook.gitlab.com/job-description-library/engineering/development/frontend/#associate-frontend-engineer";
 
   eng:ife(Intermediate Frontend Engineer);
-  click eng:ife "https://handbook.gitlab.com/job-families/engineering/development/frontend/#intermediate-frontend-engineer";
+  click eng:ife "https://handbook.gitlab.com/job-description-library/engineering/development/frontend/#intermediate-frontend-engineer";
 
   eng:sfe(Senior Frontend Engineer);
-  click eng:sfe "https://handbook.gitlab.com/job-families/engineering/development/frontend/#senior-frontend-engineer";
+  click eng:sfe "https://handbook.gitlab.com/job-description-library/engineering/development/frontend/#senior-frontend-engineer";
 
   eng:stfe(Staff Frontend Engineer);
-  click eng:stfe "https://handbook.gitlab.com/job-families/engineering/development/frontend/#staff-frontend-engineer";
+  click eng:stfe "https://handbook.gitlab.com/job-description-library/engineering/development/frontend/#staff-frontend-engineer";
 
   eng:sstfe(Senior Staff Frontend Engineer);
-  click eng:sstfe "https://handbook.gitlab.com/job-families/engineering/development/frontend/#senior-staff-frontend-engineer";
+  click eng:sstfe "https://handbook.gitlab.com/job-description-library/engineering/development/frontend/#senior-staff-frontend-engineer";
 
   %% backend roles
   eng:tbe(Intern Backend Engineer);
-  click eng:tbe "https://handbook.gitlab.com/job-families/engineering/development/backend/#intern-backend-engineer";
+  click eng:tbe "https://handbook.gitlab.com/job-description-library/engineering/development/backend/#intern-backend-engineer";
 
   eng:abe(Associate Backend Engineer);
-  click eng:abe "https://handbook.gitlab.com/job-families/engineering/development/backend/#associate-backend-engineer";
+  click eng:abe "https://handbook.gitlab.com/job-description-library/engineering/development/backend/#associate-backend-engineer";
 
   eng:ibe(Intermediate Backend Engineer);
-  click eng:ibe "https://handbook.gitlab.com/job-families/engineering/development/backend/#backend-engineer";
+  click eng:ibe "https://handbook.gitlab.com/job-description-library/engineering/development/backend/#backend-engineer";
 
   eng:sbe(Senior Backend Engineer);
-  click eng:sbe "https://handbook.gitlab.com/job-families/engineering/development/backend/#senior-backend-engineer";
+  click eng:sbe "https://handbook.gitlab.com/job-description-library/engineering/development/backend/#senior-backend-engineer";
 
   eng:stbe(Staff Backend Engineer);
-  click eng:stbe "https://handbook.gitlab.com/job-families/engineering/development/backend/#staff-backend-engineer";
+  click eng:stbe "https://handbook.gitlab.com/job-description-library/engineering/development/backend/#staff-backend-engineer";
 
   eng:sstbe(Senior Staff Backend Engineer);
-  click eng:sstbe "https://handbook.gitlab.com/job-families/engineering/development/backend/#senior-staff-backend-engineer";
+  click eng:sstbe "https://handbook.gitlab.com/job-description-library/engineering/development/backend/#senior-staff-backend-engineer";
 
   %% fullstack roles
   eng:tfs(Intern Fullstack Engineer);
-  click eng:tfs "https://handbook.gitlab.com/job-families/engineering/development/fullstack/#intern-fullstack-engineer";
+  click eng:tfs "https://handbook.gitlab.com/job-description-library/engineering/development/fullstack/#intern-fullstack-engineer";
 
   eng:afs(Associate Fullstack Engineer);
-  click eng:afs "https://handbook.gitlab.com/job-families/engineering/development/fullstack/#associate-fullstack-engineer";
+  click eng:afs "https://handbook.gitlab.com/job-description-library/engineering/development/fullstack/#associate-fullstack-engineer";
 
   eng:ifs(Intermediate Fullstack Engineer);
-  click eng:ifs "https://handbook.gitlab.com/job-families/engineering/development/fullstack/#intermediate-fullstack-engineer";
+  click eng:ifs "https://handbook.gitlab.com/job-description-library/engineering/development/fullstack/#intermediate-fullstack-engineer";
 
   eng:sfs(Senior Fullstack Engineer);
-  click eng:sfs "https://handbook.gitlab.com/job-families/engineering/development/fullstack/#senior-fullstack-engineer";
+  click eng:sfs "https://handbook.gitlab.com/job-description-library/engineering/development/fullstack/#senior-fullstack-engineer";
 
   eng:stfs(Staff Fullstack Engineer);
-  click eng:stfs "https://handbook.gitlab.com/job-families/engineering/development/fullstack/#staff-fullstack-engineer";
+  click eng:stfs "https://handbook.gitlab.com/job-description-library/engineering/development/fullstack/#staff-fullstack-engineer";
 
   eng:sstfs(Senior Staff Fullstack Engineer);
-  click eng:sstfs "https://handbook.gitlab.com/job-families/engineering/development/fullstack/#senior-staff-fullstack-engineer";
+  click eng:sstfs "https://handbook.gitlab.com/job-description-library/engineering/development/fullstack/#senior-staff-fullstack-engineer";
 
   %% Engineering Manager
   eng:em(Engineering Manager);
-  click eng:em "https://handbook.gitlab.com/job-families/engineering/development/management/engineering-manager/";
+  click eng:em "https://handbook.gitlab.com/job-description-library/engineering/development/management/engineering-manager/";
 
   %% engineering leadership
   eng:sme(Senior Engineering Manager);
-  click eng:sme "/job-families/engineering/engineering-management/#senior-manager-development";
+  click eng:sme "/job-description-library/engineering/engineering-management/#senior-manager-development";
 
   eng:dir(Director of Engineering);
-  click eng:dir "/job-families/engineering/engineering-management/#director-development";
+  click eng:dir "/job-description-library/engineering/engineering-management/#director-development";
 
   eng:pre(Principal Engineer);
-  click eng:pre "/job-families/engineering/engineering-management/#principal-engineer";
+  click eng:pre "/job-description-library/engineering/engineering-management/#principal-engineer";
 
   eng:dis(Distinguished Engineer);
-  click eng:dis "/job-families/engineering/engineering-management/#distinguished-engineer";
+  click eng:dis "/job-description-library/engineering/engineering-management/#distinguished-engineer";
 
   eng:sde(Senior Director of Engineering);
-  click eng:sde "/job-families/engineering/engineering-management/#senior-director-development";
+  click eng:sde "/job-description-library/engineering/engineering-management/#senior-director-development";
 
   eng:vpd(VP of Development);
-  click eng:vpd "/job-families/engineering/engineering-management/#vp-of-development";
+  click eng:vpd "/job-description-library/engineering/engineering-management/#vp-of-development";
 
   eng:fel(Engineering Fellow);
-  click eng:fel "/job-families/engineering/engineering-management/#engineering-fellow";
+  click eng:fel "/job-description-library/engineering/engineering-management/#engineering-fellow";
 
   %% career progression
   subgraph Based on Merit & Company Need
@@ -307,14 +307,14 @@ Discover resources for [Engineering Management](/handbook/engineering/careers/ma
     qual:dqe(Director of Quality Engineering)-->qual:vpq(VP of Quality);
   end
 
-  click qual:jset "/job-families/engineering/software-engineer-in-test#intern-software-engineer-in-test";
-  click qual:iset "/job-families/engineering/software-engineer-in-test#intermediate-software-engineer-in-test";
-  click qual:sset "/job-families/engineering/software-engineer-in-test#senior-software-engineer-in-test";
-  click qual:stset "/job-families/engineering/software-engineer-in-test#staff-software-engineer-in-test";
-  click qual:bemep "/job-families/engineering/backend-engineer/#backend-engineering-manager";
-  click qual:qem "/job-families/engineering/engineering-management-quality/#quality-engineering-manager";
-  click qual:dqe "/job-families/engineering/engineering-management-quality/#director-of-quality-engineering";
-  click qual:vpq "/job-families/engineering/engineering-management-quality/#vp-of-quality";
+  click qual:jset "/job-description-library/engineering/software-engineer-in-test#intern-software-engineer-in-test";
+  click qual:iset "/job-description-library/engineering/software-engineer-in-test#intermediate-software-engineer-in-test";
+  click qual:sset "/job-description-library/engineering/software-engineer-in-test#senior-software-engineer-in-test";
+  click qual:stset "/job-description-library/engineering/software-engineer-in-test#staff-software-engineer-in-test";
+  click qual:bemep "/job-description-library/engineering/backend-engineer/#backend-engineering-manager";
+  click qual:qem "/job-description-library/engineering/engineering-management-quality/#quality-engineering-manager";
+  click qual:dqe "/job-description-library/engineering/engineering-management-quality/#director-of-quality-engineering";
+  click qual:vpq "/job-description-library/engineering/engineering-management-quality/#vp-of-quality";
 ```
 
 </div>
@@ -341,12 +341,12 @@ Discover resources for [Engineering Management](/handbook/engineering/careers/ma
     supe:ssem(Senior Support Engineering Manager)-->supe:ds(Director of Support);
   end
 
-  click supe:se "/job-families/engineering/support-engineer#support-engineer";
-  click supe:sse "/job-families/engineering/support-engineer#senior-support-engineer";
-  click supe:sem "/job-families/engineering/support-management#support-engineering-manager";
-  click supe:stse "/job-families/engineering/support-engineer#staff-support-engineer";
-  click supe:ssem "/job-families/engineering/support-management/#senior-support-engineering-manager"
-  click supe:ds "/job-families/engineering/support-management#director-of-support";
+  click supe:se "/job-description-library/engineering/support-engineer#support-engineer";
+  click supe:sse "/job-description-library/engineering/support-engineer#senior-support-engineer";
+  click supe:sem "/job-description-library/engineering/support-management#support-engineering-manager";
+  click supe:stse "/job-description-library/engineering/support-engineer#staff-support-engineer";
+  click supe:ssem "/job-description-library/engineering/support-management/#senior-support-engineering-manager"
+  click supe:ds "/job-description-library/engineering/support-management#director-of-support";
 ```
 
 </div>
@@ -402,33 +402,33 @@ subgraph Based on Merit & Company Need
   end
 
   %% Backend engineer
-  click eng:abe "/job-families/engineering/infrastructure/backend-engineer/";
-  click eng:be "/job-families/engineering/infrastructure/backend-engineer/";
-  click eng:sbe "/job-families/engineering/infrastructure/backend-engineer/";
-  click eng:stbe "/job-families/engineering/infrastructure/backend-engineer/";
+  click eng:abe "/job-description-library/engineering/infrastructure/backend-engineer/";
+  click eng:be "/job-description-library/engineering/infrastructure/backend-engineer/";
+  click eng:sbe "/job-description-library/engineering/infrastructure/backend-engineer/";
+  click eng:stbe "/job-description-library/engineering/infrastructure/backend-engineer/";
 
   %% Site Reliability Engineer
-  click eng:asre "/job-families/engineering/infrastructure/site-reliability-engineer/";
-  click eng:sre "/job-families/engineering/infrastructure/site-reliability-engineer/";
-  click eng:srsre "/job-families/engineering/infrastructure/site-reliability-engineer/";
-  click eng:stsre "/job-families/engineering/infrastructure/site-reliability-engineer/";
+  click eng:asre "/job-description-library/engineering/infrastructure/site-reliability-engineer/";
+  click eng:sre "/job-description-library/engineering/infrastructure/site-reliability-engineer/";
+  click eng:srsre "/job-description-library/engineering/infrastructure/site-reliability-engineer/";
+  click eng:stsre "/job-description-library/engineering/infrastructure/site-reliability-engineer/";
 
   %% Database Reliability Engineer
-  click eng:adbre "/job-families/engineering/infrastructure/database-reliability-engineer/";
-  click eng:dbre "/job-families/engineering/infrastructure/database-reliability-engineer/";
-  click eng:srdbre "/job-families/engineering/infrastructure/database-reliability-engineer/";
-  click eng:stdbre "/job-families/engineering/infrastructure/database-reliability-engineer/";
+  click eng:adbre "/job-description-library/engineering/infrastructure/database-reliability-engineer/";
+  click eng:dbre "/job-description-library/engineering/infrastructure/database-reliability-engineer/";
+  click eng:srdbre "/job-description-library/engineering/infrastructure/database-reliability-engineer/";
+  click eng:stdbre "/job-description-library/engineering/infrastructure/database-reliability-engineer/";
 
   %% Infrastructure Management
-  click eng:em "/job-families/engineering/infrastructure/engineering-management/";
-  click eng:sem "/job-families/engineering/infrastructure/engineering-management/";
-  click eng:di "/job-families/engineering/infrastructure/engineering-management/";
-  click eng:vpi "/job-families/engineering/infrastructure/engineering-management/";
+  click eng:em "/job-description-library/engineering/infrastructure/engineering-management/";
+  click eng:sem "/job-description-library/engineering/infrastructure/engineering-management/";
+  click eng:di "/job-description-library/engineering/infrastructure/engineering-management/";
+  click eng:vpi "/job-description-library/engineering/infrastructure/engineering-management/";
 
   %% Individual contributors
-  click eng:ia "/job-families/engineering/infrastructure/analyst";
-  click eng:dei "/job-families/engineering/infrastructure/distinguished-engineer/";
-  click eng:efi "/job-families/engineering/infrastructure/engineering-fellow/";
+  click eng:ia "/job-description-library/engineering/infrastructure/analyst";
+  click eng:dei "/job-description-library/engineering/infrastructure/distinguished-engineer/";
+  click eng:efi "/job-description-library/engineering/infrastructure/engineering-fellow/";
 ```
 
 </div>
@@ -470,11 +470,11 @@ As of 2024 this is currently being piloted with the Core Development and Expansi
 
 ## Senior Engineers
 
-Note that we have a specific section for [Senior Engineer](/job-families/engineering/backend-engineer/#senior-backend-engineer) because it's an important step in the technical development for every engineer. But "Senior" can optionally be applied to any role here indicating superior performance. However, it's not required to pass through "senior" for roles other than Engineer.
+Note that we have a specific section for [Senior Engineer](/job-description-library/engineering/backend-engineer/#senior-backend-engineer) because it's an important step in the technical development for every engineer. But "Senior" can optionally be applied to any role here indicating superior performance. However, it's not required to pass through "senior" for roles other than Engineer.
 
 The Senior Engineer role is a critical role where we need the most contributions. It should also be considered a destination role. It is not a given that you will naturally progress into the next role, whether it is Staff or Management. There are different needs and expectations for the next role. Individual growth and progression is supported and encouraged at GitLab, however progression beyond the Senior Engineering role is gated on availability and need. There may not be a need for another Staff or Management position.
 
-Senior engineers typically receive fewer trivial comments on their merge requests. Attention to detail is very important to us. They also receive fewer *major* comments because they understand the application architecture and select from proven patterns. We also expect senior engineers to come up with simpler solutions to complex problems. Managing complexity is key to their work. [Staff](/job-families/engineering/backend-engineer/#staff-backend-engineer) and [Distinguished](/job-families/engineering/infrastructure/distinguished-engineer/) positions extend the Senior Engineer role.
+Senior engineers typically receive fewer trivial comments on their merge requests. Attention to detail is very important to us. They also receive fewer *major* comments because they understand the application architecture and select from proven patterns. We also expect senior engineers to come up with simpler solutions to complex problems. Managing complexity is key to their work. [Staff](/job-description-library/engineering/backend-engineer/#staff-backend-engineer) and [Distinguished](/job-description-library/engineering/infrastructure/distinguished-engineer/) positions extend the Senior Engineer role.
 
 ## Promotion
 

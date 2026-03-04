@@ -9,7 +9,7 @@ title: "Board of Directors and Corporate Governance"
 ### Board of Directors
 
 1. [Current members of the Board of Directors](https://about.gitlab.com/company/team/board-of-directors/)
-1. [Board of Directors Job Description](/job-families/board-of-directors/board_member)
+1. [Board of Directors Job Description](/job-description-library/board-of-directors/board_member)
 
 ### Audit Committee
 
@@ -228,9 +228,9 @@ Past and future Key Talent Dinner Guests are listed below.
 
 - [Nominating and Corporate Governance Committee](https://ir.gitlab.com/governance/governance-documents/default.aspx) - Collaborate on Board evolution. Provide recommendations for potential new GitLab BoD members; meet and vet potential new board members; provide feedback on candidates.
 - CEO and Selected Members of E-Group also meet and vet potential new Board members; provide feedback on candidates.
-- [CLO](/job-families/legal-and-corporate-affairs/chief-legal-officer) - Nominating and Corporate Governance Committee DRI.
-- [CEO's Staff Executive Business Administrator](/job-families/people-group/executive-business-administrator) - DRI for Board and Committee scheduling.
-- [Executive Recruiter](/job-families/people-group/executive-recruiter) - Responsible for drafting communication to potential Board members as well as drafting email communication with Nominating and Corporate Governance Committee when questions arise.
+- [CLO](/job-description-library/legal-and-corporate-affairs/chief-legal-officer) - Nominating and Corporate Governance Committee DRI.
+- [CEO's Staff Executive Business Administrator](/job-description-library/people-group/executive-business-administrator) - DRI for Board and Committee scheduling.
+- [Executive Recruiter](/job-description-library/people-group/executive-recruiter) - Responsible for drafting communication to potential Board members as well as drafting email communication with Nominating and Corporate Governance Committee when questions arise.
 
 ## Board Onboarding Process
 

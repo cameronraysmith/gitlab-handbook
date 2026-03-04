@@ -9,8 +9,8 @@ People Analytics uses data-driven insights to improve talent decisions and workf
 
 ## People Analytics Team Members
 
-- [Adrian Perez](/handbook/company/team/#aperez349): [Sr. Manager, People Analytics](/job-families/people-group/people-systems-and-analytics/#senior-manager-people-analytics)
-- [Shane McCormack](/handbook/company/team/#mccormack514): [Staff Analyst, People Analytics](/job-families/people-group/people-systems-and-analytics/#staff-analyst-people-analytics)
+- [Adrian Perez](/handbook/company/team/#aperez349): [Sr. Manager, People Analytics](/job-description-library/people-group/people-systems-and-analytics/#senior-manager-people-analytics)
+- [Shane McCormack](/handbook/company/team/#mccormack514): [Staff Analyst, People Analytics](/job-description-library/people-group/people-systems-and-analytics/#staff-analyst-people-analytics)
 
 ## What We Do
 

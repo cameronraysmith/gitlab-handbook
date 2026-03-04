@@ -6,7 +6,7 @@ job: "Senior IT Enterprise Applications Administrator"
 
 ### Introduction
 
-Hi! I'm Renz Santos and I'm a [Senior IT Enterprise Applications Administrator](/job-families/finance/information-technology/it-entapps-admin/#senior-it-enterprise-applications-administrator) for the [IT Enterprise Applications](/handbook/business-technology/) team.
+Hi! I'm Renz Santos and I'm a [Senior IT Enterprise Applications Administrator](/job-description-library/finance/information-technology/it-entapps-admin/#senior-it-enterprise-applications-administrator) for the [IT Enterprise Applications](/handbook/business-technology/) team.
 
 ### About me
 

@@ -8,7 +8,7 @@ Product Designers, Product Design Managers, leadership, and cross-functional par
 General resources:
 
 - [Hiring & Talent Acquisition process](/handbook/hiring/)
-- [Product Designer job family](/job-families/product/product-designer/)
+- [Product Designer job family](/job-description-library/product/product-designer/)
 
 ## Interview panel composition
 

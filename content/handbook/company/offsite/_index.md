@@ -18,7 +18,7 @@ The agenda should include discussions that are:
 ## Attendees
 
 1. [Executives](/handbook/company/structure/#executives)
-1. [Chief of Staff to the CEO](/job-families/chief-executive-officer/chief-of-staff/); when not possible, the [Director, Strategy and Operations](/job-families/chief-executive-officer/strategy-and-operations/)
+1. [Chief of Staff to the CEO](/job-description-library/chief-executive-officer/chief-of-staff/); when not possible, the [Director, Strategy and Operations](/job-description-library/chief-executive-officer/strategy-and-operations/)
 1. [CEO Shadows](/handbook/ceo/shadow/)
 1. [Executive Business Admin](/handbook/eba/#executive-business-administrator-team) to the CEO (optional)
 1. Invited participants: folks invited to participate in one or more specific session

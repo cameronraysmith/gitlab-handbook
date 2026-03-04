@@ -6,7 +6,7 @@ job: "Manager, IT Enterprise Applications Engineering"
 
 ### Introduction
 
-Hi, I am Monali Bhide and I’m a [Manager, IT Enterprise Applications Engineering](/job-families/finance/information-technology/it-entapps-engineering/#manager-it-enterprise-applications-engineering) for the [IT Enterprise Applications](/handbook/business-technology/) team.
+Hi, I am Monali Bhide and I’m a [Manager, IT Enterprise Applications Engineering](/job-description-library/finance/information-technology/it-entapps-engineering/#manager-it-enterprise-applications-engineering) for the [IT Enterprise Applications](/handbook/business-technology/) team.
 
 ### About me
 

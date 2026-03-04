@@ -85,7 +85,7 @@ For internal team communications, our team has a private channel that we use: [`
 ### ProdSecEng for short
 
 For efficiency, we often refer to our team as ProdSecEng and avoid using the PSE
-acronym as it causes confusion with the [Professional Services Engineer](/job-families/sales/professional-services-engineer/)
+acronym as it causes confusion with the [Professional Services Engineer](/job-description-library/sales/professional-services-engineer/)
 role.
 
 ## Operating Model

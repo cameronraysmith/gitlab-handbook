@@ -11,10 +11,10 @@ The GitLab Product team includes team members at various levels of [Product Mana
 
 | Level | Job Families | Hierarchy Scopes |
 | ----- | ------------ | ---------------- |
-| IC | [Product Manager](/job-families/product/product-manager/) | Group, Stage |
-| Manager | [Group Manager Product](/job-families/product/product-management-leadership/#group-manager-product-gmp), [Director of Product](/job-families/product/product-management-leadership/) | Section |
-| Senior Leader | [VP](/job-families/product/product-leadership/#vp-of-product-management) | All Sections |
-| Executive | [Chief Product Officer](/job-families/product/chief-product-officer/) | Entire Function |
+| IC | [Product Manager](/job-description-library/product/product-manager/) | Group, Stage |
+| Manager | [Group Manager Product](/job-description-library/product/product-management-leadership/#group-manager-product-gmp), [Director of Product](/job-description-library/product/product-management-leadership/) | Section |
+| Senior Leader | [VP](/job-description-library/product/product-leadership/#vp-of-product-management) | All Sections |
+| Executive | [Chief Product Officer](/job-description-library/product/chief-product-officer/) | Entire Function |
 
 ## Product Leaders
 
@@ -22,7 +22,7 @@ All Directors and above in the Product function are considered Product Leaders. 
 
 ### Product Leadership Team Structure
 
-Product team members that are Director+ and report directly to the [Chief Product Officer](/job-families/product/chief-product-officer/) on a permanent basis are members of the Product Leadership Team (PLT). Team members reporting to the [Chief Product Officer](/job-families/product/chief-product-officer/) on a temporary basis and/or that are not Director+ are PLT observers. PLT observers have the opportunity to be temporarily part of the PLT meetings and activities but may not be permanent members. PLT observers may not be included in all PLT activities.
+Product team members that are Director+ and report directly to the [Chief Product Officer](/job-description-library/product/chief-product-officer/) on a permanent basis are members of the Product Leadership Team (PLT). Team members reporting to the [Chief Product Officer](/job-description-library/product/chief-product-officer/) on a temporary basis and/or that are not Director+ are PLT observers. PLT observers have the opportunity to be temporarily part of the PLT meetings and activities but may not be permanent members. PLT observers may not be included in all PLT activities.
 
 This group can be referenced in GitLab.com issues using the [`@gl-product-plt`](https://gitlab.com/groups/gl-product-plt/-/group_members) handle.
 
@@ -46,7 +46,7 @@ expectations the leader should have in working with PMs, but is not intended
 to be hard and fast rules that take the place of having a strong working relationship
 and prioritizing things effectively together.
 
-**Note** - This is intended as a supplement to the [product director](/job-families/product/product-management-leadership/) or [group manager of product](/job-families/product/product-management-leadership/#group-manager-product-gmp)
+**Note** - This is intended as a supplement to the [product director](/job-description-library/product/product-management-leadership/) or [group manager of product](/job-description-library/product/product-management-leadership/#group-manager-product-gmp)
 job descriptions with specific focus on the interaction between PMs and their managers.
 General job responsibilities can be found at that link.
 

@@ -70,7 +70,7 @@ classDiagram
 
 ### The Data Platform & Architecture Team
 
-The **[Data Platform Team & Architecture Team](/handbook/enterprise-data/organization/engineering/)** is part of the Enterprise Data Team and focuses on building and maintaing secure, efficent, and reliable data systems [data infrastructure](/handbook/enterprise-data/platform/). The Data Platform & Architecture Team is both a development team and an operations/site reliability team. The team supports all Data Pods with **available, reliable, and scalable** data compute, processing, and storage. Platform components include the Data Warehouse, New Data Sources, Data Pumps, Data Security, and related new data technology. The Data Platform team also drives the [Data Management processes](/handbook/enterprise-data/data-governance/data-management/). The Data Platform Team is composed of [Data Engineers](/job-families//marketing/enterprise-data/data-engineer/).
+The **[Data Platform Team & Architecture Team](/handbook/enterprise-data/organization/engineering/)** is part of the Enterprise Data Team and focuses on building and maintaing secure, efficent, and reliable data systems [data infrastructure](/handbook/enterprise-data/platform/). The Data Platform & Architecture Team is both a development team and an operations/site reliability team. The team supports all Data Pods with **available, reliable, and scalable** data compute, processing, and storage. Platform components include the Data Warehouse, New Data Sources, Data Pumps, Data Security, and related new data technology. The Data Platform team also drives the [Data Management processes](/handbook/enterprise-data/data-governance/data-management/). The Data Platform Team is composed of [Data Engineers](/job-description-library//marketing/enterprise-data/data-engineer/).
 
 ### Analytics Engineering Team
 
@@ -88,14 +88,14 @@ The **[Data Governance and Data Quality Team](/handbook/enterprise-data/organiza
 
 The job families are designed to support all of the routine activities expected of a Data Team.
 
-* [Data Analyst](/job-families/marketing/enterprise-data/data-analyst/)
-* [Data Scientist](/job-families/marketing/enterprise-data/data-science)
-* [Analytics Engineer](/job-families/marketing/enterprise-data/analytics-engineer/)
-* [Data Engineer](/job-families/marketing/enterprise-data/data-engineer/)
-* [Data Governance and Quality Analyst](/job-families/marketing/enterprise-data/data-governance-and-quality-analyst/)
-* [Data Governance and Quality Program Manager](/job-families/marketing/enterprise-data/data-governance-and-quality-program-manager/)
-* [Manager, Data](/job-families/marketing/enterprise-data/manager-data/)
-* [Director, Data](/job-families/marketing/enterprise-data/data-and-insights-executive/)
+* [Data Analyst](/job-description-library/marketing/enterprise-data/data-analyst/)
+* [Data Scientist](/job-description-library/marketing/enterprise-data/data-science)
+* [Analytics Engineer](/job-description-library/marketing/enterprise-data/analytics-engineer/)
+* [Data Engineer](/job-description-library/marketing/enterprise-data/data-engineer/)
+* [Data Governance and Quality Analyst](/job-description-library/marketing/enterprise-data/data-governance-and-quality-analyst/)
+* [Data Governance and Quality Program Manager](/job-description-library/marketing/enterprise-data/data-governance-and-quality-program-manager/)
+* [Manager, Data](/job-description-library/marketing/enterprise-data/manager-data/)
+* [Director, Data](/job-description-library/marketing/enterprise-data/data-and-insights-executive/)
 
 ### How We Measure Impact
 

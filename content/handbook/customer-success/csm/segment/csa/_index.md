@@ -118,4 +118,4 @@ Your CSA will serve as your consistent point of contact and work closely with yo
 
 The CSA team is part of GitLab's [Customer Success Management](/handbook/customer-success/csm/) organization. CSAs work alongside CSMs and CSEs to deliver a unified customer experience across GitLab's [Success Tiers](/handbook/customer-success/success-services/).
 
-For career information, see the [CSA job family page](/job-families/sales/customer-success-architect/).
+For career information, see the [CSA job family page](/job-description-library/sales/customer-success-architect/).

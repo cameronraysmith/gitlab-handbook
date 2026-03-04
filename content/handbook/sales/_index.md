@@ -71,23 +71,23 @@ description: "The GitLab Field team includes multiple functions: Enterprise Sale
 
 ## Who We Are
 
-The Sales team is led by the [Chief Revenue Officer (CRO)](/job-families/sales/chief-revenue-officer/). Reporting into this individual are the:
+The Sales team is led by the [Chief Revenue Officer (CRO)](/job-description-library/sales/chief-revenue-officer/). Reporting into this individual are the:
 
-- [VP, Enterprise Sales](/job-families/sales/vp-enterprise-sales/)
-- [VP, Commercial Sales](/job-families/sales/vp-of-commercial-sales/) (Mid-Market and SMB)
-- [VP, Field Operations](/job-families/sales/vp-of-field-operations/)
-- [VP, Customer Success](/job-families/sales/customer-success-leadership/#vice-president-of-customer-success)
-- [VP, Global Channels](/job-families/sales/vp-of-global-channels/)
-- [VP, Alliances](/job-families/alliances/alliances-job-family-matrix/)
-- [Chief of Staff, CRO](/job-families/sales/chief-of-staff-cro/)
+- [VP, Enterprise Sales](/job-description-library/sales/vp-enterprise-sales/)
+- [VP, Commercial Sales](/job-description-library/sales/vp-of-commercial-sales/) (Mid-Market and SMB)
+- [VP, Field Operations](/job-description-library/sales/vp-of-field-operations/)
+- [VP, Customer Success](/job-description-library/sales/customer-success-leadership/#vice-president-of-customer-success)
+- [VP, Global Channels](/job-description-library/sales/vp-of-global-channels/)
+- [VP, Alliances](/job-description-library/alliances/alliances-manager/)
+- [Chief of Staff, CRO](/job-description-library/sales/chief-of-staff-cro/)
 
 The Sales team is organized into Large, Mid-Market, and SMB segments. (Descriptions of Sales segments can be found in the [Field Operations Handbook - Segmentation section](/handbook/sales/field-operations/gtm-resources/#segmentation).)
 
 The people working with each segment and their quota are:
 
-- Large: [Strategic Account Executive](/job-families/sales/enterprise-account-executive/) (SAE)
-- Mid-Market: [Mid-Market Account Executive](/job-families/sales/account-executive/) (MM AE)
-- SMB: [SMB Account Executive](/job-families/sales/smb-account-executive/) (SMB AE)
+- Large: [Strategic Account Executive](/job-description-library/sales/enterprise-account-executive/) (SAE)
+- Mid-Market: [Mid-Market Account Executive](/job-description-library/sales/account-executive/) (MM AE)
+- SMB: [SMB Account Executive](/job-description-library/sales/smb-account-executive/) (SMB AE)
 
 ## How We Work
 

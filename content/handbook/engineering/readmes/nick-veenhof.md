@@ -9,11 +9,11 @@ job: "Director of Contributor Success"
 - [GitLab profile](https://gitlab.com/nick_vh)
 - [LinkedIn profile](https://www.linkedin.com/in/nickveenhof/)
 - [Twitter](https://twitter.com/Nick_vh)
-- [Function profile](/job-families/marketing/director-of-developer-relations/)
+- [Function profile](/job-description-library/marketing/director-of-developer-relations/)
 
 ## About me
 
-Hi! I started with GitLab in April, 2022 as a [Servant leader](/job-families/engineering/development/management/#requirements) (Director of Contributor Success) in the area of
+Hi! I started with GitLab in April, 2022 as a [Servant leader](/job-description-library/engineering/development/management/#requirements) (Director of Contributor Success) in the area of
 [Developer Relations Engineering](/handbook/marketing/developer-relations/engineering/).
 I live in [Ghent, Belgium](https://en.wikipedia.org/wiki/Ghent)  and my primary
 operating hours are [9 AM to 5:30 PM (CEST)](https://www.timeanddate.com/worldclock/belgium/ghent).

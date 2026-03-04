@@ -73,8 +73,8 @@ cross-functional initiative that is led by the [Developer Relations Engineering 
 
 ## Team Responsibilities
 
-- Improve GitLab's Contribution Efficiency and [merge request coaching](/job-families/expert/merge-request-coach/) process.
-- Contribute as a [merge request coach](/job-families/expert/merge-request-coach/) in one or more specialties by providing guidance to community contributors on technical and non-technical aspects.
+- Improve GitLab's Contribution Efficiency and [merge request coaching](/job-description-library/expert/merge-request-coach/) process.
+- Contribute as a [merge request coach](/job-description-library/expert/merge-request-coach/) in one or more specialties by providing guidance to community contributors on technical and non-technical aspects.
 - Be a point of escalation for community contributors and identify GitLab DRIs to resolve blockers.
 - Organize community contributors into [community teams](#team-members) and ensure their success.
 - Track [contribution](https://about.gitlab.com/community/contribute/) delivery of the Community Contributors and Cohorts.

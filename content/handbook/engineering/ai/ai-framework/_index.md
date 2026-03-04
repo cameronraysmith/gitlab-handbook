@@ -23,8 +23,8 @@ The following members of other functional teams are our stable counterparts:
 
 | **Name**                                                 | **Role** |
 | ---------------------------------------------------------| ------------------------------------------------------------------------------- |
-| [Ashraf Khamis](/handbook/company/team#ashrafkhamis)     | [Senior Technical Writer](/job-families/product/technical-writer/) |
-| [Amanda Rueda](/handbook/company/team#amandarueda)       | [Senior Product Manager](/job-families/product/product-manager/) MCP Server |
+| [Ashraf Khamis](/handbook/company/team#ashrafkhamis)     | [Senior Technical Writer](/job-description-library/product/technical-writer/) |
+| [Amanda Rueda](/handbook/company/team#amandarueda)       | [Senior Product Manager](/job-description-library/product/product-manager/) MCP Server |
 
 ## Shared Responsibilities
 

@@ -18,7 +18,7 @@ Guarantee that GitLab has the logging data coverage required to:
 
 The [Security Logging team](/handbook/security/security-operations/security-logging/) achieves its vision by planning, executing, and supporting initiatives that improve the coverage and usability of security logging data at GitLab. We manage, maintain, design, configure, and document the necessary tools, systems, and processes to enable comprehensive security observability while continuously evolving our capabilities to serve all security operations teams effectively.
 
-Further details can be found in the [job family description](/job-families/security/security-logging/).
+Further details can be found in the [job family description](/job-description-library/security/security-logging/).
 
 ## <i class="fas fa-users" id="biz-tech-icons"></i> The Team
 
@@ -26,8 +26,8 @@ Further details can be found in the [job family description](/job-families/secur
 
 | | |
 |---|---|
-|Daryn Wilkinson|[Manager, Security Engineering](/job-families/security/security-logging/)|
-|Hiroki Suezawa|[Senior Security Engineer](/job-families/security/security-logging/)|
+|Daryn Wilkinson|[Manager, Security Engineering](/job-description-library/security/security-logging/)|
+|Hiroki Suezawa|[Senior Security Engineer](/job-description-library/security/security-logging/)|
 
 ## Core Responsibilities
 

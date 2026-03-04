@@ -16,16 +16,16 @@ You can see who reports to whom in the most up-to-date organization chart by log
 
 | Level (People Manager/IC) | Example(s)                                                                                                                                                                        | Scope of impact               | Expected Behaviors                       |
 |---------------------------|-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|-------------------------------|------------------------------------------|
-| CEO                       | [Chief Executive Officer](/job-families/chief-executive-officer/)                                                                                                                 | GitLab Global Organization    | Champions                                |
-| Executive                 | [Chief People Officer](/job-families/people-group/chief-people-officer/) and [Chief Technology Officer](/job-families/engineering/engineering-management/#chief-technology-officer) | Division                      | Champions                                |
-| VP/Fellow                 | [VP of Global Channels](/job-families/sales/vp-of-global-channels/)                                                                                                               | Department(s)                 | Drives Change                            |
-| Senior Director           | [Senior Director, Engineering](/job-families/engineering/development/management/senior-director/)                                                                                 | Sub-department(s)             | Develops the framework and strategy      |
-| Director/ Distinguished   | [Director of Customer Success Operations](/job-families/sales/director-customer-operations/)                                                                                      | Sub-department/multiple teams | Drives the framework, strategy and plans |
-| Senior Manager/Principal  | [Principal Engineer](/job-families/engineering/development/management/principal-engineer/)                                                                                        | Across Sub-departments        | Fosters                                  |
-| Manager/Staff             | [Engineering Manager](/job-families/engineering/development/management/engineering-manager/)                                                                                            | Across Teams                  | Implements                               |
-| Senior                    | [Senior People Operations Specialist](/job-families/people-group/people-operations/#senior-people-operations-specialist)                                                            | Cross functional work         | Models                                   |
-| Intermediate              | [Intermediate Backend Engineer](/job-families/engineering/development/backend/intermediate/)                                                                                      | Work within team              | Grows/Acts                               |
-| Associate                 | [Junior Data Analyst](/job-families/marketing/enterprise-data/data-analyst/#junior-data-analyst)                                                    | Own work                      | Learns/Develops                          |
+| CEO                       | [Chief Executive Officer](/job-description-library/chief-executive-officer/)                                                                                                                 | GitLab Global Organization    | Champions                                |
+| Executive                 | [Chief People Officer](/job-description-library/people-group/chief-people-officer/) and [Chief Technology Officer](/job-description-library/engineering/engineering-management/#chief-technology-officer) | Division                      | Champions                                |
+| VP/Fellow                 | [VP of Global Channels](/job-description-library/sales/vp-of-global-channels/)                                                                                                               | Department(s)                 | Drives Change                            |
+| Senior Director           | [Senior Director, Engineering](/job-description-library/engineering/development/management/senior-director/)                                                                                 | Sub-department(s)             | Develops the framework and strategy      |
+| Director/ Distinguished   | [Director of Customer Success Operations](/job-description-library/sales/director-customer-operations/)                                                                                      | Sub-department/multiple teams | Drives the framework, strategy and plans |
+| Senior Manager/Principal  | [Principal Engineer](/job-description-library/engineering/development/management/principal-engineer/)                                                                                        | Across Sub-departments        | Fosters                                  |
+| Manager/Staff             | [Engineering Manager](/job-description-library/engineering/development/management/engineering-manager/)                                                                                            | Across Teams                  | Implements                               |
+| Senior                    | [Senior People Operations Specialist](/job-description-library/people-group/people-operations/#senior-people-operations-specialist)                                                            | Cross functional work         | Models                                   |
+| Intermediate              | [Intermediate Backend Engineer](/job-description-library/engineering/development/backend/intermediate/)                                                                                      | Work within team              | Grows/Acts                               |
+| Associate                 | [Junior Data Analyst](/job-description-library/marketing/enterprise-data/data-analyst/#junior-data-analyst)                                                    | Own work                      | Learns/Develops                          |
 
 GitLab has at most eight layers in the company structure (Associate/Intermediate/Senior, Manager, Senior Manager, Director, Senior Director and/or VP, Executives, CEO). You can skip layers but you generally never have someone reporting to the same layer (Example of a VP reporting to a VP).
 
@@ -215,7 +215,7 @@ Slack channels: `#managers`, `#people-managers-and-above` (private)
 
 #### Board Members
 
-[Board Members](/job-families/board-of-directors/board_member) serve on the GitLab board and participate in board meetings and board committees, as well as other responsibilities.
+[Board Members](/job-description-library/board-of-directors/board_member) serve on the GitLab board and participate in board meetings and board committees, as well as other responsibilities.
 
 ## CEO Skips
 
@@ -520,14 +520,14 @@ Expert means you have above average experience with a certain topic.
 Commonly, you're expert in multiple topics after working at GitLab for some time.
 This helps people in the company to quickly find someone who knows more.
 Please add these labels to yourself and assign the merge request to your manager.
-An expertise is not listed in a role description, unlike a [specialist](/job-families/specialist/).
+An expertise is not listed in a role description, unlike a [specialist](/job-description-library/specialist/).
 
 For Production Engineers, a listing as "Expert" can also mean that the individual
 is actively embedded with another team.
 Following the period of being embedded, they are experts in the regular sense
 of the word described above.
 
-Developers focused on Reliability and Production Readiness are named [Reliability Expert](/job-families/expert/reliability/).
+Developers focused on Reliability and Production Readiness are named [Reliability Expert](/job-description-library/expert/reliability/).
 
 ### Mentor
 
@@ -550,7 +550,7 @@ The term "team" is reserved for the smallest group. A team is defined as a manag
 We refer to all the people working for the company as "team members". This is a bit confusing, given that "team" refers to a small group, but we believe "team member" is preferable over all the alternatives we considered:
 
 1. We don't use the term "employees" because we have many contractors working for GitLab Inc.
-1. "Staff" appears on [our user profile if we work for GitLab Inc.](https://gitlab.com/gitlab-org/gitlab-ce/merge_requests/29480/diffs), but this is confusing because it's also an [engineering level](/job-families/engineering/backend-engineer/#staff-backend-engineer).
+1. "Staff" appears on [our user profile if we work for GitLab Inc.](https://gitlab.com/gitlab-org/gitlab-ce/merge_requests/29480/diffs), but this is confusing because it's also an [engineering level](/job-description-library/engineering/backend-engineer/#staff-backend-engineer).
 1. "Gitlabbers" is no longer used, because it isn't inclusive of the wider community.
 1. We considered calling team members "Tanuki" (referring to our logo), but [it is confusing to refer to humans with an animal species](https://gitlab.com/gitlab-com/www-gitlab-com/merge_requests/24447/).
 

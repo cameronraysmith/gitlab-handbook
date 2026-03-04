@@ -25,7 +25,7 @@ description: "These are the expected competencies of a Senior Fullstack Engineer
 
 #### Contributor Success
 
-Please refer to [Senior Contributor Success Fullstack Engineer](/job-families/marketing/contributor-success/fullstack-engineer/#senior-contributor-success-fullstack-engineer)
+Please refer to [Senior Contributor Success Fullstack Engineer](/job-description-library/marketing/contributor-success/fullstack-engineer/#senior-contributor-success-fullstack-engineer)
 
 ### Values Alignment
 

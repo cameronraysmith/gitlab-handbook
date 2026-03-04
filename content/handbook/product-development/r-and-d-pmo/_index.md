@@ -37,7 +37,7 @@ We accomplish this through proven program management approaches that enable cust
 
 ### Core Responsibilities
 
-More information can be found in the [R&D TPM Job Family](/job-families/engineering/technical-program-management/).
+More information can be found in the [R&D TPM Job Family](/job-description-library/engineering/technical-program-management/).
 
 ### Team Structure
 

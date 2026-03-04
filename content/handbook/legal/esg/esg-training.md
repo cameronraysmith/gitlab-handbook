@@ -45,7 +45,7 @@ Sustainability matters to GitLab because Sustainability matters to our stakehold
 
 ### Sustainability Team
 
-- The [Sustainability Team](/job-families/legal-and-corporate-affairs/environmental-social-governance/) is part of Legal and Corporate Affairs. The Sustainability Team drives and integrates GitLab’s responsible business practices and ESG regulatory compliance by creating and maintaining GitLab’s Corporate Sustainability strategy and programs. This includes ESG disclosures and public ESG reporting, identifying and prioritizing key issues to advance GitLab’s social and environmental goals, and creating partnerships with nonprofit organizations that support GitLab’s values and mission.
+- The [Sustainability Team](/job-description-library/legal-and-corporate-affairs/environmental-social-governance/) is part of Legal and Corporate Affairs. The Sustainability Team drives and integrates GitLab’s responsible business practices and ESG regulatory compliance by creating and maintaining GitLab’s Corporate Sustainability strategy and programs. This includes ESG disclosures and public ESG reporting, identifying and prioritizing key issues to advance GitLab’s social and environmental goals, and creating partnerships with nonprofit organizations that support GitLab’s values and mission.
 
 ### Sustainability Programs
 

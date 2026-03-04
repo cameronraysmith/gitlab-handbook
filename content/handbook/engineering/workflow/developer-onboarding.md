@@ -111,7 +111,7 @@ Follow the [development guidelines for Ruby gems](https://docs.gitlab.com/ee/dev
 
 ## Get involved with the wider community
 
-- Become a [Merge Request Coach](/job-families/expert/merge-request-coach/)
+- Become a [Merge Request Coach](/job-description-library/expert/merge-request-coach/)
 - Join the [Community Discord](https://discord.gg/gitlab)
 - Encourage teams to host [Community Office Hours](/handbook/marketing/developer-relations/engineering/community-contributors-workflows/#community-office-hours)
 - Reach out to the [Developer Relations Engineering team](/handbook/marketing/developer-relations/engineering) on Slack in `#developer-relations-engineering`
