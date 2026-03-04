@@ -35,7 +35,7 @@ GitLab provides private medical insurance through AXA PPP to support your health
 - Optical coverage: £200 per year (80% reimbursement) plus £25 for annual eye tests
 - [View the 2026 AXA PPP Brochure](https://drive.google.com/file/d/1y9pXVuvwxg9_0Vq1MGY5DmpFKUbSbQnj/view?usp=sharing)
 - [View the 2026 AXA Benefits Summary](https://drive.google.com/file/d/1zxDrPRh9kHAPZLm7tTauv9iIxSNINMxl/view?usp=sharing)
-- [Watch the 2025 AXA Webinar Recording](https://drive.google.com/file/d/1UMZJoDxEfKQ96KYfTpn3GYxpKeWb7Luj/view?usp=sharing)
+- [Watch the 2026 AXA Webinar Recording](https://drive.google.com/file/d/107LkPA9PUtCfZ-z4NV6fUCQWdHmizdL_/view?usp=sharing)
 
 </details>
 
