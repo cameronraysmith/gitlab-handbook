@@ -18,7 +18,7 @@ Infrastructure Platforms epics are aligned with the [GitLab Operating Model (GOM
 
 The update schedule is designed to cascade information up through these levels:
 
-- **Thursday EoD**: DRIs update project epics (automation prompts at Thursday 00:00 UTC)
+- **Thursday EoD (Friday 02:00 UTC)**: DRIs update project epics (automation prompts at Thursday 00:00 UTC)
 - **Friday**: Leads update Grand Review and GOM Functional Lead epics using the information from Thursday
 - **Monday**: Leadership team discusses updates
 - **Tuesday**: Platforms Grand Reviews occur
