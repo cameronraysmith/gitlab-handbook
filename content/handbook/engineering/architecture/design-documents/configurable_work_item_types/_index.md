@@ -331,6 +331,16 @@ postponing custom widget definition and hierarchy restriction table creation unt
 
 1. Archived types are visible at organization level/top level group as split button view but not visible on the project and subgroup level.
 
+1. [Custom work item types use `WorkItems::Type` as the GID model class](https://gitlab.com/gitlab-org/gitlab/-/merge_requests/224790#note_3125745798).
+
+   For new custom types similar to converted and system-defined types, we build the Global ID using the legacy `WorkItems::Type` class. This means both system-defined and custom types produce Global IDs in the format `gid://gitlab/WorkItems::Type/<id>`.
+
+   - It keeps the GraphQL API surface uniform — clients never need to distinguish between system-defined and custom type GIDs.
+   - `Custom::Type` is an internal implementation detail, not a public API concept.
+   - The `WorkItems::TypesFramework::Provider` is the intended class for resolving both type kinds uniformly; using `WorkItems::Type` as the GID model now means that future refactor will not break existing API contracts.
+
+   See also [Discussion about using `WorkItems::Type` GID uniformly](https://gitlab.com/gitlab-org/gitlab/-/merge_requests/223304#note_3092047469).
+
 ## Resources
 
 1. [Top level epic for this initiative](https://gitlab.com/groups/gitlab-org/-/epics/9365)
