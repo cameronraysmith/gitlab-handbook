@@ -52,28 +52,13 @@ Process:
 
 Feature request for group owners to self-serve is in [anti-abuse#339](https://gitlab.com/gitlab-org/modelops/anti-abuse/team-tasks/-/issues/339).
 
-### Change risk assessment (Credit Card verification)
-
-If a user has failed credit card verification or cannot use a credit card, follow the below process to verify the user in order to change their risk level. Please see [this issue](https://gitlab.com/gitlab-com/support/support-team-meta/-/issues/5154#what-impact-will-this-have-on-users) and the [documentation](https://docs.gitlab.com/security/identity_verification#stages) for more details.
-
-**Note**: This process can only be done for free users if it's determined that they are impacted by a GitLab bug, such as [customers#3811](https://gitlab.com/gitlab-org/customers-gitlab-com/-/issues/3811).
-
-Process:
-
-1. Follow the steps above for [manual unlock](#manual-unlock).
-1. While in the admin area for the user, scroll to the **Custom Attributes** section.
-1. Change the field for `arkose_risk_band` from `high` to `medium`.
-1. If necessary, [unlock the account](https://docs.gitlab.com/security/unlock_user/#unlock-a-user-from-the-admin-area).
-1. [Add an admin note](/handbook/support/workflows/admin_note/).
-1. Click `Save` when done.
-
 ### Identity verification exemption requests
 
-### Accounts unable to verify with a credit card and/or phone number
+### Accounts experiencing problems verifying with a credit card and/or phone number
 
-When a user is unable to complete credit card and/or phone number verification, an exemption can be requested from the [Trust and Safety team](../../security/security-operations/trustandsafety/). This is also sometimes referred to as "identity verification".
+When a user is unable to complete credit card and/or phone number verification.
 
-Details of the process and instructions are available in the [Internal Handbook](https://internal.gitlab.com/handbook/security/security_operations/trust_and_safety/guides-and-documentation/identity-verification-exemptions-requests/).
+Support team members can create an exemption by following the instructions available in the [Internal Handbook](https://internal.gitlab.com/handbook/support/workflows/identity-verification-exemptions/)
 
 ## Blocked Accounts
 
