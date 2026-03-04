@@ -3,7 +3,6 @@
 
 | Date       | Host                 | Speaker 1              | Speaker 2         | Speaker 3         | Speaker 4\* |
 |------------|----------------------|------------------------|-------------------|-------------------|------------|
-| 2026-03-04 | Gina Thisse          | Pedro Moreira da Silva | Andrew Cummins    | TBD     |            |
 | 2026-03-18 | Alexander Kozovski   | Becka Lippert          | Michael Fangman   | Chad Lavimoniere  |            |
 | 2026-04-01 | TBD          | Jason Hung             | Taylor Vanderhelm | Andrew Bacon      |            |
 | 2026-04-15 | Marissa Henri        | Emily Bauman           | Nick Leonard      | Austin Regnery    |            |
