@@ -15,17 +15,13 @@ GitLab Duo extends beyond just code generation. GitLab Duo can support you throu
 
 1. In your project, from the left sidebar, select **Plan > Issues**.
 
-1. Select **New issue**.
+1. Select **New item**.
 
 1. For the Title, input `Update hello world visuals`.
 
-1. If your editor is in **rich text editing** mode, Select `Switch to plain text editing` at the bottom of the issue description.
+1. Leave the description blank for now and create the issue by selecting **Create issue**.
 
-   > GitLab Duo will only display in plain text editing mode. If you do not see the Tanuki button, you are likely in rich text editing mode.
-
-1. In the Description box, select the Tanuki button, then select **Generate issue description**.
-
-1. In the issue description generation box, type the prompt: `We want to make our "hello world" application more visually appealing for the end user. We want to incorporate the Go Figure module into our application to print out more exciting text.`
+1. Let's get Duo's help with the description. Open the newly-created issue by selecting it from the Issue list. In a Chat window, type the prompt: `Please generate me a description for this issue. We want to make our "hello world" application more visually appealing for the end user. We want to incorporate the Go Figure module into our application to print out more exciting text.`
 
 1. Select **Submit**.
 
@@ -37,13 +33,11 @@ GitLab Duo extends beyond just code generation. GitLab Duo can support you throu
    The current "hello world" application prints basic text without any formatting or visual elements. We want to enhance the user experience and make the application output more interesting to look at.
 
    The Go Figure module allows printing text in different styles and formats. Integrating this module into our "hello world" code will let us customize how the message is displayed, such as changing fonts, colors, effects and more. This will make our application stand out more and be more enjoyable for end users to interact with.
-
-   ***
-   _Description was generated using AI_
-
    ```
 
-1. Assign the issue to yourself and select **Create issue**.
+1. Copy this response, and add it as the description to your issue by selecting the **edit** button and pasting the ai-generated description into the Description field.
+
+1. Assign the issue to yourself and select **Save changes**.
 
 ## Task B. Creating a Merge Request
 
@@ -75,6 +69,8 @@ GitLab Duo extends beyond just code generation. GitLab Duo can support you throu
        myFigure.Print()
    }
    ```
+
+   > **NOTE**: Ensure that you are no longer importing the `fmt` module, as this will cause a pipeline error now that we are not using it.
 
 1. Copy the generated code.
 
@@ -139,6 +135,18 @@ GitLab Duo extends beyond just code generation. GitLab Duo can support you throu
        - go get github.com/common-nighthawk/go-figure
        - go run main.go
    ```
+
+1. As we are now dealing with Go modules, we will need a go.mod file. Again, this is something Duo can help us with! In the GitLab Duo chat panel, write something like: `Please create the go.mod file for this application`. It will return something like the below:
+
+   ```go
+   module hello-world-figure
+
+   go 1.21
+
+   require github.com/common-nighthawk/go-figure v0.0.0-20210622060536-734e95fb86be
+   ```
+
+1. Copy this code, and add it to a new file called `go.mod`.
 
 1. From the left sidebar, select the Source Control icon.
 

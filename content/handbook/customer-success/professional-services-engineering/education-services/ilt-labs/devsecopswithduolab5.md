@@ -13,9 +13,7 @@ In this lab, you will see how GitLab Duo can help with explaining and resolving 
 
 1. Navigate to your *Duo Demo* project.
 
-1. Select the `.gitlab-ci.yml` file.
-
-1. Select **Edit > Edit in pipeline editor**.
+1. Select **Build > Pipeline editor**.
 
 1. Remove all previous YAML and add the following code. Your `.gitlab-ci.yml` should look as follows:
 
@@ -27,7 +25,7 @@ In this lab, you will see how GitLab Duo can help with explaining and resolving 
       - template: Security/SAST.gitlab-ci.yml
     ```
 
-1. Input any Commit message, set the target branch to **main**, then select **Commit changes**.
+1. Input any Commit message, ensure the target branch is set to **main**, then select **Commit changes**.
 
 1. In the left sidebar, select **Code > Repository**.
 
@@ -65,13 +63,11 @@ In this lab, you will see how GitLab Duo can help with explaining and resolving 
 
 1. Once the pipeline completes, in the left sidebar navigate to **Secure > Vulnerability Report**.
 
-    > You will see a single vulnerability, `Slowloris` displayed in your report.
-
-1. Select the vulnerability "Uncontrolled resource consumption...".
+1. Select the vulnerability "Allocation of resources without limits or throttling".
 
     > This will navigate you to the vulnerability overview page.
 
-1. At the top right of vulnerability overview, select the **Explain or Resolve with AI** dropdown.
+1. At the top right of vulnerability overview, select the **AI vulnerability management** dropdown.
 
 1. Select **Explain with AI**.
 
@@ -79,46 +75,19 @@ In this lab, you will see how GitLab Duo can help with explaining and resolving 
 
 ## Task B. Resolve the Vulnerability (Optional)
 
-1. Adapt the suggestion from Duo chat to our `main.go` file.
+  > Now that we have a clear understanding of the vulnerability, let's get it fixed!
 
-1. It should look something like the following:
+1. At the top right of vulnerability overview, select the **AI vulnerability management** dropdown.
 
-    ```go
-    package main
+1. Select **Resolve with AI**
 
-    import (
-      "net/http"
-      "fmt"
-      "math/rand"
-      "time"
-    )
+1. Duo will create a new branch for you, make the necessary code changes, and then create the MR and redirect you to it. 
 
-    func randomGitlab(w http.ResponseWriter, r *http.Request) {
-      words := []string{"git", "lab", "repo", "commit", "branch"}
-      word := words[rand.Intn(len(words))]
+1. Select the **Changes** tab of the newly-created MR to check that you are happy with the changes Duo has made.
 
-      fmt.Fprintf(w, word)
-    }
+1. If so, head back to the **Overview** tab, read through Duo's MR description and then click **Merge**. 
 
-
-    func main() {
-
-        http.HandleFunc("/random", randomGitlab)
-        // Create a new HTTP server with timeout configurations
-        server := &http.Server{
-            Addr:           ":8080",
-            ReadTimeout:    10 * time.Second,
-            WriteTimeout:   10 * time.Second,
-            MaxHeaderBytes: 1 << 20, // 1 MB
-        }
-
-        // Start the server
-        server.ListenAndServe()
-      
-    }
-    ```
-
-1. Run the pipeline again to check for the resolved vulnerability.
+1. Once the pipeline from this merge has successfully completed, check the **Vulnerability Report** again to make sure the vulnerability has been resolved.
 
 ## Lab Guide Complete
 
