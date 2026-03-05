@@ -113,3 +113,4 @@ Cohort Naming Convention: We use 0 for the test cohort because it must complete 
 1. [Organization Data Migration: DMS blueprint](dms-blueprint.md)
 2. [Organization Data Migration: DMS integration with Dedicated tooling](dms-instrumentor-integration.md)
 3. [Cohort 0 Migration](cohort0.md)
+4. [Organization Data Migration: Cohort B Criteria](cohort-b.md)
