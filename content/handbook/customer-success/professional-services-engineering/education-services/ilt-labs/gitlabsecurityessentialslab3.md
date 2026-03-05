@@ -65,7 +65,7 @@ Now that you have dependencies added to your project, you want to ensure that th
 1. Add the following line to your `include` block:
 
     ```yml
-      - component: ilt.gitlabtraining.cloud/components/dependency-scanning/main@main
+      - component: ilt.gitlabtraining.cloud/components/dependency-scanning/main@~latest
     ```
 
 1. Write an appropriate commit message (ex. "Added Dependency scanning to pipeline"), ensure that you are committing to the main branch, and select **Commit changes**.
@@ -112,7 +112,7 @@ To add infrastructure as code scanning to your project:
 1. In the `include` section, add the following component:
 
     ```yml
-        - component: ilt.gitlabtraining.cloud/components/sast/iac-sast@main
+        - component: ilt.gitlabtraining.cloud/components/sast/iac-sast@~latest
       ```
 
 1. Select **Commit changes**.
