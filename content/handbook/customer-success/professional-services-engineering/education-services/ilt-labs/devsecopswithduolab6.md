@@ -15,7 +15,7 @@ By the end of this lab, you will learn how to:
 
 ## Task A: Create issues and Merge Requests via Duo Agentic Chat
 
-1. Select the **New project** button.
+1. On the top of your screen, select **+ > New project/repository**.
 
 1. Select the **Create from template** tile.
 
@@ -25,13 +25,15 @@ By the end of this lab, you will learn how to:
 
 1. In the Project name field, enter **DAP Demo**.
 
+1. In the Project URL field, select your **group** from the dropdown (not your user).
+
 1. Leave everything else as default and select **Create project**
 
-    Throughout this workshop, you will get AI-generated support from GitLab Duo Chat.
+    Throughout this workshop, you will get Agentic AI-generated support from GitLab Duo Chat.
 
-1. In the upper-right corner, select the GitLab Duo Chat icon and choose `Add new Chat`.
+1. In the upper-right corner, select the GitLab Duo Chat icon.
 
-1. Select GitLab Duo. If you are already using the GitLab Duo agent, click **Current GitLab Duo Chat**.
+1. Select the GitLab Duo agent. If you are already using the GitLab Duo agent, click **Current GitLab Duo Chat**.
 
     **NOTE:** If you didn't get the option of choosing the agent, it is probably because you are not using Agentic chat. If this is the case, simply click on the `Agentic` slider just above the input field to activate Agentic chat. Then repeat the step above.
 
@@ -66,8 +68,6 @@ By the end of this lab, you will learn how to:
     - Any errors encountered
     ```
 
-    > These features are early access and prone to mistake. If you encounter an error /reset, or clicking **New GitLab Duo Chat** again can help.
-
 1. If you are asked to `Approve` an action Duo Chat wants to execute, please do so.
 
     > Duo Chat will create issues, merge Request on existing branches for us, so that we have a project setup we can work with. It will be around 9 approvals you need to give. You are the HITL (Human in the Loop). Then you will see as a closing statement a `Completion Report`
@@ -96,9 +96,9 @@ Let's explore how GitLab Duo Chat can act as an intelligent agent to help with v
 
 1. Edit the Assignees section, and assign the issue to yourself.
 
-1. Again click **Add new chat** button, and select **GitLab Duo Chat**.
+1. Again click **Add new chat** button, and select **GitLab Planner Agent**.
 
-1. Prompt in the chatbox with the following (make sure Agentic mode is switched on):
+1. Prompt in the chatbox with the following:
 
     ```prompt
     Give me the Quick Wins for this project.

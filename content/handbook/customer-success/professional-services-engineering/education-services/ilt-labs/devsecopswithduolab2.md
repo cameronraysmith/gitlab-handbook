@@ -15,11 +15,11 @@ In this task, we are going to generate a basic 'hello world' program in Go using
 
 1. Navigate to your *Duo Demo* project.
 
-1. Select **Edit > Web IDE**.
+1. Select **Code > Web IDE**.
 
     > **Note:** In this lab we are using the Web IDE, but you can also use Duo Chat and other Duo tools in your local IDE. [See available extensions](https://docs.gitlab.com/ee/user/project/repository/code_suggestions/supported_extensions.html#supported-editor-extensions).
 
-1. In the Web IDE, locate the GitLab Duo Chat icon. This icon will be the last item in the left side bar, showing the GitLab icon.
+1. In the Web IDE, locate the GitLab Duo Chat icon. This icon will be the last item in the left side bar, showing a chat bubble icon.
 
 1. In the chat text input, enter the text `How do I create a hello world Go program?`
 
@@ -55,7 +55,7 @@ Being able to generate code is only one part of the software development process
 
 1. In the Web IDE, highlight all of the code in your `main.go` file.
 
-1. Select the GitLab Duo icon from the left sidebar.
+1. Select the GitLab Duo Chat icon from the left sidebar.
 
 1. With the code still highlighted, type `/explain` into the chat prompt text box.
 
@@ -73,7 +73,7 @@ Now that you have code generated and you understand the code, you can commit the
 
 1. Select `Go to Project` to return to your GitLab repository.
 
-## Task D. Add a `.gitlab-ci.yml` File
+## Task D. Add a .gitlab-ci.yml File
 
 The last step of this lab is to create a `.gitlab-ci.yml` file to build our Go application.
 
@@ -98,12 +98,10 @@ The last step of this lab is to create a `.gitlab-ci.yml` file to build our Go a
    ```
 
    > This `.gitlab-ci.yml` file has one stage `build` with a job `build app` that runs as part of the stage. This job runs our `main.go` app.
-   >
-   > Again, feel free to highlight the YAML and use `/explain` in GitLab Duo chat to explain the CI pipeline!
 
-1. In the **Commit message**, type any appropriate message.
+1. Commit this code. In the **Commit message**, type any appropriate message.
 
-1. Ensure the **Target Branch** field is set to main.
+1. Ensure the **Branch** selection is set to "Commit to the current `main` branch".
 
 1. Select **Commit changes**.
 
