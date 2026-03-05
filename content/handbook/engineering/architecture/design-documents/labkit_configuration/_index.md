@@ -96,7 +96,7 @@ The optional `version` field (integer, defaults to `1` if omitted) enables the m
 
 Configuration schemas are defined in Protocol Buffers Edition 2023 at the well-known path:
 
-```
+```plaintext
 <tool-repo-root>/proto/config/v<N>/config.proto
 ```
 
@@ -314,18 +314,21 @@ loader, _ := config.New(config.WithStrictMode())
 Errors include file, line, and column information:
 
 **Parse error:**
-```
+
+```plaintext
 config.yaml:5:3: invalid ServerConfig.port: value must be <= 65535 but got 99999
 ```
 
 **Validation error:**
-```
+
+```plaintext
 validation failed: invalid Config.server: embedded message failed validation |
   caused by: invalid ServerConfig.port: value must be greater than or equal to 1
 ```
 
 **Migration error:**
-```
+
+```plaintext
 migration from version 1 to 2 failed: server.host field is required
 ```
 
