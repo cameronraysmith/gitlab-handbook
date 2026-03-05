@@ -36,7 +36,7 @@ The SMB Advocate is a [grade 6](/handbook/total-rewards/compensation/compensatio
 - Focuses on continuously improving your professional skills with a focus on personal mastery and team learning through activities such as training, reading and seeking mentorship from others
 - Ability to travel if needed and comply with the company's travel policy
 
-{{% job-families/sales/performance %}}
+{{% job-description-library/sales/performance %}}
 
 ## SMB Advocate Team Lead
 

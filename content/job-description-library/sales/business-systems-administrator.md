@@ -42,7 +42,7 @@ They work with a combined team of Business Systems Engineers, Data Analysts, and
 - [Net ARR efficiency > 1.0](/handbook/sales/sales-term-glossary/arr-in-practice/)
 - [System Roll Out vs Plan](https://internal.gitlab.com/handbook/it/it-performance-indicators/#system-roll-out-vs-plan)
 
-{{% job-families/sales/performance %}}
+{{% job-description-library/sales/performance %}}
 
 ### Job Grades
 

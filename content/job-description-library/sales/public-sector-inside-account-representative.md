@@ -58,7 +58,7 @@ The Senior Inside Sales Representative is a [grade 7](/handbook/total-rewards/co
 - One year of successful account management at GitLab with regards to call, deal and other metrics (e.g. managing tasks in SalesForce).
 - Ability and willingness to mentor less experienced PubSec team members.
 
-{{% job-families/sales/performance %}}
+{{% job-description-library/sales/performance %}}
 
 ## Career Ladder
 

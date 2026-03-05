@@ -27,7 +27,7 @@ As an integral member of the GitLab Sales and Customer Enablement team, our Sale
 - Share and work in accordance with [GitLab's values](/handbook/values/).
 - Ability to use GitLab
 
-{{% job-families/sales/performance %}}
+{{% job-description-library/sales/performance %}}
 
 ## Levels
 

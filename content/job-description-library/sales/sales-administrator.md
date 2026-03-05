@@ -43,7 +43,7 @@ If you are these things, and are passionate about sales support and can demonstr
 - You share our [values](/handbook/#values), and work in accordance with those values.
 - Ability to use GitLab
 
-{{% job-families/sales/performance %}}
+{{% job-description-library/sales/performance %}}
 
 ## Hiring Process
 

@@ -31,7 +31,7 @@ RoleName: "Senior Director of Sales Operations"
 - [Leadership at GitLab](/handbook/company/structure/#management-group)
 - Ability to use GitLab
 
-{{% job-families/sales/performance %}}
+{{% job-description-library/sales/performance %}}
 
 ## Manager
 

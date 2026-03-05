@@ -37,4 +37,4 @@ The Public Sector Channel Manager is a [grade 8](/handbook/total-rewards/compens
 - Ability to use GitLab
 - Ability to travel if needed and comply with the company's [travel policy](/handbook/finance/travel/). Federal, LLC team members need to also comply with the applicable vaccination policies.
 
-{{% job-families/sales/performance %}}
+{{% job-description-library/sales/performance %}}
