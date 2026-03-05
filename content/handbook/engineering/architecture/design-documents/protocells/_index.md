@@ -159,12 +159,11 @@ This design document depends on three key design documents:
 
 ## Feature Parity
 
-Feature parity efforts will be documented in separate design documents as they are developed.
-
+Feature parity will be required to ensure customers retain existing functionality.
 These efforts will focus on:
 
-- **Organization Feature Parity**: Ensuring Organizations have consistent features across all deployment models.
-- **Cells Feature Parity**: Ensuring Cells support all GitLab features required for production use.
+- [**Organization Feature Parity**](https://gitlab.com/groups/gitlab-com/gl-infra/-/work_items/1871): Ensuring Organizations have consistent features across all deployment models.
+- [**Cells Feature Parity**](https://gitlab.com/gitlab-org/architecture/readiness/-/blob/main/templates/platform_strategy/cells.md): Ensuring Cells support all GitLab features required for production use.
 
 ## Alternative Solutions
 
