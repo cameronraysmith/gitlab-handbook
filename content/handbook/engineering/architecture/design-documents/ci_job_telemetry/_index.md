@@ -1280,6 +1280,15 @@ sequenceDiagram
    - Kubernetes executor: Metrics Server or async metrics channel (resource metrics are outside the Pod)
    - Shell executor: `/proc` parsing or cgroup metrics
 
+   **Resource cost attribution**: For Kubernetes-based runners, emitting pod resource **requests**
+   (`cpu_request`, `memory_request`) as span attributes enables cost curve reconstruction --
+   cost is proportional to requested resources x time, since cluster autoscalers provision nodes
+   based on the sum of pod requests. This supports chargeback use cases (attributing infrastructure
+   cost to teams/projects) and efficiency guidance (identifying over-provisioned jobs). A future
+   VPA (Vertical Pod Autoscaler) integration in the Kubernetes executor could auto-tune resource
+   requests based on historical utilization data from the OTEL pipeline
+   ([discussion](https://gitlab.com/gitlab-com/request-for-help/-/work_items/4186#note_3133074265)).
+
 1. **`FollowResults` replacement**: OTLP spans can capture CI Function inputs/outputs through span attributes,
    potentially replacing the need for a separate `FollowResults` API. Span metadata can include:
    - Function inputs (with appropriate masking for sensitive values)
@@ -2056,6 +2065,7 @@ three-layer integration:
 - *"How can I improve my cache hit rate?"* → Duo analyzes cache patterns and recommends key adjustments
 - *"What changed since last week?"* → Duo compares telemetry across time ranges to identify regressions
 - *"Which projects have the worst artifact upload times?"* → Duo aggregates across projects for organizational insights
+- *"Which teams are over-provisioning their runner resources?"* → Duo analyzes resource requests vs. utilization to identify cost optimization opportunities
 
 **Implementation path**:
 
