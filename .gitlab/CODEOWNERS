@@ -571,10 +571,10 @@ content/handbook/people-group/time-off-and-absence/ @amccrank @dparsonage @vanes
 ^[security]
 /content/handbook/security/ @jlongo_gitlab @juliedavila @cibericua @jdicken @bill_staples
 /content/handbook/security/corporate/ @smanzuik @dzhu-gl
-/content/handbook/security/corporate/systems/okta/ @gitlab-com/gl-security/corp/identity @smanzuik @dzhu-gl
-/content/handbook/security/corporate/systems/google/ @gitlab-com/gl-security/corp/identity @smanzuik @dzhu-gl
-/content/handbook/security/corporate/systems/lumos/ @gitlab-com/gl-security/corp/identity @smanzuik @dzhu-gl
-/content/handbook/security/corporate/systems/slack/ @gitlab-com/gl-security/corp/identity @smanzuik @dzhu-gl
+/content/handbook/security/corporate/systems/okta/ @gitlab-com/gl-security/corp/identity @smanzuik @dzhu-gl @gbowen1 @jwong6 @daltum @ErikLentz @jacobdwaters @sladgrove @mspry_gl
+/content/handbook/security/corporate/systems/google/ @gitlab-com/gl-security/corp/identity @smanzuik @dzhu-gl @gbowen1 @jwong6 @daltum @ErikLentz @jacobdwaters @sladgrove @mspry_gl
+/content/handbook/security/corporate/systems/lumos/ @gitlab-com/gl-security/corp/identity @smanzuik @dzhu-gl @gbowen1 @jwong6 @daltum @ErikLentz @jacobdwaters @sladgrove @mspry_gl
+/content/handbook/security/corporate/systems/slack/ @gitlab-com/gl-security/corp/identity @smanzuik @dzhu-gl @gbowen1 @jwong6 @daltum @ErikLentz @jacobdwaters @sladgrove @mspry_gl
 /content/handbook/security/customer-support-operations/ @jcolyer @dtragjasi
 /content/handbook/security/identity/ @gitlab-com/gl-security/corp/identity @smanzuik @dzhu-gl
 /content/handbook/security/product-security/ @juliedavila
