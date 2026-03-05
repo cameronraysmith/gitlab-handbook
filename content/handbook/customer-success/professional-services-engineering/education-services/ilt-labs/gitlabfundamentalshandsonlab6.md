@@ -72,6 +72,7 @@ Let’s add this to our CI/CD file.
         stage: build
         script:
           - go build
+          - ./array
       ```
 
 1. Ensure that your **Branch** is set to `initial-code`. Select **Commit changes**.
