@@ -4,25 +4,25 @@ title: "Platform Readiness Enablement Process (PREP)"
 
 The GitLab **Platform Readiness Enablement Process (PREP)** encompasses the systematic evaluation of GitLab
 features for production readiness across GitLab.com, Dedicated, and Self-Managed
-platforms. As GitLab's readiness evaluation capabilities expand to cover additional feature
+platforms. As GitLab's readiness evaluation capabilities expand to cover additional
 domains, this framework will evolve to provide a unified assessment experience
 for all product teams, preventing process fragmentation while ensuring
-comprehensive feature readiness across the entire GitLab ecosystem.
+comprehensive feature and component readiness across the entire GitLab ecosystem.
 
 This assessment empowers product teams to self-serve their readiness evaluation
 and helps reviewing teams ensure that features are ready for production
 deployment.
 
-**PREP** addresses infrastructure concerns that apply to any GitLab feature,
-regardless of subject domain. It serves as a communication bridge between product
+**PREP** addresses infrastructure concerns that apply to any GitLab feature or component,
+regardless of its domain. It serves as a communication bridge between product
 and infrastructure teams, ensuring features are ultimately ready for production
 deployment across all GitLab platforms.
 
 ## Vision Statement
 
-One unified and paved path to production: Empowering development teams to own requirements and developers to ship higher-quality features through proactive, AI-informed context and seamless systems integration.
+One unified and paved path to production: Empowering development teams to own requirements and developers to ship higher-quality features through proactive, AI-informed context, and seamless systems integration.
 
-## Why PREP is required
+## Why we recommend PREP
 
 The unique position of GitLab as both a SaaS provider (GitLab.com) and software
 vendor (GitLab Self-Managed and GitLab Dedicated) creates critical readiness gaps
@@ -31,7 +31,7 @@ compatibility failures where features reached general availability (GA) without
 validation across GitLab Self-Managed and GitLab Dedicated platforms, causing
 customer deployment issues and increased support burden.
 
-The existing Production Readiness Review only covers GitLab.com operational
+The Production Readiness Review only covers GitLab.com operational
 readiness, leaving no systematic evaluation for GitLab Self-Managed and GitLab
 Dedicated platform requirements, or evidence-based validation across different
 customer environments. This gap led to reactive problem discovery, with
@@ -44,55 +44,55 @@ across the entire GitLab platform ecosystem, ensuring consistent quality for all
 customers.
 
 {{% alert title="Note" color="primary" %}}
-A completed and approved PREP is **mandatory** for any
-feature to reach GA status. Features cannot be promoted
-to GA without stakeholder approval of their PREP.
+A completed and approved PREP is **strongly recommended** as the fastest
+and simplest way for any new feature or changeset to reach GA status across all deployment platforms.
 {{% /alert %}}
 
-## When PREP is required
+## When is the best time to engage with PREP?
 
-PREP is required when a feature introduces _infrastructure concerns_. Here are a
+We strongly recommend engaging with PREP as early as possible for any feature that introduces or makes significant changes to _infrastructure or core components_. Here are a
 few examples that can help you to ascertain this:
 
-- Does your feature introduce a new service or component?
+- Are you proposing to introduce a new service or component? Are you rearchitecting a core component?
 
-  If you're adding a completely new service (like GitLab Zoekt) that needs to be
-  packaged, distributed, and operated independently, you need PREP. If you're
-  just adding functionality within existing services, you likely don't.
+  If you're adding a completely new service that needs to be
+  packaged, distributed, and operated independently, we recommend you participate in PREP. If you are
+  fundamentally changing how an existing core component functions or adding new dependencies for a
+  core component, we recommend you particpate in PREP. If you are
+  adding functionality within existing services, you likely don't need to.
 
 - Does your feature require new infrastructure dependencies?
 
   If your feature needs new databases, external services, storage backends, or
-  networking components (like the Container Registry metadata database requiring
-  database HA), you need PREP. Simple API additions within existing frameworks
-  typically don't.
+  networking components (such as requiring a highly available database), we recommend PREP. API additions within existing frameworks
+  would likely not need additional evaluations.
 
 - Does your feature have significant operational resource requirements?
 
-  If your feature introduces new computational, storage, or memory requirements
+  If your feature or component introduces new computational, storage, or memory requirements
   that could impact deployment sizing, scaling, or resource allocation across
-  different environments, you need PREP. Lightweight additions to existing services
-  usually don't.
+  different environments, PREP ia strongly recommended. Lightweight additions to existing services
+  would not apply to this recommendation.
 
 - Does your feature require new installation, configuration, or deployment steps?
 
   If customers need to perform additional setup, configure new components, or
-  modify their deployment procedures to use your feature, you need PREP.
+  modify their deployment procedures to use your feature, you should participate in PREP.
 
 - Does your feature behave differently across GitLab.com, GitLab Dedicated, and
   GitLab Self-Managed?
 
   If your feature has platform-specific considerations, compatibility requirements,
-  or performance characteristics that vary by deployment method, you need PREP.
+  or performance characteristics that vary by deployment method, we recommend PREP.
 
 - Does your feature introduce new infrastructure concerns?
 
   If your feature affects security models, monitoring requirements, backup
   procedures, upgrade processes, or other operational aspects beyond its core
-  functionality, you need PREP.
+  functionality, we recommend PREP.
 
 If you answered "yes" to any of these questions, your feature likely introduces
-infrastructure concerns or other platform dependencies that require PREP.
+novel infrastructure concerns or other platform dependencies would be reviewed during PREP.
 
 ## Relationship to Production Readiness Review
 
@@ -213,8 +213,7 @@ graph TD
 
 ## Key advice
 
-- **Start early** in your feature development lifecycle - PREP approval is
-  required for GA
+- **Start early** in your feature development lifecycle - PREP approval is strongly recommended to increase the likelihood of being ready for rollout across all GitLab platforms.
 - **Read the [Readiness project README](https://gitlab.com/gitlab-org/architecture/readiness/-/blob/main/README.md)**
   for comprehensive guidance
 - **Engage stakeholders early** and communicate transparently about timelines
