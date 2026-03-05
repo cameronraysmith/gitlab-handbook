@@ -50,6 +50,13 @@ We'll anticipate GitLab's evolving needs (like AI development workflows) and emp
 
 DevEx will run quarterly DX surveys to track progress and identify new roadmap items.
 
+## AI in DevEx
+
+The DevEx team actively uses AI tools to accelerate our own work and validate GitLab's AI capabilities from the inside.
+
+- [How we use AI in DevEx](ai/) — tools, guidelines, workflows, and dogfooding practices
+- [Top tips](ai/top-tips/) — practical AI workflows for day-to-day engineering tasks
+
 ## Working with us
 
 Each [DevEx team](#team-structure) maintains a roadmap on their handbook page, and works on epics linked to a top-level team epic.
