@@ -277,6 +277,8 @@ Steps:
 
 While changes we make are rigorously tested and carefully deployed, it is a good practice to temporarily halt production changes during certain events such as GitLab Summit, major global holidays, and other times where GitLab Team Member availability is substantially reduced.
 
+We do not create Hard PCLs for reasons other than low team-member coverage or periods of significant instability of our platforms. If you are concerned about platform stability during an event, please look at the Soft PCL option.
+
 Risks of making a production environment change during these periods includes immediate customer impact and/or reduced engineering team availability in case an incident occurs. Therefore, we have introduced a mechanism called **Production Change Lock (PCL)**. During a PCL, automated deployments are paused. A deployment may be manually executed at the discretion of the EOC. For example, the EOC may choose to deploy changes because they are necessary to ensure the stability of GitLab.com, or in order to ensure that deployments continue running smoothly when the PCL is lifted.
 
 There are 2 types of PCLs: **Soft** and **Hard**.
