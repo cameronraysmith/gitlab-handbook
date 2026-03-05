@@ -35,4 +35,4 @@ We're looking for an experienced Sales Operations Sr/Manager to help support the
 - [Leadership at GitLab](/handbook/company/structure/#management-group)
 - Ability to use GitLab
 
-{{% job-families/sales/performance %}}
+{{% job-description-library/sales/performance %}}

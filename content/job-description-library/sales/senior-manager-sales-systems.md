@@ -69,7 +69,7 @@ The Senior Manager, Sales Systems is a [grade 9](/handbook/total-rewards/compens
 - [Leadership at GitLab](/handbook/company/structure/#management-group)
 - Ability to use GitLab
 
-{{% job-families/sales/performance %}}
+{{% job-description-library/sales/performance %}}
 
 ## Director, Sales Systems
 

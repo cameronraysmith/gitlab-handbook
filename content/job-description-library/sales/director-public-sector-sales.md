@@ -42,7 +42,7 @@ The Director, Public Sector Sales is a [grade 10](/handbook/total-rewards/compen
 - Ability to use GitLab
 - Ability to travel if needed and comply with the company's [travel policy](/handbook/finance/travel/). Federal, LLC team members need to also comply with the applicable vaccination policies.
 
-{{% job-families/sales/performance %}}
+{{% job-description-library/sales/performance %}}
 
 ## Career Ladder
 

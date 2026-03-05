@@ -27,7 +27,7 @@ RoleName: "Account Manager, Mid-Market"
 - You share our [values](/handbook/values/), and work in accordance with those values.
 - Ability to use GitLab
 
-{{% job-families/sales/performance %}}
+{{% job-description-library/sales/performance %}}
 
 ## Hiring Process
 

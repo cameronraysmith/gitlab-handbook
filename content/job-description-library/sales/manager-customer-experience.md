@@ -68,7 +68,7 @@ You will have the opportunity to help shape and execute a strategy to help the C
 - Ability to use GitLab
 - Ability to travel if needed and comply with the company's [travel policy](/handbook/finance/travel/)
 
-{{% job-families/sales/performance %}}
+{{% job-description-library/sales/performance %}}
 
 ## Career Ladder
 

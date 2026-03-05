@@ -6,7 +6,7 @@ description: "The Sales Analytics Analyst gathers important data and compiles it
 
 The Sales Analytics Analyst gathers important data and compiles it into reports and presentations our sales organization can use to make critical business decisions. They take charge of an analytical project and deliver results that will make our organization more effective and efficient. The Sales Analytics Analyst has the ability to work on multiple projects simultaneously and translate business data into actionable and digestible information that improves internal decision making.
 
-{{% job-families/sales/performance %}}
+{{% job-description-library/sales/performance %}}
 
 ## Levels
 

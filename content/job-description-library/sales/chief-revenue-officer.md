@@ -18,4 +18,4 @@ RoleName: "Chief Revenue Officer"
 - Ability to use GitLab
 - Ability to travel if needed and comply with the company's [travel policy](/handbook/finance/travel/)
 
-{{% job-families/sales/performance %}}
+{{% job-description-library/sales/performance %}}
