@@ -1,26 +1,16 @@
 ---
-title: 'Organization Data Migration: Cohort B Criteria'
-status: proposed
-creation-date: "2026-02-25"
-authors: ["@nhxnguyen"]
-coach: ["@sxuereb"]
-approvers: ["@mandrewsgl", "@jblack7", "@mcoons"]
+title: 'Organization Data Migration ADR 001: Cohort B Criteria'
 owning-stage: "~devops::tenant scale"
-participating-stages: []
 toc_hide: true
 ---
 
-{{< engineering/design-document-header >}}
-
-## Summary
-
-This document defines Cohort B eligibility for Organization data migrations to Protocells, focusing on active, opt-in beta organizations. It establishes enrollment, profile, and trust and safety criteria to de-risk migrations before scaling to larger cohorts.
-
-## Context and purpose
+## Context
 
 Cohort B is the first cohort where we gain experience with real daily active users on Protocells. Unlike Cohort A (inactive free users focused on infrastructure validation), Cohort B introduces active workflows, real customer expectations, and the need for Security and Trust and Safety readiness. The goal is to learn from a small, curated, low-risk set of active organizations before scaling to Cohort C (top 1,000) and beyond.
 
-## Cohort B criteria: Active opt-in beta organizations
+## Decision
+
+Cohort B eligibility for Organization data migrations to Protocells focuses on active, opt-in beta organizations. It establishes enrollment, profile, and trust and safety criteria to de-risk migrations before scaling to larger cohorts.
 
 | Attribute | Value |
 | --- | --- |
@@ -89,3 +79,13 @@ Based on the Security and Protocells sync discussions with Matt Coons and Ruby N
 - New user registration must not be allowed on the Protocell. All new sign-ups continue on the legacy cell. This prevents unknown or untrusted users from landing on a cell without full Trust and Safety coverage.
 - Users within migrated organizations access the cell through their existing authenticated sessions.
 - Organization admins must explicitly invite or add new users to their organization.
+
+## Consequences
+
+- Cohort B is limited to a curated set of small, private, low-risk organizations, which bounds the blast radius but also limits the breadth of real-world validation.
+- Every candidate organization requires manual vetting by Security Operations and Trust and Safety leadership before enrollment, adding operational overhead.
+- No self-service sign-up is available; all enrollment is guided, which limits scale but increases control.
+- Public namespaces and cross-namespace interactions are excluded, deferring complexity to later cohorts.
+- The phased ramp (10-50 initially, then up to 1,000) provides incremental confidence but means Cohort B will take longer to fully execute.
+- New user registration is blocked on Protocells, meaning all user growth continues on the legacy cell until Trust and Safety tooling coverage is sufficient.
+- Paid customers require explicit Customer Success approval, adding a coordination dependency.
