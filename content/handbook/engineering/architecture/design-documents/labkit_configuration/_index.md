@@ -3,7 +3,7 @@ title: "LabKit Configuration Management"
 status: proposed
 creation-date: "2026-03-05"
 authors: [ "@andrewn" ]
-coaches: []
+coaches: ["@stanhu"]
 dris: []
 owning-stage: "~devops::systems"
 participating-stages: []
