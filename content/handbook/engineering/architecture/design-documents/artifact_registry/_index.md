@@ -444,5 +444,5 @@ Some ADRs include an **Open Questions** section capturing details not yet decide
 6. [ADR-007: Database Schema](decisions/007_database_schema.md) - Data tables organization for the registry
 7. [ADR-008: Content-Addressable Storage](decisions/008_content_addressable_storage.md) - SHA256-based identification for deduplication and integrity verification
 8. [ADR-009: API Design](decisions/009_api_design.md) - API endpoints organization for the registry
-9. [ADR-010: Data Retention](decisions/010_data_retention.md) - Retention policies for artifacts, audit logs, and cached content
 -->
+1. [ADR-010: Data Retention](decisions/010_data_retention.md) - Retention policies for artifacts, audit logs, and cached content
