@@ -173,6 +173,113 @@ This pattern handles several navigation scenarios:
 - **Cross-group navigation**: When navigating between items in different groups or root namespaces, the appropriate configuration is fetched and cached
 - **Contextual view changes**: When viewing an epic (group context) and then selecting an issue (project context), the configuration updates to reflect the new context
 
+## Work Item Settings sections configurations
+
+This is frontend-specific configuration that doesn't make sense to expose in the API since it's very specific to GitLab's own frontend implementation and UI layout decisions.
+
+### 1. Settings configuration factory
+
+The `getSettingsConfig(context)` factory function in
+`ee/app/assets/javascripts/work_items/constants.js` produces a configuration
+object tailored to the caller's context. It accepts one of four context strings:
+`'root'`, `'subgroup'`, `'project'`, or `'admin'` (defaults to `'root'`).
+
+The function builds the config in two layers:
+
+1. **Base defaults** — a `DEFAULT_SETTINGS_CONFIG` object inside the function
+   defines the full set of boolean visibility flags, permissions, and layout:
+
+   | Property | Type | Purpose |
+   |---|---|---|
+   | `showWorkItemTypesSettings` | `boolean` | Show the configurable types section. |
+   | `showEnabledWorkItemTypesSettings` | `boolean` | Show the enabled types section. |
+   | `showCustomFieldsSettings` | `boolean` | Show the custom fields section. |
+   | `showCustomStatusSettings` | `boolean` | Show the custom status section. |
+   | `workItemTypeSettingsPermissions` | `string[]` | Permissions applied to configurable types (for example, `['edit', 'create', 'archive']`). |
+
+2. **Context-specific text** — two lookup maps (`configurableTypesSubtexts` and
+   `enabledTypesSubtexts`) key descriptive strings by context. The factory
+   merges the matching strings into the returned object as
+   `configurableTypesSubtext` and `enabledTypesSubtext`.
+
+Consumers call the factory and then override any flags they need:
+
+```js
+// Admin — disable sections not yet supported
+const config = {
+  ...getSettingsConfig('admin'),
+  showEnabledWorkItemTypesSettings: false,
+  showCustomFieldsSettings: false,
+  showCustomStatusSettings: false,
+};
+
+// Subgroup — only the enabled types section
+const config = {
+  ...getSettingsConfig('subgroup'),
+  showWorkItemTypesSettings: false,
+  showEnabledWorkItemTypesSettings: true,
+  showCustomFieldsSettings: false,
+  showCustomStatusSettings: false,
+};
+```
+
+#### Scalability pattern for new config options
+
+To add a new settings section or config property:
+
+1. Add a new boolean flag (for example, `showMyNewSettings`) to
+   `DEFAULT_SETTINGS_CONFIG` inside `getSettingsConfig`.
+2. If the new section needs context-specific text, add a new lookup map
+   (for example, `myNewSettingsSubtexts`) keyed by context string and merge
+   the result into the returned object.
+3. Each consumer that already spreads `getSettingsConfig(context)` inherits the
+   new default automatically. Consumers only need to override the flag if their
+   context requires a non-default value.
+4. In `WorkItemSettingsHome`, add a `v-if` guard using the new flag to
+   conditionally render the corresponding component.
+
+This approach keeps the factory as the single source of truth for defaults while
+allowing each entry point to opt in or out of individual sections. New contexts
+(for example, `'organization'`) require only a new entry in each lookup map.
+
+### 2. Enabled work item types section
+
+The `EnabledConfigurableTypesSettings` component
+(`ee/groups/settings/work_items/configurable_types/enabled_configurable_types_settings.vue`)
+renders inside a `SettingsBlock` and displays which work item types are
+currently active in a given namespace.
+
+- Visibility is controlled by `showEnabledWorkItemTypesSettings` in the config.
+- The description text comes from `config.enabledTypesSubtext`, so it
+  automatically reflects the current context.
+- The component delegates rendering to
+  `WorkItemTypesListEnabledDisabledView`, which owns its own Apollo query.
+
+---
+
+## Context-Specific Behavior Matrix
+
+| Context | Configurable Types Section | Enabled Types Section | Custom Fields | Custom Status |
+|---|---|---|---|---|
+| **Admin** | Shown | Hidden | Hidden | Hidden |
+| **Root Group** | Shown | Shown | Shown | Shown |
+| **Subgroup** | Hidden | Shown | Hidden | Hidden |
+| **Project** | Hidden | Shown | Hidden | Hidden |
+
+---
+
+## Component Hierarchy
+
+```text
+WorkItemSettingsHome
+├── ConfigurableTypesSettings          (if showWorkItemTypesSettings)
+│   └── WorkItemTypesList              (always renders list/crud view)
+├── EnabledConfigurableTypesSettings   (if showEnabledWorkItemTypesSettings)
+│   └── WorkItemTypesListEnabledDisabledView  (self-fetching)
+├── CustomStatusSettings               (if showCustomStatusSettings)
+└── CustomFieldsList                   (if showCustomFieldsSettings)
+```
+
 ## Implementation and release plan
 
 We've identified these releases. We only list must-have requirements here. See the epics for a list of all attached subepics and issues.
