@@ -221,7 +221,7 @@ Implementation of that configuration will still occur, as that facilitates the _
 
 ### Omnibus-Adjacent Kubernetes (OAK)
 
-Omnibus-Adjacent Kubernetes (OAK) is a _single tenant, single application_ Kubernetes cluster, intended for the exclusive use by the GitLab instance.
+[Omnibus-Adjacent Kubernetes (OAK)](../omnibus_adjacent_kubernetes/_index.md) is a _single tenant, single application_ Kubernetes cluster, intended for the exclusive use by the GitLab instance.
 We strongly recommend the separation of concerns, as GitLab is often a tier-0 service used to manage and deploy workloads to Kubernetes environments.
 By separating GitLab from clusters it may control, we prevent circular dependencies and possible catastrophic complications to customers' production environments.
 
@@ -232,6 +232,8 @@ By bundling Kubernetes, our GitLab Delivery stage will effectively become Kubern
 This creates ongoing maintenance responsibilities including testing Kubernetes upgrades, applying security patches of various severity, and ensuring compatibility across different deployment environments.
 Meeting these requirements will demand staff with specialized Kubernetes expertise, and a heavy reliance on Product Security.
 Further, the primary candidates for embedded Kubernetes do not provide any FIPS certifications, which would be of significant concern.
+
+The final design of OAK will be elaborated on its [own design document](../omnibus_adjacent_kubernetes/_index.md).
 
 ### Illustrated Stages of Transition to Cloud Native, via Segmentation
 
