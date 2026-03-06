@@ -66,7 +66,8 @@ Before opening a request, the requesting team member should gather:
    - Content exclusions: Any content from the public GitLab University catalog to be excluded?
    - Custom content uploads: Any customer-provided content to upload? (If yes, see "Requesting custom content uploads" section.)
 5. **Reporting needs**
-   - Customer's GLUE Admin email: Admins can view reporting dashboards in GLUE (e.g., user enrollments, course completions, active users, adoption activity)
+   - Customer's GLUE Admin email (required): To access reporting dashboards (e.g., user enrollments, course completions, active users, adoption activity), the customer needs an admin account. Collect the email address(es) of customer stakeholders who should have reporting access and include them in the request issue.
+   - To add a reporting admin after the initial setup, see the [Adding admins to an existing Panorama](#adding-admins-to-an-existing-panorama) section below.
 
 ## How to request a Panorama
 
@@ -129,6 +130,16 @@ To upload customer-specific content into a Panorama:
 **Target SLA**: 3 business days from receipt of complete information
 
 **Note:** The GitLab University team will upload customer-specific content but will not create custom learning paths due to maintenance overhead when courses are updated.
+
+## Adding admins to an existing Panorama
+
+To add a customer as a reporting admin after the initial Panorama setup:
+
+1. Comment on the existing Dedicated Portal issue for the customer
+2. Provide the customer stakeholder's email address(es) who need reporting access
+3. The GitLab University team will provision admin access within 5 business days
+
+Admins can view usage reports and dashboards in GitLab University Enterprise, including user enrollments, course completions, active users, and adoption activity.
 
 ## The value of GitLab University for customers
 
