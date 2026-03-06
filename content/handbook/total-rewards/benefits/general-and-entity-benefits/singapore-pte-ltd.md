@@ -190,6 +190,23 @@ Learn more about eligibility at the [Ministry of Manpower website](https://www.m
 
 </details>
 
+### Shared Parental Leave
+
+Team members whose child's date of birth, Estimated Delivery Date (EDD), or Formal Intent to Adopt Date (FIAD) is on or after 1 April 2026 are eligible for **10 weeks** of government-paid SPL, in addition to the existing Maternity and Paternity Leave entitlements above.
+
+- 10 weeks shared between both parents (5 weeks each by default; reallocation available via the LifeSG portal)
+- Fully government-paid, capped at SGD 2,500 per week including CPF contributions
+- Must be used within 12 months of the child's birth
+- Learn more about eligibility at the [Ministry of Manpower website](https://www.mom.gov.sg/employment-practices/leave/shared-parental-leave).
+
+<details markdown="1">
+<summary>How to Apply</summary>
+
+1. Provide at least 4 weeks' notice before commencing a continuous block of SPL
+2. Request "Shared Parental Leave" by emailing leaves@gitlab.com
+
+</details>
+
 ## Time off Policies
 
 ### Annual Leave
@@ -218,7 +235,6 @@ As provided under Singapore law (Child Development Co-Savings Act and the Employ
 - Adoption leave
 - Childcare and extended childcare leave
 - Unpaid infant care leave
-- Shared parental leave
 
 ## Questions?
 
