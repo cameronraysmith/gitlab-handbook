@@ -28,11 +28,11 @@ GitLab provides private medical insurance through AXA PPP to support your health
 <details markdown="1">
 <summary>Coverage & Key Features</summary>
 
-- Full outpatient cover with £100 excess per member per plan year
-- Mental health support included
-- Complimentary virtual GP appointments through DR@Hand (excess doesn't apply)
+- Full outpatient cover with £100 excess per member per plan year. The excess doesn't apply to Dental and Vision claims
 - Dental coverage: £400 per year (80% reimbursement)
 - Optical coverage: £200 per year (80% reimbursement) plus £25 for annual eye tests
+- Mental health support included
+- Complimentary virtual GP appointments through DR@Hand (excess doesn't apply)
 - [View the 2026 AXA PPP Brochure](https://drive.google.com/file/d/1y9pXVuvwxg9_0Vq1MGY5DmpFKUbSbQnj/view?usp=sharing)
 - [View the 2026 AXA Benefits Summary](https://drive.google.com/file/d/1zxDrPRh9kHAPZLm7tTauv9iIxSNINMxl/view?usp=sharing)
 - [Watch the 2026 AXA Webinar Recording](https://drive.google.com/file/d/107LkPA9PUtCfZ-z4NV6fUCQWdHmizdL_/view?usp=sharing)
