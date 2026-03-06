@@ -233,7 +233,7 @@ There are five departments within the Engineering Division:
   - [Development Onboarding](/handbook/engineering/workflow/development-onboarding/)
 - [Issue Triage Policies](/handbook/product-development/how-we-work/issue-triage/)
 - [Contributing to Go projects](https://docs.gitlab.com/ee/development/go_guide/index.html)
-- [Wider Community Merge Request Triage Policies](/handbook/engineering/infrastructure/engineering-productivity/merge-request-triage/)
+- [Wider Community Merge Request Triage Policies](/handbook/engineering/infrastructure-platforms/developer-experience/merge-request-triage/)
 - [Unplanned Critical Patch releases](/handbook/engineering/releases/patch-releases/#patch-release-types)
 - [Incident Management](/handbook/engineering/infrastructure-platforms/incident-management/)
 

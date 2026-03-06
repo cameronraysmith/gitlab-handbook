@@ -104,7 +104,7 @@ These reports are owned by the [Developer Relations Engineering team](/handbook/
 
 #### Newly created community merge requests
 
-This report contains community merge requests requiring [partial triage](/handbook/engineering/infrastructure/engineering-productivity/merge-request-triage/#partial-triage-gitlab-org).
+This report contains community merge requests requiring [partial triage](/handbook/engineering/infrastructure-platforms/developer-experience/merge-request-triage/#partial-triage-gitlab-org).
 The goal is for coaches to add type, stage, and group labels, so that the relevant people can be pinged later on based on these labels.
 
 * Frequency: Daily.
@@ -148,7 +148,7 @@ The report itself is divided into 4 main parts.
 
 The bug sections also contains a heatmap.
 
-![heatmap.png](/images/engineering/infrastructure/engineering-productivity/triage-operations/heatmap.png)
+![heatmap.png](/images/engineering/infrastructure-platforms/developer-experience/triage-operations/heatmap.png)
 
 An example: [https://gitlab.com/gitlab-org/quality/triage-ops/issues/118](https://gitlab.com/gitlab-org/quality/triage-ops/issues/118)
 
@@ -192,7 +192,7 @@ This section contains issues with the `~"type::bug"` label without priority and 
 
 ##### severity::1 & severity::2 bugs past SLO
 
-This section contains bugs which has past our targeted SLO based on the severity label set. This is based on our [missed SLO detection](/handbook/engineering/infrastructure/engineering-productivity/triage-operations/#missed-slo) triage policy.
+This section contains bugs which has past our targeted SLO based on the severity label set. This is based on our [missed SLO detection](/handbook/engineering/infrastructure-platforms/developer-experience/triage-operations/#missed-slo) triage policy.
 
 ##### Heatmap for ~customer bugs
 
@@ -879,7 +879,7 @@ When a new epic is created, post a note addressing the author to consider adding
 ## Resources
 
 * [Issue Triage Policies](/handbook/product-development/how-we-work/issue-triage/).
-* [Wider Community Merge Request Triage Policies](/handbook/engineering/infrastructure/engineering-productivity/merge-request-triage/)
+* [Wider Community Merge Request Triage Policies](/handbook/engineering/infrastructure-platforms/developer-experience/merge-request-triage/)
 * Chat channels; we use our chat internally as a realtime communication tool:
   * [#triage](https://gitlab.slack.com/messages/triage): general triage team channel.
   * [#gitlab-issue-feed](https://gitlab.slack.com/messages/gitlab-issue-feed) - Feed of all GitLab-CE issues

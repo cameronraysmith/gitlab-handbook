@@ -84,7 +84,7 @@ cross-functional initiative that is led by the [Developer Relations Engineering 
 - Improve community recognition system, awards and engineering assistance in collaboration with the [Developer Relations team](/handbook/marketing/developer-relations/).
 - Participate in GitLab's overall open source outreach events and processes.
 - [Triage community issues](/handbook/product-development/how-we-work/issue-triage/) to be picked up by the community or GitLab team members
-- [Triage community merge requests](/handbook/engineering/infrastructure/engineering-productivity/merge-request-triage/#partial-triage-gitlab-org) from the daily merge request coach report
+- [Triage community merge requests](/handbook/engineering/infrastructure-platforms/developer-experience/merge-request-triage/#partial-triage-gitlab-org) from the daily merge request coach report
 - [Review merge requests](https://docs.gitlab.com/ee/development/code_review.html) assigned as a merge request coach or from the reviewer roulette
 
 ## Team Members

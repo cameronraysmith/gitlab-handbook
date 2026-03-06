@@ -39,22 +39,22 @@ Wider community merge requests are MRs opened by a person that's not present on 
 
 - The `Community contribution` label is automatically applied by the [GitLab Bot](https://gitlab.com/gitlab-bot) to MRs submitted by wider community members.
   - You can see the list of MRs in [`gitLab-org` list of merge requests](https://gitlab.com/groups/gitlab-org/-/merge_requests?label_name[]=Community+contribution).
-  - [Learn more about the cadence and conditions for this automation](/handbook/engineering/infrastructure/engineering-productivity/triage-operations/#label-community-contributions).
+- [Learn more about the cadence and conditions for this automation](/handbook/engineering/infrastructure-platforms/developer-experience/triage-operations/#label-community-contributions).
 - The `1st contribution` label is added to first-time contributions. Every time a contributor is opening a merge request under the `gitlab-org` namespace for the first time, the label `1st contribution` is automatically applied to the merge request.
   - You can see the list of MRs in [`gitlab-org` list of merge requests](https://gitlab.com/groups/gitlab-org/-/merge_requests?label_name%5B%5D=1st+contribution).
   - [First-time contributors](/handbook/marketing/developer-relations/engineering/community-contributors-workflows#first-time-contributors) are also awarded a gift as our way to say thanks.
 
 ### Triage reports
 
-See [Community-related triage reports](/handbook/engineering/infrastructure/engineering-productivity/triage-operations/#community-related-triage-reports).
+See [Community-related triage reports](/handbook/engineering/infrastructure-platforms/developer-experience/triage-operations/#community-related-triage-reports).
 
 ### Scheduled workflow automation
 
-See [Community-related scheduled workflow automation](/handbook/engineering/infrastructure/engineering-productivity/triage-operations/#community-related-scheduled-workflow-automation).
+See [Community-related scheduled workflow automation](/handbook/engineering/infrastructure-platforms/developer-experience/triage-operations/#community-related-scheduled-workflow-automation).
 
 ### Reactive workflow automation
 
-See [Community-related reactive workflow automation](/handbook/engineering/infrastructure/engineering-productivity/triage-operations/#community-related-reactive-workflow-automation).
+See [Community-related reactive workflow automation](/handbook/engineering/infrastructure-platforms/developer-experience/triage-operations/#community-related-reactive-workflow-automation).
 
 ## Merge request coaches
 

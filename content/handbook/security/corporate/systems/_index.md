@@ -10,7 +10,7 @@ As GitLab has grown organically, several departments and functional groups have 
 - [Customer Success Operations](/handbook/sales/field-operations/customer-success-operations/)
 - [(Business Intelligence) Data Team](/handbook/enterprise-data/)
 - [Engineering Infrastructure (Reliability SREs)](/handbook/engineering/infrastructure/)
-- [Engineering Productivity](/handbook/engineering/infrastructure/engineering-productivity/)
+- [Engineering Productivity](/handbook/engineering/infrastructure-platforms/developer-experience/)
 - [Enterprise Applications](/handbook/business-technology/enterprise-applications/)
 - [Marketing Operations](/handbook/marketing/marketing-operations/)
 - [People Operations](/handbook/people-group/people-operations/)
