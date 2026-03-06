@@ -196,3 +196,5 @@ In progress.
 - 2024-02-05: `ci_pipeline_variables` is partitioned.
 - 2024-03-26: `ci_job_artifacts` is partitioned.
 - 2024-04-26: `ci_stages` is partitioned.
+- 2024-10-16: `ci_pipelines` is partitioned.
+- 2025-07-21: Partitioning is globally available, new partitions are automatically created on all installations.
