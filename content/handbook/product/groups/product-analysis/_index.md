@@ -6,12 +6,8 @@ description: Product Data Insights team handbook
 ## Product Data Insights Handbook
 
 The Product Data Insights group consists of a team of product analysts. This group reports to
-the Senior Director, Product Management and serves as a functional analytics team to support
+the Enterprise Data & Insights organization and serves as an analytics team to support
 the GitLab Product Organization, in addition to product data-related analysis across GitLab.
-
-In addition to supporting R&D, the Product Data Insights team is an active contributor to the
-GitLab Data Program. The Product Data Insights team is part of the [Functional Analytics Center of Excellence (FACE)](/handbook/enterprise-data/how-we-work/functional-analytics-center-of-excellence/),
-along with other functional analytics groups across the GitLab Data Program.
 
 Read more about what we do at GitLab on our [Direction](https://about.gitlab.com/direction/product-analysis/) page.
 
@@ -23,12 +19,10 @@ Engineering divisions, each analyst is assigned to one or more sections or teams
 | Name | Title | Product Section or Team |
 | --- | --- | --- |
 | [Carolyn Braza](/handbook/company/team/#cbraza) | [Director, Product Data Insights](/job-description-library/product/product-analyst/) | [Analytics](/handbook/product/categories/#analytics-section) |
-| [Dani Deng](/handbook/company/team/#ddeng1) | [Senior Product Analyst](/job-description-library/product/product-analyst/#senior-product-analyst) | [Growth](/handbook/product/categories/#growth-section) |
 | [Nicole Hervas](/handbook/company/team/#nhervas) | [Senior Product Analyst](/job-description-library/product/product-analyst/#senior-product-analyst) | [CI](/handbook/product/categories/#ci-section), [CD](/handbook/product/categories/#cd-section) |
 | [Lily Fisher](/handbook/company/team/#lmai1) | [Senior Product Analyst](/job-description-library/product/product-analyst/#senior-product-analyst) | [AI](/handbook/product/categories/#ai-section) |
-| [Matthew Petersen](/handbook/company/team/#matthewpetersen) | [Senior Product Analyst](/job-description-library/product/product-analyst/#senior-product-analyst) | [Dev](/handbook/product/categories/#dev-section), [Growth](/handbook/product/categories/#growth-section)  |
+| [Matthew Petersen](/handbook/company/team/#matthewpetersen) | [Senior Product Analyst](/job-description-library/product/product-analyst/#senior-product-analyst) | [Dev](/handbook/product/categories/#dev-section)  |
 | [Dave Peterson](/handbook/company/team/#dpeterson1) | [Staff Product Analyst](/job-description-library/product/product-analyst/#staff-product-analyst) | [Sec](/handbook/product/categories/#sec-section) |
-| [Michael Quansah](/handbook/company/team/#mquansah) | [Product Analyst](/job-description-library/product/product-analyst/#product-analyst-intermediate) | [Growth](/handbook/product/categories/#growth-section) |
 | [Neil Raisinghani](/handbook/company/team/#nraisinghani) | [Staff Product Analyst](/job-description-library/product/product-analyst/#staff-product-analyst) | [Fulfillment](/handbook/product/categories/#fulfillment-section) |
 | [Mathieu Weary](/handbook/company/team/#mweary) | [Staff Product Analyst](/job-description-library/product/product-analyst/#staff-product-analyst) | [AI](/handbook/product/categories/#ai-section) |
 
@@ -120,8 +114,8 @@ request.
 #### PDI priority
 
 PDI priority is owned by the individual analyst. The Director, Product Data Insights will
-help refine priority based on importance and capacity. The team will work with the Senior
-Director, Product Management and/or Product leadership on trade-offs (if needed).
+help refine priority based on importance and capacity. The team will work with the Enterprise
+Data & Insights leadership and/or Product leadership on trade-offs (if needed).
 
 Section priority and PM priority are both inputs in determining PDI priority. However, the
 scope of the team's work extends beyond section support (ex: cross-functional initiatives),
@@ -206,7 +200,7 @@ aim to maintain the following breakdown:
   - Backlog DRI: Product analyst
   - This work can be identified with the `section-priority::2` or `section-priority::3` labels
 - Cross-functional work and special projects: 25%
-  - Backlog DRI: Senior Manager, PDI (based on the recommendations from the product analysts)
+  - Backlog DRI: Director, PDI (based on the recommendations from the product analysts)
 
 *The distribution of work will vary from iteration to iteration, but the 50/25/25 breakdown
 is the target state.*
