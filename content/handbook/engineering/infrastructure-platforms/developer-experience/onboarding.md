@@ -26,7 +26,7 @@ and complete the issue.
   * [Quality Dashboard](https://quality-dashboard.gitlap.com/)
   * [Quality Dashboard Documentation](https://gitlab.com/gitlab-org/gitlab-insights/blob/master/README.md)
 * Triage
-  * [Triage Onboarding](/handbook/engineering/infrastructure/engineering-productivity/triage-operations/onboarding/)
+  * [Triage Onboarding](/handbook/engineering/infrastructure-platforms/developer-experience/triage-operations/onboarding/)
 * QA Runners
   * [QA Runner Ownership Issue](https://gitlab.com/gitlab-org/gitlab-qa/issues/261)
 * Projects

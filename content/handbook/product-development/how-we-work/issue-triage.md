@@ -307,7 +307,7 @@ We're enforcing some of the policies automatically in
 [triage-ops](https://gitlab.com/gitlab-org/quality/triage-ops), using the
 [`@gitlab-bot`](https://gitlab.com/gitlab-bot) user.
 For more information about the automated triage, please read the
-[Triage Operations](/handbook/engineering/infrastructure/engineering-productivity/triage-operations/)
+[Triage Operations](/handbook/engineering/infrastructure-platforms/developer-experience/triage-operations/)
 
 That said, we can't automate everything. In this section we'll describe some of
 the practices we're doing manually.

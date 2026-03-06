@@ -176,7 +176,7 @@ This video covers:
 #### Tooling and Automation
 
 - Test generators and templates for common scenarios
-- [Automated workflow tooling](../../engineering/infrastructure/engineering-productivity/workflow-automation/) for issue and MR triage
+- [Automated workflow tooling](../../engineering/infrastructure-platforms/developer-experience/workflow-automation/) for issue and MR triage
 - CI/CD pipeline templates with testing best practices
 - Performance and coverage monitoring dashboards
 
