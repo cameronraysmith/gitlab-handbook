@@ -161,6 +161,30 @@ Up to one year of additional leave for ongoing childcare needs, available to eli
 
 </details>
 
+### Short-Term Child Care Leave - New as of August 2026
+
+**Effective 20 August 2026**, team members may draw on their Child Care Leave entitlement in shorter weekly increments to address short-term care gaps, rather than taking the full leave in 30-day increments.
+
+This option is designed to accommodate situations such as school holidays, unexpected school or daycare closures, or a child's sudden illness — circumstances where a full month of leave is not needed.
+
+<details markdown="1">
+<summary>Leave Entitlement</summary>
+
+- Leave may be taken in 1-week or 2-week increments
+- This benefit can only be used once per calendar year
+- Time taken in weekly increments is deducted from your total unused Child Care Leave entitlement (up to 1 year, or 1.5 years if applicable) — it is not additional leave
+- Eligibility conditions remain the same: child must be 8 years old or younger, or in second grade or below
+
+</details>
+
+<details markdown="1">
+<summary>How to Apply</summary>
+
+1. Provide advance notice as early as possible — 30 days is preferred where circumstances allow
+2. Contact the Absence Management team at leaves@gitlab.com
+
+</details>
+
 ### Fertility Treatment Leave
 
 Up to six days per year for team members receiving fertility treatment such as artificial insemination or in-vitro fertilization.
