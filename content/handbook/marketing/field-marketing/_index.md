@@ -572,7 +572,7 @@ Please see the [FAQ section](https://gitlab.branded.shop/faq) of the Boundless s
 - FMC to route the order through the procurement process.
 - Once the PO number is obtained, the FMM will email Boundless back with the PO number and confirm the order is ready to submit.
 - All new swag artwork (inlcuding logo placement) will be reviewed and approved by the Brand team.
-  - If the swag item chosen only requires a GitLab logo to be added, the FMM will submit the proof to the design team in the quarterly design review issue here. `TBD`
+  - If the swag item chosen only requires a GitLab logo to be added, the FMM will follow the [Brand Design review process here](/handbook/marketing/field-marketing/#brand-design-process-for-swag).
   - If the swag item chosen requires a full design, please follow the instructions to submit a design request [here](/handbook/marketing/brand-and-product-marketing/brand/merchandise-handling/#swag-program-owners).
 - Once the order has been shipped, Boundless will submit the invoice through Coupa directly.
 
