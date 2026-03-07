@@ -503,9 +503,25 @@ If you require information about paying for Speaker travel and hotel stay, pleas
 
 Please note that there is a limit of $75 USD annually per person on customer speaker gifts.
 
-### Brand Details for Swag and Event Assets
+### Brand Design Process for Swag
 
-For information regarding Brand support, please visit the [Brand Design Handbook Page](/handbook/marketing/brand-and-product-marketing/design/). Templates for requesting design/brand support are located [here](/handbook/marketing/brand-and-product-marketing/design/#brand-design-and-video-issue-templates). You can also watch [this video](https://www.youtube.com/watch?v=bBzasucNkh0) (must be logged into GitLab Unfiltered) regarding Brand templates and repos for previous and current brand designs.
+#### SLAs
+
+Please review the Brand Design team's [SLA details here](/handbook/marketing/brand-and-product-marketing/design/#service-level-agreement-sla-for-requests).
+
+All swag items require Brand/Design Team review and approval before production. There are two review processes to follow, dependent upon your design requirements.
+
+#### Swag Logo Approval
+
+If you have swag item that only requires adding the GitLab logo, please utilize the [FY27 Quarterly Regional Marketing Swag Reviews Epic](https://gitlab.com/groups/gitlab-com/marketing/brand-product-marketing/brand-product-marketing/-/work_items/33) to select the GitLab issue for the quarter you are currently in and follow the instructions in the issue description. 
+
+#### Custom Swag Requests
+
+More complicated, custom swag design requests (Lego Tanuki, new sock design, box designs for custom swag, etc.) require a Swag Request using the issue template noted in the Brand Design handbook page [HERE](/handbook/marketing/brand-and-product-marketing/design/#3-swag-requests-net-new-or-existingrefresh). All design work, revisions, mockups, and proofs between GitLab and Boundless will occur in those individual issues.
+
+#### Additional Brand Design Support
+
+For more information regarding Brand support, please visit the [Brand Design Handbook Page](/handbook/marketing/brand-and-product-marketing/design/). Templates for requesting design/brand support are located [here](/handbook/marketing/brand-and-product-marketing/design/#brand-design-and-video-issue-templates). You can also watch [this video](https://www.youtube.com/watch?v=bBzasucNkh0) (must be logged into GitLab Unfiltered) regarding Brand templates and repos for previous and current brand designs.
 
 ### AMER Regional Marketing Swag
 
