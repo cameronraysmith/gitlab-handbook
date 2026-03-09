@@ -193,7 +193,6 @@ This currently focuses on our primary language, ruby. This is a living section a
 When writing a ruby script, it is recommended you start with:
 
 <details>
-
 <summary>Click to expand</summary>
 
 ```ruby
@@ -206,7 +205,7 @@ require 'base64'
 require 'erb'
 require 'faraday'
 require 'json'
-require 'nokogiri'
+require 'yaml'
 
 class ApiResponseError < StandardError; end
 class ApiAuthenticationError < ApiResponseError; end
@@ -433,7 +432,6 @@ page_data = request_with_retry(client_variable, :get, url_to_use)
 
 </details>
 <details>
-
 <summary>Request with a payload</summary>
 
 ```ruby
@@ -446,7 +444,22 @@ page_data = request_with_retry(client_variable, :post, url_to_use, payload)
 
 </details>
 <details>
+<summary>Request with a payload using safe_update</summary>
 
+```ruby
+def update_object
+  {
+    'subject' => 'New subject',
+    'updated_stamp' => DateTime.now.utc.iso8601,
+    'safe_update' => true
+  }
+end
+
+page_data = safe_update(client_variable, :put, url_to_use) { update_object }
+```
+
+</details>
+<details>
 <summary>Simple GET request allowing a 404 response</summary>
 
 ```ruby
@@ -458,7 +471,6 @@ page_data = request_with_retry(client_variable, :get, url_to_use, allow404: true
 As a more complete example, here we have code to fetch all automations for a Zendesk instance:
 
 <details>
-
 <summary>Click to expand</summary>
 
 ```ruby
@@ -636,6 +648,18 @@ end
 
 </details>
 
+You can then use this to make requests. An example of this:
+
+<details>
+<summary>Make a Slack post using an incoming webhook</summary>
+
+```ruby
+payload = { 'text' => 'I am a slack post!' }
+request_with_retry(slack_client, :post, '', payload)
+```
+
+</details>
+
 ### Connecting to Salesforce via ruby
 
 When you need to connect to Salesforce, use the [starting point](#writing-a-ruby-script) and then add the following:
@@ -711,6 +735,36 @@ end
 
 </details>
 
+You can then use this to make requests. Some examples of this:
+
+<details>
+<summary>Make a SOQL query</summary>
+
+```ruby
+encoded_query = URI.encode_www_form_component("SELECT Name FROM Account WHERE Id = 'ABC123'")
+url = "services/data/v58.0/query/?q=#{encoded_query}"
+page_data = request_with_retry(salesforce_client, :get, url)
+```
+
+</details>
+<details>
+<summary>Create a Case in Salesforce</summary>
+
+```ruby
+payload = {
+  'AccountId' => 'ABC123',
+  'Description' => 'I am a case',
+  'OwnerId' => 'DEF456',
+  'RecordTypeId' => 'GHI321',
+  'Subject' => 'New case!'
+}
+case_id = 'XYZ789'
+url = "services/data/v58.0/sobjects/Case/#{case_id}"
+page_data = request_with_retry(salesforce_client, :post, url, payload)
+```
+
+</details>
+
 ### Connecting to Mailgun via ruby
 
 When you need to connect to Mailgun, use the [starting point](#writing-a-ruby-script) and then add the following:
@@ -735,6 +789,243 @@ end
 def mailgun_client
   @mailgun_client ||= setup_mailgun_client
 end
+```
+
+</details>
+
+You can then use this to make requests. Some examples of this:
+
+<details>
+<summary>Send an email</summary>
+
+```ruby
+payload = {
+  'from' => 'Bob Smith <bsmith@example.com>',
+  'to' => 'jsmith@example.com',
+  'subject' => 'Awesome boats',
+  'text' => "Hey Jenny\n\nHere is a list of awesome boats!"
+}
+page_data = request_with_retry(mailgun_client, :post, url, payload)
+```
+
+</details>
+
+### Connecting to Google via ruby
+
+#### Google Sheets
+
+When you need to connect to Google Sheets, use the [starting point](#writing-a-ruby-script) and then add the following:
+
+<details>
+<summary>Click to expand</summary>
+
+```ruby
+def initial_connection
+  @initial_connection ||= Faraday.new('https://oauth2.googleapis.com/token') do |c|
+    c.options.timeout = request_timeout
+    c.options.open_timeout = open_timeout
+    c.headers['Content-Type'] = 'application/x-www-form-urlencoded'
+  end
+end
+
+def bearer_token
+  @bearer_token ||= generate_token_with_retry
+end
+
+def google_client
+  @google_client ||= Faraday.new('https://sheets.googleapis.com/v4') do |f|
+    f.options.timeout = request_timeout
+    f.options.open_timeout = open_timeout
+    f.headers['Content-Type'] = 'application/json'
+    f.headers['Authorization'] = "Bearer #{bearer_token}"
+  end
+end
+
+def generate_token_with_retry
+  signature_input = "#{jwt_encoded_header}.#{jwt_encoded_claim_set}"
+  private_key = OpenSSL::PKey::RSA.new(@service_account['private_key'])
+  signature = private_key.sign(OpenSSL::Digest.new('SHA256'), signature_input)
+  encoded_signature = Base64.urlsafe_encode64(signature, padding: false)
+  data = {
+    'grant_type' => 'urn:ietf:params:oauth:grant-type:jwt-bearer',
+    'assertion' => "#{signature_input}.#{encoded_signature}"
+  }
+  page_data = request_with_retry(initial_connection, :post, '', data)
+  page_data['access_token']
+end
+
+def jwt_encoded_header
+  Base64.urlsafe_encode64({ alg: 'RS256', typ: 'JWT' }.to_json, padding: false)
+end
+
+def jwt_encoded_claim_set
+  Base64.urlsafe_encode64(claim_set.to_json, padding: false)
+end
+
+def claim_set
+  now = Time.now.to_i
+  {
+    iss: @service_account['client_email'],
+    scope: 'https://www.googleapis.com/auth/spreadsheets',
+    aud: 'https://oauth2.googleapis.com/token',
+    exp: now + 3600,
+    iat: now
+  }
+end
+
+@service_account = JSON.parse(File.read('PATH_TO_CREDENTIALS_FILE'))
+```
+
+</details>
+
+You can then use this to make requests. Some examples of this:
+
+<details>
+<summary>List entries in a Google Sheet</summary>
+
+```ruby
+spreadsheet_id = 'ID_TO_USE'
+range = "'NAME_OF_SHEET'!A500"
+url = "spreadsheets/#{spreadsheet_id}/values/#{ERB::Util.url_encode(range)}"
+page_data = request_with_retry(google_client, :get, url)
+```
+
+</details>
+<details>
+<summary>Add entries in a Google Sheet</summary>
+
+```ruby
+spreadsheet_id = 'ID_TO_USE'
+range = "'NAME_OF_SHEET'!A500"
+data = {
+  'values' => [
+    [ 'Jenny', '867-5309', 'jenny@example.com' ]
+  ]
+}
+url = "spreadsheets/#{spreadsheet_id}/values/#{ERB::Util.url_encode(range)}?valueInputOption=RAW"
+request_with_retry(google_client, :put, url, data)
+```
+
+</details>
+<details>
+<summary>Clear entries in a Google Sheet</summary>
+
+```ruby
+spreadsheet_id = 'ID_TO_USE'
+range = "'NAME_OF_SHEET'"
+url = "spreadsheets/#{spreadsheet_id}/values/#{ERB::Util.url_encode(range)}:clear"
+request_with_retry(google_client, :post, url)
+```
+
+</details>
+
+#### Google Calendars
+
+When you need to connect to Google Calendars, use the [starting point](#writing-a-ruby-script) and then add the following:
+
+<details>
+<summary>Click to expand</summary>
+
+```ruby
+def initial_connection
+  @initial_connection ||= Faraday.new('https://oauth2.googleapis.com/token') do |c|
+    c.options.timeout = request_timeout
+    c.options.open_timeout = open_timeout
+    c.headers['Content-Type'] = 'application/x-www-form-urlencoded'
+  end
+end
+
+def bearer_token
+  @bearer_token ||= generate_token_with_retry
+end
+
+def google_client
+  @google_client ||= Faraday.new('https://www.googleapis.com/calendar/v3') do |f|
+    f.options.timeout = request_timeout
+    f.options.open_timeout = open_timeout
+    f.headers['Content-Type'] = 'application/json'
+    f.headers['Authorization'] = "Bearer #{bearer_token}"
+  end
+end
+
+def generate_token_with_retry
+  signature_input = "#{jwt_encoded_header}.#{jwt_encoded_claim_set}"
+  private_key = OpenSSL::PKey::RSA.new(@service_account['private_key'])
+  signature = private_key.sign(OpenSSL::Digest.new('SHA256'), signature_input)
+  encoded_signature = Base64.urlsafe_encode64(signature, padding: false)
+  data = {
+    'grant_type' => 'urn:ietf:params:oauth:grant-type:jwt-bearer',
+    'assertion' => "#{signature_input}.#{encoded_signature}"
+  }
+  page_data = request_with_retry(initial_connection, :post, '', data)
+  page_data['access_token']
+end
+
+def jwt_encoded_header
+  Base64.urlsafe_encode64({ alg: 'RS256', typ: 'JWT' }.to_json, padding: false)
+end
+
+def jwt_encoded_claim_set
+  Base64.urlsafe_encode64(claim_set.to_json, padding: false)
+end
+
+def claim_set
+  now = Time.now.to_i
+  {
+    iss: @service_account['client_email'],
+    scope: 'https://www.googleapis.com/auth/calendar',
+    aud: 'https://oauth2.googleapis.com/token',
+    exp: now + 3600,
+    iat: now
+  }
+end
+
+@service_account = JSON.parse(File.read('PATH_TO_CREDENTIALS_FILE'))
+```
+
+</details>
+
+You can then use this to make requests. Some examples of this:
+
+<details>
+<summary>Listing events on a calendar</summary>
+
+```ruby
+Time.zone = TZInfo::Timezone.get('America/Los_Angeles')
+params = [
+  'maxResults=100',
+  'orderBy=startTime',
+  'singleEvents=true',
+  "timeMin=#{Time.zone.now.beginning_of_day.iso8601}",
+  "timeMax=#{Time.zone.now.end_of_day.iso8601}",
+  "timeZone=#{Time.zone.name}"
+]
+calendar_id = 'ID_TO_USE'
+url = "calendars/#{calendar_id}/events?#{params.join('&')}"
+page_data = request_with_retry(google_client, :get, url)
+```
+
+</details>
+<details>
+<summary>Creating an event on a calendar</summary>
+
+```ruby
+Time.zone = TZInfo::Timezone.get('America/Los_Angeles')
+payload = {
+  'description' => 'Meeting between Alice and Bob',
+  'start' => {
+    'dateTime' => '2025-12-18T08:00:00-07:00',
+    'timeZone' => 'America/Los_Angeles'
+  },
+  'end' => {
+    'dateTime' => '2025-12-18T08:25:00-07:00',
+    'timeZone' => 'America/Los_Angeles'
+  },
+  'location' => 'zoom_link_goes_here'
+}
+calendar_id = 'ID_TO_USE'
+url = "calendars/#{calendar_id}/events"
+request_with_retry(google_client, :post, url, payload)
 ```
 
 </details>
