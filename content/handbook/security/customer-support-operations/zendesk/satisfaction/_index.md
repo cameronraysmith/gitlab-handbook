@@ -96,7 +96,6 @@ If no validation checks have failed, it will then do the following:
 
 - Add a satisfaction rating (and comment if present) to the ticket
 - Add the CES score to the ticket
-- Add an entry to a google spreadsheet (as a backup)
 
 The location of the project is [here](https://gitlab.com/gitlab-support-readiness/processors/ces-processor)
 
