@@ -84,22 +84,26 @@ Create the file in your repository:
 
 ```yaml
 instructions:
-  - name: My team standards
+  - name: Test descriptions
     fileFilters:
-      - "**/*.rb"
+      - "spec/**/*.rb"
     instructions: |
-      1. Public methods must have Sorbet type signatures
-      2. Avoid `rescue Exception` — rescue specific error classes
-      3. Do not leave debugging output (puts, pp, binding.pry) in production code
+      1. Every `it` block description must read as a complete sentence
+         describing behaviour, not implementation
+      2. Flag tests that assert on too many things — suggest splitting them
 ```
 
 Duo will include these checks whenever it reviews an MR touching matching files, and will comment with a reference to the rule name when it finds a violation.
 
 **Good rules to start with:**
 
-- Patterns your team raises in almost every review ("don't forget the type sig")
-- Things linters don't catch (semantic or architectural conventions)
-- Common mistakes specific to your codebase
+- Things that require judgement to evaluate — readability, clarity, intent
+- Conventions that are too contextual to express as a lint rule
+- Patterns your team raises repeatedly in human reviews
+
+**What to avoid:**
+
+Lean towards using static analysis by default when possible, even if using AI to generate static checkers, as it's cheaper, deterministic and surfaced in the IDE before the MR is even opened.
 
 See the MR review instructions section of the [main AI page](../) for a fuller example and the complete YAML reference.
 
