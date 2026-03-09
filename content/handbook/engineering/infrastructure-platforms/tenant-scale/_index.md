@@ -47,7 +47,8 @@ Build GitLab’s next generation multi-tenant, horizontally scalable SaaS platfo
 
 ## Projects
 
-1. [Cells and Organizations project](cells_and_organizations/_index.md)
+1. [Cells design documents](/handbook/engineering/architecture/design-documents/cells/)
+1. [Organizations design documents](/handbook/engineering/architecture/design-documents/organization/)
 
 ## Requests for Help
 
