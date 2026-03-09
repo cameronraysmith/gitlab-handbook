@@ -61,13 +61,15 @@ We maintain a list of [common AI prompts](/handbook/engineering/devops/create/so
 | Start Date | Project  | Description | Tech Lead |
 | ------ | ------ | ------ |  ------ |
 | 2023-09 | [New Diffs](/handbook/engineering/architecture/design-documents/rapid_diffs/) ([Epic](https://gitlab.com/groups/gitlab-org/-/epics/11559)) | A project to deliver a reusable and performant way of rendering diffs across GitLab | — |
-| 2024-10 | [Directory and File Page Improvements](https://gitlab.com/groups/gitlab-org/-/epics/12557) | A project to improve user experience of header area for directory and file pages | — |
+| 2023 | [Blame info in Blob page](https://gitlab.com/groups/gitlab-org/-/epics/11471) | Improve usability of repository by rendering blame information in blob page | — |
+| 2025 | [Refactor commit list](https://gitlab.com/groups/gitlab-org/-/work_items/17482) | Refactor commit list into Vue.js app and improve search experience | — |
 
 ### Archived Project Table
 
 | Start Date | End Date |Project  | Description | Tech Lead |
 | ------ | ------ | ------ |  ------ | ------ |
-| 2023 | put on hold | [Blame info in Blob page](https://gitlab.com/groups/gitlab-org/-/epics/11471) | Improve usability of repository by rendering blame information in blob page | — |
+| 2024-10 | 2026-01 | [File tree browser](https://gitlab.com/groups/gitlab-org/-/work_items/17781) | Implement a tree view in the repository and blob pages to make browsing and reading files easier | — |
+| 2024-10 | 2025-02 | [Directory and File Page Improvements](https://gitlab.com/groups/gitlab-org/-/epics/12557) | A project to improve user experience of header area for directory and file pages | — |
 | 2023 | 2024 | [Branch Rules - Edit](https://gitlab.com/groups/gitlab-org/-/epics/8075) | Allow editing the branch rule details in one place | — |
 | 2022-09 | 2023-04 | Branch Rules - Overview | Place all settings pertaining to branch rules in one place - overview only | — |
 |  2021      | 2022        | [Refactor Repository browser into 1 vue app](https://gitlab.com/groups/gitlab-org/-/epics/5531) | Render the blob page within the Repository frontend app for smoother experience | — |
