@@ -86,7 +86,7 @@ Let's learn the basics of creating issues in GitLab.
 
 1. In the left sidebar, select **Plan > Issues**.
 
-1. Select **New issue**.
+1. Select **New item**.
 
 1. In the title, enter `First issue`.
 
