@@ -866,7 +866,7 @@ The following list of schema are exceptions and not checked:
 * `CONTAINER_REGISTRY`
 * `FULL_TABLE_CLONES`
 * `QUALTRICS_MAILING_LIST`
-* `NETSUITE_FIVETRAN`
+* `NETSUITE2_FIVETRAN`
 
 There is a `snowflake` database, which contains information about the entire GitLab instance.
 This includes all tables, views, queries, users, etc.
