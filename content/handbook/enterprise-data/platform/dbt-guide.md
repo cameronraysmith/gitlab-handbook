@@ -1179,21 +1179,25 @@ All Column Value Tests result in a PASS or FAIL status.
 
 ##### Column Value Test Example 1
 
-Purpose: This test validates the account ID field in Zuora. This field is always 32 characters long and only has numbers and lowercase letters.
+Purpose: This test validates the account ID field in Zuora. This field is always 32 characters long and only has numbers and lowercase letters when it is not NULL.
 
 Because we use dbt, we have documentation for all of our source tables and most of our downstream modeled data. With in the yaml documentation files, we're able to add tests to individual columns.
 
 ```yaml
-# File: https://gitlab.com/gitlab-data/analytics/-/blob/master/transform/snowflake-dbt/models/sources/zuora/sources.yml
-    - name: account
+
+  - name: account
     description: '{{ doc("zuora_account_source") }}'
     columns:
-        - name: id
+      - name: id
         description: Primary Key for Accounts
-        tags: ["tdf","zuora"]
-        tests:
-            - dbt_utils.expression_is_true:
+        config:
+          tags: ["tdf","zuora"]
+        data_tests:
+          - dbt_utils.expression_is_true:
+              arguments:
                 expression: "id REGEXP '[0-9a-z]{32}'"
+              config:
+                where: "id IS NOT NULL"
 ```
 
 #### Rowcount Tests
