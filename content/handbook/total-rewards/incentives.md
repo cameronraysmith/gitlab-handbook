@@ -437,7 +437,22 @@ Visit our [GitLab Anniversary Gift](/handbook/people-group/celebrations/#anniver
 Every GitLab team member can request the [Ultimate](https://about.gitlab.com/pricing/#gitlab-com) tier for GitLab.com.
 In case a team member has separate private and work accounts on GitLab.com, they can request it for both. This incentive **does not** apply to groups owned by GitLab team members (Group-level Ultimate features such as epics will not be available for Ultimate GitLab team-member personal accounts, for instance).
 
-In order to request Ultimate, please [submit this form](https://docs.google.com/forms/d/e/1FAIpQLSddexI8VZTCiyxme1_7QtbQZ6WoIJRlHdaI2Gi6PD8Eti-DLQ/viewform). Your account(s) will be upgraded to the Ultimate tier within 2 hours of submission. If you have questions about this process or don't see this upgrade after 2 hours please reach out in the [`#it_help` GitLab slack channel](https://gitlab.slack.com/archives/CK4EQH50E).
+In order to request Ultimate, please [submit this form](https://docs.google.com/forms/d/e/1FAIpQLSddexI8VZTCiyxme1_7QtbQZ6WoIJRlHdaI2Gi6PD8Eti-DLQ/viewform). Your account(s) will be upgraded to the Ultimate tier within 2 hours of submission.
+
+{{% alert title="Note" color="primary" %}}
+
+There isn't an easy way to confirm you're on the Ultimate plan from your GitLab profile nor account info page. To confirm you have the Ultimate Plan for a particular account:
+
+* sign in to Gitlab.com with your account
+* browse to https://gitlab.com/api/v4/namespaces/{username} (replace `{username}` with your actual GitLab username)
+* in the page contents you should see the text below if your account is on the Ultimate plan:
+
+  ```json
+  "plan": "ultimate",
+
+{{% /alert %}}
+
+If you have questions about this process or don't see this upgrade after 2 hours (after having checked using the steps above), please reach out in the [`#it_help` GitLab slack channel](https://gitlab.slack.com/archives/CK4EQH50E).
 
 Additionally, GitLab team members can request a single seat Ultimate plan group with [Duo Enterprise](https://about.gitlab.com/gitlab-duo/#addons) for a single group on their personal account (the same account used for the Ultimate tier request above) by using the [`GitlabCom_Licensed_Demo_Group_Request` issue template](https://gitlab.com/gitlab-com/team-member-epics/access-requests/-/issues/new?type=ISSUE&description_template=GitlabCom_Licensed_Demo_Group_Request).
 
