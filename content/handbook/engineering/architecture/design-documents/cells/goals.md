@@ -100,6 +100,14 @@ Users using Organizations on another Cell or us migrating Organizations
 between Cells should be an operational detail that does not require
 any user intervention or is not visible to the user.
 
+Subdomains (for example, `mycorp.gitlab.com` or `mygitlab.mycorp.com`) are not used for routing
+because GitLab.com should feel like a single application regardless of how many Organizations a
+user interacts with. 
+A subdomain per Organization or Cell creates a perception of strong isolation
+between instances, which conflicts with the long-term goal of sharing users and data across
+Organizations. 
+Using subdomains also introduces breaking changes (e.g. links, registry) for customers.
+
 ### User can interact with many Cells
 
 Usage of many accounts to interact with different Organizations
