@@ -341,6 +341,9 @@ handbook/company/culture/inclusion/tmrg-gitlab-women/ /handbook/company/culture/
 /handbook/product/ux/ux-research/* /handbook/product/ux/experience-research/:splat 301
 /handbook/product/ux/ux-research-coordination/* /handbook/product/ux/research-operations/:splat 301
 
+# Customer Advisory Board page removed - remove 2026-05-24
+/handbook/product/product-processes/customer-advisory-board/ /handbook/marketing/brand-and-product-marketing/product-and-solution-marketing/customer-advocacy/ 301
+
 # Rename job-families to job-description-library - remove 2026-08-25
 /job-families/ /job-description-library/ 301
 /job-families/* /job-description-library/:splat 301
