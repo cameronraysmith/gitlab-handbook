@@ -37,6 +37,7 @@ Security:
 - Artifact Security
 - Code Testing and Coverage
 - Insider Threat
+- Dependency Firewall
 Security Scanning:
 - Container Scanning
 - DAST
@@ -58,6 +59,7 @@ Registry:
 - Helm Chart Registry
 - Package Registry
 - Virtual Registry
+- Artifact Registry
 Gitaly:
 - Gitaly
 - Git
