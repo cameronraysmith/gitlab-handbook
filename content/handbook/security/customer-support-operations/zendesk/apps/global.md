@@ -1,7 +1,7 @@
 ---
 title: 'Global apps'
 description: 'Documentation on Zendesk Global apps'
-date: 2026-02-28
+date: 2026-03-09
 ---
 
 This guide covers the Zendesk apps currently used in the Global Zendesk instance.
@@ -222,23 +222,6 @@ The current user settings, which will determine what notifications you will (and
   - Note: This works independently of all other settings.
 
 For information on editing your personal user settings, please see [Zendesk’s documentation](https://support.zendesk.com/hc/en-us/articles/4408819930906-Editing-your-personal-settings-in-Zendesk-Chat-Support-accounts#topic_gfh_rqm_4fb).
-
-## Out of Office
-
-<sup>*Introduced via [support-team-meta#4303](https://gitlab.com/gitlab-com/support/support-team-meta/-/issues/4303)*</sup>
-
-This will enable an agent to mark when they are out of office in Zendesk, which then updates tickets and makes it visible in the views.
-
-{{% alert title="Technical Details" color="primary" %}}
-
-- Location: Navbar
-- Restricted by Group:
-  - Support AMER
-  - Support APAC
-  - Support EMEA
-- This application was developed in-house and can be found [Out of Office project](https://gitlab.com/gitlab-support-readiness/zendesk-global/apps/out-of-office).
-
-{{% /alert %}}
 
 ## STAR
 
