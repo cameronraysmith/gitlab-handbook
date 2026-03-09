@@ -123,27 +123,28 @@ Want to see how to create a knowledge article in the Sync repo? Check out our [L
 
 ## How to create a knowledge article in the Sync Repo  
 
-The following process is creating a knowledge article using a WebIDE and Knowledge article temmplate. A [video](https://drive.google.com/file/d/1oxcPg4IA3yRDAshab31yO8Yf24XqmvY8/view?usp=sharing) has been created to Guide you as a visual.
+This process outlines creating a knowledge article using a WebIDE and Knowledge article template. A [video](https://drive.google.com/file/d/1oxcPg4IA3yRDAshab31yO8Yf24XqmvY8/view?usp=sharing) has been created to Guide you as a visual.
 
 1. Go to the Sync Repo Project [Articles](https://gitlab.com/gitlab-com/support/articles)
-2. Open a WebIDE (use the period on your keyboard to open the WebIDE)
-3. Drop down the arrow next to the Knowledge Articles (Right side) and choose the Templates folder.
-4. Drop the arrow next to the Templates folder and choose one (Breakfix, FAQ, How-To, Process).
-5. COPY the entire File Information
-6. Go to one of the SECTIONS under Knowledge Articles (Administrative, CI_CD Pipeline, Errors, how To, Kubernetes, Licensing and subscription, Migrations, Other articles, performance, Security, Upgrades, Troubleshooting) . **Note**: If you do not see a section that needs to be added we have a way to do that!  See the Section details here: https://handbook.gitlab.com/handbook/security/customer-support-operations/zendesk/knowledge-center/sections/#current-sections-in-use
-7. Right Click on the Name and choose “FILE”
-8. Name the File (Your Article Title) and add .md after the title: Example - TitleOfYourKnowledgeArticle.md
-9. Paste the template details you copied into the right side panel.
-10. Enter the body (details) of the knowledge articles (remove or add information as needed).
-11. Save, Commit and Create the Merge Request (MR)
+1. Open a WebIDE (use the period on your keyboard to open the WebIDE)
+1. Under the Explorer, select the **Knowledge Articles > Templates** folder.
+1. Open the appropriate template file (Breakfix, FAQ, How-To, Process).
+1. Copy the entire file content.
+1. Select [the appropriate section](../../security/customer-support-operations/zendesk/knowledge-center/sections#current-sections-in-use) under Knowledge Articles. **Note**: If a section does not already exist, follow the steps on [creating a section](../../security/customer-support-operations/zendesk/knowledge-center/sections#creating-a-section).
+1. Create a new file under the appropriate section (right-click section > New File...).
+    1. Name the File (Your Article Title) and add .md after the title: Example - TitleOfYourKnowledgeArticle.md
+    1. Paste the template details you copied into the editor.
+    1. Update [metadata fields](./#metadata-fields)
+    1. Enter the body (details) of the knowledge articles (remove or add information as needed).
+1. Save, Commit and Create the Merge Request (MR)
 
-Update the Top Metadata Fields FIRST:
+### Metadata Fields
 
 - **Title**: Change the TITLE (to the title of your knowledge article)
 - **Previous Title** (should match the Title)
 - **Category**- Knowledge Articles (Leave as is)
 - **Section** - Add the section that the article should be in (Administrative, CI/CD Pipeline, Errors, How To, Kubernetes, Licensing and Subscription, Migrations, Other articles, Performance, Security, Upgrades, Troubleshooting).  
-- **Author** (will be you)
+- **Author** Your GitLab handle
 - **Tags** - Add version specific details.  Example '17.10'
 - **Labels** - Specifics to reporting, Product detials. Example 'Runner', 'Duo'
 - **Instances** - the article will be shown in both Global and Gov knowledgebase. If the article is to only go to Gov, remove the Global. If hte article is to only go to Global remove the Gov line.
