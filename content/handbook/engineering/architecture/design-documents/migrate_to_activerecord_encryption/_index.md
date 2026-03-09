@@ -81,7 +81,7 @@ Envelope encryption provides three key features:
 * Accessing encrypted data ultimately requires access to a KWK stored in a secure element, _without_ requiring that _every_ decryption operation be performed by that secure element.
 * Changing a KWK does not require re-encrypting every piece of data, but instead only re-encrypting the DEKs that are wrapped by that KWK.
   * One resource group (e.g., a Cell, Organization, or other; see the discussion below on the numbers of KWKs and DEKs in a system) might have multiple DEKs or even KWKs active at one time. There are situations in which, rather than re-encrypting data meant to be destroyed soon, we might choose to leave the data encrypted under an old key and archive it along with its key.
-* Migrating encrypted data between systems (e.g., between [Cells](/handbook/engineering/infrastructure-platforms/tenant-scale/cells_and_organizations/)) does not require re-encrypting each piece of data, but instead only [re-encrypting the DEKs that protect that data](#workflow-migrating-data-between-gitlab-instances).
+* Migrating encrypted data between systems (e.g., between [Cells](/handbook/engineering/architecture/design-documents/cells/)) does not require re-encrypting each piece of data, but instead only [re-encrypting the DEKs that protect that data](#workflow-migrating-data-between-gitlab-instances).
 
 Choosing the number of DEKs and KEKs in a system may be guided by the following ideas.
 
@@ -89,7 +89,7 @@ Assuming that the numbers `n`, `d`, and `k` represent the numbers of encrypted f
 
 * The case where `n == d` means that each piece of data will have its own DEK. This will cause each data decryption to require a KWK operation (performed by a secure element), which is costly and undesirable. **Note: this is how ActiveRecord Encryption works in its default configuration.**
 * The case where `d == k` means that every piece of data in a system (e.g., a Cell) is encrypted by the same DEK. This minimizes the number of KWK operations needed (by maximizing the ability to cache the decrypted DEK in memory), but maximizes the harm an attacker can do by accessing a single decrypted DEK (e.g., on a running node).
-* [Organizations](/handbook/engineering/infrastructure-platforms/tenant-scale/cells_and_organizations/) MAY share DEKs. Large Organizations SHOULD NOT share DEKs with other Organizations, where possible, to facilitate migrations between Cells.
+* [Organizations](/handbook/engineering/architecture/design-documents/organization/) MAY share DEKs. Large Organizations SHOULD NOT share DEKs with other Organizations, where possible, to facilitate migrations between Cells.
 
 As this Blueprint is being made to memorialize our research and decisions at this time, with an unknown but nontrivial time between the Blueprint and implementation (potentially a year or more), we have not chosen values for `d` or `k` at this time, as it seems likely that there may be changes in the interim which would recommend new values.
 

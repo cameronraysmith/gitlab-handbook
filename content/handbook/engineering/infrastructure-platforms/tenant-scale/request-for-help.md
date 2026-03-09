@@ -74,7 +74,7 @@ For outages and other urgent matters that require immediate attention:
 Each team maintains their own additional resources and processes:
 
 - **Geo Team**: See [Geo support process](geo/#how-to-ask-for-support-from-geo) for detailed Geo-specific guidance
-- **Cells and Organizations**: Check the [Cells handbook page](cells_and_organizations/_index.md) for cells-specific information
+- **Cells and Organizations**: Check the [Cells design documents](/handbook/engineering/architecture/design-documents/cells/) and [Organizations design documents](/handbook/engineering/architecture/design-documents/organization/) for cells-specific information
 - **Organizations Team**: See [Organizations Process page](organizations/process/#engineering-customersupport-rotation-process) for organization-specific guidance
 
 ### Best Practices
