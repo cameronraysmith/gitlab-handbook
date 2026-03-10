@@ -14,10 +14,12 @@
         {{- range $stage := (where $sorted_stages "section" "eq" $section_key) }}
         {{- $stage_key := anchorize $stage.display_name }}
         {{- range $group_key, $group := .groups }}
+        {{- /* Group anchors on /handbook/product/categories are hyphenated; group keys can contain underscores */ -}}
+        {{- $group_anchor := strings.Replace $group_key "_" "-" -1 -}}
         <tr>
             <td><a href="{{ ref page (printf "/handbook/product/categories#%s-section" $section_key) }}">{{ $section.name }}</a></td>
             <td><a href="{{ ref page (printf "/handbook/product/categories#%s-stage" $stage_key) }}">{{ $stage.display_name }}</a></td>
-            <td><a href="{{ ref page (printf "/handbook/product/categories#%s-group" $group_key) }}">{{ $group.name }}</a></td>
+            <td><a href="{{ ref page (printf "/handbook/product/categories#%s-group" $group_anchor) }}">{{ $group.name }}</a></td>
             <td>
                 {{- with .tech_writer -}}
                     {{- range (slice | append .) -}}
