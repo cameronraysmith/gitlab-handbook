@@ -425,7 +425,7 @@ Supporting you through life's biggest moments. GitLab offers comprehensive paren
 - Team members must have continuous employment with GitLab for at least 26 weeks leading up to the "qualifying week" (15th week before the expected week of childbirth)
 - Up to 52 weeks leave available
 - First 39 weeks paid (combining statutory and GitLab benefits)
-- 90% of average earnings for first 6 weeks (before tax), then statutory rate (£172.48/week) or 90% (whichever is lower) of the team member's average weekly earnings (whichever is lower) for the next 33 weeks. This also applies to the leave amounts provided for Parental Leave and Adoption Leave.
+- 90% of average earnings for first 6 weeks (before tax), then statutory rate (£194.32/week) or 90% (whichever is lower) of the team member's average weekly earnings (whichever is lower) for the next 33 weeks. This also applies to the leave amounts provided for Parental Leave and Adoption Leave.
 - GitLab's enhanced policy provides up to 16 weeks at 100% salary
 
 </details>
@@ -446,10 +446,11 @@ Supporting you through life's biggest moments. GitLab offers comprehensive paren
 <details markdown="1">
 <summary>Leave Entitlement</summary>
 
+- Effective 6 April 2026, eligibility for Statutory Paternity Leave starts from a team member's first day of employment. The previous requirement of 26 weeks of continuous service is abolished.
 - Team members can receive Statutory Paternity Pay for up to 2 weeks or up to 37 weeks if taking Shared Parental Leave
-- Team members must have been continuously employed with GitLab for at least 26 weeks leading up to the "qualifying week" (15th week before the baby is due or the matching week if adopting)
-- Eligible team members are entitled to £172.48 or 90% of the team member's average weekly earnings (whichever is lower) for up to 2 weeks OR up to 37 weeks if taking Shared Parental Leave
+- Eligible team members are entitled to £194.32 or 90% of the team member's average weekly earnings (whichever is lower) for up to 2 weeks OR up to 37 weeks if taking Shared Parental Leave
 - GitLab's enhanced policy provides up to 16 weeks at 100% salary
+- Leave must be taken within 52 weeks of the child's birth
 
 </details>
 
@@ -470,14 +471,14 @@ Supporting you through life's biggest moments. GitLab offers comprehensive paren
 - Up to 52 weeks leave available
 - Team members can receive statutory adoption pay for up to 39 weeks
 - Team members must have had continuous employment with GitLab for at least 26 weeks leading up to the week they were matched with the child.
-- Eligible team members are entitled to 90% of your average weekly earnings (before tax) for the first 6 weeks, £172.48 or 90% of your average weekly earnings (whichever is lower) for the next 33 weeks
+- Eligible team members are entitled to 90% of your average weekly earnings (before tax) for the first 6 weeks, £194.32 or 90% of your average weekly earnings (whichever is lower) for the next 33 weeks
 
 </details>
 
 <details markdown="1">
 <summary>How to Apply</summary>
 
-- Submit leave request in Workday (Parental Leave Category) 28+ days before start
+- Submit leave request in Workday (Parental Leave Category) 30+ days before start
 - Provide proof of the adoption or surrogacy to leaves@gitlab.com
 - The Absence Management team will notify payroll and email Vistra a copy of the form, dates of leave and outline what pay the team member is eligible for (statutory, supplemental, etc)
 
@@ -492,7 +493,7 @@ Supporting you through life's biggest moments. GitLab offers comprehensive paren
 - Team members must have at least 26 weeks of continuous service with their employer and,
 - Meet the minimum earnings threshold  (Your average gross weekly earnings must be at least equal to the lower earnings limit, for April 2024-25, this is £123 per week.)
 - Available when baby admitted to hospital for 7+ days within first 28 days
-- Paid at statutory rate (Standard rate of £187.18/week or 90% of average weekly earnings, whichever is lower) with GitLab topping up to 100% salary
+- Paid at statutory rate (Standard rate of £194.32/week or 90% of average weekly earnings, whichever is lower) with GitLab topping up to 100% salary
 
 </details>
 
@@ -504,16 +505,41 @@ Supporting you through life's biggest moments. GitLab offers comprehensive paren
 
 </details>
 
+### Bereaved Partner's Paternity Leave (New from April 2026)
+
+<details markdown="1">
+<summary>Leave Entitlements</summary>
+
+- Available to all team members from their first day of employment
+- Applies when the team member's partner (the child's mother or primary adopter) dies within the first year of the child's life or adoption
+- Up to 52 weeks of employment-protected leave
+- Leave must be used to care for the child
+
+</details>
+
+<details markdown="1">
+<summary>How to Apply</summary>
+
+- If leave begins within 8 weeks of the bereavement, notice may be given orally
+- If leave begins after 8 weeks, one week's written notice is required
+- Contact leaves@gitlab.com as soon as reasonably practicable
+
+</details>
+
 ### Unpaid Parental Leave
 
-Team members who have been employed with GitLab for more than one year are eligible for up to 18 weeks of unpaid leave to look after their child's welfare.
+Effective 6 April 2026, eligibility for Unpaid Parental Leave starts from a team member's first day of employment. The previous requirement of one year of continuous service is abolished.
 
 <details markdown="1">
 <summary>Leave Entitlement</summary>
 
+- Team members are eligible for Unpaid Parental Leave from their first day of employment.
+- Up to 18 weeks of unpaid leave per child, to look after their child's welfare.
 - The entitlement is per child up to the age of 18, regardless of the person's employer.
 - The balance of unpaid parental leave carries over to each employer. For example, if someone has taken 10 weeks of unpaid parental leave with their previous employer, they would be entitled to 8 weeks of leave with their new employer.
 - Each parent can take up to 4 weeks each year per child, unless otherwise agreed with their employer.
+- Leave must be taken in blocks of weeks rather than individual days.
+- Team members must provide at least 21 days' notice.
 
 </details>
 
@@ -601,9 +627,11 @@ Support when you're unwell.
 <details markdown="1">
 <summary>Leave Entitlement</summary>
 
+Effective 6 April 2026, two significant changes apply to Statutory Sick Pay eligibility and payment.
+
+- All team members are eligible for SSP from their first day of employment. The previous Lower Earnings Limit (requiring team members to earn at least GBP 125 per week to qualify) is abolished.
 - Statutory Sick Pay for up to 28 weeks
-- First 3 days unpaid ("waiting days")
-- Runs concurrently with [GitLab PTO](/handbook/people-group/time-off-and-absence/time-off-types/)
+- Runs concurrently with [GitLab Sick Time](/handbook/people-group/time-off-and-absence/time-off-types/#sick-time)
 
 </details>
 
