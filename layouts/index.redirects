@@ -348,3 +348,6 @@ handbook/company/culture/inclusion/tmrg-gitlab-women/ /handbook/company/culture/
 /job-families/ /job-description-library/ 301
 /job-families/* /job-description-library/:splat 301
 /handbook/hiring/job-families/ /handbook/hiring/job-description-library/ 301
+
+# Moved MCP GraphQL to docs site, Contribute area - remove 2026-06-10
+/handbook/engineering/architecture/design-documents/mcp_graphql/_index.md https://docs.gitlab.com/development/duo_agent_platform/mcp/graphql_integration/ 301
