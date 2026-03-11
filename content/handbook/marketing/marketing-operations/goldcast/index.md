@@ -15,6 +15,11 @@ For questions about Goldcast, reach out to mktgops via our Slack channel
 
 All GitLab team members can find all 4 implementation training videos performed by Goldcast staff in [this folder](https://drive.google.com/drive/folders/0AHjp9Psp-iDuUk9PVA)
 
+## Goldcast Cheat Sheets
+
+- [Goldcast Staff Cheat Sheet](https://docs.google.com/document/d/19hIWrexoTS00Vzt_hzi8fwps9jtT5tKPS24m7R_O4oU/edit?usp=sharing)
+- [Goldcast Speaker Cheat Sheet](https://docs.google.com/document/d/1QRJcJ5bmxUSg5HL8RrisH8v4Ue4AxEwACqOhMJP23Gc/edit?tab=t.0#heading=h.3qwoh6fsuka9)
+
 ## Goldcast Video Tutorials
 
 Please consider the lessons below as additional resources. As a starting point, please refer to the implementation training videos performed by Goldcast staff for the GitLab team.
@@ -1012,7 +1017,7 @@ Goldcast has been outfitted with localized and branded event templates for 7 add
 - Spanish (Spain)
 - French
 - German
-- Portuguese
+- Portuguese (Brazilian and European)
 - Italian
 - Japanese
 - Korean
@@ -1175,64 +1180,6 @@ _Best Practice_
 - Monitor individual event performance within series
 - Coordinate with MktgOps for complex series registration workflow
 
-## Content Lab
-
-Content Lab is an AI-powered feature that allows users to generate creative assets based on the content from either our webcasts broadcast within Goldcast or videos loaded into the platform.
-
-### Content
-
-Goldcast can generate several types of content, including:
-
-- [Video Clips](https://help.goldcast.io/en_US/repurpose-videos/23454045266331-how-to-convert-long-form-video-into-short-clips)
-- [Social Media Posts](https://help.goldcast.io/en_US/repurpose-videos/25819827162139-content-lab-create-social-posts-from-your-video)
-- [Blog Posts](https://help.goldcast.io/en_US/repurpose-videos/23455350664731-Content-Lab-Create-Blogs-From-Your-Video)
-- [Emails](https://help.goldcast.io/en_US/repurpose-videos/25819815879067-content-lab-create-emails-from-your-video)
-- [Bullet-pointed "Takeaways"](https://help.goldcast.io/en_US/repurpose-videos/25884269906459-Content-Lab-Create-Takeaway-Posts-From-Your-Video)
-- [Custom text posts](https://help.goldcast.io/en_US/repurpose-videos/25884485175579-Content-Lab-Create-Custom-Text-Posts-From-Your-Video)
-
-### Brand Kit
-
-All generated content uses what is called a "brand kit," which directs all generated assets to fit GitLab's branding. The following are brand guidelines that can be set within [Brand Kit](https://help.goldcast.io/en_US/brand-kit-settings/23455342212891-how-to-add-elements-to-your-brand-kit):
-
-- [**Voice Profile**](https://help.goldcast.io/en_US/brand-kit-settings/add-voice-profile): An AI narrator, which can be set to have a specific style of speech. We can either add Brand Guidelines (including a description of our voice and tone, a PDF with a maximum size limit of 30 MB) or we can paste sample copy that represents our voice and tone (maximum permitted character limit: 10,000 characters).
-- **Color**: The GitLab shades of purple (`#7759c2`) and orange (`#fc6d26`) have been pre-selected.
-- **Font**: GitLab's branded font has been pre-loaded.
-- **Template background**: Clips will feature one of the images loaded here. To start, 3 have been pre-loaded, and if more are desired, please open an issue with the Branding team.
-- **Intro/Outro Video**: Short branded intro/outro videos to use at the beginning and end of our clips. We do not have any pre-loaded options there.
-
-All generated content made within Content Lab can be exported for use outside of the platform.
-
-### Video editing
-
-You can edit your video recordings within Content Lab without downloading and uploading recordings or using any other 3rd party tools for editing. In order to make any changes, you need to open your existing video or event recording, and navigate to the Recording tab on the left side.
-
-#### What you can do with your videos
-
-1. Trim your video (Adjust the timeline markers to modify the start and end points of your video)
-2. Remove video segments (select the text and click the Delete button in the pop-up menu). You can easily restore the deleted segment by selecting the deleted portion in the transcript and clicking "Restore" in the pop-up menu.
-3. Add templates (more about [Templates](https://help.goldcast.io/video-editing/23461102108315-how-to-create-and-use-templates))
-4. Change video layout (Available options: 16:9; 1:1; 9:16)
-5. Customize captions (you can turn them on/off, change position, and also customize caption style)
-6. Add background
-7. Add an intro and outro
-8. Correct captions
-9. Hide in captions (This only hides words/text in the captions, but it isn't removed from the video)
-
-#### What else you can do with videos in Goldcast
-
-- You can automatically chapterize your videos to segment long-form videos into well-defined sections. You can manually create new chapters, delete AI-generated chapters, or rename them.
-- You can delete dead space (any part of a recording where there is silence, no movement, or irrelevant content) from your recordings.
-- Goldcast supports video transcription and editing for French, German, Spanish, Italian, Portuguese, and Dutch languages. Please note that videos must be recorded or uploaded in one of the languages above.
-
-More about video editing you can find [here](https://help.goldcast.io/en_US/video-editing).
-
-## Requesting new creative assets
-
-Goldcast supplies guidelines for creative assets on two different pages:
-
-- [Image and Video Specifications for Goldcast Events](https://help.goldcast.io/design/4406894301979-goldcast-design-specifications)
-- [Event Look & Feel: Branding your event](https://help.goldcast.io/design/16695909382427-event-look-feel-branding-your-event-#list-of-specs-and-assets-30)
-
 ## Analytics and Reporting
 
 ### Overview
@@ -1285,3 +1232,95 @@ _Report URLs Not Working_
 
 - Confirm password is correct
 - Verify URL was copied completely
+
+## Content Lab
+
+Content Lab is an AI-powered feature that allows users to generate creative assets based on the content from either our webcasts broadcast within Goldcast or videos loaded into the platform. Once a video is processed, Content Lab automatically generates short video clips, social posts, blog posts, follow-up emails, key takeaways.
+
+_Since Goldcast's UI evolves frequently, this section covers the high-level concepts and links directly to Goldcast's official documentation for step-by-step instructions. If you have any issues, please reach out to Marketing Operations team (Slack: #mrktgops)_
+
+### Content Lab Pilot
+
+Before expanding Content Lab access across teams, GitLab is running a pilot program with a designated group of content creators. The pilot has three main goals:
+
+- Evaluate the tool's value — determine whether Content Lab is worth scaling to other teams based on real usage and outcomes
+- Build internal expertise — develop a solid understanding of how to use Content Lab effectively and how it can be incorporated into different team workflows
+- Unlock more content independently — find ways to repurpose existing content, re-engage audiences after events are over, and generate assets without relying on external stakeholders or third-party production resources
+
+Pilot members will have dedicated Content Lab seats and will be responsible for testing use cases. The Marketing Operations team will document learnings and share recommendations on broader adoption.
+
+If you are interested in learning more about it, please reach out to #mktgops Slack channel. 
+
+### Accessing Content Lab
+
+Content Lab is included in GitLab's Goldcast plan. If you are an existing Goldcast user, you can access it by clicking Content Lab in the left sidebar of Goldcast dasboard. 
+
+For detailed setup instructions, refer to Goldcast's official guides:
+
+- [Content Lab Quick Start Guide – For Existing Goldcast Users](https://help.goldcast.io/content-lab-home/18803296965787-quick-start-guide-for-existing-goldcast-users)
+- [Content Lab Quick Start Guide – For New Users](https://help.goldcast.io/content-lab-home/23453390448667-quick-start-guide-for-new-users)
+
+If you need access and don't currently have it, request Goldcast access via Lumos. 
+
+_Please note: We have a limited number of Content Lab seats. Access is granted based on your use case and work goals, so please describe these clearly in your access request._
+
+- [Video Clips](https://help.goldcast.io/en_US/repurpose-videos/23454045266331-how-to-convert-long-form-video-into-short-clips)
+- [Social Media Posts](https://help.goldcast.io/en_US/repurpose-videos/25819827162139-content-lab-create-social-posts-from-your-video)
+- [Blog Posts](https://help.goldcast.io/en_US/repurpose-videos/23455350664731-Content-Lab-Create-Blogs-From-Your-Video)
+- [Emails](https://help.goldcast.io/en_US/repurpose-videos/25819815879067-content-lab-create-emails-from-your-video)
+- [Bullet-pointed "Takeaways"](https://help.goldcast.io/en_US/repurpose-videos/25884269906459-Content-Lab-Create-Takeaway-Posts-From-Your-Video)
+- [Custom text posts](https://help.goldcast.io/en_US/repurpose-videos/25884485175579-Content-Lab-Create-Custom-Text-Posts-From-Your-Video)
+
+### Importing Videos (external recordings)
+
+You can bring video into Content Lab in two ways: by pasting a video link or by uploading a local file. Once processing is complete, Content Lab automatically generates an initial set of assets for you to work with.
+
+See Goldcast's guide: [How to Upload Videos](https://help.goldcast.io/content-lab-home/22150143391131-how-to-upload-videos)
+
+### What Content Lab Can Generate
+
+After a video is imported or you select one of the recordings already available in Goldcast, you can create the following asset types from the left panel in Content Lab:
+
+- [Short video clips](https://help.goldcast.io/repurpose-videos/23454045266331-how-to-convert-long-form-video-into-short-clips) — AI-detected highlights from the recording, or manually generated by highlighting a specific part of the transcript
+- [Social posts](https://help.goldcast.io/repurpose-videos/25819827162139-content-lab-create-social-posts-from-your-video) — social media posts with hashtags and short video
+- [Blog posts](https://help.goldcast.io/repurpose-videos/23455350664731-Content-Lab-Create-Blogs-From-Your-Video) — long-form content combining text and video
+- [Emails](https://help.goldcast.io/repurpose-videos/25819815879067-content-lab-create-emails-from-your-video) — follow-up or nurture email copy
+- [Takeaways](https://help.goldcast.io/repurpose-videos/25884269906459-Content-Lab-Create-Takeaway-Posts-From-Your-Video) — key points and summaries from the video
+- [Custom text posts](https://help.goldcast.io/repurpose-videos/25884485175579-Content-Lab-Create-Custom-Text-Posts-From-Your-Video) — flexible text output for other use cases (e.g. presentation intro)
+
+### Brand Kit
+
+Content Lab supports a brand kit so that all generated assets are consistent with GitLab's visual identity. The brand kit can include a voice profile, brand colors, fonts, template backgrounds, and intro/outro clips.
+
+For reference, see Goldcast's brand kit documentation linked from: [Content Lab 101 – Set up your brand kit](https://help.goldcast.io/content-lab-101#set-up-your-brand-kit-5)
+
+- [**Voice Profile**](https://help.goldcast.io/en_US/brand-kit-settings/add-voice-profile): An AI narrator, which can be set to have a specific style of speech. We can either add Brand Guidelines (including a description of our voice and tone, a PDF with a maximum size limit of 30 MB) or we can paste sample copy that represents our voice and tone (maximum permitted character limit: 10,000 characters).
+- **Color**: The GitLab shades of purple (`#7759c2`) and orange (`#fc6d26`) have been pre-selected.
+- **Font**: GitLab's branded font has been pre-loaded.
+- **Template background**: Clips will feature one of the images loaded here. To start, 3 have been pre-loaded, and if more are desired, please open an issue with the Branding team.
+- **Intro/Outro Video**: Short branded intro/outro videos to use at the beginning and end of our clips. We do not have any pre-loaded options there.
+
+GitLab's brand voice | colours | font | style guidles can be found [here](https://design.gitlab.com/brand-messaging/brand-voice/). 
+
+### AI Search
+
+Content Lab includes an AI-powered search that scans your entire video library by topic or theme and surfaces relevant clips and social posts. 
+
+Learn more: [How to use AI Search](https://help.goldcast.io/beta-features/cl-ai-search)
+
+### Editing and Exporting Assets
+
+Content Lab includes a built-in video editor that lets you adjust clips within Goldcast. Common edits include trimming, adding captions (changing them, translating them), changing aspect ratios, and adding intros/outros.
+
+Once an asset is ready, it can be shared via a link or downloaded directly.
+
+[How to Edit Video Clips](https://help.goldcast.io/content-lab-home/content-lab-how-to-edit-clips)
+[How to Share Video Clips](https://help.goldcast.io/content-lab-home/24872742775067-content-lab-how-to-share-video-clips)
+[How to Download Video Clips](https://help.goldcast.io/content-lab-home/23453566215323-how-to-download-video-clips)
+
+## Requesting new creative assets
+
+Goldcast supplies guidelines for creative assets on two different pages:
+
+- [Image and Video Specifications for Goldcast Events](https://help.goldcast.io/design/4406894301979-goldcast-design-specifications)
+- [Event Look & Feel: Branding your event](https://help.goldcast.io/design/16695909382427-event-look-feel-branding-your-event-#list-of-specs-and-assets-30)
