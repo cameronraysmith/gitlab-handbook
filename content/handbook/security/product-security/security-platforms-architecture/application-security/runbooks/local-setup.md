@@ -19,46 +19,18 @@ When evaluating security issues or MRs, it can be useful to have a way to reprod
 
 ## Enable GitLab Duo in GDK
 
-Prerequisites:
+ Follow the official wiki below to configure your local GDK with a local instance of Duo.
 
-- Working GDK intall
-- GCP console access. Log in to [gcp console](https://console.cloud.google.com) if you have access to `ai-enablement-dev-69497ba7` project. If access is needed, submit an AR with [this](https://gitlab.com/gitlab-com/gl-security/corp/infra/issue-tracker/-/issues/new?issuable_template=gcp_group_account_iam_update_request)
-- gcloud CLI is installed. Run `glcoud init` to setup the default configuration and choose the `ai-enablement-dev-69497ba7` as the cloud project to use. Instructions on how to install gcloud CLI can be found [here](https://docs.cloud.google.com/sdk/docs/install-sdk).
-- Anthropic license key. Submit an access request here using the `Anthropic_Console_Access_Request`. Only the Dev environment should be required. [This link](https://gitlab.com/gitlab-com/team-member-epics/access-requests/-/issues/new?description_template=Anthropic_Console_Access_Request) should start a new issue with the template applied.
-- Search for Fireworks license key from 1password.
+1. Set up and configure Duo in your local GDK following instructions [here](https://gitlab-org.gitlab.io/gitlab-development-kit/howto/ai/#prerequisites)
+2. Verify your set up following instructions [here](https://gitlab-org.gitlab.io/gitlab-development-kit/howto/ai/#verify-your-setup).
 
-## Setting up GitLab AI development environment
-
-Following is a summary of how to configure [GitLab AI Gateway](https://gitlab.com/gitlab-org/gitlab-development-kit/-/blob/main/doc/howto/gitlab_ai_gateway.md) and [Duo Agent Platform](https://gitlab.com/gitlab-org/gitlab-development-kit/-/blob/main/doc/howto/duo_agent_platform.md):
-
-- In the GDK folder, run `gdk rake setup_ai_development`.
-
-The prompts are:
-
-1. **Enter your Anthropic API key**: The key will be used to authenticate requests to Anthropic's AI services and is essential for accessing their API and AI models.
-1. **Enter your Fireworks API key**: The key will be used to authenticate requests to Fireworks's API services. The key is available in 1Password, in the Engineering or Security folder, under the name (Fireworks development key).
-1. **Set additional environment variables for debugging**: This will set additional environment variables that provide more detailed logs and information, useful for troubleshooting and development.
-1. **Enable hot reload**: This will enable hot reloading, which allows the application to update in real-time as you make code changes, without requiring a full restart.
-1. It will add a GitLab Runner with the `gitlab--duo` tag so that it will run jobs for Remote Flows.
-
-After setup completes, services will be automatically restarted.
-
-**Verification:**
-
-- Login with the admin user and you should see a new group named `gitlab-duo` at `http://localhost:3000/gitlab-duo`.
-- Add users to this group to get access to AI features at `http://localhost:3000/groups/gitlab-duo/-/group_members`.
-
-**Note**: For testing with multiple users, after inviting a user to the GitLab Duo group, go to **Settings > GitLab Duo > Assign seats** and enable "GitLab Duo Enterprise" for that user
-
-![seat_utilization](/images/security/product-security/appsec/1_seat_utilization.png)
-
-Confirm it's working by navigating to `http://<your-gdk-url>/help/instance_configuration#ai_gateway_url` and looking for `AI Gateway URL: http://127.0.0.1:5052`. For debugging, use `gdk tail gitlab-ai-gateway` to view debug messages and AI responses.
+The Addtional Resources section [here](https://gitlab-org.gitlab.io/gitlab-development-kit/howto/ai/#additional-resources) provides documentation for troubleshooting.
 
 ## Enable Duo with VS code
 
 1. With a user that has access to the AI features, create a PAT with API access
 1. Download and install [VS code](https://code.visualstudio.com/)
-1. From Extensions install GitLab Workflow
+1. From Extensions install GitLab 
 1. Configure a [VS code profile](https://code.visualstudio.com/docs/configure/profiles) for GDK go to Code > Settings > Profiles > New Profile
 1. In VS code, open the Command Palette (Command + Shift + P) and select "GitLab: Validate GitLab Accounts" to switch to your GDK account. PAT should be added here.
 1. GitLab Agent should be added on left tool bar
