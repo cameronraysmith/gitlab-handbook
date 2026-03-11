@@ -545,10 +545,9 @@ Onboarding and offboarding support is available via [Lumos](/handbook/security/c
 
 #### Boundless Support
 
-For new swag inquiries, portal/storefront/admin site support, or general questions, please email both:
+For new swag inquiries, portal/storefront/admin site support, or general questions, please email:
 
 Savanah Alpert - salpert@boundlessnetwork.com  
-Joyce Ordiz - jordiz@boundlessnetwork.com  
 
 For urgent requests, please see additional options listed in the [FAQ section](https://gitlab.branded.shop/faq) of the Boundless storefront.
 
