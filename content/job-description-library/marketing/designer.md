@@ -7,9 +7,9 @@ As a designer for GitLab you would be responsible for creating and maintaining o
 
 ## Junior Designer
 
-### Job Grade
+### Job Level
 
-The Junior Designer is a [grade 5](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The Junior Designer is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 ### Responsibilities
 
@@ -22,9 +22,9 @@ The Junior Designer is a [grade 5](/handbook/total-rewards/compensation/compensa
 
 ## Intermediate Designer
 
-### Job Grade
+### Job Level
 
-The Intermediate Designer is a [grade 6](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The Intermediate Designer is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 ### Responsibilities
 

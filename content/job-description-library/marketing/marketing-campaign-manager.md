@@ -9,9 +9,9 @@ summary: " "
 
 The Marketing Campaign Coordinator (Associate) reports to Manager, Marketing Campaigns.
 
-#### Marketing Campaign Coordinator (Associate) Job Grade
+#### Marketing Campaign Coordinator (Associate) Job Level
 
-The Marketing Campaign Coordinator (Associate) is a [grade 5](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The Marketing Campaign Coordinator (Associate) is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 #### Marketing Campaign Coordinator (Associate) Responsibilities
 
@@ -40,9 +40,9 @@ The Marketing Campaign Coordinator (Associate) is a [grade 5](/handbook/total-re
 - Familiarity with GitLab and Git, or a readiness to learn their usage.
 - You share our values, and work in accordance with those values.
 
-#### Marketing Campaign Manager (Intermediate) Job Grade
+#### Marketing Campaign Manager (Intermediate) Job Level
 
-The Marketing Campaign Manager (Intermediate) is a [grade 6](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The Marketing Campaign Manager (Intermediate) is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 #### Marketing Campaign Manager (Intermediate) Responsibilities
 
@@ -79,9 +79,9 @@ The Marketing Campaign Manager (Intermediate) is a [grade 6](/handbook/total-rew
 
 The Senior Marketing Campaign Manager reports to Manager, Marketing Campaigns.
 
-#### Senior Marketing Campaign Manager Job Grade
+#### Senior Marketing Campaign Manager Job Level
 
-The Senior Marketing Campaign Manager is a [grade 7](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The Senior Marketing Campaign Manager is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 #### Senior Marketing Campaign Manager Responsibilities
 
@@ -102,9 +102,9 @@ The Senior Marketing Campaign Manager is a [grade 7](/handbook/total-rewards/com
 
 The Staff Marketing Campaign Manager reports to Manager, Marketing Campaigns.
 
-#### Staff Marketing Campaign Manager Job Grade
+#### Staff Marketing Campaign Manager Job Level
 
-The Staff Marketing Campaign Manager is a [grade 8](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The Staff Marketing Campaign Manager is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 #### Staff Marketing Campaign Manager Responsibilities
 
@@ -127,9 +127,9 @@ The Staff Marketing Campaign Manager is a [grade 8](/handbook/total-rewards/comp
 
 The Manager, Marketing Campaigns reports to Senior Manager, Campaigns, ABM & Lifecycle.
 
-#### Manager, Marketing Campaigns Job Grade
+#### Manager, Marketing Campaigns Job Level
 
-The Manager, Marketing Campaigns is a [grade 8](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The Manager, Marketing Campaigns is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 #### Manager, Marketing Campaigns Responsibilities
 
@@ -160,9 +160,9 @@ The Manager, Marketing Campaigns is a [grade 8](/handbook/total-rewards/compensa
 
 The Senior Manager, Marketing Campaigns reports to VP of Integrated Marketing.
 
-#### Senior Manager, Marketing Campaigns Job Grade
+#### Senior Manager, Marketing Campaigns Job Level
 
-The Senior Manager, Marketing Campaigns is a [grade 9](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The Senior Manager, Marketing Campaigns is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 #### Senior Manager, Marketing Campaigns Responsibilities
 

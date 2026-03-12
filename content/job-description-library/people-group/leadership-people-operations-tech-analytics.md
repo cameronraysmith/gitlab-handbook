@@ -8,9 +8,9 @@ title: Leadership People Operations, Technology, Analytics, TMR, & Risk
 
 The Director, People Tools and Technology reports to VP, People Operations.
 
-#### Director, People Technology Job Grade
+#### Director, People Technology Job Level
 
-The Director, People Group Tools and Technology is [Job Grade 10](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The Director, People Group Tools and Technology is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 #### Director, People Technology Responsibilities
 
@@ -63,7 +63,7 @@ The Sr. Director, People Technology reports to VP, People Operations.
 
 #### Sr. Director, People Technology
 
-The Sr. Director, People Technology is [Job Grade 11](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The Sr. Director, People Technology is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 #### Sr. Director, People Technology Responsibilities
 
@@ -115,9 +115,9 @@ The next step is to move to VP, People Operations.
 
 The Director, Risk and Resilience reports to VP, People Operations.
 
-#### Director, Risk and Resilience Job Grade
+#### Director, Risk and Resilience Job Level
 
-The Director, Risk and Resilience is [Job Grade 10](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The Director, Risk and Resilience is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 #### Director, Risk and Resilience Responsibilities
 
@@ -165,9 +165,9 @@ The next step is to move to VP, People Operations.
 
 The VP, People Operations, Technology & Analytics reports to the [Chief People Officer](/job-description-library/people-group/chief-people-officer/).
 
-#### VP People Operations, Technology & Team Member Relations Job Grade
+#### VP People Operations, Technology & Team Member Relations Job Level
 
-The VP, People Operations, Technology & Team Member Relations is a [grade 12](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The VP, People Operations, Technology & Team Member Relations is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 #### VP People Operations, Technology & Team Member Relations Responsibilities
 

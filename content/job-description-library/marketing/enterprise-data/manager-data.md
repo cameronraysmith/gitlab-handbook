@@ -12,9 +12,9 @@ The Manager, Data reports to the [Director/Senior Director, Data and Analytics](
 
 The Manager, Data may report to the [Senior Manager, Data](/job-description-library/marketing/enterprise-data/manager-data/#senior-manager-data) or to the [Director/Senior Director, Data and Analytics](/job-description-library/marketing/enterprise-data/data-and-insights-executive/#director-data-and-insights).
 
-#### Job Grade
+#### Job Level
 
-The Manager, Data is a [grade 8](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The Manager, Data is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 #### Responsibilities
 
@@ -56,9 +56,9 @@ The Manager, Data is a [grade 8](/handbook/total-rewards/compensation/compensati
 
 ### Senior Manager, Data
 
-#### Senior Manager, Data Job Grade
+#### Senior Manager, Data Job Level
 
-The Senior Manager, Data is a [grade 9](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The Senior Manager, Data is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 #### Senior Manager, Data Responsibilities
 

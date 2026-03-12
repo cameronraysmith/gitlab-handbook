@@ -10,9 +10,9 @@ The Business Systems Architect job family works on custom APEX and Visualforce s
 
 The Business Systems Architect (Intermediate) reports to the [Director, Sales Systems](/job-description-library/sales/senior-manager-sales-systems/#director-sales-systems)
 
-#### Business Systems Architect (Intermediate) Job Grade
+#### Business Systems Architect (Intermediate) Job Level
 
-The Business Systems Architect (Intermediate) is a [grade 7](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The Business Systems Architect (Intermediate) is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 #### Business Systems Architect (Intermediate) Responsibilities
 

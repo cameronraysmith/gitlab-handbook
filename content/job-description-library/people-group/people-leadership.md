@@ -4,9 +4,9 @@ title: "Talent Leadership"
 
 ## Senior Director, People Strategy & Engagement
 
-### Job Grade
+### Job Level
 
-The Senior Director, People Strategy & Engagement is a [grade 11](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The Senior Director, People Strategy & Engagement is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 ## Sr Director, People Strategy & Engagement Responsibilities
 
@@ -32,9 +32,9 @@ The Senior Director, People Strategy & Engagement is a [grade 11](/handbook/tota
 
 ## VP, People
 
-### Job Grade
+### Job Level
 
-The VP, People is a [grade 12](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The VP, People is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 ## Responsibilities
 

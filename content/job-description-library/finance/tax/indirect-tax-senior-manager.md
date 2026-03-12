@@ -6,9 +6,9 @@ title: "Indirect Tax Senior Manager"
 
 The Indirect Tax Senior Manager reports to the Sr. Director, Multinational Tax.
 
-## Indirect Tax Senior Manager Job Grade
+## Indirect Tax Senior Manager Job Level
 
-The Multinational Tax Manager (non-US) is a [grade 9](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The Multinational Tax Manager (non-US) is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 ## Indirect Tax Senior Manager Responsibilities
 

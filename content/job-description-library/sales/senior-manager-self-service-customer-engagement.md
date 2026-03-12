@@ -14,9 +14,9 @@ The Senior Manager, Self-Service Customer Engagement reports to the Director, Se
 
 The Senior Manager, Self-Service Sales report so the Director, Title.
 
-#### Senior Manager, Self-Service Sales Job Grade
+#### Senior Manager, Self-Service Sales Job Level
 
-The Senior Manager, Self-Service Sales is a [grade 9](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The Senior Manager, Self-Service Sales is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 #### Senior Manager, Self-Service Sales Responsibilities
 

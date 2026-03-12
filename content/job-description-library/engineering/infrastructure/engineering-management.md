@@ -7,9 +7,9 @@ title: "Engineering Management - Infrastructure"
 The Manager, Infrastructure has a primary focus on hiring and building a world-class team, and putting them in the optimal position to succeed.
 They need to be familiar with GitLab's underlying technologies and processes to be able to support their teams growth, as well as be the final conclusive vote in cases where the team is blocked on a path forward. They must also efficiently coordinate across departments to accomplish collaborative goals. More on [Leadership at GitLab in our handbook](/handbook/leadership/#managers-of-one).
 
-### Job Grade
+### Job Level
 
-The Manager, Infrastructure is a [grade 8](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The Manager, Infrastructure is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 ### Responsibilities
 
@@ -117,9 +117,9 @@ This role collaborates most frequently with the SREs on their team as well as pe
 The Senior Engineering Manager, Platform manages multiple teams within the Infrastructure Platform Section specialty, who work on GitLab.com and contribute to our on-premise product.
 They are capable of managing multiple teams within a specialty, and their projects at the same time. They are expert recruiters of both engineers and managers. They also grow the existing talent on their teams. This is an influential role and models the behaviors we want to see in our teams and holds others accountable when necessary. They create the collaborative and productive environment in which managers, reliability, backend and frontend engineers do their work and succeed.
 
-#### Senior Engineering Manager, Infrastructure (Platform) Job Grade
+#### Senior Engineering Manager, Infrastructure (Platform) Job Level
 
-The Senior Engineering Manager, Infrastructure is a [grade 9](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The Senior Engineering Manager, Infrastructure is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 #### Senior Engineering Manager, Infrastructure (Platform) Responsibilities
 
@@ -145,9 +145,9 @@ Senior Engineering Manager, Infrastructure nice-to-have requirements extend thos
 
 The Director, Infrastructure (Reliability) manages the Engineering Reliability teams within the Infrastructure Department. These teams work on GitLab.com and also contribute to our core product. They are capable of managing multiple teams and guiding a portfolio of projects to successful outcomes. They are expert recruiters of Database Reliability Engineers, Site Reliability Engineers and Engineering Managers. They understand how to assess team capabilities and grow the existing talent on their teams. They possess a vision for successful reliability engineering and are advocates for supporting practices and technology. This role is a senior influencer who models the behaviors we want to see in our teams and contributes to great results.
 
-#### Director, Infrastructure Job Grade
+#### Director, Infrastructure Job Level
 
-The Director, Infrastructure is a [grade 10](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The Director, Infrastructure is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 #### Director, Infrastructure Responsibilities
 
@@ -188,9 +188,9 @@ Director, Infrastructure nice-to-haves extend those of [Director, Engineering](/
 
 The Senior Director, Infrastructure leads one or more compartments within Infrastructure. They are experienced with operating large and growing organizations through change and building effective teams of leaders to deliver on higher level company results. They are effective in achieving long-term results by establishing clear vision and appropriate performance indicators. Those in a Senior Director, Infrastructure role will identify iterations of organizational structure which support GitLab growth targets and optimal evolution in our DevOps effectiveness. This role is a senior influencer who models the behaviors we want to see in our teams and contributes to great results.
 
-#### Senior Director, Infrastructure Job Grade
+#### Senior Director, Infrastructure Job Level
 
-The Senior Director, Infrastructure is a [grade 11](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The Senior Director, Infrastructure is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 #### Senior Director, Infrastructure Responsibilities
 
@@ -226,9 +226,9 @@ Director, Infrastructure requirements extend those of [Director, Engineering](/j
 
 The VP of Infrastructure manages multiple teams that work on GitLab.com and contribute to our on-premise product. They see their teams as their products. They are capable of managing multiple teams and projects at the same time. They are expert recruiters of DBREs, SREs, Backend and Frontend Engineers, and managers. They can also grow the existing talent on their teams. Like all GitLab Engineering Directors, this role is a senior influencer that models the behaviors we want to see in our teams and holds others accountable when necessary. And they create the collaborative and productive environment in which SREs and SRE managers do their work and succeed.
 
-#### VP of Infrastructure Job Grade
+#### VP of Infrastructure Job Level
 
-The VP of Infrastructure is a [grade 12](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The VP of Infrastructure is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 #### VP of Infrastructure Responsibilities
 

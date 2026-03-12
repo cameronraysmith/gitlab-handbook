@@ -10,9 +10,9 @@ The Director, Business Technology Operations Job Family leads a team of a highly
 
 The Director, Business Technology reports to the [Sr. Director, Business Technology Operations](/job-description-library/finance/director-bt-operations/#sr-director-it-operations)
 
-#### Director, Business Technology Operations Job Grade
+#### Director, Business Technology Operations Job Level
 
-The Director, Business Technology Operations is a [level 10](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The Director, Business Technology Operations is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 #### Director, Business Technology Operations Responsibilities
 
@@ -53,9 +53,9 @@ The Director, Business Technology Operations is a [level 10](/handbook/total-rew
 
 The Sr. Director, IT Operations reports to the [VP, Information Technology](/job-description-library/finance/information-technology/vp-information-technology/)
 
-#### Sr. Director, IT Operations Job Grade
+#### Sr. Director, IT Operations Job Level
 
-The Sr. Director, IT Operations is a [level 11](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The Sr. Director, IT Operations is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 #### Sr. Director, IT Operations Responsibilities
 

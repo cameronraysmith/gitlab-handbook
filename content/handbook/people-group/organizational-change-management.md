@@ -37,7 +37,7 @@ At GitLab, there are many use cases for applying our change management framework
 - Adoption of new technology that all team members will use (e.g., new systems, tools, or platforms)
 - Implementing new processes (e.g., succession planning, performance management updates)
 - Rolling out organization-wide programs (e.g., 360 reviews for all team members)
-- Updating total rewards policies (e.g., compensation calculator changes, benefits plan iterations)
+- Updating total rewards policies (e.g., benefits plan iterations)
 - Changing significant policies that impact daily work
 - Implementing new systems or tools that may be seen as contentious
 - Strategic initiative rollouts

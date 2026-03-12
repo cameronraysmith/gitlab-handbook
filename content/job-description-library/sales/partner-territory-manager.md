@@ -6,22 +6,22 @@ To meet evolving customer needs and to continue GitLab's growth, partners are an
 
 ## Levels
 
-| Role | Grade |
+| Role | Level |
 | -- | - |
-| [Associate Partner Territory Manager](#associate-partner-territory-manager) | [Grade 5](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades) |
-| [Partner Territory Manager](#partner-territory-manager-intermediate) | [Grade 6](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades) |
-| [Senior Partner Territory Manager](#senior-partner-territory-manager) | [Grade 7](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades) |
-| [Staff Partner Territory Manager](#staff-partner-territory-manager) | [Grade 8](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades) |
-| [Senior Manager, Partner Territory Management](#senior-manager-partner-territory-management) | [Grade 9](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades) |
-| [Director, Partner Territory Management](#director-partner-territory-management) | [Grade 10](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades) |
+| [Associate Partner Territory Manager](#associate-partner-territory-manager) | [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) |
+| [Partner Territory Manager](#partner-territory-manager-intermediate) | [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) |
+| [Senior Partner Territory Manager](#senior-partner-territory-manager) | [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) |
+| [Staff Partner Territory Manager](#staff-partner-territory-manager) | [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) |
+| [Senior Manager, Partner Territory Management](#senior-manager-partner-territory-management) | [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) |
+| [Director, Partner Territory Management](#director-partner-territory-management) | [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) |
 
 ### Associate Partner Territory Manager
 
 The Associate Partner Territory Manager reports to the Director, Partner Territory Managers for their region.
 
-#### Job Grade
+#### Job Level
 
-The Associate Partner Territory Manager is a [Grade 5] ({{% ref "compensation-calculator#gitlab-job-grades" %}}).
+The Associate Partner Territory Manager is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 #### Associate Responsibilities
 
@@ -102,9 +102,9 @@ The Associate Partner Territory Manager is responsible for the following with si
 
 The Partner Territory Manager (Intermediate) reports to the Director, Partner Territory Management for their region.
 
-#### Job Grade
+#### Job Level
 
-The Partner Territory Manager (intermediate) is a [grade 6](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The Partner Territory Manager (intermediate) is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 #### Intermediate Responsibilities
 
@@ -199,9 +199,9 @@ The Partner Territory Manager (intermediate) is a [grade 6](/handbook/total-rewa
 
 The Senior Partner Territory Manager reports to the Director, Partner Territory Managers for their region.{add the reporting position and link to the job family or heading (if on the same page)}.
 
-#### Job Grade
+#### Job Level
 
-The Senior Partner Territory Manager is a [grade 7](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The Senior Partner Territory Manager is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 #### Senior Responsibilities
 
@@ -304,9 +304,9 @@ The Senior Partner Territory Manager is responsible for the following with occas
 
 The Staff Partner Territory Manager reports to the {add the reporting position and link to the job family or heading (if on the same page)}.
 
-#### Job Grade
+#### Job Level
 
-The Staff Partner Territory Manager is a [grade 9](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The Staff Partner Territory Manager is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 #### Staff Responsibilities
 
@@ -409,9 +409,9 @@ Effective communicator with good interpersonal skills and an ability to build st
 
 The Senior Manager, Partner Territory Management typically reports to the Vice President, Partner Sales.
 
-#### Job Grade
+#### Job Level
 
-The Senior Manager, Partner Territory Management is a [grade 9] (/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The Senior Manager, Partner Territory Management is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 #### Senior Manager Responsibilities
 
@@ -500,9 +500,9 @@ The Senior Manager, Partner Territory Management is a [grade 9] (/handbook/total
 
 The Director, Partner Territory Management typically reports to the Vice President, Partner Sales.
 
-#### Job Grade
+#### Job Level
 
-The {add the role name} is a [grade 10](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The {add the role name} is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 #### Director Responsibilities
 

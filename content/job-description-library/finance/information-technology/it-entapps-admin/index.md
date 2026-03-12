@@ -8,7 +8,7 @@ The IT Enterprise Applications Administrator job family is responsible for the i
 
 ## Associate IT Enterprise Applications Administrator
 
-Associate IT Enterprise Applications Administrator is a [grade 5](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades) and reports to the IT Manager, Enterprise Applications.
+Associate IT Enterprise Applications Administrator is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource and reports to the IT Manager, Enterprise Applications.
 
 ### Associate IT Enterprise Applications Administrator Responsibilities
 
@@ -36,7 +36,7 @@ Associate IT Enterprise Applications Administrator is a [grade 5](/handbook/tota
 
 ## IT Enterprise Applications Administrator
 
-IT Enterprise Applications Administrator is a [grade 6](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades) and reports to TO BE ADDED.
+IT Enterprise Applications Administrator is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 ### IT Enterprise Applications Administrator Responsibilities
 
@@ -64,7 +64,7 @@ IT Enterprise Applications Administrator is a [grade 6](/handbook/total-rewards/
 
 ## Senior IT Enterprise Applications Administrator
 
-Senior IT Enterprise Applications Administrator is a [grade 7](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades) and reports to the IT Manager, Enterprise Applications.
+Senior IT Enterprise Applications Administrator is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource and reports to the IT Manager, Enterprise Applications.
 
 ### Senior IT Enterprise Applications Administrator Responsibilities
 
@@ -86,7 +86,7 @@ Extends the IT Enterprise Applications Administrator requirements:
 
 ## Staff IT Enterprise Applications Administrator
 
-Staff IT Enterprise Applications Administrator is a [grade 8](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades) and reports to the IT Manager, Enterprise Applications.
+Staff IT Enterprise Applications Administrator is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource and reports to the IT Manager, Enterprise Applications.
 
 ### Staff IT Enterprise Applications Administrator Responsibilities
 

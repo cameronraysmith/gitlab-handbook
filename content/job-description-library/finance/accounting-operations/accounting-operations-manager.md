@@ -7,9 +7,9 @@ The Manager, Accounting Operations  helps drive operational improvements within 
 
 ## Manager, Accounting Operations
 
-### Job Grade
+### Job Level
 
-The Manager, Accounting Operations is a [grade 8](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The Manager, Accounting Operations is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 ### Responsibilities
 

@@ -22,9 +22,9 @@ The IT team collaborates closely with the Engineering Infrastructure Reliability
 
 ### IT Site Reliability Engineer (Intermediate)
 
-#### Job Grade
+#### Job Level
 
-The IT Site Reliability Engineer is a [grade 6](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The IT Site Reliability Engineer is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 #### Requirements
 
@@ -49,9 +49,9 @@ The IT Site Reliability Engineers share the same responsibilities outlined above
 
 ### Senior IT Site Reliability Engineer
 
-#### Senior Job Grade
+#### Senior Job Level
 
-The IT Site Reliability Engineer is a [grade 7](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The IT Site Reliability Engineer is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 #### Senior Requirements
 

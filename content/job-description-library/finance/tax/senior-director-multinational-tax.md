@@ -6,9 +6,9 @@ title: "Senior Director of Multinational Tax"
 
 The Senior Director of Multinational Tax reports to the VP Tax.
 
-## The Senior Director of Multinational Tax Job Grade
+## The Senior Director of Multinational Tax Job Level
 
-The The Senior Director of Multinational Tax is a [grade 11](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The The Senior Director of Multinational Tax is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 ## Senior Director of Multinational Tax Responsibilities
 

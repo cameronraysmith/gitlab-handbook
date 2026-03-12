@@ -4,7 +4,7 @@ title: "Country Sales Manager for Italy"
 
 ## Country Sales Manager for Italy
 
-The Country Sales Manager for Italy is a [grade 9](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The Country Sales Manager for Italy is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 ### Country Sales Manager for Italy Responsibilities
 

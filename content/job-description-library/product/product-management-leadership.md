@@ -45,9 +45,9 @@ of GitLab's [product hierarchy](/handbook/product/categories/#hierarchy)
 This role typically manages 2-4 Product Managers, and reports either to a [Director of Product](#director-of-product-management),
 a [Senior Director of Product Management](#senior-director-of-product-management) or the [VP of Product Management](/job-description-library/product/product-leadership/#vp-of-product-management).
 
-#### Group Manager, Product (GMP) - Job Grade
+#### Group Manager, Product (GMP) - Job Level
 
-The Group Manager, Product is a [grade 9](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The Group Manager, Product is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 #### Group Manager, Product (GMP) - Responsibilities
 
@@ -150,9 +150,9 @@ Candidates for this position can generally expect the hiring process to follow t
 
 This role typically manages 4-6 direct reports, including Product Managers and Group Managers of Product Management, and reports to either a [Senior Director of Product Management](#senior-director-of-product-management) or the [VP of Product Management](/job-description-library/product/product-leadership/#vp-of-product-management).
 
-#### Director of Product Management - Job Grade
+#### Director of Product Management - Job Level
 
-The Director, Product Management is a [grade 10](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The Director, Product Management is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 #### Director of Product Management - Responsibilities
 
@@ -219,9 +219,9 @@ Candidates for this position can generally expect the hiring process to follow t
 
 This role typically manages 4-6 direct reports, including Product Managers, Group Managers of Product Management, and Directors of Product Management, and reports to the [VP of Product Management](/job-description-library/product/product-leadership/#vp-of-product-management).
 
-#### Senior Director of Product Management - Job Grade
+#### Senior Director of Product Management - Job Level
 
-The  Senior Director, Product Management is a [grade 11](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The  Senior Director, Product Management is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 #### Senior Director of Product Management - Requirements
 

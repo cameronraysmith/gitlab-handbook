@@ -9,9 +9,9 @@ The Program Manager, Field Enablement job family is responsible for aligning, bu
 
 The Associate Program Manager, Field Enablement reports to a people manager on the Field Enablement team.
 
-#### Associate Program Manager, Field Enablement Job Grade
+#### Associate Program Manager, Field Enablement Job Level
 
-The Associate Program Manager, Field Enablement is a [grade 5](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The Associate Program Manager, Field Enablement is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 #### Associate Program Manager, Field Enablement Responsibilities
 
@@ -39,9 +39,9 @@ The Associate Program Manager, Field Enablement is a [grade 5](/handbook/total-r
 
 The Program Manager, Field Enablement reports to a people manager on the Field Enablement team.
 
-#### Program Manager, Field Enablement Job Grade
+#### Program Manager, Field Enablement Job Level
 
-The Program Manager, Field Enablement is a [grade 6](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The Program Manager, Field Enablement is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 #### Program Manager, Field Enablement Responsibilities
 
@@ -76,9 +76,9 @@ The Program Manager, Field Enablement is a [grade 6](/handbook/total-rewards/com
 
 The Senior Program Manager, Field Enablement reports to a people manager on the Field Enablement team.
 
-#### Senior Program Manager, Field Enablement Job Grade
+#### Senior Program Manager, Field Enablement Job Level
 
-The Senior Program Manager, Field Enablement is a [grade 7](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The Senior Program Manager, Field Enablement is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 #### Senior Program Manager, Field Enablement Responsibilities
 
@@ -100,9 +100,9 @@ The Senior Program Manager, Field Enablement is a [grade 7](/handbook/total-rewa
 
 The Staff Program Manager, Field Enablement reports to a people manager on the Field Enablement team.
 
-#### Staff Program Manager, Field Enablement Job Grade
+#### Staff Program Manager, Field Enablement Job Level
 
-The Staff Program Manager, Field Enablement is a [grade 8](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The Staff Program Manager, Field Enablement is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 #### Staff Program Manager, Field Enablement Responsibilities
 

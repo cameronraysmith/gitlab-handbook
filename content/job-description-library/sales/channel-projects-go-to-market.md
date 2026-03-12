@@ -8,9 +8,9 @@ title: "Channel - Go to Market"
 
 The Director, Channel - GTM reports to the [VP, Global Channel](/job-description-library/sales/vp-of-global-channels/).
 
-#### Director, Channel - GTM Job Grade
+#### Director, Channel - GTM Job Level
 
-The Director, Channel - GTM is a [grade 10](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The Director, Channel - GTM is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 **Market Justification:** While an Individual Contributor equivalent of Director in Channel Go to Market is not applicable in survey data, Go to Market and Sales Strategy is a critical role in growth initiative organizations. Many times senior level team members are tasked with setting up new business and thus set as an Individual Director equivalent. This role brings extensive experience to help scale partner strategy for emerging markets.
 

@@ -72,7 +72,7 @@
   - Employees
   use_instead:
   - Team members
-  reason: We have team members who are [contractors](https://handbook.gitlab.com/handbook/total-rewards/compensation/compensation-calculator/#contract-factor)
+  reason: We have team members who are contractors
   exclude_from_exports: false
 
 - avoid:

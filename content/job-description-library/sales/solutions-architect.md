@@ -30,9 +30,9 @@ As with all roles in the Sales Department, the Solutions Architect participates 
 
 The Assocate Solutions Architect reports to the Manager, Solutions Architect.
 
-#### Associate Solutions Architect Job Grade
+#### Associate Solutions Architect Job Level
 
-The Associate Solutions Architect is a [grade 5](/handbook/total-rewards/compensation/compensation-calculator/#customer-success)
+The Associate Solutions Architect is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 #### Associate Solutions Architect Responsibilities
 
@@ -59,9 +59,9 @@ The Associate Solutions Architect is a [grade 5](/handbook/total-rewards/compens
 
 The Solutions Architect reports to the Manager, Solutions Architect.
 
-#### Solutions Architect Job Grade
+#### Solutions Architect Job Level
 
-The Solutions Architect is a [grade 6](/handbook/total-rewards/compensation/compensation-calculator/#customer-success)
+The Solutions Architect is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 #### Solutions Architect Responsibilities
 
@@ -86,9 +86,9 @@ The Solutions Architect is a [grade 6](/handbook/total-rewards/compensation/comp
 
 The Senior Solutions Architect reports to the Manager, Solutions Architect.
 
-#### Senior Solutions Architect Job Grade
+#### Senior Solutions Architect Job Level
 
-The Senior Solutions Architect is a [grade 7](/handbook/total-rewards/compensation/compensation-calculator/#customer-success)
+The Senior Solutions Architect is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 #### Senior Solutions Architect Responsibilities
 
@@ -120,9 +120,9 @@ The Senior Solutions Architect is a [grade 7](/handbook/total-rewards/compensati
 
 The Staff Solutions Architect reports to the Manager, Solutions Architect.
 
-#### Staff Solutions Architect Job Grade
+#### Staff Solutions Architect Job Level
 
-The Staff Solutions Architect is a [grade 9](/handbook/total-rewards/compensation/compensation-calculator/#customer-success)
+The Staff Solutions Architect is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 #### Staff Solutions Architect Responsibilities
 
@@ -165,9 +165,9 @@ The Staff Solutions Architect is a [grade 9](/handbook/total-rewards/compensatio
 
 The Principal Solutions Architect reports to the Manager, Solutions Architect.
 
-#### Principal Solutions Architect Job Grade
+#### Principal Solutions Architect Job Level
 
-The Principal Solutions Architect is a [grade 9](/handbook/total-rewards/compensation/compensation-calculator/#customer-success)
+The Principal Solutions Architect is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 ## Principal Solutions Architect Responsibilities
 
@@ -208,9 +208,9 @@ Extends the Staff Solutions Architect responsibilities with global impact and re
 
 The Manager, Solutions Architects reports to the Director, Solutions Architect.
 
-#### Manager, Solutions Architects Job Grade
+#### Manager, Solutions Architects Job Level
 
-The Manager, Solutions Architects is a [grade 9](/handbook/total-rewards/compensation/compensation-calculator/#customer-success)
+The Manager, Solutions Architects is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 #### Manager, Solutions Architects Responsibilities
 
@@ -233,9 +233,9 @@ The Manager, Solutions Architects is a [grade 9](/handbook/total-rewards/compens
 
 The Senior Manager, Solutions Architects reports to the Director, Solutions Architect.
 
-#### Senior Manager, Solutions Architects Job Grade
+#### Senior Manager, Solutions Architects Job Level
 
-The Senior Manager, Solutions Architects is a [grade 9](/handbook/total-rewards/compensation/compensation-calculator/#customer-success)
+The Senior Manager, Solutions Architects is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 #### Senior Manager, Solutions Architects Responsibilities
 
@@ -254,9 +254,9 @@ The Senior Manager, Solutions Architects is a [grade 9](/handbook/total-rewards/
 
 The Director, Solutions Architects reports to the VP, Solutions Architecture.
 
-#### Director, Solutions Architects Job Grade
+#### Director, Solutions Architects Job Level
 
-The Director, Solutions Architects is a [grade 10](/handbook/total-rewards/compensation/compensation-calculator/#customer-success)
+The Director, Solutions Architects is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 #### Director, Solutions Architects Responsibilities
 
@@ -287,9 +287,9 @@ The Director, Solutions Architects is a [grade 10](/handbook/total-rewards/compe
 
 The Senior Director, Solutions Architects reports to the VP, Solutions Architecture.
 
-#### Senior Director, Solutions Architects Job Grade
+#### Senior Director, Solutions Architects Job Level
 
-The Senior Director, Solutions Architects is a [grade 11](/handbook/total-rewards/compensation/compensation-calculator/#customer-success)
+The Senior Director, Solutions Architects is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 #### Senior Director, Solutions Architects Responsibilities
 
@@ -301,9 +301,9 @@ The Senior Director, Solutions Architects is a [grade 11](/handbook/total-reward
 - Demonstrated progressive experience leading technical sales teams (i.e., Solutions Architect and or Sales Engineering teams)
 - Demonstrated progressive experience building and leading global teams of managers and directors with team sizes of 50+ team members
 
-### Vice President of Solution Architecture (SA) Job Grade
+### Vice President of Solution Architecture (SA) Job Level
 
-The Vice President of Solution Architecture is a job grade [12](/handbook/total-rewards/compensation/compensation-calculator/#customer-success).
+The Vice President of Solution Architecture is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 ### Vice President of SA Responsibilities
 

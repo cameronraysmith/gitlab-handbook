@@ -9,9 +9,9 @@ description: "Sourcers at GitLab are experts at finding the best candidates for 
 
 The Associate Sourcer reports to a Talent Acquisition Manager.
 
-#### Associate Sourcer Job Grade
+#### Associate Sourcer Job Level
 
-The Associate Sourcer is a [grade 5](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The Associate Sourcer is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 #### Associate Sourcer Responsibilities
 
@@ -43,9 +43,9 @@ The Associate Sourcer is a [grade 5](/handbook/total-rewards/compensation/compen
 
 The Intermediate Sourcer reports a Talent Acquisition Manager.
 
-#### Sourcer (Intermediate) Job Grade
+#### Sourcer (Intermediate) Job Level
 
-The Sourcer is a [grade 6](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The Sourcer is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 #### Sourcer (Intermediate) Responsibilities
 
@@ -64,9 +64,9 @@ The Sourcer is a [grade 6](/handbook/total-rewards/compensation/compensation-cal
 
 The Senior Sourcer reports to a Talent Acquisition Manager.
 
-#### Senior Sourcer Job Grade
+#### Senior Sourcer Job Level
 
-The Senior Sourcer is a [grade 7](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The Senior Sourcer is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 #### Senior Sourcer Responsibilities
 
@@ -87,9 +87,9 @@ The Senior Sourcer is a [grade 7](/handbook/total-rewards/compensation/compensat
 
 The Senior Sourcer reports to a Talent Acquisition Manager.
 
-#### Sourcing Lead Job Grade
+#### Sourcing Lead Job Level
 
-The Sourcing Lead is a [grade 8](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The Sourcing Lead is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 #### Sourcing Lead Responsibilities
 
@@ -120,9 +120,9 @@ The Sourcing Lead is a [grade 8](/handbook/total-rewards/compensation/compensati
 
 The Manager, Sourcing reports to the a Talent Acquisition Leader.
 
-#### Manager, Sourcing Job Grade
+#### Manager, Sourcing Job Level
 
-The Manager, Sourcing is a [grade 8](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The Manager, Sourcing is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 #### Manager, Sourcing Responsibilities
 
@@ -155,9 +155,9 @@ The Manager, Sourcing is a [grade 8](/handbook/total-rewards/compensation/compen
 
 The Manager, Inbound Sourcing and Sourcing Operations reports to the Sr, Manager, Recruiting.
 
-#### Manager, Inbound Sourcing and Sourcing Operations Job Grade
+#### Manager, Inbound Sourcing and Sourcing Operations Job Level
 
-The Manager, Sourcing is a [grade 8](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The Manager, Sourcing is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 #### Manager, Inbound Sourcing and Sourcing Operations Responsibilities
 

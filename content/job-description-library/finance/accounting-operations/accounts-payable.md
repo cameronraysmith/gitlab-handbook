@@ -11,9 +11,9 @@ The Accounts Payable team is responsible for timely and accurate processing and 
 
 The Junior Accounts Payable Analyst reports to the Manager, Accounts Payable.
 
-### Junior Accounts Payable Analyst Job Grade
+### Junior Accounts Payable Analyst Job Level
 
-The Junior Accounts Payable Analyst is a grade 5. (/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The Junior Accounts Payable Analyst is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 ### Junior Accounts Payable Analyst Responsibilities
 
@@ -44,9 +44,9 @@ The Junior Accounts Payable Analyst is a grade 5. (/handbook/total-rewards/compe
 
 The Accounts Payable Analyst (Intermediate) reports to [Senior Manager, Accounts Payable](/job-description-library/finance/accounting-operations/accounts-payable/).
 
-#### Accounts Payable Analyst (Intermediate) Job Grade
+#### Accounts Payable Analyst (Intermediate) Job Level
 
-The Accounts Payable Analyst (Intermediate) is a [grade 6](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The Accounts Payable Analyst (Intermediate) is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 #### Accounts Payable Analyst (Intermediate) Responsibilities
 
@@ -82,9 +82,9 @@ The Accounts Payable Analyst (Intermediate) is a [grade 6](/handbook/total-rewar
 
 The Senior Accounts Payable Analyst reports to [Senior Manager, Accounts Payable](/job-description-library/finance/accounting-operations/accounts-payable/)
 
-#### Senior Accounts Payable Analyst Job Grade
+#### Senior Accounts Payable Analyst Job Level
 
-The Senior Accounts Payable Analyst is a [grade 7](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The Senior Accounts Payable Analyst is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 #### Senior Accounts Payable Analyst Responsibilities
 
@@ -108,9 +108,9 @@ The Senior Accounts Payable Analyst is a [grade 7](/handbook/total-rewards/compe
 
 The Manager, Accounts Payable reports to The [Senior Manager, Accounts Payable](/job-description-library/finance/accounting-operations/accounts-payable/)
 
-#### Manager, Accounts Payable Job Grade
+#### Manager, Accounts Payable Job Level
 
-The Manager, Accounts Payable is a [grade 8](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The Manager, Accounts Payable is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 #### Manager, Accounts Payable Responsibilities
 
@@ -136,9 +136,9 @@ The Manager, Accounts Payable is a [grade 8](/handbook/total-rewards/compensatio
 
 The Senior Manager, Accounts Payable reports to the [Senior Director, Corporate Controller](/job-description-library/finance/corporate-controller/).
 
-#### Job Grade
+#### Job Level
 
-The Senior Manager, Accounts Payable is a [grade 9](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The Senior Manager, Accounts Payable is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 #### Senior Manager Responsibilities
 
@@ -163,9 +163,9 @@ The Director, Accounts Payable position provides the strategic vision for accoun
 
 The Director, Accounts Payable reports to the VP, Corporate Controller (or PAO in absence).
 
-#### Job Grade
+#### Job Level
 
-The Director, Accounts Payable is a grade 10.
+The Director, Accounts Payable is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 #### Director, Accounts Payable Responsibilities
 

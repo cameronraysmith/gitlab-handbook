@@ -6,9 +6,9 @@ title: "Principal Engineer"
 
 Principal Engineers are recognized experts in multiple technology domains relevant to GitLab, and represent the senior technical leadership within their organization. They are responsible for driving the direction of their part of the organization, assisting management and other senior technical leaders create strategic roadmaps, and driving priorities to meet various objectives. This role reports to Senior Manager and above.
 
-## Job Grade
+## Job Level
 
-The Principal Engineer is a [grade 9](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The Principal Engineer is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 ## Responsibilities
 

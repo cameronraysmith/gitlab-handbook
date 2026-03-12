@@ -58,15 +58,15 @@ Work completed per two-week iteration ([Total Issue Velocity](/handbook/product/
 
 ## Career paths
 
-### Job Grades
+### Job Levels
 
-Read more about GitLab [Job Grades](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+Read more about GitLab [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618).
 
 #### Product Analyst (Intermediate)
 
-##### Job Grade
+##### Job Level
 
-The Product Analyst position is a [grade 6](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The Product Analyst position is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 ##### Expectations {#base-pa-expectations}
 
@@ -108,9 +108,9 @@ Senior Product Analysts are expected to be product data subject matter experts a
 such within the Product and Data communities at GitLab. They are expected to prioritize
 and manage their work with minimal guidance.
 
-##### Job Grade
+##### Job Level
 
-The Senior Product Analyst role is a [grade 7](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The Senior Product Analyst role is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 ##### Expectations
 
@@ -148,9 +148,9 @@ experiments, evaluating results and making recommendations
 
 The Staff Product Analyst role extends the Senior Product Analyst role expectations.
 
-##### Job Grade
+##### Job Level
 
-The Staff Product Analyst role is a [grade 8](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The Staff Product Analyst role is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 ##### Expectations
 
@@ -184,9 +184,9 @@ with the experience requirements adjusted to:
 
 The Manager, Product Data Insights role extends the Senior Product Analyst role expectations.
 
-##### Job Grade
+##### Job Level
 
-The Manager, Product Data Insights role is a [grade 8](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The Manager, Product Data Insights role is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 ##### Expectations
 
@@ -228,9 +228,9 @@ prioritization, stakeholder management, and cross-functional collaboration as a 
 
 The Senior Manager, Product Data Insights role extends the Manager, Product Data Insights role expectations.
 
-##### Job Grade
+##### Job Level
 
-The Senior Manager, Product Data Insights role is a [grade 9](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The Senior Manager, Product Data Insights role is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 ##### Expectations
 

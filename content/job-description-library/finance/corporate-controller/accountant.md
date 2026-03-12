@@ -4,9 +4,9 @@ title: "Accounting"
 
 ## International Accountant
 
-### Job Grade
+### Job Level
 
-The International Accountant is a [grade 6](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The International Accountant is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 ### Responsibilities
 
@@ -30,9 +30,9 @@ The International Accountant is a [grade 6](/handbook/total-rewards/compensation
 
 ## Accountant
 
-### Job Grade
+### Job Level
 
-The Accountant is a [grade 6](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The Accountant is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 ### Responsibilities
 
@@ -57,9 +57,9 @@ The Accountant is a [grade 6](/handbook/total-rewards/compensation/compensation-
 
 ## Senior Accountant
 
-### Job Grade
+### Job Level
 
-The Senior Accountant is a [grade 7](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The Senior Accountant is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 ### Responsibilities
 
@@ -93,9 +93,9 @@ The Senior Accountant is a [grade 7](/handbook/total-rewards/compensation/compen
 
 ## Manager, Accounting
 
-### Job Grade
+### Job Level
 
-The Manager, Accounting is a [grade 8](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The Manager, Accounting is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 ### Responsibilities
 
@@ -126,9 +126,9 @@ The Manager, Accounting is a [grade 8](/handbook/total-rewards/compensation/comp
 
 ## Senior Manager, Accounting
 
-### Job Grade
+### Job Level
 
-The Senior Manager, Accounting is a [grade 9](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The Senior Manager, Accounting is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 ### Responsibilities
 

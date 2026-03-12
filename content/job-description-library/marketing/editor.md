@@ -41,9 +41,9 @@ The Blog Editor reports to the Manager, Blog Strategy (in absence, Director, Glo
 
 The Senior Blog Editor reports to the Manager, Blog Strategy (in absence, Director, Global Content)
 
-#### Job Grade
+#### Job Level
 
-The Senior Blog Editor is a [grade 7](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The Senior Blog Editor is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 #### Responsibilities
 
@@ -63,9 +63,9 @@ The Senior Blog Editor is a [grade 7](/handbook/total-rewards/compensation/compe
 
 The Staff Managing Editor reports to the Manager, Blog Strategy (in absence, Director, Global Content)
 
-#### Job Grade
+#### Job Level
 
-The Staff Managing Editor is a [grade 8](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The Staff Managing Editor is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 #### Responsibilities
 
@@ -94,9 +94,9 @@ The Staff Managing Editor is a [grade 8](/handbook/total-rewards/compensation/co
 
 The Principal Managing Editor reports to the Manager, Blog Strategy (in absence, Director, Global Content)
 
-#### Job Grade
+#### Job Level
 
-The Principal Managing Editor is a [grade 9](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The Principal Managing Editor is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 #### Responsibilities
 
@@ -133,9 +133,9 @@ The Principal Managing Editor is a [grade 9](/handbook/total-rewards/compensatio
 
 The Manager, Blog Strategy reports to the Director, Global Content
 
-#### Job Grade
+#### Job Level
 
-The Manager, Blog Strategy is a [grade 8](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The Manager, Blog Strategy is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 #### Responsibilities
 

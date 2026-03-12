@@ -11,9 +11,9 @@ You will spend the majority of your time making application changes to improve d
 
 This role is focused on application changes and explicitly not an infrastructure or operational role.
 
-## Job Grade
+## Job Level
 
-The Database Engineer is a [grade 6](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The Database Engineer is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 ## Responsibilities
 

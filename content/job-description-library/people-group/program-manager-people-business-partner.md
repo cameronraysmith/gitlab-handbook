@@ -53,9 +53,9 @@ In addition to Talent Program execution, this role focuses on providing structur
 
 The Program Manager, People Business Partner reports to the [Senior Manager, People Business Partner](/job-description-library/people-group/people-business-partner/#senior-manager-people-business-partner-pbp)
 
-#### Program Manager, People Business Partner Job Grade
+#### Program Manager, People Business Partner Job Level
 
-The Program Manager, People Business Partner is a [grade 6](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The Program Manager, People Business Partner is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 #### Program Manager, People Business Partner Responsibilities
 
@@ -75,9 +75,9 @@ The Program Manager, People Business Partner is a [grade 6](/handbook/total-rewa
 
 The Senior Program Manager, People Business Partner reports to the [Senior Manager, People Business Partner](/job-description-library/people-group/people-business-partner/#senior-manager-people-business-partner-pbp)
 
-#### Senior Program Manager, People Business Partner Job Grade
+#### Senior Program Manager, People Business Partner Job Level
 
-The Senior Program Manager, People Business Partner is a [grade 7](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The Senior Program Manager, People Business Partner is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 #### Senior Program Manager, People Business Partner Responsibilities
 
@@ -102,9 +102,9 @@ The Senior Program Manager, People Business Partner is a [grade 7](/handbook/tot
 
 The Senior Program Manager, People Business Partner reports to the [Senior Manager, People Business Partner](/job-description-library/people-group/people-business-partner/#senior-manager-people-business-partner-pbp)
 
-#### Staff Program Manager, People Business Partner Job Grade
+#### Staff Program Manager, People Business Partner Job Level
 
-The Senior Program Manager, People Business Partner is a [grade 8](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The Senior Program Manager, People Business Partner is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 #### Staff Program Manager, People Business Partner Responsibilities
 

@@ -72,9 +72,9 @@ The GitLab Database Ecosystem has the following areas of interest:
 
 ### Database Reliability Engineer
 
-#### Job Grade
+#### Job Level
 
-The Database Reliability Engineer is a [grade 6](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The Database Reliability Engineer is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 #### Responsibilities
 
@@ -92,9 +92,9 @@ The Database Reliability Engineer is a [grade 6](/handbook/total-rewards/compens
 
 ### Senior Database Reliability Engineer
 
-#### Job Grade
+#### Job Level
 
-The Senior Database Reliability Engineer is a [grade 7](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The Senior Database Reliability Engineer is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 #### Responsibilities
 
@@ -113,9 +113,9 @@ The Senior Database Reliability Engineer is a [grade 7](/handbook/total-rewards/
 
 ### Staff Database Reliability Engineer
 
-#### Job Grade
+#### Job Level
 
-The Staff Database Reliability Engineer is a [grade 8](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The Staff Database Reliability Engineer is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 Staff Database Reliability Engineer are Senior Database Reliability Engineers who additionally meet the following criteria:
 

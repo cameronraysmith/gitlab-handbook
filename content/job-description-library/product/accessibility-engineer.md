@@ -31,9 +31,9 @@ An Accessibility Engineer reports to a [Product Design Manager](/job-description
 
 An Accessibility Engineer collaborates closely with product designers, product managers and engineers.
 
-##### Job Grade
+##### Job Level
 
-The Accessibility Engineer is a [grade 6](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The Accessibility Engineer is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 ##### Responsibilities
 
@@ -54,9 +54,9 @@ An Accessibility Engineer is expected to meet the base requirements and execute 
 
 A Senior Accessibility Engineer collaborates closely with product designers, produt managers and engineers and is not exclusive to a single group.
 
-##### Job Grade
+##### Job Level
 
-The Senior Accessibility Engineer is a [grade 7](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The Senior Accessibility Engineer is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 ##### Responsibilities
 
@@ -80,9 +80,9 @@ A Senior Accessibility Engineer is expected to meet the base requirements and ex
 
 A Staff Accessibility Engineer is expected to work across R&D based on business needs.
 
-##### Job Grade
+##### Job Level
 
-The Staff Accessibility Engineer is a [grade 8](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The Staff Accessibility Engineer is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 ##### Responsibilities
 

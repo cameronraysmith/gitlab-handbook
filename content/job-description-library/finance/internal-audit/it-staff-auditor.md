@@ -7,9 +7,9 @@ The position is additionally responsible for identifying and assisting in docume
 
 The IT Staff Auditor reports to the Director, IT Audit.
 
-### Job Grade
+### Job Level
 
-The IT Staff Auditor is a [grade 8](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The IT Staff Auditor is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 ### Responsibilities
 

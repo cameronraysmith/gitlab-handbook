@@ -6,9 +6,9 @@ title: Vice President, Revenue Operations
 
 The Vice President, Revenue Operations reports to the VP, Field Operations.
 
-#### Vice President, Revenue Operations Job Grade
+#### Vice President, Revenue Operations Job Level
 
-The Vice President, Revenue Operations is a [grade 12](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The Vice President, Revenue Operations is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 #### Vice President, Revenue Operations Responsibilities
 

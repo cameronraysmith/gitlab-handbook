@@ -15,7 +15,7 @@ Education Evangelist reports to the Education Program Manager.
 
 #### Education Evangelist Job grade
 
-The Education Evangelist is a [grade 6](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The Education Evangelist is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 #### Education Evangelist Responsibilities
 
@@ -44,9 +44,9 @@ The Education Evangelist is a [grade 6](/handbook/total-rewards/compensation/com
 
 The Education Program Manager reports to the Sr. Education Program Manager.
 
-#### Education Program Manager Job Grade
+#### Education Program Manager Job Level
 
-The Education Program Manager is a [grade 6](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The Education Program Manager is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 #### Education Program Manager Responsibilities
 
@@ -72,9 +72,9 @@ The Education Program Manager is a [grade 6](/handbook/total-rewards/compensatio
 
 The Senior Education Program Manager reports to the Director, Education or Director of Developer relations if there is not a Director, Education.
 
-#### Senior Education Program Manager Job Grade
+#### Senior Education Program Manager Job Level
 
-The Senior Education Program Manager is a [grade 7](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The Senior Education Program Manager is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 #### Senior Education Program Manager Responsibilities
 
@@ -102,9 +102,9 @@ This role includes all of the elements of the Education Program Manager plus:
 - Enable the GitLab for Education team to produce and execute their quarterly OKRs.
 - Develop a hiring plan according to the dynamic needs of a rapidly growing organization.
 
-#### Job Grade
+#### Job Level
 
-The Manager, Education Program is a [grade 8](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The Manager, Education Program is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 #### Manager, Education Program Requirements
 
@@ -116,9 +116,9 @@ This role includes all of the requirements of the Education Program Manager plus
 
 This role includes all of the elements of the Manager, Education Program.
 
-#### Job Grade
+#### Job Level
 
-The Manager, Education Program is a [grade 9](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The Manager, Education Program is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 #### Senior Manager, Education Program Requirements
 
@@ -130,9 +130,9 @@ In addition to meeting all the requirements of the Manager, Education Program:
 
 The Director, (Head of Education) reports to the Director of Developer Relations.
 
-#### Director, Education (Head of Education) Job Grade
+#### Director, Education (Head of Education) Job Level
 
-The Director, Education is a [grade 10](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The Director, Education is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 #### Director, Education (Head of Education) Responsibilities
 

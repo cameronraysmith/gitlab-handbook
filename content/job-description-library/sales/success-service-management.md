@@ -9,14 +9,14 @@ The Success Services Management team combines technical expertise with a custome
 
 ## Levels
 
-| Role | Grade |
+| Role | Level |
 | -- | - |
-| [Customer Success Architect](/job-description-library/sales/customer-success-architect/#customer-success-architect-csa-intermediate) | [Grade 6](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades) |
-| [Senior Customer Success Architect](/job-description-library/sales/customer-success-architect/#senior-customer-success-architect-csa) | [Grade 7](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades) |
-| [Staff Customer Success Architect](/job-description-library/sales/customer-success-architect/#staff-customer-success-architect-csa) | [Grade 9](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades) |
-| [Manager, Success Services](#manager-success-services) | [Grade 9](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades) |
-| [Senior Manager, Success Services](#senior-manager-success-services) | [Grade 9](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades) |
-| [Director, Success Services](#director-success-services) | [Grade 10](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades) |
+| [Customer Success Architect](/job-description-library/sales/customer-success-architect/#customer-success-architect-csa-intermediate) | [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) |
+| [Senior Customer Success Architect](/job-description-library/sales/customer-success-architect/#senior-customer-success-architect-csa) | [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) |
+| [Staff Customer Success Architect](/job-description-library/sales/customer-success-architect/#staff-customer-success-architect-csa) | [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) |
+| [Manager, Success Services](#manager-success-services) | [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) |
+| [Senior Manager, Success Services](#senior-manager-success-services) | [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) |
+| [Director, Success Services](#director-success-services) | [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) |
 
 ### Manager, Success Services
 
@@ -24,9 +24,9 @@ The Manager, Success Services is a strategic leader who drives the success and a
 
 The Manager, Success Services reports to the Director, Success Services.
 
-#### Manager, Success Services Job Grade
+#### Manager, Success Services Job Level
 
-The Manager, Success Services is a job grade [level 9](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The Manager, Success Services is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 #### Manager, Success Services Responsibilities
 
@@ -63,9 +63,9 @@ The Director, Success Services is a strategic leader, blending technical acumen 
 
 The Director, Success Services reports to the VP, Customer Success
 
-#### Director, Success Services Job Grade
+#### Director, Success Services Job Level
 
-The Director, Success Services is a job grade [level 10](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The Director, Success Services is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 #### Director, Success Services Responsibilities
 

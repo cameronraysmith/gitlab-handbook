@@ -12,9 +12,9 @@ The People Operations Team plays a critical role in influencing and supporting t
 
 The People Operations Specialist reports to the Manager, People Operations.
 
-#### Job Grade
+#### Job Level
 
-The People Operations Specialist is a [Grade 5](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The People Operations Specialist is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 #### Responsibilities
 
@@ -41,9 +41,9 @@ The People Operations Specialist is a [Grade 5](/handbook/total-rewards/compensa
 
 The Senior People Operations Specialist reports to the Manager, People Operations.
 
-#### Job Grade
+#### Job Level
 
-The Sr People Operations Specialist is a [Grade 6](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The Sr People Operations Specialist is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 #### Responsibilities
 
@@ -71,9 +71,9 @@ The Sr People Operations Specialist is a [Grade 6](/handbook/total-rewards/compe
 
 The People Operations Lead reports to the Manager, People Operations.
 
-#### Job Grade
+#### Job Level
 
-The People Operations Lead is a [Grade 7](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The People Operations Lead is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 #### Responsibilities
 
@@ -102,9 +102,9 @@ The People Operations Lead is a [Grade 7](/handbook/total-rewards/compensation/c
 
 The Manager, People Operations reports to the Director, Global People Operations
 
-### Job Grade
+### Job Level
 
-The Manager, People Operations is a [Grade 8](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The Manager, People Operations is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 ### Responsibilities
 
@@ -155,9 +155,9 @@ The Manager, People Operations is a [Grade 8](/handbook/total-rewards/compensati
 
 The Senior Manager, People Operations reports to Director, Global People Operations.
 
-### Job Grade
+### Job Level
 
-The Senior Manager, People Operations is a [Grade 9](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The Senior Manager, People Operations is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 ### Responsibilities
 
@@ -202,9 +202,9 @@ The Senior Manager, People Operations is a [Grade 9](/handbook/total-rewards/com
 
 The Director of Global People Operations reports to the VP, People Operations, Technology and Analytics
 
-### Job Grade
+### Job Level
 
-The Director, Global People Operations is a [Grade 10](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The Director, Global People Operations is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 ### Responsibilities
 
@@ -241,9 +241,9 @@ The Director, Global People Operations is a [Grade 10](/handbook/total-rewards/c
 
 The Senior Director of Global People Operations reports to the VP, People Operations, Technology and Analytics
 
-### Job Grade
+### Job Level
 
-The Director, Global People Operations is a [Grade 11](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The Director, Global People Operations is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 ### Responsibilities
 

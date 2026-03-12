@@ -11,9 +11,9 @@ The Revenue Accounting Team at GitLab forms part of the Revenue Organization. Th
 
 The Associate Revenue Accountant will report to the Manager, Revenue Accounting or above.
 
-#### Associate Revenue Accountant Job Grade
+#### Associate Revenue Accountant Job Level
 
-The Associate Revenue Accountant is a [grade 5](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades)
+The Associate Revenue Accountant is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 #### Associate Revenue Accountant Responsibilities
 
@@ -37,9 +37,9 @@ The Associate Revenue Accountant is a [grade 5](/handbook/total-rewards/compensa
 
 The Revenue Accountant will report to the Manager, Revenue Accounting or above.
 
-#### Revenue Accountant Job Grade
+#### Revenue Accountant Job Level
 
-The Revenue Accountant is a [grade 6](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The Revenue Accountant is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 #### Revenue Accountant Responsibilities
 
@@ -59,9 +59,9 @@ The Revenue Accountant is a [grade 6](/handbook/total-rewards/compensation/compe
 
 The Senior Revenue Accountant will report to the Manager, Revenue Accounting or above.
 
-#### Senior Revenue Accountant Job Grade
+#### Senior Revenue Accountant Job Level
 
-The Senior Revenue Accountant is a [grade 7](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The Senior Revenue Accountant is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 #### Senior Revenue Accountant Responsibilities
 
@@ -87,9 +87,9 @@ The Senior Revenue Accountant is a [grade 7](/handbook/total-rewards/compensatio
 
 The Senior Revenue Accountant, Team Lead will report to the Manager, Revenue Accounting or above.
 
-#### Senior Revenue Accountant, Team Lead Job Grade
+#### Senior Revenue Accountant, Team Lead Job Level
 
-The Senior Revenue Accountant, Team Lead is a [grade 7](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades). This job is the same grade as the Senior Revenue Accountant.  The Senior Revenue Accountant, Team Lead has responsibility for supporting, training and reviewing the work of team members.
+The Senior Revenue Accountant, Team Lead is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource. This job is the same grade as the Senior Revenue Accountant.  The Senior Revenue Accountant, Team Lead has responsibility for supporting, training and reviewing the work of team members.
 
 #### Senior Revenue Accountant, Team Lead Responsibilities
 
@@ -120,9 +120,9 @@ The Senior Revenue Accountant, Team Lead is a [grade 7](/handbook/total-rewards/
 
 The Manager, Revenue Accounting will report to the Senior Manager, Revenue Accounting or above.
 
-#### Manager, Revenue Accounting Job Grade
+#### Manager, Revenue Accounting Job Level
 
-The Manager, Revenue Accounting is a [grade 8](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The Manager, Revenue Accounting is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 #### Manager, Revenue Accounting Responsibilities
 
@@ -150,9 +150,9 @@ The Manager, Revenue Accounting is a [grade 8](/handbook/total-rewards/compensat
 
 The Senior Manager, Revenue Accounting reports to the Director, Revenue Accounting or above.
 
-#### Senior Manager, Revenue Job Grade
+#### Senior Manager, Revenue Job Level
 
-The Senior Manager, Revenue Accounting is a [grade 9](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The Senior Manager, Revenue Accounting is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 #### Senior Manager, Revenue Accounting Responsibilities
 
@@ -191,9 +191,9 @@ The Senior Manager, Revenue Accounting is a [grade 9](/handbook/total-rewards/co
 
 The Director, Revenue Accounting reports to the Principal Accounting Offer (PAO).
 
-#### Director, Revenue Accounting Job Grade
+#### Director, Revenue Accounting Job Level
 
-The Director, Revenue Accounting is a [grade 10](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The Director, Revenue Accounting is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 #### Director, Revenue Accounting Responsibilities
 
@@ -224,9 +224,9 @@ The Director, Revenue Accounting is a [grade 10](/handbook/total-rewards/compens
 
 The Senior Director, Revenue Accounting reports to the Principal Accounting Offer (PAO).
 
-#### Senior Director, Revenue Accounting Job Grade
+#### Senior Director, Revenue Accounting Job Level
 
-The Senior Director, Revenue Accounting is a [grade 11](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The Senior Director, Revenue Accounting is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 #### Senior Director, Revenue Accounting Responsibilities
 
@@ -259,9 +259,9 @@ Provide revenue training to other groups within GitLab
 
 The Vice President, Revenue leads the world-wide revenue organization spanning revenue assurance, accounting & reporting, revenue operations, billing operations, accounts receivable and cash collection as well as SOX compliance for the revenue organization. This senior leadership role will set the long term direction for the revenue organization and will be a highly visible presence in commercial and go to market decision making, supporting complex contract negotiations and influencing policy making and complex issues of great significance across GitLab. The VP, Revenue reports to the Principal Accounting Officer (PAO).
 
-#### Job Grade
+#### Job Level
 
-The Vice President, Revenue, is a [job grade 12](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The Vice President, Revenue, is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 #### VP, Revenue Accounting Responsibilities
 

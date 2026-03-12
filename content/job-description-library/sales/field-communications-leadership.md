@@ -13,9 +13,9 @@ The Field Communications function is part of the Field Enablement team and is re
 
 The Manager, Field Communications reports to the Sr. Manager, Field Communications (if applicable) or the [Senior Director, Field Enablement](/job-description-library/sales/director-of-field-enablement/#senior-director-field-enablement).
 
-#### Manager, Field Communications Job Grade
+#### Manager, Field Communications Job Level
 
-The Manager, Field Communications is a grade [8](/handbook/total-rewards/compensation/compensation-calculator/#job-grades) in the manager track.
+The Manager, Field Communications is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 #### Manager, Field Communications Responsibilities
 
@@ -46,9 +46,9 @@ The Manager, Field Communications is a grade [8](/handbook/total-rewards/compens
 
 The Senior Manager, Field Communications reports to the [Senior Director, Field Enablement](/job-description-library/sales/director-of-field-enablement/#senior-director-field-enablement).
 
-#### Senior Manager, Field Communications Job Grade
+#### Senior Manager, Field Communications Job Level
 
-The Senior Manager, Field Communications is a grade [9](/handbook/total-rewards/compensation/compensation-calculator/#job-grades).
+The Senior Manager, Field Communications is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 #### Senior Manager, Field Communications Responsibilities
 

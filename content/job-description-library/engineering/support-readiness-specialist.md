@@ -12,10 +12,9 @@ high quality support.
 Depending on your [specialization](#specializations), you will be contributing towards
 a variety of tasks towards that end.
 
-### Job Grade
+### Job Level
 
-The Support Readiness Specialist is a
-[grade 6](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The Support Readiness Specialist is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 ### What you can expect in a Support Readiness Specialist role at GitLab
 
@@ -161,10 +160,9 @@ continues to contribute as an individual while operating with equal comfort at
 the level of team enablement. That is, they work at the team level to increase
 every member's ability to contribute.
 
-#### Job Grade
+#### Job Level
 
-The Senior Support Engineer is a
-[grade 7](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The Senior Support Engineer is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 #### What you can expect in a Senior Support Readiness Specialist role at GitLab
 

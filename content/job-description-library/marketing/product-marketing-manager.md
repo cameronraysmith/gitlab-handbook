@@ -17,7 +17,7 @@ Here are key highlights of how we work to influence the market with GitLab's dif
 
 ## Product Marketing Manager
 
-### Job Grade
+### Job Level
 
 The Product Marketing Manager is a **P3**.
 
@@ -61,7 +61,7 @@ The Product Marketing Manager is a **P3**.
 
 Senior product marketing managers are leaders and bring deep experience in a specific domain. Through your leadership, experience, and insight, you will position GitLab to address business challenges, contribute to the product strategy, and provide thought leadership.
 
-### Job Grade
+### Job Level
 
 The Senior Product Marketing Manager is a **P4**.
 
@@ -89,7 +89,7 @@ The Senior Product Marketing Manager is a **P4**.
 
 Lead product marketing managers drive strategic impact through deep domain expertise and cross-functional leadership. Through your influence, execution excellence, and mentorship, you will own complete GTM motions for major product areas, shape team strategy, and establish thought leadership. You will be expected to lead complex initiatives and drive measurable business outcomes with autonomy.
 
-### Job Grade
+### Job Level
 
 The Lead Product Marketing Manager is a **P5**.
 
@@ -118,7 +118,7 @@ The Lead Product Marketing Manager is a **P5**.
 
 ## Principal Product Marketing Manager
 
-### Job Grade
+### Job Level
 
 The Principal Product Marketing Manager is a **P6**.
 

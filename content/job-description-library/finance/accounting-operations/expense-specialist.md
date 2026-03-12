@@ -6,9 +6,9 @@ title: "Expense"
 
 The Expense Specialist  will serve as the primary contact for internal and external communications regarding all T&E programs and reimbursements.
 
-### Job Grade
+### Job Level
 
-The Expense Specialist is a [grade 5](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The Expense Specialist is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 #### Responsibilities
 

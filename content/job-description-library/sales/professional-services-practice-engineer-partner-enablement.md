@@ -13,9 +13,9 @@ To learn more about Professional Services, see the [Professional Services handbo
 
 The Intermediate Practice Engineer, Partner Enablement reports to Sr. Manager of Practice Development.
 
-#### Intermediate Practice Engineer, Partner Enablement Job Grade
+#### Intermediate Practice Engineer, Partner Enablement Job Level
 
-The Intermediate Practice Engineer, Partner Enablement is a [grade 6](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The Intermediate Practice Engineer, Partner Enablement is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 #### Intermediate Practice Engineer, Partner Enablement Responsibilities
 
@@ -54,9 +54,9 @@ The Intermediate Practice Engineer, Partner Enablement is a [grade 6](/handbook/
 
 The Senior Practice Engineer, Partner Enablement reports to Sr. Manager of Practice Development.
 
-#### Senior Practice Engineer, Partner Enablement Job Grade
+#### Senior Practice Engineer, Partner Enablement Job Level
 
-The Senior Practice Engineer, Partner Enablement is a [grade 7](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The Senior Practice Engineer, Partner Enablement is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 #### Senior Practice Engineer, Partner Enablement Responsibilities
 

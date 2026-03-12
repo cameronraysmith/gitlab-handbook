@@ -4,9 +4,9 @@ title: "Chief Accounting Officer"
 
 The Chief Accounting Officer (CAO) leads the accounting function including spanning technical accounting, reporting, and accounting operations. The CAO serves as the Directly Responsible Individual for the financial reporting process and SoX controls as GitLab manages its current growth while preparing the company for operating as a public company. The ideal leader will be able to strike the right balance of controllership and integrity with business practicality. The CAO leads and directs an accounting team capable of dealing with a rapidly growing and changing business environment. Experience leading and scaling a public company accounting team. Experience in software, global operations and managing remote teams is strongly desired.
 
-## Job Grade
+## Job Level
 
-The Chief Accounting Officer (CAO) is a [grade 12](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The Chief Accounting Officer (CAO) is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 ## Primary Job Responsibilities
 

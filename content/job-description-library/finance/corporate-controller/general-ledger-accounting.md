@@ -37,9 +37,9 @@ The General Ledger Accounting team are responsible for providing timely and accu
 
 The Associate General Ledger Accountant reports to the [Senior Manager, Accounting](/job-description-library/finance/accounting-operations/).
 
-#### Job Grade
+#### Job Level
 
-The Associate Accountant is a [grade 5](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The Associate Accountant is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 #### Associate General Ledger Accountant Responsibilities
 
@@ -68,9 +68,9 @@ The Associate Accountant is a [grade 5](/handbook/total-rewards/compensation/com
 
 The General Ledger Accountant (Intermediate) reports to the [Senior Manager, Accounting](/job-description-library/finance/accounting-operations/).
 
-#### Job Grade
+#### Job Level
 
-The Intermediate Accountant is a [grade 6](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The Intermediate Accountant is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 #### General Ledger Accountant (Intermediate) Responsibilities
 
@@ -97,9 +97,9 @@ The Intermediate Accountant is a [grade 6](/handbook/total-rewards/compensation/
 
 The Senior General Ledger Accountant reports to the [Manager, Accounting](/job-description-library/finance/accounting-operations/).
 
-#### Job Grade
+#### Job Level
 
-The Senior Accountant is a [grade 7](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The Senior Accountant is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 ### Senior General Ledger Accountant Responsibilities
 
@@ -128,9 +128,9 @@ The Senior Accountant is a [grade 7](/handbook/total-rewards/compensation/compen
 
 The Senior General Ledger Accountant, Team Lead reports to the Senior Manager, Accounting.
 
-#### Job Grade
+#### Job Level
 
-The Lead General Ledger Accountant, Accounting is a [grade 7](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The Lead General Ledger Accountant, Accounting is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 #### Senior General Ledger Accountant, Team Lead Responsibilities
 
@@ -157,9 +157,9 @@ Have or actively pursuing CPA
 
 The Manager, Accounting reports to the [Senior Manager, Accounting](/job-description-library/finance/accounting-operations/).
 
-#### Job Grade
+#### Job Level
 
-The Manager, Accounting is a [grade 8](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The Manager, Accounting is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 #### Manager, Accounting Responsibilities
 

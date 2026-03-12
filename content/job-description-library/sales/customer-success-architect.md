@@ -13,22 +13,22 @@ The Customer Success Architect (CSA) team focuses on hands-on technical enableme
 
 ## Levels
 
-| Role | Grade |
+| Role | Level |
 | -- | - |
-| [Customer Success Architect](#customer-success-architect-csa-intermediate) | [Grade 6](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades) |
-| [Senior Customer Success Architect](#senior-customer-success-architect-csa) | [Grade 7](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades) |
-| [Staff Customer Success Architect](#staff-customer-success-architect-csa) | [Grade 9](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades) |
-| [Manager, Success Services](/job-description-library/sales/success-service-management/#manager-success-services) | [Grade 9](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades) |
-| [Senior Manager, Success Services](/job-description-library/sales/success-service-management/#senior-manager-success-services) | [Grade 9](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades) |
-| [Director, Success Services](/job-description-library/sales/success-service-management/#director-success-services) | [Grade 9](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades) |
+| [Customer Success Architect](#customer-success-architect-csa-intermediate) | [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) |
+| [Senior Customer Success Architect](#senior-customer-success-architect-csa) | [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) |
+| [Staff Customer Success Architect](#staff-customer-success-architect-csa) | [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) |
+| [Manager, Success Services](/job-description-library/sales/success-service-management/#manager-success-services) | [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) |
+| [Senior Manager, Success Services](/job-description-library/sales/success-service-management/#senior-manager-success-services) | [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) |
+| [Director, Success Services](/job-description-library/sales/success-service-management/#director-success-services) | [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) |
 
 ### Customer Success Architect (CSA) (Intermediate)
 
 The CSA (Intermediate) reports to the [Manager/Senior Manager/Director, Success Services](/job-description-library/sales/success-service-management/).
 
-#### CSA (Intermediate) Job Grade
+#### CSA (Intermediate) Job Level
 
-The CSA (Intermediate) is a job grade [level 6](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The CSA (Intermediate) is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 #### CSA (Intermediate) Responsibilities
 
@@ -65,9 +65,9 @@ Strong team player but self-starter
 
 The Senior CSA reports to the [Manager/Senior Manager/Director, Success Services](/job-description-library/sales/success-service-management/).
 
-#### Senior CSA Job Grade
+#### Senior CSA Job Level
 
-The Senior CSA is a job grade [level 7](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The Senior CSA is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 #### Senior CSA Responsibilities
 
@@ -90,7 +90,7 @@ Meets the requirements of the Intermediate Customer Success Architect (CSA) role
 
 ### Staff Customer Success Architect (CSA)
 
-The Staff Customer Success Architect is a grade 9 position maintained at intentionally limited representation — ideally no more than 10% of the global CSA organization. This selective positioning reflects the strategic nature of Staff-level contributions, which extend substantially beyond the responsibilities of Senior-level roles.
+The Staff Customer Success Architect is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource and maintained at intentionally limited representation — ideally no more than 10% of the global CSA organization. This selective positioning reflects the strategic nature of Staff-level contributions, which extend substantially beyond the responsibilities of Senior-level roles.
 
 Where Senior team members demonstrate excellence in executing within their assigned scope, Staff-level professionals architect frameworks, methodologies, and approaches that multiply effectiveness across the organization. They serve as force multipliers whose impact manifests through the success of others, not solely through their direct customer portfolio or technical delivery.
 
@@ -98,9 +98,9 @@ The limited representation preserves the distinction between strong Senior-level
 
 The Staff CSA reports to the [Manager/Senior Manager/Director, Success Services](/job-description-library/sales/success-service-management/).
 
-#### Staff CSA Job Grade
+#### Staff CSA Job Level
 
-The Staff CSA is a job grade [level 9](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The Staff CSA is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 #### Staff CSA Responsibilities
 

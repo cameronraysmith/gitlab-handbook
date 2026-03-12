@@ -8,9 +8,9 @@ Responsible for leading the Sarbanes-Oxley ("SOX") function at GitLab. Reporting
 
 The Director, SOX PMO Leader reports to the Chief Accounting Officer.
 
-### Job Grade
+### Job Level
 
-The Director, SOX PMO Leader is a grade 10.
+The Director, SOX PMO Leader is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 ### Responsibilities
 

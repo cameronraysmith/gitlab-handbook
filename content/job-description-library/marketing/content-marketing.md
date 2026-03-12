@@ -9,9 +9,9 @@ description: "Learn more about Content Strategy and Ops roles at GitLab includin
 
 The Content Writer reports to Manager, Content Strategy (in absence, Director, Global Content)
 
-#### Content Marketing Associate Job Grade
+#### Content Marketing Associate Job Level
 
-The Content Marketing Associate is a [grade 5](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The Content Marketing Associate is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 #### Content Marketing Associate Responsibilities
 
@@ -48,9 +48,9 @@ The Content Marketing Associate is a [grade 5](/handbook/total-rewards/compensat
 
 The Content Writer &amp; Strategist reports to Manager, Content Strategy (in absence, Director, Global Content)
 
-#### Content Writer &amp; Strategist Job Grade
+#### Content Writer &amp; Strategist Job Level
 
-The Content Writer &amp; Strategist is a [grade 6](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The Content Writer &amp; Strategist is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 #### Content Writer &amp; Strategist Responsibilities
 
@@ -77,9 +77,9 @@ The Content Writer &amp; Strategist is a [grade 6](/handbook/total-rewards/compe
 
 The Senior Content Writer &amp; Strategist reports to Manager, Content Strategy (in absence, Director, Global Content)
 
-#### Senior Content Writer &amp; Strategist Job Grade
+#### Senior Content Writer &amp; Strategist Job Level
 
-The Senior Content Writer &amp; Strategist is a [grade 7](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The Senior Content Writer &amp; Strategist is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 #### Senior Content Writer &amp; Strategist Responsibilities
 
@@ -110,9 +110,9 @@ The Senior Content Writer &amp; Strategist is a [grade 7](/handbook/total-reward
 
 The Staff Content Strategist reports to Director, Global Content
 
-#### Staff Content Strategist Job Grade
+#### Staff Content Strategist Job Level
 
-The Staff Content Strategist is a [grade 8](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The Staff Content Strategist is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 #### Staff Content Strategist Responsibilities
 
@@ -147,9 +147,9 @@ The Staff Content Strategist is a [grade 8](/handbook/total-rewards/compensation
 
 The Principal Content Strategist reports to Director, Global Content
 
-#### Principal Content Strategist Job Grade
+#### Principal Content Strategist Job Level
 
-The Principal Content Strategist is a [grade 9](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The Principal Content Strategist is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 #### Principal Content Strategist Responsibilities
 
@@ -179,9 +179,9 @@ The Principal Content Strategist is a [grade 9](/handbook/total-rewards/compensa
 
 The Manager, Content Strategy reports to [Director, Global Content](/job-description-library/marketing/global-content-manager/).
 
-#### Manager, Content Strategy Job Grade
+#### Manager, Content Strategy Job Level
 
-The Manager, Content Marketing is a [grade 8](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The Manager, Content Marketing is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 #### Manager, Content Strategy Responsibilities
 

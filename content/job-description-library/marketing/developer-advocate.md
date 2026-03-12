@@ -11,9 +11,9 @@ Developer Advocates understand our customers, our community, their problems, and
 
 ## Developer Advocate
 
-### Job Grade
+### Job Level
 
-The Developer Advocate is a [grade 6](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The Developer Advocate is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 ### Responsibilities
 
@@ -38,9 +38,9 @@ The Developer Advocate is a [grade 6](/handbook/total-rewards/compensation/compe
 
 ## Senior Developer Advocate (Developer Advocate Manager)
 
-### Job Grade
+### Job Level
 
-The Senior Developer Advocate is a [grade 7](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The Senior Developer Advocate is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 ### Responsibilities
 
@@ -66,9 +66,9 @@ The Senior Developer Advocate is a [grade 7](/handbook/total-rewards/compensatio
 
 ## Staff Developer Advocate
 
-### Job Grade
+### Job Level
 
-The Staff Developer Advocate is a [grade 8](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The Staff Developer Advocate is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 ### Responsibilities
 
@@ -93,9 +93,9 @@ The Staff Developer Advocate is a [grade 8](/handbook/total-rewards/compensation
 
 ## Principal Developer Advocate
 
-### Job Grade
+### Job Level
 
-Principal Developer Advocate is a [grade 9](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+Principal Developer Advocate is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 ### Responsibilities
 
@@ -121,9 +121,9 @@ Principal Developer Advocate is a [grade 9](/handbook/total-rewards/compensation
 
 ## Director, Developer Advocacy
 
-### Job Grade
+### Job Level
 
-Director, Developer Advocacy is a [grade 10](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+Director, Developer Advocacy is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 ### Responsibilities
 

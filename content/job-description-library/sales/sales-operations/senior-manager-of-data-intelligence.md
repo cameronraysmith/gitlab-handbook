@@ -36,9 +36,9 @@ title: Data Intelligence
 
 The Senior Manager of Data Intelligence reports to the [Director, Sales Operations](/job-description-library/sales/sales-operations/). The Senior Manager, Data Intelligence is a strategic business partner and liaison to the sales organization and the relevant cross functional teams. This role will create and formalize the full cycle of data quality and governance to deliver trusted data to users.
 
-#### Job Grade
+#### Job Level
 
-The Senior Manager of Data Intelligence is a [grade 9](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The Senior Manager of Data Intelligence is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 #### Responsibilities
 

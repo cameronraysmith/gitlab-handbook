@@ -36,9 +36,9 @@ The All-Remote Marketing team holds a unique position on the corporate marketing
 
 The All-Remote Coordinator reports to the Head of Remote.
 
-#### All-Remote Coordinator Job Grade
+#### All-Remote Coordinator Job Level
 
-The All-Remote Coordinator is a [grade 5](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The All-Remote Coordinator is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 #### All-Remote Coordinator Responsibilities
 
@@ -59,9 +59,9 @@ The All-Remote Coordinator is a [grade 5](/handbook/total-rewards/compensation/c
 
 All-Remote Evangelist reports to the Head of Remote.
 
-#### All-Remote Evangelist Job Grade
+#### All-Remote Evangelist Job Level
 
-The All-Remote Evangelist is a [grade 6](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The All-Remote Evangelist is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 #### All-Remote Evangelist Responsibilities
 
@@ -82,9 +82,9 @@ The All-Remote Evangelist is a [grade 6](/handbook/total-rewards/compensation/co
 
 The All-Remote Campaign Manager reports to the Senior Manager, All-Remote Campaigns.
 
-#### All-Remote Campaign Manager Job Grade
+#### All-Remote Campaign Manager Job Level
 
-The All-Remote Campaign Manager is a [grade 6](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The All-Remote Campaign Manager is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 #### All-Remote Campaign Manager Responsibilities
 
@@ -103,9 +103,9 @@ The All-Remote Campaign Manager is a [grade 6](/handbook/total-rewards/compensat
 
 The Senior Campaign Manager, All-Remote reports to the Head of Remote.
 
-#### Senior Campaign Manager, All-Remote Job Grade
+#### Senior Campaign Manager, All-Remote Job Level
 
-The Senior Campaign Manager, All-Remote is a [grade 7](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The Senior Campaign Manager, All-Remote is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 #### Senior Campaign Manager, All-Remote Responsibilities
 
@@ -124,9 +124,9 @@ The Senior Campaign Manager, All-Remote is a [grade 7](/handbook/total-rewards/c
 
 The Director, All-Remote (Head of Remote) reports to Senior Director, All-Remote.
 
-#### Director, All-Remote (Head of Remote) Job Grade
+#### Director, All-Remote (Head of Remote) Job Level
 
-The Director, All-Remote is a [grade 10](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The Director, All-Remote is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 #### Director, All-Remote (Head of Remote) Responsibilities
 
@@ -146,9 +146,9 @@ The Director, All-Remote is a [grade 10](/handbook/total-rewards/compensation/co
 
 The Senior Director, All-Remote reports to Vice President of Corporate Marketing.
 
-#### Senior Director, All-Remote Job Grade
+#### Senior Director, All-Remote Job Level
 
-The Senior Director, All-Remote is a [grade 11](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The Senior Director, All-Remote is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 #### Senior Director, All-Remote Responsibilities
 

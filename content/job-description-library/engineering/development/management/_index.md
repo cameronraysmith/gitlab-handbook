@@ -15,9 +15,9 @@ with fullstack teams (frontend, backend, and fullstack engineers), and/or Engine
 
 The Senior Engineering Manager, Development role extends the [Engineering Manager](/job-description-library/engineering/development/management/engineering-manager/) role.
 
-#### Job Grade
+#### Job Level
 
-The Senior Engineering Manager, Development is a [grade 9](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The Senior Engineering Manager, Development is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 #### Responsibilities
 
@@ -32,9 +32,9 @@ Senior Engineering Manager, Development requirements match those of [Senior Mana
 - The Director of Development role extends the [Senior Engineering Manager](#senior-engineering-manager-development) role.
 - The Director of Engineering role reports to the [Senior Director, Development](#senior-director-development).
 
-#### Job Grade
+#### Job Level
 
-The  Director, Development is a [grade 10](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The  Director, Development is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 #### Responsibilities
 
@@ -46,9 +46,9 @@ Director, Development requirements match those of [Director, Engineering](/job-d
 
 ### Distinguished Engineer
 
-#### Job Grade
+#### Job Level
 
-The Distinguished Engineer is a [grade 10](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The Distinguished Engineer is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 #### Responsibilities
 
@@ -73,9 +73,9 @@ See [Senior Director, Development](senior-director.md)
 
 The Engineering Fellow role extends the [Distinguished Engineer](#distinguished-engineer) role and is the individual contributor equivalent of a VP of Engineering.
 
-#### Job Grade
+#### Job Level
 
-The Engineering Fellow is a [grade 12](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The Engineering Fellow is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 #### Responsibilities
 
@@ -99,9 +99,9 @@ See [VP of Development](vp.md).
 
 ### Executive VP of Engineering
 
-#### Job Grade
+#### Job Level
 
-The Chief Technology Officer is a [grade 12](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The Chief Technology Officer is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 - Drive recruiting of a world class team
 - Help their directors, senior managers, managers, and engineers grow their skills and experience

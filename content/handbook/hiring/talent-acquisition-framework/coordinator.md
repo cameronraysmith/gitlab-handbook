@@ -61,7 +61,7 @@ Certain positions require technical interviews (i.e. Ruby on Rails, Golang, Fron
 - These interviews are 90 minutes in duration
 - Candidates must submit a GitLab username *before* CES can schedule their interview
 - Interviewers and candidates need time to prepare prior to the interview, therefore interviews will be scheduled 3.5-4  business days out as the merge request will be sent by the interviewer 3 working days (or 72 hours) before the interview.
-- Interviewers must be the same job grade or above to the candidate.  An interviewer can not interview a candidate for a higher job grade than theirs.
+- Interviewers must be the same job level or above to the candidate.  An interviewer can not interview a candidate for a higher job level than theirs.
 
 To schedule a technical interview, CES should follow the process outlined below:
 

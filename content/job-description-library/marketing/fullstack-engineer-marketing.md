@@ -38,9 +38,9 @@ Fullstack Engineers on the Marketing team work on our marketing site: about.GitL
 
 The Fullstack Engineer (Intermediate) reports to a [Engineering Manager, Digital Experience](/job-description-library/marketing/fullstack-engineer-marketing/#manager-engineering).
 
-#### Fullstack Engineer (Intermediate) Job Grade
+#### Fullstack Engineer (Intermediate) Job Level
 
-The Fullstack Engineer (Intermediate) is a [grade 6](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The Fullstack Engineer (Intermediate) is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 #### Fullstack Engineer (Intermediate) Responsibilities
 
@@ -70,9 +70,9 @@ The Fullstack Engineer (Intermediate) is a [grade 6](/handbook/total-rewards/com
 
 The Senior Fullstack Engineer reports to a [Engineering Manager, Digital Experience](/job-description-library/marketing/fullstack-engineer-marketing/#manager-engineering).
 
-#### Senior Fullstack Engineer Job Grade
+#### Senior Fullstack Engineer Job Level
 
-The Senior Fullstack Engineer is a [grade 7](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The Senior Fullstack Engineer is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 #### Senior Fullstack Engineer Responsibilities
 
@@ -94,9 +94,9 @@ The Senior Fullstack Engineer is a [grade 7](/handbook/total-rewards/compensatio
 
 The Senior Fullstack Engineer reports to a [Engineering Manager, Digital Experience](/job-description-library/marketing/fullstack-engineer-marketing/#manager-engineering).
 
-#### Staff Fullstack Engineer Job Grade
+#### Staff Fullstack Engineer Job Level
 
-The Senior Fullstack Engineer is a [grade 8](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The Senior Fullstack Engineer is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 #### Staff Fullstack Engineer Responsibilities
 
@@ -121,9 +121,9 @@ The Senior Fullstack Engineer is a [grade 8](/handbook/total-rewards/compensatio
 
 The Manager, Engineering reports the [Director, Digital Experience](/job-description-library/marketing/digital-experience/#director-digital-experience).
 
-#### Manager, Engineering Job Grade
+#### Manager, Engineering Job Level
 
-The Manager, Engineering is a [grade 8](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The Manager, Engineering is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 #### Manager, Engineering Responsibilities
 

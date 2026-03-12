@@ -8,9 +8,9 @@ title: "Professional Services Operations"
 
 The Professional Services Project Coordinator reports to Manager, Professional Services Operations
 
-#### Professional Services Project Coordinator, Associate Job Grade
+#### Professional Services Project Coordinator, Associate Job Level
 
-The Professional Services Project Coordinator is a [grade 5](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The Professional Services Project Coordinator is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 #### Professional Services Project Coordinator, Associate Responsibilities
 
@@ -38,9 +38,9 @@ The Professional Services Project Coordinator is a [grade 5](/handbook/total-rew
 
 The Professional Services Project Coordinator reports to Manager, Professional Services Operations
 
-#### Professional Services Project Coordinator, Intermediate Job Grade
+#### Professional Services Project Coordinator, Intermediate Job Level
 
-The Professional Services Project Coordinator is a [grade 6](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The Professional Services Project Coordinator is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 #### Professional Services Project Coordinator, Intermediate Responsibilities
 
@@ -73,9 +73,9 @@ The Professional Services Project Coordinator is a [grade 6](/handbook/total-rew
 
 ### Senior Professional Services Project Coordinator
 
-#### Senior Professional Services Project Coordinator Job Grade
+#### Senior Professional Services Project Coordinator Job Level
 
-The Senior Professional Services Project Coordinator is a [grade 7](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The Senior Professional Services Project Coordinator is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 #### Senior Professional Services Project Coordinator Responsibilities
 
@@ -179,9 +179,9 @@ This role will provide business operations support for the Professional Services
 
 ## Professional Services Operations Program Manager
 
-### Professional Services Operations Program Manager Job Grade
+### Professional Services Operations Program Manager Job Level
 
-The Professional Services Program Manager is a [grade 7](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The Professional Services Program Manager is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 #### Responsibilities
 
@@ -260,7 +260,7 @@ To be drafted as the need for this specialty arises
 
 The Manager, Professional Services Operations reports to Sr. Director, Professional Services
 
-Manager, Professional Services Operations Job Grade is a [grade 8](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades)
+Manager, Professional Services Operations is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 #### Manager, Professional Services Operations Responsibilities
 
@@ -290,7 +290,7 @@ Works with finance, sales and the PS leadership to ensure effective use and adop
 
 ### Senior Manager, Professional Services Operations
 
-Senior Manager, Professional Services Operations Job Grade is a [grade 9](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades)
+Senior Manager, Professional Services Operations is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 #### Senior Manager, Professional Services Operations Responsibilities
 
@@ -302,7 +302,7 @@ Senior Manager, Professional Services Operations Job Grade is a [grade 9](/handb
 
 ### Global Services Partners Manager
 
-Global Services Partners Manager Job Grade is a [grade 6](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades)
+Global Services Partners Manager is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 #### Global Services Partners Manager Responsibilities
 
@@ -333,7 +333,7 @@ Global Services Partners Manager Job Grade is a [grade 6](/handbook/total-reward
 
 ### Senior Global Services Partners Manager
 
-Senior Global Services Partners Manager [grade 7](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades)
+Senior Global Services Partners Manager is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 #### Senior Global Services Partners Manager Responsibilities
 

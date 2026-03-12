@@ -10,9 +10,9 @@ The Director of Customer Success Operations Job Family is responsible for defini
 
 The Director of Customer Success Operations reports to the [Sr. Director, Customer Success Operations](/job-description-library/sales/director-customer-operations).
 
-#### Job Grade
+#### Job Level
 
-The Director Customer Success Operations is a [grade 10](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades)
+The Director Customer Success Operations is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 #### Responsibilities
 
@@ -51,9 +51,9 @@ The Director Customer Success Operations is a [grade 10](/handbook/total-rewards
 
 The Senior Director of Customer Success reports to the [VP of Revenue Operations](/job-description-library/sales/vp-revenue-operations/).
 
-#### Senior Director of Customer Success Operations Job Grade
+#### Senior Director of Customer Success Operations Job Level
 
-The Senior Director of Customer Success Operations is a job grade [level 11](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The Senior Director of Customer Success Operations is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 ### Senior Director of Customer Success Operations Responsibilities
 

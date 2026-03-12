@@ -12,9 +12,9 @@ The Billing Operations Global Process Owner (GPO) Team at GitLab forms part of t
 
 The Billing Operations Analyst, GPO will report to the Manager, Billing Operations GPO or above.
 
-#### Billing Operations Analyst, GPO Job Grade
+#### Billing Operations Analyst, GPO Job Level
 
-The Billing Operations Analyst, GPO is a [grade 6](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The Billing Operations Analyst, GPO is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 #### Billing Operations Analyst, GPO Responsibilities
 
@@ -42,9 +42,9 @@ The Billing Operations Analyst, GPO is a [grade 6](/handbook/total-rewards/compe
 
 The Senior Billing Operations Analyst, GPO will report to the Manager, Billing Operations GPO or above.
 
-#### Senior Billing Operations Analyst, GPO Job Grade
+#### Senior Billing Operations Analyst, GPO Job Level
 
-The Senior Billing Operations Analyst, GPO is a [grade 7](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The Senior Billing Operations Analyst, GPO is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 #### Billing Operations Analyst, GPO Responsibilities
 
@@ -76,9 +76,9 @@ The Senior Billing Operations Analyst, GPO is a [grade 7](/handbook/total-reward
 
 The Lead Billing Operations Analyst, GPO will report to the Manager, Billing Operations GPO or above.
 
-#### Lead Billing Operations Analyst, GPO Job Grade
+#### Lead Billing Operations Analyst, GPO Job Level
 
-The Lead Billing Operations Analyst, GPO is a [grade 7](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The Lead Billing Operations Analyst, GPO is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 #### Lead Billing Operations Analyst, GPO Responsibilities
 
@@ -106,9 +106,9 @@ The Lead Billing Operations Analyst, GPO is a [grade 7](/handbook/total-rewards/
 
 The Manager, Billing Operations GPO will report to the Senior Manager, Billing Operations GPO or above.
 
-#### Manager, Billing Operations GPO Job Grade
+#### Manager, Billing Operations GPO Job Level
 
-The Manager, Billing Operations GPO is a [grade 8](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The Manager, Billing Operations GPO is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 #### Manager, Billing Operations GPO Responsibilities
 
@@ -145,9 +145,9 @@ The Manager, Billing Operations GPO is a [grade 8](/handbook/total-rewards/compe
 
 The Senior Manager, Billing Operations GPO will report to the Director, Billing & Collections or above.
 
-#### Senior Manager, Billing Operations GPO Job Grade
+#### Senior Manager, Billing Operations GPO Job Level
 
-The Lead Billing Operations Analyst, GPO is a [grade 9](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The Lead Billing Operations Analyst, GPO is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 #### Senior Manager, Billing Operations GPO Responsibilities
 

@@ -6,9 +6,9 @@ title: Enterprise Applications
 
 The Director, CRM Systems reports to the Senior Director, Enterprise Applications, and leads a team of highly-collaborative and results-oriented IT staff tasked with delivering global, high value IT applications across the company. The Director has the skills, experience, drive and passion to ensure that GitLab has the appropriate IT applications to achieve/exceed corporate objectives; to ensure business alignment with team members and sponsors; and to anticipate the needs of the business and scale the team to stay ahead of the curve. This position has deep technical skills in Salesforce and can drive the roadmap across the Sales Systems tech stack including such systems as Billing systems (Zuora, NetSuite), Marketing systems (Marketo), ZenDesk/Service Cloud/ServiceNow, Sales Enablement tools (WalkMe, SpekIt), CLM, and Integrations. This function challenges the status quo; thrives and is successful in a dynamic environment. This team member must be motivated and successful at mentoring by building and sustaining professional relationships at all levels of an organization. The Director has well-honed problem solving and decision making skills, is agile and adaptable, and can effectively manage change. This function is both strategic and tactical, can influence adoption, is results oriented, and has a strong client service orientation. The Director has the reputation for raising the bar in terms of quality and execution.
 
-### Job Grade
+### Job Level
 
-The Director, CRM Systems is a [grade 10](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades) and reports to the [Senior Director, Enterprise Applications](/job-description-library/finance/information-technology/senior-director-enterprise-applications/#senior-director-enterprise-applications).
+The Director, CRM Systems is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource and reports to the [Senior Director, Enterprise Applications](/job-description-library/finance/information-technology/senior-director-enterprise-applications/#senior-director-enterprise-applications).
 
 ### Responsibilities
 
@@ -48,9 +48,9 @@ Mentorship: Build and manage global teams. Guide and coach team members. Mentors
 
 The Manager, Enterprise Applications, reports to the Senior Director, Enterprise Applications, and leads a team of highly-collaborative and results-oriented IT staff tasked with delivering global, high value IT applications across the company. The Manager has the skills, experience, drive and passion to ensure that GitLab has the appropriate IT applications to achieve/exceed corporate objectives; to ensure business alignment with team members and sponsors; and to anticipate the needs of the business and scale the team to stay ahead of the curve. This position has deep technical skills in Salesforce and can contribute to roadmap discussions across the organization. This function challenges the status quo; thrives and is successful in a dynamic environment. This team member must be motivated and successful at mentoring by building and sustaining professional relationships at all levels of an organization. The Manager has well-honed problem solving and decision making skills, is agile and adaptable, and can effectively manage change. This function is both strategic and tactical, can influence adoption, is results oriented, and has a strong client service orientation. The Manager has the reputation for raising the bar in terms of quality and execution.
 
-### Job Grade
+### Job Level
 
-The Manager, Enterprise Applications is a [grade 8](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades) and reports to the [Senior Director, Enterprise Applications](/job-description-library/finance/information-technology/senior-director-enterprise-applications/#senior-director-enterprise-applications).
+The Manager, Enterprise Applications is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource and reports to the [Senior Director, Enterprise Applications](/job-description-library/finance/information-technology/senior-director-enterprise-applications/#senior-director-enterprise-applications).
 
 ### Responsibilities
 
@@ -82,9 +82,9 @@ The Manager, Enterprise Applications is a [grade 8](/handbook/total-rewards/comp
 
 The CRM Systems, Manager (SFDC Architect) reports to the CRM Systems, Director and leads a team of highly-collaborative and results-oriented teams tasked with delivering global, high value Enterprise applications across the company. The Manager has the skills, experience, drive and passion to ensure that GitLab has the appropriate IT applications to achieve/exceed corporate objectives; to ensure business alignment with team members and sponsors; and to anticipate the needs of the business and scale the team to stay ahead of the curve. This role involves defining the business and technology architectures, guiding large project deliveries, and ensuring the successful integration of Salesforce within our organization. The ideal candidate would have a profound knowledge of top of the funnel Marketing Technology, CPQ, CLM, License Management, Billing, and ERP, best practices in engineering, and enterprise architecture standards. complemented by robust leadership and communication abilities.
 
-### Job Grade
+### Job Level
 
-Manager, CRM Systems & SFDC Architect is a [grade 8](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades) and reports to the [CRM Systems, Director](/job-description-library/finance/information-technology/senior-director-enterprise-applications/#director-crm-systems)
+Manager, CRM Systems & SFDC Architect is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource and reports to the [CRM Systems, Director](/job-description-library/finance/information-technology/senior-director-enterprise-applications/#director-crm-systems)
 
 ### Responsibilities
 
@@ -127,9 +127,9 @@ Manager, CRM Systems & SFDC Architect is a [grade 8](/handbook/total-rewards/com
 
 The Manager, Revenue Systems reports to the CRM Systems, Director and leads a team of highly-collaborative and results-oriented teams tasked with delivering global, high value Enterprise applications across the company. The Manager has the skills, experience, drive and passion to ensure that GitLab has the appropriate IT applications to achieve/exceed corporate objectives; to ensure business alignment with team members and sponsors; and to anticipate the needs of the business and scale the team to stay ahead of the curve. This role involves defining the business and technology architectures, guiding large project deliveries. The ideal candidate would have a profound knowledge of Quote to Cash, CPQ, Billing, and ERP, best practices in engineering, and enterprise architecture standards. complemented by robust leadership and communication abilities.
 
-### Job Grade
+### Job Level
 
-Manager, Revenue Systems is a [grade 8](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades) and reports to the [CRM Systems, Director](/job-description-library/finance/information-technology/senior-director-enterprise-applications/#director-crm-systems)
+Manager, Revenue Systems is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource and reports to the [CRM Systems, Director](/job-description-library/finance/information-technology/senior-director-enterprise-applications/#director-crm-systems)
 
 ### Responsibilities
 
@@ -161,9 +161,9 @@ Manager, Revenue Systems is a [grade 8](/handbook/total-rewards/compensation/com
 
 The Senior Manager, Enterprise Applications, reports to the Senior Director, Enterprise Applications, and leads a team of highly-collaborative and results-oriented IT staff tasked with delivering global, high value IT applications across the company. The Senior Manager has the skills, experience, drive and passion to ensure that GitLab has the appropriate IT applications to achieve/exceed corporate objectives; to ensure business alignment with team members and sponsors; and to anticipate the needs of the business and scale the team to stay ahead of the curve. This position has deep technical skills in Salesforce and can contribute to roadmap discussions across the organization. This function challenges the status quo; thrives and is successful in a dynamic environment. This team member must be motivated and successful at mentoring by building and sustaining professional relationships at all levels of an organization. The Senior Manager has well-honed problem solving and decision making skills, is agile and adaptable, and can effectively manage change. This function is both strategic and tactical, can influence adoption, is results oriented, and has a strong client service orientation. The Director has the reputation for raising the bar in terms of quality and execution.
 
-### Job Grade
+### Job Level
 
-The Senior Manager, Enterprise Applications is a [grade 9](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades) and reports to the [Senior Director, Enterprise Applications](/job-description-library/finance/information-technology/senior-director-enterprise-applications/#senior-director-enterprise-applications).
+The Senior Manager, Enterprise Applications is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource and reports to the [Senior Director, Enterprise Applications](/job-description-library/finance/information-technology/senior-director-enterprise-applications/#senior-director-enterprise-applications).
 
 ### Responsibilities
 
@@ -195,9 +195,9 @@ The Senior Manager, Enterprise Applications is a [grade 9](/handbook/total-rewar
 
 The Director, Enterprise Applications, reports to the Senior Director, Enterprise Applications, and leads a team of highly-collaborative and results-oriented IT staff tasked with delivering global, high value IT applications across the company. The Director has the skills, experience, drive and passion to ensure that GitLab has the appropriate IT applications to achieve/exceed corporate objectives; to ensure business alignment with team members and sponsors; and to anticipate the needs of the business and scale the team to stay ahead of the curve. This position has deep technical skills in Salesforce and can drive the roadmap across the Sales Systems tech stack including such systems as Billing systems (Zuora, NetSuite), Marketing systems (Marketo), ZenDesk/Service Cloud/ServiceNow, Sales Enablement tools (WalkMe, SpekIt), CLM, and Integrations. This function challenges the status quo; thrives and is successful in a dynamic environment. This team member must be motivated and successful at mentoring by building and sustaining professional relationships at all levels of an organization. The Director has well-honed problem solving and decision making skills, is agile and adaptable, and can effectively manage change. This function is both strategic and tactical, can influence adoption, is results oriented, and has a strong client service orientation. The Director has the reputation for raising the bar in terms of quality and execution.
 
-### Job Grade
+### Job Level
 
-The Director, Enterprise Applications is a [grade 10](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades) and reports to the [Senior Director, Enterprise Applications](/job-description-library/finance/information-technology/senior-director-enterprise-applications/#senior-director-enterprise-applications).
+The Director, Enterprise Applications is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource and reports to the [Senior Director, Enterprise Applications](/job-description-library/finance/information-technology/senior-director-enterprise-applications/#senior-director-enterprise-applications).
 
 ### Responsibilities
 
@@ -231,9 +231,9 @@ The Director, Enterprise Architecture and Applications, reports to the VP, IT an
 This role requires a seasoned leader with extensive experience in managing, directing and optimizing ERP, CRM, and ITSM systems to ensure seamless integration, superior performance, and alignment with the company’s strategic goals. This position is a key role as we embark on a transformative journey to enhance our business operations through the strategic implementation and management of advanced business systems. This position has deep technical skills in SaaS applications and can drive the roadmap and architecture across the Enterprise Applications tech stack.
 This function challenges the status quo; thrives and is successful in a dynamic environment. This team member must be motivated and successful at mentoring by building and sustaining professional relationships at all levels of an organization. The Director has well-honed problem solving and decision making skills, is agile and adaptable, and can effectively manage change. This function is both strategic and tactical, can influence adoption, is results oriented, and has a strong client service orientation. The Director has the reputation for raising the bar in terms of quality and execution.
 
-### Job Grade
+### Job Level
 
-The Director, Enterprise Architecture and Applications is a [grade 10](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades) and reports to the VP, IT
+The Director, Enterprise Architecture and Applications is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource and reports to the VP, IT
 
 ### Responsibilities
 
@@ -284,9 +284,9 @@ Partnerships:
 The Senior Director, Enterprise Applications, reports to the VP of Information Technology, and leads a team of highly-collaborative and results-oriented IT staff tasked with delivering global, high value IT applications across the company. The Senior Director has the skills, experience, drive and passion to ensure that GitLab has the appropriate IT applications to achieve/exceed corporate objectives; to ensure business alignment with executive team members and sponsors; and to anticipate the needs of the business and scale the team to stay ahead of the curve. This function challenges the status quo; thrives and is successful in a dynamic environment.
 This team member must be motivated and successful at mentoring by building and sustaining professional relationships at all levels of an organization. The Senior Director has well-honed problem solving and decision making skills, is agile and adaptable, and can effectively manage change. This function is both strategic and tactical, can influence adoption, is results oriented, and has a strong client service orientation. The Senior Director has the reputation for raising the bar in terms of quality and execution.
 
-### Job Grade
+### Job Level
 
-The Senior Director, Enterprise Applications is a [grade 11](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The Senior Director, Enterprise Applications is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 ### Responsibilities
 

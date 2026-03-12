@@ -6,9 +6,9 @@ title: "Multinational Tax Analyst (Non US)"
 
 The Multinational Tax Analyst (Non US) reports to the Multinational Tax Senior Manager (Non US)
 
-## Multinational Tax Analyst Job Grade
+## Multinational Tax Analyst Job Level
 
-The Multinational Tax Analyst is a [grade 6](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The Multinational Tax Analyst is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 ## Multinational Tax Analyst (Non US) Responsibilities
 

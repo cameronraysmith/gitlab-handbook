@@ -23,21 +23,21 @@ The Digital Success team is expected to:
 
 ## Levels
 
-| Role                              | Grade                                                                                             |
-|-----------------------------------|---------------------------------------------------------------------------------------------------|
-| Associate Digital Customer Manager | [Grade 5](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades)  |
-| Digital Success Manager           | [Grade 6](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades)  |
-| Senior Digital Success Manager    | [Grade 7](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades)  |
-| Manager, Digital Success          | [Grade 8](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades)  |
-| Director, Digital Success         | [Grade 10](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades) |
+### Roles
+
+- Associate Digital Customer Manager
+- Digital Success Manager
+- Senior Digital Success Manager
+- Manager, Digital Success
+- Director, Digital Success
 
 ### Associate Digital Success Manager
 
 The Associate Digital Success Manager reports to the Director, Digital Success.
 
-#### Associate Digital Success Manager Job Grade
+#### Associate Digital Success Manager Job Level
 
-The Associate Digital Success Manager is a [Grade 5](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The Associate Digital Success Manager is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 #### Associate Digital Success Manager Responsibilities
 
@@ -61,9 +61,9 @@ The Associate Digital Success Manager is a [Grade 5](/handbook/total-rewards/com
 
 The Digital Success Manager reports to the Director, Digital Success.
 
-#### Digital Success Manager Job Grade
+#### Digital Success Manager Job Level
 
-The Digital Success Manager is a [Grade 6](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The Digital Success Manager is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 #### Digital Success Manager Responsibilities
 
@@ -89,9 +89,9 @@ The Digital Success Manager is a [Grade 6](/handbook/total-rewards/compensation/
 
 The Senior Digital Success Manager reports to the Director, Digital Success.
 
-#### Senior Digital Success Manager Job Grade
+#### Senior Digital Success Manager Job Level
 
-The Senior Digital Success Manager is a [Grade 7](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The Senior Digital Success Manager is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 #### Senior Digital Success Manager Responsibilities
 
@@ -117,7 +117,7 @@ The Senior Digital Success Manager is a [Grade 7](/handbook/total-rewards/compen
 
 The Manager, Digital Success reports to the Senior Manager or Director, Digital Success.
 
-#### Manager, Digital Success Job Grade
+#### Manager, Digital Success Job Level
 
 The Manager, Digital Success is a Grade 8.
 
@@ -151,7 +151,7 @@ The Manager, Digital Success is a Grade 8.
 
 The Senior Manager, Digital Success reports to the Director, Digital Success.
 
-### Senior Manager, Digital Success Job Grade
+### Senior Manager, Digital Success Job Level
 
 The Senior Manager, Digital Success is a Grade 9.
 
@@ -185,9 +185,9 @@ The Senior Manager, Digital Success is a Grade 9.
 
 The Director, Digital Success reports to the [VP of Customer Success](/job-description-library/sales/customer-success-leadership/#vice-president-of-customer-success).
 
-#### Director, Digital Success Job Grade
+#### Director, Digital Success Job Level
 
-The Director, Digital Success is a [Grade 10](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The Director, Digital Success is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 #### Director, Digital Success Responsibilities
 
@@ -247,4 +247,4 @@ Additional details about our process can be found on our [hiring page](/handbook
 
 ## Compensation
 
-To view the relevant compensation range for your location, please visit our [compensation calculator](/handbook/total-rewards/compensation/compensation-calculator/). This role also includes equity and variable pay opportunities in addition to base compensation.
+To view the relevant compensation range for your location, please visit our [compensation](/handbook/total-rewards/compensation/) page. This role also includes equity and variable pay opportunities in addition to base compensation.

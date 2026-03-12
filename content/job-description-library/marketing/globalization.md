@@ -9,9 +9,9 @@ summary: Lead GitLab's go-to-market localization strategy, operations and techno
 
 The Senior Globalization Enablement Manager reports to the Director, Globalization & Localization.
 
-### Senior Globalization Enablement Manager Job Grade
+### Senior Globalization Enablement Manager Job Level
 
-The Senior Globalization Enablement Manager is a [grade 7](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades) role.
+The Senior Globalization Enablement Manager is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 ### Senior Globalization Enablement Manager Overview
 
@@ -61,9 +61,9 @@ The next step in the Globalization Enablement Manager job family is not yet defi
 
 The Content Manager reports to the Director, Globalization & Localization.
 
-### Senior Localization Content Manager Job Grade
+### Senior Localization Content Manager Job Level
 
-The Senior Localization Content Manager is a [grade 7](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades) role.
+The Senior Localization Content Manager is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 ### Senior Localization Content Manager Overview
 
@@ -113,9 +113,9 @@ The next step in the Localization Content Manager job family is not yet defined 
 
 The Technical Program Manager, Globalization and Localization reports to the Senior Manager, Globalization Technology.
 
-## Technical Program Manager, Localization Job Grade
+## Technical Program Manager, Localization Job Level
 
-The Technical Program Manager, Localization is a [grade 7](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades) role.
+The Technical Program Manager, Localization is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 ## Program Leadership
 
@@ -156,9 +156,9 @@ The Technical Program Manager, Localization is a [grade 7](/handbook/total-rewar
 
 The Staff Fullstack Engineer, Globalization and Localization reports to the Senior Manager, Globalization Technology.
 
-#### Staff Fullstack Engineer, Localization Job Grade
+#### Staff Fullstack Engineer, Localization Job Level
 
-The Staff Fullstack Engineer, Localization is a [grade 8](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades) role.
+The Staff Fullstack Engineer, Localization is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 ### Engineering Leadership
 
@@ -200,9 +200,9 @@ The Staff Fullstack Engineer, Localization is a [grade 8](/handbook/total-reward
 
 The Senior Fullstack Engineer, Globalization and Localization reports to the Senior Manager, Globalization Technology.
 
-#### Senior Fullstack Engineer, Localization Job Grade
+#### Senior Fullstack Engineer, Localization Job Level
 
-The Senior Fullstack Engineer, Localization is a [grade 7](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades) role.
+The Senior Fullstack Engineer, Localization is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 #### Senior Fullstack Engineer, Localization Role Overview
 
@@ -261,9 +261,9 @@ Note: Staff and above positions at GitLab are more of a role than just a level. 
 
 The Senior Manager, Globalization Technology reports to the Director, Globalization & Localization.
 
-#### Senior Manager, Globalization Technology Job Grade
+#### Senior Manager, Globalization Technology Job Level
 
-The Senior Manager, Globalization Technology is a [grade 9](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades) role.
+The Senior Manager, Globalization Technology is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 #### Senior Manager, Globalization Technology Role
 
@@ -308,9 +308,9 @@ The next step in the Globalization Technology job family is Director, Globalizat
 
 The Director, Globalization & Localization reports to the VP Marketing Strategy & Platforms.
 
-#### Director, Globalization & Localization Job Grade
+#### Director, Globalization & Localization Job Level
 
-The Director, Globalization & Localization is a [grade 10](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades) role.
+The Director, Globalization & Localization is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 #### Director, Globalization & Localization Role
 

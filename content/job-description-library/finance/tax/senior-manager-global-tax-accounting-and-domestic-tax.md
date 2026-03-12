@@ -6,9 +6,9 @@ title: "Senior Manager, Global Tax Accounting and Domestic Tax"
 
 The Senior Manager, Global Tax Accounting and Domestic Tax reports to the Director,  Global Tax Accounting and Domestic Tax.
 
-## Senior Manager, Global Tax Accounting and Domestic Tax Job Grade
+## Senior Manager, Global Tax Accounting and Domestic Tax Job Level
 
-The Senior Manager, Global tax Accounting and Domestic Tax is a grade 9.
+The Senior Manager, Global tax Accounting and Domestic Tax is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 ## Senior Manager, Global Tax Accounting and Domestic Tax Responsibilities
 

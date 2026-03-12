@@ -6,9 +6,9 @@ This Director, Online Sales & Self Service Growth role is part of a team focused
 
 The Director, Online Sales & Self Service Growth reports to the [VP, Online Sales and Self Service](/job-description-library/sales/vice-president-online-sales-and-self-service/).
 
-## Job Grade
+## Job Level
 
-The Director, Online Sales & Self Service Growth is a [grade 10](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The Director, Online Sales & Self Service Growth is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 ## Responsibilities
 

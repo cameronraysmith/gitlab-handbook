@@ -8,9 +8,9 @@ title: People Operations Program Manager
 
 The People Operations Program Manager reports to the Director, People Tools & Technology.
 
-#### People Operations Program Manager Job Grade
+#### People Operations Program Manager Job Level
 
-The People Operations Program Manager is a [grade 6]({{% ref "compensation-calculator#gitlab-job-grades" %}}).
+The People Operations Program Manager is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 #### People Operations Program Manager Responsibilities
 
@@ -60,9 +60,9 @@ The People Operations Program Manager is a [grade 6]({{% ref "compensation-calcu
 
 The Senior People Operations Program Manager reports to the Director, People Tools & Technology.
 
-#### Senior People Operations Program Manager Job Grade
+#### Senior People Operations Program Manager Job Level
 
-The Senior People Operations Program Manager is a [grade 7](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The Senior People Operations Program Manager is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 #### Senior People Operations Program Manager Responsibilities
 
@@ -113,9 +113,9 @@ The Senior People Operations Program Manager is a [grade 7](/handbook/total-rewa
 
 The Senior People Operations Program Manager reports to the Director, People Tools & Technology.
 
-#### Staff People Operations Program Manager Job Grade
+#### Staff People Operations Program Manager Job Level
 
-The Senior People Operations Program Manager is a [grade 8](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The Senior People Operations Program Manager is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 #### Staff People Operations Program Manager Responsibilities
 

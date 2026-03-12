@@ -11,7 +11,7 @@ The Field Marketing Manager position is responsible for all regional marketing s
 
 Field Marketing Manager - (REGION) AMER - responsible for supporting regional specific AMER sales terrory(ies).
 
-Field Marketing Manager - US-Public Sector is responsible for supporting the US-Public Sector sales terrority. Our US-Public Sector Field Marketing Manager position has a separate compensation calculator, therefore has [its own job family page](/job-description-library/marketing/field-marketing-manager-public-sector/) with additional detail.
+Field Marketing Manager - US-Public Sector is responsible for supporting the US-Public Sector sales terrority. Our US-Public Sector Field Marketing Manager position has a separate compensation method, therefore has [its own job family page](/job-description-library/marketing/field-marketing-manager-public-sector/) with additional detail.
 
 Field Marketing Manager - EMEA is responsible for supporting our Europe, Middle East, and Africa (EMEA) sales terrory(ies).
 
@@ -62,9 +62,9 @@ A successful Field Marketing Manager has substantial understanding of sales-focu
 
 A successful Associate Field Marketing Manager plays a critical role in executing field marketing strategies and initiatives. This role involves close collaboration with cross-functional teams, including sales, marketing, and product, to drive sales pipeline growth for our Sales and Ecosystem programs. The ideal candidate thrives in taking ownership of regional marketing programs, excels in detailed planning, and maintains proactive communication. Reporting to the Senior Manager of Regional Marketing, the Associate Field Marketing Manager will support Field Marketing Managers in delivering impactful marketing experiences aligned with our sales objectives. Additionally, this role may occasionally assist the Channel Marketing Manager in executing targeted marketing initiatives for the ecosystem team, such as managing joint campaigns, coordinating partner events, and ensuring these efforts align with broader ecosystem goals.
 
-### Job Grade
+### Job Level
 
-The Associate Field Marketing Manager is a [grade 5](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The Associate Field Marketing Manager is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 ### Tool Proficiency
 
@@ -122,9 +122,9 @@ Work with key internal teams such as:
 
 ## Field Marketing Manager
 
-### Job Grade
+### Job Level
 
-The Field Marketing Manager is a [grade 6](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The Field Marketing Manager is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 ### Responsibilities
 
@@ -165,9 +165,9 @@ The Field Marketing Manager is a [grade 6](/handbook/total-rewards/compensation/
 
 As Field Marketing Managers progress throughout their career at GitLab or we find the need to hire a Field Marketing Manager who has more years of relevant experience, there will be a need for a Senior Field Marketing Manager position with in the Field Marketing Organization. The Senior Field Marketing Manager will report into the Manager of Field Marketing for which region they report into.
 
-### Job Grade
+### Job Level
 
-The Senior Field Marketing Manager is a [grade 7](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The Senior Field Marketing Manager is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 ### Responsibilities
 
@@ -197,9 +197,9 @@ This role includes all of the performance indicators of the previous level plus:
 
 ## Staff Field Marketing Manager
 
-### Job Grade
+### Job Level
 
-The Staff Field Marketing Manager is a [grade 8](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The Staff Field Marketing Manager is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 ### Requirements
 
@@ -226,9 +226,9 @@ This role includes all of the performance indicators of the previous level plus:
 
 As GitLab grows, it will be important to have regional leadership to scale the field and channel marketing activities. The Manager, Regional Marketing, is a leadership role responsible for managing both field and channel marketers in a specific region, including both commercial and public sector activities. The Manager, Regional Marketing will report to the Director of Regional Marketing.
 
-### Job Grade
+### Job Level
 
-The Manager, Field Marketing is a [grade 8](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The Manager, Field Marketing is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 ### Responsibilities
 
@@ -289,9 +289,9 @@ Candidates for this position can expect the hiring process to follow the order b
 
 In addition to meeting all of the requirements of a Manager, Regional Marketing, the Senior Manager will have the following:
 
-### Job Grade
+### Job Level
 
-The Senior Manager, Field Marketing is a [grade 9](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The Senior Manager, Field Marketing is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 ### Responsibilities
 

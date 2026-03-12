@@ -6,9 +6,9 @@ title: "Multinational Senior Tax Manager"
 
 The Multinational Tax Senior Manager reports to the Sr. Director, Multinational Tax.
 
-## Multinational Tax Senior Manager Job Grade
+## Multinational Tax Senior Manager Job Level
 
-The Multinational Tax Senior Manager is a job [grade 9](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The Multinational Tax Senior Manager is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 ## Multinational Senior Tax Manager  Responsibilities
 

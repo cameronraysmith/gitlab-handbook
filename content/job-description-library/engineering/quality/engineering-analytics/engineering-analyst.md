@@ -43,9 +43,9 @@ They work closely with GitLab's Data team to enable new data capabilities that d
 
 ### Engineering Analyst
 
-#### Engineering Analyst Job Grade
+#### Engineering Analyst Job Level
 
-The Engineering Analyst is a [grade 6](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The Engineering Analyst is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 #### Engineering Analyst Responsibilities
 
@@ -62,9 +62,9 @@ The Engineering Analyst is a [grade 6](/handbook/total-rewards/compensation/comp
 
 ### Senior Engineering Analyst
 
-#### Senior Engineering Analyst Job Grade
+#### Senior Engineering Analyst Job Level
 
-The Senior Engineering Analyst is a [grade 7](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The Senior Engineering Analyst is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 #### Senior Engineering Analyst Responsibilities
 
@@ -86,9 +86,9 @@ The Senior Engineering Analyst role extends the [Engineering Analyst](#engineeri
 
 ### Staff Engineering Analyst
 
-#### Staff Engineering Analyst Job Grade
+#### Staff Engineering Analyst Job Level
 
-The Staff Engineering Analyst is a [grade 8](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The Staff Engineering Analyst is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 #### Staff Engineering Analyst Responsibilities
 

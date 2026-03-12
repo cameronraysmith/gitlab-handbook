@@ -6,9 +6,9 @@ title: "Channel Programs & Enablement"
 
 The Director of Partner Programs & Enablement helps manage and support the growth of the channel business. They are responsible for the day to day channel program development/operation as well as the execution of our partner program. The Director, Channel Programs and Enablement reports into the VP, Channel Sales and works cross-functionally with marketing, sales, product, channel ops, and legal to integrate channel programs throughout the business.
 
-### Job Grade
+### Job Level
 
-The Director, Channel Programs & Enablement is a [grade 10](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The Director, Channel Programs & Enablement is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 ### Responsibilities
 
@@ -44,9 +44,9 @@ The Director, Channel Programs & Enablement is a [grade 10](/handbook/total-rewa
 
 The Channel Program Manager will be responsible for the design, management & execution of GitLab's Channels & Alliances Partner Programs.  In addition to the partner programs, the Channel Programs Managers will manage deal registration, recruitment and partner success programs and manage the partner advisory council.
 
-### Job Grade
+### Job Level
 
-The Senior Channel Program Manager is a [grade 7](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The Senior Channel Program Manager is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 ### Responsibilities
 
@@ -76,9 +76,9 @@ The Senior Channel Program Manager is a [grade 7](/handbook/total-rewards/compen
 
 The Senior Director, Channel Programs & Enablement reports to the [VP of Global Channels](/job-description-library/sales/vp-of-global-channels/).
 
-### Job Grade
+### Job Level
 
-The Senior Director, Channel Programs & Enablement is a [grade 11](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The Senior Director, Channel Programs & Enablement is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 ### Responsibilities
 

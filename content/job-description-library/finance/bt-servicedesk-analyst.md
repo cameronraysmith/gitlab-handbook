@@ -29,9 +29,9 @@ title: "Business Technology Service Desk"
 
 ### Business Technology Service Desk Analyst (Intermediate)
 
-#### Job Grade
+#### Job Level
 
-The BT Service Desk Analyst (Intermediate) is a [grade 6](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The BT Service Desk Analyst (Intermediate) is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 #### Responsibilities
 
@@ -43,9 +43,9 @@ The BT Service Desk Analyst (Intermediate) share the same requirements outlined 
 
 ### Senior BT Service Desk Analyst
 
-#### Job Grade
+#### Job Level
 
-The Senior BT Service Desk Analyst is a [grade 7](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The Senior BT Service Desk Analyst is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 #### Responsibilities
 

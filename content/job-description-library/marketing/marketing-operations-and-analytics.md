@@ -7,9 +7,9 @@ summary: " "
 
 ### Senior Director, Marketing Operations and Analytics
 
-#### Senior Director, Marketing Operations and Analytics Job Grade
+#### Senior Director, Marketing Operations and Analytics Job Level
 
-The Senior Director, Marketing Operations and Analytics is a [grade 11](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The Senior Director, Marketing Operations and Analytics is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 #### Senior Director, Marketing Operations and Analytics Responsibilities
 
@@ -45,9 +45,9 @@ The Senior Director, Marketing Operations and Analytics is a [grade 11](/handboo
 
 ### VP, Marketing Operations and Analytics
 
-#### VP, Marketing Operations and Analytics Job Grade
+#### VP, Marketing Operations and Analytics Job Level
 
-The VP, Marketing Operations and Analytics is a [grade 12](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades)).
+The VP, Marketing Operations and Analytics is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 #### VP, Marketing Operations and Analytics Responsibilities
 

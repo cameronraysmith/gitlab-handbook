@@ -9,9 +9,9 @@ summary: " "
 
 The Analyst Relations Manager reports to Manager, Analyst Relations.
 
-#### Analyst Relations Manager Job Grade
+#### Analyst Relations Manager Job Level
 
-The Analyst Relations Manager is a [grade 6](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The Analyst Relations Manager is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 #### Analyst Relations Manager Requirements
 
@@ -46,9 +46,9 @@ The Analyst Relations Manager is a [grade 6](/handbook/total-rewards/compen
 
 The Senior Analyst Relations Manager reports to Manager, Analyst Relations.
 
-#### Senior Analyst Relations Manager Job Grade
+#### Senior Analyst Relations Manager Job Level
 
-The Senior Analyst Relations Manager is a [grade 7](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades)
+The Senior Analyst Relations Manager is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 #### Senior Analyst Relations Manager Responsibilities
 
@@ -70,9 +70,9 @@ The Senior Analyst Relations Manager is a [grade 7](/handbook/total-rewards
 
 The Staff Analyst Relations Manager reports to Manager, Analyst Relations.
 
-#### Staff Analyst Relations Manager Job Grade
+#### Staff Analyst Relations Manager Job Level
 
-The Staff Analyst Relations Manager is a [grade 8](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The Staff Analyst Relations Manager is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 #### Staff Analyst Relations Manager Requirements
 
@@ -90,9 +90,9 @@ The Staff Analyst Relations Manager is a [grade 8](/handbook/total-rewards/
 - Excellent communicator with proven ability to clearly convey ideas and data in written and verbal presentations to a variety of audiences.
 - Ability and interest to design, build, implement, and use data-driven mechanisms to simplify and speed decision making regarding analyst relations activities.
 
-#### Principal Analyst Relations Manager Job Grade
+#### Principal Analyst Relations Manager Job Level
 
-The Principal Analyst Relations Manager is a [grade 9](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The Principal Analyst Relations Manager is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 The Principal Industry Analyst Relations is responsible for executing the strategic industry analyst relations plan. This is a results-oriented role with a strong knowledge of analyst relations best practices and a keen eye for detail. The Principal Industry Analyst Relations collaborates closely with the Director of Analyst Relations and Product Marketing and Product Management to ensure the GitLab brand is represented fairly in all relevant research reports. This is an independent contributor role reporting to the Senior Director of Corporate Communications.
 
@@ -135,9 +135,9 @@ Events
 - Ability to link AR plans and activities to business results
 - Ability to travel to GitLab events and industry tradeshows and conferences (up to 20%)
 
-#### Director of Industry Analyst Relations Job Grade
+#### Director of Industry Analyst Relations Job Level
 
-The Director of Industry Analyst Relations is a [grade 10](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The Director of Industry Analyst Relations is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 The Director of Industry Analyst Relations is responsible for the strategy and implementation of the industry analyst relations program, cultivating strategic relationships and creating mindshare with key analysts through education, customer references, and two-way communication around key product updates. This leader plays a critical role in GitLab achieving its long-term growth vision by helping to shape analyst perceptions of the outcomes we enable customers to achieve and how we serve customers in ways other companies can't. The Director of Industry Analyst Relations collaborates closely with Product Marketing, Product Management, and key executives. This is an independent contributor role reporting to the Senior Director of Corporate Communications.
 

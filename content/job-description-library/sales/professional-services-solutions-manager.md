@@ -8,9 +8,9 @@ title: "Professional Services Solutions Manager"
 
 The Solutions Manager (Intermediate) reports to Sr. Manager of Professional Services Practice Development.
 
-### Solutions Manager (Intermediate) Job Grade
+### Solutions Manager (Intermediate) Job Level
 
-The Solutions Manager (Intermediate) is a [grade 6](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The Solutions Manager (Intermediate) is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 #### Solutions Manager (Intermediate) Responsibilities
 
@@ -40,9 +40,9 @@ The Solutions Manager (Intermediate) is a [grade 6](/handbook/total-rewards/comp
 
 The Senior Solutions Manager reports to Sr. Manager of Professional Services Practice Development.
 
-### Senior Solutions Manager Job Grade
+### Senior Solutions Manager Job Level
 
-The Senior Solutions Manager is a [grade 7](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The Senior Solutions Manager is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 ### Senior Solutions Manager Responsibilities
 

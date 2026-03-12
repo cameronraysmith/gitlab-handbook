@@ -46,9 +46,9 @@ Frontend engineers in UX collaborate closely with [product designers](/job-descr
 
 A Frontend Engineer reports to a UX Engineering Manager or [Product Design Manager](/job-description-library/product/product-design-management/#product-design-manager).
 
-#### Job Grade
+#### Job Level
 
-The Frontend Engineer is a [grade 6](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The Frontend Engineer is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 #### Responsibilities
 
@@ -70,9 +70,9 @@ A Frontend Engineer is expected to meet the base requirements and execute the re
 
 The Senior Frontend Engineer reports to a UX Engineering Manager or [Product Design Manager](/job-description-library/product/product-design-management/#product-design-manager).
 
-#### Job Grade
+#### Job Level
 
-The Senior Frontend Engineer is a [grade 7](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The Senior Frontend Engineer is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 #### Responsibilities
 
@@ -96,9 +96,9 @@ A Senior Frontend Engineer is expected to meet the base requirements and execute
 
 A Staff Frontend Engineer reports to a UX Engineering Manager or [Product Design Manager](/job-description-library/product/product-design-management/#product-design-manager).
 
-#### Job Grade
+#### Job Level
 
-The Frontend Engineer is a [grade 8](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The Frontend Engineer is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 #### Responsibilities
 

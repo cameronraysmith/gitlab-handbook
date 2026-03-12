@@ -16,9 +16,9 @@ Additional details on career paths within quota carrying roles at GitLab [can be
 
 ## Associate Strategic Account Executive
 
-### Job Grade
+### Job Level
 
-The Associate Strategic Account Executive is a [grade 8](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The Associate Strategic Account Executive is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 ### Responsibilities
 
@@ -55,9 +55,9 @@ The Associate Strategic Account Executive is a [grade 8](/handbook/total-rewards
 
 The Strategic Account Executive role extends the Associate Strategic Account Executive role outlined above. A Strategic Account Executive reports to an Area Sales Manager or Regional Director.
 
-### Job Grade
+### Job Level
 
-The Strategic Account Executive is a [grade 8](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The Strategic Account Executive is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 ### Responsibilities
 
@@ -95,9 +95,9 @@ The [confidence gap](https://www.theatlantic.com/magazine/archive/2014/05/the-co
 
 The Sr. Strategic Account Executive  role extends the Strategic Account Executive role outlined above. This most senior-level Strategic Account Executive extends the role to include more responsibilities based on experience, expertise and team influence.
 
-### Job Grade
+### Job Level
 
-The Senior Strategic Account Executive is a [grade 8](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The Senior Strategic Account Executive is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 ### Responsibilities
 
@@ -141,9 +141,9 @@ The confidence gap exists. The above list is intended to show the kinds of exper
 
 The Major Account Executive reports  to an Area Sales Manager or Regional Director.
 
-### Job Grade
+### Job Level
 
-The Major Account Executive Leader is a [grade 8](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The Major Account Executive Leader is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 ### Responsibilities
 
@@ -175,9 +175,9 @@ The Major Account Executive Leader is a [grade 8](/handbook/total-rewards/compen
 
 The Sr. Major Account Executive  role extends the Major Account Executive role outlined above. This most senior-level Major Account Executive extends the role to include more responsibilities based on experience, expertise and team influence.
 
-### Job Grade
+### Job Level
 
-The Senior Major Account Executive Leader is a [grade 8](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The Senior Major Account Executive Leader is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 ### Responsibilities
 

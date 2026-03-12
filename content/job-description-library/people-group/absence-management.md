@@ -8,9 +8,9 @@ title: "Absence Management"
 
 The Absence Management Specialist reports to the Manager, Absence Management.
 
-### Absence Management Specialist Job Grade
+### Absence Management Specialist Job Level
 
-The Absence Management Specialist is a [grade 5](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The Absence Management Specialist is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 ### Absence Management Specialist Responsibilities
 
@@ -40,9 +40,9 @@ The Absence Management Specialist is a [grade 5](/handbook/total-rewards/compens
 Senior Absence Management Specialist
 The Senior Absence Management Specialist reports to the Manager, Absence Management.
 
-### Job Grade
+### Job Level
 
-The Senior Absence Management Specialist is a [grade 6](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The Senior Absence Management Specialist is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 ### Responsibilities
 
@@ -81,9 +81,9 @@ Additional details about our process can be found on our [hiring page](/handbook
 
 The Senior Absence Management Partner reports to Manager, Absence Management.
 
-### Senior Absence Management Partner Job Grade
+### Senior Absence Management Partner Job Level
 
-The Senior Absence Management Partner is a [grade 7](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The Senior Absence Management Partner is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 ### Senior Absence Management Partner Responsibilities
 
@@ -129,9 +129,9 @@ The next step in the job family is the Absence Management Manager.
 
 The Absence Management Manager reports to the Director, Team Member Relations.
 
-### Absence Management Manager Job Grade
+### Absence Management Manager Job Level
 
-The Absence Management Manager is a [grade 8](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The Absence Management Manager is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 ### Absence Management Manager Responsibilities
 

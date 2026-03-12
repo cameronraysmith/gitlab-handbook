@@ -7,9 +7,9 @@ description: The Director of Compliance is responsible for providing counsel and
 
 The Director of Compliance reports to the [Senior Director of Legal, Corporate](/job-description-library/legal-and-corporate-affairs/director-legal-us/#senior-director-legal).
 
-### Director of Compliance: Job Grade
+### Director of Compliance: Job Level
 
-The Director of Compliance is a [Grade 10](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The Director of Compliance is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 ### Director of Compliance: Responsibilities
 

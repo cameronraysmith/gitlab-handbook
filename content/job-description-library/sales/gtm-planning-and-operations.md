@@ -31,9 +31,9 @@ The Go-to-Market (GTM) Planning and Operations job family supports GitLab's go-t
 
 The GTM Planning and Operations Analyst reports to the [Senior Director, GTM Planning & Operations](/job-description-library/sales/gtm-planning-and-operations/).
 
-#### GTM Planning and Operations Analyst Job Grade
+#### GTM Planning and Operations Analyst Job Level
 
-The GTM Planning and Operations Analyst is a [grade 6](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The GTM Planning and Operations Analyst is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 #### GTM Planning and Operations Analyst Responsibilities
 
@@ -52,9 +52,9 @@ The GTM Planning and Operations Analyst is a [grade 6](/handbook/total-rewards/c
 
 The GTM Planning and Operations Senior Analyst reports to the [Senior Director, GTM Planning & Operations](/job-description-library/sales/gtm-planning-and-operations/).
 
-#### GTM Planning and Operations Senior Analyst Job Grade
+#### GTM Planning and Operations Senior Analyst Job Level
 
-The GTM Planning and Operations Senior Analyst is a [grade 7](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The GTM Planning and Operations Senior Analyst is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 #### GTM Planning and Operations Senior Analyst Responsibilities
 
@@ -74,9 +74,9 @@ The GTM Planning and Operations Senior Analyst is a [grade 7](/handbook/total-re
 
 The GTM Planning and Operations Manager reports to the [Senior Director, GTM Planning & Operations](/job-description-library/sales/gtm-planning-and-operations/).
 
-#### GTM Planning and Operations Manager Job Grade
+#### GTM Planning and Operations Manager Job Level
 
-The GTM Planning and Operations Manager is a [grade 8](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The GTM Planning and Operations Manager is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 #### GTM Planning and Operations Manager Responsibilities
 
@@ -97,9 +97,9 @@ The GTM Planning and Operations Manager is a [grade 8](/handbook/total-rewards/c
 
 The Manager, GTM Planning and Operations reports to the [Senior Director, GTM Planning & Operations](/job-description-library/sales/gtm-planning-and-operations/).
 
-#### Manager, GTM Planning and Operations Job Grade
+#### Manager, GTM Planning and Operations Job Level
 
-The Manager, GTM Planning and Operations is a [grade 8](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The Manager, GTM Planning and Operations is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 #### Manager, GTM Planning and Operations Responsibilities
 
@@ -121,9 +121,9 @@ The Manager, GTM Planning and Operations is a [grade 8](/handbook/total-rewards/
 
 The Senior Manager, GTM Planning and Operations reports to the [Senior Director, GTM Planning & Operations](/job-description-library/sales/gtm-planning-and-operations/).
 
-#### Senior Manager, GTM Planning and Operations Job Grade
+#### Senior Manager, GTM Planning and Operations Job Level
 
-The Senior Manager, GTM Planning and Operations is a [grade 9](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The Senior Manager, GTM Planning and Operations is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 #### Senior Manager, GTM Planning and Operations Responsibilities
 
@@ -145,9 +145,9 @@ The Senior Manager, GTM Planning and Operations is a [grade 9](/handbook/total-r
 
 The Director, GTM Planning and Operations reports to the [VP, Revenue Strategy, Operations, & Enablement](/job-description-library/sales/sales-strategy/#vice-president-sales-strategy--analytics).
 
-#### Director, GTM Planning and Operations Job Grade
+#### Director, GTM Planning and Operations Job Level
 
-The Director, GTM Planning and Operations is a [grade 10](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The Director, GTM Planning and Operations is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 #### Director, GTM Planning and Operations Responsibilities
 
@@ -171,9 +171,9 @@ The Director, GTM Planning and Operations is a [grade 10](/handbook/total-reward
 
 The Senior Director, GTM Planning and Operations reports to the [VP, Revenue Strategy, Operations, & Enablement](/job-description-library/sales/sales-strategy/#vice-president-sales-strategy--analytics).
 
-#### Senior Director, GTM Planning and Operations Job Grade
+#### Senior Director, GTM Planning and Operations Job Level
 
-The Senior Director, GTM Planning and Operations is a [grade 11](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The Senior Director, GTM Planning and Operations is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 #### Senior Director, GTM Planning and Operations Responsibilities
 

@@ -33,9 +33,9 @@ Security research engineers are subject matter experts (SME) that conduct resear
 
 This position reports to the [Security Manager, Security Research](#security-manager-security-research) role at GitLab.
 
-#### Senior Security Research Engineer Job Grade
+#### Senior Security Research Engineer Job Level
 
-The role is a [grade 7](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The role is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 #### Senior Security Research Engineer Responsibilities
 
@@ -54,9 +54,9 @@ The role is a [grade 7](/handbook/total-rewards/compensation/compensation-calcul
 
 This position reports to the [Security Manager, Security Research](#security-manager-security-research) role at GitLab.
 
-#### Staff Security Research Engineer Job Grade
+#### Staff Security Research Engineer Job Level
 
-The role is a [grade 8](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The role is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 #### Staff Security Research Engineer Responsibilities
 
@@ -79,9 +79,9 @@ The role is a [grade 8](/handbook/total-rewards/compensation/compensation-calcul
 
 This position reports to the [Senior Security Manager, Security Research](#senior-security-manager-security-research) role at GitLab.
 
-#### Principal Security Research Engineer Job Grade
+#### Principal Security Research Engineer Job Level
 
-The role is a [grade 9](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The role is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 #### Principal Security Research Engineer Responsibilities
 
@@ -109,9 +109,9 @@ The role is a [grade 9](/handbook/total-rewards/compensation/compensation-calcul
 
 This position reports to the [Threat Management Director](/job-description-library/security/security-leadership/) role at GitLab.
 
-#### Distinguished Security Research Engineer Job Grade
+#### Distinguished Security Research Engineer Job Level
 
-The role is a [grade 10](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The role is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 #### Distinguished Security Research Engineer Responsibilities
 
@@ -139,9 +139,9 @@ The role is a [grade 10](/handbook/total-rewards/compensation/compensation-calcu
 
 This position reports to the [Security Engineering Director](/job-description-library/security/security-leadership/#director-security) role at GitLab.
 
-#### Job Grade
+#### Job Level
 
-The {Security Research Manager} is a [grade 8](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The {Security Research Manager} is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 #### Responsibilities
 
@@ -182,9 +182,9 @@ Enjoys working efficiently; is action oriented and full of energy for the things
 
 This position reports to the [Security Engineering Director](/job-description-library/security/security-leadership/#director-security).
 
-#### Job Grade
+#### Job Level
 
-The {Security Research Senior Manager} is a [grade 9](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The {Security Research Senior Manager} is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 #### Responsibilities
 

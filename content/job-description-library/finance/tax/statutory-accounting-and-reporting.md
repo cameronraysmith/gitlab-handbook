@@ -8,9 +8,9 @@ The Statutory Accounting and Reporting job family is responsible for ensuring en
 
 The Statutory Compliance and Reporting Senior Manager reports to the [Director of Tax](/job-description-library/finance/tax/).
 
-### Job Grade
+### Job Level
 
-The Statutory Accounting and Compliance Senior Manager is a [grade 9](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The Statutory Accounting and Compliance Senior Manager is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 ### Responsibilities
 

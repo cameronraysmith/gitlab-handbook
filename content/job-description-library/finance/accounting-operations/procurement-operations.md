@@ -6,9 +6,9 @@ The Procurement Operations job family supports procurement and spend management 
 
 ### Procurement Operations Analyst
 
-#### Procurement Operations Analyst (Intermediate) Job Grade
+#### Procurement Operations Analyst (Intermediate) Job Level
 
-The Procurement Operations Analyst is a [grade 5](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The Procurement Operations Analyst is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 #### Procurement Operations Analyst (Intermediate) Responsibilities
 
@@ -36,9 +36,9 @@ The Procurement Operations Analyst is a [grade 5](/handbook/total-rewards/compen
 
 ### Senior Procurement Operations Analyst
 
-#### Senior Procurement Operations Analyst Job Grade
+#### Senior Procurement Operations Analyst Job Level
 
-The Senior Procurement Operations Analyst is a [grade 6](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The Senior Procurement Operations Analyst is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 #### Senior Procurement Operations Analyst Responsibilities
 
@@ -54,9 +54,9 @@ The Senior Procurement Operations Analyst is a [grade 6](/handbook/total-rewards
 
 ### Procurement Category Manager
 
-#### Procurement Category Manager (Intermediate) Job Grade
+#### Procurement Category Manager (Intermediate) Job Level
 
-The Procurement Category Manager is a [grade 7](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The Procurement Category Manager is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 #### Procurement Category Manager (Intermediate) Responsibilities
 
@@ -88,9 +88,9 @@ The Procurement Category Manager is a [grade 7](/handbook/total-rewards/compensa
 
 ### Manager, Procurement
 
-#### Manager, Procurement Job Grade
+#### Manager, Procurement Job Level
 
-The Manager, Procurement is a [grade 8](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The Manager, Procurement is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 #### Manager, Procurement Responsibilities
 
@@ -121,9 +121,9 @@ The Manager, Procurement is a [grade 8](/handbook/total-rewards/compensation/com
 
 ### Senior Manager, Procurement
 
-#### Senior Manager, Procurement Job Grade
+#### Senior Manager, Procurement Job Level
 
-The Senior Manager, Procurement is a [grade 9](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The Senior Manager, Procurement is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 #### Senior Manager, Procurement Responsibilities
 
@@ -141,9 +141,9 @@ The Senior Manager, Procurement is a [grade 9](/handbook/total-rewards/compensat
 
 ### Director, Procurement
 
-#### Director, Procurement Job Grade
+#### Director, Procurement Job Level
 
-The Director, Procurement is a [grade 10](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The Director, Procurement is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 #### Director, Procurement Responsibilities
 
@@ -161,9 +161,9 @@ The Director, Procurement is a [grade 10](/handbook/total-rewards/compensation/c
 
 ### Senior Director, Procurement
 
-#### Senior Director, Procurement Job Grade
+#### Senior Director, Procurement Job Level
 
-The Director, Procurement is a [grade 11](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The Director, Procurement is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 #### Senior Director, Procurement Responsibilities
 

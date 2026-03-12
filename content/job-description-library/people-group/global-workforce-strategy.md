@@ -8,9 +8,9 @@ Global Workforce Strategy forms part of the People Operations Team at GitLab and
 
 The Global Workforce Strategy Specialist reports to the [Manager, Global Workforce Strategy](/job-description-library/people-group/global-workforce-strategy/)
 
-#### Job Grade
+#### Job Level
 
-The Global Workforce Strategy Specialist is a [grade 6](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The Global Workforce Strategy Specialist is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 ## Responsibilities
 
@@ -56,9 +56,9 @@ As a Global Workforce Strategy Analyst at GitLab, you will play a crucial role i
 In this role, You will have the opportunity to create scalable solutions that ensure compliant employment practices in our business priority locations. You'll build relationships with key stakeholders across People, Legal, Finance, and Tax teams, as well as external vendors and partners, to develop efficient pathways for compliant hiring. Your analytical skills will be put to good use as you assess compliance requirements, evaluate employment options, and recommend optimal solutions for each strategic location.
 The challenges are varied and exciting – from researching employment laws in business priority locations, to streamlining processes for entity setup, to ensuring our team members have a smooth transition when their employment structure changes. Your work will directly impact GitLab's ability to hire compliantly in strategic regions, supporting our business objectives while maintaining full compliance with local requirements.
 
-#### Job Grade
+#### Job Level
 
-The Global Workforce Strategy Analyst is a [grade 7](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The Global Workforce Strategy Analyst is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 #### Global Workforce Strategy Analyst Responsibilities
 
@@ -94,9 +94,9 @@ Support PEO vendor selection process by gathering data and participating in vend
 
 The Manager, Global Workforce Strategy reports to the [Director, People Operations](/job-description-library/people-group/people-operations/).
 
-#### Job Grade
+#### Job Level
 
-The Manager, Global Workforce Strategy is a [grade 8](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The Manager, Global Workforce Strategy is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 #### Manager, Global Workforce Strategy Responsibilities
 

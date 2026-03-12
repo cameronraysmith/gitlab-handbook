@@ -4,9 +4,9 @@ title: "IT Operations System Administration"
 
 ## IT Operations System Administrator
 
-### Job Grade
+### Job Level
 
-The IT Operations System Administrator is a [grade 6](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The IT Operations System Administrator is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 ### Responsibilities
 

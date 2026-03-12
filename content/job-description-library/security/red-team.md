@@ -47,9 +47,9 @@ Our Red Team works **together** with our Blue Team. Even when planning attacks, 
 
 This position reports to the [Manager, Red Team](#manager-red-team).
 
-#### Red Team Engineer (Intermediate) Job Grade
+#### Red Team Engineer (Intermediate) Job Level
 
-The Red Team Engineer is a [grade 6](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The Red Team Engineer is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 #### Red Team Engineer (Intermediate) Responsibilities
 
@@ -63,9 +63,9 @@ The Red Team Engineer is a [grade 6](/handbook/total-rewards/compensation/compen
 
 This position reports to the [Manager, Red Team](#manager-red-team).
 
-#### Senior Red Team Engineer Job Grade
+#### Senior Red Team Engineer Job Level
 
-The Senior Red Team Engineer is a [grade 7](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The Senior Red Team Engineer is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 #### Senior Red Team Engineer Responsibilities
 
@@ -92,9 +92,9 @@ The Senior Red Team Engineer is a [grade 7](/handbook/total-rewards/compensation
 
 This position reports to the [Manager, Red Team](#manager-red-team).
 
-#### Staff Red Team Engineer Job Grade
+#### Staff Red Team Engineer Job Level
 
-The Staff Red Team Engineer is a [grade 8](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The Staff Red Team Engineer is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 #### Staff Red Team Engineer Responsibilities
 
@@ -122,9 +122,9 @@ Refer to the "[Principal Security Engineer](/job-description-library/security/se
 
 This position reports to the [Senior Manager, Red Team](#senior-manager-red-team).
 
-#### Manager, Red Team Job Grade
+#### Manager, Red Team Job Level
 
-The Red Team Manager is a [grade 8](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The Red Team Manager is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 #### Manager, Red Team Responsibilities
 
@@ -160,9 +160,9 @@ The Red Team Manager is a [grade 8](/handbook/total-rewards/compensation/compens
 
 This role extends the Security Incident Response Team Manager role by adding vision and strategy. It consolidates all SIRT teams' efforts and drives them towards a set of strategic goals. The Senior Manager, Red Team reports to the [Director of Security Operations](/job-description-library/security/security-leadership/#director-security).
 
-#### Senior Manager, Red Team Job Grade
+#### Senior Manager, Red Team Job Level
 
-The Security Incident Response Team Senior Manager is a [9](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The Security Incident Response Team Senior Manager is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 #### Senior Manager, Red Team Responsibilities
 

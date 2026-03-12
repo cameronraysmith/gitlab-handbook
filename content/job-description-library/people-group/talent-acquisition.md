@@ -6,9 +6,9 @@ title: "Talent Acquisition, Recruiter"
 
 #### Intern
 
-##### Intern Job Grade
+##### Intern Job Level
 
-A 'Recruiting Intern' is not aligned to a job [grade](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+A 'Recruiting Intern' is not aligned to a Job Level.
 
 ##### Responsibilities
 
@@ -31,9 +31,9 @@ A 'Recruiting Intern' is not aligned to a job [grade](/handbook/total-rewards/co
 
 #### Associate Recruiter
 
-##### Job Grade
+##### Job Level
 
-The Associate Recruiter is a [grade 5](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The Associate Recruiter is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 ##### Responsibilities
 
@@ -48,9 +48,9 @@ Associate recruiters share the similar requirements as the Intermediate recruite
 
 #### Intermediate Recruiter
 
-##### Intermediate Job Grade
+##### Intermediate Job Level
 
-The Recruiter is a [grade 6](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The Recruiter is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 ### Responsibilities
 
@@ -84,9 +84,9 @@ The Intermediate Recruiter creates a positive experience for candidates and hiri
 
 #### Senior Recruiter
 
-##### Senior Job Grade
+##### Senior Job Level
 
-The Senior Recruiter is a [grade 7](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The Senior Recruiter is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 ##### Senior Responsibilities
 
@@ -113,9 +113,9 @@ The Senior Recruiter shares the same requirements as the Intermediate Recruiter 
 
 #### Principal Recruiter
 
-##### Principal Job Grade
+##### Principal Job Level
 
-The Principal Recruiter is a [grade 8](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The Principal Recruiter is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 ##### Principal Responsibilities
 

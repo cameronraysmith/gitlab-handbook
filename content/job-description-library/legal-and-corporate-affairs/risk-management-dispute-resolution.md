@@ -5,9 +5,9 @@ description: The Risk Management and Dispute Resolution (RMDR) division of GitLa
 
 ## Senior Director of Legal, Risk Management & Dispute Resolution
 
-### Senior Director, Legal Job Grade
+### Senior Director, Legal Job Level
 
-The Senior Director, Legal is a [grade 11](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The Senior Director, Legal is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 The Senior Director of Legal, Risk Management & Dispute Resolution reports to the [Chief Legal Officer, Head of Corporate Affairs and Corporate Secretary](/job-description-library/legal-and-corporate-affairs/chief-legal-officer/), and is responsible for providing counsel and guidance related to litigation, claims, and dispute resolution. As part of their role, the Senior Director of Legal, Risk Management & Dispute Resolution will collaborate with key leaders across GitLab in order to manage a variety of projects related to risk management and dispute resolution.
 

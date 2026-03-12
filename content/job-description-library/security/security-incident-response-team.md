@@ -31,9 +31,9 @@ As members of GitLab's [Security Operations sub department](/handbook/security/s
 
 This position reports to the [Manager, Security Incident Response Team](#manager-security-incident-response-team).
 
-#### Security Incident Response Team Engineer (Intermediate) Job Grade
+#### Security Incident Response Team Engineer (Intermediate) Job Level
 
-The Security Incident Response Team Engineer is a [grade 6](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The Security Incident Response Team Engineer is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 #### Security Incident Response Team Engineer (Intermediate) Responsibilities
 
@@ -58,9 +58,9 @@ The Security Incident Response Team Engineer is a [grade 6](/handbook/total-rewa
 
 This position reports to the [Manager, Security Incident Response Team](#manager-security-incident-response-team).
 
-#### Senior Security Incident Response Team Engineer Job Grade
+#### Senior Security Incident Response Team Engineer Job Level
 
-The Senior Security Incident Response Team Engineer is a [grade 7](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The Senior Security Incident Response Team Engineer is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 #### Senior Security Incident Response Team Engineer Responsibilities
 
@@ -95,9 +95,9 @@ Candidates for this position can expect the hiring process to follow the order b
 
 This position reports to the [Manager, Security Incident Response Team](#manager-security-incident-response-team).
 
-#### Staff Security Incident Response Team Engineer Job Grade
+#### Staff Security Incident Response Team Engineer Job Level
 
-The Staff Security Incident Response Team Engineer is a [grade 8](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The Staff Security Incident Response Team Engineer is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 #### Staff Security Incident Response Team Engineer Responsibilities
 
@@ -125,9 +125,9 @@ The Staff Security Incident Response Team Engineer is a [grade 8](/handbook/tota
 
 This position reports to the [Senior Manager, Security Incident Response Team](#senior-manager-security-incident-response-team).
 
-#### Manager, Security Incident Response Team Job Grade
+#### Manager, Security Incident Response Team Job Level
 
-The Security Incident Response Team Manager is a [grade 8](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The Security Incident Response Team Manager is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 #### Manager, Security Incident Response Team Responsibilities
 
@@ -163,9 +163,9 @@ The Security Incident Response Team Manager is a [grade 8](/handbook/total-rewar
 
 This role reports to the [Director of Security Operations](/job-description-library/security/security-leadership/#director-security).
 
-#### Senior Manager, Security Incident Response Team Job Grade
+#### Senior Manager, Security Incident Response Team Job Level
 
-The Security Incident Response Team Senior Manager is a [grade 9](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The Security Incident Response Team Senior Manager is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 #### Senior Manager, Security Incident Response Team Responsibilities
 

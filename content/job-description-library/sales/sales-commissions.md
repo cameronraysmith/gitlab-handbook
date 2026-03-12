@@ -8,7 +8,7 @@ Team Members of the Sales Commission's team manage GitLab's commissions programs
 
 ### Junior Sales Commissions Analyst
 
-The Junior Sales Commissions Analyst is a [grade 5](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The Junior Sales Commissions Analyst is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 #### Responsibilities
 
@@ -38,9 +38,9 @@ The Junior Sales Commissions Analyst is a [grade 5](/handbook/total-rewards/comp
 
 ### Intermediate Sales Commissions Analyst
 
-#### Job Grade
+#### Job Level
 
-The Intermediate Sales Commissions Analyst is a [grade 6](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The Intermediate Sales Commissions Analyst is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 - Assist with worldwide commission calculations, reporting, and first-tier end user support
 - Track and research compensation issues and provide analysis to facilitate timely resolution
@@ -68,7 +68,7 @@ The Intermediate Sales Commissions Analyst is a [grade 6](/handbook/total-reward
 
 ### Senior Sales Commissions Analyst
 
-The Senior Sales Commissions Analyst is a [grade 7](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The Senior Sales Commissions Analyst is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 #### Responsibilities
 
@@ -98,9 +98,9 @@ The Senior Sales Commissions Analyst is a [grade 7](/handbook/total-rewards/comp
 
 ### Senior Manager, Sales Commissions
 
-#### Job Grade
+#### Job Level
 
-The Senior Manager, Sales Commissions is a [grade 9](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The Senior Manager, Sales Commissions is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 #### Responsibilities
 
@@ -132,9 +132,9 @@ The Senior Manager, Sales Commissions is a [grade 9](/handbook/total-rewards/com
 
 ### Director, Sales Commissions
 
-#### Job Grade
+#### Job Level
 
-The Director, Sales Commissions is a [grade 10](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The Director, Sales Commissions is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 #### Responsibilities
 

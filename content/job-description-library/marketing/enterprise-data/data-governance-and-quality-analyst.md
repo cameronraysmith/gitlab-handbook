@@ -37,9 +37,9 @@ An intern must:
 
 The Data Governance and Quality Analyst (Associate) reports to the [Director, Data Governance and Data Quality](/job-description-library/marketing/enterprise-data/data-and-insights-executive/#director-data-governance-and-quality)
 
-#### Data Governance and Quality Analyst (Associate) Job Grade
+#### Data Governance and Quality Analyst (Associate) Job Level
 
-The Data Governance and Quality Analyst (Associate) is a [grade 5](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The Data Governance and Quality Analyst (Associate) is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 #### Data Governance and Quality Analyst (Associate) Responsibilities
 
@@ -67,9 +67,9 @@ The responsibilities of this role includes but are not limited to the below
 
 The Data Governance and Quality Analyst (Intermediate) reports to the [Director, Data Governance and Data Quality](/job-description-library/marketing/enterprise-data/data-and-insights-executive/#director-data-governance-and-quality)
 
-#### Data Governance and Quality Analyst (Intermediate) Job Grade
+#### Data Governance and Quality Analyst (Intermediate) Job Level
 
-The Data Governance and Quality Analyst (Intermediate) is a [grade 6](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The Data Governance and Quality Analyst (Intermediate) is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 #### Data Governance and Quality Analyst (Intermediate) Responsibilities
 
@@ -96,9 +96,9 @@ The requirements of the Data Governance and Quality Analyst (Intermediate) exten
 
 The Senior Data Governance and Quality Analyst reports to the [Director, Data Governance and Data Quality](/job-description-library/marketing/enterprise-data/data-and-insights-executive/#director-data-governance-and-quality)
 
-#### Senior Data Governance and Quality Analyst Job Grade
+#### Senior Data Governance and Quality Analyst Job Level
 
-The Senior Data Governance and Quality Analyst is a [grade 7](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The Senior Data Governance and Quality Analyst is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 #### Senior Data Governance and Quality Analyst Responsibilities
 
@@ -127,9 +127,9 @@ The requirements of the Senior Data Governance and Quality Analyst extend the Da
 
 The Staff Data Governance and Quality Analyst reports to the [Director, Data Governance and Data Quality](/job-description-library/marketing/enterprise-data/data-and-insights-executive/#director-data-governance-and-quality)
 
-#### Staff Data Governance and Quality Analyst Job Grade
+#### Staff Data Governance and Quality Analyst Job Level
 
-The Staff Data Governance and Quality Analyst is a [grade 8](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades) and is equivalent to the [Manager,Data (Intermediate)](/job-description-library/marketing/enterprise-data/manager-data/#manager-data-intermediate) job grade.
+The Staff Data Governance and Quality Analyst is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource and is equivalent to the [Manager,Data (Intermediate)](/job-description-library/marketing/enterprise-data/manager-data/#manager-data-intermediate) job level.
 
 **Market Justification:**
 The business need for this role is to hire, retain, and develop technical talent by establishing Individual Contributor focused career paths for our team members who do not want to move into Data People Management. Staff Data Governance and Quality Analyst is a widely accepted role, as supported by survey data, and is common in many data-driven companies. In some companies this position is also called Lead Data Governance and Quality Analyst.

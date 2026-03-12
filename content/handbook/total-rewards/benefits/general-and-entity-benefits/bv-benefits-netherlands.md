@@ -154,7 +154,6 @@ Netherlands team members receive the customary vacation money payment each May, 
 
 * Paid annually in May
 * Amount determined by [government regulations](https://www.rijksoverheid.nl/onderwerpen/vakantiedagen-en-vakantiegeld/vraag-en-antwoord/hoe-hoog-is-mijn-vakantiegeld)
-* Built into your offer and reflected in the [Compensation Calculator](/handbook/total-rewards/compensation/compensation-calculator/)
 
 * Statutory Sick Leave
   * Team members who are unable to work due to illness are entitled to 70% of their salary for up to 104 weeks. This leave runs concurrently with GitLab's [Sick Time Policy](/handbook/people-group/time-off-and-absence/time-off-types/). Team members will receive 100% of their salary for the first 25 days of illness.

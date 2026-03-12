@@ -29,9 +29,9 @@ description: Creative Operations helps organize and evolve our brand creative pr
 
 The Senior Creative Operations Manager reports to the Director, Brand.
 
-#### Job Grade
+#### Job Level
 
-The Senior Creative Operations Manager is a [grade 7](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The Senior Creative Operations Manager is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 #### Responsibilities
 

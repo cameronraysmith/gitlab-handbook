@@ -7,9 +7,9 @@ The Data Governance and Quality Program Manager is an individual contributor rol
 
 The Data Governance and Quality Program Manager reports to the [Director, Data Governance and Data Quality](/job-description-library/marketing/enterprise-data/data-and-insights-executive/#director-data-governance-and-quality)
 
-### Data Governance and Quality Program Manager Job Grade
+### Data Governance and Quality Program Manager Job Level
 
-The Data Governance and Quality Program Manager is a [grade 6](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The Data Governance and Quality Program Manager is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 ### Data Governance and Quality Program Manager Responsiblities
 
@@ -35,9 +35,9 @@ The Data Governance and Quality Program Manager is a [grade 6](/handbook/total-r
 
 The Senior Data Governance and Quality Program Manager reports to the [Director, Data Governance and Data Quality](/job-description-library/marketing/enterprise-data/data-and-insights-executive/#director-data-governance-and-quality)
 
-### Senior Data Governance and Quality Program Manager Job Grade
+### Senior Data Governance and Quality Program Manager Job Level
 
-The Senior Data Governance and Quality Program Manager is a [grade 7](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The Senior Data Governance and Quality Program Manager is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 ### Senior Data Governance and Quality Program Manager Responsibilities
 
@@ -63,9 +63,9 @@ All requirements of previous role plus
 
 The Senior Data Governance and Quality Program Manager reports to the [Director, Data Governance and Data Quality](/job-description-library/marketing/enterprise-data/data-and-insights-executive/#director-data-governance-and-quality)
 
-### Staff Data Governance and Quality Program Manager Job Grade
+### Staff Data Governance and Quality Program Manager Job Level
 
-The Staff Data Governance and Quality Program Manager is a [grade 8](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The Staff Data Governance and Quality Program Manager is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 Business Justification: The staff level requires deep technical and functional knowledge that contributes to the overall direction and impacts multiple teams, including working directly with external stakeholders. Market data outlines that a significant number of organizations have approximately 3-4 staff level individual contributors.
 

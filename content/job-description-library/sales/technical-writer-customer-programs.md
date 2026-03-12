@@ -10,9 +10,9 @@ The Technical Writer, Customer Programs is a part of the [Customer Success Manag
 
 The Senior Technical Writer, Customer Programs reports to the [Director of Customer Success Managers](/job-description-library/sales/customer-success-leadership/#director-of-customer-success).
 
-#### Senior Technical Writer, Customer Programs Job Grade
+#### Senior Technical Writer, Customer Programs Job Level
 
-The Senior Technical Writer, Customer Programs is a [grade 7](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The Senior Technical Writer, Customer Programs is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 #### Senior Technical Writer, Customer Programs Responsibilities
 

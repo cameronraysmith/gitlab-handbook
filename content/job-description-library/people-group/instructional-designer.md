@@ -42,9 +42,9 @@ The Learning & Development Instructional Designer is responsible for designing a
 
 The Associate Instructional Designer reports to the [Learning & Development Manager](/job-description-library/people-group/learning-development/#manager-learning--development).
 
-#### Associate Instructional Designer Job Grade
+#### Associate Instructional Designer Job Level
 
-The Associate Instructional Designer is a [grade 5](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The Associate Instructional Designer is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 #### Associate Instructional Designer Responsibilities
 
@@ -59,9 +59,9 @@ The Associate Instructional Designer is a [grade 5](/handbook/total-rewards/comp
 
 The Instructional Designer (Intermediate) reports to the [Learning & Development Manager](/job-description-library/people-group/learning-development/#manager-learning--development).
 
-#### Instructional Designer (Intermediate) Job Grade
+#### Instructional Designer (Intermediate) Job Level
 
-The Instructional Designer (Intermediate) is a [grade 6](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The Instructional Designer (Intermediate) is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 #### Instructional Designer (Intermediate) Responsibilities
 
@@ -82,9 +82,9 @@ The Instructional Designer (Intermediate) is a [grade 6](/handbook/total-rewards
 
 The Senior Instructional Designer reports to the [Learning & Development Manager](/job-description-library/people-group/learning-development/#manager-learning--development).
 
-#### Senior Instructional Designer Job Grade
+#### Senior Instructional Designer Job Level
 
-The Senior Instructional Designer is a [grade 7](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The Senior Instructional Designer is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 #### Senior Instructional Designer Responsibilities
 

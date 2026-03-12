@@ -10,9 +10,9 @@ The Self-Service Operations function is part of a team focused on building an ea
 
 This role reports to the Sr. Manager, Global Digital SMB Growth.
 
-### Job Grade
+### Job Level
 
-The Senior Analyst, Global Digital SMB Product GTM is a [grade 7](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The Senior Analyst, Global Digital SMB Product GTM is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 ### Responsibilities
 
@@ -47,9 +47,9 @@ Act as application expert for sales teams to bring questions and issues
 
 This role reports to the Sr. Manager, Global Digital SMB Data and Analytics.
 
-### Job Grade
+### Job Level
 
-The Analyst, Global Digital SMB Operations is a [grade 6](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The Analyst, Global Digital SMB Operations is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 ### Responsibilities
 
@@ -72,9 +72,9 @@ The Analyst, Global Digital SMB Operations is a [grade 6](/handbook/total-reward
 
 ## Senior Analyst, Global Digital SMB Operations
 
-## Job Grade
+## Job Level
 
-The Senior Analyst, Global Digital SMB Operations is a [grade 7](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The Senior Analyst, Global Digital SMB Operations is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 ## Responsibilities
 

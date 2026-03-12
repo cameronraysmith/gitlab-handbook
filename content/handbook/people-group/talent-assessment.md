@@ -509,7 +509,7 @@ We recommend using Box 4 as the starting baseline for promoted employees, acknow
 
 ### Transfers
 
-A "transfer" constitutes a change to one or more of the following: job family, department, division, or job grade. (A change in job title specialty or manager alone does not constitute a transfer.) We view transfers differently than we view promotions, as transfers often do not entail compensation increases or job level adjustments. 
+A "transfer" constitutes a change to one or more of the following: job family, department, division, or job level. (A change in job title specialty or manager alone does not constitute a transfer.) We view transfers differently than we view promotions, as transfers often do not entail compensation increases or job level adjustments. 
 
 Team members who transferred during FY26 should be assessed based on their full year of performance. Managers should collaborate with the previous manager to gather feedback on prior role performance and combine it with assessment of current role performance.
 

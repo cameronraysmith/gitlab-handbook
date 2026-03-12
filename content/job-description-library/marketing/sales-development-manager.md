@@ -13,9 +13,9 @@ The Manager, Sales Development job family focuses on: (1) Leading a team of SDRs
 
 The Manager, Sales Development reports to the Sr. Manager, Sales Development.
 
-#### Manager, Sales Development Job Grade
+#### Manager, Sales Development Job Level
 
-The Manager, Sales Development is a [grade 8](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The Manager, Sales Development is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 #### Manager, Sales Development Responsibilities
 
@@ -44,9 +44,9 @@ The Manager, Sales Development is a [grade 8](/handbook/total-rewards/compensati
 
 The Manager, Business Development reports to the Sr. Manager/Director, Sales Development.
 
-#### Manager, Business Development Job Grade
+#### Manager, Business Development Job Level
 
-The Manager, Business Development is a [grade 8](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The Manager, Business Development is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 #### Manager, Business Development Responsibilities
 

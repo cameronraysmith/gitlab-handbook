@@ -10,9 +10,9 @@ Managers in the UX Research department at GitLab see the team as their product. 
 
 The User Experience (UX) Research Manager reports to the Senior Manager or Director of UX Research, and UX Researchers report to the Manager, UX Research.
 
-#### Job Grade
+#### Job Level
 
-The Manager, UX Research is a [grade 8](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The Manager, UX Research is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 #### Responsibilities
 
@@ -50,8 +50,6 @@ The Manager, UX Research is a [grade 8](/handbook/total-rewards/compensation/com
 - Able to use GitLab to plan/manage work and update the company handbook.
 - You share our [values](/handbook/values/), and work in accordance with those values.
 - [Leadership at GitLab](/handbook/company/structure/#management-group)
-
-**NOTE:** In the compensation calculator below, fill in "Manager" in the `Level` field for this role.
 
 #### Interview Process
 
@@ -96,9 +94,9 @@ The Manager, UX Research is a [grade 8](/handbook/total-rewards/compensation/com
 
 The Senior Manager, UX Research reports to the Director of UX, and Manager, UX Research report to the Senior Manager, UX Research.
 
-#### Job Grade
+#### Job Level
 
-The Senior Manager, UX Research is a [grade 9](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The Senior Manager, UX Research is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 #### Responsibilities
 
@@ -129,8 +127,6 @@ The Senior Manager, UX Research is a [grade 9](/handbook/total-rewards/compensat
 - Ideally, has experience leading a remote UX research team that conducts research fully remote, too.
 - You share our [values](/handbook/values/), and work in accordance with those values.
 - [Leadership at GitLab](/handbook/company/structure/#management-group)
-
-**NOTE:** In the compensation calculator below, fill in "Senior Manager" in the `Level` field for this role.
 
 #### Interview Process
 
@@ -179,9 +175,9 @@ We will schedule the next stages if the recording indicates your past experience
 
 The Director of UX Research reports to the Director of UX, and UX Research Managers report to the Director of UX Research.
 
-#### Job Grade
+#### Job Level
 
-The Director, UX Research is a [grade 10](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The Director, UX Research is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 #### Responsibilities
 
@@ -214,8 +210,6 @@ The Director, UX Research is a [grade 10](/handbook/total-rewards/compensation/c
 - Ideally, has experience leading a remote UX research team that conducts research fully remote, too.
 - You share our [values](/handbook/values/), and work in accordance with those values.
 - [Leadership at GitLab](/handbook/company/structure/#management-group)
-
-**NOTE:** In the compensation calculator below, fill in "Director" in the `Level` field for this role.
 
 ## Performance indicators
 

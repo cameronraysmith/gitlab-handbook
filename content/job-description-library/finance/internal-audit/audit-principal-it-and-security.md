@@ -8,9 +8,9 @@ Responsibility includes assessing risk, developing audit scopes, performing audi
 
 The Audit Principal, IT and Security will interact heavily with the IT/InfoSec Leadership and must be able to clearly articulate related risks and audit results to technical and non-technical members of executive management. The Audit Principal, IT and Security reports to the Director, IT Audit.
 
-### Job Grade
+### Job Level
 
-The Audit Principal, IT and Security is a [grade 9]({{% ref "compensation-calculator#gitlab-job-grades" %}}).
+The Audit Principal, IT and Security is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 ### Responsibilities
 

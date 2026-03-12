@@ -10,9 +10,9 @@ A highly visible and customer-facing position, within the Professional Services 
 
 | Level | Grade |
 | -- | - |
-| [Intermediate](#professional-services-program-manager) | [Grade 6](/handbook/total-rewards/compensation/compensation-calculator/#customer-success) |
-| [Senior](#senior-professional-services-program-manager) | [Grade 7](/handbook/total-rewards/compensation/compensation-calculator/#customer-success) |
-| [Manager](#manager-professional-services-program-delivery) | [Grade 9](/handbook/total-rewards/compensation/compensation-calculator/#customer-success) |
+| [Intermediate](#professional-services-program-manager) | [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) |
+| [Senior](#senior-professional-services-program-manager) | [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) |
+| [Manager](#manager-professional-services-program-delivery) | [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) |
 
 ## Performance Indicator
 

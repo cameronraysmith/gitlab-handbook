@@ -52,9 +52,9 @@ You see distributed systems as a core challenge of good test automation infrastr
 
 3 or more years of software engineering experience in Test Automation, Test Tooling and Infrastructure, or Development Deployment Operations.
 
-#### Job Grade
+#### Job Level
 
-The Software Engineer in Test is a [grade 6](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The Software Engineer in Test is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 #### Responsibilities
 
@@ -85,9 +85,9 @@ The Software Engineer in Test is a [grade 6](/handbook/total-rewards/compensatio
 
 7 or more years of software engineering experience in Test Automation, Test Tooling and Infrastructure, or Development Deployment Operations.
 
-#### Job Grade
+#### Job Level
 
-The Senior Software Engineer in Test is a [grade 7](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The Senior Software Engineer in Test is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 #### Responsibilities
 
@@ -131,9 +131,9 @@ The Senior Software Engineer in Test is a [grade 7](/handbook/total-rewards/comp
 
 10 or more years of software engineering experience in Test Automation, Test Tooling and Infrastructure, or Development Deployment Operations.
 
-#### Job Grade
+#### Job Level
 
-The Staff Software Engineer in Test is a [grade 8](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The Staff Software Engineer in Test is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 #### Responsibilities
 

@@ -7,9 +7,9 @@ description: "GitLab Professional Services Project Managers manage high-complexi
 
 | Level | Grade |
 | -- | -- |
-| [Professional Services Project Manager](#professional-services-project-manager) | [Grade 6](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades) |
-| [Senior Professional Services Project Manager](#senior-professional-services-project-manager) | [Grade 7](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades) |
-| [Staff Professional Services Project Manager](#staff-professional-services-project-manager) | [Grade 8](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades) |
+| [Professional Services Project Manager](#professional-services-project-manager) | [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) |
+| [Senior Professional Services Project Manager](#senior-professional-services-project-manager) | [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) |
+| [Staff Professional Services Project Manager](#staff-professional-services-project-manager) | [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) |
 
 ### Professional Services Project Manager
 

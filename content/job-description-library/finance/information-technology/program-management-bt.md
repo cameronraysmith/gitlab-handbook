@@ -4,7 +4,7 @@ title: IT EntApps Program Management Office
 
 ## Associate IT EntApps Program Manager
 
-The Associate Program Manager is a [grade 5](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The Associate Program Manager is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 ### Responsibilities
 
@@ -25,7 +25,7 @@ The Associate Program Manager is a [grade 5](/handbook/total-rewards/compensatio
 
 ## IT EntApps Program Manager
 
-The IT Program Manager is a [grade 6](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The IT Program Manager is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 ### Responsibilities
 
@@ -55,7 +55,7 @@ The IT Program Manager is a [grade 6](/handbook/total-rewards/compensation/compe
 
 ## Senior IT EntApps Program Manager
 
-The Senior IT Program Manager is a [grade 7](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The Senior IT Program Manager is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 ### Responsibilities
 
@@ -86,7 +86,7 @@ The Senior IT Program Manager is a [grade 7](/handbook/total-rewards/compensati
 
 ## Staff IT EntApps Program Manager
 
-The Staff IT Program Manager is a [grade 8](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The Staff IT Program Manager is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 ### Responsibilities
 
@@ -116,7 +116,7 @@ Extends the Senior IT Program Management responsibilities plus:
 
 ## Principal, IT EntApps Program Management
 
-The Principal, IT Program Management is a [grade 9](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The Principal, IT Program Management is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 ### Responsibilities
 
@@ -181,7 +181,7 @@ The Principal, IT Program Management is a [grade 9](/handbook/total-rewards/com
 
 ## Senior Manager, IT EntApps Program Management
 
-The Senior Manager, IT Program Management is a [grade 9](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The Senior Manager, IT Program Management is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 ### Responsibilities
 
@@ -209,7 +209,7 @@ The Senior Manager, IT Program Management is a [grade 9](/handbook/total-reward
 
 ## Director, IT EntApps Program Management
 
-The Director, IT Program Management is a [grade 10](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The Director, IT Program Management is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 ### Responsibilities
 
@@ -235,7 +235,7 @@ The Director, IT Program Management is a [grade 10](/handbook/total-rewards/com
 
 ## Senior Director, IT EntApps Program Management
 
-The Senior Director, IT Program Management is a [grade 11](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The Senior Director, IT Program Management is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 ### Responsibilities
 

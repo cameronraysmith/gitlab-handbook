@@ -11,9 +11,9 @@ The Account Based Marketing Manager is responsible for the strategy and implemen
 
 The Account Based Marketing Manager (Intermediate) reports to Senior Manager, Marketing Campaigns.
 
-#### Job Grade
+#### Job Level
 
-The Account Based Marketing Manager (Intermediate) is a [6](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The Account Based Marketing Manager (Intermediate) is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 #### Responsibilities
 
@@ -48,9 +48,9 @@ The Account Based Marketing Manager (Intermediate) is a [6](/handbook/total-rewa
 
 The Senior Account Based Marketing Manager reports to Senior Manager, Marketing Campaigns.
 
-#### Senior Account Based Marketing Manager Job Grade
+#### Senior Account Based Marketing Manager Job Level
 
-The Senior Account Based Marketing  Manager is a [grade 7](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The Senior Account Based Marketing  Manager is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 #### Senior Account Based Marketing Manager Responsibilities
 
@@ -83,9 +83,9 @@ The Senior Account Based Marketing  Manager is a [grade 7](/handbook/total-rewar
 
 The Manager, Account Based Marketing reports to Senior Manager, Marketing Campaigns.
 
-#### Job Grade
+#### Job Level
 
-The Manager, Account Based Marketing is a [8](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The Manager, Account Based Marketing is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 #### Responsibilities
 

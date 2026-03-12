@@ -5,9 +5,9 @@ description: Directors of Legal advise clients across GitLab on legal matters re
 
 ## Director, Legal
 
-### Director, Legal Job Grade
+### Director, Legal Job Level
 
-The Director, Legal is a [grade 10](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The Director, Legal is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 ### Director, Legal Responsibilities
 
@@ -32,9 +32,9 @@ The Director, Legal is a [grade 10](/handbook/total-rewards/compensation/compens
 
 ## Senior Director, Legal
 
-### Senior Director, Legal Job Grade
+### Senior Director, Legal Job Level
 
-The Senior Director, Legal is a [grade 11](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The Senior Director, Legal is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 ### Senior Director, Legal Responsibilities
 

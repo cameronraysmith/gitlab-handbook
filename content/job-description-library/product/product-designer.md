@@ -25,9 +25,9 @@ description: "Product designers at GitLab own a distinct domain of expertise wit
 
 A Product Designer is assigned to a [group](/handbook/product/categories/#hierarchy), with exceptions made based on business needs.
 
-#### Job Grade
+#### Job Level
 
-The Product Designer is a [grade 6](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The Product Designer is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 #### Responsibilities
 
@@ -50,9 +50,9 @@ A Product Designer is expected to meet the [base requirements](#base-requirement
 
 A Senior Product Designer is assigned to a [group](/handbook/product/categories/#hierarchy), with exceptions made based on business needs.
 
-#### Senior Job Grade
+#### Senior Job Level
 
-The Senior Product Designer is a [grade 7](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The Senior Product Designer is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 #### Senior Responsibilities
 
@@ -75,9 +75,9 @@ A Senior Product Designer is expected to meet the [base requirements](#base-requ
 
 A Staff Product Designer is assigned to a [group](/handbook/product/categories/#hierarchy), with exceptions made based on business needs.
 
-#### Staff Job Grade
+#### Staff Job Level
 
-The Staff Product Designer is a [grade 8](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The Staff Product Designer is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 #### Staff Responsibilities
 
@@ -99,9 +99,9 @@ A Staff Product Designer is expected to meet the [base requirements](#base-requi
 
 A Principal Product Designer is assigned to **projects**, based on their skills and business needs. This flexibility enables us to create broader impact and handle the most complex problems.
 
-#### Principal Job Grade
+#### Principal Job Level
 
-The Principal Product Designer is a [grade 9](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The Principal Product Designer is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 #### Principal Responsibilities
 
@@ -124,9 +124,9 @@ A Principal Product Designer is expected to meet the [base requirements](#base-r
 
 A Distinguished Product Designer operates at the highest level of individual contribution, serving as a strategic design leader who shapes GitLab's product direction and represents design excellence both internally and externally.
 
-#### Distinguished Job Grade
+#### Distinguished Job Level
 
-The Distinguished Product Designer is a [grade 10](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The Distinguished Product Designer is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 #### Distinguished Responsibilities
 

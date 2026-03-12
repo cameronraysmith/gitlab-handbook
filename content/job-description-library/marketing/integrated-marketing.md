@@ -9,9 +9,9 @@ description: "Learn more about Integrated Marketing job family levels, roles and
 
 The VP of Integrated Marketing reports to the [CMO](/job-description-library/marketing/chief-marketing-officer/).
 
-### VP of Integrated Marketing Job Grade
+### VP of Integrated Marketing Job Level
 
-The VP of Integrated Marketing is a [grade 12](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The VP of Integrated Marketing is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 ### VP of Integrated Marketing Responsibilities
 

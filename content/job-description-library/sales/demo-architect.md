@@ -13,9 +13,9 @@ This is a cross functional role that collaborates with Solutions Architects, IT 
 
 The Associate Demo Architect reports to the Manager or Director, Solutions Architect.
 
-#### Associate Demo Architect Job Grade
+#### Associate Demo Architect Job Level
 
-The Associate Demo Architect is a [grade 5](/handbook/total-rewards/compensation/compensation-calculator/#customer-success)
+The Associate Demo Architect is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 #### Associate Demo Architect Responsibilities
 
@@ -39,9 +39,9 @@ The Associate Demo Architect is a [grade 5](/handbook/total-rewards/compensation
 
 The Demo Architect reports to the Manager or Director, Solutions Architect.
 
-#### Demo Architect Job Grade
+#### Demo Architect Job Level
 
-The Demo Architect is a [grade 6](/handbook/total-rewards/compensation/compensation-calculator/#customer-success)
+The Demo Architect is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 #### Demo Architect Responsibilities
 
@@ -65,9 +65,9 @@ The Demo Architect is a [grade 6](/handbook/total-rewards/compensation/compensat
 
 The Senior Demo Architect reports to the Manager or Director, Solutions Architect.
 
-#### Senior Demo Architect Job Grade
+#### Senior Demo Architect Job Level
 
-The Senior Demo Architect is a [grade 7](/handbook/total-rewards/compensation/compensation-calculator/#customer-success)
+The Senior Demo Architect is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 #### Senior Demo Architect Responsibilities
 

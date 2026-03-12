@@ -22,15 +22,15 @@ Example Data Science projects include:
 
 Data Scientists are a part of the [Data Team](/handbook/enterprise-data/) and report to the [Director/ Sr. Director, Data & Analytics](/job-description-library/marketing/enterprise-data/data-and-insights-executive/).
 
-## Job Grades
+## Job Levels
 
-Read more about GitLab [Job Grades](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+Read more about GitLab [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618).
 
 ### Data Scientist (Intermediate)
 
-#### Data Scientist (Intermediate) Job Grade
+#### Data Scientist (Intermediate) Job Level
 
-The Data Scientist (Intermediate)  is a [grade 6](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The Data Scientist (Intermediate)  is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 #### Data Scientist (Intermediate) Responsibilities
 
@@ -76,9 +76,9 @@ The next step in the  Data Scientist job family is to move to Senior Data Scient
 
 ### Senior Data Scientist
 
-#### Job Grade
+#### Job Level
 
-The Senior Data Scientist is a [grade 7](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The Senior Data Scientist is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 #### Responsibilities
 
@@ -110,9 +110,9 @@ The Senior Data Scientist meets all of the requirements of an Intermediate Data 
 
 ### Staff Data Scientist
 
-#### Job Grade
+#### Job Level
 
-The Staff Data Scientist is a [grade 8](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The Staff Data Scientist is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 #### Responsibilities
 
@@ -144,9 +144,9 @@ The Staff Data Scientist meets all of the requirements of a Senior Data Scientis
 
 ### Principal Data Scientist
 
-#### Job Grade
+#### Job Level
 
-The Principal Data Scientist is a [grade 9](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The Principal Data Scientist is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 #### Responsibilities
 

@@ -6,9 +6,9 @@ The Chief of Staff to the CEO is a very talented individual who serves as a trus
 
 This is a senior leadership role. This role does not do any work our [Executive Business Administrators](/job-description-library/people-group/executive-business-administrator/) (EBAs) are already doing, for example, calendaring. The Chief of Staff to the CEO has some EBA support.
 
-## Job Grade
+## Job Level
 
-The Chief of Staff to the CEO is a [grade 12](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The Chief of Staff to the CEO is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 ## Q&A Videos
 
@@ -39,7 +39,7 @@ The responsibilities include both directed work that will mostly be triggered by
 1. Act as a communication arm for the CEO with team members and other stakeholders.
 1. Act as a sounding board to the CEO for new ideas and initiatives.
 1. Prepare ahead of formal and informal Board meetings. Ensure CEO has up to date information from every function in advance of questions from the board.
-1. Run special projects that are urgent and important, for example building a company wide [compensation model](/handbook/total-rewards/compensation/compensation-calculator/).
+1. Run special projects that are urgent and important.
 1. Lead key many-functional efforts.
 
 ## Requirements

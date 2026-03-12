@@ -5,9 +5,9 @@ description: "Job description fo the Vice President of Strategy & Developer Rela
 
 The VP, Strategy & Developer Relations is responsible for driving the company’s strategic objectives as well as industry trends related to AI and hyperscalers and to identify, recommend, and evaluate initiatives that will meet GitLabs growth objectives. Additionally this role is responsible for engaging our customers to co-create with GitLab and encouraging wider community members to contribute to our open-core platform - a major differentiator for GitLab.
 
-#### Job Grade
+#### Job Level
 
-The VP, Strategy & Developer Relations is a grade 12. (/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades)
+The VP, Strategy & Developer Relations is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 ## Responsibilities
 

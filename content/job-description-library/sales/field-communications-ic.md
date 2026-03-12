@@ -13,9 +13,9 @@ The Field Communications function is part of the Field Enablement team and is re
 
 The Field Communications Specialist reports to the [Manager/Sr. Manager, Field Communications](/job-description-library/sales/field-communications-leadership/#manager-field-communications).
 
-#### Field Communications Specialist Job Grade
+#### Field Communications Specialist Job Level
 
-The Field Communications Specialist is a grade [5](/handbook/total-rewards/compensation/compensation-calculator/#job-grades).
+The Field Communications Specialist is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 #### Field Communications Specialist Responsibilities
 
@@ -43,9 +43,9 @@ The Field Communications Specialist is a grade [5](/handbook/total-rewards/compe
 
 The Field Communications Manager reports to the [Manager/Sr. Manager, Field Communications](/job-description-library/sales/field-communications-leadership/#manager-field-communications).
 
-#### Field Communications Manager Job Grade
+#### Field Communications Manager Job Level
 
-The Field Communications Manager is a grade [6](/handbook/total-rewards/compensation/compensation-calculator/#job-grades).
+The Field Communications Manager is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 #### Field Communications Manager Responsibilities
 
@@ -79,9 +79,9 @@ The Field Communications Manager is a grade [6](/handbook/total-rewards/compensa
 
 The Senior Field Communications Manager reports to the [Manager/Sr. Manager, Field Communications](/job-description-library/sales/field-communications-leadership/#manager-field-communications).
 
-#### Senior Field Communications Manager Job Grade
+#### Senior Field Communications Manager Job Level
 
-The Senior Field Communications Manager is a grade [7](/handbook/total-rewards/compensation/compensation-calculator/#job-grades).
+The Senior Field Communications Manager is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 #### Senior Field Communications Manager Responsibilities
 
@@ -117,9 +117,9 @@ The Senior Field Communications Manager is a grade [7](/handbook/total-rewards/c
 
 The Staff Field Communications Manager reports to the [Sr. Manager, Field Communications](/job-description-library/sales/field-communications-leadership/#manager-field-communications).
 
-#### Staff Field Communications Manager Job Grade
+#### Staff Field Communications Manager Job Level
 
-The Staff Field Communications Manager is a grade [8](/handbook/total-rewards/compensation/compensation-calculator/#job-grades) in the individual contributor track.
+The Staff Field Communications Manager is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 #### Staff Field Communications Manager Responsibilities
 

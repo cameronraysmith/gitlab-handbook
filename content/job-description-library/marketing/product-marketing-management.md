@@ -7,9 +7,9 @@ summary: " "
 
 The Senior Manager, Product Marketing reports to the Director of Product Marketing.
 
-#### Senior Manager, Product Marketing Job Grade
+#### Senior Manager, Product Marketing Job Level
 
-The Senior Manager, Product Marketing is a [grade 9](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The Senior Manager, Product Marketing is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 #### Senior Manager, Product Marketing Responsibilities
 
@@ -40,9 +40,9 @@ The Senior Manager, Product Marketing is a [grade 9](/handbook/total-rewards/com
 
 The Director, Product Marketing reports to the Senior Director, Product & Solutions Marketing
 
-#### Director, Product Marketing Job Grade
+#### Director, Product Marketing Job Level
 
-The Director, Product Marketing is a [grade 10](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades)
+The Director, Product Marketing is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 #### Director, Product Marketing Responsibilities
 
@@ -74,9 +74,9 @@ The Director, Product Marketing is a [grade 10](/handbook/total-rewards/compensa
 
 The Senior Director, Product & Solutions Marketing reports to the Vice President, Portfolio Marketing
 
-#### Senior Director, Product & Solutions Marketing Job Grade
+#### Senior Director, Product & Solutions Marketing Job Level
 
-The Senior Director, Product & Solutions Marketing is a [grade 11](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades)
+The Senior Director, Product & Solutions Marketing is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 #### Senior Director, Product & Solutions Marketing Responsibilities
 

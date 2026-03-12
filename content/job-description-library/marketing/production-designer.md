@@ -33,9 +33,9 @@ At GitLab, Production Designers collaborate closely with Brand Designers, and ot
 
 ### Associate Production Designer
 
-#### Job Grade
+#### Job Level
 
-The Associate Production Designer is a [grade 5](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The Associate Production Designer is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 #### Responsibilities
 
@@ -50,9 +50,9 @@ The Associate Production Designer is a [grade 5](/handbook/total-rewards/compens
 
 ### Intermediate Production Designer
 
-#### Job Grade
+#### Job Level
 
-The Production Designer is a [grade 6](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The Production Designer is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 #### Responsibilities
 
@@ -67,9 +67,9 @@ The Production Designer is a [grade 6](/handbook/total-rewards/compensation/comp
 
 ### Senior Production Designer
 
-#### Job Grade
+#### Job Level
 
-The Senior Production Designer is a [grade 7](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The Senior Production Designer is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 #### Responsibilities
 
@@ -84,9 +84,9 @@ The Senior Production Designer is a [grade 7](/handbook/total-rewards/compensati
 
 ### Manager, Production Design
 
-#### Job Grade
+#### Job Level
 
-The Manager, Production Design is a [grade 8](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The Manager, Production Design is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 #### Responsibilities
 

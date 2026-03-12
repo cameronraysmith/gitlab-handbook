@@ -22,9 +22,9 @@ The Integrations Engineering job family is responsible for ownership and deliver
 
 ## Associate Integrations Engineer
 
-### Job Grade
+### Job Level
 
-Associate Integration Engineer is a [grade 5](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades) and reports to the IT Manager or Sr IT Manager or IT Director, Enterprise Architecture & Integration Engineering.
+Associate Integration Engineer is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource and reports to the IT Manager or Sr IT Manager or IT Director, Enterprise Architecture & Integration Engineering.
 
 ### Responsibilities
 
@@ -49,9 +49,9 @@ Associate Integration Engineer is a [grade 5](/handbook/total-rewards/compensati
 
 ## Integrations Engineer
 
-### Job Grade
+### Job Level
 
-Integration Engineer is a [grade 6](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades) and reports to the IT Manager or Sr IT Manager or IT Director, Enterprise Architecture & Integration Engineering.
+Integration Engineer is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource and reports to the IT Manager or Sr IT Manager or IT Director, Enterprise Architecture & Integration Engineering.
 
 ### Responsibilities
 
@@ -72,9 +72,9 @@ Extends the Associate Integration Engineer responsibilities:
 
 ## Senior Integrations Engineer
 
-### Job Grade
+### Job Level
 
-AssoSeniorciate Integration Engineer is a [grade 7](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades) and reports to the IT Manager or Sr IT Manager or IT Director, Enterprise Architecture & Integration Engineering.
+AssoSeniorciate Integration Engineer is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource and reports to the IT Manager or Sr IT Manager or IT Director, Enterprise Architecture & Integration Engineering.
 
 ### Responsibilities
 
@@ -110,9 +110,9 @@ Extends the Integration Engineer responsibilities:
 
 ## Staff Integrations Engineer
 
-### Job Grade
+### Job Level
 
-Staff Integration Engineer is a [grade 8](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades) and reports to the IT Manager or Sr IT Manager or IT Director, Enterprise Architecture & Integration Engineering.
+Staff Integration Engineer is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource and reports to the IT Manager or Sr IT Manager or IT Director, Enterprise Architecture & Integration Engineering.
 
 ### Responsibilities
 
@@ -138,9 +138,9 @@ Extends the Senior Integration Engineer requirements:
 
 ## Principal Integrations Engineer
 
-### Job Grade
+### Job Level
 
-Principal Integration Engineer is a [grade 9](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades) and reports to the IT Manager or Sr IT Manager or IT Director, Enterprise Architecture & Integration Engineering.
+Principal Integration Engineer is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource and reports to the IT Manager or Sr IT Manager or IT Director, Enterprise Architecture & Integration Engineering.
 
 ### Responsibilities
 
@@ -169,9 +169,9 @@ Extends the Staff Integration Engineer requirements:
 
 ## Distinguished Integrations Engineer
 
-### Job Grade
+### Job Level
 
-Distinguished Integration Engineer is a [grade 10](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades) and reports to the IT Manager or Sr IT Manager or IT Director, Enterprise Architecture & Integration Engineering.
+Distinguished Integration Engineer is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource and reports to the IT Manager or Sr IT Manager or IT Director, Enterprise Architecture & Integration Engineering.
 
 ### Responsibilities
 
@@ -199,9 +199,9 @@ Extends the Principal Integration Engineer requirements:
 
 ## Manager, Robotics Process Automation (RPA)
 
-### Job Grade
+### Job Level
 
-Manager, Robotics Process Automation is a [grade 8](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades) reports to the  Sr Manager or IT Director, Integration Engineering.
+Manager, Robotics Process Automation is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource and reports to the  Sr Manager or IT Director, Integration Engineering.
 
 ### Responsibilities
 
@@ -234,9 +234,9 @@ Manager, Robotics Process Automation is a [grade 8](/handbook/total-rewards/comp
 
 ## Manager, Enterprise Architecture & Integration Engineering
 
-### Job Grade
+### Job Level
 
-Manager, Enterprise Architecture & Integration Engineering is a [grade 8](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades) and reports to the Sr Manager or IT Director, Enterprise Architecture & Integration Engineering.
+Manager, Enterprise Architecture & Integration Engineering is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource and reports to the Sr Manager or IT Director, Enterprise Architecture & Integration Engineering.
 
 ### Responsibilities
 
@@ -259,9 +259,9 @@ Extends that of the Senior Architect & Senior Integrations Engineer requirements
 
 ## Senior Manager, Enterprise Architecture & Integration Engineering
 
-### Job Grade
+### Job Level
 
-Senior Manager, Enterprise Architecture & Integration Engineering is a [grade 9](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades) and reports to the IT Director Enterprise Architecture & Integration Engineering  or VP, IT.
+Senior Manager, Enterprise Architecture & Integration Engineering is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource and reports to the IT Director Enterprise Architecture & Integration Engineering  or VP, IT.
 
 ### Responsibilities
 

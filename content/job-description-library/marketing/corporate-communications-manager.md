@@ -9,9 +9,9 @@ Corporate Communications managers at GitLab have a unique opportunity to contrib
 
 We work in a unique way at GitLab, where flexibility and independence meet a high paced, pragmatic way of working. And everything we do is in the open. We recommend looking at our [corporate communications handbook](/handbook/marketing/corporate-communications/) to get started.
 
-#### Job Grade
+#### Job Level
 
-The Corporate Communications Manager is a [grade 6](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The Corporate Communications Manager is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 #### Responsibilities
 
@@ -39,9 +39,9 @@ The Corporate Communications Manager is a [grade 6](/handbook/total-rewards/comp
 
 ### Senior Corporate Communications Manager
 
-#### Job Grade
+#### Job Level
 
-The Senior Corporate Communications Manager is a [grade 7](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The Senior Corporate Communications Manager is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 #### Responsibilities
 
@@ -63,9 +63,9 @@ The Senior Corporate Communications Manager is a [grade 7](/handbook/total-rewar
 
 ### Manager, Corporate Communications
 
-#### Job Grade
+#### Job Level
 
-Manager, Corporate Communications is a [grade 8](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+Manager, Corporate Communications is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 #### Responsibilities
 
@@ -88,9 +88,9 @@ Manager, Corporate Communications is a [grade 8](/handbook/total-rewards/compens
 
 ### Staff Corporate Communications Manager
 
-#### Job Grade
+#### Job Level
 
-Staff Corporate Communications Manager is a [grade 8](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+Staff Corporate Communications Manager is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 **Market Justification:** The business need for an individual contributor Corporate Communications role is to have a team member with a high level of expertise in Corporate, Internal or Executive Communications to be able to develop programs and run each specialized function. Additionally, this role is specialized due to industry experience required to collaborate with investors, e-group members, board members and other senior stakeholders. Market data yields an output of 35 companies that use this type of level with an average of 2 incumbents.
 
@@ -113,9 +113,9 @@ Staff Corporate Communications Manager is a [grade 8](/handbook/total-rewards/co
 
 ### Senior Manager, Corporate Communications
 
-#### Job Grade
+#### Job Level
 
-Senior Manager, Corporate Communications is a [grade 9](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+Senior Manager, Corporate Communications is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 #### Responsibilities
 
@@ -133,9 +133,9 @@ Senior Manager, Corporate Communications is a [grade 9](/handbook/total-rewards/
 
 ### Principal Corporate Communications Manager
 
-#### Job Grade
+#### Job Level
 
-The Principal Corporate Communications Manager is a [grade 9](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The Principal Corporate Communications Manager is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 **Market Justification:** The business need for an individual contributor Corporate Communications role is to have a team member with a high level of expertise in Corporate, Internal or Executive Communications to be able to develop programs and run each business function. Additionally, this role is specialized due to industry experience required to collaborate with investors, e-group members, board members and other senior stakeholders. Survey data yields a return of 18 organizations with an average of 1 incumbent in the principal level within Marketing Communications. A comparable role at GitLab is the Principal Internal Communications Manager.
 
@@ -157,9 +157,9 @@ The Principal Corporate Communications Manager is a [grade 9](/handbook/total-re
 
 The Director of Corporate Communications leads the overall corporate communications team, including public relations, executive communication, internal communication and social media work.
 
-#### Job Grade
+#### Job Level
 
-The Director, Corporate Communications is a [grade 10](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The Director, Corporate Communications is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 #### Requirements
 
@@ -262,9 +262,9 @@ Additional details about our process can be found on our [hiring page](/handbook
 
 ### Senior Director, Corporate Communications
 
-#### Job Grade
+#### Job Level
 
-The Senior Director, Corporate Communications is a [grade 11](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The Senior Director, Corporate Communications is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 This role is responsible for corporate PR, financial communications, reputation management, and executive visibility programs, serving to develop, raise, and protect GitLab's reputation and that of its CEO, CMO, and CFO.
 
 This role develops and leads a cross-functional, long-term strategic communications strategy that translates and synthesizes GitLab's executives' vision and voice across organizational and industry topics.
@@ -305,9 +305,9 @@ This role develops and leads a cross-functional, long-term strategic communicati
 
 The VP, Corporate Communications leads the team responsible for creating the unique messaging for the GitLab brand and sharing the GitLab story globally. This role successfully promotes the company through a strong PR and communications program including executive comms, analyst and industry relations, internal communications, and crisis management.
 
-#### Job Grade
+#### Job Level
 
-The VP, Corporate Communications is a grade 12.
+The VP, Corporate Communications is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 #### Responsibilities
 

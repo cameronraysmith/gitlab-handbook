@@ -14,9 +14,9 @@ with fullstack teams (frontend, backend, and fullstack engineers), and/or Engine
 - The Senior Manager, Engineering role extends the [Engineering Manager](/job-description-library/engineering/development/management/engineering-manager/) role.
 - The Senior Manager, Engineering reports to the [Director, Engineering](#director-engineering).
 
-#### Senior Manager, Engineering Job Grade
+#### Senior Manager, Engineering Job Level
 
-The  Senior Manager, Engineering is a [grade 9](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The  Senior Manager, Engineering is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 #### Senior Manager, Engineering Responsibilities
 
@@ -60,9 +60,9 @@ The  Senior Manager, Engineering is a [grade 9](/handbook/total-rewards/compensa
 
 - The Principal Engineer reports to the [Senior Manager, Engineering](#senior-manager-engineering).
 
-#### Principal Engineer Job Grade
+#### Principal Engineer Job Level
 
-The Principal Engineer is a [grade 9](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The Principal Engineer is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 #### Principal Engineer Responsibilities
 
@@ -93,9 +93,9 @@ The Principal Engineer is a [grade 9](/handbook/total-rewards/compensation/compe
 
 - The Director of Engineering role reports to the [Senior Director, Engineering](#senior-director-engineering).
 
-#### Director, Engineering Job Grade
+#### Director, Engineering Job Level
 
-The  Director, Engineering is a [grade 10](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The  Director, Engineering is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 #### Director, Engineering Responsibilities
 
@@ -134,9 +134,9 @@ The  Director, Engineering is a [grade 10](/handbook/total-rewards/compensation/
 
 *The Distinguished Engineer reports to the [Director, Development](/job-description-library/engineering/engineering-management/#director-engineering).
 
-#### Distinguished Engineer Job Grade
+#### Distinguished Engineer Job Level
 
-The Distinguished Engineer is a [grade 10](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The Distinguished Engineer is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 #### Distinguished Engineer Responsibilities
 
@@ -158,9 +158,9 @@ The Distinguished Engineer is a [grade 10](/handbook/total-rewards/compensation/
 
 The Senior Director, Engineering reports to the [VP of Engineering](#vp-of-engineering).
 
-#### Senior Director, Engineering Job Grade
+#### Senior Director, Engineering Job Level
 
-The  Senior Director, Engineering is a [grade 11](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The  Senior Director, Engineering is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 #### Senior Director, Engineering Responsibilities
 
@@ -186,9 +186,9 @@ The  Senior Director, Engineering is a [grade 11](/handbook/total-rewards/compen
 
 The Senior Distinguished Engineer reports to the [Senior Director, Development](#senior-director-engineering) or [Director, Engineering](#director-engineering) of their sub-department.
 
-#### Senior Distinguished Engineer Job Grade
+#### Senior Distinguished Engineer Job Level
 
-The Senior Distinguished Engineer is a [grade 11](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The Senior Distinguished Engineer is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 #### Senior Distinguished Engineer Responsibilities
 
@@ -209,9 +209,9 @@ The Senior Distinguished Engineer is a [grade 11](/handbook/total-rewards/compen
 
 *The Engineering Fellow reports to the [VP of Engineering](#vp-of-engineering).
 
-#### Engineering Fellow Job Grade
+#### Engineering Fellow Job Level
 
-The Engineering Fellow is a [grade 12](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The Engineering Fellow is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 #### Engineering Fellow Responsibilities
 
@@ -237,9 +237,9 @@ The Engineering Fellow is a [grade 12](/handbook/total-rewards/compensation/comp
 
 The VP of Engineering reports to the [Chief Technology Officer](#chief-technology-officer).
 
-#### VP of Engineering Job Grade
+#### VP of Engineering Job Level
 
-The VP of Engineering is a [grade 12](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The VP of Engineering is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 #### VP of Engineering Responsibilities
 
@@ -290,9 +290,9 @@ Candidates for this position can generally expect the hiring process to follow t
 
 The Chief Technology Officer reports to the Chief Executive Officer.
 
-#### Chief Technology Officer Job Grade
+#### Chief Technology Officer Job Level
 
-The Chief Technology Officer is a [grade 12](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The Chief Technology Officer is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 #### Chief Technology Officer Responsibilities
 

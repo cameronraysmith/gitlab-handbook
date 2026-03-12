@@ -30,9 +30,9 @@ The Diversity, Inclusion and Belonging (DIB) team builds an environment where al
 
 The Diversity, Inclusion and Belonging Specialist reports to the [DIB Partner](#diversity-inclusion-and-belonging-partner).
 
-#### Diversity, Inclusion, and Belonging Specialist Job Grade
+#### Diversity, Inclusion, and Belonging Specialist Job Level
 
-The Diversity, Inclusion and Belonging Specialist is a [grade 6](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The Diversity, Inclusion and Belonging Specialist is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 #### Diversity, Inclusion, and Belonging Specialist Responsibilities
 
@@ -71,9 +71,9 @@ Additional details about our process can be found on our [hiring page](/handbook
 
 The Diversity, Inclusion, and Belonging Partner reports to the [Manager, Diversity, Inclusion, and Belonging](#manager-diversity-inclusion-and-belonging).
 
-#### Diversity, Inclusion, and Belonging Partner Job Grade
+#### Diversity, Inclusion, and Belonging Partner Job Level
 
-The Diversity, Inclusion, and Belonging Partner is a [grade 7](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The Diversity, Inclusion, and Belonging Partner is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 #### Diversity, Inclusion, and Belonging Partner Responsibilities
 
@@ -119,9 +119,9 @@ Additional details about our process can be found on our [hiring page](/handbook
 
 The Manager, Diversity Inclusion, and Belonging reports to the [Vice President, Diversity Inclusion, and Belonging](/job-description-library/people-group/diversity-inclusion-partner/#vice-president-diversity-inclusion-and-belonging).
 
-#### Manager, Diversity Inclusion, and Belonging Job Grade
+#### Manager, Diversity Inclusion, and Belonging Job Level
 
-The Diversity, Inclusion, and Belonging Partner is a [grade 8](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The Diversity, Inclusion, and Belonging Partner is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 #### Manager, Diversity Inclusion, and Belonging Responsibilities
 
@@ -173,9 +173,9 @@ The next step in the Diversity, Inclusion, and Belonging job family is to move t
 
 The Vice President, Diversity Inclusion, and Belonging reports to the Chief People Officer
 
-#### Vice President, Diversity Inclusion, and Belonging Job Grade
+#### Vice President, Diversity Inclusion, and Belonging Job Level
 
-The Diversity, Inclusion, and Belonging Partner is a [grade 12](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The Diversity, Inclusion, and Belonging Partner is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 #### Vice President, Diversity Inclusion, and Belonging Responsibilities
 

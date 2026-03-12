@@ -24,9 +24,9 @@ We want to live in a world where [everyone can contribute](/handbook/values/#mis
 
 ### Manager, Support Engineering
 
-#### Job Grade
+#### Job Level
 
-The Manager, Support Engineering is a [grade 8](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The Manager, Support Engineering is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 #### What you can expect in a Manager, Support Engineering role at GitLab
 
@@ -84,9 +84,9 @@ Support Managers also work on things that will make your (and the lives of your 
 
 Senior Support Managers manage multiple teams and Staff-level individual contributors (ICs) within the Customer Support Department. As a Senior Manager, Support Engineering you will ensure that the managers and/or ICs who report to you, and the engineers they work with have everything they need to deliver world-class support to GitLab customers.
 
-#### Job Grade
+#### Job Level
 
-The Senior Manager, Support Engineering is a [grade 9](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The Senior Manager, Support Engineering is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 #### What you can expect in a Senior Support Engineering Manager role at GitLab
 

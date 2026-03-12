@@ -44,9 +44,9 @@ This role reports to the [Manager, Financial Systems Administrator](#manager-fin
 
 ### Finance Systems Administrator (Intermediate)
 
-#### Finance Systems Administrator (Intermediate) Job Grade
+#### Finance Systems Administrator (Intermediate) Job Level
 
-The Finance Systems Administrator (Intermediate) is a [grade 6](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The Finance Systems Administrator (Intermediate) is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 #### Finance Systems Administrator (Intermediate) Responsibilities
 
@@ -60,9 +60,9 @@ The Finance Systems Administrator shares the same requirements outlined above.
 
 The Senior Finance Systems Administrator reports directly to the [Manager, Financial Systems Administrator](#manager-finance-systems-administrator).
 
-#### Senior Finance Systems Administrator Job Grade
+#### Senior Finance Systems Administrator Job Level
 
-The Senior Finance Systems Administrator is a [grade 7](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The Senior Finance Systems Administrator is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 #### Senior Finance Systems Administrator Responsibilities
 
@@ -86,9 +86,9 @@ Extends the Finance Systems Administrators requirements.
 
 The Staff Finance Systems Administrator reports directly to the [Manager, Financial Systems Administrator](#manager-finance-systems-administrator).
 
-#### Staff Finance Systems Administrator Job Grade
+#### Staff Finance Systems Administrator Job Level
 
-The Staff Finance Systems Administrator is a [grade 8](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The Staff Finance Systems Administrator is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 #### Staff Finance Systems Administrator Responsibilities
 
@@ -114,9 +114,9 @@ Extends the Senior Finance Systems Administrators requirements.
 
 The Manager, Finance Systems Administrator reports to the [Director, Enterprise Applications](/job-description-library/finance/information-technology/senior-director-enterprise-applications/)
 
-#### Manager, Finance Systems Administrator Job Grade
+#### Manager, Finance Systems Administrator Job Level
 
-The Manager, Finance Systems Administrator is a [grade 8](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The Manager, Finance Systems Administrator is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 #### Manager, Finance Systems Administrator Responsibilities
 

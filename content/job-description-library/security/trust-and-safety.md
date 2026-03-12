@@ -35,9 +35,9 @@ A successful candidate is someone who is curious and willing to learn, has at le
 
 This position reports to the [Manager, Trust and Safety](#manager-trust-and-safety).
 
-#### Security Analyst, Trust and Safety (Intermediate) Job Grade
+#### Security Analyst, Trust and Safety (Intermediate) Job Level
 
-The Security Analyst, Trust and Safety is a [grade 6](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The Security Analyst, Trust and Safety is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 #### Security Analyst, Trust and Safety (Intermediate) Responsibilities
 
@@ -59,9 +59,9 @@ The Security Analyst, Trust and Safety is a [grade 6](/handbook/total-rewards/co
 
 This position reports to the [Manager, Trust and Safety](#manager-trust-and-safety).
 
-#### Senior Security Analyst, Trust and Safety Job Grade
+#### Senior Security Analyst, Trust and Safety Job Level
 
-The Security Analyst, Trust and Safety is a [grade 7](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The Security Analyst, Trust and Safety is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 #### Senior Security Analyst, Trust and Safety Responsibilities
 
@@ -83,9 +83,9 @@ The Security Analyst, Trust and Safety is a [grade 7](/handbook/total-rewards/co
 
 This position reports to the [Manager, Trust and Safety](#manager-trust-and-safety).
 
-#### Staff Security Analyst, Trust and Safety Job Grade
+#### Staff Security Analyst, Trust and Safety Job Level
 
-The Security Analyst, Trust and Safety is a [grade 8](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The Security Analyst, Trust and Safety is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 #### Staff Security Analyst, Trust and Safety Responsibilities
 
@@ -129,9 +129,9 @@ The Security Analyst, Trust and Safety is a [grade 8](/handbook/total-rewards/co
 
 This position reports to the [Manager, Trust and Safety](#manager-trust-and-safety).
 
-#### Security Engineer, Trust and Safety (Intermediate) Job Grade
+#### Security Engineer, Trust and Safety (Intermediate) Job Level
 
-The Security Engineer, Trust and Safety is a [grade 6](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The Security Engineer, Trust and Safety is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 #### Security Engineer, Trust and Safety (Intermediate) Responsibilities
 
@@ -154,9 +154,9 @@ The Security Engineer, Trust and Safety is a [grade 6](/handbook/total-rewards/c
 
 This position reports to the [Manager, Trust and Safety](#manager-trust-and-safety).
 
-#### Senior Security Engineer, Trust and Safety Job Grade
+#### Senior Security Engineer, Trust and Safety Job Level
 
-The Senior Security Engineer, Trust and Safety is a [grade 7](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The Senior Security Engineer, Trust and Safety is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 #### Senior Security Engineer, Trust and Safety Responsibilities
 
@@ -178,9 +178,9 @@ The Senior Security Engineer, Trust and Safety is a [grade 7](/handbook/total-re
 
 This position reports to the [Manager, Trust and Safety](#manager-trust-and-safety).
 
-#### Staff Security Engineer, Trust and Safety Job Grade
+#### Staff Security Engineer, Trust and Safety Job Level
 
-The Staff Security Engineer, Trust and Safety is a [grade 8](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The Staff Security Engineer, Trust and Safety is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 #### Staff Security Engineer, Trust and Safety Responsibilities
 
@@ -206,9 +206,9 @@ The Staff Security Engineer, Trust and Safety is a [grade 8](/handbook/total-rew
 
 The Manager, Trust and Safety reports to the [Senior Manager, Trust and Safety](#senior-manager-trust-and-safety) role.
 
-#### Manager, Trust and Safety Job Grade
+#### Manager, Trust and Safety Job Level
 
-The Trust and Safety Manager is a [grade 8](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The Trust and Safety Manager is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 #### Manager, Trust and Safety Responsibilities
 
@@ -243,9 +243,9 @@ The Trust and Safety Manager is a [grade 8](/handbook/total-rewards/compensation
 
 The Senior Manager, Trust and Safety reports to the [Director of Security Operations](/job-description-library/security/security-leadership/#director-security) role.
 
-#### Senior Manager, Trust and Safety Job Grade
+#### Senior Manager, Trust and Safety Job Level
 
-The Senior Manager, Trust and Safety is a [grade 9](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The Senior Manager, Trust and Safety is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 #### Senior Manager, Trust and Safety Responsibilities
 

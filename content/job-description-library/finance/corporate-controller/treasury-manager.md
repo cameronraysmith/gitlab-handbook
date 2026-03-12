@@ -8,9 +8,9 @@ title: "Treasury"
 
 The Treasury Analyst reports to the [Director Treasury](/job-description-library/finance/corporate-controller/treasury-manager/#director---treasury)
 
-### Treasury Analyst Job Grade
+### Treasury Analyst Job Level
 
-The Treasury Analyst is a [grade #6](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The Treasury Analyst is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 #### Treasury Analyst Responsibilities
 
@@ -38,9 +38,9 @@ The Treasury Analyst is a [grade #6](/handbook/total-rewards/compensation/compen
 
 The Senior Treasury Analyst reports to the [Director Treasury](/job-description-library/finance/corporate-controller/treasury-manager/#director---treasury)
 
-### Senior Treasury Analyst Job Grade
+### Senior Treasury Analyst Job Level
 
-The Senior Treasury Analyst is a [grade #7](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The Senior Treasury Analyst is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 #### Senior Treasury Analyst Responsibilities
 
@@ -72,9 +72,9 @@ The Senior Treasury Analyst is a [grade #7](/handbook/total-rewards/compensation
 
 The Director Treasury reports to the VP Cash Management
 
-### Director - Treasury Job Grade
+### Director - Treasury Job Level
 
-The Director - Treasury is a [grade #10](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The Director - Treasury is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 #### Director - Treasury Responsibilities
 

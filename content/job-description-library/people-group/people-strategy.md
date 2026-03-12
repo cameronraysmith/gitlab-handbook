@@ -9,9 +9,9 @@ title: "People Strategy Program Management"
 
 The Principal Program Manager, People Strategy reports into the Senior Director, People Strategy and Engagement.
 
-### Job Grade
+### Job Level
 
-The Principal Program Manager, People Strategy is [grade 9](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The Principal Program Manager, People Strategy is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 ### Responsibilities
 

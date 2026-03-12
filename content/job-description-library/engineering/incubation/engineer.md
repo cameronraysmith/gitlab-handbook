@@ -44,15 +44,15 @@ Incubation Engineers work within the [Incubation Engineering Department](/handbo
 
 ### Incubation Engineer
 
-#### Incubation Engineer Job Grade
+#### Incubation Engineer Job Level
 
-The Intermediate Incubation Engineer is a [grade 6](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The Intermediate Incubation Engineer is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 ### Senior Incubation Engineer
 
-#### Senior Incubation Engineer Job Grade
+#### Senior Incubation Engineer Job Level
 
-The Senior Incubation Engineer is a [grade 7](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The Senior Incubation Engineer is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 #### Senior Incubation Engineer Requirements
 
@@ -63,9 +63,9 @@ The Senior Incubation Engineer is a [grade 7](/handbook/total-rewards/compensati
 
 ### Staff Incubation Engineer
 
-#### Staff Incubation Engineer Job Grade
+#### Staff Incubation Engineer Job Level
 
-The Staff Incubation Engineer is a [grade 8](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The Staff Incubation Engineer is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 #### Staff Incubation Engineer Requirements
 

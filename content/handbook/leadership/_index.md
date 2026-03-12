@@ -76,7 +76,7 @@ Giving regular [feedback](/handbook/company/culture/all-remote/) is extremely im
     - Specific
     - [Kind](/handbook/values/#kindness) (Does the feedback help the person? Note: Being kind is not the same as being nice.)
     - Objective (similar to Fair)
-    - Relevant to the job role and [compa ratio](/handbook/total-rewards/compensation/compensation-calculator/#compa-ratio)
+    - Relevant to the job role and compa ratio
 
 ### Identifying root causes
 

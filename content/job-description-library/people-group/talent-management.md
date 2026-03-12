@@ -9,9 +9,9 @@ The Talent Management job family creates and facilitates programs designed to ac
 
 The Senior Talent Management Partner reports to the Director, Talent Management.
 
-#### Senior Talent Management Partner Job Grade
+#### Senior Talent Management Partner Job Level
 
-The Senior Talent Management Partner is a [grade 7](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The Senior Talent Management Partner is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 #### Senior Talent Management Partner Responsibilities
 
@@ -54,9 +54,9 @@ The Senior Talent Management Partner is a [grade 7](/handbook/total-rewards/comp
 
 The Director, Talent Management reports to the [VP, Talent & Engagement](/job-description-library/people-group/talent-acquisition-leadership/).
 
-#### Director, Talent Management Job Grade
+#### Director, Talent Management Job Level
 
-The Director, Talent Management is a [grade 10](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The Director, Talent Management is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 #### Director, Talent Management Responsibilities
 

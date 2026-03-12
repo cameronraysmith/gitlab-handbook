@@ -34,9 +34,9 @@ UX Architects take a strategic, birds-eye view of the overall GitLab product whi
 
 A UX Architect is assigned to a stage group.
 
-##### Job Grade
+##### Job Level
 
-The UX Architect is a [grade 6](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The UX Architect is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 #### Responsibilities
 
@@ -58,9 +58,9 @@ A UX Architect is expected to meet the base requirements and execute their respo
 
 A Senior UX Architect is assigned to a stage group with impact and influence across several groups.
 
-##### Job Grade
+##### Job Level
 
-The UX Architect is a [grade 7](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The UX Architect is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 ##### Responsibilities
 
@@ -83,9 +83,9 @@ A Senior UX Architect is expected to meet the base requirements and execute thei
 
 A Staff UX Architect is assigned to company-wide initiatives, with exceptions made based on business needs.
 
-##### Job Grade
+##### Job Level
 
-The UX Architect is a [grade 8](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The UX Architect is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 ##### Responsibilities
 

@@ -6,9 +6,9 @@ title: "VP, Field Operations"
 
 The Vice President, Field Operations is responsible for bringing a strategic vision and innovative approach in creating, managing and executing strategic programs that will drive key revenue, margin, and growth opportunities globally for GitLab. The Vice President, Field Operations reports to the [Chief Revenue Officer](/job-description-library/sales/chief-revenue-officer/).
 
-### Job Grade
+### Job Level
 
-The VP, Field Operations is a [grade 12](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The VP, Field Operations is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 ### Responsibilities
 

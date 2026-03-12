@@ -6,9 +6,9 @@ title: "International Accounting"
 
 This role report to Director or Senior Director, International Accounting
 
-#### Manager, Accounting, Global Consolidation & Reporting Job Grade
+#### Manager, Accounting, Global Consolidation & Reporting Job Level
 
-Manager, Accounting, Global Consolidation & Reporting is a grade [8].
+Manager, Accounting, Global Consolidation & Reporting is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 #### Manager, Accounting, Global Consolidation & Reporting Responsibilities
 
@@ -48,7 +48,7 @@ This role report to Director or Senior Director, International Accounting
 
 #### Global Consolidation & Reporting Manager
 
-Global Consolidation & Reporting Manager is a grade [8].
+Global Consolidation & Reporting Manager is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 #### Global Consolidation & Reporting Manager Responsibilities
 
@@ -87,9 +87,9 @@ The Director, International Accounting  is responsible for the leadership, strat
 
 This role reports to the [VP, Corporate Controller](/job-description-library/finance/corporate-controller).
 
-#### Director, International Accounting Job Grade
+#### Director, International Accounting Job Level
 
-The Director, International Accounting is a [10](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The Director, International Accounting is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 #### Director, International Accounting Responsibilities
 
@@ -131,9 +131,9 @@ The Director, International Accounting is a [10](/handbook/total-rewards/compens
 
 ##### Director, International Accounting and Finance Transformation
 
-##### Director, International Accounting Job Grade
+##### Director, International Accounting Job Level
 
-The Director, International Accounting and Finance Transformation is a [10](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The Director, International Accounting and Finance Transformation is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 ###### Director, International Accounting and Finance Transformation Responsibilities
 
@@ -185,9 +185,9 @@ The Director, International Accounting  is responsible for the leadership, strat
 
 This role reports to the [VP, Corporate Controller](/job-description-library/finance/corporate-controller).
 
-#### Senior Director, International Accounting Job Grade
+#### Senior Director, International Accounting Job Level
 
-The Senior Director, International Accounting is a [11](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The Senior Director, International Accounting is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 #### Senior Director, International Accounting Responsibilities
 

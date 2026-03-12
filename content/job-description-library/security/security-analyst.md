@@ -1,9 +1,9 @@
 ---
 title: "Security Analyst"
 ---
-## Job Grade
+## Job Level
 
-The roles described below are grades: [6, 7, 8](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades)
+The roles described below are outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 ## Responsibilities
 

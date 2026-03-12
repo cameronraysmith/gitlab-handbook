@@ -14,9 +14,9 @@ The Sales Analytics Analyst gathers important data and compiles it into reports 
 
 The Junior Sales Analytics Analyst reports to the [Senior Manager, Sales Strategy](/job-description-library/sales/sales-strategy/).
 
-#### Junior Sales Analytics Analyst Job Grade
+#### Junior Sales Analytics Analyst Job Level
 
-The Junior Sales Analytics Analyst is a [grade 5](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The Junior Sales Analytics Analyst is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 #### Junior Sales Analytics Analyst Responsibilities
 
@@ -44,9 +44,9 @@ The Junior Sales Analytics Analyst is a [grade 5](/handbook/total-rewards/compen
 
 The Sales Analytics Analyst (Intermediate) reports to the [Senior Manager, Sales Strategy](/job-description-library/sales/sales-strategy/).
 
-#### Sales Analytics Analyst (Intermediate) Job Grade
+#### Sales Analytics Analyst (Intermediate) Job Level
 
-The Sales Analytics Analyst is a [grade 6](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The Sales Analytics Analyst is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 #### Sales Analytics Analyst (Intermediate) Responsibilities
 
@@ -69,9 +69,9 @@ The Sales Analytics Analyst is a [grade 6](/handbook/total-rewards/compensation/
 
 The Senior Sales Analytics Analyst reports to the [Senior Manager, Sales Strategy](/job-description-library/sales/sales-strategy/).
 
-#### Senior Sales Analytics Analyst Job Grade
+#### Senior Sales Analytics Analyst Job Level
 
-The Senior Sales Analytics Analyst is a [grade 7](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The Senior Sales Analytics Analyst is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 #### Senior Sales Analytics Analyst Responsibilities
 
@@ -95,9 +95,9 @@ The Senior Sales Analytics Analyst is a [grade 7](/handbook/total-rewards/compen
 
 The Manager, Sales Analytics reports to the [Senior Manager, Sales Strategy](/job-description-library/sales/sales-strategy/).
 
-#### Manager, Sales Analytics  Job Grade
+#### Manager, Sales Analytics  Job Level
 
-The Manager, Sales Analytics is a [grade 8](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The Manager, Sales Analytics is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 #### Manager, Sales Analytics  Responsibilities
 

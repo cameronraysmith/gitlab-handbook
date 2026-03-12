@@ -6,9 +6,9 @@ title: "Field Enablement Leadership"
 
 The Director of Field Enablement is a seasoned global Sales, Partner, Technical, or Customer Success Enablement leader with the ability to thrive in a growing software AI-Powered DevSecOps organization. Reporting to the Sr Director of Field Enablement, they are responsible for building and managing a world-class global sales training and enablement program.
 
-### Job Grade
+### Job Level
 
-The Director, Field Enablement is a [grade 10](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The Director, Field Enablement is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 ### Responsibilities
 
@@ -39,9 +39,9 @@ The Director, Field Enablement is a [grade 10](/handbook/total-rewards/compensat
 
 The Senior Director of Field Enablement is a highly experienced and influential global Sales, Partner, Technical, or Customer Success Enablement leader with the ability to thrive in a growing software AI-Powered DevSecOps organization. Reporting to the VP of Revenue Strategy, Operations, and Enablement, they are responsible for building and managing world-class global sales training and enablement programs that support the Field Sales organization by optimizing impactful enablement strategies.
 
-### Job Grade
+### Job Level
 
-The Senior Director, Field Enablement is a [grade 11](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The Senior Director, Field Enablement is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 ### Responsibilities
 
@@ -79,9 +79,9 @@ The Senior Director, Field Enablement is a [grade 11](/handbook/total-rewards/co
 
 The Senior Manager, Field Enablement Programs is a global Sales, Partner, Technical, or Customer Success Enablement leader with the ability to thrive in a growing software AI-Powered DevSecOps organization. Reporting to the Director or Sr Director of Field Enablement, they are responsible for building and managing a world-class global training and enablement program.
 
-### Job Grade
+### Job Level
 
-The Senior Manager, Field Enablement Programs is a [grade 9](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The Senior Manager, Field Enablement Programs is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 ### Responsibilities
 
@@ -123,9 +123,9 @@ The Senior Manager, Field Enablement Programs is a [grade 9](/handbook/total-rew
 
 The Manager of Field Enablement Programs is a global Sales, Partner, Technical, or Customer Success Enablement leader with the ability to thrive in a growing software AI-Powered DevSecOps organization. Reporting to the Director or Sr Director of Field Enablement, they are responsible for building and managing a world-class global training and enablement program.
 
-### Job Grade
+### Job Level
 
-The Manager, Field Enablement Programs is a [grade 8](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The Manager, Field Enablement Programs is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 ### Responsibilities
 

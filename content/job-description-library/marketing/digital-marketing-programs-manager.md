@@ -24,9 +24,9 @@ The Digital Marketing Manager works under the Demand Generation team and is resp
 
 ### Digital Marketing Manager
 
-#### Job Grade
+#### Job Level
 
-The Digital Marketing Manager is a [grade 6](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The Digital Marketing Manager is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 #### Responsibilities
 
@@ -51,9 +51,9 @@ The Digital Marketing Manager is a [grade 6](/handbook/total-rewards/compensatio
 
 ### Senior Digital Marketing Manager
 
-#### Job Grade
+#### Job Level
 
-The Senior Digital Marketing Manager is a [grade 7](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The Senior Digital Marketing Manager is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 #### Responsibilities
 
@@ -79,9 +79,9 @@ The Senior Digital Marketing Manager is a [grade 7](/handbook/total-rewards/comp
 
 ### Staff, Digital Marketing Programs
 
-#### Job Grade
+#### Job Level
 
-The Staff Digital Marketing Manager is a [grade 8](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The Staff Digital Marketing Manager is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 #### Responsibilities
 
@@ -109,9 +109,9 @@ The Staff Digital Marketing Manager is a [grade 8](/handbook/total-rewards/compe
 
 The Manager of Digital Marketing Programs for GitLab should have a background and hands-on experience in all areas of marketing: SEO, SEM, Paid and Organic Social, ABM, Paid sponsorships, and Conversion Rate Optimization. They will have experience managing marketing teams and working with marketing agencies. They should also be able to maintain a budget, use analytics tools, CRM, MAT, and other marketing tools, and have a data-driven approach to marketing. Experience in content marketing and website maintenance are also helpful in this role.
 
-#### Job Grade
+#### Job Level
 
-The Manager, Digital Marketing is a [grade 8](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The Manager, Digital Marketing is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 #### Responsibilities
 
@@ -134,9 +134,9 @@ The Manager, Digital Marketing is a [grade 8](/handbook/total-rewards/compensati
 
 ### Director, Digital Strategy
 
-#### Job Grade
+#### Job Level
 
-The Director, Digital Strategy is a [grade 10](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The Director, Digital Strategy is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 #### Responsibilities
 

@@ -3,14 +3,14 @@ title: "Customer Success Engineer"
 description: "The Customer Success Engineering (CSE) team focuses on the themes of align, enable, and expand."
 ---
 
-| Role | Grade |
+| Role | Level |
 | -- | - |
-| [Associate Customer Success Engineer](#customer-success-engineer-associate) | [Grade 5](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades) |
-| [Customer Success Engineer](#customer-success-engineer-intermediate) | [Grade 6](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades) |
-| [Senior Customer Success Engineer](#senior-customer-success-engineer) | [Grade 7](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades) |
-| [Staff Customer Success Engineer](#staff-customer-success-engineer) | [Grade 9](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades) |
-| [Manager, Customer Success Engineers](#manager-customer-success-engineers) | [Grade 9](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades) |
-| [Senior Manager, Customer Success Engineers](#senior-manager-customer-success-engineers) | [Grade 9](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades) |
+| [Associate Customer Success Engineer](#customer-success-engineer-associate) | [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) |
+| [Customer Success Engineer](#customer-success-engineer-intermediate) | [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) |
+| [Senior Customer Success Engineer](#senior-customer-success-engineer) | [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) |
+| [Staff Customer Success Engineer](#staff-customer-success-engineer) | [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) |
+| [Manager, Customer Success Engineers](#manager-customer-success-engineers) | [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) |
+| [Senior Manager, Customer Success Engineers](#senior-manager-customer-success-engineers) | [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) |
 
 ## Job Levels
 
@@ -20,9 +20,9 @@ The Customer Success Engineer (CSE) (Associate) role helps generate technical in
 
 The  CSE (Associate) reports to the Manager/Senior Manager, CSE.
 
-#### Customer Success Engineer (Associate) Job Grade
+#### Customer Success Engineer (Associate) Job Level
 
-The Associate CSE is a job grade [level 5](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The Associate CSE is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 #### Customer Success Engineer (Associate) Responsibilities
 
@@ -51,9 +51,9 @@ The Customer Success Engineer (Intermediate) (CSE) role provides subject matter 
 
 The Intermediate CSE reports to the Manager/Senior Manager, CSE.
 
-#### Customer Success Engineer (Intermediate) Job Grade
+#### Customer Success Engineer (Intermediate) Job Level
 
-The Intermediate CSE is a job grade [level 6](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The Intermediate CSE is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 #### Customer Success Engineer (Intermediate) Responsibilities
 
@@ -82,9 +82,9 @@ The Intermediate CSE is a job grade [level 6](/handbook/total-rewards/compensati
 
 The Senior CSE reports to the Manager/Senior Manager, CSE.
 
-#### Senior Customer Success Engineer Job Grade
+#### Senior Customer Success Engineer Job Level
 
-The Senior CSE is a job grade [level 7](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The Senior CSE is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 #### Senior Customer Success Engineer Responsibilities
 
@@ -106,7 +106,7 @@ The Senior CSE is a job grade [level 7](/handbook/total-rewards/compensation/com
 
 ### Staff Customer Success Engineer
 
-The Staff Customer Success Engineer is a grade 9 position maintained at intentionally limited representation — ideally no more than 10% of the global CSE organization. This selective positioning reflects the strategic nature of Staff-level contributions, which extend substantially beyond the responsibilities of Senior-level roles.
+The Staff Customer Success Engineer is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource and maintained at intentionally limited representation — ideally no more than 10% of the global CSE organization. This selective positioning reflects the strategic nature of Staff-level contributions, which extend substantially beyond the responsibilities of Senior-level roles.
 
 Where Senior team members demonstrate excellence in executing within their assigned scope, Staff-level professionals architect frameworks, methodologies, and approaches that multiply effectiveness across the organization. They serve as force multipliers whose impact manifests through the success of others, not solely through their direct customer portfolio or technical delivery.
 
@@ -114,9 +114,9 @@ The limited representation preserves the distinction between strong Senior-level
 
 The Staff CSE reports to the Manager/Senior Manager, CSE.
 
-#### Staff Customer Success Engineer Job Grade
+#### Staff Customer Success Engineer Job Level
 
-The Staff CSE is a job grade [level 9](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The Staff CSE is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 #### Staff Customer Success Engineer Responsibilities
 
@@ -144,9 +144,9 @@ The Staff CSE is a job grade [level 9](/handbook/total-rewards/compensation/comp
 
 The Manager, CSE, reports to the [Director of Customer Success Managers](/job-description-library/sales/customer-success-leadership/#director-of-customer-success).
 
-#### Manager, CSE Job Grade
+#### Manager, CSE Job Level
 
-The Manager, CSE is a [grade 9](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The Manager, CSE is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 #### Manager, CSE Responsibilities
 
@@ -165,9 +165,9 @@ The Manager, CSE is a [grade 9](/handbook/total-rewards/compensation/compensatio
 
 The Senior Manager, CSE reports to the [Director of Customer Success Managers](/job-description-library/sales/customer-success-leadership/#director-of-customer-success).
 
-#### Senior Manager, CSE Job Grade
+#### Senior Manager, CSE Job Level
 
-The Senior Manager, CSE is a [grade 9](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The Senior Manager, CSE is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 #### Senior Manager, CSE Responsibilities
 
@@ -191,9 +191,9 @@ The Senior Manager, CSE is a [grade 9](/handbook/total-rewards/compensation/comp
 
 The Senior Manager, Customer Onboarding reports to the [Director of Customer Success Managers](/job-description-library/sales/customer-success-leadership/#director-of-customer-success).
 
-#### Senior Manager, Customer Onboarding Job Grade
+#### Senior Manager, Customer Onboarding Job Level
 
-The Senior Manager, Customer Onboarding is a [grade 9](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The Senior Manager, Customer Onboarding is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 #### Senior Manager, Customer Onboarding Responsibilities
 
@@ -219,7 +219,7 @@ The Senior Manager, Customer Onboarding is a [grade 9](/handbook/total-rewards/c
 
 ## Career Ladder
 
-The next steps in the Customer Success job family is to move to a senior job grade.
+The next steps in the Customer Success job family is to move to a senior job level.
 
 ## Hiring Process
 

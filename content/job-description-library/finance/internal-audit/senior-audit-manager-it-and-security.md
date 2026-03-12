@@ -10,9 +10,9 @@ The Senior Audit Manager, IT and Security will interact heavily with the IT/Info
 
 This position may have supervisory responsibilities in the future and will be responsible for day-to-day management of IT Audit staff and their development of subject matter expertise.
 
-### Job Grade
+### Job Level
 
-The Senior Audit Manager, IT and Security is a [grade 9](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The Senior Audit Manager, IT and Security is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 ### Responsibilities
 

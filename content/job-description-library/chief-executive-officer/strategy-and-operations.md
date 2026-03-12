@@ -11,9 +11,9 @@ The Strategy and Operations team are GitLab's internal strategy consultants who 
 
 The Senior Strategy and Operations reports to the [Chief of Staff to the CEO](/job-description-library/chief-executive-officer/chief-of-staff/) or another designated individual within the Strategy and Operations Team.
 
-#### Senior Strategy and Operations Job Grade
+#### Senior Strategy and Operations Job Level
 
-The Senior Manager Strategy and Operations is a [grade 7](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades) role.
+The Senior Manager Strategy and Operations is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 #### Senior Strategy and Operations Responsibilities
 
@@ -41,9 +41,9 @@ The Senior Manager Strategy and Operations is a [grade 7](/handbook/total-reward
 
 The Staff Strategy and Operations reports to the [Chief of Staff to the CEO](/job-description-library/chief-executive-officer/chief-of-staff/) or another designated individual within the Strategy and Operations Team.
 
-#### Staff Strategy and Operations Job Grade
+#### Staff Strategy and Operations Job Level
 
-The Staff Strategy and Operations is a [grade 8](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades) role.
+The Staff Strategy and Operations is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 #### Staff Strategy and Operations Responsibilities
 
@@ -75,9 +75,9 @@ The Staff Strategy and Operations is a [grade 8](/handbook/total-rewards/compens
 
 The Principal Strategy and Operations reports to the [Chief of Staff to the CEO](/job-description-library/chief-executive-officer/chief-of-staff/).
 
-#### Principal Strategy and Operations Job Grade
+#### Principal Strategy and Operations Job Level
 
-The Principal Strategy and Operations is a [grade 9](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades) role.
+The Principal Strategy and Operations is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 #### Principal Strategy and Operations Responsibilities
 
@@ -98,9 +98,9 @@ The Principal Strategy and Operations is a [grade 9](/handbook/total-rewards/com
 
 The Director of Strategy and Operations reports to the [Chief of Staff to the CEO](/job-description-library/chief-executive-officer/chief-of-staff/).
 
-#### Director of Strategy and Operations Job Grade
+#### Director of Strategy and Operations Job Level
 
-The Director of Strategy and Operations is a [grade 10](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades) role.
+The Director of Strategy and Operations is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 #### Director of Strategy and Operations Responsibilities
 
@@ -133,9 +133,9 @@ The Director of Strategy and Operations is a [grade 10](/handbook/total-rewards/
 
 The Senior Director of Strategy and Operations reports to the [Chief of Staff to the CEO](/job-description-library/chief-executive-officer/chief-of-staff/).
 
-#### Senior Director of Strategy and Operations Job Grade
+#### Senior Director of Strategy and Operations Job Level
 
-The Senior Director of Strategy and Operations is a [grade 11](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades) role.
+The Senior Director of Strategy and Operations is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 #### Senior Director of Strategy and Operations Responsibilities
 

@@ -8,9 +8,9 @@ title: "Accounts Receivable"
 
 The Accounts Receivable Associate reports to the Manager, Accounts Receivable or above.
 
-#### Accounts Receivable Associate Job Grade
+#### Accounts Receivable Associate Job Level
 
-The Accounts Receivable Associate is a [grade 5](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades)
+The Accounts Receivable Associate is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 #### Accounts Receivable Associate Responsibilities
 
@@ -41,9 +41,9 @@ The Accounts Receivable Associate is a [grade 5](/handbook/total-rewards/compens
 
 The Accounts Receivable Analyst reports to the Manager, Accounts Receivable or above.
 
-#### Accounts Receivable AnalystJob Grade
+#### Accounts Receivable Analyst Job Level
 
-The Accounts Receivable Analyst is a [grade 6](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades)
+The Accounts Receivable Analyst is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 #### Accounts Receivable Analyst Responsibilities
 
@@ -79,9 +79,9 @@ The Accounts Receivable Analyst is a [grade 6](/handbook/total-rewards/compensat
 
 The Senior Accounts Receivable Analyst reports to the Manager, Accounts Receivable or above.
 
-#### Senior Accounts Receivable Analyst Job Grade
+#### Senior Accounts Receivable Analyst Job Level
 
-The Senior Accounts Receivable Analyst is a [grade 7](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades)
+The Senior Accounts Receivable Analyst is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 #### Senior Accounts Receivable Analyst Responsibilities
 
@@ -121,9 +121,9 @@ The Senior Accounts Receivable Analyst is a [grade 7](/handbook/total-rewards/co
 
 The Lead Accounts Receivable Analyst reports to the Manager, Accounts Receivable or above.
 
-#### Lead Accounts Receivable Analyst Job Grade
+#### Lead Accounts Receivable Analyst Job Level
 
-The Lead Accounts Receivable Analyst is a [grade 7](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades)
+The Lead Accounts Receivable Analyst is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 #### Lead Accounts Receivable Analyst Responsibilities
 
@@ -157,9 +157,9 @@ The Lead Accounts Receivable Analyst is a [grade 7](/handbook/total-rewards/comp
 
 The Manager, Accounts Receivable reports to the Director, Billing & Collections or above.
 
-#### Manager, Accounts Receivable Job Grade
+#### Manager, Accounts Receivable Job Level
 
-The Manager, Accounts Receivable is a [grade 8](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades)
+The Manager, Accounts Receivable is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 #### Manager, Accounts Receivable Responsibilities
 

@@ -7,19 +7,19 @@ The Customer Success Leadership team is responsible for leading a cross-cuntiona
 
 ## Levels
 
-| Role | Grade |
+| Role | Level |
 | -- | - |
-| [Director of Customer Success](#director-of-customer-success) | [Grade 10](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades) |
-| [Senior Director of Customer Success](#senior-director-of-customer-success) | [Grade 11](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades) |
-| [Vice President of Customer Success](#vice-president-of-customer-success) | [Grade 12](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades) |
+| [Director of Customer Success](#director-of-customer-success) | [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) |
+| [Senior Director of Customer Success](#senior-director-of-customer-success) | [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) |
+| [Vice President of Customer Success](#vice-president-of-customer-success) | [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) |
 
 ### Director of Customer Success
 
 The Director of Customer Success reports to the [VP of Customer Success](/job-description-library/sales/customer-success-leadership/#vice-president-of-customer-success).
 
-#### Director of Customer Success Job Grade
+#### Director of Customer Success Job Level
 
-The Director of Customer Success is a job grade [level 10](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The Director of Customer Success is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 #### Director of Customer Success Responsibilities
 
@@ -57,9 +57,9 @@ The Director of Customer Success is a job grade [level 10](/handbook/total-rewar
 
 The Senior Director of Customer Success reports to the [VP of Customer Success](/job-description-library/sales/customer-success-leadership/#vice-president-of-customer-success)
 
-#### Senior Director of Customer Success Job Grade
+#### Senior Director of Customer Success Job Level
 
-The Senior Director of Customer Success is a job grade [level 11](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The Senior Director of Customer Success is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 #### Senior Director of Customer Success Responsibilities
 
@@ -76,7 +76,7 @@ The Senior Director of Customer Success is a job grade [level 11](/handbook/tota
 
 ### Vice President of Customer Success
 
-The Vice President of Customer Success is a job grade [level 12](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The Vice President of Customer Success is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 #### Vice President of Customer Success Responsibilities
 

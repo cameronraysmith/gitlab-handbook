@@ -8,9 +8,9 @@ title: "Capture"
 
 The Capture Specialist reports into FSI Manager.
 
-#### Program Capture Manager Job Grade
+#### Program Capture Manager Job Level
 
-The Capture Specialist is a [grade 8](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The Capture Specialist is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 #### Program Capture Manager Responsibilities
 

@@ -83,9 +83,9 @@ GitLab.com is a unique site and brings with it unique challenges: it is the larg
 
 ### Associate Site Reliability Engineer
 
-#### Job Grade
+#### Job Level
 
-The Associate Site Reliability Engineer is a [grade 5](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The Associate Site Reliability Engineer is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 ##### Technical
 
@@ -118,9 +118,9 @@ The Associate Site Reliability Engineer is a [grade 5](/handbook/total-rewards/c
 
 ### Site Reliability Engineer
 
-#### Job Grade
+#### Job Level
 
-The Site Reliability Engineer is a [grade 6](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The Site Reliability Engineer is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 ##### Technical
 
@@ -159,9 +159,9 @@ The Site Reliability Engineer is a [grade 6](/handbook/total-rewards/compensatio
 
 ### Senior Site Reliability Engineer
 
-#### Job Grade
+#### Job Level
 
-The Senior Site Reliability Engineer is a [grade 7](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The Senior Site Reliability Engineer is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 Are Site Reliability Engineers who meet the following criteria:
 
@@ -204,9 +204,9 @@ Are Site Reliability Engineers who meet the following criteria:
 
 ### Staff Site Reliability Engineer
 
-#### Job Grade
+#### Job Level
 
-The Staff Site Reliability Engineer is a [grade 8](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The Staff Site Reliability Engineer is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 Are Senior Production SREs who meet the following criteria:
 

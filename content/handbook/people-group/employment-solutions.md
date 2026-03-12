@@ -135,9 +135,9 @@ The Employment Solutions Partner is responsible for managing the country convers
 
 ### Compensation Review for Country Conversions
 
-As part of the country conversion and benefits review process, the Total Rewards and Employment Solutions Partner will review the gross value of cash compensation and benefits while also ensuring alignment to the employee rate in the compensation calculator.
+As part of the country conversion and benefits review process, the Total Rewards and Employment Solutions Partner will review the gross value of cash compensation and benefits while also ensuring alignment to the employee rate.
 
-The Total Rewards and People Operations Team member should also review alignment to the compensation ranges based on the new employee status and the range of the compensation calculator. Whenever we change salaries as part of a country conversion, these should be consistently applied among all team members in that country.
+The Total Rewards and People Operations Team member should also review alignment to the compensation ranges based on the new employee status. Whenever we change salaries as part of a country conversion, these should be consistently applied among all team members in that country.
 
 ### WBSO (R&D tax credit) in the Netherlands
 

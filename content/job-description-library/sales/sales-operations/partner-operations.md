@@ -8,9 +8,9 @@ title: Ecosystem Operations
 
 The Ecosystem Specialist reports to the Manager, Global Ecosystem Specialists
 
-#### Ecosystem Specialist Job Grade
+#### Ecosystem Specialist Job Level
 
-The Ecosystem Specialist is a [grade 6](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The Ecosystem Specialist is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 #### Ecosystem Specialist Responsibilities
 
@@ -41,9 +41,9 @@ The Ecosystem Specialist is a [grade 6](/handbook/total-rewards/compensation/com
 
 The Senior Ecosystem Specialist reports to the Manager, Global Partner Specialists
 
-#### Senior Ecosystem Specialist Job Grade
+#### Senior Ecosystem Specialist Job Level
 
-The Senior Ecosystem Specialist is a [grade 7](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The Senior Ecosystem Specialist is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 #### Senior Ecosystem Specialist Responsibilities
 
@@ -70,9 +70,9 @@ The Senior Ecosystem Specialist is a [grade 7](/handbook/total-rewards/compensat
 
 The Senior Ecosystem Operations Analyst reports to the Senior Manager, Partner Operations
 
-#### Senior Ecosystem Operations Analyst Job Grade
+#### Senior Ecosystem Operations Analyst Job Level
 
-The Senior Ecosystem Operations Analyst is a [grade 7](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The Senior Ecosystem Operations Analyst is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 #### Senior Ecosystem Operations Analyst Responsibilities
 
@@ -105,9 +105,9 @@ The Senior Ecosystem Operations Analyst is a [grade 7](/handbook/total-rewards/c
 
 The Manager, Global Ecosystem Specialists reports to the Director, Partner Operations
 
-#### Manager, Global Ecosystem Specialists Job Grade
+#### Manager, Global Ecosystem Specialists Job Level
 
-The Manager, Global Ecosystem Specialists is a [grade 8](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The Manager, Global Ecosystem Specialists is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 #### Manager, Global Ecosystem Specialists Responsibilities
 
@@ -138,9 +138,9 @@ Be the point of escalation for sales and partner leadership on partner related i
 
 The Ecosystem Operations Manager reports to the Director, Ecosystem Operations
 
-#### Ecosystem Operations Manager Job Grade
+#### Ecosystem Operations Manager Job Level
 
-The Ecysostem Operations Manager is a [grade 8](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The Ecysostem Operations Manager is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 #### Ecosystem Operations Manager Responsibilities
 
@@ -172,9 +172,9 @@ The Ecysostem Operations Manager is a [grade 8](/handbook/total-rewards/compensa
 
 The Senior Manager, Global Ecosystem Specialists reports to the Director, Ecosystem Operations
 
-#### Senior Manager, Global Ecosystem Specialists Job Grade
+#### Senior Manager, Global Ecosystem Specialists Job Level
 
-The Senior Manager, Global Ecosystem Specialists is a [grade 9](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The Senior Manager, Global Ecosystem Specialists is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 #### Senior Manager, Global Ecosystem Specialists Responsibilities
 
@@ -198,9 +198,9 @@ The Senior Manager, Global Ecosystem Specialists is a [grade 9](/handbook/total-
 
 The Senior Manager, Ecosystem Operations reports to the Director, Ecosystem Operations
 
-#### Senior Manager, Ecosystem Operations Job Grade
+#### Senior Manager, Ecosystem Operations Job Level
 
-The Senior Manager, Ecosystem Operations is a [grade 9](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The Senior Manager, Ecosystem Operations is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 #### Senior Manager, Ecosystem Operations Responsibilities
 
@@ -236,9 +236,9 @@ The Senior Manager, Ecosystem Operations is a [grade 9](/handbook/total-rewards/
 
 The Director, Ecosystem Operations reports to the Senior Director, Sales Operations
 
-#### Director, Ecosystem Operations Job Grade
+#### Director, Ecosystem Operations Job Level
 
-The Director, Ecosystem Operations is a [grade 10](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The Director, Ecosystem Operations is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 #### Director, Ecosystem Operations Responsibilities
 

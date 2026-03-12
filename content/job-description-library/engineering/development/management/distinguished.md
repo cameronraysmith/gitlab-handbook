@@ -10,9 +10,9 @@ Unless otherwise specified, all Distinguished Engineer roles at GitLab share the
 
 <a id="intermediate-requirements"></a>
 
-## Job Grade
+## Job Level
 
-The Distinguished Engineer is a [grade 10](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The Distinguished Engineer is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 ## Requirements
 

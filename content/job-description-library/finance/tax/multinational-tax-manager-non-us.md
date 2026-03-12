@@ -6,9 +6,9 @@ title: "Multinational Tax Manager (Non-US)"
 
 The Multinational Tax Manager (non-US) reports to the Sr. Director, Multinational Tax.
 
-## Multinational Tax Manager Job Grade
+## Multinational Tax Manager Job Level
 
-The Multinational Tax Manager (non-US) is a [grade 8](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The Multinational Tax Manager (non-US) is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 ## Multinational Tax Manager (Non-US) Responsibilities
 

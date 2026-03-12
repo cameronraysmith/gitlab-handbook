@@ -76,9 +76,9 @@ as well as some level of understanding of Ruby and Ruby on Rails.
 - Senior
 - Staff
 
-## Job Grade
+## Job Level
 
-The Associate Fullstack Engineer is a [grade 5](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The Associate Fullstack Engineer is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 ## Hiring Process
 

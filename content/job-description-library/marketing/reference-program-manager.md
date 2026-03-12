@@ -5,9 +5,9 @@ summary: Be part of a team responsible for managing and growing a compelling and
 
 As a Reference Program Manager, you will be part of a team responsible for managing and growing a compelling and persuasive customer reference program that provides timely references, nurtures a vibrant peer review community, and delivers impactful case studies in support of sales, analyst relations, field events, press releases and other marketing activities.
 
-### Job Grade
+### Job Level
 
-The Reference Program Manager is a [grade 6](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The Reference Program Manager is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 ### Requirements
 
@@ -43,9 +43,9 @@ The Reference Program Manager is a [grade 6](/handbook/total-rewards/compensatio
 
 As GitLab continues to grow, so will customer reference program support needs, requiring we attract and retain talented professionals from a wide range of experience types and levels to join our team. Professionals who happen to be at an earlier stage in their career, newer to the enterprise software industry, or newer to the Customer Reference Manager role have a great deal to bring to the Market Research and Customer Insights team joining as Associate Reference Program Manager. This position will typically focus on a variable subset of Customer Reference Manager activities and provides the opportunity for significant career development. The Associate Reference Program Manager will report into the Manager, Market Research and Customer Insights.
 
-### Job Grade
+### Job Level
 
-The Associate Reference Program Manager is a [grade 5](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The Associate Reference Program Manager is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 ### Requirements
 
@@ -61,9 +61,9 @@ This role requires the ability to support any or all of the Reference Program Ma
 
 As Reference Program Managers progress throughout their career at GitLab or we find the need to hire a Reference Program Manager who has more years of relevant experience, there will be a need for a Senior Reference Program Manager position within the Market Research and Customer Insights team. The Senior Reference Program Manager will report into the Manager, Market Research and Customer Insights.
 
-### Job Grade
+### Job Level
 
-The Senior Reference Program Manager is a [grade 7](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The Senior Reference Program Manager is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 ### Requirements
 
@@ -87,9 +87,9 @@ This role includes all of the responsibilities above, plus:
 
 As Senior Reference Program Managers progress throughout their career at GitLab or we find the need to hire a Senior Reference Program Manager who has more years of relevant experience, there will be a need for a Staff Reference Program Manager position in the Market Research and Customer Insights team. The Staff Reference Program Manager will report into the Director, Market Strategy and Insights.
 
-### Job Grade
+### Job Level
 
-The Staff Reference Program Manager is a [grade 8](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The Staff Reference Program Manager is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 ### Requirements
 

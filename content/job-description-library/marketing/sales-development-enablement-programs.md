@@ -9,9 +9,9 @@ summary: " "
 
 The Manager of Sales Development Enablement Programs reports to the AVP of Sales Development.
 
-#### Manager, Sales Development Enablement Programs Job Grade
+#### Manager, Sales Development Enablement Programs Job Level
 
-The Manager, SDR Enablement Programs is a [grade 8](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The Manager, SDR Enablement Programs is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 #### Manager, Sales Development Enablement Programs Responsibilities
 
@@ -41,9 +41,9 @@ The Manager, SDR Enablement Programs is a [grade 8](/handbook/total-rewards/comp
 
 The Senior Manager, Sales Development Enablement Programs reports to the Director, Sales Development Operations.
 
-#### Senior Manager, Sales Development Strategy Programs & Enablement Job Grade
+#### Senior Manager, Sales Development Strategy Programs & Enablement Job Level
 
-Senior Manager, Sales Development Strategy Programs & Enablement is a [grade 9](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+Senior Manager, Sales Development Strategy Programs & Enablement is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 #### Senior Manager, Sales Development Strategy Programs & Enablement Responsibilities
 

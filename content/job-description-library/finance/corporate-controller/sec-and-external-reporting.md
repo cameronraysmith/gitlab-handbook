@@ -6,9 +6,9 @@ title: "SEC & Technical Accounting"
 
 ### Senior SEC Analyst
 
-#### Senior SEC Analyst Job Grade
+#### Senior SEC Analyst Job Level
 
-The Senior SEC Analyst is a [grade 7](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The Senior SEC Analyst is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 #### Senior SEC Analyst Job Responsibilities
 
@@ -35,7 +35,7 @@ The Senior SEC Analyst is a [grade 7](/handbook/total-rewards/compensation/compe
 
 ### SEC Reporting and Technical Accounting Manager
 
-The SEC Reporting and Technical Accounting Manager is a [grade 8](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The SEC Reporting and Technical Accounting Manager is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 #### Responsibilities
 
@@ -69,9 +69,9 @@ The SEC Reporting and Technical Accounting Manager is a [grade 8](/handbook/tota
 
 The Manager, SEC reports to the Director, SEC.
 
-#### Manager, SEC Job Grade
+#### Manager, SEC Job Level
 
-The SEC Manager is a [grade 8](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The SEC Manager is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 #### Responsibilities
 
@@ -100,9 +100,9 @@ The SEC Manager is a [grade 8](/handbook/total-rewards/compensation/compensation
 
 The Senior Manager, SEC and Technical Reporting reports to the Director, SEC.
 
-#### Senior Manager, SEC and Technical Reporting Job Grade
+#### Senior Manager, SEC and Technical Reporting Job Level
 
-The Senior Manager, SEC and Technical Reporting is a [grade 9](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The Senior Manager, SEC and Technical Reporting is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 #### Senior Manager, SEC and Technical Reporting Responsibilities
 
@@ -134,7 +134,7 @@ The Director, SEC Reporting and Technical Accounting reports to the [Corporate C
 
 #### Director, SEC Reporting and Technical Accounting
 
-The Director, Record to Report is a [grade 10](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The Director, Record to Report is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 #### Director, SEC Reporting and Technical Accounting Responsibilities
 

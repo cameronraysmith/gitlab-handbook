@@ -10,9 +10,9 @@ The People Technology & Analytics Job Family owns the technology and reporting s
 
 The HRIS Analyst, People Technology reports into the Director, People Tools and Technology.
 
-#### Job Grade
+#### Job Level
 
-The HRIS Analyst, People Technology is a [grade 6](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The HRIS Analyst, People Technology is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 #### Responsibilities
 
@@ -44,9 +44,9 @@ The HRIS Analyst, People Technology is a [grade 6](/handbook/total-rewards/compe
 
 The Senior HRIS Analyst, People Technology reports into the Director, People Tools and Technology.
 
-#### Job Grade
+#### Job Level
 
-The Senior HRIS Analyst, People Technology is a [grade 7](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The Senior HRIS Analyst, People Technology is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 #### Responsibilities
 
@@ -76,9 +76,9 @@ The Senior HRIS Analyst, People Technology is a [grade 7](/handbook/total-reward
 
 The Staff HRIS Analyst, People Technology reports into the Director, People Tools and Technology.
 
-#### Job Grade
+#### Job Level
 
-The Staff HRIS Analyst, People Technology is a [grade 8](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The Staff HRIS Analyst, People Technology is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 **Market Justification:** When reviewing survey data there are 112 companies with 223 at the Staff level of an HRIS role. The business need for GitLab to have an individual contributor grade 8 is to ensure we have a high level of skill when building out systems architecture cross functionally. In the market, there can be HRIS architects who have interest in managing the system and/or technical integrations only. Not having this career parth option can make it difficult to retain and attract talent. Advanced HRIS professionals may often be found in titles such as Staff HRIS Analyst, Senior Staff HRIS Analyst, Consultant, Sr. HRIS Consultant, Product Manager, Senior Product Manager.
 
@@ -113,9 +113,9 @@ The Staff HRIS Analyst, People Technology is a [grade 8](/handbook/total-rewards
 
 The Principal HRIS Analyst, People Technology reports into the Director, People Tools and Technology.
 
-#### Job Grade
+#### Job Level
 
-The Principal HRIS Analyst, People Technology is a [grade 9](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The Principal HRIS Analyst, People Technology is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 **Market Justification:** When reviewing survey data there are 13 companies with 14 team members at the Principal level of an HRIS role. The business need for GitLab to have an individual contributor grade 9 is to ensure we have a high level of skill when building out systems architecture cross functionally. In the market, there can be HRIS architects who have interest in managing the system and/or technical integrations only. Not having this career parth option can make it difficult to retain and attract talent. Advanced HRIS professionals may often be found in titles such as Staff HRIS Analyst, Senior Staff HRIS Analyst, Consultant, Sr. HRIS Consultant, Product Manager, Senior Product Manager.
 
@@ -151,9 +151,9 @@ The Principal HRIS Analyst, People Technology is a [grade 9](/handbook/total-rew
 
 The Manager, People Technology reports into the Director, People Tools and Technology.
 
-#### Job Grade
+#### Job Level
 
-The Manager, People Technology, People Technology is a [grade 8](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The Manager, People Technology, People Technology is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 #### Responsibilities
 
@@ -170,9 +170,9 @@ The Manager, People Technology, People Technology is a [grade 8](/handbook/total
 
 The Senior Manager, People Technology reports into the Director, People Tools and Technology.
 
-#### Job Grade
+#### Job Level
 
-The Senior Manager, People Technology is a [grade 9](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The Senior Manager, People Technology is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 #### Responsibilities
 
@@ -215,9 +215,9 @@ As always, the interviews and screening call will be conducted via a [video call
 
 The Senior Analyst, People Analytics reports into the Senior Manager, People Analytics.
 
-#### Job Grade
+#### Job Level
 
-The Senior Analyst, People Analytics is a [grade 7](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The Senior Analyst, People Analytics is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 #### Responsibilities
 
@@ -242,9 +242,9 @@ The Senior Analyst, People Analytics is a [grade 7](/handbook/total-rewards/comp
 
 The Staff Analyst, People Analytics role extends the Senior Analyst role expectations and reports into the Senior Manager, People Analytics.
 
-##### Job Grade
+##### Job Level
 
-The Staff Analyst, People Analytics role is a [grade 8](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The Staff Analyst, People Analytics role is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 **Market Justification:** When reviewing survey data there are about 200 organizations that typically have 1 to 2 Staff level People Analysts. The business need for GitLab to have an individual contributor grade 8 is to ensure we have a high level of skill when building out people data structure cross functionally and builds in business continuity. Not having this career path option can make it difficult to retain and attract talent.
 
@@ -278,9 +278,9 @@ with the experience requirements adjusted to:
 
 The Manager, People Analytics reports into the Senior Manager, People Analytics.
 
-#### Job Grade
+#### Job Level
 
-The Manager, People Analytics is a [grade 8](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The Manager, People Analytics is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 #### Responsibilities
 
@@ -311,9 +311,9 @@ The Manager, People Analytics is a [grade 8](/handbook/total-rewards/compensatio
 
 The Senior Manager, People Analytics reports to the VP, People Operations, Technology and Analytics.
 
-#### Job Grade
+#### Job Level
 
-The Senior Manager, People Analytics is a [grade 9](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The Senior Manager, People Analytics is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 #### Responsibilities
 

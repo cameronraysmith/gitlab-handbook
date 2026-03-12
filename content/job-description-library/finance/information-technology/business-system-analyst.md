@@ -6,7 +6,7 @@ The IT EntApps Business Systems job family at GitLab is in charge of designing, 
 
 ## Business Systems Specialist
 
-The Business Systems Specialist is a [grade 5](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The Business Systems Specialist is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 ### Responsibilities
 
@@ -31,7 +31,7 @@ The Business Systems Specialist is a [grade 5](/handbook/total-rewards/compensat
 
 ## Business Systems Analyst
 
-The Business System Analyst is a [grade 6](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The Business System Analyst is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 ### Responsibilities
 
@@ -62,7 +62,7 @@ The Business System Analyst is a [grade 6](/handbook/total-rewards/compensation/
 
 ## Senior Business Systems Analyst
 
-The Senior Business Systems Analyst is a [grade 7](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The Senior Business Systems Analyst is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 ### Responsibilities
 
@@ -97,7 +97,7 @@ The Senior Business Systems Analyst is a [grade 7](/handbook/total-rewards/compe
 
 ## Staff Business Systems Analyst
 
-The Staff Business Systems Analyst is a [grade 8](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The Staff Business Systems Analyst is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 ### Responsibilities
 
@@ -129,7 +129,7 @@ Extends the Senior Business Systems Analyst responsibilities plus:
 
 ## Principal Business Systems Analyst
 
-The Principal Business Systems Analyst is a [grade 9](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The Principal Business Systems Analyst is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 ### Responsibilities
 
@@ -159,7 +159,7 @@ Extends the Staff Business Systems Analyst responsibilities plus:
 
 ## Distinguished Business Systems Architect
 
-The Distinguished Business Systems is a [grade 10](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The Distinguished Business Systems is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 ### Responsibilities
 

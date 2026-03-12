@@ -38,9 +38,9 @@ Frontend Engineers on the Marketing team work on our marketing site: about.GitLa
 
 The Frontend Engineer (Intermediate) reports to the [Director, Digital Experience](/job-description-library/marketing/digital-experience/#director-digital-experience).
 
-#### Frontend Engineer (Intermediate) Job Grade
+#### Frontend Engineer (Intermediate) Job Level
 
-The Frontend Engineer (Intermediate) is a [grade 6](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The Frontend Engineer (Intermediate) is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 #### Frontend Engineer (Intermediate) Responsibilities
 
@@ -56,9 +56,9 @@ The Frontend Engineer (Intermediate) is a [grade 6](/handbook/total-rewards/comp
 
 The Senior Frontend Engineer reports to the Engineering Manager, Digital Experience.
 
-#### Senior Frontend Engineer Job Grade
+#### Senior Frontend Engineer Job Level
 
-The Senior Frontend Engineer is a [grade 7](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The Senior Frontend Engineer is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 ### Senior Frontend Engineer Responsibilities
 
@@ -80,9 +80,9 @@ The Senior Frontend Engineer is a [grade 7](/handbook/total-rewards/compensation
 
 The Staff Frontend Engineer reports to the Engineering Manager, Digital Experience.
 
-#### Staff Frontend Engineer Job Grade
+#### Staff Frontend Engineer Job Level
 
-The Staff Frontend Engineer is a [grade 8](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The Staff Frontend Engineer is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 ### Staff Frontend Engineer Responsibilities
 
@@ -107,9 +107,9 @@ The Staff Frontend Engineer is a [grade 8](/handbook/total-rewards/compensation/
 
 The Manager, Engineering reports to the [Director, Digital Experience](/job-description-library/marketing/digital-experience/#director-digital-experience).
 
-#### Manager, Engineering Job Grade
+#### Manager, Engineering Job Level
 
-The Manager, Engineering is a [grade 8](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The Manager, Engineering is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 #### Manager, Engineering Responsibilities
 

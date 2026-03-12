@@ -32,9 +32,9 @@ title: "IT Helpdesk"
 
 ### IT Helpdesk Analyst (Intermediate)
 
-#### IT Helpdesk Analyst (Intermediate) Job Grade
+#### IT Helpdesk Analyst (Intermediate) Job Level
 
-The IT Helpdesk Analyst (Intermediate) is a [grade 6](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The IT Helpdesk Analyst (Intermediate) is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 #### IT Helpdesk Analyst (Intermediate) responsibilities
 
@@ -46,9 +46,9 @@ The IT Helpdesk Analyst (Intermediate) share the same requirements outlined abov
 
 ### Senior IT Helpdesk Analyst
 
-#### Senior IT Helpdesk Analyst Job Grade
+#### Senior IT Helpdesk Analyst Job Level
 
-The Senior IT Helpdesk Analyst is a [grade 7](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The Senior IT Helpdesk Analyst is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 #### Senior IT Helpdesk Analyst Responsibilities
 

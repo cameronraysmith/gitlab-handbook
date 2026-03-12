@@ -47,9 +47,9 @@ description: Contributor Success Fullstack Engineers work on laying down an effi
 
 ### Contributor Success Fullstack Engineer
 
-#### Contributor Success Fullstack Engineer Job Grade
+#### Contributor Success Fullstack Engineer Job Level
 
-The Contributor Success Fullstack Engineer is a [grade 6](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The Contributor Success Fullstack Engineer is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 #### Contributor Success Fullstack Engineer Responsibilities
 
@@ -70,9 +70,9 @@ The Contributor Success Fullstack Engineer is a [grade 6](/handbook/total-reward
 
 ### Senior Contributor Success Fullstack Engineer
 
-#### Senior Contributor Success Fullstack Engineer Job Grade
+#### Senior Contributor Success Fullstack Engineer Job Level
 
-The Senior Contributor Success Fullstack Engineer is a [grade 7](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The Senior Contributor Success Fullstack Engineer is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 #### Senior Contributor Success Fullstack Engineer Responsibilities
 
@@ -95,9 +95,9 @@ The Senior Contributor Success Fullstack Engineer role extends the [Contributor 
 
 ### Staff Contributor Success Fullstack Engineer
 
-#### Staff Contributor Success Fullstack Engineer Job Grade
+#### Staff Contributor Success Fullstack Engineer Job Level
 
-The Staff Contributor Success Fullstack Engineer is a [grade 8](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The Staff Contributor Success Fullstack Engineer is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 #### Staff Contributor Success Fullstack Engineer Responsibilities
 

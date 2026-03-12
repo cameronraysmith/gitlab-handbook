@@ -9,9 +9,9 @@ The Director, Field Marketing position is responsible for building and leading a
 
 A qualified Director, Field Marketing has strong understanding of sales-focused marketing as well as our audiences of enterprise IT leaders, IT ops practitioners, and developers. They enjoy working with sales leaders to understand the needs of the sales teams, and meeting those needs through effective partnership, strategy, and execution.
 
-### Job Grade
+### Job Level
 
-The Director, Field Marketing is a [grade 10](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The Director, Field Marketing is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 ### Responsibilities
 
@@ -90,9 +90,9 @@ The Senior Director, Regional Marketing reports to the VP, Integrated Marketing.
 
 The Senior Director, Regional Marketing leads the strategy and execution of marketing programs performed at the regional and local level, impacting both the direct and indirect sales motions. Leading a combined team of both field marketing and channel marketing regional leaders and practitioners, the Senior Director works closely with regional sales leadership to generate and progress demand through events, programs and local insights.
 
-### Job Grade
+### Job Level
 
-The Senior Director, Regional Marketing is a [grade 11](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The Senior Director, Regional Marketing is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 ### Responsibilities
 
@@ -124,9 +124,9 @@ The next step in the Field Marketing Leadership job family is to VP, Regional Ma
 
 ## VP, Regional Marketing
 
-### VP of Regional Marketing Job Grade
+### VP of Regional Marketing Job Level
 
-The Senior Director, Regional Marketing is a [grade 12](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The Senior Director, Regional Marketing is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 ### Responsibilities
 

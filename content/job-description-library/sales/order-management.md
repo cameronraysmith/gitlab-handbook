@@ -8,9 +8,9 @@ title: "Order Management"
 
 The Order Management Specialist reports to Manager, Deal Desk.
 
-#### Order Management Specialist Job Grade
+#### Order Management Specialist Job Level
 
-The Order Management Specialist is a [grade 5](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The Order Management Specialist is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 #### Order Management Specialist Responsibilities
 
@@ -47,9 +47,9 @@ The Order Management Specialist is a [grade 5](/handbook/total-rewards/compensat
 
 The Senior Order Management Specialist reports to Manager, Deal Desk.
 
-#### Senior Order Management Specialist Job Grade
+#### Senior Order Management Specialist Job Level
 
-The Order Management Specialist is a [grade 6](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The Order Management Specialist is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 #### Senior Order Management Specialist Responsibilities
 

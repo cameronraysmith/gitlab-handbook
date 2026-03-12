@@ -6,9 +6,9 @@ The Vice President, Online Sales & Self Service job family is responsible for br
 
 The Vice President, Online Sales & Self Service reports to the [VP of Commercial Sales](/job-description-library/sales/vp-of-commercial-sales/).
 
-#### Job Grade
+#### Job Level
 
-The VP, Online Sales and Self Service is a [grade 12](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The VP, Online Sales and Self Service is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 ## Responsibilities
 

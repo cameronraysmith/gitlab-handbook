@@ -4,16 +4,16 @@ title: "Ecosystem Sales Manager"
 
 A strong partner ecosystem is crucial in the success and growth of  GitLab's business. Partners are a strategic imperative for GitLab's continued growth and market expansion. As customer requirements become more complex we need partners with capability and capacity to help customers implement, support and grow their usage of GitLab.  We work closely with cross functional leadership to ensure partners are integrated throughout the sales cycle both pre and post sales.
 
-| Role | Grade |
+| Role | Level |
 | -- | - |
-| [Associate Ecosystem Sales Manager](#associate-ecosystem-sales-manager) | [Grade 5](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades) |
-| [Ecosystem Sales Manager](#ecosystem-sales-manager-intermediate) | [Grade 6](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades) |
-| [Senior Ecosystem Sales Manager](#senior-ecosystem-sales-manager) | [Grade 7](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades) |
-| [Staff Ecosystem Sales Manager](#staff-ecosystem-sales-manager) | [Grade 8](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades) |
-| [Senior Manager, Ecosystem Sales](#senior-manager-ecosystem-sales) | [Grade 9](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades) |
-| [Director, Ecosystem  Sales](#director-ecosystem-sales) | [Grade 10](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades) |
-| [Senior Director, Ecosystem Sales](#senior-director-ecosystem-sales) | [Grade 11](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades) |
-| [Vice President, Ecosystem Sales](#vice-president-ecosystem-sales) | [Grade 12](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades) |
+| [Associate Ecosystem Sales Manager](#associate-ecosystem-sales-manager) | [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) |
+| [Ecosystem Sales Manager](#ecosystem-sales-manager-intermediate) | [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) |
+| [Senior Ecosystem Sales Manager](#senior-ecosystem-sales-manager) | [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) |
+| [Staff Ecosystem Sales Manager](#staff-ecosystem-sales-manager) | [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) |
+| [Senior Manager, Ecosystem Sales](#senior-manager-ecosystem-sales) | [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) |
+| [Director, Ecosystem  Sales](#director-ecosystem-sales) | [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) |
+| [Senior Director, Ecosystem Sales](#senior-director-ecosystem-sales) | [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) |
+| [Vice President, Ecosystem Sales](#vice-president-ecosystem-sales) | [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) |
 
 ## Ecosystem Sales Manager (Individual Contributors)
 
@@ -55,9 +55,9 @@ All individual contributors are referred to as “Ecosystem Sales Managers” or
 
 The Associate Ecosystem Sales Manager typically reports to the Director, Ecosystem Sales.
 
-#### Job Grade
+#### Job Level
 
-The Associate Ecosystem Sales Manager is a [grade 5]({{% ref "compensation-calculator#gitlab-job-grades" %}}).
+The Associate Ecosystem Sales Manager is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 #### Associate Expectations
 
@@ -70,9 +70,9 @@ The Associate Ecosystem Sales Manager is a [grade 5]({{% ref "compensation-calcu
 
 The Ecosystem Sales Manager (Intermediate) typically reports to the Director, Ecosystem Sales
 
-#### Job Grade
+#### Job Level
 
-The Ecosystem Sales Manager (Intermediate) is a [grade 6](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The Ecosystem Sales Manager (Intermediate) is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 #### Intermediate Expectations
 
@@ -85,9 +85,9 @@ The Ecosystem Sales Manager (Intermediate) is a [grade 6](/handbook/total-reward
 
 The Senior Ecosystem Sales Manager typically reports to the Director, Ecosystem Sales
 
-#### Job Grade
+#### Job Level
 
-The Senior Ecosystem Sales Manager is a [grade 7](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The Senior Ecosystem Sales Manager is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 #### Senior Expectations
 
@@ -100,9 +100,9 @@ The Senior Ecosystem Sales Manager is a [grade 7](/handbook/total-rewards/compen
 
 The Staff Ecosystem Sales Manager reports to either the Director, Partner Territory Management or the Director, Ecosystem Sales.
 
-#### Job Grade
+#### Job Level
 
-The Staff Ecosystem Sales Manager is a [grade 8](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The Staff Ecosystem Sales Manager is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 #### Staff Expectations
 
@@ -159,9 +159,9 @@ All Ecosystem Sales leaders hare the same primary requirements, responsibilities
 
 The Senior Manager, Ecosystem   Sales typically reports to the Vice President, Ecosystem Sales.
 
-#### Job Grade
+#### Job Level
 
-The Senior Manager, Ecosystesm Sales is a [grade 9](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The Senior Manager, Ecosystesm Sales is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 #### Senior Manager Expectations
 
@@ -174,9 +174,9 @@ The Senior Manager, Ecosystesm Sales is a [grade 9](/handbook/total-rewards/comp
 
 The Director, Ecosystem Sales typically reports to the Vice President, Ecosystem Sales.
 
-#### Job Grade
+#### Job Level
 
-The Director, Ecosystem Sales is a [grade 10](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The Director, Ecosystem Sales is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 #### Director Expectations
 
@@ -189,9 +189,9 @@ The Director, Ecosystem Sales is a [grade 10](/handbook/total-rewards/compensati
 
 The Senior Director, Ecosystem  Sales typically reports to the Vice President, Ecosystem Sales.
 
-#### Job Grade
+#### Job Level
 
-The Senior Director, Ecosystem Sales is a [grade 11](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The Senior Director, Ecosystem Sales is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 #### Senior Director Exepctations
 
@@ -204,9 +204,9 @@ The Senior Director, Ecosystem Sales is a [grade 11](/handbook/total-rewards/com
 
 The Vice President, Ecosystem Sales typically reports to the Chief Revenue Officer.
 
-#### Job Grade
+#### Job Level
 
-The Vice President, Ecosystem Sales is a [grade 12](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The Vice President, Ecosystem Sales is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 #### Vice President Exepectations
 

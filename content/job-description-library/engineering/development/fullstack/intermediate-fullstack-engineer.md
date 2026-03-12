@@ -4,9 +4,9 @@ title: Intermediate Fullstack Engineer
 
 Fullstack Engineers work across the backend and frontend parts of our product. This includes both the open-source version of GitLab, the enterprise editions, and the GitLab.com service. They work with peers on teams dedicated to areas of the product. They work together with product managers, designers, [backend engineers](/job-description-library/engineering/backend-engineer/), and [frontend engineers](/job-description-library/engineering/development/frontend/) to solve common goals.
 
-## Job Grade
+## Job Level
 
-The Intermediate Fullstack Engineer is a [grade](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades) 6 job.
+The Intermediate Fullstack Engineer is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 ## Responsibilities
 

@@ -42,9 +42,9 @@ The IT Systems Engineer is responsible for performing functions such as evaluati
 
 ### IT Systems Engineer (Intermediate)
 
-#### Job Grade
+#### Job Level
 
-The IT Systems Engineer is a [grade 6](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The IT Systems Engineer is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 #### Responsibilities
 
@@ -63,9 +63,9 @@ The IT Systems Engineer position has all the same requirements as the ones outli
 
 ### Senior IT Systems Engineer
 
-#### Senior IT Systems Engineer Job Grade
+#### Senior IT Systems Engineer Job Level
 
-The Senior IT Systems Engineer is a [grade 7](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The Senior IT Systems Engineer is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 #### Senior IT Systems Engineer Responsibilities
 
@@ -97,9 +97,9 @@ The Senior IT Systems Engineer has all the same requirements as the ones outline
 
 A Staff IT Systems Engineer focuses on multiple disciplines and cross-department meta-level challenges related to IT to tactically improve efficiency across the organization. They provide technical and thought leadership, and drive innovation through next-generation architecture and iterating on larger problems while leading efforts to reduce tech debt across the organization.
 
-#### Staff IT Systems Engineer Job Grade
+#### Staff IT Systems Engineer Job Level
 
-The Staff IT Systems Engineer is a [grade 8](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The Staff IT Systems Engineer is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 #### Staff IT Systems Engineer Responsibilities
 

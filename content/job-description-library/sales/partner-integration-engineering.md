@@ -10,9 +10,9 @@ The Partner Integration Engineering job family will provide technical guidance t
 
 The Associate Partner Integration Engineer reports to Manager, Partner Integration Engineers.
 
-#### Associate Partner Integration Engineer Job Grade
+#### Associate Partner Integration Engineer Job Level
 
-The Associate Partner Integration Engineer is a [grade 5](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The Associate Partner Integration Engineer is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 #### Partner Integration Engineer Responsbilities
 
@@ -22,9 +22,9 @@ The Associate Partner Integration Engineer has the same responsibilities and req
 
 The Partner Integration Engineer reports to Manager, Partner Integration Engineers.
 
-#### Partner Integration Engineer Job Grade
+#### Partner Integration Engineer Job Level
 
-The Partner Integration Engineer is a [grade 6](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The Partner Integration Engineer is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 #### Partner Integration Engineer Responsbilities
 
@@ -63,9 +63,9 @@ The Partner Integration Engineer is a [grade 6](/handbook/total-rewards/compensa
 
 The Manager, Partner Integration Engineers reports to Director, Partner Solutions Architecture.
 
-#### Manager, Partner Integration Engineers Job Grade
+#### Manager, Partner Integration Engineers Job Level
 
-The Manager, Partner Integration Engineers is a [grade 9](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The Manager, Partner Integration Engineers is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 #### Manager, Partner Integration Engineers Responsbilities
 

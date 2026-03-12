@@ -30,9 +30,9 @@ At GitLab, [Service Design](/handbook/product/ux/experience-research/service-des
 
 The Service Designer reports to a UX Research Manager.
 
-#### Intermediate Job Grade
+#### Intermediate Job Level
 
-The Service Designer is a [grade 6]({{% ref "compensation-calculator#gitlab-job-grades" %}}).
+The Service Designer is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 #### Intermediate Responsibilities
 
@@ -58,9 +58,9 @@ The Service Designer is a [grade 6]({{% ref "compensation-calculator#gitlab-job-
 
 The Senior Service Designer reports to a UX Research Manager. Responsibilities and requirements follow from the above.
 
-#### Senior Job Grade
+#### Senior Job Level
 
-The Senior Service Designer is a [grade 7]({{% ref "compensation-calculator#gitlab-job-grades" %}}).
+The Senior Service Designer is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 #### Senior Responsibilities
 
@@ -92,9 +92,9 @@ The Senior Service Designer is a [grade 7]({{% ref "compensation-calculator#gitl
 
 The Senior Service Designer reports to a UX Research Manager. Responsibilities and requirements follow from the above.
 
-#### Staff Job Grade
+#### Staff Job Level
 
-The Senior Service Designer is a [grade 8]({{% ref "compensation-calculator#gitlab-job-grades" %}}).
+The Senior Service Designer is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 #### Staff Responsibilities
 

@@ -43,9 +43,9 @@ description: The Contributor Success Engineering Manager manages a team of full-
 
 ### Manager, Contributor Success
 
-#### Manager, Contributor Success Job Grade
+#### Manager, Contributor Success Job Level
 
-The Contributor Success Engineering Manager  is a [grade 8](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The Contributor Success Engineering Manager  is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 #### Manager, Contributor Success Responsibilities
 
@@ -69,9 +69,9 @@ The Contributor Success Engineering Manager  is a [grade 8](/handbook/total-rewa
 
 This is a future level where we will outline the requirements and responsibilities at the time of the business need for the role.
 
-#### Senior Manager, Contributor Success Job Grade
+#### Senior Manager, Contributor Success Job Level
 
-The Senior Manager, Contributor Success  is a [grade 9](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The Senior Manager, Contributor Success  is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 #### Senior Manager, Contributor Success Responsibilities
 
@@ -85,9 +85,9 @@ The Senior Manager, Contributor Success role extends the [Manager, Contributor S
 
 ### Director, Contributor Success
 
-#### Director, Contributor Success Job Grade
+#### Director, Contributor Success Job Level
 
-The Director, Contributor Success  is a [grade 10](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The Director, Contributor Success  is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 #### Director, Contributor Success Responsibilities
 

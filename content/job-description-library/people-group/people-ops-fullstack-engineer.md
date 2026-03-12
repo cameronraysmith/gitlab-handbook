@@ -8,9 +8,9 @@ title: "People Group Fullstack Engineering"
 
 The People Group Junior Fullstack Engineer reports to Director, People Tools & Technology.
 
-#### People Group Junior Fullstack Engineer Job Grade
+#### People Group Junior Fullstack Engineer Job Level
 
-The People Group Junior Fullstack Engineer is [grade 5](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The People Group Junior Fullstack Engineer is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 #### People Group Junior Fullstack Engineer Responsibilities
 
@@ -19,7 +19,6 @@ The People Group Junior Fullstack Engineer is [grade 5](/handbook/total-rewards/
 - Automation of various manual tasks.
 - API building for external systems (payroll, benefits, etc).
 - Create tooling where needed to optimize workflows or processes
-- Involvement in Compensation Calculator design/updates.
 - Architect and implement People Group support tool to streamline questions from multiple sources.
 - Audit People Group processes/iterating for efficiency.
 - Automate updates to the about.gitlab.com/jobs page and maintain the job page.
@@ -63,9 +62,9 @@ The People Group Junior Fullstack Engineer is [grade 5](/handbook/total-rewards/
 
 The People Group Fullstack Engineer reports to Director, People Tools & Technology.
 
-#### People Group Fullstack Engineer Job Grade
+#### People Group Fullstack Engineer Job Level
 
-The People Group Fullstack Engineer is [grade 6](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The People Group Fullstack Engineer is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 #### People Group Fullstack Engineer Responsibilities
 
@@ -97,9 +96,9 @@ The People Group Fullstack Engineer is [grade 6](/handbook/total-rewards/compens
 
 The Senior People Group Fullstack Engineer reports to Director, People Tools & Technology.
 
-#### Senior People Group Fullstack Engineer Job Grade
+#### Senior People Group Fullstack Engineer Job Level
 
-The Senior People Group Fullstack Engineer is [grade 7](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The Senior People Group Fullstack Engineer is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 #### Senior People Group Fullstack Engineer Responsibilities
 
@@ -127,9 +126,9 @@ The Senior People Group Fullstack Engineer is [grade 7](/handbook/total-rewards/
 
 The Staff People Group Fullstack Engineer reports to Director, People Tools & Technology.
 
-#### Staff People Group Fullstack Engineer Job Grade
+#### Staff People Group Fullstack Engineer Job Level
 
-The Staff People Group Fullstack Engineer is [Job Grade 8](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The Staff People Group Fullstack Engineer is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 #### Staff People Group Fullstack Engineer Responsibilities
 

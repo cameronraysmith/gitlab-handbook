@@ -9,9 +9,9 @@ The Online Sales & Self Service Product & Data Analytics job family is responsib
 The Data Analyst role is responsible for assisting in the creation and scaling our use of data for GitLab's self-service business. This function will work with a variety of data: sales, quotes/subscription, product, billing, and case data.
 The Analyst, Online Sales & Self Service Data reports to the Senior Manager, Online Sales & Self Service Product & Data Analytics.
 
-### Job Grade
+### Job Level
 
-The Analyst, Online Sales & Self Service Growth is a [grade 6](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The Analyst, Online Sales & Self Service Growth is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 ### Responsibilities
 
@@ -41,9 +41,9 @@ The Senior Data Analyst role is responsible for creating and scaling our use of 
 
 The Senior Analyst, Online Sales & Self Service Data reports to the Senior Manager, Online Sales & Self Service Product & Data Analytics.
 
-### Job Grade
+### Job Level
 
-The Senior Analyst, Online Sales & Self Service Growth is a [grade 7](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The Senior Analyst, Online Sales & Self Service Growth is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 ### Responsibilities
 
@@ -78,9 +78,9 @@ The Data Manager role is the hub of the analytical function of our team: respons
 
 The Manager, Online Sales & Self Service Data reports to the Senior Manager, Online Sales & Self Service Product & Data Analytics.
 
-### Job Grade
+### Job Level
 
-The Manager, Online Sales & Self Service Growth is a [grade 8](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The Manager, Online Sales & Self Service Growth is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 ### Responsibilities
 
@@ -117,9 +117,9 @@ The Senior Manager, Online Sales & Self Service Product & Data Analytics job fam
 
 The Senior Manager, Online Sales & Self Service Product & Data Analytics reports to the [VP Online Sales and Self Service](/job-description-library/sales/vice-president-online-sales-and-self-service/).
 
-### Job Grade
+### Job Level
 
-The Senior Manager, Online Sales & Self Service Product & Data Analytics is a [grade 9](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The Senior Manager, Online Sales & Self Service Product & Data Analytics is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 ### Responsibilities
 

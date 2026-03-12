@@ -43,9 +43,9 @@ As a member of the IT Security Operations team at GitLab, you will be working to
 
 The IT Security Engineer (Intermediate) reports to the [Manager, IT Security Operations](/job-description-library/finance/information-technology/manager-it-security-operations/).
 
-#### The IT Security Engineer (Intermediate) Job Grade
+#### The IT Security Engineer (Intermediate) Job Level
 
-The IT Security Engineer (Intermediate) is a [grade 6](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The IT Security Engineer (Intermediate) is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 #### IT Security Engineer (Intermediate) Responsibilities
 
@@ -59,9 +59,9 @@ The IT Security Engineer (Intermediate) is a [grade 6](/handbook/total-rewards/c
 
 The Senior Security Engineer reports to the Manager, IT Security Operations](/job-description-library/finance/information-technology/manager-it-security-operations/).
 
-#### Senior Security Job Grade
+#### Senior Security Job Level
 
-The Senior Security Engineer is a [grade 7](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The Senior Security Engineer is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 #### Senior Security Engineer Responsibilities
 
@@ -81,9 +81,9 @@ A Senior Security Engineer may decide to pursue the may decide to pursue the [Ma
 
 The Senior Security Engineer reports to the [Manager, IT Security Operations](/job-description-library/finance/information-technology/manager-it-security-operations/).
 
-#### Staff Security Job Grade
+#### Staff Security Job Level
 
-The Staff Security Engineer is a [grade 8](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The Staff Security Engineer is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 #### Staff Security Responsibilities
 

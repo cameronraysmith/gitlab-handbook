@@ -37,9 +37,9 @@ At GitLab, Brand Designers are responsible for ensuring strategic, seamless expe
 - Learn the GitLab brand, visual language, and GitLab's [Brand Standards]/handbook/marketing/brand-and-product-marketing/brand/brand-activation/brand-standards/).
 - Contribute to, and collaborate with fellow designers, on design concepts and the GitLab brand experience.
 
-#### Job Grade
+#### Job Level
 
-The Associate Brand Designer is a [grade 5](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The Associate Brand Designer is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 #### Requirements
 
@@ -54,9 +54,9 @@ Everything in the Associate Brand Designer role, plus:
 - Enable others, non-designers, to create on-brand assets.
 - Actively contribute to GitLab's [Brand Standards](https://design.gitlab.com/brand-overview/resources/).
 
-#### Job Grade
+#### Job Level
 
-The Intermediate Brand Designer is a [grade 6](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The Intermediate Brand Designer is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 #### Requirements
 
@@ -76,9 +76,9 @@ Everything in the Intermediate Brand Designer role, plus:
 - Stay on top of brand, design, media and conversion best practices.
 - Be an advocate for design; educating and enabling others to create on-brand experiences.
 
-#### Job Grade
+#### Job Level
 
-The Senior Brand Designer is a [grade 7](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The Senior Brand Designer is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 #### Requirements
 
@@ -101,9 +101,9 @@ The Senior Brand Designer is a [grade 7](/handbook/total-rewards/compensation/co
 
 ### Staff Brand Designer
 
-#### Job Grade
+#### Job Level
 
-The Staff Brand Designer is a [grade 8](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The Staff Brand Designer is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 **Market Justification:** The Staff Brand Designer role will provide a high level of expertise in solving complex problems with a strong understanding of brand voice, audience, and strategy. Additionally, this role will be key in educating and enabling a consistent brand experience across the organization through industry experience related to creative philosophy, design principles, and brand standards. This role will help shape GitLab's brand experience through extensive research, exploration, and iteration. Within the market there are a significant number of companies with an average of 7 team members in this type of role at the staff level.
 
@@ -127,9 +127,9 @@ Everything in the Senior Brand Designer role, plus:
 
 ### Principal Brand Designer
 
-#### Job Grade
+#### Job Level
 
-The Principal Brand Designer is a [grade 9](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The Principal Brand Designer is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 **Market Justification:** The Principal Brand Designer role will provide a high level of expertise and ability to think critically and strategically about the GitLab brand experience. This role will be crucial in developing an (iterative) understanding of how the brand drives value to, and resonates with, our enterprise and developer audiences (not just the production of those assets). This role will be key in building and nurturing key cross-functional relationships; resulting in strong brand consistency and experience both internally and externally. In the market there are 20 companies with an average of 7 team members matching to this level.
 
@@ -166,9 +166,9 @@ Everything in the Senior Brand Designer role, plus:
 - Oversee the definition, prioritization, and improvement of GitLab's [Brand Standards](https://design.gitlab.com/brand-overview/resources/).
 - Research and develop a greater understanding of GitLab's audience(s); iterating to keep our brand experience relevant and relatable.
 
-#### Job Grade
+#### Job Level
 
-The Manager, Brand Design is a [grade 8](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The Manager, Brand Design is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 #### Requirements
 

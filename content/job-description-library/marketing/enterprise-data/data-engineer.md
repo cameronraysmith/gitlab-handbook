@@ -8,9 +8,9 @@ The Data Engineer job family is focused on an analytical and business-oriented m
 
 The Data Engineer (Junior) reports to the [Manager, Data.](/job-description-library/marketing/enterprise-data/manager-data)
 
-### Data Engineer Job Grade
+### Data Engineer Job Level
 
-The Data Engineer (Junior) is a [grade 5](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The Data Engineer (Junior) is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 ### Data Engineer (Junior) Requirements
 
@@ -41,9 +41,9 @@ The Data Engineer (Junior) is a [grade 5](/handbook/total-rewards/compensation/c
 
 The Data Engineer (Intermediate) reports to the [Manager, Data.](/job-description-library/marketing/enterprise-data/manager-data)
 
-### Data Engineer Job Grade
+### Data Engineer Job Level
 
-The Data Engineer (Intermediate) is a [grade 6](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The Data Engineer (Intermediate) is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 ### Data Engineer (Intermediate) Requirements
 
@@ -78,9 +78,9 @@ The Data Engineer (Intermediate) is a [grade 6](/handbook/total-rewards/compensa
 
 The Senior Data Engineer reports to the [Manager, Data.](/job-description-library/marketing/enterprise-data/manager-data)
 
-### Senior Data Engineer Job Grade
+### Senior Data Engineer Job Level
 
-The Senior Data Engineer is a [grade 7](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The Senior Data Engineer is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 ### Senior Data Engineer Responsibilities
 
@@ -102,9 +102,9 @@ The Senior Data Engineer is a [grade 7](/handbook/total-rewards/compensation/com
 
 The Staff Data Engineer role extends the [Senior Data Engineer](#responsibilities) role.
 
-### Staff Data Engineer Job Grade
+### Staff Data Engineer Job Level
 
-The Staff Data Engineer is a [grade 8](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The Staff Data Engineer is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 Business Justification: The staff level requires deep technical and functional knowledge that contributes to the overall direction and impacts multiple teams, including working directly with external stakeholders. Market data outlines that a significant number of organizations have approximately 3-4 staff level individual contributors.
 
@@ -125,9 +125,9 @@ Business Justification: The staff level requires deep technical and functional k
 
 The Prinicipal Data Engineer role extends the [Staff Data Engineer](#responsibilities) role.
 
-### Prinicipal Data Engineer Job Grade
+### Prinicipal Data Engineer Job Level
 
-The Prinicipal Data Engineer is a [grade 9](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The Prinicipal Data Engineer is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 Business Justification: The principle level is to ensure data is captured, collected, stored and processed not only within a siloed Data Team environment, but in collaboration and communication with other functions within GitLab.
 

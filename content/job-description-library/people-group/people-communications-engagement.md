@@ -8,9 +8,9 @@ title: "People Strategy & Engagement"
 
 The People Communications & Engagement Associate reports to the Senior Manager, People Communications & Engagement.
 
-#### People Communications & Engagement Associate Job Grade
+#### People Communications & Engagement Associate Job Level
 
-The People Communications & Engagement Associate is a [grade 5](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The People Communications & Engagement Associate is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 #### People Communications & Engagement Associate Responsibilities
 
@@ -35,9 +35,9 @@ The People Communications & Engagement Associate is a [grade 5](/handbook/total-
 
 The Talent & Engagement Program Manager reports to the Manager, People Communications & Engagement.
 
-#### Talent & Engagement Program Manager Job Grade
+#### Talent & Engagement Program Manager Job Level
 
-The Talent & Engagement Program Manager is a [grade 6](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The Talent & Engagement Program Manager is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 #### Talent & Engagement Program Manager Responsibilities
 
@@ -71,9 +71,9 @@ The Talent & Engagement Program Manager is a [grade 6](/handbook/total-rewards/c
 
 The Senior People Communications & Engagement Program Manager reports to the Senior Manager, People Communications & Engagement.
 
-#### Senior People Communications & Engagement Program Manager Job Grade
+#### Senior People Communications & Engagement Program Manager Job Level
 
-The Senior People Communications & Engagement Program Manager is a [grade 7](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The Senior People Communications & Engagement Program Manager is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 #### Senior People Communications & Engagement Program Manager Responsibilties
 
@@ -104,9 +104,9 @@ The Senior People Communications & Engagement Program Manager is a [grade 7](/ha
 
 The Staff People Communications & Engagement Manager reports to the Senior Manager, People Communications & Engagement.
 
-#### Staff People Communications & Engagement Manager Job Grade
+#### Staff People Communications & Engagement Manager Job Level
 
-The Staff People Communications & Engagement Manager is a [grade 8](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The Staff People Communications & Engagement Manager is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 #### Staff People Communications & Engagement Manager Responsibilities
 
@@ -124,9 +124,9 @@ The Staff People Communications & Engagement Manager is a [grade 8](/handbook/to
 
 The Manager, People Communications & Engagement reports to the [Senior Director, Talent Brand and Enablement](/job-description-library/people-group/talent-brand-and-talent-acquisition-enablement/#senior-director-of-talent-brand--talent-acquisition-enablement).
 
-#### Manager, People Communications & Engagement Job Grade
+#### Manager, People Communications & Engagement Job Level
 
-The Manager, People Communications & Engagement is a [grade 8](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The Manager, People Communications & Engagement is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 #### Manager, People Communications & Engagement Responsibilities
 
@@ -166,9 +166,9 @@ The Manager, People Communications & Engagement is a [grade 8](/handbook/total-r
 
 The Senior Manager, People Communications & Engagement reports to the [Senior Director, Talent Brand and Enablement](/job-description-library/people-group/talent-brand-and-talent-acquisition-enablement/#senior-director-of-talent-brand--talent-acquisition-enablement).
 
-#### Senior Manager, People Communications & Engagement Job Grade
+#### Senior Manager, People Communications & Engagement Job Level
 
-The Senior Manager, People Communications & Engagement is a [grade 9](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The Senior Manager, People Communications & Engagement is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 #### Senior Manager, People Communications & Engagement Responsibilities
 
@@ -205,9 +205,9 @@ The Senior Manager, People Communications & Engagement is a [grade 9](/handbook/
 
 The Director, People Communications & Engagement reports to the [Senior Director, Talent Brand and Enablement](/job-description-library/people-group/talent-brand-and-talent-acquisition-enablement/#senior-director-of-talent-brand--talent-acquisition-enablement).
 
-#### Director, People Communications & Engagement Job Grade
+#### Director, People Communications & Engagement Job Level
 
-The Director, People Communications & Engagement is a [grade 10](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The Director, People Communications & Engagement is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 #### Director, People Communications & Engagement Responsibilities
 
@@ -244,9 +244,9 @@ The Director, People Communications & Engagement is a [grade 10](/handbook/total
 
 The Manager, People Safety & Security reports to the [Senior Director, People Strategy and Engagement](/job-description-library/people-group/talent-brand-and-talent-acquisition-enablement/#senior-director-of-talent-brand--talent-acquisition-enablement).
 
-#### Manager, People Safety & Security Job Grade
+#### Manager, People Safety & Security Job Level
 
-The Manager, People Safety & Security is a [grade 8](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The Manager, People Safety & Security is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 #### Manager, People Safety & Security Responsibilities
 

@@ -34,9 +34,9 @@ The Corporate Controller job family leads the accounting and financial reporting
 
 ### Director, Corporate Controller
 
-#### Director, Corporate Controller Job Grade
+#### Director, Corporate Controller Job Level
 
-The Director, Corporate Controller is a [10](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The Director, Corporate Controller is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 #### Director, Corporate Controller Responsibilities
 
@@ -83,9 +83,9 @@ The Director, Corporate Controller is a [10](/handbook/total-rewards/compensatio
 
 ### Senior Director, Assistant Controller
 
-#### Senior Director, Assistant Controller Job Grade
+#### Senior Director, Assistant Controller Job Level
 
-The Senior Director, Corporate Controller is a [11](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The Senior Director, Corporate Controller is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 #### Senior Director, Assistant Controller Responsibilities
 
@@ -133,9 +133,9 @@ both grow in the role and grow with the company, demonstrating leadership capabi
 
 ### Vice President, Corporate Controller
 
-#### Vice President, Corporate Controller Job Grade
+#### Vice President, Corporate Controller Job Level
 
-The Vice President, Corporate Controller is a [12](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The Vice President, Corporate Controller is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 #### Vice President, Corporate Controller Responsibilities
 

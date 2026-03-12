@@ -6,9 +6,9 @@ title: Executive Recruiting
 
 The Executive Recruiter reports to the Director, Executive Search, and is responsible for owning and executing executive searches across all business functions globally. They are a dynamic team member who identifies amazing candidates, improves existing hiring practices, and delivers exceptional candidate experiences while embodying the company values. The Executive Recruiter takes a consultative approach with senior leadership and key stakeholders, and is dedicated to building a qualified, diverse, and motivated team as we scale. They are well-versed in all aspects of an executive search including sourcing, candidate generation and development, client management and offer negotiation.
 
-### Job Grade
+### Job Level
 
-The Executive Recruiter is a [grade 8](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The Executive Recruiter is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 ### Responsibilities
 

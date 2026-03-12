@@ -9,9 +9,9 @@ summary: " "
 
 The Senior Manager, Video reports to the Director, Brand.
 
-### Senior Manager, Video Job Grade
+### Senior Manager, Video Job Level
 
-The Senior Manager, Video is a [grade 9](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades)
+The Senior Manager, Video is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 ### Senior Manager, Video Responsibilities
 
@@ -53,9 +53,9 @@ The Senior Manager, Video is a [grade 9](/handbook/total-rewards/compensation/co
 
 The Director, Brand reports to the Sr. Director, Brand.
 
-### Director, Brand Job Grade
+### Director, Brand Job Level
 
-The Director, Brand is a [grade 10](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The Director, Brand is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 ### Director, Brand Responsibilities
 
@@ -85,9 +85,9 @@ The Director, Brand is a [grade 10](/handbook/total-rewards/compensation/compens
 
 The Sr. Director, Brand reports to the VP, Corporate Marketing.
 
-### Sr. Director, Brand Job Grade
+### Sr. Director, Brand Job Level
 
-The Sr. Director, Brand is a [grade 11](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The Sr. Director, Brand is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 ### Sr. Director, Brand Responsibilities
 

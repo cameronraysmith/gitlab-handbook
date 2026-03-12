@@ -12,9 +12,9 @@ They work with a combined team of Business Systems Administrators, Data Analysts
 
 The Business Systems Engineer (Intermediate) reports to the [Director, Sales Systems](/job-description-library/sales/senior-manager-sales-systems/#director-sales-systems)
 
-#### Business Systems Engineer (Intermediate) Job Grade
+#### Business Systems Engineer (Intermediate) Job Level
 
-The Business Systems Engineer (Intermediate) is a [grade 6](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The Business Systems Engineer (Intermediate) is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 #### Business Systems Engineer (Intermediate) Responsibilities
 
@@ -49,9 +49,9 @@ The Business Systems Engineer (Intermediate) is a [grade 6](/handbook/total-rewa
 
 The Senior Business Systems Engineer reports to the [Director, Sales Systems](/job-description-library/sales/senior-manager-sales-systems/#director-sales-systems).
 
-#### Job Grade
+#### Job Level
 
-The Senior Business Systems Engineer is a [grade 7](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The Senior Business Systems Engineer is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 #### Senior Business Systems Engineer Responsibilities
 
@@ -67,9 +67,9 @@ The Senior Business Systems Engineer is a [grade 7](/handbook/total-rewards/comp
 
 ### Manager, Business Systems Engineer
 
-#### Job Grade
+#### Job Level
 
-The Manager, Business Systems Engineer is a [grade 8](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The Manager, Business Systems Engineer is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 #### Responsibilities
 
