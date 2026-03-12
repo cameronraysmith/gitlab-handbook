@@ -9,6 +9,7 @@ TODO
 ## Create an Application
 
 - [Okta Application Setup Guide (for System Owners)](/handbook/security/corporate/systems/okta/app/setup)
+- [Creating SCIM Applications](/handbook/security/corporate/systems/okta/app/scim)
 
 ## Application Users
 
