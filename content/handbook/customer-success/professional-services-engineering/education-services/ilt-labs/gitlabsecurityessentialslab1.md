@@ -112,7 +112,7 @@ To provide more thorough scanning and vulnerability detection, we will opt to en
 
 1. Select your `.gitlab-ci.yml` file
 
-1. Select **Edit > Edit in pipeline editor**.
+1. Select **Edit > Edit single file**.
 
 1. Below the `excluded_paths` input, add another input named `run_advanced_sast` with a value of `true`. Once complete, your file will look like this:
 
@@ -127,7 +127,9 @@ To provide more thorough scanning and vulnerability detection, we will opt to en
         run_advanced_sast: true
     ```
 
-1. Set the branch name to `sast-update`. Ensure that **Start a new merge request with this change** is checked, and add an appropriate commit message (ex. `Add Advanced SAST functionality`). Click the **Commit changes** button.
+1. Click **Commit changes**
+
+1. Add an appropriate commit message (ex. `Add Advanced SAST functionality`). Ensure the **Commit to a new branch** option is selected. Set the branch name to `sast-update` and ensure that **Create a new merge request with this change** is checked. Click the **Commit changes** button.
 
 1. In the MR page after this, provide an appropriate title (such as `Enabled Advanced SAST in our pipeline`), and click **Create Merge Request**.
 
