@@ -150,8 +150,8 @@ All incidents are reported in MonteCarlo incident portal. For triage purposes th
 | Database | DataScope                                               | Volume               | Freshness      |  Schema changes                                   | Custom monitors|
 |-----------|------------------------------------------------------|----------------------|----------------------|-------------------------------------|----------------------|
 | RAW       | TIER1                                                | #data-pipelines      | #data-pipelines      | #analytics-pipelines (once per day) | #data-pipelines      |
-|           | TIER2                                                | #data-pipelines      | #data-pipelines      | #analytics-pipelines (once per day) | #data-pipelines      |
-|           | TIER3                                                | #data-pipelines      | #data-pipelines      | #analytics-pipelines (once per day) | #data-pipelines      |
+|           | TIER2                                                | -                    | #data-pipelines      | #analytics-pipelines (once per day) | #data-pipelines      |
+|           | TIER3                                                | -                    | #data-pipelines      | #analytics-pipelines (once per day) | #data-pipelines      |
 | PREP      | n/a                                                  | -                    | -                    | -                                   | -                    |
 | PROD      | COMMON `*` | #analytics-pipelines | #analytics-pipelines | -                                       | #analytics-pipelines                                       |
 |           | WORKSPACE  `**`                                      | -                    | -                    | -                                   | -                    |
