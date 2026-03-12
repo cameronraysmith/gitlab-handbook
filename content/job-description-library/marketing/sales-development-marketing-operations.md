@@ -101,7 +101,7 @@ The Manager, Global Sales Development Operations reports to the Director, Sales 
 
 #### Manager, Global Sales Development Operations Job Level
 
-The Manager, Global Sales Development Operations is a grade 8.
+The Manager, Global Sales Development Operations is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 #### Manager, Global Sales Development Operations Responsibilities
 

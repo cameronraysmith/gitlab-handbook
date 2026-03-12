@@ -204,7 +204,7 @@ The next step in a Manager, Marketing Operations' career at GitLab is to be a Se
 
 #### Job Level
 
-The Senior Manager, Marketing Operations is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource and extends the responsibilities of the grade 8 manager level.
+The Senior Manager, Marketing Operations is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource and extends the responsibilities of the manager level.
 
 #### Responsibilities
 

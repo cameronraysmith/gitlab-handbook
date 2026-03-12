@@ -167,7 +167,7 @@ The Principal Recruiter shares the same requirements as the Senior recruiter lis
 
 #### Emerging Talent
 
-- Own recruitment for 'Emerging Talent' Program (all internship and grade 5 hiring at GitLab).
+- Own recruitment for 'Emerging Talent' Program (all internship hiring at GitLab).
 - Act as a business partner with all functions of leadership while also executing on programmatic elements of the Emerging Talent program.
 
 ## Hiring Process

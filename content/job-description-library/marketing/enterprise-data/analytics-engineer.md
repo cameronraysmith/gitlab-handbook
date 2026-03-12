@@ -153,7 +153,7 @@ The Principal Analytics Engineer reports to the [Manager, Data](/job-description
 
 The Principal Analytics Engineer is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
-**Market Justification:** While there is limited supporting survey data for a grade 9, the same market justification for a Staff Analytics Engineer holds true for a Principal Analytics Engineer. In addition, Analytics Engineering is a relatively new job family in the Data space and is not as mature as the well-established Data Analysis, Data Engineering, and Data Scientist job families. Despite this, the Analytics Engineering job family is growing quickly and there are reasonable analysis to support the addition of new job levels:
+**Market Justification:** While there is limited supporting survey data for this job level, the same market justification for a Staff Analytics Engineer holds true for a Principal Analytics Engineer. In addition, Analytics Engineering is a relatively new job family in the Data space and is not as mature as the well-established Data Analysis, Data Engineering, and Data Scientist job families. Despite this, the Analytics Engineering job family is growing quickly and there are reasonable analysis to support the addition of new job levels:
 
 - From a survey data perspective 11 companies have this role with an average of 1 employee incumbent in all industries.
 - a LinkedIn search on 2021-08-16 identified 3 Principal Analytics Engineers within the tech sector.

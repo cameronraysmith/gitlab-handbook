@@ -152,7 +152,7 @@ The Manager, Payroll reports directly to the Senior Manager, Global Payroll Oper
 
 ### Manager, Payroll Job Level
 
-The Manager, Payroll is a grade 8.
+The Manager, Payroll is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 ### Manager, Payroll Responsibilities
 

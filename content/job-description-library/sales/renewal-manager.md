@@ -23,7 +23,7 @@ The Associate Renewals Manager reports to the Manager, Renewals or Senior Manage
 
 ### Associate Renewals Manager Job Level
 
-The Associate Renewals Manager is a grade 5.
+The Associate Renewals Manager is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 ### Associate Renewals Manager Responsibilities
 
@@ -53,7 +53,7 @@ The Renewals Manager reports to the Manager, Renewals or Senior Manager, Renewal
 
 ### Renewals Manager Job Level
 
-The Renewals Manager is a grade 6.
+The Renewals Manager is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 ### Renewals Manager Responsibilities
 
@@ -73,7 +73,7 @@ The Senior Renewals Manager reports to the Manager, Renewals or Senior Manager, 
 
 ### Senior Renewals Manager Job Level
 
-The Senior Renewals Manager is a grade 7.
+The Senior Renewals Manager is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 ### Senior Renewals Manager Responsibilities
 
@@ -93,7 +93,7 @@ The Manager, Renewals reports to the Sr. Director, Renewals.
 
 ### Manager, Renewals Job Level
 
-The Manager, Renewals is a grade 8.
+The Manager, Renewals is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 ### Manager, Renewals Responsibilities
 
