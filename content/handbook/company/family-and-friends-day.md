@@ -13,7 +13,7 @@ Team members are encouraged to share about their Family and Friends day in the `
 
 We're pleased to share the Family & Friends Days scheduled for FY27! This is one of our favorite benefits to offer — a dedicated, focused block of time for you to truly unplug and spend uninterrupted time with the people who matter most. While the way we celebrate this time of year looks different for everyone, we hope this gives you the space to do just that.
 
-The proposed dates for FY27 Family & Friends days are:
+The planned dates for FY27 Family & Friends days are:
 
 1. 2026-12-28
 1. 2026-12-29
