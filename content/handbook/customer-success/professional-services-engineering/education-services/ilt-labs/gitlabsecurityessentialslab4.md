@@ -15,18 +15,7 @@ In this lab, you will learn how to scan for vulnerabilities in your containers.
 
 > In this section you will define a job that builds a Docker image. To build a Docker image with a CI/CD pipeline job, you must use a GitLab Runner that's configured to use a Docker executor.
 
-1. Navigate to your 'Security Labs' project
-
-1. Select the **Dockerfile** file, and Select **Edit > Edit single file**.
-
-1. Remove the previous content, and add the following lines instead:
-
-    ```Dockerfile
-    FROM python:3.4-alpine
-    ADD main.py .
-    ```
-
-1. Select **Commit changes**, and keep the **Commit to the current main branch** selected. Select **Commit changes**.
+1. Navigate to your **Security Labs** project.
 
 1. Navigate to **Code > Repository** and edit `.gitlab-ci.yml`.
 

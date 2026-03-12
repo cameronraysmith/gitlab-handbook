@@ -102,52 +102,23 @@ To test out DAST scans, we are going to set up an instance of a vulnerability we
 
 API scanners allow you to scan your application API endpoints for potential vulnerabilities. To demonstrate this process, we will use an application template which contains an API configuration.
 
-1. Navigate to your ILT group, which will be named **My Test Group - XXXX**, where the X's will be replaced with your username.
-
-1. Select **New project**.
-
-1. Select **Create from template**.
-
-1. Select the **Instance** tab.
-
-1. Select **Use template** next to the **Security Essentials Labs** template.
-
-1. For **Project name**, input `API Scanner Demo`.
-
-1. Select **Create project**.
+1. Navigate to your **Security Labs** project.
 
 1. Take some time here to review the `postman_collection.json` file. This file contains the definitions required to run API scanning against the application in this project. After reviewing the file and structure, you can proceed with enabling API scanning.
 
-1. Create a `.gitlab-ci.yml` file by clicking on the **+ > New file** and naming the file `.gitlab-ci.yml`.
+1. Navigate to **Code > Repository** and edit `.gitlab-ci.yml`.
 
 1. To add API scanning to our container, define the `dast` stage and add the API security template.
 
     ```yml
-    default:
-      image: docker:26
-
     include:
+    #Other scanners would be here as well.
         - template: API-Security.gitlab-ci.yml
 
     stages:
         - build
+        - test
         - dast
-
-    variables:
-      TARGET_IMAGE: $CI_REGISTRY_IMAGE/$CI_COMMIT_REF_SLUG:$CI_COMMIT_SHA
-    ```
-
-1. Create a build job, which creates a Docker container to scan.
-
-    ```yml
-    build:
-        stage: build
-        services:
-            - docker:26-dind
-        script:
-            - docker build -t $TARGET_IMAGE .
-            - docker login -u "$CI_REGISTRY_USER" -p "$CI_REGISTRY_PASSWORD" $CI_REGISTRY
-            - docker push $TARGET_IMAGE   
     ```
 
 1. Add the job definition for the API scanner.
