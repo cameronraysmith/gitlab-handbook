@@ -88,22 +88,7 @@ According to our [privacy policies](https://about.gitlab.com/privacy/), Support 
 
 ### Requesting a ZenDesk 'Light Agent' account
 
-A Zendesk Light Agent account is required to view Support Tickets and can be obtained without manager approval.
-
-To request a Zendesk  Global light agent account, please send an email to [contact-project+gitlab-com-gl-security-corp-cust-support-ops-zendesk-global-lig-68900149-issue-@incoming.gitlab.com](mailto:contact-project+gitlab-com-gl-security-corp-cust-support-ops-zendesk-global-lig-68900149-issue-@incoming.gitlab.com).
-
-- **You must send your request from your GitLab Google / Gmail account. No other addresses will work.**
-  - Please use gmail to send this. Other email clients often strip vital information from the email headers.
-- The Subject should be along the lines of "Light Agent Provisioning".
-- The Body should be along the lines of "Light Agent Provisioning".
-
-This will create an issue via Service Desk (which you will be notified about). An automated process will take it from there to setup the Zendesk light agent account.
-
-Once set up, it takes up to 24 hours for your account to be assigned to Zendesk Global in Okta.
-
-Once Zendesk is assigned, you should be able to [log in](https://gitlab.zendesk.com/agent).
-
-If your account is not assigned within 24 hours, please reach out via the Service Desk issue.
+A Zendesk Light Agent account is required to view Support Tickets and can be obtained without manager approval. To request a Zendesk Global light agent account, please request it via [Lumos](https://app.lumosidentity.com/app_store?domainAppId=1115644&permissionIds=6102631).
 
 Note that you cannot send public replies to customers with a Light Agent account. If you need to do this, please submit a [new Access Request issue for a paid full agent account](https://gitlab.com/gitlab-com/team-member-epics/access-requests/-/issues/new?issuable_template=Individual_Bulk_Access_Request) and tag your manager for budget approval. If needed, you can [read more information](https://support.zendesk.com/hc/en-us/articles/4408829504154-Collaboration-overview) on Light Agent accounts from Zendesk.
 

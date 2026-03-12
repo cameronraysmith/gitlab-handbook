@@ -31,19 +31,16 @@ See [Role based entitlements](#role-based-entitlement) for information on what t
 
 ## Zendesk Global light agents
 
-This is handled by the requester sending an email to the service desk address of the [Zendesk Global Light Agent Provisioning Requests project](https://gitlab.com/gitlab-com/gl-security/corp/cust-support-ops/zendesk-global-light-agent-provisioning-requests). Doing so creates an issue, which will fire a webhook to the [Light Agent Provisioning project](https://gitlab.com/gitlab-support-readiness/zendesk-global/users/light-agent-provisioning).
+This is handled by the requester requesting it via [Lumos](https://app.lumosidentity.com/app_store?domainAppId=1115644&permissionIds=6102631). Doing so creates a CI/CD pipeline in the [Light Agent Provisioning project](https://gitlab.com/gitlab-support-readiness/zendesk-global/users/light-agent-provisioning).
 
-This triggers the `bin/process` script, which does the following:
+This triggers the `bin/process_via_lumos` script, which does the following:
 
 1. Reviews if the email of the requester has the domain of `gitlab.com`
-   - If they do not, a comment is made on the original issue telling them they are not qualified (and closes the issue)
-   - The process is then stopped
+   - If they do not, it does not proceed
 1. Looks if the email is currently in user in Zendesk
 1. If a user exists, it then checks if they are already an agent
-   - If they are, a comment is made on the original issue telling them they are already an agent (and closes the issue)
-   - The process is then stopped
+   - If they are, it outputs a message stating so and does not proceed
 1. It will then perform actions to create or update the user to be an agent with the required metadata
-   - It will then comment on the original issue telling members of the Customer Support Operations to [Assign the app in Okta](#assigning-an-app-via-okta)
 
 ### Specialized Zendesk Global light agents
 
@@ -101,7 +98,6 @@ You will, from time to time, get a request to deprovision an agent (these will m
 
 To associate an app via Okta, you will add the person’s email to the corresponding google group as a Member:
 
-- [Zendesk Global](https://groups.google.com/a/gitlab.com/g/okta-zendeskglobal-users/members)
 - [Zendesk US Government](https://groups.google.com/a/gitlab.com/g/okta-zendeskfederal-users/members)
 
 If you ever need to remove the person, locate them in the group and click the Unassign option.
