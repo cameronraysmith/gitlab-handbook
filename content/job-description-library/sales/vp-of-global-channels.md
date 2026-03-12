@@ -7,9 +7,9 @@ At GitLab, we are fundamentally changing the way our customers get their softwar
 
 GitLab's VP Sales, Channel and Alliances, is an experienced leader who is at the forefront of our global channel team and programs. The VP Sales, Channel and Alliances is responsible for bringing their strategic vision and innovative approach to build a multi-tier global channel program to support a seamless go-to-market with our high-touch sales organization and customer success team. Reporting to the Chief Revenue Officer, the VP Sales, Channel and Alliances plays a key role in driving leads, new and expansion revenue, service delivery, customer results, and market expansion by building an ecosystem of partners and programs that deliver massive value to our customers and to GitLab.
 
-## Job Grade
+## Job Level
 
-The VP Sales, Channel and Alliances is a [grade 12](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The VP Sales, Channel and Alliances is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 ## Responsibilities
 

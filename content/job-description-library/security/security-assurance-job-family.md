@@ -33,9 +33,9 @@ Team members in the Security Assurance Department at GitLab are customer and ris
 
 This position reports to the manager of the corresponding Security Assurance specialty.
 
-#### Security Assurance Engineer (Intermediate) Job Grade
+#### Security Assurance Engineer (Intermediate) Job Level
 
-The Security Assurance Engineer (Intermediate) is a [grade 6](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The Security Assurance Engineer (Intermediate) is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 ##### Security Assurance Engineer (Intermediate) Responsibilities
 
@@ -157,9 +157,9 @@ Additional details about our process can be found on our [hiring page](/handbook
 
 This position reports to the manager of the corresponding Security Assurance specialty.
 
-#### Senior Security Assurance Engineer Job Grade
+#### Senior Security Assurance Engineer Job Level
 
-The Senior Security Assurance Engineer is a [grade 7](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The Senior Security Assurance Engineer is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 #### Senior Security Assurance Engineer Responsibilities
 
@@ -296,9 +296,9 @@ Additional details about our process can be found on our [hiring page](/handbook
 
 This position reports to the manager of the corresponding Security Assurance specialty.
 
-#### Staff Security Assurance Engineer Job Grade
+#### Staff Security Assurance Engineer Job Level
 
-The Staff Security Assurance Engineer is a [grade 8](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The Staff Security Assurance Engineer is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 #### Staff Security Assurance Engineer Responsibilities
 
@@ -434,9 +434,9 @@ Additional details about our process can be found on our [hiring page](/handbook
 
 This position reports to the manager of the corresponding Security Assurance specialty.
 
-#### Principal Security Assurance Engineer Job Grade
+#### Principal Security Assurance Engineer Job Level
 
-The Principal Security Assurance Engineer is a [grade 9](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The Principal Security Assurance Engineer is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 #### Principal Security Assurance Engineer Responsibilities
 
@@ -626,9 +626,9 @@ Additional details about our process can be found on our [hiring page](/handbook
 
 This position reports to the Senior Director of Security Assurance.
 
-#### Manager, Security Assurance Job Grade
+#### Manager, Security Assurance Job Level
 
-The Manager, Security Assurance is a [grade 8](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The Manager, Security Assurance is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 #### Manager, Security Assurance Responsibilities
 

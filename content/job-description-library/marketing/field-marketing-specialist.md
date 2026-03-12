@@ -39,9 +39,9 @@ Field Marketing Specialist Regions:
 
 ## Field Marketing Coordinator
 
-### Job Grade
+### Job Level
 
-The Field Marketing Coordinator is a [grade 5](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The Field Marketing Coordinator is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 ### Responsibilities
 
@@ -75,9 +75,9 @@ The Field Marketing Coordinator is a [grade 5](/handbook/total-rewards/compensat
 
 As Field Marketing Coordinators progress throughout their career at GitLab, or we find the need to hire a Field Marketing Coordinator who has more years of relevant experience, there will be a need for a Field Marketing Specialist position within the Field Marketing Organization. The Field Marketing Specialist will report into the Manager of Field Marketing for which region that person reports into.
 
-### Job Grade
+### Job Level
 
-The Field Marketing Specialist is a [grade 6](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The Field Marketing Specialist is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 ### Responsibilities
 
@@ -103,9 +103,9 @@ This role includes all of the performance indicators of the previous level plus:
 
 ## Senior Field Marketing Specialist
 
-### Job Grade
+### Job Level
 
-The Senior Field Marketing Specialist is a [grade 7](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The Senior Field Marketing Specialist is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 ### Responsibilities
 
@@ -132,9 +132,9 @@ This role includes all of the performance indicators of the previous level plus:
 
 ## Staff Field Marketing Specialist
 
-### Job Grade
+### Job Level
 
-The Staff Field Marketing Specialist is a [grade 8](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The Staff Field Marketing Specialist is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 ### Responsibilities
 

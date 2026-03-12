@@ -30,9 +30,9 @@ As members of GitLab's [Product Security sub department](/handbook/security/prod
 
 This position reports to the [Manager, Infrastructure Security](#manager-infrastructure-security).
 
-#### Infrastructure Security Engineer (Intermediate) Job Grade
+#### Infrastructure Security Engineer (Intermediate) Job Level
 
-The Infrastructure Security Engineer is a [grade 6](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The Infrastructure Security Engineer is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 #### Infrastructure Security Engineer (Intermediate) Responsibilities
 
@@ -60,9 +60,9 @@ The Infrastructure Security Engineer is a [grade 6](/handbook/total-rewards/comp
 
 This position reports to the [Manager, Infrastructure Security](#manager-infrastructure-security).
 
-#### Senior Infrastructure Security Engineer Job Grade
+#### Senior Infrastructure Security Engineer Job Level
 
-The Senior Infrastructure Security Engineer is a [grade 7](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The Senior Infrastructure Security Engineer is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 #### Senior Infrastructure Security Engineer Responsibilities
 
@@ -89,9 +89,9 @@ The Senior Infrastructure Security Engineer is a [grade 7](/handbook/total-rewar
 
 This position reports to the [Manager, Infrastructure Security](#manager-infrastructure-security).
 
-#### Staff Infrastructure Security Engineer Job Grade
+#### Staff Infrastructure Security Engineer Job Level
 
-The Staff Infrastructure Security Engineer is a [grade 8](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The Staff Infrastructure Security Engineer is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 #### Staff Infrastructure Security Engineer Responsibilities
 
@@ -111,9 +111,9 @@ The Staff Infrastructure Security Engineer is a [grade 8](/handbook/total-reward
 
 This position reports to the [Senior Manager, Infrastructure Security](#senior-manager-infrastructure-security).
 
-#### Manager,  Infrastructure Security Job Grade
+#### Manager,  Infrastructure Security Job Level
 
-The  Infrastructure Security Manager is a [grade 8](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The  Infrastructure Security Manager is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 #### Manager, Infrastructure Security Responsibilities
 
@@ -149,9 +149,9 @@ The  Infrastructure Security Manager is a [grade 8](/handbook/total-rewards/comp
 
 This role reports to the [Director of Product Security](/job-description-library/security/security-leadership/#director-security).
 
-#### Senior Manager, Infrastructure Security Job Grade
+#### Senior Manager, Infrastructure Security Job Level
 
-The Infrastructure Security Team Senior Manager is a [grade 9](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The Infrastructure Security Team Senior Manager is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 #### Senior Manager, Infrastructure Security Responsibilities
 

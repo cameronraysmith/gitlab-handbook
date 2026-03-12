@@ -8,9 +8,9 @@ title: "IT Management"
 
 The Manager, IT reports to the Sr Director, IT Operations.
 
-### Manager, IT Job Grade
+### Manager, IT Job Level
 
-The Manager, IT is a [grade 8](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The Manager, IT is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 #### Manager, IT Responsibilities
 

@@ -41,9 +41,9 @@ The Cash Management job family will focus on leading and enhancing day-to-day ca
 - Ability to both grow in the role and grow with the company, demonstrating leadership capabilities and upward progression.  Viewed as the DRI on all cash/stock/debt issues and processes.
 - Ability to use GitLab
 
-## Job Grade
+## Job Level
 
-The VP, Cash Management is a [grade 12](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The VP, Cash Management is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 ## Performance Indicators
 

@@ -9,9 +9,9 @@ summary: " "
 
 The Corporate Events Coordinator reports to Manager, Corporate Events.
 
-#### Corporate Events Coordinator Job Grade
+#### Corporate Events Coordinator Job Level
 
-The Corporate Events Manager (Intermediate) is a [grade 5](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The Corporate Events Manager (Intermediate) is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 #### Corporate Events Coordinator Responsibilities
 
@@ -40,9 +40,9 @@ The Corporate Events Manager (Intermediate) is a [grade 5](/handbook/total-rewar
 
 The Corporate Events Manager (Intermediate) reports to Manager, Corporate Events.
 
-#### Corporate Events Manager (Intermediate) Job Grade
+#### Corporate Events Manager (Intermediate) Job Level
 
-The Corporate Events Manager (Intermediate) is a [grade 6](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The Corporate Events Manager (Intermediate) is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 #### Corporate Events Manager (Intermediate) Responsibilities
 
@@ -82,9 +82,9 @@ Ability to travel if needed and comply with the company's travel policy.
 
 The Senior Corporate Events Manager reports to Manager, Corporate Events and Branding.
 
-#### Senior Corporate Events Manager Job Grade
+#### Senior Corporate Events Manager Job Level
 
-The Senior Corporate Events Manager is a [grade 7](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The Senior Corporate Events Manager is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 #### Senior Corporate Events Manager Responsibilities
 
@@ -105,9 +105,9 @@ The Senior Corporate Events Manager is a [grade 7](/handbook/total-rewards/compe
 
 The Senior Global Events Manager reports to the Manager, Brand Activation.
 
-#### Senior Global Events Manager Job Grade
+#### Senior Global Events Manager Job Level
 
-The Senior Global Events Manager is a [grade 8](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The Senior Global Events Manager is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 #### Senior Global Events Manager Requirements
 
@@ -181,9 +181,9 @@ The Event Content Manager reports to Manager, Corporate Events and Branding.
 
 The Manager, Corporate Events reports to Director, Corporate Events.
 
-#### Manager, Corporate Events Job Grade
+#### Manager, Corporate Events Job Level
 
-The Manager, Corporate Events is a [grade 8](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The Manager, Corporate Events is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 #### Manager, Corporate Events Responsibilities
 
@@ -213,9 +213,9 @@ The Manager, Corporate Events is a [grade 8](/handbook/total-rewards/compensatio
 
 The Senior Manager, Corporate Events reports to Director, Corporate Events.
 
-#### Senior Manager, Corporate Events Job Grade
+#### Senior Manager, Corporate Events Job Level
 
-The Senior Manager, Corporate Events is a [grade 9](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The Senior Manager, Corporate Events is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 #### Senior Manager, Corporate Events Responsibilities
 
@@ -248,9 +248,9 @@ The Senior Manager, Corporate Events is a [grade 9](/handbook/total-rewards/comp
 
 Director, Corporate Events reports to VP, Integrated Marketing.
 
-### Director, Corporate Events Job Grade
+### Director, Corporate Events Job Level
 
-The Director, Corporate Events is a [grade 10](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The Director, Corporate Events is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 #### Director, Corporate Events Responsibilities
 
@@ -291,9 +291,9 @@ The Director, Corporate Events is a [grade 10](/handbook/total-rewards/compensat
 
 #### Senior Director, Corporate Events
 
-### Senior Director, Corporate Events Job Grade
+### Senior Director, Corporate Events Job Level
 
-The Senior Director, Corporate Events is a [grade 11](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The Senior Director, Corporate Events is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 ### Responsibilities
 

@@ -6,9 +6,9 @@ title: "Senior Director, Strategy"
 
 As the Senior Director, Strategy, you will play a pivotal role in shaping GitLab’s strategic direction, focusing on AI and hyperscaler trends. You will drive strategic initiatives that align with our growth and marketing objectives. The Senior Director, Strategy reports to the VP, Strategy and Developer Relations.
 
-### Job Grade
+### Job Level
 
-The Sr. Director of Strategy is a [grade 11](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The Sr. Director of Strategy is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 ### Responsibilities
 

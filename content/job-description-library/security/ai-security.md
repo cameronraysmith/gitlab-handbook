@@ -77,9 +77,9 @@ Preferred Qualifications
 
 This position reports to CISO (Chief Information Security Officer)
 
-#### Job Grade
+#### Job Level
 
-The role is a [grade 10](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The role is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 #### Director, AI Security Responsibilities
 
@@ -93,9 +93,9 @@ All requirements listed above (applicable to all roles).
 
 This position reports to CISO (Chief Information Security Officer)
 
-#### Job Grade
+#### Job Level
 
-The role is a [grade 11](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The role is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 #### Senior Director, AI Security Responsibilities
 

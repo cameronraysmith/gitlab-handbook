@@ -16,7 +16,7 @@ Engineers work as part of a team in the Data Science section, and collaborate wi
 
 ### Associate Machine Learning Engineer
 
-The Associate level in the Engineering Division is a [grade 5](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The Associate level in the Engineering Division is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 #### Responsibilities
 
@@ -45,7 +45,7 @@ The Associate level in the Engineering Division is a [grade 5](/handbook/total-r
 
 ### Machine Learning Engineer Intermediate
 
-The Intermediate level in the Engineering Division is a [grade 6](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The Intermediate level in the Engineering Division is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 #### Responsibilities
 
@@ -80,7 +80,7 @@ The Intermediate level in the Engineering Division is a [grade 6](/handbook/tota
 
 ### Senior Machine Learning Engineer
 
-The Senior level in the Engineering Division is a [grade 7](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The Senior level in the Engineering Division is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 #### Senior Responsibilities
 
@@ -106,7 +106,7 @@ The following extend the main [requirements](#requirements) for this role.
 
 ### Staff Machine Learning Engineer
 
-The Staff level in the Engineering Division is a [grade 8](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The Staff level in the Engineering Division is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 #### Staff Responsibilities
 
@@ -137,7 +137,7 @@ The following extend the main [requirements](#requirements) for this role.
 
 ## Engineering Manager Machine Learning
 
-The Engineering Manager in the Engineering Division is a [grade 8](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The Engineering Manager in the Engineering Division is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 ### Engineering Manager Machine Learning Responsibilities
 

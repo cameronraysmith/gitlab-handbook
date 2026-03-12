@@ -17,9 +17,9 @@ The Renewal Operations Team is responsible for providing forecast clarity, scori
 
 The Renewals Operations Analyst (Intermediate) reports to the [Senior Manager Customer Success Operations](/job-description-library/sales/sales-operations/#senior-manager-sales-operations).
 
-#### Renewals Operations Analyst (Intermediate) Job Grade
+#### Renewals Operations Analyst (Intermediate) Job Level
 
-The Renewals Operations Analyst (Intermediate) is a [grade 6](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The Renewals Operations Analyst (Intermediate) is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 #### Renewals Operations Analyst (Intermediate) Responsibilities
 
@@ -56,18 +56,18 @@ The Renewals Operations Analyst (Intermediate) is a [grade 6](/handbook/total-re
 
 The  Senior Renewals Operations Analyst reports to the [Senior Manager Customer Success Operations](/job-description-library/sales/sales-operations/#senior-manager-sales-operations).
 
-#### Senior Renewals Operations Analyst Job Grade
+#### Senior Renewals Operations Analyst Job Level
 
-The  Senior Renewals Operations Analyst is a [grade 7](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The  Senior Renewals Operations Analyst is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 #### Senior Renewals Operations Analyst Responsibilities
 
 - Extends that of the Renewals Operations Analyst (Intermediate) responsibilities
 - Own, drive, and lead the renewals process in collaboration with the sales team to ensure we hit company objectives
 
-#### Manager, Renewal Operations Job Grade
+#### Manager, Renewal Operations Job Level
 
-The  Manager, Renewal Operations is a [grade 8](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The  Manager, Renewal Operations is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 #### Manager, Renewal Operations Responsibilities
 
@@ -101,9 +101,9 @@ The  Manager, Renewal Operations is a [grade 8](/handbook/total-rewards/compensa
 - Experience with agile/DevOps and/or SDLC process and/or tools is a plus
 - Leadership at GitLab
 
-#### Senior Manager, Renewal Operations Job Grade
+#### Senior Manager, Renewal Operations Job Level
 
-The Senior Manager, Renewal Operations is a [grade 9](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The Senior Manager, Renewal Operations is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 #### Senior Manager, Renewal Operations Responsibilities
 

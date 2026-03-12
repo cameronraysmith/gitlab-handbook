@@ -9,9 +9,9 @@ Customer Success Operations cross-functionally aligns GitLab for a superb custom
 
 ### Customer Success Operations Specialist
 
-#### Job Grade
+#### Job Level
 
-The Customer Success Operations Specialist is a [grade 5](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The Customer Success Operations Specialist is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 #### Responsibilities
 
@@ -39,9 +39,9 @@ Create and coordinate key reporting for GitLab leadership team, partnering with 
 
 ### Customer Success Operations Analyst (Intermediate)
 
-#### Job Grade
+#### Job Level
 
-The Customer Success Operations Analyst is a [grade 6](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The Customer Success Operations Analyst is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 #### Responsibilities
 
@@ -70,9 +70,9 @@ Create and coordinate key reporting for GitLab leadership team, partnering with 
 
 ### Senior Customer Success Operations Analyst
 
-#### Job Grade
+#### Job Level
 
-The Senior Customer Success Operations Analyst is a [grade 7](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The Senior Customer Success Operations Analyst is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 #### Responsibilities
 
@@ -94,9 +94,9 @@ The Senior Customer Success Operations Analyst is a [grade 7](/handbook/total-re
 
 ### Customer Success Operations Manager
 
-#### Job Grade
+#### Job Level
 
-The Customer Success Operations Manager is a [grade 8](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The Customer Success Operations Manager is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 #### Responsibilities
 
@@ -129,9 +129,9 @@ The Customer Success Operations Manager is a [grade 8](/handbook/total-rewards/c
 
 The Manager Customer Success Operations reports to the [Director Customer Success Operations](/job-description-library/sales/customer-success-leadership/#director-of-customer-success).
 
-#### Job Grade
+#### Job Level
 
-The Manager Customer Success Operations is a [grade 8](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The Manager Customer Success Operations is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 #### Responsibilities
 
@@ -168,9 +168,9 @@ The Manager Customer Success Operations is a [grade 8](/handbook/total-rewards/c
 
 The Senior Manager, Customer Success Operations reports to the [Director Customer Success Operations](/job-description-library/sales/director-customer-operations/).
 
-#### Job Grade
+#### Job Level
 
-The Senior Manager, Customer Success Operations is a [grade 9](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The Senior Manager, Customer Success Operations is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 #### Responsibilities
 

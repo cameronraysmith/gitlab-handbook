@@ -59,9 +59,9 @@ An intern must:
 
 The Junior Data Analyst reports to the [Manager, Data.](/job-description-library/marketing/enterprise-data/manager-data)
 
-#### Junior Data Analyst Job Grade
+#### Junior Data Analyst Job Level
 
-The Junior Data Analyst is a [grade 5](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The Junior Data Analyst is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 #### Junior Data Analyst Responsibilities
 
@@ -77,9 +77,9 @@ The Junior Data Analyst Requirements extend the Requirements section above and i
 
 The Data Analyst (Intermediate) reports to the [Manager, Data.](/job-description-library/marketing/enterprise-data/manager-data)
 
-#### Data Analyst (Intermediate) Job Grade
+#### Data Analyst (Intermediate) Job Level
 
-The Data Analyst (Intermediate) is a [grade 6](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The Data Analyst (Intermediate) is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 #### Data Analyst (Intermediate) Responsibilities
 
@@ -102,9 +102,9 @@ The requirements of the Data Analyst extend the Junior Data Analyst role and inc
 
 The Senior Data Analyst reports to the [Manager, Data.](/job-description-library/marketing/enterprise-data/manager-data)
 
-#### Senior Data Analyst Job Grade
+#### Senior Data Analyst Job Level
 
-The Senior Data Analyst is a [grade 7](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The Senior Data Analyst is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 #### Senior Data Analyst Responsibilities
 
@@ -130,9 +130,9 @@ The requirements of the Senior Data Analyst extend the Data Analyst (Intermediat
 
 The Staff Data Analyst reports to the [Manager, Data.](/job-description-library/marketing/enterprise-data/manager-data)
 
-#### Staff Data Analyst Job Grade
+#### Staff Data Analyst Job Level
 
-The Senior Data Analyst is a [grade 8](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades) and is equivalent to the [Manager,Data (Intermediate)](/job-description-library/marketing/enterprise-data/manager-data/#manager-data-intermediate) job grade.
+The Senior Data Analyst is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource and is equivalent to the [Manager,Data (Intermediate)](/job-description-library/marketing/enterprise-data/manager-data/#manager-data-intermediate) job level.
 
 #### Staff Data Analyst Responsibilities
 

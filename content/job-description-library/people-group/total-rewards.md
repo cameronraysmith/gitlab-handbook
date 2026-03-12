@@ -39,9 +39,9 @@ The [Total Rewards](/handbook/total-rewards/) department strategically aligns th
 
 ### Senior Total Rewards Program Manager
 
-#### Job Grade
+#### Job Level
 
-The Senior Total Rewards Program Manager is a [grade 9](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The Senior Total Rewards Program Manager is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 #### Responsibilities
 
@@ -85,31 +85,31 @@ The Senior Total Rewards Program Manager is a [grade 9](/handbook/total-rewards/
 
 The responsibilities for a Benefits Coordinator will be added at the time of a business need for this role.
 
-#### Job Grade
+#### Job Level
 
-The Benefits Coordinator is a [grade 5](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The Benefits Coordinator is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 ### Benefits Analyst
 
 The responsibilities for a Benefits Analyst will be added at the time of a business need for this role.
 
-#### Job Grade
+#### Job Level
 
-The Benefits Analyst is a [grade 6](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The Benefits Analyst is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 ### Senior Benefits Analyst
 
 The responsibilities for a Senior Benefits Analyst will be added at the time of a business need for this role.
 
-#### Job Grade
+#### Job Level
 
-The Senior Benefits Analyst is a [grade 7](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The Senior Benefits Analyst is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 ### Senior Benefits Program Manager
 
-#### Job Grade
+#### Job Level
 
-The Senior Benefits Program Manager is a [grade 7](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The Senior Benefits Program Manager is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 #### Responsibilities
 
@@ -131,9 +131,9 @@ The Senior Benefits Program Manager is a [grade 7](/handbook/total-rewards/compe
 
 The responsibilities for a Manager, Benefits will be added at the time of a business need for this role.
 
-#### Job Grade
+#### Job Level
 
-The Manager, Benefits is a [grade 8](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The Manager, Benefits is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 ## Compensation
 
@@ -155,9 +155,9 @@ The Manager, Benefits is a [grade 8](/handbook/total-rewards/compensation/compen
 
 The responsibilities for a Compensation Coordinator will be added at the time of a business need for this role.
 
-#### Job Grade
+#### Job Level
 
-The Compensation Coordinator is a [grade 5](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The Compensation Coordinator is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 ### Compensation Analyst
 
@@ -172,15 +172,15 @@ The Compensation Coordinator is a [grade 5](/handbook/total-rewards/compensation
 - Assist with ad hoc data requests and special projects.
 - Ensure compliance with all global rules and regulations
 
-#### Job Grade
+#### Job Level
 
-The Compensation Analyst is a [grade 6](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The Compensation Analyst is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 ### Senior Compensation Analyst
 
-#### Job Grade
+#### Job Level
 
-The Senior Compensation Analyst is a [grade 7](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The Senior Compensation Analyst is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 #### Responsibilities
 
@@ -203,9 +203,9 @@ The Senior Compensation Analyst is a [grade 7](/handbook/total-rewards/compensat
 
 ### Compensation Program Manager
 
-#### Job Grade
+#### Job Level
 
-The Compensation Program Manager is a [grade 7](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The Compensation Program Manager is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 #### Responsibilities
 
@@ -229,9 +229,9 @@ The Compensation Program Manager is a [grade 7](/handbook/total-rewards/compensa
 
 ### Compensation Partner
 
-#### Job Grade
+#### Job Level
 
-The Compensation Partner is a [grade 8](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The Compensation Partner is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 **Market Justification:** The business need for an individual contributor Compensation Partner role is to have a team member with a high level of expertise in Compensation to be able to advise the business in the Compensation Philosophy. This team member will collaborate with People Business Partners and leaders to ensure team members fully understand their total rewards package. In the market, there are over 160 organizations that typically have 2 to 3 Compensation Partners.
 
@@ -260,9 +260,9 @@ The Compensation Partner is a [grade 8](/handbook/total-rewards/compensation/com
 
 The responsibilities for a Manager, Compensation will be added at the time of a business need for this role.
 
-#### Job Grade
+#### Job Level
 
-The Manager, Compensation is a [grade 8](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The Manager, Compensation is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 ## Leadership
 
@@ -283,13 +283,13 @@ The Manager, Compensation is a [grade 8](/handbook/total-rewards/compensation/co
 
 The responsibilities for a Senior Manager, Total Rewards will be added at the time of a business need for this role.
 
-#### Job Grade
+#### Job Level
 
-The Senior Manager, Total Rewards is a [grade 9](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The Senior Manager, Total Rewards is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 ### Director, Global Compensation
 
-The Director, Global Compensation is a [grade 10](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The Director, Global Compensation is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 #### Responsibilities
 
@@ -320,7 +320,7 @@ The Director, Global Compensation is a [grade 10](/handbook/total-rewards/compen
 
 ### Director, Executive and Equity Compensation
 
-The Director, Executive and Equity Compensation is a [grade 10](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The Director, Executive and Equity Compensation is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 #### Responsibilities
 
@@ -350,17 +350,17 @@ The Director, Executive and Equity Compensation is a [grade 10](/handbook/total-
 
 The responsibilities for a Director, Total Rewards will be added at the time of a business need for the role.
 
-### Job Grade
+### Job Level
 
-The Director, Total Rewards is a [grade 10](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The Director, Total Rewards is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 ### Senior Director, Total Rewards
 
 The Senior Director, Total Rewards leads the development and administration of our total rewards strategy and practices to support our culture and growth.  This role will serve as a trusted organizational leader to lead strategy development, design, implementation, administration, and governance of all compensation and benefit programs globally.  In partnership with the People leadership team and senior business leaders, translate business strategy into scalable and meaningful Total Rewards strategies that are effective in attracting, rewarding and retaining key talent.  The Senior Director reports to the VP, Total Rewards and Operations.
 
-#### Job Grade
+#### Job Level
 
-The Senior Director, Total Rewards is a [grade 11](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The Senior Director, Total Rewards is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 #### Responsibilities
 

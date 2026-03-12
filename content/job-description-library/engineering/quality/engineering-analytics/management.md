@@ -47,9 +47,9 @@ Engineering Analytics Manager manages a team of Engineering Analysts that work o
 
 ### Manager, Engineering Analytics
 
-#### Manager, Engineering Analytics Job Grade
+#### Manager, Engineering Analytics Job Level
 
-The Manager, Engineering Analytics is a [grade 8](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The Manager, Engineering Analytics is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 #### Manager, Engineering Analytics Responsibilities
 
@@ -72,9 +72,9 @@ This is a future level where we will outline the requirements and responsibiliti
 
 The Senior Manager, Engineering Analytics role extends the [Manager, Engineering Analytics](#manager-engineering-analytics) role.
 
-#### Senior Manager, Engineering Analytics Job Grade
+#### Senior Manager, Engineering Analytics Job Level
 
-The Senior Manager, Engineering Analytics is a [grade 9](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The Senior Manager, Engineering Analytics is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 #### Senior Manager, Engineering Analytics Responsibilities
 
@@ -90,9 +90,9 @@ The Senior Manager, Engineering Analytics is a [grade 9](/handbook/total-rewards
 
 The Director, Engineering Analytics role extends the [Senior Manager, Engineering Analytics](#senior-manager-engineering-analytics) role.
 
-#### Director, Engineering Analytics Job Grade
+#### Director, Engineering Analytics Job Level
 
-The Director, Engineering Analytics is a [grade 10](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The Director, Engineering Analytics is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 #### Director, Engineering Analytics Responsibilities
 

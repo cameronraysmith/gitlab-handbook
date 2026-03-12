@@ -38,9 +38,9 @@ title: "IT Global Logistics Analyst"
 
 ### IT Global Logistics Analyst(Intermediate)
 
-#### IT Global Logistics Analyst (Intermediate) Job Grade
+#### IT Global Logistics Analyst (Intermediate) Job Level
 
-The IT Global Logistics Analyst (Intermediate) is a [grade 6](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The IT Global Logistics Analyst (Intermediate) is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 #### IT Global Logistics Analyst (Intermediate) responsibilities
 
@@ -52,9 +52,9 @@ The IT Global Logistics Analyst (Intermediate) share the same requirements outli
 
 ### Senior IT Global Logistics Analyst
 
-#### Senior IT Global Logistics Analyst Job Grade
+#### Senior IT Global Logistics Analyst Job Level
 
-The Senior IT Global Logistics Analystis a [grade 7](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The Senior IT Global Logistics Analystis outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 #### Senior IT Global Logistics Analyst Responsibilities
 

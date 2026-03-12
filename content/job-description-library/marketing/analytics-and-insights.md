@@ -41,9 +41,9 @@ The Analytics and Insights job family is responsible for providing data driven i
 
 ### Analytics and Insights Analyst
 
-#### Job Grade
+#### Job Level
 
-The Analytics and Insights Senior Analyst is a [grade 6](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The Analytics and Insights Senior Analyst is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 #### Responsibilities
 
@@ -67,9 +67,9 @@ The Analytics and Insights Senior Analyst is a [grade 6](/handbook/total-rewards
 
 ### Analytics and Insights Senior Analyst
 
-#### Job Grade
+#### Job Level
 
-The Analytics and Insights Senior Analyst is a [grade 7](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The Analytics and Insights Senior Analyst is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 #### Responsibilities
 
@@ -84,9 +84,9 @@ The Analytics and Insights Senior Analyst is a [grade 7](/handbook/total-rewards
 
 ### Business Analytics and Insights Manager
 
-#### Job Grade
+#### Job Level
 
-The Business Analytics and Insights Manager is a [grade 8](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The Business Analytics and Insights Manager is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 #### Responsibilities
 
@@ -103,9 +103,9 @@ The Business Analytics and Insights Manager is a [grade 8](/handbook/total-rewar
 
 ### Business Analytics and Insights Senior Manager
 
-#### Job Grade
+#### Job Level
 
-The Business Analytics and Insights Senior Manager is a [grade 9](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The Business Analytics and Insights Senior Manager is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 #### Responsibilities
 
@@ -122,9 +122,9 @@ The Business Analytics and Insights Senior Manager is a [grade 9](/handbook/tota
 
 ### Director, Business Analytics and Insights
 
-#### Job Grade
+#### Job Level
 
-The Director, Business Analytics and Insights is a [grade 10](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The Director, Business Analytics and Insights is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 #### Responsibilities
 

@@ -34,7 +34,6 @@ Anyone can create or edit a job description, but generally it is the responsibil
 
    - The level is common in the market based on survey data.
    - All components of the job description are populated.
-   - A [benchmark](/handbook/total-rewards/compensation/compensation-calculator/#new-benchmark) is set to add to the Compensation Calculator.
    - A Job Title is created within Workday.
 
 1. To create more visibility for the Merge Request, send a note to the `#job-family` slack channel
@@ -71,9 +70,9 @@ title: {add text of job description name}
 
 The {add the position title} reports to the {add the reporting position and link to the job description or heading (if on the same page)}.
 
-#### {add Level} Job Grade
+#### {add Level} Job Level
 
-The {add the role name} is a [grade #]({{%/* ref "compensation-calculator#gitlab-job-grades" */%}}).
+The {add the role name} is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 #### {add Level} Responsibilities
 
@@ -91,9 +90,9 @@ The {add the role name} is a [grade #]({{%/* ref "compensation-calculator#gitlab
 
 The {add the position title} reports to the {add the reporting position and link to the job description or heading (if on the same page)}.
 
-#### {add Level} Job Grade
+#### {add Level} Job Level
 
-The {add the role name} is a [grade #]({{</* ref "compensation-calculator#gitlab-job-grades" */>}}).
+The {add the role name} is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 #### {add Level} Responsibilities
 
@@ -183,9 +182,9 @@ title: {add text of job description name}
 
 {add brief description of the role} The {add the position title} reports to the {add the reporting position and link to the job description or heading (if on the same page).}.
 
-### Job Grade
+### Job Level
 
-The {add role name} is a [grade #]({{%/* ref "compensation-calculator#gitlab-job-grades" */%}}).
+The {add role name} is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 ### Responsibilities
 
@@ -217,9 +216,9 @@ Additional details about our process can be found on our [hiring page](/handbook
 
 {add brief description of the role} The {add the position title} reports to the {add the reporting position and link to the job description or heading (if on the same page).}.
 
-### Job Grade
+### Job Level
 
-The {add role name} is a [grade #]({{</* ref "compensation-calculator#gitlab-job-grades" */>}}).
+The {add role name} is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 ### Responsibilities
 
@@ -326,7 +325,7 @@ We have a CI job that checks job descriptions for hard requirements:
   - every role must have `Ability to use GitLab` as a bullet point.
 - Responsibilities
 - Performance Indicators
-- [Job Grades](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades)
+- [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618)
 - Hiring Process
 - Inclusive Language Check
 

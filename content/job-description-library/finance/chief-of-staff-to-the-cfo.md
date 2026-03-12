@@ -6,9 +6,9 @@ title: "Chief of Staff to the CFO"
 
 The Chief of Staff to the CFO reports to the Chief Financial Officer
 
-#### Chief of Staff to the CFO Job Grade
+#### Chief of Staff to the CFO Job Level
 
-The Chief of Staff to the CFO can be a [grade 11 or a grade 12](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades)
+The Chief of Staff to the CFO is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 ## Role
 

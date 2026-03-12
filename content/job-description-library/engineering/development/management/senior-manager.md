@@ -55,9 +55,9 @@ with fullstack teams (frontend, backend, and fullstack engineers), and/or Engine
 - Working knowledge of Ruby on Rails and/or Golang
 - Domain knowledge relevant to the product stage in which you are looking to join (for example someone with CI/CD experience applying for the Verify and Release team)
 
-## Job Grade
+## Job Level
 
-The Senior Engineering Manager is a [grade 9](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The Senior Engineering Manager is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 ## Performance Indicators
 

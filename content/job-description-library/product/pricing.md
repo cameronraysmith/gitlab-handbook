@@ -55,9 +55,9 @@ The Pricing Analyst reports to the [Director of Pricing](/job-description-librar
 - Nice to have: Experience with pricing research and a basic understanding of common pricing research techniques
 - Nice to have: Understand market research and have experience with survey design and analysis
 
-#### Pricing Analyst Job Grade
+#### Pricing Analyst Job Level
 
-The Pricing Analyst is a [grade 6](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The Pricing Analyst is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 #### Pricing Analyst Hiring Process
 
@@ -74,9 +74,9 @@ Additional details about our process can be found on our [hiring page](/handbook
 
 The Senior Pricing Analyst role reports to the [Director of Pricing](#director-of-pricing).
 
-#### Senior Pricing Analyst Job Grade
+#### Senior Pricing Analyst Job Level
 
-The Senior Pricing Analyst is a [grade 7](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The Senior Pricing Analyst is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 #### Senior Pricing Analyst Requirements
 
@@ -105,9 +105,9 @@ The Senior Pricing Manager brings pricing and packaging domain expertise, contri
 - Comfortable working in an environment of ambiguity, driving towards clarity to achieve results
 - Successful track record of maintaining alignment across key cross functional stakeholders
 
-#### Senior Pricing Manager Job Grade
+#### Senior Pricing Manager Job Level
 
-The Senior Pricing Manager is a [grade 8](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The Senior Pricing Manager is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 #### Senior Pricing Manager Hiring Process
 
@@ -142,9 +142,9 @@ The Principal Pricing Manager role builds upon the Senior Pricing Manager role b
 - Demonstrated ability to drive complex cross-functional pricing & packaging decisions
 - Previous experience using customer/market segmentation techniques to effectively map pricing packages to user personas, buyer personas, and/or market segments
 
-#### Principal Pricing Manager Job Grade
+#### Principal Pricing Manager Job Level
 
-The Principal Pricing Manager is a [grade 9](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The Principal Pricing Manager is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 #### Principal Pricing Manager Hiring Process
 
@@ -184,9 +184,9 @@ The Director of Pricing reports to the [VP of Product Monetization](/job-descrip
 - Expertise in quantitative and qualitative customer validation techniques, including surveys & customer interviewing to test customer segmentation, value metrics, pricing models, etc.
 - Previous experience using customer/market segmentation techniques to effectively map pricing packages to user personas, buyer personas, and/or market segments
 
-#### Director of Pricing Job Grade
+#### Director of Pricing Job Level
 
-The Director of Pricing is a [grade 10](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The Director of Pricing is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 #### Director of Pricing Hiring Process
 

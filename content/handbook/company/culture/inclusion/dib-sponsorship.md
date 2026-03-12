@@ -68,7 +68,7 @@ The Executive Sponsorship Advocates are nominated senior leaders by the E-Group 
 
 **A sponsor at GitLab is:**
 
-- A Senior Leader at a minimum [job grade 10+](/handbook/total-rewards/compensation/compensation-calculator/#job-grades) and is not the sponsees direct manager.
+- A Senior Leader and is not the sponsees direct manager.
   - The senior leader should be a People Manager or Manager of Managers
 - Must have been at GitLab for 6+ months
 - Be able to commit to the defined duration of the sponsorship program which will include
@@ -207,7 +207,7 @@ Once sign ups are complete, it is important to provide training to the Sponsors 
 
 Once sign up has closed for the Sponsees, matching can begin. You should utilize the answers in the sign up form to match sponsees and sponsors appropriately. Other considerations include:
 
-- The sponsor should be two job grade above the sponsee
+- The sponsor should be two job level above the sponsee
 - The sponsor should not be in the direct hierarchy of the sponsor
 - Utilize the sign up form to match similar goals and experiences for the sponsee sponsor pairing
 

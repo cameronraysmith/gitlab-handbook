@@ -34,9 +34,9 @@ The VP, Developer Relations and Community is responsible for engaging our commun
 - Ability to learn and use GitLab
 - Last but not least, and actually most importantly - you share our values, and work in accordance with those values.
 
-## Job Grade
+## Job Level
 
-The VP, Developer Relations and Commmunity is a [grade 12](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The VP, Developer Relations and Commmunity is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 ## Career Ladder
 

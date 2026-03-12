@@ -44,9 +44,9 @@ At GitLab, UX Researchers collaborate with our Product Designers, Product Manage
 
 The UX Researcher (Intermediate) reports to the Director of User Experience Research.
 
-#### Intermediate Job Grade
+#### Intermediate Job Level
 
-The UX Researcher (Intermediate) is a [grade 6](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The UX Researcher (Intermediate) is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 #### Intermediate Responsibilities
 
@@ -80,9 +80,9 @@ The UX Researcher (Intermediate) is a [grade 6](/handbook/total-rewards/compensa
 
 The Senior UX Researcher reports to the Director of User Experience Research.
 
-#### Senior Job Grade
+#### Senior Job Level
 
-The Senior UX Researcher is a [grade 7](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The Senior UX Researcher is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 #### Senior Responsibilities
 
@@ -110,9 +110,9 @@ The Intermediate responsibilities, plus the responsibilities below:
 
 The Staff UX Researcher reports to the Director of User Experience Research.
 
-#### Staff Job Grade
+#### Staff Job Level
 
-The Staff UX Researcher is a [grade 8](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The Staff UX Researcher is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 #### Staff Responsibilities
 
@@ -150,9 +150,9 @@ The Senior responsibilities, plus the responsibilities below:
 
 The Principal UX Researcher reports to the Director of User Experience Research.
 
-#### Principal Job Grade
+#### Principal Job Level
 
-The Principal UX Researcher is a [grade 9](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The Principal UX Researcher is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 #### Principal Responsibilities
 

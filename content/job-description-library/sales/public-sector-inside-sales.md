@@ -8,9 +8,9 @@ title: "Public Sector Inside Sales"
 
 The Public Sector Insides Sales Representative reports intot the Manager, Public Sector Inside Sales, Senior Manager, Public Sector Inside Sales or a Federal Sales Director.
 
-#### Public Sector Inside Sales Representative Job Grade
+#### Public Sector Inside Sales Representative Job Level
 
-The Public Sector Inside Sales Representative is a [grade 6](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The Public Sector Inside Sales Representative is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 #### Public Sector Inside Sales Representative Responsibilities
 
@@ -43,9 +43,9 @@ The Public Sector Inside Sales Representative is a [grade 6](/handbook/total-rew
 
 The Senior Public Sector Insides Sales Representative reports intot the Manager, Public Sector Sales, Senior Manager, Public Sector Sales or a Federal Sales Director.
 
-#### Senior Inside Sales Representative Job Grade
+#### Senior Inside Sales Representative Job Level
 
-The Senior Inside Sales Representative is a [grade 7](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The Senior Inside Sales Representative is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 #### Senior Public Sector Inside Sales Representative Responsibilities
 
@@ -62,9 +62,9 @@ The Senior Inside Sales Representative is a [grade 7](/handbook/total-rewards/co
 
 The Manager, Public Sector Insides Sales reports to a Federal Sales Director.
 
-#### Manager, Public Sector Insides Sales Job Grade
+#### Manager, Public Sector Insides Sales Job Level
 
-The Manager, Public Sector Inside Sales is a [grade 9](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades)
+The Manager, Public Sector Inside Sales is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 #### Manager, Public Sector Insides Sales Responsibilities
 
@@ -84,9 +84,9 @@ The Manager, Public Sector Inside Sales is a [grade 9](/handbook/total-rewards/c
 
 The Manager, Public Sector Insides Sales reports to a Federal Sales Director.
 
-#### Senior Manager, Public Sector Inside Sales Job Grade
+#### Senior Manager, Public Sector Inside Sales Job Level
 
-The Public Sector Senior Inside Sales Manager, is a [grade 9](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades)
+The Public Sector Senior Inside Sales Manager, is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 #### Senior Manager, Public Sector Inside Sales Responsibilities
 

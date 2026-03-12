@@ -6,9 +6,9 @@ The Director, Digital Success is responsible for defining, leading, and tracking
 
 The Director, Digital Success reports to the [Director Customer Success Operations](/job-description-library/sales/director-customer-operations/).
 
-## Job Grade
+## Job Level
 
-The Director, Digital Success is a [grade 10](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades)
+The Director, Digital Success is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 ## Responsibilities
 

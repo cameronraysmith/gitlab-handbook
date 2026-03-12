@@ -4,9 +4,9 @@ title: "Commercial Account Executive Job Family"
 ---
 ## Commercial Account Executive - Mid-Market
 
-### Job Grade
+### Job Level
 
-The Commercial Account Executive- Mid-Market is a [grade 7](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The Commercial Account Executive- Mid-Market is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 ## Responsibilities
 
@@ -44,9 +44,9 @@ The Commercial Account Executive- Mid-Market is a [grade 7](/handbook/total-rewa
 
 The Senior Commercial Account Executive - Mid-Market role extends the Commercial Account Executive - Mid-Market role outlined above.
 
-### Job Grade
+### Job Level
 
-The Senior Commercial Account Executive- Mid-Market is a [grade 7](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The Senior Commercial Account Executive- Mid-Market is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 ### Responsibilities
 
@@ -66,7 +66,7 @@ The Senior Commercial Account Executive- Mid-Market is a [grade 7](/handbook/tot
 
 ## Commercial Account Executive - Named
 
-The Commercial Account Executive- Named is a [grade 7](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The Commercial Account Executive- Named is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 ### Responsibilities
 
@@ -103,7 +103,7 @@ The Commercial Account Executive- Named is a [grade 7](/handbook/total-rewards/c
 
 The Senior Commercial Account Executive - Named role extends the Commercial Account Executive - Named role outlined above.
 
-The Senior Commercial Account Executive- Named is a [grade 7](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The Senior Commercial Account Executive- Named is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 ### Responsibilities
 

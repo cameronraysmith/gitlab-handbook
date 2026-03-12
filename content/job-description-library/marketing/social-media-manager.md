@@ -53,9 +53,9 @@ Everything is public by default, including our typos, bad takes, and iterations.
 
 ### Social Media Manager
 
-#### Job Grade
+#### Job Level
 
-The Social Media Manager is a [grade 6](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades) role.
+The Social Media Manager is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 #### Responsibilities
 
@@ -82,9 +82,9 @@ The Social Media Manager is a [grade 6](/handbook/total-rewards/compensation/com
 
 ### Senior Social Media Manager
 
-#### Job Grade
+#### Job Level
 
-The Senior Social Media Manager is a [grade 7](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades) role.
+The Senior Social Media Manager is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 #### Responsibilities
 
@@ -124,9 +124,9 @@ This Staff Social Media Manager role bridges the gap between two functional area
 
 Staff Social Media Managers on the Social Media team are prolific and creative social media strategists with experience in digital marketing and customer journey marketing. They define GitLab's social media marketing strategy and create full-funnel campaign strategies that intersect areas of paid media, content, and sales. They own the delivery and results of associated Social Media deliverables and OKRs and the social media customer journey. They are focused on improving campaign results, productivity, operational efficiency, brand reputation and influencing customer decision making. They collaborate across digital marketing, sales, and content marketing, bridging more traditional organic social media efforts with integrated campaigns and digital marketing.
 
-#### Job Grade
+#### Job Level
 
-The Staff Social Media Manager is a [grade 8](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades) individual contributor role.
+The Staff Social Media Manager is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 #### Responsibilities
 
@@ -149,9 +149,9 @@ The Staff Social Media Manager is a [grade 8](/handbook/total-rewards/compensati
 
 ### Principal Social Media Manager
 
-#### Job Grade
+#### Job Level
 
-The Principal Social Media Manager is a [grade 9](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades) individual contributor role.
+The Principal Social Media Manager is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 #### Responsibilities
 
@@ -177,9 +177,9 @@ Adding "Manager," to the front of the job title indicates that this role is a pr
 
 Managers in the Social Media team are prolific and creative social media strategists. They define GitLab's social media strategy and manage a world-class team to expand GitLab's influence, awareness, subscribers, and leads. They own the delivery and results of Social Media deliverables and OKRs. They are focused on improving results, productivity, and operational efficiency. They must also collaborate across departments to accomplish collective goals.
 
-#### Job Grade
+#### Job Level
 
-The Manager, Social Media is a [grade 8](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades) role.
+The Manager, Social Media is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 #### Responsibilities
 
@@ -208,9 +208,9 @@ Adding "Manager," to the front of the job title indicates that this role is a pr
 
 Senior Managers in the Social Media team take their role as a people manager and social media expert to the next level. They lead with data and influence. Senior Managers need to balance the "social" and the "media" of social media. They don't just define GitLab's social media strategy, Senior Managers bring their personal philosophies and practices to teach everyone else on the team.
 
-#### Job Grade
+#### Job Level
 
-The Senior Manager, Social Media is a [grade 9](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades) role.
+The Senior Manager, Social Media is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 #### Responsibilities
 
@@ -230,9 +230,9 @@ The Senior Manager, Social Media is a [grade 9](/handbook/total-rewards/compensa
 
 ### Director, Global Social Media
 
-#### Job Grade
+#### Job Level
 
-The Director, Global Social Media is a [grade 10](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades) role.
+The Director, Global Social Media is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 - Defines and owns the global social media strategy and execution
 - Point of contact for all crises, incidents, and other emergencies
@@ -255,9 +255,9 @@ The Director, Global Social Media is a [grade 10](/handbook/total-rewards/compen
 
 #### Career Ladder
 
-- Individual contributor roles within Social Media will move from one job grade to the next for career advancement
+- Individual contributor roles within Social Media will move from one job level to the next for career advancement
 - Staff and Principal Social Media Managers may shift toward team leadership or people management by moving to a grade 8 or grade 9 people manager role
-- People leadership roles will move from one job grade to the next for career advancement
+- People leadership roles will move from one job level to the next for career advancement
 
 ## Hiring Process
 

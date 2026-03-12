@@ -8,9 +8,9 @@ Technical Writing Managers, part of the UX department at GitLab, support their t
 
 The Technical Writing Manager reports to a Senior Manager or Director of Technical Writing. A team of Technical Writers report to the Technical Writing Manager.
 
-### Job Grade
+### Job Level
 
-The Technical Writing Manager is a [grade 8](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The Technical Writing Manager is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 ### Responsibilities
 
@@ -51,9 +51,9 @@ The Technical Writing Manager is a [grade 8](/handbook/total-rewards/compensatio
 
 The Senior Manager of Technical Writing reports to the Director, Technical Writing. Technical Writing Managers can report to the Senior Manager of Technical Writing.
 
-### Job Grade
+### Job Level
 
-The Senior Manager, Technical Writing is a [grade 9](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The Senior Manager, Technical Writing is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 ### Responsibilities
 
@@ -101,9 +101,9 @@ View [UX Department Performance Indicators](/handbook/product/ux/performance-ind
 
 The Director of Technical Writing reports to the VP of UX. Technical Writing Managers, Senior Technical Writing Managers, and Full Stack Engineers, Technical Writing report to the Director of Technical Writing.
 
-### Job Grade
+### Job Level
 
-The Director, Technical Writing is a [grade 10](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The Director, Technical Writing is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 ### Responsibilities
 

@@ -5,9 +5,9 @@ RoleName: "Senior Manager Sales Systems"
 
 ## Manager, Sales Systems
 
-### Job Grade
+### Job Level
 
-The Manager, Sales Systems is a [grade 8](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The Manager, Sales Systems is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 ### Responsibilities
 
@@ -38,9 +38,9 @@ The Manager, Sales Systems is a [grade 8](/handbook/total-rewards/compensation/c
 
 ## Senior Manager, Sales Systems
 
-### Job Grade
+### Job Level
 
-The Senior Manager, Sales Systems is a [grade 9](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The Senior Manager, Sales Systems is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 ### Responsibilities
 
@@ -75,9 +75,9 @@ The Senior Manager, Sales Systems is a [grade 9](/handbook/total-rewards/compens
 
 The Director of Sales Systems reports to the Senior Director of Sales Systems  and leads a team of business system architects, engineers and administrators to deliver scalable and low friction solutions to the Go-To-Market teams. The Director has the ability to unpack complicated strategic problems and add iterative solutions to the Sales Systems roadmap, executing on delivery. The Director is a leader and mentor, capable of building and sustaining a high performing team as well as aligning with executives and project stakeholders.
 
-### Job Grade
+### Job Level
 
-The Director, Sales Systems is a [grade 10](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The Director, Sales Systems is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 ### Responsibilities
 
@@ -108,9 +108,9 @@ The Director, Sales Systems is a [grade 10](/handbook/total-rewards/compensation
 
 ## Senior Director, Sales Systems
 
-### Job Grade
+### Job Level
 
-The Senior Director, Sales Systems is a [grade 11](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The Senior Director, Sales Systems is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 ### Responsibilities
 

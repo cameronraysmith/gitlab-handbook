@@ -9,9 +9,9 @@ The Technical Accounting Role deeply understands GAAP accounting principles and 
 
 ### Manager, Technical Accounting
 
-#### Job Grade
+#### Job Level
 
-The Technical Accounting Manager is a [grade 8](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The Technical Accounting Manager is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 #### Responsibilities
 
@@ -40,9 +40,9 @@ The Technical Accounting Manager is a [grade 8](/handbook/total-rewards/compensa
 
 ### Director, Technical Accounting
 
-#### Job Grade
+#### Job Level
 
-The Director, Technical Accounting is a [grade 10](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The Director, Technical Accounting is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 #### Responsibilities
 
@@ -81,9 +81,9 @@ Candidates for this position can expect the hiring process to follow the order b
 
 ### Senior Director, Technical Accounting
 
-#### Job Grade
+#### Job Level
 
-The Senior Director, Technical Accounting is a [grade 11](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The Senior Director, Technical Accounting is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 #### Responsibilities
 

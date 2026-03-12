@@ -6,7 +6,7 @@ This is a key leadership position on the Chief Marketing & Strategy Officer's (C
 
 ## Levels
 
-The Chief of Staff to the Chief Marketing & Strategy Officer is a [Level 10](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The Chief of Staff to the Chief Marketing & Strategy Officer is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 ## Responsibilities
 

@@ -8,7 +8,7 @@ The Data Architect job family is focused on designing and governing the enterpri
 
 ## Data Architect
 
-### Job Grade
+### Job Level
 
 The Data Architect is a grade 6 and reports to the Director, Data Platform.
 
@@ -43,7 +43,7 @@ The Data Architect is a grade 6 and reports to the Director, Data Platform.
 
 ## Senior Data Architect
 
-### Job Grade
+### Job Level
 
 The Senior Data Architect is a grade 7 and reports to the Director, Data Platform.
 
@@ -78,7 +78,7 @@ Extends the Data Architect responsibilities:
 
 ## Staff Data Architect
 
-### Job Grade
+### Job Level
 
 The Staff Data Architect is a grade 8 and reports to the Director, Data Platform.
 
@@ -116,9 +116,9 @@ Extends the Senior Data Architect responsibilities:
 
 ## Principal Data Architect
 
-### Job Grade
+### Job Level
 
-The Principal Data Architect is a grade 9 and reports to the Director, Data Platform.
+The Principal Data Architect is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource and reports to the Director, Data Platform.
 
 ### Responsibilities
 
@@ -152,9 +152,9 @@ Extends the Staff Data Architect responsibilities:
 
 ## Distinguished Data Architect
 
-### Job Grade
+### Job Level
 
-The Distinguished Data Architect is a grade 10 and reports to the Director, Data Platform.
+The Distinguished Data Architect is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource and reports to the Director, Data Platform.
 
 ### Responsibilities
 

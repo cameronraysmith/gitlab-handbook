@@ -34,9 +34,9 @@ At GitLab, Illustrators collaborate closely with the Brand Design team to elevat
 
 ### Associate Illustrator
 
-#### Job Grade
+#### Job Level
 
-The Associate Illustrator is a [grade 5](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The Associate Illustrator is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 #### Responsibilities
 
@@ -51,9 +51,9 @@ The Associate Illustrator is a [grade 5](/handbook/total-rewards/compensation/co
 
 ### Intermediate Illustrator
 
-#### Job Grade
+#### Job Level
 
-The Intermediate Illustrator is a [grade 6](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The Intermediate Illustrator is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 #### Responsibilities
 
@@ -68,9 +68,9 @@ The Intermediate Illustrator is a [grade 6](/handbook/total-rewards/compensation
 
 ### Senior Illustrator
 
-#### Job Grade
+#### Job Level
 
-The Senior Illustrator is a [grade 7](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The Senior Illustrator is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 #### Responsibilities
 

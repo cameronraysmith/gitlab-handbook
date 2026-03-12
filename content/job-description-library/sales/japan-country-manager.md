@@ -9,9 +9,9 @@ We're looking for an experienced leader to lead GitLab's Enterprise go to market
 
 If you have an action mindset and are excited by the idea of quickly scaling a rapidly growing region, this is a rare opportunity to join a bold, fast-moving, transparent, values-driven leadership team and company while engaging with some of the best partners in the world.
 
-## Job Grade
+## Job Level
 
-The Country Manager is a [grade 11](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The Country Manager is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 ## Responsibiltiies
 

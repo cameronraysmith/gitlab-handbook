@@ -12,9 +12,9 @@ The Revenue Global Process Owner (GPO) Team at GitLab forms part of the Revenue 
 
 The Revenue Analyst, GPO role will utilize their technical knowledge and expertise to support GitLab's systems and processes within the Revenue space. The Revenue Analyst, GPO will report to the Manager, Revenue GPO or above.
 
-#### Revenue Analyst, GPO Job Grade
+#### Revenue Analyst, GPO Job Level
 
-The Revenue Analyst, Revenue GPO is a [grade 6](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The Revenue Analyst, Revenue GPO is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 #### Revenue Analyst, GPO Responsibilities
 
@@ -44,9 +44,9 @@ The Revenue Analyst, Revenue GPO is a [grade 6](/handbook/total-rewards/compensa
 
 The Senior Revenue Analyst, GPO role will be a technical and subject matter expert as well as a key contributor to the support of GitLab's systems and processes within the Revenue space. The Senior Revenue Analyst, GPO will report to the Manager, Revenue GPO or above.
 
-#### Senior Revenue Analyst, GPO Job Grade
+#### Senior Revenue Analyst, GPO Job Level
 
-The Senior Revenue Analyst, GPO is a [grade 7](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The Senior Revenue Analyst, GPO is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 #### Senior Revenue Analyst, GPO Responsibilities
 
@@ -79,9 +79,9 @@ The Senior Revenue Analyst, GPO is a [grade 7](/handbook/total-rewards/compensat
 
 The Manager, Revenue GPO role will manage the Revenue GPO Team on a day to day basis while utilizing their extensive technical knowledge and subject matter expertise to support GitLab's systems and processes within the Revenue space. The Manager, Revenue GPO will report to the Senior Manager, Revenue GPO or above.
 
-#### Manager, Revenue GPO Job Grade
+#### Manager, Revenue GPO Job Level
 
-The Manager, Revenue GPO is a [grade 8](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The Manager, Revenue GPO is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 #### Manager, Revenue GPO Responsibilities
 
@@ -115,9 +115,9 @@ The Manager, Revenue GPO is a [grade 8](/handbook/total-rewards/compensation/com
 
 The Senior Manager, Revenue GPO role will take the leading and strategic role in managing the Revenue GPO Team while utilizing their extensive technical knowledge and subject matter expertise to support GitLab's systems and processes within the Revenue space. The Senior Manager, Revenue GPO will report to the Director, Revenue Accounting or above.
 
-#### Senior Manager, Revenue GPO Job Grade
+#### Senior Manager, Revenue GPO Job Level
 
-The Senior Manager, Revenue GPO is a [grade 9](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The Senior Manager, Revenue GPO is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 #### Senior Manager, Revenue GPO Responsibilities
 

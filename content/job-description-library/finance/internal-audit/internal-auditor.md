@@ -5,9 +5,9 @@ description: The Internal Auditor is responsible for assisting the Internal Audi
 
 The Internal Auditor reports to the Director of Audit.
 
-### Job Grade
+### Job Level
 
-The Internal Auditor is a [grade 6](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The Internal Auditor is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 ### Responsibilities
 

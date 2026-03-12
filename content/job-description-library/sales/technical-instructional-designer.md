@@ -46,9 +46,9 @@ The Technical Instructional Designer is responsible for designing and developing
 
 The Technical Instructional Designer (Intermediate) reports to the [Manager, Technical Instructional Designers](#manager-technical-instructional-designers).
 
-#### Job Grade
+#### Job Level
 
-The Technical Instructional Designer (Intermediate) is a [grade 6](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The Technical Instructional Designer (Intermediate) is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 #### Intermediate Responsibilities
 
@@ -62,9 +62,9 @@ The Technical Instructional Designer (Intermediate) is a [grade 6](/handbook/tot
 
 The Senior Technical Instructional Designer reports to the [Manager, Technical Instructional Designers](#manager-technical-instructional-designers).
 
-#### Job Grade
+#### Job Level
 
-The Senior Technical Instructional Designer is a [grade 7](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The Senior Technical Instructional Designer is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 #### Senior Technical Instructional Designer Responsibilities
 
@@ -86,9 +86,9 @@ The Senior Technical Instructional Designer is a [grade 7](/handbook/total-rewar
 
 The Manager, Technical Instructional Designers reports to the [Senior Director, Digital Success](/job-description-library/sales/director-customer-programs/).
 
-#### Job Grade
+#### Job Level
 
-The Manager, Technical Instructional Designers is a [grade 8](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The Manager, Technical Instructional Designers is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 #### Manager, Technical Instructional Designers Responsibilities
 

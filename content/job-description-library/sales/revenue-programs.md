@@ -26,17 +26,17 @@ The Revenue Programs job family is responsible for developing and executing effe
 - Bachelor or University Degree, or relevant work experiences
 - Over achievement in a quota-carrying sales role preferred
 
-## Job Grades
+## Job Levels
 
-Read more about GitLab [Job Grades](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+Read more about GitLab [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618).
 
 ### Revenue Programs Specialist (Intermediate)
 
 The Revenue Programs Specialist (Intermediate) reports to the Manager, Revenue Programs or Senior Manager, Revenue Programs.
 
-#### Revenue Programs Specialist (Intermediate) Job Grade
+#### Revenue Programs Specialist (Intermediate) Job Level
 
-The Revenue Programs Specialist (Intermediate) role is a [grade 6](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The Revenue Programs Specialist (Intermediate) role is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 #### Revenue Programs Specialist (Intermediate) Responsibilities
 
@@ -55,9 +55,9 @@ The Revenue Programs Specialist (Intermediate) role is a [grade 6](/handbook/tot
 
 The Senior Revenue Programs Specialist reports to the Manager, Revenue Programs or Senior Manager, Revenue Programs.
 
-#### Senior Revenue Programs Specialist Job Grade
+#### Senior Revenue Programs Specialist Job Level
 
-The Senior Revenue Programs Specialist role is a [grade 7](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The Senior Revenue Programs Specialist role is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 #### Senior Revenue Programs Specialist Responsibilities
 
@@ -84,9 +84,9 @@ The Senior Revenue Programs Specialist role is a [grade 7](/handbook/total-rewar
 
 The Revenue Programs Manager reports to the Director of Sales Strategy.
 
-#### Revenue Programs Manager Job Grade
+#### Revenue Programs Manager Job Level
 
-The Revenue Programs Manager role is a [grade 8](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The Revenue Programs Manager role is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 #### Revenue Programs Manager Responsibilities
 
@@ -118,9 +118,9 @@ The Revenue Programs Manager role is a [grade 8](/handbook/total-rewards/compens
 
 The Senior Manager, Revenue Programs reports to the Director of Sales Strategy.
 
-#### Senior Manager, Revenue Programs Job Grade
+#### Senior Manager, Revenue Programs Job Level
 
-The Senior Manager, Revenue Programs role is a [grade 9](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The Senior Manager, Revenue Programs role is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 #### Senior Manager, Revenue Programs Responsibilities
 
@@ -156,9 +156,9 @@ The Senior Manager, Revenue Programs role is a [grade 9](/handbook/total-rewards
 
 The Director, Revenue Programs reports to the Senior Director of Sales Strategy and Analytics.
 
-#### Director, Revenue Programs Job Grade
+#### Director, Revenue Programs Job Level
 
-The Director, Revenue Programs role is a [grade 10](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The Director, Revenue Programs role is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 #### Director, Revenue Programs Responsibilities
 

@@ -10,9 +10,9 @@ title: "Talent Brand and Talent Acquisition Enablement"
 
 The Talent Brand Coordinator reports to the Senior Director of Talent Acquisition.
 
-#### Talent Brand Coordinator Job Grade
+#### Talent Brand Coordinator Job Level
 
-The Talent Brand Coordinator is a [grade 5](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The Talent Brand Coordinator is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 #### Talent Brand Coordinator Responsibilities
 
@@ -40,9 +40,9 @@ The Talent Brand Coordinator is a [grade 5](/handbook/total-rewards/compensation
 
 The Talent Brand Program Manager reports to the Senior Director of Talent Acquisition.
 
-#### Talent Brand Program Manager Job Grade
+#### Talent Brand Program Manager Job Level
 
-The Talent Brand Program Manager is a [grade 6](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The Talent Brand Program Manager is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 #### Talent Brand Program Manager Responsibilities
 
@@ -75,9 +75,9 @@ The Talent Brand Program Manager is a [grade 6](/handbook/total-rewards/compensa
 
 The Senior Talent Brand Program Manager reports to the Senior Director of Talent Acquisition.
 
-#### Senior Talent Brand Program Manager Job Grade
+#### Senior Talent Brand Program Manager Job Level
 
-The Senior Talent Brand Program Manager is a [grade 7](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The Senior Talent Brand Program Manager is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 #### Senior Talent Brand Program Manager Responsibilities
 
@@ -117,9 +117,9 @@ The Senior Talent Brand Program Manager is a [grade 7](/handbook/total-rewards/c
 
 The Program Manager, Enablement reports to the Senior Manager, Global Enablement.
 
-#### Program Manager, Enablement Job Grade
+#### Program Manager, Enablement Job Level
 
-The Progam Manager, Enablement is a [grade 6](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The Progam Manager, Enablement is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 #### Program Manager, Enablement Responsibilities
 
@@ -151,9 +151,9 @@ The Progam Manager, Enablement is a [grade 6](/handbook/total-rewards/compensati
 
 The Senior Program Manager, Enablement reports to the Senior Manager, Global Enablement.
 
-#### Senior Program Manager, Enablement Job Grade
+#### Senior Program Manager, Enablement Job Level
 
-The Progam Manager, Enablement is a [grade 7](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The Progam Manager, Enablement is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 #### Senior Program Manager, Enablement Responsibilities
 
@@ -186,9 +186,9 @@ The Progam Manager, Enablement is a [grade 7](/handbook/total-rewards/compensati
 
 The Manager, Global Enablement reports to the Senior Director of Talent Brand & Talent Acquisition Enablement.
 
-#### Manager, Global Enablement Job Grade
+#### Manager, Global Enablement Job Level
 
-The Manager, Recruiting Operations is a [grade 8](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The Manager, Recruiting Operations is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 #### Manager, Global Enablement Responsibilities
 
@@ -221,9 +221,9 @@ The Manager, Recruiting Operations is a [grade 8](/handbook/total-rewards/compen
 
 The Senior Manager, Global Enablement reports to the Senior Director of Talent Brand & Talent Acquisition Enablement.
 
-#### Senior Manager, Global Enablement Job Grade
+#### Senior Manager, Global Enablement Job Level
 
-The Senior Manager, Recruiting Operations is a [grade 9](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The Senior Manager, Recruiting Operations is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 #### Senior Manager, Global Enablement Responsibilities
 
@@ -267,9 +267,9 @@ The Senior Manager, Recruiting Operations is a [grade 9](/handbook/total-rewards
 
 The Director of Talent Brand & Talent Acquisition Enablement reports to the [VP of Talent Acquisition](/job-description-library/people-group/talent-acquisition-leadership/).
 
-#### Director of Talent Brand & Talent Acquisition Enablement Job Grade
+#### Director of Talent Brand & Talent Acquisition Enablement Job Level
 
-The Director Talent Brand is a [grade 10](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The Director Talent Brand is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 #### Director of Talent Brand & Talent Acquisition Enablement Responsibilities
 
@@ -315,9 +315,9 @@ environment
 
 The Senior Director of Talent Brand & Talent Acquisition Enablement reports to the [VP of Talent Acquisition](/job-description-library/people-group/talent-acquisition-leadership/).
 
-#### Senior Director of Talent Brand & Talent Acquisition Enablement Job Grade
+#### Senior Director of Talent Brand & Talent Acquisition Enablement Job Level
 
-The Senior Director Talent Brand is a [grade 11](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The Senior Director Talent Brand is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 #### Senior Director of Talent Brand & Talent Acquisition Enablement Responsibilities
 

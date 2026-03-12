@@ -130,7 +130,7 @@ On-Call rotations notified by a human:
 | ---- | ---- | ----------- | ---- | ---- |
 | **Communications Manager On Call (CMOC)** | [Communications Lead](./roles/communications-lead.html) | Staffs the Communications Manager role | All environments | Generally a member of the support team at GitLab. |
 | **Infrastructure Leadership** | n/a | Provides escalation support for high severity incidents | All environments | A Staff+ or EM in the Infrastructure, Platform department. |
-| **Infrastructure Liaison** | n/a | Communicates with executive team for S1 incidents | All environments | A [grade 10+](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades) member of Infrastructure. |
+| **Infrastructure Liaison** | n/a | Communicates with executive team for S1 incidents | All environments | A high level member of Infrastructure. |
 | **Subject Matter Expert (Tier 2 SME)**| [Incident Responder](./roles/incident-responder.html) |  Engineers with specific knowledge who can be brought in to support during incidents | GitLab.com / Dedicated | [Engineers with specific knowledge](/handbook/engineering/infrastructure-platforms/incident-management/tier2-escalations.md) |
 
 ## Role-Team Mapping

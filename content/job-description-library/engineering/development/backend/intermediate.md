@@ -53,9 +53,9 @@ Backend Engineers at GitLab work on our product. This includes both the open sou
 - [Senior](/job-description-library/engineering/backend-engineer/#senior-backend-engineer)
 - [Staff](/job-description-library/engineering/backend-engineer/#staff-backend-engineer)
 
-## Job Grade
+## Job Level
 
-The Backend Engineer is a [grade 6](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The Backend Engineer is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 ## Performance Indicators
 

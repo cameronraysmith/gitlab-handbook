@@ -31,9 +31,9 @@ The FP&A team partners with executive team members across the company to provide
 
 The FP&A Analyst reports to the [Manager, FP&A](#manager-fpa).
 
-#### FP&A Analyst (Intermediate) Job Grade
+#### FP&A Analyst (Intermediate) Job Level
 
-The FP&A Analyst is a [grade 6](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The FP&A Analyst is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 #### FP&A Analyst (Intermediate) Responsibilities
 
@@ -53,9 +53,9 @@ The FP&A Analyst is a [grade 6](/handbook/total-rewards/compensation/compensatio
 
 The FP&A Analyst reports to the [Manager, FP&A](#manager-fpa).
 
-#### Senior FP&A Analyst Job Grade
+#### Senior FP&A Analyst Job Level
 
-The Senior FP&A Analyst is a [grade 7](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The Senior FP&A Analyst is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 #### Senior FP&A Analyst Responsibilities
 
@@ -79,9 +79,9 @@ The Senior FP&A Analyst is a [grade 7](/handbook/total-rewards/compensation/comp
 
 The FP&A Manager reports to the [Manager, FP&A](#manager-fpa).
 
-#### FP&A Manager Job Grade
+#### FP&A Manager Job Level
 
-The FP&A Manager is a [grade 8](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The FP&A Manager is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 #### FP&A Manager Responsibilities
 
@@ -107,9 +107,9 @@ The FP&A Manager is a [grade 8](/handbook/total-rewards/compensation/compensatio
 
 The Manager, FP&A reports to the [Senior Manager, FP&A](#senior-manager-fpa).
 
-#### Manager, FP&A Job Grade
+#### Manager, FP&A Job Level
 
-The Manager, FP&A is a [grade 8](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The Manager, FP&A is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 #### Manager, FP&A Responsibilities
 
@@ -126,9 +126,9 @@ The Manager, FP&A is a [grade 8](/handbook/total-rewards/compensation/compensati
 
 The Senior Manager, FP&A reports to [Director, FP&A](#director-fpa).
 
-#### Senior Manager, FP&A Job Grade
+#### Senior Manager, FP&A Job Level
 
-The Senior Manager, FP&A is a [grade 9](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The Senior Manager, FP&A is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 #### Senior Manager, FP&A Responsibilities
 
@@ -151,9 +151,9 @@ The Senior Manager, FP&A is a [grade 9](/handbook/total-rewards/compensation/com
 
 The Director, FP&A reports to the [Senior Director, FP&A](#senior-director-fpa).
 
-#### Director, FP&A Job Grade
+#### Director, FP&A Job Level
 
-The Director, FP&A is a [grade 10](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The Director, FP&A is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 #### Director, FP&A Responsibilities
 
@@ -177,9 +177,9 @@ The Director, FP&A is a [grade 10](/handbook/total-rewards/compensation/compensa
 
 The Senior Director, FP&A reports to the [Vice President of Financial Planning and Analysis](/job-description-library/finance/finance/vp-finance/).
 
-#### Senior Director, FP&A Job Grade
+#### Senior Director, FP&A Job Level
 
-The Senior Director, FP&A is a [grade 11](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The Senior Director, FP&A is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 #### Senior Director, FP&A Responsibilities
 

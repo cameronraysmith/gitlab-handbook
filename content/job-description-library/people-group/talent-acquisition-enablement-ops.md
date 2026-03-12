@@ -12,9 +12,9 @@ The Talent Acquisition Enablement & Operations job family supports and optimizes
 
 The Program Manager, TA Enablement reports to the Senior Manager, TA Enablement.
 
-#### Program Manager, TA Enablement Job Grade
+#### Program Manager, TA Enablement Job Level
 
-The Progam Manager, TA Enablement is a [grade 6](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The Progam Manager, TA Enablement is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 #### Program Manager, TA Enablement Responsibilities
 
@@ -44,9 +44,9 @@ The Progam Manager, TA Enablement is a [grade 6](/handbook/total-rewards/compens
 
 The Senior Program Manager, Enablement reports to the Senior Manager, Global Enablement.
 
-#### Senior Program Manager, Global TA Enablement Job Grade
+#### Senior Program Manager, Global TA Enablement Job Level
 
-The Senior Progam Manager, Global TA Enablement is a [grade 7](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The Senior Progam Manager, Global TA Enablement is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 #### Senior Program Manager, Global TA Enablement Responsibilities
 
@@ -79,9 +79,9 @@ The Senior Progam Manager, Global TA Enablement is a [grade 7](/handbook/total-r
 
 The Manager, Global TA Enablement reports to the Senior Director of Talent Brand & Talent Acquisition Enablement.
 
-#### Manager, Global TA Enablement Job Grade
+#### Manager, Global TA Enablement Job Level
 
-The Manager, Global TA Enablement is a [grade 8](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The Manager, Global TA Enablement is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 #### Manager, Global TA Enablement Responsibilities
 
@@ -117,9 +117,9 @@ The Manager, Global TA Enablement is a [grade 8](/handbook/total-rewards/compens
 
 The Senior Manager, Global TA Enablement reports to the Senior Director of Talent Brand & Talent Acquisition Enablement.
 
-#### Senior Manager, Global TA Enablement Job Grade
+#### Senior Manager, Global TA Enablement Job Level
 
-The Senior Manager, Global TA Enablement is a [grade 9](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The Senior Manager, Global TA Enablement is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 #### Senior Manager, Global TA Enablement Responsibilities
 

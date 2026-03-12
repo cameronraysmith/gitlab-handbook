@@ -6,9 +6,9 @@ title: "Director of Multinational Tax"
 
 The Director of Multinational Tax reports to the VP Tax
 
-## Director of Multinational Tax Job Grade
+## Director of Multinational Tax Job Level
 
-The Director of Multinational Tax is a job [grade 11](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The Director of Multinational Tax is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 ## Director of Multinational Tax Responsibilities
 

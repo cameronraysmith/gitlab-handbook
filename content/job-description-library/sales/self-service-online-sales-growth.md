@@ -12,9 +12,9 @@ The Senior Analyst role is part of a team focused on transforming the way that G
 
 The Senior Analyst, Global Digital SMB reports to the Manager, Global Digital SMB.
 
-### Job Grade
+### Job Level
 
-The Senior Analyst, Global Digital SMB is a [grade 7](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The Senior Analyst, Global Digital SMB is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 ### Responsibilities
 
@@ -45,9 +45,9 @@ The Senior Analyst, Global Digital SMB is a [grade 7](/handbook/total-rewards/co
 
 ## Manager, Global Digital SMB Monetization
 
-### Job Grade
+### Job Level
 
-The Manager, Global Digital SMB Monetization is a [grade 8](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The Manager, Global Digital SMB Monetization is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 ### Responsibilities
 
@@ -75,9 +75,9 @@ The Manager, Global Digital SMB Monetization is a [grade 8](/handbook/total-rewa
 
 ## Manager, Global Digital SMB
 
-### Job Grade
+### Job Level
 
-The Manager, Global Digital SMB is a [grade 8](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The Manager, Global Digital SMB is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 ### Responsibilities
 
@@ -107,9 +107,9 @@ The Manager, Global Digital SMB is a [grade 8](/handbook/total-rewards/compensat
 
 ## Senior Manager, Global Digital SMB
 
-### Job Grade
+### Job Level
 
-The Senior Manager, Global Digital SMB is a [grade 9](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The Senior Manager, Global Digital SMB is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 ### Responsibilities
 
@@ -130,9 +130,9 @@ The Senior Manager, Global Digital SMB is a [grade 9](/handbook/total-rewards/co
 
 ## Director, Global Digital SMB
 
-### Job Grade
+### Job Level
 
-The Director, Global Digital SMB is a [grade 10](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The Director, Global Digital SMB is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 ### Responsibilities
 
@@ -154,9 +154,9 @@ The Director, Global Digital SMB is a [grade 10](/handbook/total-rewards/compens
 
 ## Senior Director, Global Digital SMB
 
-### Job Grade
+### Job Level
 
-The Senior Director, Global Digital SMB is a [grade 11](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The Senior Director, Global Digital SMB is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 ### Responsibilities
 

@@ -5,15 +5,15 @@ title: Manager of Professional Services
 
 The Professional Services leadership contributes to and executes the strategic vision leading service delivery for GitLab's Professional Services Organization. Reporting to the Vice President of Customer Success, the VP is responsible for developing strategies and operations to deliver best-in-class services (i.e., consulting and implementation) to help customers accelerate their DevSecOps transformation. The leadership team work to build and scale a services business, in a bold, fast-moving, transparent and values-led organization to enable customer and company success.
 
-### Job Grades
+### Job Levels
 
 | Title | Grade |
 |---|---|
-| [Regional Manager, Professional Services](#regional-manager-professional-services) | [Grade 9](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades) |
-| [Senior Regional Manager, Professional Services](#senior-regional-manager-professional-services) | [Grade 9](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades) |
-| [Director, Professional Services](#director-of-professional-services) | [Grade 10](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades) |
-| [Senior Director, Professional Services](#senior-director-of-professional-services) | [Grade 11](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades) |
-| [Vice President, Professional Services](#vice-president-of-professional-services) | [Grade 12](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades) |
+| [Regional Manager, Professional Services](#regional-manager-professional-services) | [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) |
+| [Senior Regional Manager, Professional Services](#senior-regional-manager-professional-services) | [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) |
+| [Director, Professional Services](#director-of-professional-services) | [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) |
+| [Senior Director, Professional Services](#senior-director-of-professional-services) | [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) |
+| [Vice President, Professional Services](#vice-president-of-professional-services) | [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) |
 
 ## Regional Manager, Professional Services
 

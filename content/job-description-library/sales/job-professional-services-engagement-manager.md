@@ -12,9 +12,9 @@ The Engagement Manager plays the critical role in helping Customers drive adopti
 
 The Professional Services Engagement Manager (Associate) reports to the Director, Engagement Management.
 
-#### Professional Services Engagement Manager (Associate) Job Grade
+#### Professional Services Engagement Manager (Associate) Job Level
 
-The Professional Services Engagement Manager (Associate) is a [grade 5](/handbook/total-rewards/compensation/compensation-calculator/#customer-success).
+The Professional Services Engagement Manager (Associate) is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 #### Professional Services Engagement Manager (Associate) Responsibilities
 
@@ -39,9 +39,9 @@ The Professional Services Engagement Manager (Associate) is a [grade 5](/handboo
 
 The Professional Services Engagement Manager (Intermediate) reports to the Director, Engagement Management.
 
-#### Professional Services Engagement Manager (Intermediate) Job Grade
+#### Professional Services Engagement Manager (Intermediate) Job Level
 
-The Professional Services Engagement Manager (Intermediate) is a [grade 6](/handbook/total-rewards/compensation/compensation-calculator/#customer-success).
+The Professional Services Engagement Manager (Intermediate) is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 #### Professional Services Engagement Manager (Intermediate) Responsibilities
 
@@ -76,9 +76,9 @@ The Professional Services Engagement Manager (Intermediate) is a [grade 6](/hand
 
 The Senior Professional Services Engagement Manager reports to the Director, Engagement Management.
 
-#### Senior Professional Services Engagement Manager Job Grade
+#### Senior Professional Services Engagement Manager Job Level
 
-The Senior Professional Services Engagement Manager is a [grade 7](/handbook/total-rewards/compensation/compensation-calculator/#customer-success).
+The Senior Professional Services Engagement Manager is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 #### Senior Professional Services Engagement Manager Responsibilities
 
@@ -120,9 +120,9 @@ The Senior Professional Services Engagement Manager is a [grade 7](/handbook/tot
 
 The Staff Professional Services Engagement Manager reports to the Director, Engagement Management.
 
-#### Staff Professional Services Engagement Manager Job Grade
+#### Staff Professional Services Engagement Manager Job Level
 
-The Staff Professional Services Engagement Manager is a [grade 9](/handbook/total-rewards/compensation/compensation-calculator/#customer-success).
+The Staff Professional Services Engagement Manager is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 #### Staff Professional Services Engagement Manager Responsibilities
 
@@ -172,9 +172,9 @@ The Staff Professional Services Engagement Manager is a [grade 9](/handbook/tota
 
 The Principal Professional Services Engagement Manager reports to the Director, Engagement Management.
 
-#### Principal Professional Services Engagement Manager Job Grade
+#### Principal Professional Services Engagement Manager Job Level
 
-The Principal Professional Services Engagement Manager  is a [grade 9](/handbook/total-rewards/compensation/compensation-calculator/#customer-success).
+The Principal Professional Services Engagement Manager  is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 #### Principal Professional Services Engagement Manager Responsibilities
 
@@ -233,9 +233,9 @@ The Principal Professional Services Engagement Manager  is a [grade 9](/handbook
 
 The Manager, Professional Services Engagement Management, reports to the Director, Professional Services Engagement Management.
 
-#### Manager, Professional Services Engagement Management Job Grade
+#### Manager, Professional Services Engagement Management Job Level
 
-The Manager, Professional Services Engagement Management is a [grade 9](/handbook/total-rewards/compensation/compensation-calculator/#customer-success).
+The Manager, Professional Services Engagement Management is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 #### Manager, Professional Services Engagement Management Responsibilities
 
@@ -264,9 +264,9 @@ The Manager, Professional Services Engagement Management is a [grade 9](/handboo
 
 The Senior Manager, Professional Services Engagement Management, reports to the Director, Professional Services Engagement Management
 
-#### Senior Manager, Professional Services Engagement Management Job Grade
+#### Senior Manager, Professional Services Engagement Management Job Level
 
-The Senior Manager, Professional Services Engagement Management is a [grade 9](/handbook/total-rewards/compensation/compensation-calculator/#customer-success).
+The Senior Manager, Professional Services Engagement Management is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 #### Senior Manager, Professional Services Engagement Management Responsibilities
 
@@ -296,7 +296,7 @@ The Senior Manager, Professional Services Engagement Management is a [grade 9](/
 
 The Director, Professional Services Engagement Management, reports to the VP, Professional Services
 
-The Director, Professional Services Engagement Management is a [grade 10](/handbook/total-rewards/compensation/compensation-calculator/#customer-success).
+The Director, Professional Services Engagement Management is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 #### Responsibilities
 
@@ -327,7 +327,7 @@ A Senior Director of Professional Services (Engagement Management) is responsibl
 
 The Sr. Director, Professional Services Engagement Management, reports to the VP, Professional Services
 
-The Sr. Director, Professional Services Engagement Management is a [grade 11](/handbook/total-rewards/compensation/compensation-calculator/#customer-success).
+The Sr. Director, Professional Services Engagement Management is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 #### Responsibilities
 

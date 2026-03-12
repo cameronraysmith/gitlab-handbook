@@ -9,9 +9,9 @@ summary: " "
 
 The Digital Experience Analyst Reports to [Director, Digital Experience](/job-description-library/marketing/digital-experience/#director-digital-experience)
 
-#### Digital Experience Analyst Job Grade
+#### Digital Experience Analyst Job Level
 
-The Digital Experience Analyst  (Intermediate) is a [grade 6](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The Digital Experience Analyst  (Intermediate) is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 #### Digital Experience Analyst Responsibilities
 
@@ -52,9 +52,9 @@ The Digital Experience Analyst  (Intermediate) is a [grade 6](/handbook/total-re
 
 The Digital Experience Operations Manager reports to the Director, Digital Experience.
 
-#### Digital Experience Operations Manager Job Grade
+#### Digital Experience Operations Manager Job Level
 
-The Digital Experience Operations Manager is a [grade 8](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The Digital Experience Operations Manager is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 #### Digital Experience Operations Manager Responsibilities
 
@@ -84,9 +84,9 @@ The Digital Experience Operations Manager is a [grade 8](/handbook/total-rewards
 
 The Manager, Digital Experience reports to the Director, Digital Experience.
 
-### Manager, Digital Experience Job Grade
+### Manager, Digital Experience Job Level
 
-The Manager, Digital Experience is a [grade 8](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The Manager, Digital Experience is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 #### Manager, Digital Experience Responsibilities
 
@@ -118,9 +118,9 @@ The Manager, Digital Experience is a [grade 8](/handbook/total-rewards/compensat
 
 The Senior Manager, Digital Experience reports to the Director, Digital Experience.
 
-#### Senior Manager, Digital Experience Job Grade
+#### Senior Manager, Digital Experience Job Level
 
-The Senior Manager, Digital Experience is a [grade 9](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The Senior Manager, Digital Experience is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 #### Senior Manager, Digital Experience  Responsibilities
 
@@ -143,9 +143,9 @@ The Senior Manager, Digital Experience is a [grade 9](/handbook/total-rewards/co
 
 The Director, Digital Experience reports to the VP, Integrated Marketing. The Product Manager (Marketing), Engineering Manager, and Digital Experience Operations Manager report to the Director, Digital Experience.
 
-#### Director, Digital Experience Job Grade
+#### Director, Digital Experience Job Level
 
-The Director, Digital Experience is a [grade 10](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The Director, Digital Experience is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 #### Director, Digital Experience Responsibilities
 

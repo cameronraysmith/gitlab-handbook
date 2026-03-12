@@ -13,9 +13,9 @@ In general, all IT Compliance professionals at GitLab focus on operating our sec
 
 This position reports to the Manager, IT Compliance role at GitLab.
 
-### Associate IT Compliance Engineer Job Grade
+### Associate IT Compliance Engineer Job Level
 
-The Associate IT Compliance Engineer role is a [grade 5](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The Associate IT Compliance Engineer role is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 ### Associate IT Compliance Engineer Responsibilities
 
@@ -44,9 +44,9 @@ The Associate IT Compliance Engineer role is a [grade 5](/handbook/total-rewards
 
 This position reports to the Manager, IT Compliance role at GitLab.
 
-### IT Compliance Engineer (Intermediate) Job Grade
+### IT Compliance Engineer (Intermediate) Job Level
 
-The IT Compliance role is a [grade 6](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The IT Compliance role is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 ### IT Compliance Engineer (Intermediate) Responsibilities
 
@@ -69,9 +69,9 @@ The IT Compliance role is a [grade 6](/handbook/total-rewards/compensation/compe
 
 ## Senior IT Compliance Engineer
 
-### Senior IT Compliance Engineer Job Grade
+### Senior IT Compliance Engineer Job Level
 
-The Senior IT Compliance role is a [grade 7](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The Senior IT Compliance role is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 ### Senior IT Compliance Engineer Responsibilities
 
@@ -103,9 +103,9 @@ This role includes all of the requirements above, plus:
 
 Staff level is only obtainable through career development.
 
-### Staff IT Compliance Engineer Job Grade
+### Staff IT Compliance Engineer Job Level
 
-The Staff IT Compliance role is a [grade 8](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The Staff IT Compliance role is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 ### Staff IT Compliance Engineer Responsibilities
 
@@ -136,9 +136,9 @@ This role includes all of the requirements above, plus:
 
 ## Manager, IT Compliance
 
-### Manager, IT Compliance Job Grade
+### Manager, IT Compliance Job Level
 
-The IT Compliance role is a [grade 8](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The IT Compliance role is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 ### Manager, IT Compliance Responsibilities
 

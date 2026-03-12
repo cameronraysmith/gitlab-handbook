@@ -9,9 +9,9 @@ description: Paralegal team members are responsible for supporting clients acros
 
 The Associate Paralegal reports to the Director of Legal or Senior Director of Legal.
 
-#### Associate Paralegal Job Grade
+#### Associate Paralegal Job Level
 
-The Associate Paralegal is a [grade 5](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The Associate Paralegal is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 #### Associate Paralegal Responsibilities
 
@@ -42,9 +42,9 @@ The Associate Paralegal is a [grade 5](/handbook/total-rewards/compensation/comp
 
 The Paralegal reports to the Director of Legal, or Senior Director of Legal.
 
-#### Paralegal Job Grade
+#### Paralegal Job Level
 
-The Paralegal is a [grade 6](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The Paralegal is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 #### Paralegal Responsibilities
 
@@ -60,9 +60,9 @@ The Paralegal is a [grade 6](/handbook/total-rewards/compensation/compensation-c
 
 ### Senior Paralegal
 
-#### Job Grade
+#### Job Level
 
-The Senior Paralegal is a [Grade 7](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades)
+The Senior Paralegal is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 #### Responsibilities
 
@@ -88,9 +88,9 @@ The Senior Paralegal is a [Grade 7](/handbook/total-rewards/compensation/compens
 
 ### Lead Paralegal
 
-#### Job Grade
+#### Job Level
 
-The Lead Paralegal is a [Grade 8](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades)
+The Lead Paralegal is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 #### Responsibilities
 

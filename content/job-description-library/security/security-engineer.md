@@ -58,9 +58,9 @@ The [Security Team](/handbook/security) is responsible for leading and implement
 - Good written and verbal communication skills
 - Constantly improve product security
 
-#### Job Grade
+#### Job Level
 
-The Security Engineer is a [grade 5](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The Security Engineer is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 ### Intermediate Security Engineer
 
@@ -70,9 +70,9 @@ The Security Engineer is a [grade 5](/handbook/total-rewards/compensation/compen
 - Good written and verbal communication skills
 - Constantly improve product security
 
-#### Job Grade
+#### Job Level
 
-The Security Engineer is a [grade 6](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The Security Engineer is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 ### Senior Security Engineer
 
@@ -90,9 +90,9 @@ A Senior Security Engineer may decide to pursue the [security engineering manage
 
 ---
 
-#### Job Grade
+#### Job Level
 
-The Senior Security Engineer is a [grade 7](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The Senior Security Engineer is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 ### Staff Security Engineer
 
@@ -121,9 +121,9 @@ The Staff Security Engineer role is a progression of the [Senior Security Engine
 - Possesses expert-level knowledge in their specialty field and the security technology stack
 - Demonstrates strong technical leadership, acknowledged by cross-functional peers and stakeholders
 
-#### Job Grade
+#### Job Level
 
-The Staff Security Engineer is a [grade 8](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The Staff Security Engineer is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 ### Principal Security Engineer
 
@@ -151,9 +151,9 @@ The Principal Security Engineer role is a progression of the [Staff Security Eng
 - Strong ability to adapt to evolving circumstances, technologies, and strategic priorities, while leading complex initiatives
 - Demonstrate strong conflict management abilities within high-impact initiatives
 
-#### Job Grade
+#### Job Level
 
-The Principal Security Engineer is a [grade 9](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The Principal Security Engineer is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 ### Distinguished Security Engineer
 
@@ -184,9 +184,9 @@ The Distinguished Security Engineer role is a progression of the [Principal Secu
 - Display exceptional adaptability when requirements, direction, or circumstances change
 - Exhibit exceptional conflict management skills to navigate and resolve complex and critical conflicts with far-reaching organizational impact
 
-#### Job Grade
+#### Job Level
 
-The Distinguished Security Engineer is a [grade 10](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The Distinguished Security Engineer is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 ## Staff+ Initiatives
 

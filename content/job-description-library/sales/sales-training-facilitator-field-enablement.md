@@ -33,9 +33,9 @@ As an integral member of the GitLab Sales and Customer Enablement team, our Sale
 
 ### Sales Training Facilitator (Intermediate)
 
-#### Job Grade
+#### Job Level
 
-The Sales Training Facilitator is a [grade 6](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The Sales Training Facilitator is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 #### Responsibilities
 
@@ -48,9 +48,9 @@ The Sales Training Facilitator is a [grade 6](/handbook/total-rewards/compensati
 
 ### Senior Sales Training Facilitator
 
-#### Job Grade
+#### Job Level
 
-The Senior Sales Training Facilitator is a [grade 7](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The Senior Sales Training Facilitator is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 #### Responsibilities
 

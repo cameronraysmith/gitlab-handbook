@@ -25,9 +25,9 @@ The Security Program Manager will be responsible for complete overview and drivi
 
 This position reports to the Vice President of Security at GitLab.
 
-#### Intermediate Security Program Manager Job Grade
+#### Intermediate Security Program Manager Job Level
 
-The role is a [grade 6](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The role is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 #### Intermediate Security Program Manager Responsibilities
 
@@ -49,9 +49,9 @@ All requirements listed above (applicable to all roles)
 
 This position reports to the Vice President of Security at GitLab.
 
-#### Senior Security Program Manager Job Grade
+#### Senior Security Program Manager Job Level
 
-The role is a [grade 7](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The role is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 #### Senior Security Program Manager Responsibilities
 
@@ -76,9 +76,9 @@ All requirements of previous roles plus:
 
 This position reports to the Vice President of Security at GitLab.
 
-#### Staff Security Program Manager Job Grade
+#### Staff Security Program Manager Job Level
 
-The role is a [grade 8](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The role is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 #### Staff Security Program Manager Responsibilities
 
@@ -102,9 +102,9 @@ All requirements of previous roles plus:
 
 This position reports to the Vice President of Security at GitLab.
 
-#### Principal Security Program Manager Job Grade
+#### Principal Security Program Manager Job Level
 
-The role is a [grade 9](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The role is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 #### Principal Security Program Manager Responsibilities
 

@@ -17,7 +17,7 @@ description: "Responsible for administering GitLab's equity incentive program wh
 
 ### Stock Administrator
 
-The Stock Administrator is a [grade 6](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The Stock Administrator is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 #### Stock Administrator Responsibilities
 
@@ -47,9 +47,9 @@ The Stock Administrator is a [grade 6](/handbook/total-rewards/compensation/comp
 
 The Senior Stock Administrator reports to the Director, Stock Administrator.
 
-### Senior Stock Administrator Job Grade
+### Senior Stock Administrator Job Level
 
-The Senior Stock Administrator is a [grade 7](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The Senior Stock Administrator is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 #### Senior Stock Administrator Responsibilities
 
@@ -87,7 +87,7 @@ The Senior Stock Administrator is a [grade 7](/handbook/total-rewards/compensati
 
 ### Stock Administration Manager
 
-The Stock Administration Manager is a [grade 8](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The Stock Administration Manager is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 #### Stock Administration Manager Responsibilities
 
@@ -120,9 +120,9 @@ The Stock Administration Manager is a [grade 8](/handbook/total-rewards/compensa
 
 The Director, Stock Administrator reports to the VP, Accounting Operations
 
-#### Director, Stock Administrator Job Grade
+#### Director, Stock Administrator Job Level
 
-The Director, Stock Administrator is a [grade 10](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The Director, Stock Administrator is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 #### Director, Stock Administrator Responsibilities
 
@@ -162,9 +162,9 @@ The Director, Stock Administrator is a [grade 10](/handbook/total-rewards/compen
 
 The Senior Director, Stock Administrator reports to the VP, Accounting Operations.
 
-#### Senior Director, Stock Administrator Job Grade
+#### Senior Director, Stock Administrator Job Level
 
-The Senior Director, Stock Administrator is a [grade 11](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The Senior Director, Stock Administrator is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 #### Senior Director, Stock Administrator Responsibilities
 

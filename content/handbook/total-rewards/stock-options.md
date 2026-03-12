@@ -133,7 +133,7 @@ On the respective Purchase Dates at the end of each Purchase Period. Only whole 
 
 ## Grant Levels
 
-RSUs and at times Option Grants (Option Grants are rare since September 2021) are determined by Grade Level. If you have any questions on what grant should be offered to a new hire, please reach out to the Compensation and Benefits team by email to `total-rewards@gitlab.com`. References and information for Grant Levels is held within the  compensation calculator.
+RSUs and at times Option Grants (Option Grants are rare since September 2021) are determined by Grade Level. If you have any questions on what grant should be offered to a new hire, please reach out to the Compensation and Benefits team by email to `total-rewards@gitlab.com`. References and information for Grant Levels is held within the compensation overview.
 
 Note: All stock options and RSU grants are subject to approval by the Board of Directors and no grants are final until such approval has been made. The Company reserves the right in its own determination to make any adjustments to stock option grants at its sole discretion including the decision not to make a grant at all.
 

@@ -9,9 +9,9 @@ hiring a world-class team, and putting them in the best position to succeed.
 They own the delivery of product commitments and are always looking to improve productivity.
 They must also coordinate across departments to accomplish collaborative goals.
 
-## Job Grade
+## Job Level
 
-The *Engineering Manager* role is a [grade 8](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The *Engineering Manager* role is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 ## Responsibilities
 
@@ -59,7 +59,7 @@ The *Engineering Manager* role is a [grade 8](/handbook/total-rewards/compensati
 
 - Senior [Frontend](/job-description-library/engineering/development/frontend/senior/),
   [Backend](/job-description-library/engineering/development/backend/senior/),
-  or [Fullstack](/job-description-library/engineering/development/fullstack/#job-grade) Engineer
+  or [Fullstack](/job-description-library/engineering/development/fullstack/#job-level) Engineer
 - Engineering Manager
 - [Senior Engineering Manager](/job-description-library/engineering/development/management/senior-manager/)
 

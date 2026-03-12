@@ -11,9 +11,9 @@ The Chief of Staff, Legal & Corporate Affairs acts as a trusted partner to the C
 
 The Chief of Staff, Legal & Corporate Affairs is a senior strategic leadership role. This person will be responsible for driving operational alignment across the LACA team. This person will also partner with the CLO & Head of Corporate Affairs to develop efficient content for critical strategic  meetings including GitLab Board of Directors meeting, E-Group Offsites and Legal & Corporate Affairs Leadership Offsites. This is a unique opportunity to interact with every aspect of a public company at scale.
 
-### Job Grade
+### Job Level
 
-The Chief of Staff, Legal & Corporate Affairs is a grade 11.
+The Chief of Staff, Legal & Corporate Affairs is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 ### Job Responsibilities
 

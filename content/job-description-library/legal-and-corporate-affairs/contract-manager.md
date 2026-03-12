@@ -7,11 +7,11 @@ description: Contract Managers are responsible for faciliating the contracting p
 
 The Contract Manager is responsible for managing the contracting process for sales, procurement and non-sales engagements. At the direction of leadership, Contract Managers will review, negotiate, and manage all contracts, as well as oversee the overall contracting process.
 
-## Job Grades
+## Job Levels
 
-The Contract Manager is a [grade 6](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The Contract Manager is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
-Read more about GitLab [Job Grades](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+Read more about GitLab [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618).
 
 ### Responsibilities
 
@@ -37,9 +37,9 @@ Read more about GitLab [Job Grades](/handbook/total-rewards/compensation/compens
 
 The Senior Contract Manager is responsible for managing the contracting process for sales, procurement and non-sales engagements, as well as, building and adding to internal standards and documentation to assist in the growth of the team. In addition, Senior Contract Managers will take a leadership role with respect to, (i) mentoring new Contract Managers, and (ii) enablement and training for the GitLab Sales Team.
 
-### Job Grade
+### Job Level
 
-The Senior Contract Manager is a [grade 7](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The Senior Contract Manager is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 ### Responsibilities
 
@@ -72,9 +72,9 @@ The Senior Contract Manager is a [grade 7](/handbook/total-rewards/compensation/
 
 The Manager, Lead Contract Manager reports to the Sr. Director, Contracts & Legal Operations and is responsible for managing the Contract Managers located globally. They are responsible for the continued growth of the team, as well as, providing leadership in the form of mentoring and creating enablement and training materials for all GitLab Team Members.
 
-### Job Grade
+### Job Level
 
-The Manager, Lead Contract Manager is a [grade 8](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The Manager, Lead Contract Manager is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 ### Responsibilities
 

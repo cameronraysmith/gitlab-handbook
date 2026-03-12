@@ -266,7 +266,7 @@ In an effort to drive further clarity and align expectations on what is expected
 
 ### Why?
 
-During talent assessments, Engineering Managers take a holistic approach to evaluate team members' performance. They consider a diverse set of interconnected metrics across our ecosystem, ensuring fair assessment against the expectations for each [Job Grade](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades). These metrics include:
+During talent assessments, Engineering Managers take a holistic approach to evaluate team members' performance. They consider a diverse set of interconnected metrics across our ecosystem, ensuring fair assessment against the expectations for each [Job Level](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618). These metrics include:
 
 - Merge requests merged
 - Code reviews conducted
@@ -305,7 +305,7 @@ Note: **If you don't have access to Tableau,** reach out to your direct manager 
 1. These metrics include all MRs affecting the product. The specific projects included in the dataset are listed in [this seed file](https://gitlab.com/gitlab-data/analytics/-/blob/master/transform/snowflake-dbt/seeds/seed_engineering/projects_part_of_product.csv?ref_type=heads).
 1. We will iterate on this process over time by expanding our metric set and refining them to ensure alignment with team contributions and evolving role expectations. Any changes will be clearly communicated to all team members.
 
-### Baseline targets for each job grade
+### Baseline targets for each job level
 
 In the table below, we outline the baseline numbers for each of the metric related to the Seniority level:
 

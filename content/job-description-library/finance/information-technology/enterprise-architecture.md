@@ -4,9 +4,9 @@ title: "Enterprise Architecture"
 
 ## Junior Architect
 
-### Job Grade
+### Job Level
 
-The Junior Architect is a [grade 5](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades) and reports to the  IT Manager or Sr IT Manager or IT Director, Enterprise Architecture & Integration Engineering.
+The Junior Architect is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource and reports to the  IT Manager or Sr IT Manager or IT Director, Enterprise Architecture & Integration Engineering.
 
 ### Responsibilities
 
@@ -29,9 +29,9 @@ The Junior Architect is a [grade 5](/handbook/total-rewards/compensation/compens
 
 ## IT Architect
 
-### Job Grade
+### Job Level
 
-The IT Architect is a [grade 6](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades) and reports to the  IT Manager or Sr IT Manager or IT Director, Enterprise Architecture & Integration Engineering.
+The IT Architect is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource and reports to the  IT Manager or Sr IT Manager or IT Director, Enterprise Architecture & Integration Engineering.
 
 ### Responsibilities
 
@@ -57,9 +57,9 @@ The IT Architect is a [grade 6](/handbook/total-rewards/compensation/compensatio
 
 ## Senior Architect
 
-### Job Grade
+### Job Level
 
-The Senior Architect is a [grade 7](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades) and reports to the  IT Manager or Sr IT Manager or IT Director, Enterprise Architecture & Integration Engineering.
+The Senior Architect is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource and reports to the  IT Manager or Sr IT Manager or IT Director, Enterprise Architecture & Integration Engineering.
 
 ### Responsibilities
 
@@ -115,9 +115,9 @@ Extends the IT Architect responsibilities:
 
 ## Staff Architect
 
-### Job Grade
+### Job Level
 
-The Staff Architect is a [grade 8](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades) and reports to the  IT Manager or Sr IT Manager or IT Director, Enterprise Architecture & Integration Engineering.
+The Staff Architect is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource and reports to the  IT Manager or Sr IT Manager or IT Director, Enterprise Architecture & Integration Engineering.
 
 ### Responsibilities
 
@@ -147,9 +147,9 @@ Extends the Senior IT Architect requirements:
 
 ## Principal Architect
 
-### Job Grade
+### Job Level
 
-The Principal Architect is a [grade 9](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades) and reports to the  IT Manager or Sr IT Manager or IT Director, Enterprise Architecture & Integration Engineering.
+The Principal Architect is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource and reports to the  IT Manager or Sr IT Manager or IT Director, Enterprise Architecture & Integration Engineering.
 
 ### Responsibilities
 
@@ -183,9 +183,9 @@ Extends the Staff Architect requirements:
 
 ## Distinguished Architect
 
-### Job Grade
+### Job Level
 
-The Distinguished Architect is a [grade 10](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades) and reports to the  IT Manager or Sr IT Manager or IT Director, Enterprise Architecture & Integration Engineering.
+The Distinguished Architect is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource and reports to the  IT Manager or Sr IT Manager or IT Director, Enterprise Architecture & Integration Engineering.
 
 ### Responsibilities
 

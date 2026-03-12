@@ -9,9 +9,9 @@ The senior internal auditor may often direct and review the work performed by ot
 
 The Senior Internal Auditor reports to the Senior Internal Audit Manager.
 
-### Job Grade
+### Job Level
 
-The Senior Internal Auditor is a [grade 7](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The Senior Internal Auditor is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 ### Responsibilities
 

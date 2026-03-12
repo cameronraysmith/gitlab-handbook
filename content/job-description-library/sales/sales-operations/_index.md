@@ -11,9 +11,9 @@ The Sales Operations Job Family supports the Field Sales teams with daily activi
 
 The Associate Sales Operatios Analyst reports to the Manager, Sales Operations.
 
-#### Job Grade
+#### Job Level
 
-The Associate Sales Operations Analyst is a [grade 5](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades)
+The Associate Sales Operations Analyst is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 #### Associate Sales Operations Analyst Responsibilities
 
@@ -49,9 +49,9 @@ The Associate Sales Operations Analyst is a [grade 5](/handbook/total-rewards/co
 
 The Sales Operations Analyst reports to the Manager, Sales Operation.
 
-#### Job Grade
+#### Job Level
 
-The Sales Operations Analyst is a [grade 6](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades)
+The Sales Operations Analyst is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 #### Sales Operations Analyst Responsibilities
 
@@ -82,9 +82,9 @@ The Sales Operations Analyst is a [grade 6](/handbook/total-rewards/compensation
 
 ### Senior Sales Operations Analyst
 
-#### Job Grade
+#### Job Level
 
-The Senior Sales Operations Analyst is a [grade 7](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades)
+The Senior Sales Operations Analyst is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 #### Senior Sales Operations Analyst Responsibilities
 
@@ -109,9 +109,9 @@ The Senior Sales Operations Analyst is a [grade 7](/handbook/total-rewards/compe
 
 The Manager, Sales Operations reports to the Director, Sales Operations.
 
-#### Job Grade
+#### Job Level
 
-The Manager, Sales Operations is a [grade 8](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades)
+The Manager, Sales Operations is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 #### Manager, Sales Operations Responsibilities
 
@@ -148,9 +148,9 @@ The Manager, Sales Operations is a [grade 8](/handbook/total-rewards/compensatio
 
 The Senior Manager, Sales Operations reports to the Director, Sales Operations.
 
-#### Senior Manager, Sales Operations Job Grade
+#### Senior Manager, Sales Operations Job Level
 
-The Senior Manager, Sales Operations is a [grade 9](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades)
+The Senior Manager, Sales Operations is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 #### Senior Manager, Sales Operations Responsibilities
 
@@ -173,9 +173,9 @@ The Senior Manager, Sales Operations is a [grade 9](/handbook/total-rewards/comp
 
 The Director, Sales Operations reports to the Sr. Director, Sales Operations.
 
-#### Director, Sales Operations Job Grade
+#### Director, Sales Operations Job Level
 
-The Director, Sales Operations is a [grade 10](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades)
+The Director, Sales Operations is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 #### Director, Sales Operations Responsibilities
 
@@ -227,9 +227,9 @@ Focus on creating the Sales Data Governance policies to result in continuous dat
 
 The Senior Director, Sales Operations reports to the [VP, Field Operations](/job-description-library/sales/vp-of-field-operations/).
 
-#### Senior Director, Sales Operations Job Grade
+#### Senior Director, Sales Operations Job Level
 
-The Senior Director, Sales Operations is a [grade 11](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades)
+The Senior Director, Sales Operations is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 #### Senior Director, Sales Operations Responsibilities
 

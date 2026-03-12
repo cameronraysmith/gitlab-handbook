@@ -54,9 +54,9 @@ title: Fullstack Engineer, Technical Writing
 
 The Senior Fullstack Engineer reports to the [Director, Technical Writing](/job-description-library/product/technical-writing-manager/#director-technical-writing).
 
-#### Senior Fullstack Engineer, Technical Writing Job Grade
+#### Senior Fullstack Engineer, Technical Writing Job Level
 
-The Senior Fullstack Engineer is a [grade 7](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The Senior Fullstack Engineer is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 #### Senior Fullstack Engineer, Technical Writing Responsibilities
 
@@ -73,9 +73,9 @@ The Senior Fullstack Engineer is a [grade 7](/handbook/total-rewards/compensatio
 
 The Staff Fullstack Engineer reports to the [Director, Technical Writing](/job-description-library/product/technical-writing-manager/#director-technical-writing).
 
-#### Staff Fullstack Engineer, Technical Writing Job Grade
+#### Staff Fullstack Engineer, Technical Writing Job Level
 
-The Senior Fullstack Engineer is a [grade 8](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The Senior Fullstack Engineer is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 #### Staff Fullstack Engineer, Technical Writing Responsibilities
 

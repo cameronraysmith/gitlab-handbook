@@ -26,7 +26,7 @@ This position reports to CISO (Chief Information Security Officer)
 
 #### Field CISO (Senior Director)
 
-The role is a [grade 11](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The role is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 #### Field CISO (Senior Director) Responsibilities
 

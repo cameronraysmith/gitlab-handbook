@@ -13,7 +13,6 @@ For more information for managers on the FY25 Annual Compensation Review Cycle, 
 Please make sure to review and understand the following content with regards to Compensation at GitLab:
 
 - [GitLab's Guide to Total Rewards](/handbook/total-rewards/)
-- [Compensation Calculator](https://comp-calculator.gitlab.net/users/sign_in)
 - [Equity Refresh Program](/handbook/total-rewards/stock-options/)
 - [Talent Assessment at GitLab](/handbook/people-group/talent-assessment/)
 
@@ -25,7 +24,7 @@ For FY25, Total Rewards will be providing [Total Compensation Statements](/handb
 
 - **Communicate the increase face-to-face over Zoom. As a manager, this is an opportunity for you to have a conversation with your team member about their compensation, increase and/or equity refresh grant (if applicable). Having the conversation over Zoom allows for you to have a dialogue with your team member (versus just sharing the number) and allows you to pick up other information like tone and non-verbal cues which can tell you more about how someone is feeling.
 
-- **Prepare for the call ahead of time.** As a manager, you should have awareness of the following facts about GitLab's compensation principles (please review the handbook's [Global Compensation](/handbook/total-rewards/compensation/) page), any recent changes to the compensation calculator/band and personal details about your team member in Workday:
+- **Prepare for the call ahead of time.** As a manager, you should have awareness of the following facts about GitLab's compensation principles (please review the handbook's [Global Compensation](/handbook/total-rewards/compensation/) page), any personal details about your team member in Workday:
   - Hire date
   - Current compensation (including base salary, variable pay (where applicable), equity etc.)
   - Date of last compensation adjustment
@@ -100,8 +99,8 @@ Thank you for your ongoing commitment to results at GitLab! If you have any ques
 1. A team member is not happy with their compensation adjustment (cash and/or equity).
     - Listen to your team member's feedback and allow them to express their concerns.
     - Ask open ended questions to allow for the team member to share more (like what were your expectations for an adjustment this year? Why were those your expectations?)
-    - Reiterate GitLab's compensation philosophy. We pay to market based on the compensation calculator and increase compensation annually based on performance.
-    - Point your team member to the Compensation Calculator where they can see the range for their role.
+    - Reiterate GitLab's compensation philosophy. We pay to market and increase compensation annually based on performance.
+    - Point your team member to the Job Levels resource where they can see the range for their role.
     - If your team member is in good standing from a performance perspective, work with them to put together a [development plan](/handbook/people-group/learning-and-development/career-development/) to help them achieve their goals (e.g. skill development or a promotion).
 1. A team member is not happy with their performance and/or growth potential rating.
     - Listen to your team member's feedback and allow them to express their concerns.

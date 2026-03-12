@@ -4,9 +4,9 @@ title: Engineering Fellow
 
 The Engineering Fellow role is the individual contributor [equivalent](/handbook/company/structure/#layers) to a VP of Engineering.
 
-## Job Grade
+## Job Level
 
-The Engineering Fellow is a [grade 12](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The Engineering Fellow is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 ## Responsibilities
 

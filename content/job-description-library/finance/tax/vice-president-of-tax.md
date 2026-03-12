@@ -8,9 +8,9 @@ The VP of Tax is responsible for GitLab's overall tax strategy including all com
 
 The VP of Tax reports to the [Chief Financial Officer](/job-description-library/finance/chief-financial-officer/).
 
-## Job Grade
+## Job Level
 
-The VP of Tax is a [grade #12](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The VP of Tax is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 ## Responsibilities
 

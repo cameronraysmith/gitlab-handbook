@@ -6,9 +6,9 @@ description: "Learn more about High Velocity Sales and First Order roles at GitL
 
 ## SMB Advocate
 
-### Job Grade
+### Job Level
 
-The SMB Advocate is a [grade 6](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The SMB Advocate is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 ### Responsibilities
 
@@ -42,7 +42,7 @@ The SMB Advocate is a [grade 6](/handbook/total-rewards/compensation/compensatio
 
 The SMB Advocate Team Lead reports to the SMB Regional Manager.
 
-### SMB Advocate Team Lead Job Grade
+### SMB Advocate Team Lead Job Level
 
 The SMB Advocate Team Lead is a grade 6.
 
@@ -73,7 +73,7 @@ The SMB Advocate Team Lead role extends the responsibilities of the SMB Advocate
 
 The Regional Manager, SMB reports to the Senior Director, High Velocity Sales & First Orders.
 
-### Regional Manager, SMB Job Grade
+### Regional Manager, SMB Job Level
 
 The Regional Manager, SMB is a grade level 8.
 
@@ -112,7 +112,7 @@ The Regional Manager, SMB is a grade level 8.
 
 The Senior Regional Manager, SMB reports to the Senior Director, High Velocity Sales & First Orders.
 
-### Senior Regional Manager, SMB Job Grade
+### Senior Regional Manager, SMB Job Level
 
 The Senior Regional Manager, SMB is a grade level 9.
 
@@ -136,9 +136,9 @@ The Senior Regional Manager, SMB is a grade level 9.
 
 ## New Logo Account Executive
 
-### Job Grade
+### Job Level
 
-The New Logo AE is a [grade 6](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The New Logo AE is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 ### Responsibilities
 
@@ -185,9 +185,9 @@ This is a high-impact role for someone who is competitive, self-starter and hung
 
 ## New Logo Sales Manager
 
-### Job Grade
+### Job Level
 
-The New Logo Sales Manager is a [grade 8](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The New Logo Sales Manager is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 ### Responsibilities
 

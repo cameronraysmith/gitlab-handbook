@@ -9,9 +9,9 @@ summary: " "
 
 The Senior Manager, Content Strategy reports to the Director, Global Content.
 
-#### Senior Manager, Content Marketing Job Grade
+#### Senior Manager, Content Marketing Job Level
 
-The Senior Manager, Content Strategy is a [grade 9](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades)
+The Senior Manager, Content Strategy is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 #### Senior Manager, Content Marketing Responsibilities
 
@@ -56,9 +56,9 @@ The Senior Manager, Content Strategy is a [grade 9](/handbook/total-rewards/comp
 
 The Director, Global Content reports to VP, Brand & Product Marketing.
 
-#### Director, Global Content Job Grade
+#### Director, Global Content Job Level
 
-The Director, Global Content is a [grade 10](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The Director, Global Content is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 #### Director, Global Content Responsibilities
 

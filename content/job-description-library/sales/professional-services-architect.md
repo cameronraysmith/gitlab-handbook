@@ -8,12 +8,12 @@ You will play a critical role in the success of Professional Services engagement
 
 #### Levels
 
-| Professional Services Technical Architect | Grade |
+| Professional Services Technical Architect | Level |
 | - | - |
-| [Intermediate Architect](#technical-architect) | [Grade 6](/handbook/total-rewards/compensation/compensation-calculator/#customer-success) |
-| [Senior Architect](#senior-technical-architect) | [Grade 7](/handbook/total-rewards/compensation/compensation-calculator/#customer-success) |
-| [Staff Architect](#staff-technical-architect) | [Grade 9](/handbook/total-rewards/compensation/compensation-calculator/#customer-success) |
-| [Senior Manager, Professional Service Architects](#senior-manager-professional-services-technical-architects) | [Grade 9](/handbook/total-rewards/compensation/compensation-calculator/#customer-success) |
+| [Intermediate Architect](#technical-architect) | [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) |
+| [Senior Architect](#senior-technical-architect) | [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) |
+| [Staff Architect](#staff-technical-architect) | [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) |
+| [Senior Manager, Professional Service Architects](#senior-manager-professional-services-technical-architects) | [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) |
 
 ### Performance Indicator
 
@@ -131,9 +131,9 @@ The Senior Manager, Professional Services Technical Architects role reports to t
 
 At GitLab, due to the pace at which we are moving, people joining our team will be expected to have significant professional experience in the primary engineering tools of their specialty. For Professional Services Architects, this means work and consulting experience using IaC/CaC technologies on one or more of the main cloud providers, as well as experience deploying, maintaining, and administering a GitLab instance.
 
-### Job Grades
+### Job Levels
 
-Read more about grades at GitLab [here](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades). As Professional Services falls under Customer Success, the specific grades are [here](/handbook/total-rewards/compensation/compensation-calculator/#customer-success)
+Read more about [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618). Professional Services falls under Customer Success.
 
 ## Hiring Process
 

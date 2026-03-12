@@ -9,9 +9,9 @@ description: "Learn more about Inside Sales job family levels, roles and respons
 
 The Insides Sales Representative reports intot the Manager, Inside Sales or Senior Manager, Inside Sales.
 
-#### Inside Sales Representative Job Grade
+#### Inside Sales Representative Job Level
 
-The Inside Sales Representative is a [grade 6](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The Inside Sales Representative is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 #### Inside Sales Representative Responsibilities
 
@@ -42,9 +42,9 @@ The Inside Sales Representative is a [grade 6](/handbook/total-rewards/compensat
 
 The Senior Insides Sales Representative reports intot the Manager, Inside Sales or Senior Manager, Inside Sales.
 
-#### Senior Inside Sales Representative Job Grade
+#### Senior Inside Sales Representative Job Level
 
-The Senior Inside Sales Representative is a [grade 7](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The Senior Inside Sales Representative is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 #### Senior Inside Sales Representative Responsibilities
 
@@ -61,9 +61,9 @@ The Senior Inside Sales Representative is a [grade 7](/handbook/total-rewards/co
 
 The Manager, Insides Sales reports to a Federal Sales Director.
 
-#### Manager, Insides Sales Job Grade
+#### Manager, Insides Sales Job Level
 
-The Manager, Inside Sales is a [grade 9](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades)
+The Manager, Inside Sales is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 #### Manager, Insides Sales Responsibilities
 
@@ -83,9 +83,9 @@ The Manager, Inside Sales is a [grade 9](/handbook/total-rewards/compensation/co
 
 The Manager, Insides Sales reports to a Federal Sales Director.
 
-#### Senior Manager, Inside Sales Job Grade
+#### Senior Manager, Inside Sales Job Level
 
-The Senior Manager, Inside Sales, is a [grade 9](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades)
+The Senior Manager, Inside Sales, is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 #### Senior Manager, Inside Sales Responsibilities
 

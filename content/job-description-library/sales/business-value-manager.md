@@ -23,9 +23,9 @@ Business Value Managers, as part of the Business Value Services team, are respon
 
 The Business Value Manager (Intermediate) reports to the [Manager, Business Value Services Team](#manager-business-value-services-team).
 
-#### Business Value Manager (Intermediate) Job Grade
+#### Business Value Manager (Intermediate) Job Level
 
-The Business Value Manager (Intermediate) is a [grade #9](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The Business Value Manager (Intermediate) is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 #### Business Value Manager (Intermediate) Responsibilities
 
@@ -45,9 +45,9 @@ The Business Value Manager (Intermediate) is a [grade #9](/handbook/total-reward
 
 The Senior Business Value Manager reports to the [Manager, Business Value Services Team](#manager-business-value-services-team).
 
-#### Senior Business Value Manager Job Grade
+#### Senior Business Value Manager Job Level
 
-The Senior Business Value Manager is a [grade #9](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The Senior Business Value Manager is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 #### Senior Business Value Manager Responsibilities
 
@@ -68,9 +68,9 @@ The Senior Business Value Manager is a [grade #9](/handbook/total-rewards/compen
 
 The Manager, Business Value Services Team reports to the [Senior Director, Solutions Archtiecture](/job-description-library/sales/solutions-architect/#senior-director-solutions-architects).
 
-#### Manager, Business Value Services Team Job Grade
+#### Manager, Business Value Services Team Job Level
 
-The Manager, Business Value Services Team is a [grade #9](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The Manager, Business Value Services Team is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 #### Manager, Business Value Services Team Responsibilities
 

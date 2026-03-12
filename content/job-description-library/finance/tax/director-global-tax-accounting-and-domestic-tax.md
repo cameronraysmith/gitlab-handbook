@@ -6,9 +6,9 @@ title: "Director, Global Tax Accounting and Domestic Tax"
 
 The Director, Global Tax Accounting and Domestic Tax reports to the VP Tax.
 
-## Director, Global Tax Accounting and Domestic Tax Job Grade
+## Director, Global Tax Accounting and Domestic Tax Job Level
 
-The Director, Global Tax Accounting and Domestic Tax is a [grade 10](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The Director, Global Tax Accounting and Domestic Tax is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 ## Director, Global Tax Accounting and Domestic Tax Responsibilities
 

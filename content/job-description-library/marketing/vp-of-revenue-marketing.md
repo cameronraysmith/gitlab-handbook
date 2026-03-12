@@ -11,9 +11,9 @@ They are accountable for KPIs and quotas that align to sales revenue goals and e
 
 Our Vice President of Revenue Marketing has proven success collaborating with all sales segmentations and marketing teams to envision, pilot, execute, and measure closed-loop integrated marketing programs that create a sense of urgency for the buyer and deliver significant pipeline and revenue growth for the company.  A desire to create a model that is innovative in the industry is a must.
 
-#### Job Grade
+#### Job Level
 
-The Vice President of Revenue Marketing role is a [grade 12](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The Vice President of Revenue Marketing role is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 ## Responsibilities
 

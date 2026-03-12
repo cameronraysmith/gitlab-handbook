@@ -14,9 +14,9 @@ EBAs at GitLab are self-driven, collaborative, and agile team members who are ex
 
 Executive Business Administrators (Intermediate) typically support VPs and report directly to a leader they support.
 
-#### Executive Business Administrator (Intermediate) Job Grade
+#### Executive Business Administrator (Intermediate) Job Level
 
-The Executive Business Administrator is a [grade 6](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The Executive Business Administrator is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 #### Executive Business Administrator (Intermediate) Responsibilities
 
@@ -56,9 +56,9 @@ The Executive Business Administrator is a [grade 6](/handbook/total-rewards/comp
 
 Senior Executive Business Administrators typically support an E-Group member and report directly to their leader.
 
-#### Senior Executive Business Administrator Job Grade
+#### Senior Executive Business Administrator Job Level
 
-The Senior Executive Business Administrator is a [grade 7](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The Senior Executive Business Administrator is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 #### Senior Executive Business Administrator Responsibilities
 
@@ -93,7 +93,7 @@ Staff Executive Business Administrators (EBA) support the CEO or an E-Group memb
 
 #### Staff Executive Business Administrator
 
-The Staff Executive Business Administrator is a [grade 8](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The Staff Executive Business Administrator is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 #### Staff Executive Business Administrator Responsibilities
 

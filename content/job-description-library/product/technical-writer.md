@@ -37,9 +37,9 @@ At GitLab, our [team of technical writers](/handbook/product/ux/technical-writin
 
 The Technical Writer (Intermediate) reports to the Manager, Technical Writing.
 
-#### Technical Writer (Intermediate) Job Grade
+#### Technical Writer (Intermediate) Job Level
 
-The Technical Writer (Intermediate) is a [grade 6](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The Technical Writer (Intermediate) is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 #### Technical Writer (Intermediate) Responsibilities
 
@@ -57,9 +57,9 @@ The Technical Writer (Intermediate) is a [grade 6](/handbook/total-rewards/compe
 
 The Senior Technical Writer reports to the Manager, Technical Writing.
 
-#### Senior Technical Writer Job Grade
+#### Senior Technical Writer Job Level
 
-The Senior Technical Writer is a [grade 7](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The Senior Technical Writer is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 #### Senior Technical Writer Responsibilities
 
@@ -81,9 +81,9 @@ Extends the Technical Writer (Intermediate) responsibilities in complexity and s
 
 The Staff Technical Writer reports to the Senior Manager, Technical Writing.
 
-#### Staff Technical Writer Job Grade
+#### Staff Technical Writer Job Level
 
-The Staff Technical Writer is a [grade 8](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The Staff Technical Writer is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 #### Staff Technical Writer Responsibilities
 
@@ -110,9 +110,9 @@ These next level opportunities are not guaranteed to be available and should not
 
 The Principal Technical Writer reports to the Director, Technical Writing.
 
-#### Principal Technical Writer Job Grade
+#### Principal Technical Writer Job Level
 
-The Principal Technical Writer is a [grade 9](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades). The Principal Technical Writer has extensive experience in a Staff-level role.
+The Principal Technical Writer is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource. The Principal Technical Writer has extensive experience in a Staff-level role.
 
 #### Principal Technical Writer Responsibilities
 

@@ -8,9 +8,9 @@ People Compliance forms part of the People Operations Team at GitLab, and is dir
 
 The Senior Background Specialist reports to Director, People Operations
 
-### Job Grade
+### Job Level
 
-The Senior Background Specialist is a [grade 6](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The Senior Background Specialist is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 ### Senior Background Check Specialist Responsibilities
 
@@ -38,9 +38,9 @@ The Senior Background Specialist is a [grade 6](/handbook/total-rewards/compensa
 
 The People Compliance Specialist reports to the Vice President of People Operations, Technology and Analytics.
 
-### Job Grade
+### Job Level
 
-The People Compliance Specialist is a [grade 6](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The People Compliance Specialist is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 ### People Compliance Specialist Responsibilities
 
@@ -91,9 +91,9 @@ Primary performance indicators for this role:
 
 The Senior People Compliance Program Manager reports to the Director, People Operations.
 
-### Job Grade
+### Job Level
 
-The Senior People Compliance Program Manager is a [grade 7](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The Senior People Compliance Program Manager is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 ### Senior People Compliance Program Manager Responsibilities
 
@@ -136,9 +136,9 @@ Primary performance indicators for this role:
 
 The Manager, People Compliance reports to the Director, People Operations.
 
-### Job Grade
+### Job Level
 
-The Manager, People Compliance is a [grade 8](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The Manager, People Compliance is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 ### Manager, People Compliance Responsibilities
 

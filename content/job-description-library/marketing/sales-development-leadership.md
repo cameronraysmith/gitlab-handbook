@@ -7,9 +7,9 @@ summary: " "
 
 ### Director, Global Sales Development
 
-#### Director, Global Sales Development Job Grade
+#### Director, Global Sales Development Job Level
 
-The Director, Sales Development is a [grade 10](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The Director, Sales Development is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 #### Director, Global Sales Development Responsibilities
 
@@ -45,9 +45,9 @@ The Director, Sales Development is a [grade 10](/handbook/total-rewards/compensa
 
 ### Director, Global Business Development
 
-#### Director, Global Business Development Job Grade
+#### Director, Global Business Development Job Level
 
-The Director, Global Business Development is a [grade 10](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The Director, Global Business Development is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 #### Director, Global Business Development Responsibilities
 
@@ -83,9 +83,9 @@ The Director, Global Business Development is a [grade 10](/handbook/total-reward
 
 ### Area Vice President, Sales Development
 
-#### Area Vice President, Sales Development Job Grade
+#### Area Vice President, Sales Development Job Level
 
-The Area Vice President, Sales Development is a [grade 11](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The Area Vice President, Sales Development is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 #### Area Vice President,Sales Development Responsibilities
 
@@ -109,9 +109,9 @@ The Area Vice President, Sales Development is a [grade 11](/handbook/total-rewar
 
 ### Vice President, Sales Development
 
-#### Vice President, Sales Development Job Grade
+#### Vice President, Sales Development Job Level
 
-The Director, Sales Development is a [grade 12](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The Director, Sales Development is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 #### Vice President, Sales Development Responsibilities
 

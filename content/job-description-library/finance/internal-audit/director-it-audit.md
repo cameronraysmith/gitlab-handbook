@@ -8,9 +8,9 @@ The position additionally will support in developing and executing the Internal 
 
 The Director, IT Audit reports to the Vice-President, Internal Audit.
 
-### Job Grade
+### Job Level
 
-The Director, IT Audit is a [grade 10](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The Director, IT Audit is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 ### Responsibilities
 

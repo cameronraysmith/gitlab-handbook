@@ -170,7 +170,7 @@ The overall indicator of a TPM’s success is the completion of assigned program
 
 This position reports to Technical Program Management Leadership.
 
-#### Technical Program Manager Job Grade
+#### Technical Program Manager Job Level
 
 The role is a grade 6.
 
@@ -191,7 +191,7 @@ The role is a grade 6.
 
 This position reports to Technical Program Management Leadership.
 
-#### Senior Technical Program Manager Job Grade
+#### Senior Technical Program Manager Job Level
 
 The role is a grade 7.
 
@@ -216,7 +216,7 @@ The role is a grade 7.
 
 This position reports to Technical Program Management Leadership.
 
-#### Staff Technical Program Manager Job Grade
+#### Staff Technical Program Manager Job Level
 
 The role is a grade 8.
 
@@ -241,9 +241,9 @@ The role is a grade 8.
 
 This position reports to Technical Program Management Leadership.
 
-#### Principle Technical Program Manager Job Grade
+#### Principle Technical Program Manager Job Level
 
-The role is a grade 9.
+The role is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 #### Principle Technical Program Manager Responsibilities
 
@@ -267,7 +267,7 @@ The role is a grade 9.
 
 This role manages a team of Technical Program Managers and reports to PMO leadership.
 
-#### Manager, Technical Program Management Job Grade
+#### Manager, Technical Program Management Job Level
 
 The role is a grade 8.
 
@@ -306,9 +306,9 @@ The next step in the Manager, Technical Program Management role is to move to a 
 
 This role manages a team of Technical Program Managers and reports to PMO leadership.
 
-#### Senior Manager, Technical Program Management Job Grade
+#### Senior Manager, Technical Program Management Job Level
 
-The role is a grade 9.
+The role is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 #### Senior Manager, Technical Program Management Responsibilities
 
@@ -342,9 +342,9 @@ The next step in the Senior Manager, Technical Program Management role is to mov
 
 Serves as the strategic leader for Technical Program Management across the Engineering, Security and Product organization, with executive-level influence over technical strategy, resource allocation, and organizational transformation.
 
-#### Director, Technical Program Management Job Grade
+#### Director, Technical Program Management Job Level
 
-The role is a grade 10.
+The role is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 #### Director, Technical Program Management Responsibilities
 

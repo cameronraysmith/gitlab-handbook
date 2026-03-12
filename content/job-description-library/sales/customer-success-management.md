@@ -31,22 +31,22 @@ The Customer Success Manager(CSM) role at GitLab is expected to serve and operat
 
 ## Levels
 
-| Role | Grade |
+| Role | Level |
 | -- | - |
-| [Associate Customer Success Manager](#associate-customer-success-manager) | [Grade 5](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades) |
-| [Customer Success Manager](#customer-success-manager-intermediate) | [Grade 6](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades) |
-| [Senior Customer Success Manager](#senior-customer-success-manager) | [Grade 7](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades) |
-| [Staff Customer Success Manager](#staff-customer-success-manager) | [Grade 9](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades) |
-| [Manager, Customer Success Managers](#manager-customer-success-managers) | [Grade 9](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades) |
-| [Senior Manager, Customer Success Managers](#senior-manager-customer-success-managers) | [Grade 9](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades) |
+| [Associate Customer Success Manager](#associate-customer-success-manager) | [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) |
+| [Customer Success Manager](#customer-success-manager-intermediate) | [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) |
+| [Senior Customer Success Manager](#senior-customer-success-manager) | [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) |
+| [Staff Customer Success Manager](#staff-customer-success-manager) | [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) |
+| [Manager, Customer Success Managers](#manager-customer-success-managers) | [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) |
+| [Senior Manager, Customer Success Managers](#senior-manager-customer-success-managers) | [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) |
 
 ### Associate Customer Success Manager
 
 The Associate Customer Success Manager (CSM) reports to the [Manager/Senior Manager, CSM](/job-description-library/sales/customer-success-management/#levels)
 
-#### Associate CSM Job Grade
+#### Associate CSM Job Level
 
-The Associate CSM is a job grade [level 5](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The Associate CSM is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 #### Associate CSM Responsibilities
 
@@ -64,9 +64,9 @@ The Associate CSM is a job grade [level 5](/handbook/total-rewards/compensation/
 
 The Customer Success Manager (CSM) (Intermediate) reports to the [Manager/Senior Manager, CSM](/job-description-library/sales/customer-success-management/#levels).
 
-#### CSM (Intermediate) Job Grade
+#### CSM (Intermediate) Job Level
 
-The CSM (Intermediate) is a job grade [level 6](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The CSM (Intermediate) is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 #### CSM (Intermediate) Responsibilities
 
@@ -90,9 +90,9 @@ The CSM (Intermediate) is a job grade [level 6](/handbook/total-rewards/compensa
 
 The Senior CSM reports to the [Manager/Senior Manager, CSM](/job-description-library/sales/customer-success-management/#levels).
 
-#### Senior CSM Job Grade
+#### Senior CSM Job Level
 
-The Senior CSM is a job grade [level 7](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The Senior CSM is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 #### Senior CSM Responsibilities
 
@@ -116,7 +116,7 @@ The Senior CSM is a job grade [level 7](/handbook/total-rewards/compensation/com
 
 ### Staff Customer Success Manager
 
-The Staff Customer Success Manager is a grade 9 position maintained at intentionally limited representation — ideally no more than 10% of the global CSM organization. This selective positioning reflects the strategic nature of Staff-level contributions, which extend substantially beyond the responsibilities of Senior-level roles.
+The Staff Customer Success Manager is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource and maintained at intentionally limited representation — ideally no more than 10% of the global CSM organization. This selective positioning reflects the strategic nature of Staff-level contributions, which extend substantially beyond the responsibilities of Senior-level roles.
 
 Where Senior team members demonstrate excellence in executing within their assigned scope, Staff-level professionals architect frameworks, methodologies, and approaches that multiply effectiveness across the organization. They serve as force multipliers whose impact manifests through the success of others, not solely through their direct customer portfolio or technical delivery.
 
@@ -124,9 +124,9 @@ The limited representation preserves the distinction between strong Senior-level
 
 The Staff Customer Success Manager (CSM) reports to the [Manager/Senior Manager/Director, CSM](/job-description-library/sales/customer-success-management/#manager-customer-success-managers).
 
-#### Staff CSM Job Grade
+#### Staff CSM Job Level
 
-The Staff CSM is a job grade [level 9](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The Staff CSM is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 #### Staff CSM Responsibilities
 
@@ -176,9 +176,9 @@ Demonstrates measurable impact through:
 
 The Manager, Customer Success Managers (CSM), reports to the [Director of Customer Success Managers](/job-description-library/sales/customer-success-leadership/#director-of-customer-success).
 
-#### Manager, CSM Job Grade
+#### Manager, CSM Job Level
 
-The Manager, CSM is a job grade [level 9](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The Manager, CSM is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 #### Manager, CSM Responsibilities
 
@@ -218,9 +218,9 @@ The Manager, CSM is a job grade [level 9](/handbook/total-rewards/compensation/c
 
 The Senior Manager, Customer Success Managers(CSM) reports to the [Director of Customer Success Managers](/job-description-library/sales/customer-success-leadership/#director-of-customer-success).
 
-#### Senior Manager, CSM Job Grade
+#### Senior Manager, CSM Job Level
 
-The Senior Manager, CSM is a job grade [level 9](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The Senior Manager, CSM is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 #### Senior Manager, CSM Responsibilities
 

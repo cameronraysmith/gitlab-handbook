@@ -17,9 +17,9 @@ The **Distinguished Engineer, Infrastructure** is a key member of the Infrastruc
 
 This role reports to Director-level managers.
 
-### Job Grade
+### Job Level
 
-The Distinguished Engineer is a [grade 10](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The Distinguished Engineer is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 ### Requirements
 
@@ -92,9 +92,9 @@ The Distinguished Engineer is a [grade 10](/handbook/total-rewards/compensation/
 
 The Senior Distinguished Engineer role reports to and acts as the individual contributor equivalent of a Senior Director or Director, Infrastructure role.
 
-### Job Grade
+### Job Level
 
-The Senior Distinguished Engineer is a [grade 11](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The Senior Distinguished Engineer is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 ### Requirements
 

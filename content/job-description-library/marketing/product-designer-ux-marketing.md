@@ -11,9 +11,9 @@ A Product Design Roles on GitLab's Marketing team, collaborates closely with Pro
 
 The Product Designer (UX) - Marketing (Intermediate) reports to the Director, Digital Experience
 
-#### Product Designer (UX) - Marketing (Intermediate) Job Grade
+#### Product Designer (UX) - Marketing (Intermediate) Job Level
 
-The Product Designer (UX) - Marketing (Intermediate) is a [grade 6](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The Product Designer (UX) - Marketing (Intermediate) is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 #### Product Designer (UX) - Marketing (Intermediate) Responsibilities
 
@@ -44,9 +44,9 @@ The Product Designer (UX) - Marketing (Intermediate) is a [grade 6](/handbook/to
 
 The Senior Product Designer (UX) - Marketing reports to the Director, Digital Experience
 
-#### Senior Product Designer (UX) - Marketing Job Grade
+#### Senior Product Designer (UX) - Marketing Job Level
 
-The Senior Product Designer is a [grade 7](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The Senior Product Designer is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 #### Senior Product Designer (UX) - Marketing Responsibilities
 
@@ -102,9 +102,9 @@ The Design Manager role leads a team of Designers within the Digital Experience 
 - Understanding of web technologies and development processes
 - Experience working in an agile environment
 
-### Design Manager Job Grade
+### Design Manager Job Level
 
-The Design Manager is a [grade 8](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The Design Manager is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 The Design Manager reports to the Director, Digital Experience.
 
 #### Design Manager Performance Indicators

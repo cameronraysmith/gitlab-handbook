@@ -8,7 +8,7 @@ description: The Senior Director of Public Policy is responsible for creating an
 
 The Senior Director of Public Policy will report to the GitLab Chief Legal Officer and help establish and direct policies, corporate strategies and objectives involving local, state, and federal/national government affairs. As part of this role, the Senior Director of Public Policy will lead in the analysis of proposed legislation and treaty's globally, as well as determine potential impact(s) on GitLab and develop strategy and appropriate responses accordingly.
 
-The Senior Director of Public Policy is a [grade 11](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The Senior Director of Public Policy is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 ### What you'll do
 

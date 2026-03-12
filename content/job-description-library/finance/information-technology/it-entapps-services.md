@@ -10,9 +10,9 @@ The IT Enterprise Services Job Family is responsible for optimal delivery of ser
 
 The Manager, Enterprise Applications Services may report to the [Senior Manager, Enterprise Applications Services](/job-description-library/finance/information-technology/it-entapps-services/#senior-manager-enterprise-applications-services) or to the [Director/Senior Director, Business Technology Operations](/job-description-library/finance/director-bt-operations).
 
-#### Job Grade
+#### Job Level
 
-The Manager, Enterprise Applications Services is a [grade 8](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The Manager, Enterprise Applications Services is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 #### Responsibilities
 
@@ -41,9 +41,9 @@ The Manager, Enterprise Applications Services is a [grade 8](/handbook/total-rew
 
 ### Senior Manager, Enterprise Applications Services
 
-#### Senior Manager, Enterprise Applications Services Job Grade
+#### Senior Manager, Enterprise Applications Services Job Level
 
-The Senior Manager, Enterprise Applications Services is a [grade 9](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The Senior Manager, Enterprise Applications Services is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 #### Senior Manager, Enterprise Applications Services Responsibilities
 

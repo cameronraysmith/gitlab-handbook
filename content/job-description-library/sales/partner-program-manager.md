@@ -6,22 +6,22 @@ The Ecosystem Program Manager will be responsible for the design, management & e
 
 ## Levels
 
-| Role | Grade |
+| Role | Level |
 | -- | - |
-| [Associate Ecosystem Program Manager](#associate Ecosystem-program-manager) | [Grade 5](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades) |
-|  Ecosystem Program Manager]( Ecosystem-program-manager) | [Grade 6](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades) |
-| [Senior Ecosystem Program Manager](#senior Ecosystem-program-manager) | [Grade 7](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades) |
-| [Lead Ecosystem Program Manager](#lead Ecosystem-program-manager) | [Grade 8](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades) |
-| [Manager, Ecosystem Programs](#manager Ecosystem-programs) | [Grade 8](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades) |
-| [Senior Manager, Ecosystem Program](#senior-manager Ecosystem-programs) | [Grade 9](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades) |
-| [Director, Ecosystem Programs](#director Ecosystem-programs) | [Grade 10](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades) |
-| [Senior Director, Ecosystem Programs & Enablement](#senior-director Ecosystem-programs-and-enablement) | [Grade 11](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades) |
+| [Associate Ecosystem Program Manager](#associate Ecosystem-program-manager) | [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) |
+|  Ecosystem Program Manager]( Ecosystem-program-manager) | [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) |
+| [Senior Ecosystem Program Manager](#senior Ecosystem-program-manager) | [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) |
+| [Lead Ecosystem Program Manager](#lead Ecosystem-program-manager) | [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) |
+| [Manager, Ecosystem Programs](#manager Ecosystem-programs) | [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) |
+| [Senior Manager, Ecosystem Program](#senior-manager Ecosystem-programs) | [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) |
+| [Director, Ecosystem Programs](#director Ecosystem-programs) | [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) |
+| [Senior Director, Ecosystem Programs & Enablement](#senior-director Ecosystem-programs-and-enablement) | [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) |
 
 ## Associate Ecosystem Program Manager
 
-### Job Grade
+### Job Level
 
-The Associate Ecosystem Program Manager is a [grade 5](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The Associate Ecosystem Program Manager is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 ### Responsibilities
 
@@ -33,9 +33,9 @@ To be defined at time of business need.
 
 ## Ecosystem Program Manager
 
-### Job Grade
+### Job Level
 
-The Ecosystem Program Manager is a [grade 6](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The Ecosystem Program Manager is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 ### Responsibilities
 
@@ -63,9 +63,9 @@ The Ecosystem Program Manager will be responsible for the design, management & e
 
 ## Senior Ecosystem Program Manager
 
-### Job Grade
+### Job Level
 
-The Senior Channel Program Manager is a [grade 7](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The Senior Channel Program Manager is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 ### Responsibilities
 
@@ -95,9 +95,9 @@ The Sr. Ecosystem Program Manager will be responsible for the design, management
 
 ## Lead Ecosystem Program Manager
 
-### Job Grade
+### Job Level
 
-The Lead Ecosystem Program Manager is a [grade 8](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The Lead Ecosystem Program Manager is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 ### Responsibilities
 
@@ -128,9 +128,9 @@ The Lead Ecosystem Program Manager will set the direction and roadmap for the ov
 
 ## Manager, Ecosystem Programs
 
-### Job Grade
+### Job Level
 
-The Manager, Ecosystem Programs is a [grade 8](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The Manager, Ecosystem Programs is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 ### Responsibilities
 
@@ -142,9 +142,9 @@ To be defined at time of business need.
 
 ## Senior Manager, Ecosystem Programs
 
-### Job Grade
+### Job Level
 
-The Senior Manager, Ecosystem Programs is a [grade 9](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The Senior Manager, Ecosystem Programs is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 ### Responsibilities
 
@@ -177,9 +177,9 @@ The Sr. Manager, Ecosystem Programs will manage a team of Ecosystem Program Mana
 
 ## Director, Ecosystem Programs
 
-### Job Grade
+### Job Level
 
-The Director, Ecosystem Programs is a [grade 10](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The Director, Ecosystem Programs is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 ### Responsibilities
 
@@ -216,9 +216,9 @@ The Director, Ecosystem Programs will be responsible for the design, management 
 
 The Senior Director, Channel Program reports to the VP of Global Channels.
 
-### Job Grade
+### Job Level
 
-The Senior Director, Ecosystem Programs & Enablement is a [grade 11](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The Senior Director, Ecosystem Programs & Enablement is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 ### Responsibilities
 

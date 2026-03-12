@@ -9,9 +9,9 @@ description: "The Accounting Operations function is responsible for the strategy
 
 The Director, Accounting Operations leads our Accounting Shared Services teams including Payroll and Accounts Payable.
 
-#### Director, Accounting Operations Job Grade
+#### Director, Accounting Operations Job Level
 
-The Director, Accounting Operations is a [grade 10](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The Director, Accounting Operations is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 #### Director, Accounting Operations Responsibilities
 
@@ -46,9 +46,9 @@ The VP, Accounting Operations is responsible for the leadership, strategy, and e
 
 This role reports to the VP, Chief Accounting Officer.
 
-#### VP, Accounting Operations Job Grade
+#### VP, Accounting Operations Job Level
 
-The VP, Accounting Operations is a grade 12.
+The VP, Accounting Operations is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 #### VP, Accounting Operations Responsibilities
 

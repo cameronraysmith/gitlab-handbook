@@ -34,9 +34,9 @@ Being a Threat Intelligence Engineer at GitLab involves a mixture of traditional
 
 This position reports to a Senior Manager in Security Operations.
 
-#### Threat Intelligence Engineer (Intermediate) Job Grade
+#### Threat Intelligence Engineer (Intermediate) Job Level
 
-The Threat Intelligence Engineer is a [grade 6](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The Threat Intelligence Engineer is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 #### Threat Intelligence Engineer (Intermediate) Responsibilities
 
@@ -48,9 +48,9 @@ The Threat Intelligence Engineer is a [grade 6](/handbook/total-rewards/compensa
 
 ### Senior Threat Intelligence Engineer
 
-#### Senior Threat Intelligence Engineer Job Grade
+#### Senior Threat Intelligence Engineer Job Level
 
-The Senior Threat Intelligence Engineer is a [grade 7](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The Senior Threat Intelligence Engineer is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 #### Senior Threat Intelligence Engineer Responsibilities
 
@@ -73,9 +73,9 @@ The Senior Threat Intelligence Engineer is a [grade 7](/handbook/total-rewards/c
 
 ### Staff Threat Intelligence Engineer
 
-#### Staff Threat Intelligence Engineer Job Grade
+#### Staff Threat Intelligence Engineer Job Level
 
-The Staff Threat Intelligence Engineer is a [grade 8](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The Staff Threat Intelligence Engineer is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 #### Staff Threat Intelligence Engineer Responsibilities
 

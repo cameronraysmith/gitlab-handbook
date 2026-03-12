@@ -9,9 +9,9 @@ The Accounting and External Reporting team are responsible for generating accura
 
 The Senior Accountant, Accounting and External Reporting reports to the Manager, Accounting and External Reporting; Senior Manager, Accounting and External Reporting; or Director, Accounting and External Reporting.
 
-### Job Grade
+### Job Level
 
-The Senior Accountant, Accounting and External Reporting is a [grade 7](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The Senior Accountant, Accounting and External Reporting is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 ### Responsibilities
 
@@ -43,9 +43,9 @@ The Senior Accountant, Accounting and External Reporting is a [grade 7](/handboo
 
 The Manager, Accounting and External Reporting reports to the Senior Manager, Accounting and External Reporting or Director, Accounting and External Reporting.
 
-### Job Grade
+### Job Level
 
-The Manager, Accounting and External Reporting is a [grade 8](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades)
+The Manager, Accounting and External Reporting is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 ### Responsibilities
 
@@ -77,9 +77,9 @@ The Manager, Accounting and External Reporting is a [grade 8](/handbook/total-re
 
 The Senior Manager, Accounting and External Reporting reports to the Director, Accounting and External Reporting.
 
-### Job Grade
+### Job Level
 
-The Senior Manager, Accounting and External Reporting is a [grade 9](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The Senior Manager, Accounting and External Reporting is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 ### Additional Responsibilities
 

@@ -10,9 +10,9 @@ The Technical Enablement Program Manager is responsible for leading and managing
 
 The Senior Technical Enablement Program Manager reports to the Manager, Field Enablement Programs.
 
-#### Senior Technical Enablement Program Manager Job Grade
+#### Senior Technical Enablement Program Manager Job Level
 
-The Senior Technical Enablement Program Manager is a [grade 7](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The Senior Technical Enablement Program Manager is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 #### Senior Technical Enablement Program Manager Responsbilities
 

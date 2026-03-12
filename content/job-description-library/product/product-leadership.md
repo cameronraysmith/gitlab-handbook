@@ -12,9 +12,9 @@ directly or indirectly GitLab team members in the roles outlined in the [Product
 
 The VP of UX (User Experience) reports to the Chief Product Officer (CPO), and Directors of Product Design, UX Research, and Technical Writing report to the VP of UX.
 
-#### Job Grade
+#### Job Level
 
-The VP of UX is a [grade 12](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The VP of UX is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 #### Responsibilities
 
@@ -69,9 +69,9 @@ See more details about our hiring process on the [hiring handbook](/handbook/hir
 
 This role typically manages 4-6 direct reports, including Group Managers of Product Management, Directors of Product Management and Senior Directors of Product Management, and reports to the [Chief Product Officer](/job-description-library/product/chief-product-officer/).
 
-#### VP of Product Management - Job Grade
+#### VP of Product Management - Job Level
 
-The VP of Product Management is a [grade 12](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The VP of Product Management is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 #### VP of Product Management - Responsibilities
 
@@ -128,9 +128,9 @@ The VP of Product Management - Monetization is the PM DRI for the Fulfillment Se
 
 This role typically manages 4-6 direct reports, including Product Managers, Group Managers of Product Management, and Directors of Product Management, and reports to the [Chief Product Officer](/job-description-library/product/chief-product-officer/).
 
-#### Senior Director of Product Management - Job Grade
+#### Senior Director of Product Management - Job Level
 
-The  Senior Director, Product Management is a [grade 11](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The  Senior Director, Product Management is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 #### Senior Director of Product Management - Requirements
 
@@ -186,9 +186,9 @@ This is a senior leadership role within the Product Leadership team reporting di
 
 A detailed list of the types of projects the Chief of Staff, Product might work on can be found in the Product Handbook as well as on GitLab's [Direction](https://about.gitlab.com/direction/#fiscal-year-product-investment-themes), strategy, and [Vision](/handbook/company/vision/) pages.
 
-#### Chief of Staff - Job Grade
+#### Chief of Staff - Job Level
 
-The Chief of Staff, Product is a [grade 11](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The Chief of Staff, Product is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 #### Chief of Staff - Responsibilities
 

@@ -8,9 +8,9 @@ title: Quote to Cash
 
 The Senior Manager, Quote to Cash reports to the Senior Director, Sales Operations
 
-#### Senior Manager, Quote to Cash Job Grade
+#### Senior Manager, Quote to Cash Job Level
 
-The Senior Manager, Quote to Cash is a [grade 9](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The Senior Manager, Quote to Cash is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 #### Senior Manager, Quote to Cash Responsibilities
 
@@ -59,9 +59,9 @@ The next step for the Senior Manager, Quote to Cash is the Director, Quote to Ca
 
 The Director, Quote to Cash reports to the Senior Director, Sales Operations
 
-#### Director, Quote to Cash Job Grade
+#### Director, Quote to Cash Job Level
 
-The Director, Quote to Cash is a [grade 10](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The Director, Quote to Cash is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 #### Director, Quote to Cash Responsibilities
 

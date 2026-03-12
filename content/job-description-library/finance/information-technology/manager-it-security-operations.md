@@ -10,9 +10,9 @@ The Manager, IT Security Operations job family leads a team of highly-collaborat
 
 The Manager, IT Security Operations reports to the Sr Director, IT Operations.
 
-#### Manager, IT Security Operations Job Grade
+#### Manager, IT Security Operations Job Level
 
-The Manager, IT Security Operations is a [level 8](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The Manager, IT Security Operations is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 #### Manager, IT Security Operations Responsibilities
 

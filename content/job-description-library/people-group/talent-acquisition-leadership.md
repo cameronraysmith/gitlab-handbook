@@ -6,9 +6,9 @@ title: Talent Acquisition Leadership
 
 #### Associate Recruiting Manager
 
-##### Job Grade
+##### Job Level
 
-The Recruiting Lead is a [grade 7](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The Recruiting Lead is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 ##### Responsibilities
 
@@ -40,9 +40,9 @@ The Recruiting Lead is a [grade 7](/handbook/total-rewards/compensation/compensa
 
 #### Manager
 
-##### Job Grade
+##### Job Level
 
-The Manager, Recruiting is a [grade 8](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The Manager, Recruiting is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 ##### Responsibilities
 
@@ -73,9 +73,9 @@ The Manager, Recruiting is a [grade 8](/handbook/total-rewards/compensation/comp
 
 #### Senior Manager
 
-##### Job Grade
+##### Job Level
 
-The Senior Manager, Recruiting is a [grade 9](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The Senior Manager, Recruiting is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 ##### Responsibilities
 
@@ -106,9 +106,9 @@ The Senior Manager, Recruiting is a [grade 9](/handbook/total-rewards/compensati
 
 #### Director
 
-##### Job Grade
+##### Job Level
 
-The Director, Recruiting is a [grade 10](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The Director, Recruiting is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 ##### Responsibilities
 
@@ -136,9 +136,9 @@ The Director, Recruiting is a [grade 10](/handbook/total-rewards/compensation/co
 
 #### Senior Director, Talent Acquisition
 
-##### Job Grade
+##### Job Level
 
-The Senior Director, Talent Acquisition is a [grade 11](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The Senior Director, Talent Acquisition is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 ##### Responsibilities
 
@@ -168,9 +168,9 @@ The Senior Director, Talent Acquisition is a [grade 11](/handbook/total-rewards/
 
 The VP, Talent Acquisition reports to the [CPO](/job-description-library/people-group/chief-people-officer/).
 
-#### VP, Talent Acquisition Job Grade
+#### VP, Talent Acquisition Job Level
 
-The VP of Talent Acquisition is a [grade 12](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The VP of Talent Acquisition is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 #### VP, Talent Acquisition Responsibilities
 

@@ -44,17 +44,17 @@ They work with a combined team of Business Systems Engineers, Data Analysts, and
 
 {{% job-description-library/sales/performance %}}
 
-### Job Grades
+### Job Levels
 
-Read more about GitLab [Job Grades](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+Read more about GitLab [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618).
 
 ### Junior Business Systems Administrator
 
 The Junior Business Systems Administrator role extends the Business Systems Administrator role but without the specific demonstrated progressive experience requirement.
 
-#### Job Grade
+#### Job Level
 
-The Junior Business Systems Administrator is a [grade 5](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The Junior Business Systems Administrator is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 #### Requirements
 
@@ -93,9 +93,9 @@ The Junior Business Systems Administrator is a [grade 5](/handbook/total-rewards
 
 ### Intermediate Business Systems Administrator
 
-#### Job Grade
+#### Job Level
 
-The Business Systems Administrator is a [grade 6](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The Business Systems Administrator is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 #### Requirements
 
@@ -136,9 +136,9 @@ The Business Systems Administrator is a [grade 6](/handbook/total-rewards/compen
 
 The Senior Business Systems Administrator role extends the Business Systems Administrator role.
 
-#### Job Grade
+#### Job Level
 
-The Senior Business Systems Administrator is a [grade 7](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The Senior Business Systems Administrator is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 #### Requirements
 
@@ -174,9 +174,9 @@ The Senior Business Systems Administrator is a [grade 7](/handbook/total-rewards
 
 The Staff Business Systems Administrator role extends the Senior Business Systems Administrator role.
 
-#### Job Grade
+#### Job Level
 
-The Staff Business Systems Administrator is a [grade 8](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The Staff Business Systems Administrator is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 #### Requirements
 

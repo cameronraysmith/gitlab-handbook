@@ -7,9 +7,9 @@ summary: The GitLab awareness campaign manager will help run the management of t
 
 The GitLab awareness campaign manager will help run the management of the brand awareness campaigns, working across the company as well as with our agency to provide deliverables in a timely manner and launch awareness campaigns in select markets. This position is responsible for pushing the brand awareness campaigns across the finish line and reporting back metrics on the campaigns.
 
-### Job Grade
+### Job Level
 
-The Awareness Campaign Manager is a [grade 6](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The Awareness Campaign Manager is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 ### Responsibilities
 

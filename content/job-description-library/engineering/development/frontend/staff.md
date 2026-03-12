@@ -69,9 +69,9 @@ A Senior Frontend Engineer may want to pursue the engineering management track a
 - [Senior](/job-description-library/engineering/development/frontend/#senior-frontend-engineer)
 - Staff
 
-## Job Grade
+## Job Level
 
-The Staff Frontend Engineer is a [grade 8](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The Staff Frontend Engineer is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 ## Performance Indicators
 

@@ -9,9 +9,9 @@ description: Legal Operations supports Legal & Corporate Affairs processes with 
 
 The Legal Operations Manager reports to the Sr. Director, Contracts and Legal Operations.
 
-#### Legal Operations Manager Job Grade
+#### Legal Operations Manager Job Level
 
-The Legal Operations Manager is a [grade 7](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades)
+The Legal Operations Manager is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 #### Legal Operations Manager Responsibilities
 
@@ -42,9 +42,9 @@ The Legal Operations Manager is a [grade 7](/handbook/total-rewards/compensation
 
 The Senior Legal Operations Manager supports effective and efficient functioning of the GitLab Legal & Corporate Affairs team by identifying and implementing opportunities to optimize the operational and organizational aspects of the team. The Senior Legal Operations Manager reports to the Chief of Staff, Legal & Corporate Affairs.
 
-#### Senior Legal Operations Manager Job Grade
+#### Senior Legal Operations Manager Job Level
 
-The Senior Legal Operations Manager is a [grade 8](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades)
+The Senior Legal Operations Manager is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 #### Senior Legal Operations Manager Responsibilities
 
@@ -71,9 +71,9 @@ The Senior Legal Operations Manager is a [grade 8](/handbook/total-rewards/compe
 
 The Director, Contracts and Legal Operations reports to the [Chief Legal Officer](/job-description-library/legal-and-corporate-affairs/chief-legal-officer/).
 
-#### Director, Contracts and Legal Operations Job Grade
+#### Director, Contracts and Legal Operations Job Level
 
-The Director, Contracts and Legal Operations is a [grade 10](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades)
+The Director, Contracts and Legal Operations is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 #### Director, Contracts and Legal Operations Responsibilities
 
@@ -103,9 +103,9 @@ The Director, Contracts and Legal Operations is a [grade 10](/handbook/total-rew
 
 The Senior Director, Contracts and Legal Operations reports to the [Chief Legal Officer](/job-description-library/legal-and-corporate-affairs/chief-legal-officer/).
 
-#### Senior Director, Contracts and Legal Operations Job Grade
+#### Senior Director, Contracts and Legal Operations Job Level
 
-The Senior Director, Contracts and Legal Operations is a [grade 11](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The Senior Director, Contracts and Legal Operations is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 #### Senior Director, Contracts and Legal Operations Responsibilities
 
@@ -131,9 +131,9 @@ Outstanding interpersonal skills, the ability to interface effectively with busi
 
 The Vice President, Legal Operations reports to the [Chief Legal Officer](/job-description-library/legal-and-corporate-affairs/chief-legal-officer/).
 
-#### Vice President, Legal Operations Job Grade
+#### Vice President, Legal Operations Job Level
 
-The Vice President, Legal Operations is a [grade 12](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The Vice President, Legal Operations is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 #### Vice President, Legal Operations Responsibilities
 

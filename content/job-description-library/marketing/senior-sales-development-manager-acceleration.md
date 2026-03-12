@@ -5,9 +5,9 @@ summary: Oversee a team in the Sales Development organization, help them perform
 
 As a Senior Manager of Sales Development at GitLab, you'll get the opportunity to oversee a team in the Sales Development organization. You'll help your team perform and exceed expectations by training, coaching, and mentoring them to drive impactful results. You'll also partner closely with our Marketing and Sales teams to align on integrated campaigns, strategic business initiatives, improve processes, and ultimately generate qualified meetings and pipeline for GitLab's Sales organization.
 
-## Job Grade
+## Job Level
 
-The Senior Manager, Sales Development is a [grade 9](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The Senior Manager, Sales Development is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 ## Responsibilities
 

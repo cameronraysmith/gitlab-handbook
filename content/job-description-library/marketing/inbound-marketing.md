@@ -21,15 +21,15 @@ Inbound Marketing focuses on expanding GitLab's organic discovery with data-driv
 - Drive innovation and experimentation on the marketing site & trial experience to improve inbound demand creation & conversion.
 - Examine and report data across multiple channels to monitor marketing site growth.
 
-## Job Grade
+## Job Level
 
-- The Inbound Marketing Associate is a [grade #5](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades) role.
-- The Inbound Marketing Manager is a [grade #6](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades) role.
-- The Senior Inbound Marketing Manager is a [grade #7](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades) role.
-- The Manager, Inbound Marketing is a [grade #8](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades) role.
-- The Senior Manager, Inbound Marketing is a [grade #9](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades) role.
-- The Director, Inbound Marketing is a [grade #10](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades) role.
-- The Senior Director, Inbound Marketing is [grade #11](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades) role.
+- The Inbound Marketing Associate is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
+- The Inbound Marketing Manager is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
+- The Senior Inbound Marketing Manager is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
+- The Manager, Inbound Marketing is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
+- The Senior Manager, Inbound Marketing is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
+- The Director, Inbound Marketing is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
+- The Senior Director, Inbound Marketing is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 ## Levels
 

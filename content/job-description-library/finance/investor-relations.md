@@ -7,9 +7,9 @@ description: "The Investor Relations team drives the strategy and long-term mark
 
 The Investor Relations analyst will be involved in multiple IR activities. They develop a deep and strategic understanding of GitLab's business, industry and competitors, and work directly with senior executives and Wall Street analysts. The IR Analyst enables the team to scale GitLab's activities, reach more investors, and leverage our C-level executives. We are a small team, so the IR analyst will experience all aspects of IR.  This role reports to the Vice President of Investor Relations.
 
-### Job Grade
+### Job Level
 
-The Investor Relations Analyst is a [grade 6](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The Investor Relations Analyst is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 ### Responsibilities
 
@@ -37,9 +37,9 @@ The Investor Relations Analyst is a [grade 6](/handbook/total-rewards/compensati
 
 The Vice President of Investor Relations drives the strategy and long-term market positioning of GitLab in the public financial markets. This position reports to the CFO and works closely with senior leadership across the company including interaction with the executive team. This position will be responsible for developing and executing an effective investor communications strategy, performing financial analysis, and maintaining strong relationships with investors, investment banks and analysts. The VP of IR is expected to be deeply immersed in GitLab's values of transparency and efficiency and has a passionate point of view of how to incorporate those values into GitLab's investor relations strategy and process.
 
-### Job Grade
+### Job Level
 
-The Vice President, Investor Relations is a [grade 12](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).\
+The Vice President, Investor Relations is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.\
 
 ### Responsibilities
 

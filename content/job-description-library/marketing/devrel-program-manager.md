@@ -13,9 +13,9 @@ Members of the Developer Relations Programs Management team serve as liaisons to
 
 The Associate Developer Relations Program Manager is responsible for managing operations for the Developer Relations Programs applications workflows (manual and automated) and communicating with applicants and program members via the community applications queue. This role maintains the tool-stack responsible for the workflows and collaborates with teams across Marketing and Sales for efficient operations and reporting. This role also has a marketing component of building and executing campaigns (emails, newsletters, events) for driving program membership and retention.
 
-### Job Grade
+### Job Level
 
-Associate Developer Relations Program Manager is a [grade 5](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+Associate Developer Relations Program Manager is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 ### Responsibilities
 
@@ -63,9 +63,9 @@ Nice-to-haves:
 
 The Developer Relations Program Manager supports and grows GitLab's community by engaging and enabling GitLab community members through technical content and continuous engagement.
 
-### Job Grade
+### Job Level
 
-The Developer Relations Program Manager is a [grade 6](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The Developer Relations Program Manager is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 ### Responsibilities
 
@@ -105,9 +105,9 @@ See also the respective specialty performance indicators for any additional metr
 
 ## Senior Developer Relations Program Manager
 
-### Job Grade
+### Job Level
 
-The Senior Developer Relation Program Manager is a [grade 7](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The Senior Developer Relation Program Manager is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 ### Responsibilities
 
@@ -145,9 +145,9 @@ See also the respective specialty performance indicators for any additional metr
 
 ## Manager, Developer Relations Programs
 
-### Job Grade
+### Job Level
 
-The Manager, Developer Relations Programs is a [grade 8](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The Manager, Developer Relations Programs is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 ### Responsibilities
 

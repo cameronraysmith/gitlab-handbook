@@ -28,9 +28,9 @@ At GitLab, UX Research Operations Specialists enable and scale user research cap
 
 The UX Research Operations Specialist (Intermediate) reports to a [UX Research Manager](/job-description-library/product/ux-research-manager/#manager-ux-research).
 
-#### Job Grade
+#### Job Level
 
-The UX Research Operations Specialist (Intermediate) is a [grade 6](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The UX Research Operations Specialist (Intermediate) is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 #### Responsibilities
 
@@ -55,9 +55,9 @@ The UX Research Operations Specialist (Intermediate) is a [grade 6](/handbook/to
 
 The Senior UX Research Operations Coordinator reports to a [UX Research Manager](/job-description-library/product/ux-research-manager/#manager-ux-research).
 
-#### Job Grade
+#### Job Level
 
-The Senior UX Research Operations Specialist is a [grade 7](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The Senior UX Research Operations Specialist is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 #### Responsibilities
 
@@ -82,9 +82,9 @@ The Senior UX Research Operations Specialist is a [grade 7](/handbook/total-rewa
 
 The Staff UX Research Operations Coordinator reports to a [Senior UX Research Manager](/job-description-library/product/ux-research-manager/#manager-ux-research).
 
-#### Job Grade
+#### Job Level
 
-The Staff UX Research Operations Specialist is a [grade 8](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The Staff UX Research Operations Specialist is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 #### Responsibilities
 
@@ -109,9 +109,9 @@ The Staff UX Research Operations Specialist is a [grade 8](/handbook/total-rewar
 
 The Principal UX Research Operations Coordinator reports to a [Senior UX Research Manager](/job-description-library/product/ux-research-manager/#manager-ux-research).
 
-#### Job Grade
+#### Job Level
 
-The Principal UX Research Operations Specialist is a [grade 9](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The Principal UX Research Operations Specialist is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 #### Responsibilities
 

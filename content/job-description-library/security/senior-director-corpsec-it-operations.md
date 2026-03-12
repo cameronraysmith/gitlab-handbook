@@ -10,9 +10,9 @@ The Corporate Security & IT Operations Job Family leads a team of highly-collabo
 
 The Director, Corporate Security & IT Operations reports to the [CISO](/job-description-library/chief-information-security-officer/chief-information-security-officer/)
 
-#### Senior Director, Corporate Security & IT Operations Job Grade
+#### Senior Director, Corporate Security & IT Operations Job Level
 
-The Senior Director, Corporate Security & IT Operations is a [level 11](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The Senior Director, Corporate Security & IT Operations is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 #### Senior Director, Corporate Security & IT Operations Responsibilities
 

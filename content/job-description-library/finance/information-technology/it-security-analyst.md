@@ -29,9 +29,9 @@ This job family reports to the Director, IT Operations.
 
 ### IT Security Analyst (Intermediate)
 
-#### IT Security Analyst (Intermediate) Job Grade
+#### IT Security Analyst (Intermediate) Job Level
 
-The IT Security Analyst is a [grade 6](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The IT Security Analyst is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 #### IT Security Analyst (Intermediate) Responsibilities
 
@@ -43,9 +43,9 @@ The IT Security Analyst position has all the same requirements as the ones outli
 
 ### Senior IT Security Analyst
 
-#### Senior IT Security Analyst Job Grade
+#### Senior IT Security Analyst Job Level
 
-The IT Security Analyst is a [grade 7](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The IT Security Analyst is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 #### Senior IT Security Analyst Responsibilities
 

@@ -12,9 +12,9 @@ They own the delivery of test automation tools and strategy and coordinate acros
 
 ## Manager, Quality Engineering
 
-### Job Grade
+### Job Level
 
-The Manager, Quality Engineering is a [grade 8](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The Manager, Quality Engineering is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 ### Responsibilities
 
@@ -82,9 +82,9 @@ As a result an interview can be canceled at any time even if the interviews are 
 
 The Senior Manager, Quality Engineering role extends the [Manager, Quality Engineering](#manager-quality-engineering) role.
 
-### Job Grade
+### Job Level
 
-The Senior Manager, Quality Engineering is a [grade 9](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The Senior Manager, Quality Engineering is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 ### Responsibilities
 
@@ -130,9 +130,9 @@ As a result an interview can be canceled at any time even if the interviews are 
 
 The Director, Quality Engineering role extends the [Manager, Quality Engineering](#manager-quality-engineering) role.
 
-### Job Grade
+### Job Level
 
-The Director, Quality Engineering is a [grade 10](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The Director, Quality Engineering is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 ### Responsibilities
 
@@ -165,9 +165,9 @@ industry standard libraries (test tooling, orchestration, performance, and etc) 
 
 The VP of Quality role extends the [Director, Quality Engineering](#director-quality-engineering) role.
 
-### Job Grade
+### Job Level
 
-The VP of Quality is a [grade 12](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The VP of Quality is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 ### Responsibilities
 

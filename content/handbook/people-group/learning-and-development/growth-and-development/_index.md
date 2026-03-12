@@ -217,11 +217,11 @@ Please use the [Other G&D Types](https://gitlab.com/gitlab-com/people-group/lear
 >
 > We appreciate your patience and are excited to come back with an even stronger coaching experience.
 
-Please note, using G&D for coaching is only available for managers and leaders grade 8+. Team members job grade 4-7 can receive external coaching from [Modern Health](/handbook/total-rewards/benefits/modern-health/#understanding-your-options).
+Please note, using G&D for coaching is only available for managers and leaders grade 8+. Team members with approprtiate job levels can receive external coaching from [Modern Health](/handbook/total-rewards/benefits/modern-health/#understanding-your-options).
 
 #### Coaching Right Now
 
-**Description:** Professional coaching is available for managers and leaders job grade 8+ to support development in their professional area of interest. Team members job grade 4-7 can receive external coaching from [Modern Health](/handbook/total-rewards/benefits/modern-health/) and internal coaching from our [internal resources](/handbook/leadership/coaching/). Team members are expected to know their confidentiality obligations and are responsible for keeping coaching conversations [SAFE](/handbook/legal/safe-framework/).
+**Description:** Professional coaching is available for managers and leaders with appropritate job levels to support development in their professional area of interest. Team members with lower job levels can receive external coaching from [Modern Health](/handbook/total-rewards/benefits/modern-health/) and internal coaching from our [internal resources](/handbook/leadership/coaching/). Team members are expected to know their confidentiality obligations and are responsible for keeping coaching conversations [SAFE](/handbook/legal/safe-framework/).
 
 Our partnership with  [Coaching Right Now](https://docs.google.com/document/d/188H3iuIY9JwE4kmAeoLobNz-e6j-rKie/edit?usp=sharing&ouid=113211236094818760555&rtpof=true&sd=true) connects team members with GitLab-vetted coaches - [read their coaching bios here](https://drive.google.com/file/d/1_5q7aq4diWsXq0O9csQF40skZV4f_L_L/view?usp=drive_link). Team members can book 4, 6, or 8hrs of coaching. Availability is first come, first served. Pairing with a coach via Coaching Right Now saves time and energy looking for a coach that is aligned to GitLab values and way of working.
 
@@ -237,7 +237,7 @@ Coaching Right Now will invoice GitLab directly for the costs, you do not need t
 
 Apply for a coach via Coaching Right Now by opening an issue using the [coaching template](https://gitlab.com/gitlab-com/people-group/learning-development/growth-and-development-requests/-/issues/new?issuable_template=g-and-d-coaching).
 
-**Reimbursement Requirements:** Remember only managers or Individual Contributors job grade 8+ are eligible. Coaching Right Now will invoice GitLab directly for your engagement.
+**Reimbursement Requirements:** Remember only managers or Individual Contributors with approprtiate job levels are eligible. Coaching Right Now will invoice GitLab directly for your engagement.
 
 #### Other Coaching Opportunities
 

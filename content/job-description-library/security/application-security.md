@@ -51,9 +51,9 @@ Learn more about our role [on the Application Security Handbook page](/handbook/
 
 This position reports to the [Security Manager, Application Security](#security-manager-application-security) role at GitLab.
 
-#### Application Security Engineer (Intermediate) Job Grade
+#### Application Security Engineer (Intermediate) Job Level
 
-The role is a [grade 6](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The role is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 #### Application Security Engineer (Intermediate) Responsibilities
 
@@ -67,9 +67,9 @@ The role is a [grade 6](/handbook/total-rewards/compensation/compensation-calcul
 
 This position reports to the [Security Manager, Application Security](#security-manager-application-security) role at GitLab.
 
-#### Senior Application Security Engineer Job Grade
+#### Senior Application Security Engineer Job Level
 
-The role is a [grade 7](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The role is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 #### Senior Application Security Engineer Responsibilities
 
@@ -95,9 +95,9 @@ The role is a [grade 7](/handbook/total-rewards/compensation/compensation-calcul
 
 This position reports to the [Security Manager, Application Security](#security-manager-application-security) role at GitLab.
 
-#### Staff Application Security Engineer Job Grade
+#### Staff Application Security Engineer Job Level
 
-The role is a [grade 8](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The role is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 #### Staff Application Security Engineer Responsibilities
 
@@ -147,9 +147,9 @@ In addition to the general requirements for [Application Security Engineers](#ap
 
 This position reports to the [Application Security Senior Manager](/job-description-library/security/application-security/) role at GitLab.
 
-#### Job Grade
+#### Job Level
 
-The Application Security Manager is a [grade 8](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The Application Security Manager is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 #### Responsibilities
 
@@ -189,9 +189,9 @@ Enjoys working hard; is action-oriented and full of energy for the things he/she
 
 This position reports to the [Product Security Director](/job-description-library/security/security-leadership/#director-security).
 
-#### Job Grade
+#### Job Level
 
-The Application Security Senior Manager is a [grade 9](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The Application Security Senior Manager is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 #### Responsibilities
 

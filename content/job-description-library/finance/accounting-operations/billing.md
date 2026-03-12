@@ -11,7 +11,7 @@ The Billing Operations Team at GitLab form part of the Revenue Accounting Group 
 
 The Billing Operations Intern reports to the Manager, Billing or above.
 
-The Billing Operations Associate is a [grade 4](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades)
+The Billing Operations Associate is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 #### Billing Operations Intern Responsibilities
 
@@ -33,9 +33,9 @@ The Billing Operations Associate is a [grade 4](/handbook/total-rewards/compensa
 
 The Billing Operations Associate reports to the Manager, Billing or above.
 
-#### Billing Operations Associate Job Grade
+#### Billing Operations Associate Job Level
 
-The Billing Operations Associate is a [grade 5](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades)
+The Billing Operations Associate is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 #### Billing Operations Associate Responsibilities
 
@@ -62,9 +62,9 @@ The Billing Operations Associate is a [grade 5](/handbook/total-rewards/compensa
 
 The Billing Operations Analyst reports to the Manager, Billing or above.
 
-#### Billing Operations Analyst Job Grade
+#### Billing Operations Analyst Job Level
 
-The Billing Operations Analyst is a [grade 6](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades)
+The Billing Operations Analyst is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 #### Billing Operations Analyst Responsibilities
 
@@ -103,9 +103,9 @@ The Billing Operations Analyst is a [grade 6](/handbook/total-rewards/compensati
 
 The Senior Billing Operations Analyst reports to the Manager, Billing or above.
 
-#### Senior Billing Operations Analyst Job Grade
+#### Senior Billing Operations Analyst Job Level
 
-The Senior Billing Operations Analyst is a [grade 7](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The Senior Billing Operations Analyst is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 #### Senior Billing Operations Analyst Responsibilities
 
@@ -135,9 +135,9 @@ The Senior Billing Operations Analyst is a [grade 7](/handbook/total-rewards/com
   - Google Suite (Gmail, Google Docs, Sheets, etc.)
   - Slack (preferred, not required)
 
-### Lead Billing Operations Analyst Job Grade
+### Lead Billing Operations Analyst Job Level
 
-The Lead Billing Operations Analyst is a [grade 7](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The Lead Billing Operations Analyst is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 #### Lead Billing Operations Analyst Responsibilities
 
@@ -168,9 +168,9 @@ The Lead Billing Operations Analyst is a [grade 7](/handbook/total-rewards/compe
 
 The Manager, Billing Reports to the Sr. Manager, Billing or above.
 
-#### Manager, Billing Operations Job Grade
+#### Manager, Billing Operations Job Level
 
-The Manager, Billing is a [grade 8](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The Manager, Billing is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 #### Manager, Billing Operations Responsibilities
 
@@ -211,9 +211,9 @@ The Manager, Billing is a [grade 8](/handbook/total-rewards/compensation/compens
 
 The Senior Manager, Billing Reports into the Director, Billing & Collections.
 
-#### Senior Manager, Billing Job Grade
+#### Senior Manager, Billing Job Level
 
-The Senior Manager, Billing is a [grade 9](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The Senior Manager, Billing is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 #### Senior Manager Billing Responsibilities
 
@@ -257,9 +257,9 @@ The Senior Manager, Billing is a [grade 9](/handbook/total-rewards/compensation/
 
 The Director, Billing & Collections reports to the Senior Director, Billing & Collections or above.
 
-#### Director, Billing and Collections Job Grade
+#### Director, Billing and Collections Job Level
 
-The Director, Billing and Collections is a [grade 10](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The Director, Billing and Collections is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 #### Director, Billing and Collections Responsibilities
 
@@ -297,9 +297,9 @@ The Senior Director, Billing & Collections position provides the strategic visio
 
 The Director, Billing & Collections reports to the VP, Revenue Accounting.
 
-#### Senior Director, Billing and Collections Job Grade
+#### Senior Director, Billing and Collections Job Level
 
-The Director, Billing and Collections is a [grade 11](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The Director, Billing and Collections is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 #### Senior Director, Billing and Collections Responsibilities
 

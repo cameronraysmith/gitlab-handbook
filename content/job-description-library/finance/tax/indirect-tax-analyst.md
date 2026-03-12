@@ -6,9 +6,9 @@ title: "Indirect Tax Analyst"
 
 The Indirect Tax Analyst reports to the Multinational Tax Manager - Indirect Tax
 
-## Indirect Tax Analyst Job Grade
+## Indirect Tax Analyst Job Level
 
-The Indirect Tax Analyst is a job [grade 6](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The Indirect Tax Analyst is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 ## Indirect Tax Analyst Responsibilities
 

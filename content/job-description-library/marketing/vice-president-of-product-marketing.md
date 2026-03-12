@@ -5,9 +5,9 @@ summary: Be responsible for managing and building the product marketing, technic
 
 As the Vice President of Product Marketing, you will be responsible for managing and building the product marketing, technical marketing, competitive intelligence & market research and customer insights teams.
 
-### Job Grade
+### Job Level
 
-The Vice President, Product Marketing is a [grade 12](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The Vice President, Product Marketing is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 ### Responsibilities
 

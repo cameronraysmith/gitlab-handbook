@@ -21,7 +21,7 @@ The Renewals job family delivers to an essential moment in the customer journey,
 
 The Associate Renewals Manager reports to the Manager, Renewals or Senior Manager, Renewals.
 
-### Associate Renewals Manager Job Grade
+### Associate Renewals Manager Job Level
 
 The Associate Renewals Manager is a grade 5.
 
@@ -51,7 +51,7 @@ The Associate Renewals Manager is a grade 5.
 
 The Renewals Manager reports to the Manager, Renewals or Senior Manager, Renewals.
 
-### Renewals Manager Job Grade
+### Renewals Manager Job Level
 
 The Renewals Manager is a grade 6.
 
@@ -71,7 +71,7 @@ The Renewals Manager is a grade 6.
 
 The Senior Renewals Manager reports to the Manager, Renewals or Senior Manager, Renewals.
 
-### Senior Renewals Manager Job Grade
+### Senior Renewals Manager Job Level
 
 The Senior Renewals Manager is a grade 7.
 
@@ -91,7 +91,7 @@ The Senior Renewals Manager is a grade 7.
 
 The Manager, Renewals reports to the Sr. Director, Renewals.
 
-### Manager, Renewals Job Grade
+### Manager, Renewals Job Level
 
 The Manager, Renewals is a grade 8.
 
@@ -114,9 +114,9 @@ The Manager, Renewals is a grade 8.
 
 The Senior Manager, Renewals reports to the Sr. Director, Renewals.
 
-### Senior Manager, Renewals Job Grade
+### Senior Manager, Renewals Job Level
 
-The Manager, Renewals is a grade 9.
+The Manager, Renewals is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 ### Senior Manager, Renewals Responsibilities
 
@@ -134,9 +134,9 @@ Extends to that of an Manager, Renewals
 
 The Senior Director, Renewals reports to the Vice President of Customer Success.
 
-### Senior Director, Renewals Job Grade
+### Senior Director, Renewals Job Level
 
-The Senior Director, Renewals is a grade 11.
+The Senior Director, Renewals is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 ### Senior Director, Renewals Responsibilities
 

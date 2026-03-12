@@ -5,9 +5,9 @@ RoleName: "Public Sector Inside Account Representative"
 
 ## Inside Sales Representative
 
-### Job Grade
+### Job Level
 
-The Inside Sales Representative is a [grade 6](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The Inside Sales Representative is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 ### Responsibilities
 
@@ -36,9 +36,9 @@ The Inside Sales Representative is a [grade 6](/handbook/total-rewards/compensat
 
 ## Public Sector Inside Sales Representative
 
-### Job Grade
+### Job Level
 
-The Public Sector Inside Sales Representative is a [grade 6](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The Public Sector Inside Sales Representative is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 ### Additional Responsibilities
 
@@ -48,9 +48,9 @@ The Public Sector Inside Sales Representative is a [grade 6](/handbook/total-rew
 
 ## Senior Inside Sales Representative
 
-### Job Grade
+### Job Level
 
-The Senior Inside Sales Representative is a [grade 7](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The Senior Inside Sales Representative is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 ### Additional Responsibilities
 

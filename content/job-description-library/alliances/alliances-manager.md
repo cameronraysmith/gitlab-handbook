@@ -8,9 +8,9 @@ title: "Technology Partner Manager"
 
 The Associate Technology Partner Manager reports to Manager, Technology Partner Managers.
 
-#### Associate Technology Partner Manager Job Grade
+#### Associate Technology Partner Manager Job Level
 
-The Associate Technology Partner Manager is a [grade 5](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The Associate Technology Partner Manager is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 #### Associate Technology Partner Manager Responsibilities
 
@@ -39,9 +39,9 @@ The Associate Technology Partner Manager is a [grade 5](/handbook/total-rewards/
 
 The Technology Partner Manager (Intermediate) reports to Manager, Technology Partner Managers.
 
-#### Technology Partner Manager (Intermediate) Job Grade
+#### Technology Partner Manager (Intermediate) Job Level
 
-The Technology Partner Manager (Intermediate) is a [grade 6](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The Technology Partner Manager (Intermediate) is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 #### Technology Partner Manager (Intermediate) Responsibilities
 
@@ -58,9 +58,9 @@ The Technology Partner Manager (Intermediate) is a [grade 6](/handbook/total-rew
 
 The Senior Technology Partner Manager reports to Manager, Technology Partner Managers.
 
-#### Senior Technology Partner Manager Job Grade
+#### Senior Technology Partner Manager Job Level
 
-The Senior Technology Partner Manager is a [grade 7](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The Senior Technology Partner Manager is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 #### Senior Technology Partner Manager Responsibilities
 
@@ -80,9 +80,9 @@ Extends that of the Technology Partner Manager (Intermediate) responsibilities
 
 The Manager, Technology Partner Managers reports to the VP, Alliances.
 
-#### Manager, Technology Partner Managers Job Grade
+#### Manager, Technology Partner Managers Job Level
 
-The Manager, Technology Partner Managers is a [grade 8](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The Manager, Technology Partner Managers is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 #### Manager, Technology Partner Managers Responsibilities
 
@@ -111,9 +111,9 @@ The Manager, Technology Partner Managers is a [grade 8](/handbook/total-rewards/
 
 The Senior Manager, Technology Partner Managers reports to the Director or VP, Alliances.
 
-#### Senior Manager, Technology Partner Managers Job Grade
+#### Senior Manager, Technology Partner Managers Job Level
 
-The Senior Manager, Technology Partner Managers is a [grade 9](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The Senior Manager, Technology Partner Managers is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 #### Senior Manager, Technology Partner Managers Responsibilities
 

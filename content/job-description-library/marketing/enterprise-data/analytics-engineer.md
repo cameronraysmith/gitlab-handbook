@@ -8,9 +8,9 @@ title: Analytics Engineering
 
 The Associate Analytics Engineer reports to the [Manager, Data.](/job-description-library/marketing/enterprise-data/manager-data)
 
-### Associate Analytics Engineer Job Grade
+### Associate Analytics Engineer Job Level
 
-The Associate Analytics Engineer is a [grade 5](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The Associate Analytics Engineer is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 ### Responsibilities
 
@@ -46,9 +46,9 @@ As a team member responsible for helping to bridge the gap between business and 
 
 The Analytics Engineer reports to the [Manager, Data.](/job-description-library/marketing/enterprise-data/manager-data)
 
-### Analytics Engineer Job Grade
+### Analytics Engineer Job Level
 
-The Analytics Engineer is a [grade 6](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The Analytics Engineer is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 ### Analytics Engineer Responsibilities
 
@@ -73,9 +73,9 @@ Requirements for the Analytics Engineer (Intermediate) extend the Associate Anal
 
 The Senior Analytics Engineer reports to the [Manager, Data.](/job-description-library/marketing/enterprise-data/manager-data)
 
-### Senior Analytics Engineer Job Grade
+### Senior Analytics Engineer Job Level
 
-The Senior Analytics Engineer is a [grade 7](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The Senior Analytics Engineer is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 ### Senior Analytics Engineer Responsibilities
 
@@ -102,11 +102,11 @@ Requirements for the Senior Analytics Engineer extend the Analytics Engineer (In
 
 The Staff Analytics Engineer reports to the [Manager, Data.](/job-description-library/marketing/enterprise-data/manager-data)
 
-### Staff Analytics Engineer Job Grade
+### Staff Analytics Engineer Job Level
 
-The Staff Analytics Engineer is a [grade 8](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The Staff Analytics Engineer is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
-**Market Justification:** From a survey data perspective 98 companies have this role with an average of 3 employee incumbents in all industries. In tech there are 33 companies reporting an average of 2 employee incumbents. The business justification for Analytics Engineer Staff and Principal job grades is to retain and develop deep technical talent by establishing Individual Contributor focused career paths for our team members who do not want to move into [Data People Management](/job-description-library/marketing/enterprise-data/manager-data/). Despite residing in the Finance Division, all Data job families are deeply technical in nature and require knowledge of databases, SQL, and modeling. Education in a technical field, typically Computer Science, Mathematics, Management Information Systems, or Data Analytics is typical for individuals in Data careers. At GitLab, the Analytics Engineer role is critical to support the growing Data Program because it helps glue together the business-facing Data Analyst roles with the technology-focused Data Engineering roles by creating data solutions for both roles. The Analytics Engineer is a specialized in dbt, which GitLab has chosen as the standard for developing Trusted Data Models.
+**Market Justification:** From a survey data perspective 98 companies have this role with an average of 3 employee incumbents in all industries. In tech there are 33 companies reporting an average of 2 employee incumbents. The business justification for Analytics Engineer Staff and Principal job levels is to retain and develop deep technical talent by establishing Individual Contributor focused career paths for our team members who do not want to move into [Data People Management](/job-description-library/marketing/enterprise-data/manager-data/). Despite residing in the Finance Division, all Data job families are deeply technical in nature and require knowledge of databases, SQL, and modeling. Education in a technical field, typically Computer Science, Mathematics, Management Information Systems, or Data Analytics is typical for individuals in Data careers. At GitLab, the Analytics Engineer role is critical to support the growing Data Program because it helps glue together the business-facing Data Analyst roles with the technology-focused Data Engineering roles by creating data solutions for both roles. The Analytics Engineer is a specialized in dbt, which GitLab has chosen as the standard for developing Trusted Data Models.
 
 ### Staff Analytics Engineer Responsibilities
 
@@ -149,11 +149,11 @@ Specializations within the Staff Analytics Engineer extend the Senior Analytics 
 
 The Principal Analytics Engineer reports to the [Manager, Data](/job-description-library/marketing/enterprise-data/manager-data) or [Director, Data & Analytics](/job-description-library/marketing/enterprise-data/data-and-insights-executive/#director-data-and-insights).
 
-### Principal Analytics Engineer Job Grade
+### Principal Analytics Engineer Job Level
 
-The Principal Analytics Engineer is a [grade 9](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The Principal Analytics Engineer is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
-**Market Justification:** While there is limited supporting survey data for a grade 9, the same market justification for a Staff Analytics Engineer holds true for a Principal Analytics Engineer. In addition, Analytics Engineering is a relatively new job family in the Data space and is not as mature as the well-established Data Analysis, Data Engineering, and Data Scientist job families. Despite this, the Analytics Engineering job family is growing quickly and there are reasonable analysis to support the addition of new job grades:
+**Market Justification:** While there is limited supporting survey data for a grade 9, the same market justification for a Staff Analytics Engineer holds true for a Principal Analytics Engineer. In addition, Analytics Engineering is a relatively new job family in the Data space and is not as mature as the well-established Data Analysis, Data Engineering, and Data Scientist job families. Despite this, the Analytics Engineering job family is growing quickly and there are reasonable analysis to support the addition of new job levels:
 
 - From a survey data perspective 11 companies have this role with an average of 1 employee incumbent in all industries.
 - a LinkedIn search on 2021-08-16 identified 3 Principal Analytics Engineers within the tech sector.

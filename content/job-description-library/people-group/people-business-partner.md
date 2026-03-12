@@ -10,9 +10,9 @@ PBPs contribute to the overall success of People Group driven initiatives by fac
 
 ## Associate People Business Partner (PBP)
 
-### Associate People Business Partner (PBP) Job Grade
+### Associate People Business Partner (PBP) Job Level
 
-The Associate People Business Partner is a [grade 5](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The Associate People Business Partner is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 ### Associate People Business Partner (PBP) Responsibilities
 
@@ -40,9 +40,9 @@ The Associate People Business Partner is a [grade 5](/handbook/total-rewards/com
 
 ## Intermediate People Business Partner (PBP)
 
-### Intermediate People Business Partner (PBP) Job Grade
+### Intermediate People Business Partner (PBP) Job Level
 
-The People Business Partner is a [grade 6](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The People Business Partner is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 ### Intermediate People Business Partner (PBP) Responsibilities
 
@@ -70,9 +70,9 @@ The People Business Partner is a [grade 6](/handbook/total-rewards/compensation/
 
 ## Senior People Business Partner (PBP)
 
-### Senior People Business Partner (PBP) Job Grade
+### Senior People Business Partner (PBP) Job Level
 
-The Senior People Business Partner is a [grade 7](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The Senior People Business Partner is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 ### Senior People Business Partner (PBP) Responsibilities
 
@@ -104,9 +104,9 @@ The Senior People Business Partner is a [grade 7](/handbook/total-rewards/compen
 
 ## Manager, People Business Partner (PBP)
 
-### Manager, People Business Partner (PBP) Job Grade
+### Manager, People Business Partner (PBP) Job Level
 
-The Manager, People Business Partner is a [grade 8](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The Manager, People Business Partner is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 This job may be an individual contributor or a manager of people, but the title is aligned with the market practice and scope of influence for the role.
 
 **Market Justification:** The business need for this role as an individual contributor is to ensure the proper experience and expertise in partnering with leadership at the company. The PBP team brings a vast amount of knowledge with respect to strategic operations in the role. In the market it is common to have this role as an individual contributor with over 50 companies reporting data for this role for an average of 2 incumbents in the role.
@@ -141,9 +141,9 @@ This job may be an individual contributor or a manager of people, but the title 
 
 ## Senior Manager, People Business Partner (PBP)
 
-### Senior Manager, People Business Partner (PBP) Job Grade
+### Senior Manager, People Business Partner (PBP) Job Level
 
-The Senior Manager, People Business Partner is a [grade 9](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades)
+The Senior Manager, People Business Partner is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 ### Senior Manager, People Business Partner (PBP) Responsibilities
 
@@ -176,9 +176,9 @@ The Senior Manager, People Business Partner is a [grade 9](/handbook/total-rewar
 
 ## Director, People Business Partner (PBP)
 
-### Director, People Business Partner (PBP) Job Grade
+### Director, People Business Partner (PBP) Job Level
 
-The Director People Business Partner is a [grade 10](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The Director People Business Partner is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 ### Director, People Business Partner (PBP) Responsibilities
 
@@ -209,9 +209,9 @@ The Director People Business Partner is a [grade 10](/handbook/total-rewards/com
 
 ## Senior Director, People Business Partner (PBP)
 
-### Senior Director, People Business Partner (PBP) Job Grade
+### Senior Director, People Business Partner (PBP) Job Level
 
-The Senior Director, People Business Partner is a [job grade 11](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The Senior Director, People Business Partner role is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 ### Senior Director, People Business Partner (PBP) Responsibilities
 

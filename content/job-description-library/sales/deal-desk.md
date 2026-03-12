@@ -8,9 +8,9 @@ title: "Deal Desk"
 
 The Deal Desk Specialist reports to Manager, Deal Desk.
 
-#### Deal Desk Specialist Job Grade
+#### Deal Desk Specialist Job Level
 
-The Deal Desk Specialist is a [grade 5](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The Deal Desk Specialist is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 #### Deal Desk Specialist Responsibilities
 
@@ -50,9 +50,9 @@ The Deal Desk Specialist is a [grade 5](/handbook/total-rewards/compensation/com
 
 The Deal Desk Analyst reports to the Manager, Deal Desk.
 
-#### Deal Desk Analyst Job Grade
+#### Deal Desk Analyst Job Level
 
-The Deal Desk Analyst is a [grade 6](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The Deal Desk Analyst is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 #### Deal Desk Analyst Responsibilities
 
@@ -95,7 +95,7 @@ The Deal Desk Analyst is a [grade 6](/handbook/total-rewards/compensation/compen
 
 The Deal Strategist reports to the Manager, Deal Desk.
 
-#### Deal Strategist Job Grade
+#### Deal Strategist Job Level
 
 The Deal Strategist is a Grade 7
 
@@ -135,7 +135,7 @@ The Deal Strategist is a Grade 7
 
 The Senior Deal Strategist reports to the Manager, Deal Desk.
 
-#### Senior Deal Strategist Job Grade
+#### Senior Deal Strategist Job Level
 
 The Senior Deal Strategist is a Grade 8
 
@@ -178,9 +178,9 @@ The Senior Deal Strategist is a Grade 8
 
 The Manager, Deal Desk reports to the Senior Manager, Deal Desk.
 
-#### Manager, Deal Desk Job Grade
+#### Manager, Deal Desk Job Level
 
-The Manager, Deal Desk is a [grade 8](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The Manager, Deal Desk is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 #### Manager, Deal Desk Responsibilities
 
@@ -216,9 +216,9 @@ The Manager, Deal Desk is a [grade 8](/handbook/total-rewards/compensation/compe
 
 The Senior Manager, Deal Desk reports to the [Sr. Director, Sales Operations](/job-description-library/sales/sales-operations/#senior-director-sales-operations).
 
-#### Senior Manager, Deal Desk Job Grade
+#### Senior Manager, Deal Desk Job Level
 
-The Senior Manager, Deal Desk is a [grade 9](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The Senior Manager, Deal Desk is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 #### Senior Manager, Deal Desk Responsibilities
 
@@ -240,9 +240,9 @@ The Senior Manager, Deal Desk is a [grade 9](/handbook/total-rewards/compensatio
 
 The Senior Director, Deal Desk reports to the [Sr. Director, Sales Operations](/job-description-library/sales/sales-operations/#senior-director-sales-operations).
 
-#### Senior Manager, Deal Desk Job Grade
+#### Senior Manager, Deal Desk Job Level
 
-The Senior Director, Deal Desk is a [grade 11](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The Senior Director, Deal Desk is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 #### Senior Director, Deal Desk Responsibilities
 

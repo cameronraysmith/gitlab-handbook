@@ -10,9 +10,9 @@ The Incubation Engineering Leadership manage the [Incubation Engineering Departm
 
 *The Director, Incubation Engineering reports to the [VP of Incubation Engineering](#vp-of-incubation-engineering).
 
-#### Director, Incubation Engineering Job Grade
+#### Director, Incubation Engineering Job Level
 
-The Director, Incubation Engineering is a [grade 10](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The Director, Incubation Engineering is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 #### Director, Incubation Engineering Responsibilities
 
@@ -39,9 +39,9 @@ Experience in a variety of stages of the startup lifecycle, from inception to la
 
 *The VP of Incubation Engineering reports to the [Chief Technology Officer](/job-description-library/engineering/engineering-management/#chief-technology-officer).
 
-#### VP of Incubation Engineering Job Grade
+#### VP of Incubation Engineering Job Level
 
-The VP of Incubation Engineering is a [grade 12](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The VP of Incubation Engineering is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 #### VP of Incubation Engineering Responsibilities
 

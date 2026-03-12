@@ -5,9 +5,9 @@ description: The Sustainability Team creates and maintains GitLab's Corporate Su
 
 ## Sustainability Manager - Environmental Sustainability and Reporting
 
-### Sustainability Manager Job Grade
+### Sustainability Manager Job Level
 
-The Sustainability Manager is a [grade 8](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The Sustainability Manager is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 ### Sustainability Manager - Environmental Sustainability and Reporting
 
@@ -40,9 +40,9 @@ The ideal candidate has deep expertise in environment, social, and governance pr
 
 ## Sustainability Manager - Volunteerism and Social Impact
 
-### Sustainability Manager Job Grade
+### Sustainability Manager Job Level
 
-The Sustainability Manager is a [grade 8](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The Sustainability Manager is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 ### Sustainability Manager - Volunteerism and Social Impact
 
@@ -79,9 +79,9 @@ The ideal candidate has deep expertise in building and managing social impact pr
 
 ## Senior Sustainability Manager
 
-### Senior Sustainability Manager Job Grade
+### Senior Sustainability Manager Job Level
 
-The Senior Sustainability Manager is a [grade 9](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The Senior Sustainability Manager is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 ### Senior Sustainability Manager
 
@@ -120,9 +120,9 @@ The Senior Sustainability Manager reports to the Senior Director, Sustainability
 
 ## Senior Director, Sustainability
 
-### Senior Director, Sustainability Job Grade
+### Senior Director, Sustainability Job Level
 
-The Senior Director, Sustainability is a [grade 11](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The Senior Director, Sustainability is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 ### Senior Director, Sustainability
 

@@ -6,9 +6,9 @@ The Customer Success Strategy job family partners with our global customer engag
 
 ## Customer Success Strategy Analyst
 
-### Job Grade
+### Job Level
 
-The Customer Success Strategy Analyst is a grade 6 (/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The Customer Success Strategy Analyst is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 ### Responsibilities
 
@@ -35,9 +35,9 @@ The Customer Success Strategy Analyst is a grade 6 (/handbook/total-rewards/comp
 
 ## Senior Customer Success Strategy Analyst
 
-### Job Grade
+### Job Level
 
-The Senior Customer Success Strategy Analyst is a grade 7 (/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The Senior Customer Success Strategy Analyst is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 ### Responsibilities
 
@@ -61,9 +61,9 @@ The Senior Customer Success Strategy Analyst is a grade 7 (/handbook/total-rewar
 
 ## Customer Success Strategy Manager
 
-### Job Grade
+### Job Level
 
-The Customer Success Strategy Manager is a grade 8 (/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The Customer Success Strategy Manager is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 ### Responsibilities
 
@@ -89,9 +89,9 @@ The Customer Success Strategy Manager is a grade 8 (/handbook/total-rewards/comp
 
 ## Manager, Customer Success Strategy
 
-### Job Grade
+### Job Level
 
-The Manager, Customer Success Strategy is a grade 8 (/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The Manager, Customer Success Strategy is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 ### Responsibilities
 
@@ -119,9 +119,9 @@ The Manager, Customer Success Strategy is a grade 8 (/handbook/total-rewards/com
 
 ## Senior Manager, Customer Success Strategy
 
-### Job Grade
+### Job Level
 
-The Senior Manager, Customer Success Strategy is a grade 9 (/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The Senior Manager, Customer Success Strategy is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 ### Responsibilities
 

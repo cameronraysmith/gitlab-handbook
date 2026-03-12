@@ -5,9 +5,9 @@ description: "Managers in Product Design at GitLab are strategic partners who op
 
 ## Product Design Manager
 
-### Job Grade
+### Job Level
 
-The Product Design Manager is a [grade 8](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The Product Design Manager is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 ### Responsibilities
 
@@ -49,9 +49,9 @@ Candidates can expect the hiring process to follow the below order, although it 
 
 ## Senior Manager of Product Design
 
-### Job Grade
+### Job Level
 
-The Senior Manager of Product Design is a [grade 9](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The Senior Manager of Product Design is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 ### Responsibilities
 
@@ -90,9 +90,9 @@ The Senior Manager of Product Design is a [grade 9](/handbook/total-rewards/comp
 
 ## Director of Product Design
 
-### Job Grade
+### Job Level
 
-The Director of Product Design is a [grade 10](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The Director of Product Design is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 ### Responsibilities
 
@@ -129,9 +129,9 @@ The Director of Product Design is a [grade 10](/handbook/total-rewards/compensat
 
 ## Senior Director of Product Design
 
-### Job Grade
+### Job Level
 
-The Senior Director of Product Design is a [grade 11](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The Senior Director of Product Design is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 ### Responsibilities
 

@@ -1,13 +1,13 @@
 ---
 title: Compensation Review Cycle Inputs
-description: "On this page, we explain how we review our Compensation Calculator in preparation for the Compensation Review Cycle."
+description: "On this page, we explain how we review compensation in preparation for the Compensation Review Cycle."
 ---
 
 <span style="color:red">_**Notice: The below pertains to the recently completed FY26 Annual Compensation Review Cycle. Updated information for FY27 will be shared closer to the launch of the cycle.**_</span>
 
 ## Introduction
 
-On this page, we explain how we review our Compensation Calculator in preparation for the Compensation Review Cycle.
+On this page, we explain how we review compensation in preparation for the Compensation Review Cycle.
 
 ## Reviews Conducted for Annual Compensation Review
 
@@ -19,7 +19,7 @@ Benchmarking review is an internal process completed by the Compensation team to
 
 1. All roles are reviewed using market data from Radford and Comptryx.
 1. The benchmark is increased based on the output of market data and internal alignment to peer roles.
-1. Once the new benchmarks are reviewed and approved, these are updated in the [compensation calculator](https://gitlab.com/gitlab-com/people-group/peopleops-eng/compensation-calculator/-/blob/main/data/job_families.yml).
+1. Once the new benchmarks are reviewed and approved, they are updated.
 
 ### Location Factor Review
 
@@ -29,6 +29,6 @@ The location factor review is an internal process completed by the Compensation 
 
 1. All localities where we have team members and/or are actively recruited are reviewed using data from Radford, Comptryx, and ERI.
 1. Location factors are increased only if there is an increase as compared to SF of at least 5%.
-1. Once the new location factors are reviewed and approved, these are updated in the [compensation calculator](https://gitlab.com/gitlab-com/people-group/peopleops-eng/compensation-calculator/-/blob/main/data/location_factors.yml).
+1. Once the new location factors are reviewed and approved, they are updated.
 
 _Note_: Please note that a change in location factor or benchmark does not imply a change in compensation. Team members will be reviewed for a [market adjustment](/handbook/total-rewards/compensation/compensation-review-cycle/#market-adjustments) if they are below the minimum of the range.

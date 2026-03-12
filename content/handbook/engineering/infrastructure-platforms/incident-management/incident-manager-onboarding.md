@@ -25,7 +25,7 @@ Some of this may feel counter to GitLab Values; this is not designed or intended
 
 The Incident Manager role will be staffed by all team members within this scope:
 
-- [Job Grades 8 and 9](/handbook/total-rewards/compensation/compensation-calculator/#job-grades)
+- Appropriate [Job Level](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618)
 - Team members in the Engineering Group
 - All job families in the Engineering Group except for Customer Support
 - Not already engaged in another oncall assignment where participants are paged and have a response time of <15minutes, or other time-critical on-call rotations (e.g., DevEx Pipeline DRI)

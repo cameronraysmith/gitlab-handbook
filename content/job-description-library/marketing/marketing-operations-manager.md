@@ -11,9 +11,9 @@ You understand that setting a foundation for healthy growth in a fast-paced comp
 
 Your job is to support the Marketing Operations team in meeting our goals of optimizing technology to enable effective marketing at GitLab, ensuring high data quality and helping colleagues access that data to enable smarter decisions, and assisting in marketing analysis, planning and strategy.  This is an entry level position for Marketing Operations.
 
-#### Job Grade
+#### Job Level
 
-The Associate Marketing Operations Manager is a [grade 5](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The Associate Marketing Operations Manager is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 #### Responsibilities
 
@@ -49,9 +49,9 @@ Marketing analysis
 
 Your job as marketing operations manager is threefold: maintaining, optimizing, and integrating a set of marketing tech stacks, including Marketo and Outreach. You will work closely with business partners across the organization and help impact change and optimization. You will be able to drive key quarterly OKRs.
 
-#### Job Grade
+#### Job Level
 
-The Marketing Operations Manager is a [grade 6](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The Marketing Operations Manager is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 #### Responsibilities
 
@@ -86,9 +86,9 @@ All of the above requirements and:
 
 ### Senior Marketing Operations Manager
 
-#### Job Grade
+#### Job Level
 
-The Senior Marketing Operations Manager is a [grade 7](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The Senior Marketing Operations Manager is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 #### Responsibilities
 
@@ -110,9 +110,9 @@ All of the above requirements and:
 
 ### Staff Marketing Operations Manager
 
-#### Job Grade
+#### Job Level
 
-The Staff Marketing Operations Manager is a [grade 8](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The Staff Marketing Operations Manager is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 #### Justification
 
@@ -143,9 +143,9 @@ All of the above requirements and:
 
 ### Principal Marketing Operations Manager
 
-#### Job Grade
+#### Job Level
 
-The Principal Marketing Operations Manager is a [grade 9](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The Principal Marketing Operations Manager is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 #### Justification
 
@@ -175,9 +175,9 @@ The business need for an individual contributor Staff Manager Marketing Operatio
 
 ### Manager, Marketing Operations
 
-#### Job Grade
+#### Job Level
 
-The Manager, Marketing Operations is a [grade 8](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The Manager, Marketing Operations is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 #### Responsibilities
 
@@ -202,9 +202,9 @@ The next step in a Manager, Marketing Operations' career at GitLab is to be a Se
 
 ### Senior Manager, Marketing Operations
 
-#### Job Grade
+#### Job Level
 
-The Senior Manager, Marketing Operations is a [grade 9](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades) and extends the responsibilities of the grade 8 manager level.
+The Senior Manager, Marketing Operations is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource and extends the responsibilities of the grade 8 manager level.
 
 #### Responsibilities
 
@@ -240,9 +240,9 @@ The next step after that would be [Director, Marketing Operations.](/job-descrip
 
 As the Director of Marketing Operations, you will be responsible for leading the team that ensures effective strategy, efficient investment, and accountability across the GitLab marketing department. You will be responsible for ensuring marketing technology is customized to the needs of its users as well as set up to ensure effective data quality. You will also lead process development, budget administration, and marketing analytics.
 
-#### Job Grade
+#### Job Level
 
-The Director, Marketing Operations is a grade 10.
+The Director, Marketing Operations is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 #### Responsibilities
 
@@ -281,9 +281,9 @@ The next step in a Director, Marketing Operations' career at GitLab is to be a S
 
 ### Senior Director, Marketing Operations
 
-#### Job Grade
+#### Job Level
 
-The Senior Director, Marketing Operations is a grade 11.
+The Senior Director, Marketing Operations is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 #### Responsibilities
 

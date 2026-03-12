@@ -9,9 +9,9 @@ summary: " "
 
 The Director, Brand Strategy reports to the VP, Corporate Marketing.
 
-#### Director, Brand Strategy Job Grade
+#### Director, Brand Strategy Job Level
 
-The Director, Brand Strategy is a [grade 10](/handbook/total-rewards/compensation/compensation-calculator/#job-grades)
+The Director, Brand Strategy is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 #### Director Brand Strategy Responsibilities
 
@@ -44,9 +44,9 @@ The Director, Brand Strategy is a [grade 10](/handbook/total-rewards/compensatio
 
 The Manager, Brand Strategy and Growth reports to the Director, Brand Stratgey and Growth.
 
-#### Manager, Brand Strategy Job Grade
+#### Manager, Brand Strategy Job Level
 
-The Manager, Brand Strategy and Growth is a [grade 8](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The Manager, Brand Strategy and Growth is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 #### Manager, Brand Strategy Responsibilities
 
@@ -73,9 +73,9 @@ The Manager, Brand Strategy and Growth is a [grade 8](/handbook/total-rewards/co
 
 The Staff Brand Manager reports to the Director, Brand Strategy.
 
-#### Staff Brand Manager Job Grade
+#### Staff Brand Manager Job Level
 
-The Staff Brand Manager is a [grade 8](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The Staff Brand Manager is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 **Market Justification:** The Staff Brand Manager provides a high level of expertise in brand, marketing, and strategy to develop integrated marketing campaigns in an effort to increase GitLab's brand awareness. Additionally, this role is specialized due to industry experience required to collaborate with high-profile individuals, agencies, executives, and other senior stakeholders. This role will help shape GitLab's brand through collaboration and iteration. A comparable role at GitLab is the [Staff Brand Designer](/job-description-library/marketing/brand-designer/#staff-brand-designer).
 
@@ -121,9 +121,9 @@ The Staff Brand Manager is a [grade 8](/handbook/total-rewards/compensation/comp
 
 The Brand Manager reports to the Director, Brand Strategy
 
-#### Senior Brand Manager Job Grade
+#### Senior Brand Manager Job Level
 
-The Senior Brand Manager is a [grade 7](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The Senior Brand Manager is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 #### Senior Brand Manager Responsibilities
 
@@ -172,9 +172,9 @@ The Senior Brand Manager is a [grade 7](/handbook/total-rewards/compensation/com
 
 The Director, Certification Brand will work closely with the customer success team to develop the certification brand and drive corporate marketing efforts to create awareness of the GitLab Certification program. This role reports directly to the Senior Director, Brand.
 
-#### Director, Certification Brand Job Grade
+#### Director, Certification Brand Job Level
 
-The Director, Certification Brand role is a [grade 10](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades)
+The Director, Certification Brand role is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 #### Director, Certification Brand Responsibilities
 

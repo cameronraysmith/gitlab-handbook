@@ -11,9 +11,9 @@ The Partner Help Desk Specialist is responsible for supporting the GitLab partne
 
 The Partner Help Desk Specialist (Intermediate) reports to the Manager, Partner Help Desk.
 
-#### Partner Help Desk Specialist (Intermediate) Job Grade
+#### Partner Help Desk Specialist (Intermediate) Job Level
 
-The Partner Help Desk Specialist (Intermediate) is a [Grade 6](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The Partner Help Desk Specialist (Intermediate) is a [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618).
 
 #### Partner Help Desk Specialist (Intermediate) Responsibilities
 
@@ -44,9 +44,9 @@ The Partner Help Desk Specialist (Intermediate) is a [Grade 6](/handbook/total-r
 
 The Senior Partner Help Desk Specialist reports to Manager, Partner Help Desk.
 
-#### Senior Partner Help Desk Specialist Job Grade
+#### Senior Partner Help Desk Specialist Job Level
 
-The Senior Partner Help Desk Specialist is a [Grade 7](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The Senior Partner Help Desk Specialist is a [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618).
 
 #### Senior Partner Help Desk Specialist Responsibiliites
 
@@ -63,9 +63,9 @@ The Senior Partner Help Desk Specialist is a [Grade 7](/handbook/total-rewards/c
 
 The Manager,Partner Help Desk reports to [Senior Director, Channel Programs and Enablement](/job-description-library/sales/director-channel-programs-and-enablement/).
 
-#### Manager, Partner Help Desk  Job Grade
+#### Manager, Partner Help Desk  Job Level
 
-The Manager, Partner Help Desk is a [Grade 8](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades)
+The Manager, Partner Help Desk is a [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618)
 
 #### Manager, Partner Help Desk Responsibiliites
 

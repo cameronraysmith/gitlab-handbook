@@ -13,9 +13,9 @@ To learn more, see the [Professional Services Engineering handbook](/handbook/cu
 
 The Senior Practice Engineer reports to Sr. Manager of Practice Development.
 
-#### Senior Practice Engineer Job Grade
+#### Senior Practice Engineer Job Level
 
-The Senior Professional Services Practice Engineer is a [grade 7](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades) depending on seniority.
+The Senior Professional Services Practice Engineer is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 #### Senior Practice Engineer Responsibilities
 
@@ -62,9 +62,9 @@ The next steps for the Professional Services Practice Manager Job Family would b
 
 ### Feature Acceleration Services (FAS) Fullstack Engineers
 
-#### Job Grades
+#### Job Levels
 
-The FAS Fullstack Engineer is a [grade 7](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades) depending on seniority, the Senior FAS Fullstack Engineer is a grade 8, and the Staff FAS Fullstack Engineer is a grade 9.
+The FAS Fullstack Engineer is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 #### FAS Fullstack Engineer Responsibilities
 

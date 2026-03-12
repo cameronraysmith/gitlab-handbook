@@ -9,9 +9,9 @@ The Learning and Development (L&D) job family is responsible for building and ma
 
 The Associate Learning & Development Program Manager reports to the [Learning & Development Manager](#manager-learning--development).
 
-### Associate Learning & Development Program Manager Job Grade
+### Associate Learning & Development Program Manager Job Level
 
-The Associate Learning & Development Program Manager is a [grade 5](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The Associate Learning & Development Program Manager is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 ### Associate Learning & Development Program Manager Responsibilities
 
@@ -35,7 +35,7 @@ The Program Manager, Learning & Development (Intermediate) reports to the [Learn
 
 ### Intermediate Learning & Development Program Manager
 
-The Program Manager, Learning & Development (Intermedidate) is a [grade 6](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The Program Manager, Learning & Development (Intermedidate) is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 ### Intermediate Learning & Development Program Manager Responsibilities
 
@@ -67,9 +67,9 @@ The Program Manager, Learning & Development (Intermedidate) is a [grade 6](/hand
 
 The Senior Learning & Development Program Manager reports to the [L&D Manager](/job-description-library/people-group/talent-acquisition-leadership/).
 
-### Senior Learning & Development Program Manager Job Grade
+### Senior Learning & Development Program Manager Job Level
 
-The Learning & Development Partner is a [grade 7](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The Learning & Development Partner is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 ### Senior Learning & Development Program Manager Responsibilities
 
@@ -99,9 +99,9 @@ The Learning & Development Partner is a [grade 7](/handbook/total-rewards/compen
 
 The Learning & Development Manager reports to the [Senior Manager, Learning & Development](/job-description-library/people-group/talent-acquisition-leadership/).
 
-### Job Grade
+### Job Level
 
-The Learning & Development Manager is a [grade 8](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The Learning & Development Manager is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 ### Responsibilities
 
@@ -140,9 +140,9 @@ The Learning & Development Manager is a [grade 8](/handbook/total-rewards/compen
 
 The Senior Manager, Talent Development reports to the **Senior Director, Talent Management & Development**.
 
-### Job Grade
+### Job Level
 
-The Senior Manager, Talent Development is a [grade 9](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The Senior Manager, Talent Development is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 ### Responsibilities
 
@@ -176,9 +176,9 @@ The Senior Manager, Talent Development is a [grade 9](/handbook/total-rewards/co
 
 The Director, Talent Development reports to the [VP, Talent & Engagement](/job-description-library/people-group/talent-acquisition-leadership/).
 
-### Job Grade
+### Job Level
 
-The Director, Talent Development is a [grade 10](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The Director, Talent Development is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 ### Responsibilities
 
@@ -204,9 +204,9 @@ The Director, Talent Development is a [grade 10](/handbook/total-rewards/compens
 
 The Senior Director, Talent, Development & Management reports to the [VP, Talent & Engagement](/job-description-library/people-group/talent-acquisition-leadership/).
 
-### Job Grade
+### Job Level
 
-The Senior Director, Talent, Development & Management is a [grade 11](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The Senior Director, Talent, Development & Management is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 ### Responsibilities
 

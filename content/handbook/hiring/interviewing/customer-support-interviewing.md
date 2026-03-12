@@ -69,7 +69,7 @@ After you submit your answers, we will take 1-3 days to grade your assessment an
 
 The purpose of this call is to learn more about you, your expectations and your experience. On our part, we endeavor to learn how well we align in terms of: us being able to support your growth and aspirations if you join GitLab; how your skills, both technical and soft, match our needs in Support Engineering and at GitLab; how we can meet your expectations.
 
-This is more of a general conversation during which we would like to learn more about your professional experience and your motivation for joining our GitLab Support Team, but you might expect a few technical questions as well. We will also discuss your hiring eligibility and availability, and we will go over our compensation calculator.
+This is more of a general conversation during which we would like to learn more about your professional experience and your motivation for joining our GitLab Support Team, but you might expect a few technical questions as well. We will also discuss your hiring eligibility and availability.
 
 Don't forget to prepare questions for us, we love them! This goes for all the interviews that happen as the next steps, too. Feel free to ask us about anything Support or GitLab-related.
 

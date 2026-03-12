@@ -9,9 +9,9 @@ The Sales Strategy Job Family helps develop and execute GitLab's Global Sales St
 
 The Sales Strategy Analyst reports to the Manager or Senior Manager, Sales Strategy.
 
-#### Sales Strategy Analyst Job Grade
+#### Sales Strategy Analyst Job Level
 
-The Sales Strategy Analyst is a [grade 6](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The Sales Strategy Analyst is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 #### Sales Strategy Analyst Responsibilities
 
@@ -42,9 +42,9 @@ The Sales Strategy Analyst is a [grade 6](/handbook/total-rewards/compensation/c
 
 The Senior Sales Strategy Analyst reports to the Manager or Senior Manager, Sales Strategy.
 
-#### Senior Sales Strategy Analyst Job Grade
+#### Senior Sales Strategy Analyst Job Level
 
-The Senior Sales Strategy Analyst is a [grade 7](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The Senior Sales Strategy Analyst is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 #### Senior Sales Strategy Analyst Responsibilities
 
@@ -78,9 +78,9 @@ The Senior Sales Strategy Analyst is a [grade 7](/handbook/total-rewards/compens
 
 The Sales Strategy Manager reports to the Senior Director, Sales Strategy.
 
-#### Sales Strategy Manager Job Grade
+#### Sales Strategy Manager Job Level
 
-The Sales Strategy Manager is a [grade 8](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The Sales Strategy Manager is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 #### Sales Strategy Manager Responsibilities
 
@@ -119,9 +119,9 @@ The Sales Strategy Manager is a [grade 8](/handbook/total-rewards/compensation/c
 
 The Sales Strategy Senior Manager reports to the Senior Director, Sales Strategy.
 
-#### Sales Strategy Senior Manager Job Grade
+#### Sales Strategy Senior Manager Job Level
 
-The Sales Strategy Senior Manager is a [grade 9](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The Sales Strategy Senior Manager is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 #### Sales Strategy Senior Manager Responsibilities
 
@@ -136,9 +136,9 @@ The Sales Strategy Senior Manager is a [grade 9](/handbook/total-rewards/compens
 
 The Director, Sales Strategy reports to the Senior Director, Sales Strategy.
 
-#### Director, Sales Strategy Job Grade
+#### Director, Sales Strategy Job Level
 
-The Sales Strategy Senior Manager is a [grade 10](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The Sales Strategy Senior Manager is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 #### Director, Sales Strategy Responsibilities
 
@@ -177,9 +177,9 @@ The Sales Strategy Senior Manager is a [grade 10](/handbook/total-rewards/compen
 
 The Senior Director, Sales Strategy reports to the [VP, Field Operations](/job-description-library/sales/vp-of-field-operations/).
 
-#### Senior Director, Sales Strategy Job Grade
+#### Senior Director, Sales Strategy Job Level
 
-The Senior Director, Sales Strategy is a [grade 11](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The Senior Director, Sales Strategy is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 #### Senior Director, Sales Strategy Responsibilities
 
@@ -194,9 +194,9 @@ The Senior Director, Sales Strategy is a [grade 11](/handbook/total-rewards/comp
 
 The Vice President, Sales Strategy reports to the [VP, Field Operations](/job-description-library/sales/vp-of-field-operations/).
 
-#### Vice President, Sales Strategy & Analytics Job Grade
+#### Vice President, Sales Strategy & Analytics Job Level
 
-The Vice President, Sales Strategy & Analytics is a [grade 12](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The Vice President, Sales Strategy & Analytics is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 #### Vice President, Sales Strategy & Analytics Responsibilities
 

@@ -8,9 +8,9 @@ The Business Development and Strategic Partnerships team is responsible for the 
 
 The Director, Partnerships reports to VP, Business Development and Strategic Partnerships
 
-### Job Grade
+### Job Level
 
-The Director, Partnerships is a [grade 10](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The Director, Partnerships is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 ### Responsibilities
 
@@ -37,9 +37,9 @@ The Director, Partnerships is a [grade 10](/handbook/total-rewards/compensation/
 
 In this role, you develop and implement a multi-year sales plan to rapidly grow revenue and build strategic partnerships with Cloud, Hyperscalers, and Strategic Technology Partnerships. You are tasked with continuously enhancing our partnership organization, processes, and metrics. As a Vice President, you will serve as a key adviser to GitLab's executives, Directors, and the sales group with regards to GitLab's overall global partner strategy.
 
-### Job Grade
+### Job Level
 
-The VP, Business Development and Strategic Parterships is a [grade 12](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The VP, Business Development and Strategic Parterships is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 ### Responsibilities
 

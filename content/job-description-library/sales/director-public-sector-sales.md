@@ -7,9 +7,9 @@ The Director of Public Sector Sales is responsible for building, managing and le
 
 The right candidate will play a critical role in the creation and execution of a Public Sector Sales Program (Team, Strategy, Systems & Process) to maximize the adoption of GitLab within the Public Sector market.
 
-## Job Grade
+## Job Level
 
-The Director, Public Sector Sales is a [grade 10](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The Director, Public Sector Sales is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 ## Responsibilities
 

@@ -8,9 +8,9 @@ title: "Team Member Relations"
 
 The Team Member Relations Specialist reports to the Director, Team Member Relations.
 
-#### Team Member Relations Specialist Job Grade
+#### Team Member Relations Specialist Job Level
 
-The Team Member Relations Partner is a [grade 5](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The Team Member Relations Partner is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 #### Team Member Relations Specialist Responsibilities
 
@@ -42,9 +42,9 @@ The next step in the job family is Team Member Relations Partner.
 
 The Team Member Relations Partner reports to the Director, Team Member Relations.
 
-#### Team Member Relations Partner Job Grade
+#### Team Member Relations Partner Job Level
 
-The Team Member Relations Partner is a [grade 6](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The Team Member Relations Partner is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 #### Team Member Relations Partner Responsibilities
 
@@ -73,9 +73,9 @@ The next step in the job family is Senior Team Member Relations Partner.
 
 The Senior Team Member Relations Partner reports to Director, Team Member Relations.
 
-#### Senior Team Member Relations Partner Job Grade
+#### Senior Team Member Relations Partner Job Level
 
-The Senior Team Member Relations Partner is a [grade 7](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The Senior Team Member Relations Partner is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 #### Senior Team Member Relations Partner Responsibilities
 
@@ -103,9 +103,9 @@ The next step in the job family is Staff Team Member Relations Partner, Team Mem
 
 The Staff Team Member Relations Partner reports to the Director, Team Member Relations.
 
-### Staff Team Member Relations Partner Job Grade
+### Staff Team Member Relations Partner Job Level
 
-The Staff Team Member Relations Partner is a [grade 8](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The Staff Team Member Relations Partner is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 ### Staff Team Member Relations Partner Responsibilities
 
@@ -133,9 +133,9 @@ The next step in the job family is Manager, Team Member Relations.
 
 The Manager, Team Member Relations reports to the Director, Team Member Relations.
 
-#### Manager, Team Member Relations Job Grade
+#### Manager, Team Member Relations Job Level
 
-The Manager, Team Member Relations is a [grade 8](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The Manager, Team Member Relations is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 #### Manager, Team Member Relations Responsibilities
 
@@ -164,9 +164,9 @@ The next step in the job family is Director, Team Member Relations.
 
 The Director, Team Member Relations reports to the VP, People Operations, Technology and Analytics.
 
-#### Director, Team Member Relations Job Grade
+#### Director, Team Member Relations Job Level
 
-The Director, Team Member Relations is a [grade 10](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The Director, Team Member Relations is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 #### Director, Team Member Relations Responsibilities
 

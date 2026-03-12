@@ -6,8 +6,6 @@ title: GitLab's Guide to Total Rewards
 {{% card header="**Compensation**" %}}
 **Why:** [Our Compensation Principle](/handbook/total-rewards/compensation/)
 
-**What:** [Compensation Calculator Inputs](/handbook/total-rewards/compensation/compensation-calculator/)
-
 **How:** [Compensation Review Cycle](/handbook/total-rewards/compensation/compensation-review-cycle/)
 {{% /card %}}
 
@@ -21,7 +19,7 @@ title: GitLab's Guide to Total Rewards
 {{% card header="**Equity**" %}}
 **Why:** [Why we grant Equity to Team Members](/handbook/total-rewards/stock-options/#stock-options)
 
-**What:** [What we grant to Team Members](/handbook/total-rewards/stock-options/#stock-option-grant-levels)
+**What:** [What we grant to Team Members](/handbook/total-rewards/stock-options/#grant-levels)
 
 **How:** [Accepting, Understand and Exercising Awards](/handbook/total-rewards/stock-options/#exercising-your-options)
 {{% /card %}}

@@ -29,17 +29,17 @@ The payroll department is responsible for processing and distributing payroll in
 - Ability to collaborate and establish relationships cross-functionally within GitLab
 - Ability to use GitLab
 
-## Job Grades
+## Job Levels
 
-Read more about GitLab [Job Grades](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+Read more about GitLab [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618).
 
 ## Payroll Specialist
 
 The Payroll Specialist reports directly to the Manager, International Payroll (EMEA/APAC/LATAM).
 
-### Payroll Specialist Job Grade
+### Payroll Specialist Job Level
 
-The Payroll Specialist is a [grade 5](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The Payroll Specialist is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 ### Payroll Specialist Responsibilities
 
@@ -60,9 +60,9 @@ The Payroll Specialist is a [grade 5](/handbook/total-rewards/compensation/compe
 
 The Payroll Analyst, US reports directly to the Senior Manager, Global Payroll Operations.
 
-### Payroll Analyst, US Job Grade
+### Payroll Analyst, US Job Level
 
-The Payroll Analyst is a [grade 6](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The Payroll Analyst is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 ### Payroll Analyst, US Responsibilities
 
@@ -92,9 +92,9 @@ The Payroll Analyst is a [grade 6](/handbook/total-rewards/compensation/compensa
 
 The Payroll Analyst, EMEA/APAC/LATAM reports directly to the Manger, International Payroll (EMEA/APAC/LATAM).
 
-### Payroll Analyst, EMEA/APAC,LATAM Job Grade
+### Payroll Analyst, EMEA/APAC,LATAM Job Level
 
-The Payroll Analyst, EMEA/APAC/LATAM is a [grade 6](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The Payroll Analyst, EMEA/APAC/LATAM is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 ### Payroll Analyst, EMEA/APAC,LATAM Responsibilities
 
@@ -124,9 +124,9 @@ The Payroll Analyst, EMEA/APAC/LATAM is a [grade 6](/handbook/total-rewards/comp
 
 The Senior Payroll Analyst reports directly to the Manger, International Payroll (EMEA, APAC, LATAM).
 
-### Senior Payroll Analyst Job Grade
+### Senior Payroll Analyst Job Level
 
-The Senior Payroll Analyst is a [grade 7](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The Senior Payroll Analyst is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 ### Senior Payroll Analyst Responsibilities
 
@@ -150,7 +150,7 @@ The Senior Payroll Analyst is a [grade 7](/handbook/total-rewards/compensation/c
 
 The Manager, Payroll reports directly to the Senior Manager, Global Payroll Operations.
 
-### Manager, Payroll Job Grade
+### Manager, Payroll Job Level
 
 The Manager, Payroll is a grade 8.
 
@@ -218,9 +218,9 @@ The Manager, Payroll is a grade 8.
 
 The Manager, Global Payroll Operations reports directly to the Director, Global Payroll Operations.
 
-### Manager, Global Payroll Operations Job Grade
+### Manager, Global Payroll Operations Job Level
 
-The Manager, Global Payroll Operations is a [grade 8](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The Manager, Global Payroll Operations is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 ### Manager, Global Payroll Operations Responsibilities
 
@@ -252,9 +252,9 @@ Serves as a point person for country compensation/payroll audits and helps coord
 
 The Senior Manager, Global Payroll Operations reports directly to the Director, Global Payroll Operations.
 
-### Senior Manager, Global Payroll Operations Job Grade
+### Senior Manager, Global Payroll Operations Job Level
 
-The Senior Manager, Global Payroll Operations is a [grade 9](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The Senior Manager, Global Payroll Operations is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 ### Senior Manager, Global Payroll Operations Responsibilities
 
@@ -296,7 +296,7 @@ The Senior Manager, Global Payroll Operations is a [grade 9](/handbook/total-rew
 
 ## Director, Global Payroll Operations
 
-The Director, Global Payroll Operations is a [grade 10](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The Director, Global Payroll Operations is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 ### Director, Global Payroll Operations Responsibilities
 

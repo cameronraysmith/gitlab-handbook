@@ -12,9 +12,9 @@ This position is 100% remote.
 
 ## Customer Support Representative
 
-### Job Grade
+### Job Level
 
-The Customer Support Representative is a [grade 5](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The Customer Support Representative is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 For a Customer Support Representative role we expect:
 
@@ -25,9 +25,9 @@ As we evolve our handbook and adopt a career matrix approach, you can read more 
 
 ## Associate Support Engineer
 
-### Job Grade
+### Job Level
 
-The Associate Support Engineer is a [grade 5](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The Associate Support Engineer is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 For an Associate Support Engineer role we expect:
 
@@ -38,9 +38,9 @@ As we evolve our handbook and adopt a career matrix approach, you can read more 
 
 ## Support Engineer
 
-### Job Grade
+### Job Level
 
-The Support Engineer is a [grade 6](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The Support Engineer is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 ### What you can expect in a Support Engineer role at GitLab
 
@@ -190,9 +190,9 @@ Support career progression is documented in [Engineer Career Development - Suppo
 
 A Senior Support Engineer is a more experienced engineer who continues to contribute as an individual while operating with equal comfort at the level of team enablement. That is, they work at the team level to increase _every member's_ ability to contribute. With the wider focus, the specializations of the Intermediate role begin to disappear.
 
-#### Job Grade
+#### Job Level
 
-The Senior Support Engineer is a [grade 7](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The Senior Support Engineer is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 Generally they meet the following criteria. They:
 
@@ -206,9 +206,9 @@ A Senior Support Engineer may be interested in exploring Support Management as a
 
 ### Staff Support Engineer
 
-#### Job Grade
+#### Job Level
 
-The Staff Support Engineer is a [grade 8](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades). Promotion to the Staff level is based on [merit and company need](/handbook/engineering/careers/#support-department).
+The Staff Support Engineer is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource. Promotion to the Staff level is based on [merit and company need](/handbook/engineering/careers/#support-department).
 
 A Senior Support Engineer will be promoted to Staff Support Engineer when they have
 demonstrated significant leadership and impact; typically around resolving customer issues. A Staff engineer displays attributes such as:

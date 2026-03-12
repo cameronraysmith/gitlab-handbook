@@ -9,9 +9,9 @@ summary: " "
 
 The Global Sales Development Operations Associate reports to the Director, Sales Development Operations.
 
-#### Global Sales Development Operations Associate Job Grade
+#### Global Sales Development Operations Associate Job Level
 
-The Global Sales Development Operations Associate is a [grade 5](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The Global Sales Development Operations Associate is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 #### Global Sales Development Operations Associate Responsibilities
 
@@ -42,9 +42,9 @@ The Global Sales Development Operations Associate is a [grade 5](/handbook/total
 
 The  Global Sales Development Operations Senior Associate reports to the Director, Sales Development Operations.
 
-#### Global Sales Development Operations Senior Associate Job Grade
+#### Global Sales Development Operations Senior Associate Job Level
 
-The  Global Sales Development Operations Senior Associate is a [grade 6](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The  Global Sales Development Operations Senior Associate is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 #### Global Sales Development Operations Senior Associate Responsibilities
 
@@ -73,9 +73,9 @@ The  Global Sales Development Operations Senior Associate is a [grade 6](/handbo
 
 The Global Sales Development Operations Manager (IC) reports to the Director, Sales Development Operations.
 
-#### Global Sales Development Operations Manager (IC) Job Grade
+#### Global Sales Development Operations Manager (IC) Job Level
 
-The Global Sales Development Operations Manager is a [grade 7](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The Global Sales Development Operations Manager is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 #### Global Sales Development Operations Manager (IC) Responsibilities
 
@@ -99,7 +99,7 @@ The Global Sales Development Operations Manager is a [grade 7](/handbook/total-r
 
 The Manager, Global Sales Development Operations reports to the Director, Sales Development Operations.
 
-#### Manager, Global Sales Development Operations Job Grade
+#### Manager, Global Sales Development Operations Job Level
 
 The Manager, Global Sales Development Operations is a grade 8.
 
@@ -133,9 +133,9 @@ The Manager, Global Sales Development Operations is a grade 8.
 
 The Senior Manager, Global Sales Development Operations reports to the Director, Sales Development Operations.
 
-#### Senior Manager, Global Sales Development Operations Job Grade
+#### Senior Manager, Global Sales Development Operations Job Level
 
-The Senior Manager, Global Sales Development Operations is a [grade 9](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The Senior Manager, Global Sales Development Operations is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 #### Senior Manager, Global Sales Development Operations Responsibilities
 
@@ -166,9 +166,9 @@ The Senior Manager, Global Sales Development Operations is a [grade 9](/handbook
 
 The Director, Sales Development Operations reports to the VP of Sales Development.
 
-#### Director, Global Sales Development Operations Job Grade
+#### Director, Global Sales Development Operations Job Level
 
-The Director, Sales Development Operations is a [grade 10](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The Director, Sales Development Operations is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 #### Director, Global Sales Development Operations Responsibilities
 
@@ -211,9 +211,9 @@ The Director, Sales Development Operations is a [grade 10](/handbook/total-rewar
 
 The Senior Director, Sales Development Operations reports to the VP of Sales Development.
 
-#### Senior Director, Global Sales Development Operations Job Grade
+#### Senior Director, Global Sales Development Operations Job Level
 
-The Senior Director, Sales Development Operations is a [grade 11](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The Senior Director, Sales Development Operations is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 #### Senior Director, Global Sales Development Operations Responsibilities
 

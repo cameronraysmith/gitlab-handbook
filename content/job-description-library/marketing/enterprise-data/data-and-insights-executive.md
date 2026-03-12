@@ -12,9 +12,9 @@ Moreover, they focus on building and maintaining secure, efficient, and reliable
 
 The director of data and analytics is an organizational leader with a passion for data and analysis who has a clear vision for how data can transform company strategy. The role requires hands on leadership necessary to grow a team through the start up phase into a mature organization. The director of data and analytics is responsible for scaling the data function in an environment based primarily on cloud based SaaS systems.  The director must consider global operations and be able to manage a remote, geographically dispersed team. The director ensures that the organization always approaches work with the goal of continuous improvement.
 
-### Job Grade
+### Job Level
 
-The Director, Data and Insights is a [grade 10](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The Director, Data and Insights is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 ### Responsibilities
 
@@ -48,9 +48,9 @@ The Director, Data and Insights is a [grade 10](/handbook/total-rewards/compensa
 
 The director of data platform will be responsible for overseeing the development and management of scalable and efficient data platform and enabling seamless and secure integrations of diverse data sources. By collaborating across functional teams internally and with partners externally, the director of data platform will identify and prioritize long term strategic key areas of improvement, focus on reducing security and compliance risk, and drive continuous advancements in our data platforms.
 
-### Job Grade
+### Job Level
 
-The Director, data platform is a [grade 10](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The Director, data platform is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 ### Responsibilities
 
@@ -83,9 +83,9 @@ The Director, data platform is a [grade 10](/handbook/total-rewards/compensation
 
 The Director, Data Governance and Quality is responsible for implementing and maintaining robust data governance frameworks and ensuring the highest standards of data quality across the organization. They work closely with cross-functional teams to develop and enforce data policies, procedures, and standards, as well as establish metrics and processes for monitoring and improving data quality.
 
-### Job Grade
+### Job Level
 
-The Director, Data Governance and Quality is a [grade 10](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The Director, Data Governance and Quality is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 ### Responsibilities
 
@@ -116,9 +116,9 @@ The Director, Data Governance and Quality is a [grade 10](/handbook/total-reward
 
 ## Senior Director, Data and Insights
 
-### Job Grade
+### Job Level
 
-The Senior Director, Data and Insights is a [grade 11](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The Senior Director, Data and Insights is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 ### Responsibilities
 
@@ -146,9 +146,9 @@ The Senior Director, Data and Insights is a [grade 11](/handbook/total-rewards/c
 
 ## VP, Data and Insights
 
-### Job Grade
+### Job Level
 
-The VP, Data and Insights is a [grade 12](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The VP, Data and Insights is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 ### Responsibilities
 

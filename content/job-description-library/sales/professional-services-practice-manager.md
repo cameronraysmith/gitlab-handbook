@@ -6,9 +6,9 @@ title: "Professional Services Practice Manager"
 
 ### Professional Services Practice Manager
 
-#### Professional Services Practice Manager Job Grade
+#### Professional Services Practice Manager Job Level
 
-The Professional Services Practice Manager is a [grade 6](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The Professional Services Practice Manager is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 #### Professional Services Practice Manager Responsibilities
 
@@ -42,9 +42,9 @@ The Professional Services Practice Manager is a [grade 6](/handbook/total-reward
 
 ## Senior Professional Services Practice Manager
 
-### Senior Professional Services Practice Manager Job Grade
+### Senior Professional Services Practice Manager Job Level
 
-The Senior Professional Services Practice Manager is a [grade 7](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades) or [grade 8](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades), depending on seniority and prior experience.
+The Senior Professional Services Practice Manager is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 ### Senior Professional Services Practice Manager Job Responsibilities
 
@@ -75,9 +75,9 @@ The Senior Professional Services Practice Manager is a [grade 7](/handbook/total
 
 ## Staff Professional Services Practice Manager
 
-### Staff Professional Services Practice Manager Job Grade
+### Staff Professional Services Practice Manager Job Level
 
-The Staff Professional Services Practice Manager is a [grade 9](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The Staff Professional Services Practice Manager is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 ### Staff Professional Services Practice Manager Job Responsibilities
 
@@ -116,9 +116,9 @@ The Staff Professional Services Practice Manager is a [grade 9](/handbook/total-
 
 The Manager, Professional Services Practice Management reports into the Senior Director, Professional Services.
 
-#### Manager, Professional Services Practice Management Job Grade
+#### Manager, Professional Services Practice Management Job Level
 
-The Manager, Professional Services Practice Management is a [grade 9](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The Manager, Professional Services Practice Management is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 #### Manager, Professional Services Practice Management Responsibilities
 
@@ -154,9 +154,9 @@ Additional requirements include:
 
 The Senior Manager, Professional Services Practice Management reports into the Senior Director, Professional Services.
 
-#### Senior Manager, Professional Services Practice Management Job Grade
+#### Senior Manager, Professional Services Practice Management Job Level
 
-The Senior Manager, Professional Services Practice Management is a [grade 9](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The Senior Manager, Professional Services Practice Management is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 #### Senior Manager, Professional Services Practice Management Responsibilities
 

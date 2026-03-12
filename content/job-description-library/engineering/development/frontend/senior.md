@@ -65,9 +65,9 @@ Frontend Engineers at GitLab work on our product. This includes both the open-so
 - Senior
 - [Staff](/job-description-library/engineering/development/frontend/#staff-frontend-engineer)
 
-## Job Grade
+## Job Level
 
-The Senior Frontend Engineer is a [grade 7](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The Senior Frontend Engineer is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 ## Performance Indicators
 

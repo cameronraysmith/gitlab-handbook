@@ -8,9 +8,9 @@ Channel Marketing Program Specialists work with our marketing, operations and ch
 
 This team works from a global charter to develop key services offerings and repeatable practices that scale to support our growing partner and channel ecosystems. The team is responsible for working cross-functionally with Integrated Marketing peers, channel sales, marketing operations, product marketing, finance, and legal to ensure our programs reflect GitLab's culture, goals and objectives while mandating they are held to the highest ethical standards.  The Channel Marketing Specialist reports to the Director of Field Marketing.
 
-### Job Grade
+### Job Level
 
-The Channel Marketing Program Specialist is a [grade 5](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The Channel Marketing Program Specialist is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 ### Responsibilities
 
@@ -47,9 +47,9 @@ Channel Marketing managers work with our channel account managers, field marketi
 
 This team works from a regional charter to develop key services offerings and repeatable practices that scale to support our growing channel ecosystems. The team is responsible for working cross-functionally with Integrated Marketing peers, Field Makrketing Managers, channel sales, marketing operations, product marketing, finance, and legal to ensure our programs reflect GitLab's culture, goals and objectives while mandating they are held to the highest ethical standards.  The Channel Marketing manager reports to the Regional Field Marketing Manager.
 
-### Job Grade
+### Job Level
 
-The Channel Marketing Manager is a [grade 7](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The Channel Marketing Manager is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 ### Responsibilities
 
@@ -88,9 +88,9 @@ Senior channel marketing managers work with our channel account managers, field 
 
 This team works from a global charter to develop key services offerings and repeatable practices that scale to support our growing partner and channel ecosystems. The team is responsible for working cross-functionally with channel sales, marketing operations, product marketing, finance, and legal to ensure our programs reflect GitLab's culture, goals and objectives while mandating they are held to the highest ethical standards.  The Senior channel marketing manager reports to the Director of Global Channels and Alliances Marketing.
 
-### Job Grade
+### Job Level
 
-The Senior Channel Marketing Manager is a [grade 8](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The Senior Channel Marketing Manager is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 ### Responsibilities
 
@@ -131,9 +131,9 @@ This team has a global charter to develop standard business operations and repea
 
 The Senior Partner Program manager, Channel reports to the Director of Global Channels and Alliances marketing.
 
-### Job Grade
+### Job Level
 
-The Senior Partner Program Manager, Channel is a [grade 8](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The Senior Partner Program Manager, Channel is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 ### Responsibilities
 
@@ -180,9 +180,9 @@ Assets can be co-branded and have already been approved by our brand team prior 
 
 The Senior Partner Program manager, Programs reports to the Director of Global Channels and Alliances marketing.
 
-### Job Grade
+### Job Level
 
-The Senior Partner Program manager, Programs is a [grade 8](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The Senior Partner Program manager, Programs is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 ### Responsibilities
 
@@ -223,9 +223,9 @@ This team has a global charter to develop programs focused on engagement program
 
 The Senior Partner Program manager, Executive Engagement reports to the Director of Global Channels and Alliances marketing.
 
-### Job Grade
+### Job Level
 
-The Senior Partner Program manager, Executive Engagement is a [grade 8](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The Senior Partner Program manager, Executive Engagement is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 ### Responsibilities
 

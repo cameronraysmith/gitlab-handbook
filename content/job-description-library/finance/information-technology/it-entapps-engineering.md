@@ -8,7 +8,7 @@ The IT Enterprise Applications Engineering job family is responsible for the imp
 
 ### Associate IT Enterprise Applications Engineer
 
-Associate IT Enterprise Applications Administrator is a [grade 5](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades) and reports to the IT Manager, Enterprise Applications Engineering.
+Associate IT Enterprise Applications Administrator is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource and reports to the IT Manager, Enterprise Applications Engineering.
 
 ### Associate IT Enterprise Applications Engineer Responsibilities
 
@@ -30,7 +30,7 @@ Hands-on entry-level administrator experience across a single platform: SalesFor
 
 ## Intermediate IT Enterprise Applications Engineer
 
-Intermediate IT Enterprise Applications Engineer is a [grade 6](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades) and reports to the Manager, IT Enterprise Applications Engineering.
+Intermediate IT Enterprise Applications Engineer is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource and reports to the Manager, IT Enterprise Applications Engineering.
 
 ### Intermediate IT Enterprise Applications Engineer Responsibilities
 
@@ -50,7 +50,7 @@ Intermediate IT Enterprise Applications Engineer is a [grade 6](/handbook/total-
 
 ## Senior IT Enterprise Applications Engineer
 
-Senior IT Enterprise Applications Engineer is a [grade 7](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades) and reports to the Manager, IT Enterprise Applications Engineering.
+Senior IT Enterprise Applications Engineer is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource and reports to the Manager, IT Enterprise Applications Engineering.
 
 ### Senior IT Enterprise Applications Engineer Responsibilities
 
@@ -116,7 +116,7 @@ Extends the Intermediate IT Enterprise Applications Administrator responsibiliti
 
 ## Manager, IT Enterprise Applications Engineering
 
-Manager, IT Enterprise Applications Engineering is a [grade 8](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades) and reports to the [Director, CRM Systems](/job-description-library/finance/information-technology/senior-director-enterprise-applications/#director-crm-systems).
+Manager, IT Enterprise Applications Engineering is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource and reports to the [Director, CRM Systems](/job-description-library/finance/information-technology/senior-director-enterprise-applications/#director-crm-systems).
 
 ### Manager, IT Enterprise Applications Engineering Responsibilities
 
@@ -140,7 +140,7 @@ Extends the Senior IT Enterprise Applications Engineer responsibilities plus:
 
 ## Staff IT Enterprise Applications Engineer
 
-The Staff IT Enterprise Applications Engineer is a [grade 8](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades) and reports to the Manager, IT Enterprise Applications Engineering or [Director, CRM Systems](/job-description-library/finance/information-technology/senior-director-enterprise-applications/#director-crm-systems).
+The Staff IT Enterprise Applications Engineer is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource and reports to the Manager, IT Enterprise Applications Engineering or [Director, CRM Systems](/job-description-library/finance/information-technology/senior-director-enterprise-applications/#director-crm-systems).
 
 ### Staff IT Enterprise Applications Engineer Responsibilities
 
@@ -164,7 +164,7 @@ Extends the Senior IT Enterprise Applications Engineer requirements plus:
 
 ## Principal IT Enterprise Applications Engineer
 
-The Principal IT Enterprise Applications Engineer is a [grade 9](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades) and reports to the [Director, CRM Systems](/job-description-library/finance/information-technology/senior-director-enterprise-applications/#director-crm-systems)
+The Principal IT Enterprise Applications Engineer is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource and reports to the [Director, CRM Systems](/job-description-library/finance/information-technology/senior-director-enterprise-applications/#director-crm-systems)
 
 ### Principal IT Enterprise Applications Engineer Responsibilities
 
@@ -187,7 +187,7 @@ Extends the Staff IT Enterprise Applications Engineer requirements plus:
 
 ## Distinguished IT Enterprise Applications Engineer
 
-The Distinguished IT Enterprise Applications Engineer is a [grade 10](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades) and reports to the [Director, CRM Systems](/job-description-library/finance/information-technology/senior-director-enterprise-applications/#director-crm-systems)
+The Distinguished IT Enterprise Applications Engineer is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource and reports to the [Director, CRM Systems](/job-description-library/finance/information-technology/senior-director-enterprise-applications/#director-crm-systems)
 
 ### Distinguished IT Enterprise Applications Engineer Responsibilities
 

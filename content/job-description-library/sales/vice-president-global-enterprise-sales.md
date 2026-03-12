@@ -3,9 +3,9 @@ title: "Vice President of Global Enterprise Sales"
 RoleName: "VP of Enterprise Sales"
 ---
 
-## Job Grade
+## Job Level
 
-The VP, Global Enterprise Sales is a [grade 12](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The VP, Global Enterprise Sales is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 ## Responsibilities
 

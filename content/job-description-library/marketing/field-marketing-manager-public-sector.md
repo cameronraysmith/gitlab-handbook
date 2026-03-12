@@ -9,9 +9,9 @@ summary: " "
 
 The Public Sector Field Marketing Manager, US - Public Sector supports our US Public Sector team.
 
-### Job Grade
+### Job Level
 
-The Public Sector Field Marketing Manager is a [grade 6](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The Public Sector Field Marketing Manager is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 ### Responsibilities
 

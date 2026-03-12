@@ -6,7 +6,7 @@ title: Development Department Career Framework
 
 {{% include "includes/engineering-careers/career-matrix-nav.md" %}}
 
-These are the expected competencies of team members at GitLab by Job Title and job grade.
+These are the expected competencies of team members at GitLab by Job Title and job level.
 
 - Engineer
   - [Intermediate](/handbook/engineering/careers/matrix/development/intermediate/)

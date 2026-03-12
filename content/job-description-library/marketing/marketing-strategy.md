@@ -10,9 +10,9 @@ description: The Marketing Analytics team at GitLab is responsible for enabling 
 
 The Marketing Analyst (Intermediate), Marketing Analytics reports to the Director, Marketing Analytics.
 
-#### Marketing Analytics Analyst (Intermediate), Marketing Analytics Job Grade
+#### Marketing Analytics Analyst (Intermediate), Marketing Analytics Job Level
 
-The Marketing Analytics Analyst (Intermediate) is a [grade 6](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The Marketing Analytics Analyst (Intermediate) is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 #### Marketing Analyst (Intermediate), Marketing Analytics Responsibilities
 
@@ -37,9 +37,9 @@ The Marketing Analytics Analyst (Intermediate) is a [grade 6](/handbook/total-re
 
 The Senior Marketing Analyst, Marketing Analytics reports to the Director, Marketing Analytics.
 
-#### Senior Marketing Analyst, Marketing Analytics Job Grade
+#### Senior Marketing Analyst, Marketing Analytics Job Level
 
-The Senior Marketing Analyst, Marketing Analytics is a [grade 7](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The Senior Marketing Analyst, Marketing Analytics is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 #### Senior Marketing Analyst, Marketing Analytics Responsibilities
 
@@ -72,9 +72,9 @@ Data analytsis focused on the Sales Development organization and its key metrics
 
 The Manager, Marketing Analytics reports to the Director, Marketing Strategy and Performance.
 
-#### Manager, Marketing Analytics Job Grade
+#### Manager, Marketing Analytics Job Level
 
-The Manager, Marketing Analytics is a [grade 8](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The Manager, Marketing Analytics is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 #### Manager, Marketing Analytics Responsibilities
 
@@ -106,9 +106,9 @@ The Manager, Marketing Analytics is a [grade 8](/handbook/total-rewards/compensa
 
 The Director, Marketing Analytics reports to the [VP of Marketing Ops and Analytics](/job-description-library/marketing/marketing-operations-and-analytics/#vp-marketing-operations-and-analytics).
 
-#### Director, Marketing Analytics Job Grade
+#### Director, Marketing Analytics Job Level
 
-The Director, Marketing Strategy is a [grade 10](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The Director, Marketing Strategy is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 #### Director, Marketing Analytics Responsibilities
 

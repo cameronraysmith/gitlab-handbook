@@ -11,9 +11,9 @@ The Product Manager - Marketing Job Family educates people on the entire [DevOps
 
 The Product Manager - Marketing reports to the [Director, Digital Experience](/job-description-library/marketing/digital-experience/#director-digital-experience), and is part of the [Digital Experience](/handbook/marketing/digital-experience/) team.
 
-#### Product Manager - Marketing (Intermediate) Job Grade
+#### Product Manager - Marketing (Intermediate) Job Level
 
-The Product Manager - Marketing (Intermediate) is a [grade 8](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The Product Manager - Marketing (Intermediate) is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 #### Product Manager - Marketing (Intermediate) Responsibilities
 
@@ -58,9 +58,9 @@ The Product Manager - Marketing (Intermediate) is a [grade 8](/handbook/total-re
 
 The Senior Product Manager reports to the Director, Digital Experience.
 
-#### Job Grade
+#### Job Level
 
-The Senior Product Manager is a [grade 9](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The Senior Product Manager is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 #### Senior Product Manager Responsibilities
 

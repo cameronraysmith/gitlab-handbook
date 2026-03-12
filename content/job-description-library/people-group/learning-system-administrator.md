@@ -10,9 +10,9 @@ The Learner Engagement Specialist is responsible for maintaining and administeri
 
 The Associate Learning System Administrator reports into the [Learning & Development Manager](/job-description-library/people-group/learning-development/#manager-learning--development).
 
-#### Associate Learner Engagement Specialist Job Grade
+#### Associate Learner Engagement Specialist Job Level
 
-The Associate Learner Engagement Specialist is a [grade 5](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The Associate Learner Engagement Specialist is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 #### Associate Learner Engagement Specialist Responsibilities
 
@@ -52,9 +52,9 @@ The Associate Learner Engagement Specialist is a [grade 5](/handbook/total-rewar
 
 The Intermediate Learner Engagement Specialist reports into the [Learning & Development Partner](/job-description-library/people-group/learning-development/#manager-learning--development).
 
-#### Intermediate Learner Engagement Specialist Job Grade
+#### Intermediate Learner Engagement Specialist Job Level
 
-The Intermediate Learner Engagement Specialist is a [grade 6](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades)
+The Intermediate Learner Engagement Specialist is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 #### Intermediate Learner Engagement Specialist Responsibilities
 
@@ -77,9 +77,9 @@ The Intermediate Learner Engagement Specialist is a [grade 6](/handbook/total-re
 
 The Senior Learner Engagement Specialist reports into the [Learning & Development Manager](/job-description-library/people-group/learning-development/#manager-learning--development).
 
-#### Senior Learner Engagement Specialist Job Grade
+#### Senior Learner Engagement Specialist Job Level
 
-The Senior Learner Engagement Specialist is a [grade 7](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The Senior Learner Engagement Specialist is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 #### Senior Learner Engagement Specialist Responsibilities
 

@@ -35,9 +35,9 @@ The GitLab PR Manager will help GitLab build thought leadership and drive conver
 
 ### PR Manager
 
-#### Job Grade
+#### Job Level
 
-The PR Manager is a [grade 6](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The PR Manager is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 #### Responsibilities
 
@@ -64,9 +64,9 @@ The PR Manager is a [grade 6](/handbook/total-rewards/compensation/compensation-
 
 ### Senior PR Manager
 
-#### Job Grade
+#### Job Level
 
-The Senior PR Manager is a [grade 7](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The Senior PR Manager is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 #### Responsibilities
 
@@ -123,9 +123,9 @@ This specialty maps to the [Public Sector department](/handbook/sales/public-sec
 
 ### Manager, PR
 
-#### Job Grade
+#### Job Level
 
-The Manager is a [grade 8](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The Manager is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 The GitLab Manager, PR  will lead a team of PR managers to build GitLab thought leadership and drive conversation in external communications channels. This position is responsible for leading the PR team focused on developing and overseeing the PR strategy and campaigns for product, security, verticals and partner and channel  at GitLab. This person will not only manage a team of PR professionals but will also work across global teams to provide strategic guidance and develop and execute PR campaigns for tier one partners and GitLab campaigns.
 
@@ -162,9 +162,9 @@ The GitLab Manager, PR  will lead a team of PR managers to build GitLab thought 
 
 ### Senior Manager, PR
 
-#### Job Grade
+#### Job Level
 
-The Manager is a [grade 9](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The Manager is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 #### Requirements
 

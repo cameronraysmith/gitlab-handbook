@@ -7,9 +7,9 @@ description: The Legal Counsel job family is responsible for advising clients ac
 
 The Associate Legal Counsel reports to the [Director, Legal](/job-description-library/legal-and-corporate-affairs/director-legal-us/) or [Sr. Director, Legal](/job-description-library/legal-and-corporate-affairs/director-legal-us/#senior-director-legal).
 
-### Associate Legal Counsel  Job Grade
+### Associate Legal Counsel  Job Level
 
-The Associate Legal Counsel is a [Grade 5](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades)
+The Associate Legal Counsel is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 ### Associate Legal Counsel Responsibilities
 
@@ -36,9 +36,9 @@ The Associate Legal Counsel is a [Grade 5](/handbook/total-rewards/compensation/
 
 The Legal Counsel reports to the [Director, Legal](/job-description-library/legal-and-corporate-affairs/director-legal-us/) or [Sr. Director, Legal](/job-description-library/legal-and-corporate-affairs/director-legal-us/#senior-director-legal).
 
-### Legal Counsel Job Grade
+### Legal Counsel Job Level
 
-The Legal Counsel is a [Grade 6](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades)
+The Legal Counsel is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 ### Legal Counsel Responsibilities
 
@@ -65,9 +65,9 @@ Outstanding interpersonal skills, the ability to interface effectively with all 
 
 The Senior Legal Counsel reports to the [Director, Legal](/job-description-library/legal-and-corporate-affairs/director-legal-us/) or [Sr. Director, Legal](/job-description-library/legal-and-corporate-affairs/director-legal-us/#senior-director-legal).
 
-### Senior Legal Counsel Job Grade
+### Senior Legal Counsel Job Level
 
-The Senior Legal Counsel is a [Grade 7](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades)
+The Senior Legal Counsel is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 ### Senior Legal Counsel Responsibilities
 
@@ -92,9 +92,9 @@ The Senior Legal Counsel is a [Grade 7](/handbook/total-rewards/compensation/com
 
 ## Senior Legal Counsel, Litigation
 
-### Senior Legal Counsel, Litigation Job Grade
+### Senior Legal Counsel, Litigation Job Level
 
-The Senior Legal Counsel, Litigation is a [Grade 7](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades) and reports to the [Sr. Director, of Legal Risk Management and Dispute Resolution](/job-description-library/legal-and-corporate-affairs/risk-management-dispute-resolution/#senior-director-of-legal-risk-management--dispute-resolution)
+The Senior Legal Counsel, Litigation is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource and reports to the [Sr. Director, of Legal Risk Management and Dispute Resolution](/job-description-library/legal-and-corporate-affairs/risk-management-dispute-resolution/#senior-director-of-legal-risk-management--dispute-resolution)
 
 ### Senior Legal Counsel, Litigation Responsibilities
 
@@ -122,9 +122,9 @@ The Senior Legal Counsel, Litigation is a [Grade 7](/handbook/total-rewards/comp
 
 The Lead Legal Counsel reports to the [Director, Legal](/job-description-library/legal-and-corporate-affairs/director-legal-us/) or [Sr. Director, Legal](/job-description-library/legal-and-corporate-affairs/director-legal-us/#senior-director-legal).
 
-### Lead Legal Counsel Job Grade
+### Lead Legal Counsel Job Level
 
-The Lead Legal Counsel is a [Grade 8](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The Lead Legal Counsel is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 ### Lead Legal Counsel Responsibilities
 
@@ -150,7 +150,7 @@ The Lead Legal Counsel is a [Grade 8](/handbook/total-rewards/compensation/compe
 
 ### Managing Legal Counsel
 
-The Managing Legal Counsel is a [Grade 8](/handbook/total-rewards/compensation/compensation-calculator/#job-grades).
+The Managing Legal Counsel is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 ### Managing Legal Counsel Responsibilities
 
@@ -183,9 +183,9 @@ The Managing Legal Counsel is a [Grade 8](/handbook/total-rewards/compensation/c
 
 The Principal Legal Counsel reports to the [Director, Legal](/job-description-library/legal-and-corporate-affairs/director-legal-us/) or [Sr. Director, Legal](/job-description-library/legal-and-corporate-affairs/director-legal-us/#senior-director-legal).
 
-### Principal Legal Counsel Job Grade
+### Principal Legal Counsel Job Level
 
-The Principal Legal Counsel is a [Grade 9](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The Principal Legal Counsel is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 ### Principal Legal Counsel Responsibilities
 
@@ -213,7 +213,7 @@ The Principal Legal Counsel is a [Grade 9](/handbook/total-rewards/compensation/
 
 ### Senior Managing Legal Counsel
 
-The Senior Managing Legal Counsel is a [Grade 9](/handbook/total-rewards/compensation/compensation-calculator/#job-grades).
+The Senior Managing Legal Counsel is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 ### Senior Managing Legal Counsel Responsibilities
 

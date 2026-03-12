@@ -10,9 +10,9 @@ Your goal is to accelerate the adoption of GitLab by ensuring our customers, com
 
 This job family reports to the Sr. Director of Education Services.
 
-### Job Grade
+### Job Level
 
-The Certification Exam Developer is a [grade 6](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades)
+The Certification Exam Developer is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 ### Responsibilities
 
@@ -60,9 +60,9 @@ Additionally, the ideal candidate will have training development experience and 
 
 This role reports to Sr. Director of Education Services.
 
-### Job Grade
+### Job Level
 
-The Lab Development Engineer is a [grade 6](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades)
+The Lab Development Engineer is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 ### Responsibilities
 
@@ -93,9 +93,9 @@ Additionally, the ideal candidate will have training delivery, or training devel
 
 This role reports to Sr. Director of Education Services.
 
-### Job Grade
+### Job Level
 
-The Senior Lab Development Engineer is a [grade 7](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades)
+The Senior Lab Development Engineer is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 ### Responsibilities
 
@@ -149,9 +149,9 @@ Your goal is to accelerate the adoption of GitLab by ensuring our customers, com
 
 This job family reports to the Sr. Director of Education Services.
 
-### Intermediate Job Grade
+### Intermediate Job Level
 
-The Technical Curriculum Developer is a [grade 6](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades)
+The Technical Curriculum Developer is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 ### Responsibilities
 
@@ -196,9 +196,9 @@ Your goal is to execute operational tactics and activities, along with providing
 
 This job family reports to the Sr. Director of Education Services.
 
-### Job Grade
+### Job Level
 
-Associate LMS Administrator, Education Services is a [grade 5](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades)
+Associate LMS Administrator, Education Services is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 ### Responsibilities
 
@@ -238,9 +238,9 @@ Candidates for this position can expect the hiring process to follow the order b
 
 The Senior Manager of Education Curriculum Development reports into the Senior Director, Global Education.
 
-### Senior Manager of Education Curriculum Development Job Grade
+### Senior Manager of Education Curriculum Development Job Level
 
-The Senior Manager of Education Curriculum Development is a [grade 9](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The Senior Manager of Education Curriculum Development is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 ### Senior Manager of Education Curriculum Development Responsibilities
 
@@ -272,9 +272,9 @@ The Senior Manager of Education Curriculum Development is a [grade 9](/handbook/
 
 The Techincal Instructor (Intermediate) reports to the Senior Manager, Professional Education Services
 
-### Technical Instructor (Intermediate) Job Grade
+### Technical Instructor (Intermediate) Job Level
 
-The Technical Instructor (Intermediate) is a [grade 6](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The Technical Instructor (Intermediate) is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 ### Technical Instructor (Intermediate) Responsibilities
 
@@ -309,9 +309,9 @@ The Technical Instructor (Intermediate) is a [grade 6](/handbook/total-rewards/c
 
 The Senior Techincal Instructor reports the Senior Manager, Professional Education Services
 
-### Senior Technical Instructor Job Grade
+### Senior Technical Instructor Job Level
 
-The Senior Technical Instructor is a [grade 7](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The Senior Technical Instructor is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 ### Senior Technical Instructor Responsibilities
 
@@ -332,9 +332,9 @@ The Senior Technical Instructor is a [grade 7](/handbook/total-rewards/compensat
 - Maintain all GitLab DevOps Professional Technical Certifications
 - Proven ability to deliver all GitLab Instructor-led offerings
 
-### Job Grades
+### Job Levels
 
-Read more about grades at GitLab [here](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades). As Education Services falls under Customer Success, the specific grades are [here](/handbook/total-rewards/compensation/compensation-calculator/#customer-success)
+Read more about [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618). Education Services falls under Customer Success.
 
 ### Hiring Process
 
@@ -362,9 +362,9 @@ Additional details about our process can be found on our [hiring page](/handbook
 
 The Senior Manager, Education Delivery reports to the Senior Director, Global Education.
 
-### Senior Manager, Education Delivery Job Grade
+### Senior Manager, Education Delivery Job Level
 
-The Senior Manager, Education Delivery is a [grade 9](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The Senior Manager, Education Delivery is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 ### Senior Manager, Education Delivery Responsibilities
 
@@ -420,9 +420,9 @@ The Senior Director of Global Education for GitLab Academy will be responsible f
 
 The Senior Director, Education Services reports to the Senior Director, Global Professional Services.
 
-### Senior Director, Education Services Job Grade
+### Senior Director, Education Services Job Level
 
-The Senior Director, Education Services is a [grade 11](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The Senior Director, Education Services is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 ### Senior Director, Education Services Responsibilities
 

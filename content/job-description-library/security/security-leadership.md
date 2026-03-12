@@ -46,9 +46,9 @@ Leaders in the security department at GitLab are customer focused. While they ar
 
 The Senior Manager, Security role is defined for each [Security Team](/job-description-library/engineering/) individually. However, a Senior Security Manager may be appointed at the sub-department level.
 
-#### Senior Manager, Security Job Grade
+#### Senior Manager, Security Job Level
 
-The Senior Security Manager is a [grade 9](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The Senior Security Manager is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 #### Senior Manager, Security Responsibilities
 
@@ -88,9 +88,9 @@ Additional details about our process can be found on our [hiring page](/handbook
 
 This position reports to a [Senior Director](/job-description-library/security/security-leadership/#senior-director-security) or a [Security Divsion VP](/job-description-library/security/security-leadership/#vice-president-vp-security)
 
-#### Director, Security Job Grade
+#### Director, Security Job Level
 
-The Director, Security Assurance is a [grade 10](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The Director, Security Assurance is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 ##### Director, Security Responsibilities
 
@@ -194,9 +194,9 @@ controls, and common security flaws that apply to Ruby on Rails applications
 
 This position reports to a [Security Divsion VP](/job-description-library/security/security-leadership/#vice-president-vp-security) or the [CISO](/job-description-library/chief-information-security-officer/chief-information-security-officer/)
 
-#### Senior Director, Security Job Grade
+#### Senior Director, Security Job Level
 
-The Senior Director, Security is a [grade 11](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The Senior Director, Security is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 #### Senior Director, Security Responsibilities
 
@@ -302,9 +302,9 @@ The Corporate Security & IT Operations function leads a team of highly-collabora
 
 This position reports to the [CISO](/job-description-library/chief-information-security-officer/chief-information-security-officer/)
 
-#### VP of Security Job Grade
+#### VP of Security Job Level
 
-The VP of Security is a [grade 12](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The VP of Security is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 #### VP of Security Responsibilities
 

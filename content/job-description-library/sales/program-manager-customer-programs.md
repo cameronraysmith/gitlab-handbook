@@ -7,9 +7,9 @@ description: "The Program Manager, Customer Success Strategy & Operations is a p
 
 ### Program Manager, Customer Success Strategy & Operations
 
-#### Job Grade
+#### Job Level
 
-The Program Manager, Customer Success Strategy & Operations is a [Grade 6](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The Program Manager, Customer Success Strategy & Operations is a [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618).
 
 #### Responsibilities
 
@@ -43,9 +43,9 @@ The Program Manager, Customer Success Strategy & Operations is a [Grade 6](/hand
 
 ### Senior Program Manager, Customer Success Strategy & Operations
 
-#### Job Grade
+#### Job Level
 
-The Senior Program Manager, Customer Success Strategy & Operations is a [Grade 7](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The Senior Program Manager, Customer Success Strategy & Operations is a [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618).
 
 #### Responsibilities
 
@@ -75,9 +75,9 @@ The Senior Program Manager, Customer Success Strategy & Operations is a [Grade 7
 
 ### Staff Program Manager, Customer Success Strategy & Operations
 
-#### Job Grade
+#### Job Level
 
-The Staff Program Manager, Customer Success Strategy & Operations is a [Grade 8](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The Staff Program Manager, Customer Success Strategy & Operations is a [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618).
 
 #### Responsibilities
 

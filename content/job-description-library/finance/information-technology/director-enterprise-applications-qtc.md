@@ -6,9 +6,9 @@ title: Director, Enterprise Applications (Lead to Cash)
 
 The Lead to Cash (LTC) IT Leader is responsible for leading the design, implementation, and optimization of end-to-end Lead to Cash processes and technology solutions. This role requires a strong understanding of sales operations, billing, revenue recognition, and financial processes, ensuring seamless integration between CRM, CPQ, ERP, and other enterprise systems. The ideal candidate will work closely with cross-functional teams to drive business transformation, system scalability, operational efficiency, enhance customer satisfaction, streamline go-to-market (GTM) processes, and accelerate revenue growth for the company.
 
-### Job Grade
+### Job Level
 
-The Director, Enterprise Applications (Lead to Cash) is a [grade 10](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The Director, Enterprise Applications (Lead to Cash) is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 ### What You’ll Do
 

@@ -9,9 +9,9 @@ description: "Learn more about Brand Video roles, responsibilities and requireme
 
 The Video Production Coordinator reports to the Senior Manager, Video.
 
-### Job Grade
+### Job Level
 
-The Video Production Coordinator is a [grade 5](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The Video Production Coordinator is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 ### Responsibilities
 
@@ -48,9 +48,9 @@ The Video Production Coordinator is a [grade 5](/handbook/total-rewards/compensa
 
 The Video Producer reports to the Senior Manager, Video.
 
-### Job Grade
+### Job Level
 
-The Video Producer is a [grade 6](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The Video Producer is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 ### Responsibilities
 
@@ -86,9 +86,9 @@ The Video Producer is a [grade 6](/handbook/total-rewards/compensation/compensat
 
 The Senior Video Producer reports to the Senior Manager, Video.
 
-### Job Grade
+### Job Level
 
-The Senior Video Producer is a [grade 7](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The Senior Video Producer is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 ### Responsibilities
 

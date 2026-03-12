@@ -72,14 +72,13 @@ Information related to the position a team member holds at GitLab
 | Management Level | The management level for the job profile. |  |  |
 | Leadership | A grouping of management levels that are director or higher (Director, Vice President, Leader, Chief Executive Officer) |  |  |
 | Management | A grouping of management levels that are manager or higher (Manager, Director, Vice President, Leader, Chief Executive Officer) |  |  |
-| [Job Grade](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades) | The job level for the job profile. |  | Yes |
+| [Job Level](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) | The job level for the job profile. |  | Yes |
 | People Managers | Any team members that have direct reports assigned to them in Workday |  |  |
 | [Layers](/handbook/company/structure/#layers) | The number of layers between a team member and the CEO where layer 1 is the CEO |  |  |
 | Direct Reports | The group of team members that report to a people manager |  |  |
 | [Span of Control](/handbook/company/structure/#management-group) | The number of direct reports that are assigned to a people manager |  |  |
 | Average Span of Control | The number of direct reports on average assigned to people managers | # of Direct Reports / # of People Managers |  |
-| [Location Factor](/handbook/total-rewards/compensation/compensation-calculator/#location-factor) | Location Factor is calculated using multiple data sources to conduct a market analysis of compensation rates globally: Economic Research Institute (ERI), Comptryx, Radford. This is not a cost of living analysis, but instead a cost of labor market evaluation compared to San Francisco |  | Yes |
-| [Compa-Ratio](/handbook/total-rewards/compensation/compensation-calculator/#compa-ratio) | Compa-ratio is a measurement of pay that compares an team member's salary to the median compensation for similar positions within a company or a target market. | Divide the team member's salary by the market rate compensation midpoint | Yes |
+| Compa-Ratio | Compa-ratio is a measurement of pay that compares an team member's salary to the median compensation for similar positions within a company or a target market. | Divide the team member's salary by the market rate compensation midpoint | Yes |
 | [Discretionary Bonus](/handbook/incentives/#discretionary-bonuses) | An additional bonus amount that is awarded at the discretion of the company management. It is separate from standard bonus plans and is not based on specific performance metrics. Discretionary bonuses allow companies flexibility to reward standout team members. |  |  |
 | Discretionary Bonus Rate | Percentage of Team members that receive a discretionary bonus from the population. For KPIs this is reported as a rolling 3 month average. | # of Discretionary Bonuses / Average Headcount |  |
 | [Promotion](/handbook/people-group/promotions-transfers/#promotions) | A promotion is counted if the business process type submitted in our HRMS is "Promote Employee Inbound" |  |  |

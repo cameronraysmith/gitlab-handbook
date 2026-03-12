@@ -11,9 +11,9 @@ summary: " "
 
 The Sales Development Representative (SDR) reports to the SDR Manager and is focused on inbound leads.
 
-#### Sales Development Representative Job Grade
+#### Sales Development Representative Job Level
 
-The SDR is a [grade 5](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The SDR is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 #### Sales Development Representative Responsibilities
 
@@ -43,9 +43,9 @@ The SDR is a [grade 5](/handbook/total-rewards/compensation/compensation-calcula
 
 The Sales Development Team Lead reports to the SDR/BDR Manager.
 
-#### Sales Development Team Lead Job Grade
+#### Sales Development Team Lead Job Level
 
-The Sales Development Team Lead is a [grade 5](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The Sales Development Team Lead is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 #### Sales Development Team Lead Responsibilities
 
@@ -65,7 +65,7 @@ The Business Development Representative reports to the BDR Manager and is focuse
 
 #### Business Development Representative Grade Level
 
-The BDR is a [grade 5](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The BDR is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 #### Business Development Representative Responsibilities
 
@@ -100,9 +100,9 @@ The BDR is a [grade 5](/handbook/total-rewards/compensation/compensation-calcula
 
 The Senior Business Development Representative reports to the BDR Manager.
 
-#### Senior Business Development Representative Job Grade
+#### Senior Business Development Representative Job Level
 
-The Senior Business Development Representative is a [grade 5](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The Senior Business Development Representative is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 #### Senior Business Development Representative Responsibilities
 
@@ -119,9 +119,9 @@ The Senior Business Development Representative is a [grade 5](/handbook/total-re
 
 The Business Development Representative Team Lead reports to the SDR/BDR Manager.
 
-#### Business Development Representative Team Lead Job Grade
+#### Business Development Representative Team Lead Job Level
 
-The Business Development Representative Team Lead is a [grade 5](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The Business Development Representative Team Lead is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 #### Business Development Representative Team Lead Responsibilities
 

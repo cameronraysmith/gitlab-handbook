@@ -7,9 +7,9 @@ description: A Vice President of Legal is responsible for designing, building, a
 
 The Vice President of Legal will report directly to the [Chief Legal Officer](https://ir.gitlab.com/management/robin-schulman#:~:text=Robin%20Schulman%20is%20the%20Chief,strengthening%20their%20security%20and%20compliance)
 
-### Vice President of Legal Job Grade
+### Vice President of Legal Job Level
 
-The Vice President of Legal is a [grade 12](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades)
+The Vice President of Legal is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 ### Vice President of Legal Responsibilities
 

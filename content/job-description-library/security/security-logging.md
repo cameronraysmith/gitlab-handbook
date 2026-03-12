@@ -38,9 +38,9 @@ They work very closely with the Security Incident Response Team [[SIRT](/handboo
 
 This position reports to the [Manager, Infrastructure Security](/job-description-library/security/infrastructure-security/#manager-infrastructure-security).
 
-#### Infrastructure Security Engineer (Intermediate) Job Grade
+#### Infrastructure Security Engineer (Intermediate) Job Level
 
-The Infrastructure Security Engineer is a [grade 6](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The Infrastructure Security Engineer is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 #### Infrastructure Security Engineer (Intermediate) Responsibilities
 
@@ -54,9 +54,9 @@ The Infrastructure Security Engineer is a [grade 6](/handbook/total-rewards/comp
 
 This position reports to the [Manager, Infrastructure Security](/job-description-library/security/infrastructure-security/#manager-infrastructure-security).
 
-#### Senior Infrastructure Security Engineer Job Grade
+#### Senior Infrastructure Security Engineer Job Level
 
-The Senior Infrastructure Security Engineer is a [grade 7](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The Senior Infrastructure Security Engineer is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 #### Senior Infrastructure Security Engineer Responsibilities
 
@@ -85,9 +85,9 @@ The Senior Infrastructure Security Engineer is a [grade 7](/handbook/total-rewar
 
 This position reports to the [Manager, Infrastructure Security](/job-description-library/security/infrastructure-security/#manager-infrastructure-security).
 
-#### Staff Infrastructure Security Engineer Job Grade
+#### Staff Infrastructure Security Engineer Job Level
 
-The Staff Infrastructure Security Engineer is a [grade 8](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The Staff Infrastructure Security Engineer is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 #### Staff Infrastructure Security Engineer Responsibilities
 

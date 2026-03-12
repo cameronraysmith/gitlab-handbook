@@ -10,9 +10,9 @@ The Renewals job family delivers to an essential moment in the customer journey,
 
 The Senior Director, Renewals reports to the [Vice President of Customer Success](/job-description-library/sales/customer-success-leadership/#vice-president-of-customer-success).
 
-#### Senior Director, Renewals Job Grade
+#### Senior Director, Renewals Job Level
 
-The Senior Director, Renewals is a [grade 11](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The Senior Director, Renewals is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 #### Senior Director, Renewals Responsibilities
 

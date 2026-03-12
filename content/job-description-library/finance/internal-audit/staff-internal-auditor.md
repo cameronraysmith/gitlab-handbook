@@ -7,9 +7,9 @@ Additionally, they assist in the preparation and implementation of a risk-based 
 
 The Staff Internal Auditor reports to the Director of Internal Audit.
 
-### Job Grade
+### Job Level
 
-The Staff Internal Auditor is a [grade 8](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The Staff Internal Auditor is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 ### Responsibilities
 

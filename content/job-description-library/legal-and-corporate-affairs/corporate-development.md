@@ -12,9 +12,9 @@ As an Analyst, Corporate Development, you will be responsible for identifying,
 sourcing, and owning the acquisition opportunity pipeline, and helping with the
 deal flow.
 
-#### Job Grade
+#### Job Level
 
-The Analyst, Corporate Development is a [grade 6](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The Analyst, Corporate Development is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 #### Responsibilities
 
@@ -57,9 +57,9 @@ Analysis & Reporting:
 
 As a Corporate Development Manager, you will be responsible for identifying, sourcing, and owning the acquisition opportunity pipeline, and helping with the deal flow.
 
-#### Job Grade
+#### Job Level
 
-The Corporate Development Manager is a [grade 8](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The Corporate Development Manager is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 Prospecting:
 
@@ -99,9 +99,9 @@ Collaboration:
 
 As a Senior Corporate Development Manager, you will be owning the acquisition process for specific product areas, driving deal flow from inception to integration.
 
-#### Job Grade
+#### Job Level
 
-The Senior Corporate Development Manager is a [grade 9](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The Senior Corporate Development Manager is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 #### Responsibilities
 
@@ -149,9 +149,9 @@ Collaboration:
 As a Director, Corporate Development, you will be responsible for sourcing,
 negotiating, and closing [acquisitions](/handbook/acquisitions/).
 
-#### Job Grade
+#### Job Level
 
-The Director, Corporate Development is a [grade 10](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The Director, Corporate Development is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 #### Responsibilities
 
@@ -192,9 +192,9 @@ The Director, Corporate Development is a [grade 10](/handbook/total-rewards/comp
 As the Senior Director of Corporate Development, you will be responsible for
 building the team to source, negotiate, and close [acquisitions](/handbook/acquisitions/).
 
-#### Job Grade
+#### Job Level
 
-The Senior Director of Corporate Development is a [grade 11](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The Senior Director of Corporate Development is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 #### Responsibilities
 
@@ -229,9 +229,9 @@ The Senior Director of Corporate Development is a [grade 11](/handbook/total-rew
 As the VP of Corporate Development, you will be responsible for
 leading the team to source, negotiate, close and integrate [acquisitions](/handbook/acquisitions/) successfully at GitLab through influence into the company's strategy.
 
-#### Job Grade
+#### Job Level
 
-The VP of Corporate Development is a [grade 12](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The VP of Corporate Development is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 #### Responsibilities
 

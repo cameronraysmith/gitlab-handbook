@@ -382,7 +382,7 @@ Position ID is a unique identifier and is the link between approved headcount an
   - GHPID will allow TA to open a requisition in Greenhouse.
   - If an approved role is not assigned with a GHPID, the job will not be opened in Greenhouse
 - Finance Business Partners (FBPs) work with Business Partners (BPs) to discuss details of each approved headcount and enter final decisions of each position to Adaptive as SSOT Hiring Plan
-  - Details of the position include, but are not limited to, Department, Job Title, Job Grade, Salary, Location
+  - Details of the position include, but are not limited to, Department, Job Title, Job Level, Salary, Location
   - FBP include all PIDs (assigned by Corporate) for approved Planned and Backfill positions in Hiring Plan
   - FBP include all GHPIDs for roles eligible to be opened in Greenhouse
 - Adding/removing/exchanging position(s) requires FP&A's approval through existing RLOA or rolling forecast. FBP will submit change request Google Form
