@@ -27,7 +27,7 @@ We develop and maintain deployment tools that support multiple deployment patter
 
 - Tooling: Omnibus, GitLab Charts, GitLab Operator, GitLab Environment Toolkit (GET), Reference Architectures
 - Focus: Infrastructure automation, orchestration at scale, zero-downtime operations
-- Support: Sizing guidance, architectural reviews, and operational runbooks.
+- Support: Documentation and troubleshooting for multi-node configurations
 
 ## Team members
 
@@ -56,7 +56,6 @@ Product Manager: [Martin Brümmer](/handbook/company/team/#mbruemmer)
 ### Operational Guidance and Standards
 
 - **Documentation:** Installation procedures, operational runbooks, and troubleshooting guides  
-- **Architectural Reviews:** Environment design consultations and recommendations
 - **Best Practices:** Operational standards and deployment guidance
 
 ## Primary Projects and Tools
@@ -103,7 +102,6 @@ Scaled deployment patterns that provide:
 
 - Real-world sizing guidance based on actual usage metrics
 - Validated configurations for various scales and requirements
-- Architecture reviews and environment design consultations
 - Integration patterns for new services
 
 ## Working with the Operate Team
