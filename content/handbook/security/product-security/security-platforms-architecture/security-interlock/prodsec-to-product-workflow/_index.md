@@ -178,21 +178,19 @@ ProdSecEng uses the following criteria to prioritize maintenance work and co-cre
 
 ### Path-Forward Categories
 
-Based on the [Tooling Inventory Review](https://gitlab.com/groups/gitlab-com/gl-security/product-security/product-security-engineering/-/work_items/52), tools are categorized into path-forward categories.
+Tools are categorized into one of the following path-forward categories:
 
-These categories are currently being considered. 🚧 An example of what we are considering is:
-
-- **Integrate:** High priority for co-create workflow; clear product fit and customer value
-- **Maintain (KTLO):** Keep operational but not prioritized for product integration yet
-- **Improve:** Needs work to meet a higher acceptance bar to KTLO, or before co-create
-- **Sunset:** No longer needed or superseded by product capabilities (moves directly to Transition & Sunset workflow)
-- **Redirect:** Ownership should transfer to another team
+- **Integrate:** Clear product fit, customer value, and Operating Model alignment. An Epic exists following the [Internal Co-Create process](/handbook/security/product-security/security-platforms-architecture/security-interlock/prodsec-to-product-workflow/internal-co-create) and an upcoming milestone is applied.
+- **Maintain (KTLO):** Keep operational while meeting the tool's documented SLO & RTO. Feature requests are not accepted. Peer review of contributions are accepted.
+- **Improve, then Integrate** or **Improve, then Maintain** When work is required to move a tool to a different Category. Feature requests are actively triaged and put on the backlog or closed.
+- **Sunset:** Actively undergoing the Transition & Sunset workflow. Treated as "KTLO" until removed.
+- **Redirect:** Ownership must transfer to another team. Feature requests are not accepted. SLO & RTO capped at "Low".
 
 ### SLO/RTO Commitments
 
-ProdSecEng provides different levels of support based on tool criticality.
+SLO/RTO definitions are currently being considered. 🚧
 
-SLO/RTO definitions are currently being considered. 🚧 An example of what we are aiming towards is:
+ProdSecEng provides different levels of support based on tool criticality:
 
 | Criticality | SLO (Response Time) | RTO (Recovery Time) | Example |
 |-------------|---------------------|---------------------|---------|
@@ -201,7 +199,19 @@ SLO/RTO definitions are currently being considered. 🚧 An example of what we a
 | **Medium** | < 3 business days | < 1 week | Tools used weekly or monthly |
 | **Low** | Best effort | Best effort | Experimental or rarely-used tools |
 
-*Note: These are target commitments and may vary based on team capacity and competing priorities.*
+Notes: 
+
+- Definitions:
+  - Service Level Objective (SLO): the time within which we aim to triage and assign an open issue.
+  - Recovery Time Objective (RTO): the time within which we aim to bring the tool back to functionality.
+  - In both cases, the clock starts when an issue is opened.
+- These are target commitments and may vary based on team capacity and competing priorities.
+- These times apply only to issues which prevent the proper functionality of the tool
+- "Business hours" are hours when a ProdSecEng team member is online. The team typically has coverage during 9-5 across all timezones, excluding weekends. ProdSecEng is not "on-call".
+- Repeated inability to achieve the SLO or RTO serves as a signal to either:
+  - Move a tool to the "Improve" Path-Forward Category to make it easier to maintain and recover, or
+  - Adjust its Criticality downward if the current SLO & RTO misalign with department priorities.
+- We don't commit to a Recovery Point Objective (RPO) - any amount of "data loss" is implicitly acceptable.
 
 ## Co-create Workflow
 
