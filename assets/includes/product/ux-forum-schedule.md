@@ -4,13 +4,13 @@
 | Date       | Host                 | Speaker 1              | Speaker 2         | Speaker 3         | Speaker 4\* |
 |------------|----------------------|------------------------|-------------------|-------------------|------------|
 | 2026-03-18 | Alexander Kozovski   | Sayo Bittencourt       | Michael Fangman   | Chad Lavimoniere  |            |
-| 2026-04-01 | TBD          | Jason Hung             | Taylor Vanderhelm | TBD      |            |
+| 2026-04-01 | Paul Wright          | Jason Hung             | Taylor Vanderhelm | TBD      |            |
 | 2026-04-15 | Marissa Henri        | Emily Bauman           | Nick Leonard      | Austin Regnery    |            |
-| 2026-04-29 | Paul Wright          | Jesse Young            | Katie Macoy       | Alyssa Trinh      |            |
+| 2026-04-29 | Gina Thisse         | Jesse Young            | Katie Macoy       | Alyssa Trinh      |            |
 | 2026-05-13 | Marcel van Remmerden | Mark Unthank           | Diego Adams       | Concho Saez       |            |
 | 2026-05-27 | Emily Sybrant        | Jesse Hoek             | Veethika Mishra   | Ilonah Pelaez     |            |
 | 2026-06-10 | Rayana Verissimo     | Sascha Eggenberger     | Nick Brandt       | Jeremy Elder      |            |
-| 2026-06-24 | Gina Thisse          | Becka Lippert          | Tim Noah          | Sam Reiss         |            |
+| 2026-06-24 | Paul Wright          | Becka Lippert          | Tim Noah          | Sam Reiss         |            |
 | 2026-07-08 | APAC                 | Libor Vanc             | Michael Le        | Camellia Yang     |            |
 | 2026-07-22 | Alexander Kozovski   | Jaclyn Touchstone      | Lina Fowler       | Michael Moyers    |            |
 | 2026-08-05 | TBD          | Pedro Moreira da Silva | Andrew Cummins    | TBD     |            |
