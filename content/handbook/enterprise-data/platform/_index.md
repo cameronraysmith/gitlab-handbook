@@ -1316,22 +1316,29 @@ A new yaml file is created which is supposed to do all types of reconciliation (
 
 ## Data Pump
 
+To send data from Snowflake to other applications in GitLab's tech stack, we partnered with the Enterprise Applications Integration Engineering team to build a data integration framework called **Data Pump**, which extracts data to S3 for Workato processer further downstream. Another route is currently [setup](https://internal.gitlab.com/handbook/enterprise-data/platform/census/index) to directly push data from Snowflake to downstream systems via Fivetran (Integrations).
+
+### Pipeline
+
 ```mermaid
 graph LR
-
 yml>pumps.yml]
-
 dataModel[(data model)] --> o{{Airflow DAG}}
-
 yml --> o
 o --> S3
-
 S3 --> workato{{Workato recipe}} --> target[(Target)]
 ```
 
-In order to make it easy for anyone to send data from Snowflake to other applications in the GitLab tech stack we have partnered with the Enterprise Applications Integration Engineering team to create this data integration framework, which we are calling Data Pump.
+A dbt model (e.g. [`pump_smb_daily_case_automation`](https://dbt.gitlabdata.com/#!/model/model.gitlab_snowflake.pump_smb_daily_case_automation)) is materialized in Snowflake. [Data Pump Airflow DAG](https://airflow.gaprd.gke.gitlab.net/dags/data_pumps/grid) then exports the results directly to the data team's [gitlab-com-snowflake-data-pump](https://us-east-1.console.aws.amazon.com/s3/buckets/gitlab-com-snowflake-data-pump?region=us-east-1&tab=objects) S3 bucket, where a Workato recipe picks it up and delivers it to the target application.
 
-This is all orchestrated in the Data Pump [Airflow DAG](https://airflow.gitlabdata.com/tree?dag_id=data_pumps), which runs the pump, and is set to **run once daily at 05:00 UTC**.
+**Current Schedule**:
+
+> ⚠️ Note that this whole process is time triggered on fixed time schedules, which could lead to high(er) data latency. We have a [follow-up issue](https://gitlab.com/gitlab-data/analytics/-/issues/26579) to schedule the Airflow Exports closer to the completion of the dbt DAG reduce the latency.
+
+| Time (UTC) | Step |
+|---|---|
+| 05:00 | Airflow exports `PROD.pumps_sensitive.pump_smb_daily_case_automation` to S3 |
+| ~11:00 | `dbt-combined-product-models-run` refreshes `PROD.pumps_sensitive.pump_smb_daily_case_automation` |
 
 ### Adding a Data Pump
 
