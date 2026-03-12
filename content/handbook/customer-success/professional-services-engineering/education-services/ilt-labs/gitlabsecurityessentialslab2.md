@@ -15,7 +15,7 @@ In the last lab, you introduced the SAST and Secret Detection scanners into your
 
 1. In the security report, select **Severity** to change the sort order. Ensure that the arrow is pointing down so that severity is sorted from highest to lowest.
 
-1. Select the vulnerability **Active debug code**.
+1. Select the vulnerability **Active debug code** that was found by the **GitLab Advanced SAST** scan.
 
 1. Review the vulnerability. You will see that the finding is valid, as the `main.py`'s HTTP debug code is set to 'True'.
 
@@ -74,6 +74,8 @@ At this point, we've created two issues to address as security issues in our app
 1. Review the findings. You should no longer see the **Active debug code** vulnerability in the security list.
 
 1. Return to the MR, and select **Merge** to merge the security updates.
+
+1. Go to your **Vulnerability Report** once the pipeline on your main branch has finished. Remove all filters from your report by clicking on the X to the right of your filters. You will see that this vulnerability has automatically been marked as resolved.
 
 ## Lab Guide Complete
 
