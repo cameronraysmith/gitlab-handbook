@@ -191,7 +191,7 @@ A: Join our [location-specific](/handbook/communication/chat/#location-channels-
 
 **Q: What is Family & Friends Day?**
 
-A: [Family & Friends Day](/handbook/company/family-and-friends-day/) is our company-wide day off. On these days, we close our virtual office, reschedule all meetings, and take a visible break to prioritize well-being. The schedule is available in our [handbook](/handbook/company/family-and-friends-day/#fy26-family-and-friends-days).
+A: [Family & Friends Day](/handbook/company/family-and-friends-day/) is our company-wide day off. On these days, we close our virtual office, reschedule all meetings, and take a visible break to prioritize well-being. The schedule is available in our [handbook](/handbook/company/family-and-friends-day/).
 
 ## Helpful Resources
 
