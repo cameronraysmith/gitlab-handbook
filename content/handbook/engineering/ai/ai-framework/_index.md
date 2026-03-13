@@ -94,14 +94,68 @@ An issue is ready to be taken by an assignee when it has all of the following:
 
 ### 🔄 Processes
 
-#### 🗓️ Weekly Process
+#### ✍️ Backlog Refinement
 
-1. **Open 🆕**: (DRI: PM) Capture and list new issues as they arrive. This stage serves as the initial holding area for issues awaiting classification and prioritization.
-2. **Workflow Design ✍️**: (DRI: Designer) Move issues into this lane for **design refinement**, focusing on user experience and interface design.
-3. **Workflow Refinement 🔧**: (DRI: Engineering Lead) Conduct **technical refinement** to ensure feasibility and adherence to standards.
-4. **Workflow Ready for Development 🎯**: (DRI: PM/EM) Transition fully refined and specced issues here, ready for developers to start coding.
-5. **Workflow in Development 💻**: (DRI: Assigned Developer) Implement and build the specified features and functionalities.
-6. **Workflow in Review 🔍**: (DRI: QA/Reviewer) Perform thorough reviews and testing, including code reviews and usability testing.
+Every week the engineering team completes a backlog refinement process
+to review upcoming issues. The goal of this effort is for all issues to have a
+weight so we can more accurately plan each milestone using the estimated
+capacity for the team and the estimated issue weights.
+
+In addition to this backlog refinement process, engineers on the team can add
+weights to any issues that are straight-forward and do not need backlog
+refinement.
+
+This process happens in three steps.
+
+##### Step 1: Identifying Issues for Refinement
+
+The engineering manager picks issues to refine each week. We aim for 5 issues in total.
+If you think an issue is a good candidate, just mention it in the issue itself
+
+We try to keep refinements themed to avoid too much context switching. Good
+places to look for candidates:
+
+* [Infradev Issues](https://gitlab.com/groups/gitlab-org/-/work_items?sort=created_date&state=opened&label_name%5B%5D=group%3A%3Aai%20framework&label_name%5B%5D=infradev&first_page_size=100)
+* [Issues scheduled for the next milestone without weight](https://gitlab.com/groups/gitlab-org/-/work_items?sort=created_date&state=opened&label_name%5B%5D=group%3A%3Aai%20framework&milestone_title=Upcoming&weight=None&first_page_size=100)
+* [Security Issues](https://gitlab.com/groups/gitlab-org/-/issues?scope=all&state=opened&label_name[]=group%3A%3Aimport%20and%20integrate&label_name[]=security&weight=None)
+* [Missed-SLO](https://gitlab.com/groups/gitlab-org/-/work_items?sort=created_date&state=opened&label_name%5B%5D=group%3A%3Aai%20framework&label_name%5B%5D=SLO%3A%3AMissed&first_page_size=100)
+* [Approaching-SLO](https://gitlab.com/groups/gitlab-org/-/work_items?sort=created_date&state=opened&label_name%5B%5D=group%3A%3Aai%20framework&label_name%5B%5D=SLO%3A%3ANear%20Miss&first_page_size=100)
+* Bugs
+  * [Rails](https://gitlab.com/groups/gitlab-org/-/work_items?scope=all&state=opened&label_name%5B%5D=group%3A%3Aai%20framework&label_name[]=type::bug&weight=None)
+  * [AIGW/DWS](https://gitlab.com/gitlab-org/modelops/applied-ml/code-suggestions/ai-assist/-/work_items?scope=all&state=opened&label_name%5B%5D=group%3A%3Aai%20framework&label_name[]=type::bug&weight=None)
+  * [CEF](https://gitlab.com/groups/gitlab-org/modelops/ai-model-validation-and-research/ai-evaluation/-/work_items?scope=all&state=opened&label_name%5B%5D=group%3A%3Aai%20framework&label_name[]=type::bug&weight=None)
+* Issues without weight
+  * [Rails](https://gitlab.com/groups/gitlab-org/-/work_items?sort=created_date&state=opened&label_name%5B%5D=group%3A%3Aai%20framework&weight=None&first_page_size=100)
+  * [AIGW/DWS](https://gitlab.com/gitlab-org/modelops/applied-ml/code-suggestions/ai-assist/-/work_items?sort=created_date&state=opened&label_name%5B%5D=group%3A%3Aai%20framework&weight=None&first_page_size=100)
+  * [CEF](https://gitlab.com/groups/gitlab-org/modelops/ai-model-validation-and-research/ai-evaluation/-/work_items?sort=created_date&state=opened&label_name%5B%5D=group%3A%3Aai%20framework&weight=None&first_page_size=100)
+
+Once selected, the engineering manager applies the `ai-framework::ready for next refinement` label and uses
+the [Refinement Bot](https://gitlab.com/gitlab-org/ai-powered/ai-framework/refinement-bot)
+to generate a refinement issue with all the candidates bundled together.
+
+##### Step 2: Refining Issues
+
+Over the week, each engineer on the team will look at the list of issues
+selected for backlog refinement. [Current backlog refinement issues](https://gitlab.com/groups/gitlab-org/-/work_items?sort=created_date&state=opened&label_name%5B%5D=ai-framework%3A%3Aready%20for%20refinement&first_page_size=100).
+
+For each issue, each team member will review the issues and provide the
+following information:
+
+* Estimated weight.
+* How to break down the issue into different issues or merge requests.
+
+Some considerations:
+
+* Keep the conversation on the original issues.
+* During this process, the issue description and labels should be updated as
+more information is gathered.
+* For efficiency, engineers can also skip the refinement of some issues
+depending on the feedback that we already have, provided the issue still meets our definition of ready.
+* Where the fix is clear and easy, we can assign the issue to
+ourselves, give it a weight of 1 and push the fix.
+* If an issue affects multiple importers, consider an epic, multiple linked issues or an MR for each importer.
+
+An issue is more likely to be scheduled for development if it meets our definition of ready.
 
 ### 📝 Issue Guidelines
 
