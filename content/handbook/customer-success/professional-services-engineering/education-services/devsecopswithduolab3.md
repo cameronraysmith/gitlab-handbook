@@ -19,17 +19,9 @@ GitLab Duo extends beyond just code generation. GitLab Duo can support you throu
 
 1. For the Title, input `Update hello world visuals`.
 
-1. If your editor is in **rich text editing** mode, Select `Switch to plain text editing` at the bottom of the issue description.
+1. In the Duo Chat, enter: `Create an issue description for our team. We want to make our "hello world" application more visually appealing for the end user. We want to incorporate the Go Figure module into our application to print out more exciting text.`
 
-   > GitLab Duo will only display in plain text editing mode. If you do not see the Tanuki button, you are likely in rich text editing mode.
-
-1. In the Description box, select the Tanuki button, then select **Generate issue description**.
-
-1. In the issue description generation box, type the prompt: `We want to make our "hello world" application more visually appealing for the end user. We want to incorporate the Go Figure module into our application to print out more exciting text.`
-
-1. Select **Submit**.
-
-   The response will look similar to the following:
+1. The response will look similar to the following:
 
    ```text
    Issue: The "hello world" application lacks visual appeal
@@ -43,7 +35,7 @@ GitLab Duo extends beyond just code generation. GitLab Duo can support you throu
 
    ```
 
-1. Assign the issue to yourself and select **Create issue**.
+1. Copy the response from Duo Chat and paste it into the issue description field, assign the issue to yourself and select **Create issue**.
 
 ## Task B. Creating a Merge Request
 
