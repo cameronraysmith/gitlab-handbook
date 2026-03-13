@@ -1,19 +1,19 @@
 ---
 title: "Identity Infrastructure Management"
-description: "The Identity Infrastructure team is focused on our top-level cloud provider infrastructure organization-level management for AWS and GCP in collaboration with the Infrastructure Security team. We handle all AWS and GCP access requests and are the maintainers of HackyStack that powers the GitLab Sandbox Cloud. Each team that deploys infrastructure resources is responsible for managing their own infrastructure workloads using industry best practices inside the castle walls created by Security."
+description: "The CorpSec Identity team, among others, is also focused on our top-level cloud provider infrastructure organization-level management for GCP, AWS and Azure in collaboration with the Infrastructure Security team. We handle all GCP, AWS and Azure access requests and are the maintainers of HackyStack that powers the GitLab Sandbox Cloud. Each team that deploys infrastructure resources is responsible for managing their own infrastructure workloads using industry best practices within the security boundaries defined by Security."
 ---
 
 <link rel="stylesheet" type="text/css" href="/stylesheets/biztech.css" />
 
 ## Overview
 
-All Cloud infrastructure with RED data is managed by the [Infrastructure](/handbook/engineering/infrastructure) department. All demo/dev/test/sandbox/staging/production infrastructure for ORANGE/YELLOW/GREEN data is created by the Identity team using our self service portal or through issue templates.
+All Cloud infrastructure with RED data is managed by the [Infrastructure](/handbook/engineering/infrastructure) department. All demo/dev/test/sandbox/staging/production infrastructure for ORANGE/YELLOW/GREEN data is created by the CorpSec Identity team using our self service portal or through issue templates.
 
 Every team member can self-service create an AWS account and GCP project using the Sandbox Cloud for their own experimentation. This is your personal sandbox and is not shared with others.
 
 We provision AWS accounts and GCP projects for each service/workload that more than one user has access to.
 
-We believe in "one account/project per workload" for security blast radius and cost attribution reasons. Do **not** deploy different functional applications in the same AWS account or GCP project that has your team's name on it. You simply need to use the issue template to request a new AWS account or GCP project.
+We believe in "one account/project per workload" for security blast radius and cost attribution reasons. We call these `collaborative projects/accounts`. Do **not** deploy different functional applications in the same AWS account or GCP project that has your team's name on it. You simply need to use the issue template to request a new AWS account or GCP project.
 
 - [Sandbox Cloud Documentation](/handbook/company/infrastructure-standards/realms/sandbox)
 - Self Service: [Create an Individual AWS Account or GCP Project](/handbook/company/infrastructure-standards/realms/sandbox/#individual-aws-account-or-gcp-project)
@@ -21,48 +21,30 @@ We believe in "one account/project per workload" for security blast radius and c
 - Issue Template: [Create a Service/Team/Workload GCP Project](https://gitlab.com/gitlab-com/business-technology/engineering/infrastructure/issue-tracker/-/issues/new?issuable_template=gcp_group_account_create_request)
 - Issue Template: [Add or Remove IAM Users from AWS Account](https://gitlab.com/gitlab-com/business-technology/engineering/infrastructure/issue-tracker/-/issues/new?issuable_template=aws_group_account_iam_update_request)
 - Issue Template: [Add or Remove IAM Users from GCP Project](https://gitlab.com/gitlab-com/business-technology/engineering/infrastructure/issue-tracker/-/issues/new?issuable_template=gcp_group_account_iam_update_request)
-- `#sandbox-cloud-questions` for non-production infrastructure questions
-- `#security-identity-ops` and tag Jeff Martin or Vlad Stoianovici for organization-level questions
+- `#sandbox-cloud-questions` for non-production infrastructure questions - tag Vlad Stoianovici
 
-## Identity Site Reliability Engineering
+## Identity Control Plane
 
-Since the Identity team manages our administrative access control plane with our [BLACK accounts](https://internal.gitlab.com/handbook/it/it-self-service/access-level-wristband-colors/), we refer to this as the **Black Ops Kingdom** that includes the following services:
+The Identity team manages the administrative access control plane for infrastructure. The following services make up the Identity control plane:
 
-> For security reasons, any services with a `*.gitlab.black` subdomain use an internal IP address that are only accessible with VPN access (BLACK account users) or for service accounts with addresses that have been added to the firewall ACL.
-
-- (Future) `ctl.gitlab.systems` - Our instance of `accessctl-ui` self-service portal for team members (end users) that allows access without VPN using Okta and Okta Verify device trust. For security reasons, the self-service portal focuses on read-only functionality and creating requests, however has no administrative capabilities.
-- (Internal IP) `ctl.gitlab.black` - Our internal instance of `accessctl-api` API for administrative operations using the CLI with a valid API token when connected to the VPN.
-- (Internal IP) `gitops.gitlab.black` - Self-managed GitLab instance with `accessctl-ci` policies, manifests, changelogs, cloud infrastructure organization-level configuration, and Identity configuration pipelines. This instance is hardened for least privilege and is only accessible by designated Security team members.
-- (Future) `gitops.gitlab.systems` - Terraform environments for Services Cloud (powered by HackyStack)
+- [corpsec.gitlab-dedicated.com](https://corpsec.gitlab-dedicated.com) - Self-managed GitLab Dedicated instance for CorpSec. Hosts identity configuration pipelines, policies, and infrastructure-as-code. SSO through Okta. Access restricted to designated Security team members.
 - [gitops.gitlabsandbox.cloud](https://gitops.gitlabsandbox.cloud) - Terraform environments for Sandbox Cloud (powered by HackyStack)
 - [gitlabsandbox.cloud](https://gitlabsandbox.cloud) - Our instance of HackyStack that provides self-service access to AWS and GCP for team members.
-- (Future) `vault.gitlab.black` - HashiCorp Vault instance
-- (Future) `teleport.gitlab.black` - Teleport Bastion instance
 
 ```mermaid
 graph TB
 
-subgraph Self Service Custom App Infrastructure
+subgraph Self Service Infrastructure
 IDENTITY_PLATFORM_HACKYSTACK["HackyStack<br />Infrastructure Management<br />Sandbox and Services Orgs"]
-IDENTITY_PLATFORM_ACCESSCTL["Identity Platform<br />Access Control (accessctl)<br />RBAC Policy Management<br />App/Group/User Provisioning"]
-IDENTITY_PLATFORM_TRAININGMGR["Training Lab Manager<br />Product training Hands-on Labs<br />User and Group Provisioning"]
 end
 
-subgraph Identity GitOps State Management Repos
-
-
-end
-
-subgraph Identity Self Hosted Vendor Services
-IDENTITY_HOSTED_OPS_INSTANCE["ops.gitlab.black<br />Self-Managed GitLab Instance<br />Top-Level Control Plane IaC"]
-IDENTITY_HOSTED_TELEPORT["Teleport<br />Bastion Cluster"]
-IDENTITY_HOSTED_HASHIVAULT["HashiCorp Vault<br />Secrets Manager"]
+subgraph Identity Control Plane Services
+IDENTITY_HOSTED_OPS_INSTANCE["corpsec.gitlab-dedicated.com<br />Self-Managed GitLab Dedicated Instance<br />Top-Level Control Plane IaC"]
 end
 
 subgraph Identity SaaS Vendor Services
 IDENTITY_VENDOR_OKTA["Okta Tenant<br />gitlab.okta.com"]
 IDENTITY_VENDOR_GOOG_WORKSPACE_COM["Google Workspace Org<br />gitlab.com"]
-IDENTITY_VENDOR_GOOG_WORKSPACE_BLACK["Google Workspace Org<br />gitlab.black"]
 IDENTITY_VENDOR_GOOG_WORKSPACE_DEDICATED_DEV["Google Workspace Org<br />Dedicated Dev"]
 IDENTITY_VENDOR_GOOG_WORKSPACE_DEDICATED_PRD["Google Workspace Org<br />Dedicated Prod"]
 IDENTITY_VENDOR_GOOG_WORKSPACE_SERVICES_CLOUD["Google Workspace Org<br />gitlabservices.cloud"]
@@ -73,180 +55,143 @@ end
 
 ## Cloud Provider Organization Management
 
-The Identity Infrastructure team manages our top-level cloud provider infrastructure organization-level management for AWS and GCP in collaboration with the [Infrastructure Security](/handbook/security/product-security/infrastructure-security) team.
+The CorpSec Identity team manages our top-level cloud provider infrastructure organization-level management for GCP, AWS and Azure in collaboration with the [Infrastructure Security](/handbook/security/product-security/infrastructure-security) team.
 
-Each team that deploys infrastructure resources is responsible for managing their own infrastructure workloads and DevOps operations using industry best practices. In other words, the Security team provides the scaffolding for your castle (Terraform templates) and provides hardened castle walls, while your team is responsible for anything you build inside the castle walls.
+Each team that deploys infrastructure resources is responsible for managing their own infrastructure workloads and DevOps operations using industry best practices. The Security team provides the organizational scaffolding (Terraform templates) and security boundaries, while each team is responsible for managing their own workloads within those boundaries.
 
 ### AWS Organizations
 
-```mermaid
-graph LR
+There are 11 AWS organizations in total. Previously referenced "AWS Billing Org" and "AWS Systems Org" do not exist.
 
-direction LR
-IDENTITY_AWS_BILLING["AWS EDP Billing"]:::slate
-IDENTITY_AWS_BLACK_OPS["AWS Organization<br />Black Ops"]:::slate
-IDENTITY_AWS_BLACK_OPS_ACCOUNTS["Account per Workload"]:::slate
-IDENTITY_AWS_DEDICATED_DEV["AWS Organization<br />Dedicated Dev x3675"]:::yellow
-IDENTITY_AWS_DEDICATED_DEV_ACCOUNTS["Account per User"]:::yellow
-IDENTITY_AWS_DEDICATED_PRD["AWS Organization<br />Dedicated Prd x0475"]:::red
-IDENTITY_AWS_DEDICATED_PRD_CONTROL["Control Plane Accounts"]:::red
-IDENTITY_AWS_DEDICATED_PRD_ACCOUNTS["Account per Tenant Env"]:::red
-IDENTITY_AWS_DEDICATED_PUBSEC["AWS Organization<br />Dedicated PubSec Prd x9885"]:::red
-IDENTITY_AWS_DEDICATED_PUBSEC_CONTROL["Control Plane Accounts"]:::red
-IDENTITY_AWS_DEDICATED_PUBSEC_ACCOUNTS["Account per Tenant Env"]:::red
-IDENTITY_AWS_SANDBOX["AWS Organization<br />Sandbox x3027"]:::emerald
-IDENTITY_AWS_SANDBOX_ACCOUNTS["Account per User"]:::emerald
-IDENTITY_AWS_SERVICES["AWS Organization<br />Services x6953"]:::orange
-IDENTITY_AWS_SERVICES_ACCOUNTS["Account per Workload"]:::orange
-IDENTITY_AWS_STEALTH_OPS["(Multiple) AWS Organizations<br />Off-the-grid workloads"]:::slate
-IDENTITY_AWS_BILLING --> IDENTITY_AWS_SERVICES
-IDENTITY_AWS_SERVICES --> IDENTITY_AWS_SERVICES_ACCOUNTS
-IDENTITY_AWS_BILLING --> IDENTITY_AWS_SANDBOX
-IDENTITY_AWS_SANDBOX --> IDENTITY_AWS_SANDBOX_ACCOUNTS
-IDENTITY_AWS_BILLING --> IDENTITY_AWS_DEDICATED_DEV
-IDENTITY_AWS_DEDICATED_DEV --> IDENTITY_AWS_DEDICATED_DEV_ACCOUNTS
-IDENTITY_AWS_BILLING --> IDENTITY_AWS_DEDICATED_PRD
-IDENTITY_AWS_DEDICATED_PRD --> IDENTITY_AWS_DEDICATED_PRD_CONTROL
-IDENTITY_AWS_DEDICATED_PRD --> IDENTITY_AWS_DEDICATED_PRD_ACCOUNTS
-IDENTITY_AWS_BILLING --> IDENTITY_AWS_DEDICATED_PUBSEC
-IDENTITY_AWS_DEDICATED_PUBSEC --> IDENTITY_AWS_DEDICATED_PUBSEC_CONTROL
-IDENTITY_AWS_DEDICATED_PUBSEC --> IDENTITY_AWS_DEDICATED_PUBSEC_ACCOUNTS
-IDENTITY_AWS_BILLING --> IDENTITY_AWS_BLACK_OPS
-IDENTITY_AWS_BLACK_OPS --> IDENTITY_AWS_BLACK_OPS_ACCOUNTS
-IDENTITY_AWS_BILLING --> IDENTITY_AWS_STEALTH_OPS
+| Organization | Purpose | Data Classification |
+|---|---|---|
+| **Sandbox** | Self-service individual accounts for team member experimentation. One account per user. | GREEN |
+| **Services** | Shared workload accounts for internal tools and services. One account per workload. | ORANGE |
+| **Marketplace** | GitLab Distribution Team. Marketplace listing and distribution infrastructure. | ORANGE |
+| **Training** | Product training and hands-on lab environments. | GREEN |
+| **Dedicated Dev** | Development environments for GitLab Dedicated. One account per user. | YELLOW |
+| **Dedicated Prod** | Production environments for GitLab Dedicated. Control plane accounts and one account per tenant environment. | RED |
+| **Cells Dev** | Development environments for GitLab Cells. | YELLOW |
+| **Cells Prod** | Production environments for GitLab Cells. | RED |
+| **FedRAMP Dev** | FedRAMP development environments. Exact org name may differ. | YELLOW |
+| **FedRAMP Prod** | FedRAMP production environments. Exact org name may differ. | RED |
+| **RedOps** | Red Team operations. Restricted access — intentionally isolated from other organizations. | Restricted |
+
+```mermaid
+graph TB
+
+subgraph Production
+IDENTITY_AWS_DEDICATED_PRD["AWS Organization<br />Dedicated Prod"]:::red
+IDENTITY_AWS_CELLS_PRD["AWS Organization<br />Cells Prod"]:::red
+IDENTITY_AWS_FEDRAMP_PRD["AWS Organization<br />FedRAMP Prod"]:::red
+IDENTITY_AWS_SERVICES["AWS Organization<br />Services"]:::orange
+IDENTITY_AWS_MARKETPLACE["AWS Organization<br />Marketplace<br />(GitLab Distribution Team)"]:::orange
+end
+
+subgraph Development
+IDENTITY_AWS_DEDICATED_DEV["AWS Organization<br />Dedicated Dev"]:::yellow
+IDENTITY_AWS_CELLS_DEV["AWS Organization<br />Cells Dev"]:::yellow
+IDENTITY_AWS_FEDRAMP_DEV["AWS Organization<br />FedRAMP Dev"]:::yellow
+IDENTITY_AWS_SANDBOX["AWS Organization<br />Sandbox"]:::emerald
+IDENTITY_AWS_TRAINING["AWS Organization<br />Training"]:::emerald
+end
+
+subgraph Restricted
+IDENTITY_AWS_REDOPS["AWS Organization<br />RedOps"]:::slate
+end
 
 classDef slate fill:#cbd5e1,stroke:#475569,stroke-width:1px;
 classDef red fill:#fca5a5,stroke:#dc2626,stroke-width:1px;
 classDef orange fill:#fdba74,stroke:#ea580c,stroke-width:1px;
 classDef yellow fill:#fcd34d,stroke:#ca8a04,stroke-width:1px;
 classDef emerald fill:#6ee7b7,stroke:#059669,stroke-width:1px;
-classDef cyan fill:#67e8f9,stroke:#0891b2,stroke-width:1px;
-classDef sky fill:#7dd3fc,stroke:#0284c7,stroke-width:1px;
-classDef violet fill:#c4b5fd,stroke:#7c3aed,stroke-width:1px;
-classDef fuchsia fill:#f0abfc,stroke:#c026d3,stroke-width:1px;
 ```
 
 ### GCP Organizations
 
-#### Current State
+There are 6 known GCP organizations. This list is best-effort as the billing team does not have full visibility into specific organizations due to billing setup. Previously referenced "GCP Billing" is not a separate org — billing is part of the `gitlab.com` GCP organization.
+
+> **Note**: The Dedicated and Cells teams are [transitioning away from GCP](https://gitlab.com/gitlab-com/gl-infra/gitlab-dedicated/team/-/work_items/11211). These GCP organizations may be decommissioned in the near-to-midterm future.
+
+| Organization | Domain | Purpose | Data Classification |
+|---|---|---|---|
+| **gitlab.com** | `gitlab.com` | Primary GCP organization. Contains SaaS production infrastructure, Sandbox Cloud (as a folder/realm), Services Cloud, and billing. | RED |
+| **gitlab.systems** | `gitlab.systems` | Compliance-specific applications requiring complete separation from the rest of infrastructure. Owned by CorpSec Identity. | ORANGE |
+| **Dedicated Dev** | `gitlab-private.org` (Org ID: 407309174171) | Development environments for GitLab Dedicated. | YELLOW |
+| **Dedicated Prod** | `gitlab-dedicated.com` | Production environments for GitLab Dedicated. | RED |
+| **Cells Dev** | `gitlab-cells.dev` | Development environments for GitLab Cells. | YELLOW |
+| **Cells Prod** | `gitlab-cells.com` | Production environments for GitLab Cells. | RED |
 
 ```mermaid
-graph LR
+graph TB
 
-IDENTITY_GCP_BILLING["GCP Billing Account"]
-IDENTITY_GCP_DEDICATED_DEV["GCP Organization<br />Dedicated Dev"]:::yellow
-IDENTITY_GCP_DEDICATED_PRD["GCP Organization<br />Dedicated Prd"]:::red
-IDENTITY_GCP_PRODUCT_SAAS["GCP Organization<br />gitlab.com (SaaS)<br/>Exists Today"]:::red
-IDENTITY_GCP_PRODUCT_SAAS_REALMS_FOLDER["Cloud Realms Projects<br />Managed by HackyStack<br />Exists Today"]:::slate
-IDENTITY_GCP_PRODUCT_SAAS_GROUP_PROJECTS["Legacy Group Projects<br />Deprecate in FY25"]:::yellow
-IDENTITY_GCP_PRODUCT_SAAS_INFRA_FOLDER["Infrastructure Folder<br />gitlab.com (SaaS) Workloads<br />Exists Today"]:::red
-IDENTITY_GCP_SERVICES["GCP Organization<br />gitlabservices.cloud"]:::orange
-IDENTITY_GCP_SANDBOX["GCP Organization<br />gitlabsandbox.cloud"]:::emerald
-IDENTITY_GCP_BILLING --> IDENTITY_GCP_DEDICATED_DEV
-IDENTITY_GCP_BILLING --> IDENTITY_GCP_DEDICATED_PRD
-IDENTITY_GCP_BILLING --> IDENTITY_GCP_PRODUCT_SAAS
-IDENTITY_GCP_PRODUCT_SAAS --> IDENTITY_GCP_PRODUCT_SAAS_INFRA_FOLDER
-IDENTITY_GCP_PRODUCT_SAAS --> IDENTITY_GCP_PRODUCT_SAAS_GROUP_PROJECTS
-IDENTITY_GCP_PRODUCT_SAAS --> IDENTITY_GCP_PRODUCT_SAAS_REALMS_FOLDER
-IDENTITY_GCP_PRODUCT_SAAS_REALMS_FOLDER -. "Migrate services-realm to <br />new org in FY25" -.- IDENTITY_GCP_SERVICES
-IDENTITY_GCP_PRODUCT_SAAS_REALMS_FOLDER -. "Migrate sandbox-realm to <br />new org in FY25" -.- IDENTITY_GCP_SANDBOX
-IDENTITY_GCP_BILLING --> IDENTITY_GCP_SERVICES
-IDENTITY_GCP_BILLING --> IDENTITY_GCP_SANDBOX
+subgraph Production
+IDENTITY_GCP_GITLAB_COM["GCP Organization<br />gitlab.com<br />(SaaS Production, Sandbox Cloud,<br />Services Cloud, Billing)"]:::red
+IDENTITY_GCP_DEDICATED_PRD["GCP Organization<br />Dedicated Prod<br />(gitlab-dedicated.com)"]:::red
+IDENTITY_GCP_CELLS_PRD["GCP Organization<br />Cells Prod<br />(gitlab-cells.com)"]:::red
+end
+
+subgraph Development
+IDENTITY_GCP_DEDICATED_DEV["GCP Organization<br />Dedicated Dev<br />(gitlab-private.org)"]:::yellow
+IDENTITY_GCP_CELLS_DEV["GCP Organization<br />Cells Dev<br />(gitlab-cells.dev)"]:::yellow
+end
+
+subgraph Compliance
+IDENTITY_GCP_SYSTEMS["GCP Organization<br />gitlab.systems<br />(Compliance-specific systems)"]:::orange
+end
 
 classDef slate fill:#cbd5e1,stroke:#475569,stroke-width:1px;
 classDef red fill:#fca5a5,stroke:#dc2626,stroke-width:1px;
 classDef orange fill:#fdba74,stroke:#ea580c,stroke-width:1px;
 classDef yellow fill:#fcd34d,stroke:#ca8a04,stroke-width:1px;
 classDef emerald fill:#6ee7b7,stroke:#059669,stroke-width:1px;
-classDef cyan fill:#67e8f9,stroke:#0891b2,stroke-width:1px;
-classDef sky fill:#7dd3fc,stroke:#0284c7,stroke-width:1px;
-classDef violet fill:#c4b5fd,stroke:#7c3aed,stroke-width:1px;
-classDef fuchsia fill:#f0abfc,stroke:#c026d3,stroke-width:1px;
-```
-
-#### Future State
-
-```mermaid
-graph LR
-
-IDENTITY_GCP_BILLING["GCP Billing Account"]
-IDENTITY_GCP_DEDICATED_DEV["GCP Organization<br />Dedicated Dev"]:::yellow
-IDENTITY_GCP_DEDICATED_PRD["GCP Organization<br />Dedicated Prd"]:::red
-IDENTITY_GCP_PRODUCT_SAAS["GCP Organization<br />SaaS Stg/Prd (gitlab.com)<br/>Managed by config-mgmt"]:::red
-IDENTITY_GCP_SERVICES["GCP Organization<br />Services (gitlab.systems)<br />Managed by infractl"]:::orange
-IDENTITY_GCP_SANDBOX["GCP Organization<br />Sandbox (gitlabsandbox.cloud)<br />Managed by HackyStack"]:::emerald
-
-IDENTITY_GCP_BILLING --> IDENTITY_GCP_DEDICATED_DEV
-IDENTITY_GCP_BILLING --> IDENTITY_GCP_DEDICATED_PRD
-IDENTITY_GCP_BILLING --> IDENTITY_GCP_PRODUCT_SAAS
-IDENTITY_GCP_BILLING --> IDENTITY_GCP_SERVICES
-IDENTITY_GCP_BILLING --> IDENTITY_GCP_SANDBOX
-
-classDef slate fill:#cbd5e1,stroke:#475569,stroke-width:1px;
-classDef red fill:#fca5a5,stroke:#dc2626,stroke-width:1px;
-classDef orange fill:#fdba74,stroke:#ea580c,stroke-width:1px;
-classDef yellow fill:#fcd34d,stroke:#ca8a04,stroke-width:1px;
-classDef emerald fill:#6ee7b7,stroke:#059669,stroke-width:1px;
-classDef cyan fill:#67e8f9,stroke:#0891b2,stroke-width:1px;
-classDef sky fill:#7dd3fc,stroke:#0284c7,stroke-width:1px;
-classDef violet fill:#c4b5fd,stroke:#7c3aed,stroke-width:1px;
-classDef fuchsia fill:#f0abfc,stroke:#c026d3,stroke-width:1px;
 ```
 
 ## Shared Responsibilities
 
 We use a shared responsibility model for cloud providers.
 
-### Identity Infrastructure Team
+### CorpSec Identity Team
 
-> Responsible for defining our kingdoms, castles, castle walls, and naming conventions. Focus on BLACK administrative control plane and provisioning and automation of ORANGE, YELLOW, and GREEN data infrastructure.
+> The CorpSec Identity team owns identity, access, and cloud infrastructure management across GitLab. We are one team covering the full spectrum — from identity provider administration to cloud organization management to security policy enforcement.
 
-- Top-level AWS and GCP organization-level management, billing, IAM/RBAC
-- Admin account administration and architecture
-- Audit-related service accounts
-- Infrastructure standards naming schema
-- AWS Account creation
-- GCP Project creation
-- Azure sandbox user management
+**Identity & Access Management**
+
+- Okta administration and integration
+- Lumos access governance
+- Workday identity lifecycle integrations
 - Defining Identity Roles and Identity Groups
-  - Managing AWS Identity Center Groups and Permission Sets
-  - Managing Google Groups and User Memberships (using Identity Roles)
-- Services Cloud Architecture and Automation (production-esque environments)
+- Managing AWS Identity Center Groups and Permission Sets
+- Managing Google Groups and User Memberships
+- Service account lifecycle management
+- Non-human identity (NHI) security — service accounts, API keys, OAuth tokens
+- Workforce identity verification and proofing
+- Just-in-time access controls
+- Least privilege and role-based access control assignments
+
+**Cloud Infrastructure Management**
+
+- Top-level GCP, AWS and Azure organization-level management, billing, IAM/RBAC
+- AWS Account and GCP Project creation and decommissioning
+- Azure sandbox user management
+- Infrastructure standards and naming conventions
 - Sandbox Cloud Architecture and Automation (dev/test environments)
-- Tech debt reduction of legacy AWS accounts
+- Services Cloud Architecture and Automation (production-esque environments)
+- Tech debt reduction of legacy AWS accounts and GCP projects
+- Cloud security policies and configuration audit
 
-### Infrastructure Security Team
+**AI Enterprise Enablement**
 
-> Responsible for security of all RED data infrastructure and cloud provider best practice configuration policies across all AWS and GCP organizations.
-
-- Top-level AWS and GCP security policies
-- Resource and workload configuration audit and risk remediation
-- Least privilege and role-based access control assignments for GCP Projects, Roles, and Resources in RED data organizations
-- Zero touch optimization for change and configuration management
-- Just-in-time access controls for resources not already managed by Identity team
-- All security related to infrastructure with RED data
-- GCP Infrastructure (SaaS Production) Folder and Projects
-- Tech Debt Reduction of legacy GCP projects
-
-See the team's [handbook page](/handbook/security/product-security/infrastructure-security) to learn more.
-
-### Infrastructure SaaS Platforms Team
-
-> Responsible for product hosting, reliability, and scalability of customer-facing applications and services related to the GitLab product.
-
-- GCP Infrastructure (SaaS Production) Folder and Projects
-  - Architecture, deployment, and management of all product workloads
-  - Reliability of customer-facing services in the [production architecture](/handbook/engineering/infrastructure-platforms/production/architecture)
-  - Management of GitOps deployments using [config-mgmt](https://gitlab.com/gitlab-com/gl-infra/config-mgmt) and [runbooks](https://gitlab.com/gitlab-com/runbooks)
-- Runway Infrastructure for Development Teams
-
-See the team's [handbook page](/handbook/engineering/infrastructure) to learn more.
+- AI tool security evaluation and approval workflows
+- AI risk assessment and governance frameworks
+- CorpSecAI automation engineering (data pipelines, webhook automation)
+- Enabling secure adoption of AI tools and platforms across the organization
 
 ### Services Cloud
 
 Each team that deploys infrastructure resources is responsible for managing their own infrastructure workloads and DevOps operations using industry best practices.
 
-In other words, the Security team provides the scaffolding for your castle and provides hardened castle walls, while your team is responsible for anything you build inside the castle walls.
+The Security team provides the organizational scaffolding and security boundaries, while each team is responsible for managing their own workloads within those boundaries.
 
 ### Sandbox Cloud Users (Engineers)
 
