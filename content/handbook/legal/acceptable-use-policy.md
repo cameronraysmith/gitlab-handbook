@@ -35,7 +35,6 @@ By using our services, you agree to abide by the latest version of this policy, 
     - To train an AI model without GitLab's prior written consent (e.g. "model scraping" of GitLab Duo prompts and outputs).
     - To make any automated decision that impacts material or individual rights or well-being (e.g. to assign scores or ratings to individuals based on an assessment of their trustworthiness or social behavior).
     - To influence domains that are vital to public welfare and social equity.
-    - To provide any personal data in an input to GitLab Duo Chat.
     - To post output to social media, or otherwise demonstrate our AI-powered services to groups of people, unless you:
       - Manually review all output before sharing.
       - Attribute the output to your name or organization.
