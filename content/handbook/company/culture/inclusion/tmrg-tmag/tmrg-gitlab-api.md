@@ -7,7 +7,7 @@ Hello and welcome to the Asia-Pacific Islander TMRG space! Join us in our Slack 
 
 Resources:
 
-- [API TMRG Slide Deck](https://docs.google.com/presentation/d/1Ing9WaXDLcvAKiCTBf_hnwtHmCyHWn_WbtOlLj45964/edit?usp=sharing)
+- [API TMRG Slide Deck](https://docs.google.com/presentation/d/18aKsJjoV-HoG2RwOD3G1ZlCmVI2NpUwKz7V8Ehl_bPM/edit?usp=sharing)
 - [API TMRG GitLab Project](https://gitlab.com/gitlab-com/api-tmrg)
 - [API TMRG Slack Channel](https://gitlab.slack.com/archives/C02A0M4311U)
 - [API TMRG Google Group](https://groups.google.com/a/gitlab.com/g/api-tmrg)
@@ -22,13 +22,12 @@ The API TMRG provides a safe space for every GitLab team member to better unders
 
 ## Leads
 
-- [Sheela Viswanathan](https://gitlab.com/sheelaviswanathan)
-- [Christopher Wang](https://gitlab.com/cs.wang) [Co-Lead]
-- [Steve Xu](https://gitlab.com/steve_xu) [Co-Lead]
+- [Robin Falkowski](https://gitlab.com/robinfalkowski) [Global Lead]
 
 ## Executive Sponsors
 
-- [Nabitha Rao](https://gitlab.com/NabithaRao)
+- [Manu Narayan](https://gitlab.com/mnarayan-gl)
+- [Rashmi Chachra](https://gitlab.com/rchachra)
 
 ## How To Get Involved
 
