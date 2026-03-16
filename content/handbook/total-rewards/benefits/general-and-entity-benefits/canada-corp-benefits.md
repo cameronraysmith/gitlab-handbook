@@ -26,7 +26,7 @@ Comprehensive health coverage through ManuLife with no cost to you. GitLab cover
 #### Key Features
 
 - Complete medical, dental, and vision coverage at no cost
-- Separate plans for Quebec ([Plan B- English](https://drive.google.com/file/d/1xCtEk8bHHCkwdlQWeNBfTdQ7g-p1cSVM/view?usp=sharing) & [Plan B- French](https://drive.google.com/file/d/1xCtEk8bHHCkwdlQWeNBfTdQ7g-p1cSVM/view?usp=sharing)) and other provinces ([Plan A- English](https://drive.google.com/file/d/1xCtEk8bHHCkwdlQWeNBfTdQ7g-p1cSVM/view?usp=sharing) & [Plan A- French](https://drive.google.com/file/d/1xCtEk8bHHCkwdlQWeNBfTdQ7g-p1cSVM/view?usp=sharing))
+- Separate plans for Quebec ([Plan B- English](https://drive.google.com/file/d/1QwJSkcQ6XoBrXz6llCxd_g_yOSNWZZJF/view?usp=sharing) & [Plan B- French](https://drive.google.com/file/d/1t9o7_PrQLNyWdZ4Wvq-H0SviVfQfPJqC/view?usp=sharing)) and other provinces ([Plan A- English](https://drive.google.com/file/d/1l6qjUZLU3qIKhs5XkJXDe24JjQsNp247/view?usp=sharing) & [Plan A- French](https://drive.google.com/file/d/1gyDNDftIMfXK2Tg7s_juhYb_lI_MgCdH/view?usp=sharing))
 - WorldCare Medical Second Opinion service
 - Personalized Prescribing genetic testing reimbursement
 - 24/7 TELUS Health Virtual Care in English and French
