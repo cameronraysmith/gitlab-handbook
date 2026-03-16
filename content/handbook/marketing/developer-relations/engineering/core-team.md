@@ -88,6 +88,8 @@ details summary * {
 - dev-advocacy-team
 - developer-relations
 - developer-relations-community-contributions
+- developer-relations-eng-and-programs
+- developer-relations-engineering
 - developer-relations-hangout
 - development
 - docs
