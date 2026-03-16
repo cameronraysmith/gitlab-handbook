@@ -434,16 +434,18 @@ Some ADRs include an **Open Questions** section capturing details not yet decide
 {{< /note >}}
 
 1. [ADR-001: Organizations as Anchor Point](decisions/001_organizations_as_anchor_point.md) - Why the registry anchors to Organizations
-2. [ADR-002: Storage Deduplication Scope](decisions/002_storage_deduplication_scope.md) - Deduplication scoped to Organizations rather than instance-wide
-3. [ADR-003: System Requirements](decisions/003_system_requirements.md) - Infrastructure requirements and performance constraints
-4. [ADR-020: Authentication Flow](decisions/020_authentication_flow.md) - Authentication design for the Artifact Registry
+1. [ADR-002: Storage Deduplication Scope](decisions/002_storage_deduplication_scope.md) - Deduplication scoped to Organizations rather than instance-wide
+1. [ADR-003: System Requirements](decisions/003_system_requirements.md) - Infrastructure requirements and performance constraints
+1. [ADR-020: Authentication Flow](decisions/020_authentication_flow.md) - Authentication design for the Artifact Registry
 <!--
-4. [ADR-005: Implementation Architecture](decisions/005_implementation_architecture.md) - Rails monolith vs satellite service decision
+1. [ADR-005: Implementation Architecture](decisions/005_implementation_architecture.md) - Rails monolith vs satellite service decision
 -->
 1. [ADR-006: Technology Stack](decisions/006_technology_stack.md) - Technology choices based on requirements and architecture
 <!--
-6. [ADR-007: Database Schema](decisions/007_database_schema.md) - Data tables organization for the registry
-7. [ADR-008: Content-Addressable Storage](decisions/008_content_addressable_storage.md) - SHA256-based identification for deduplication and integrity verification
-8. [ADR-009: API Design](decisions/009_api_design.md) - API endpoints organization for the registry
+1. [ADR-007: Database Schema](decisions/007_database_schema.md) - Data tables organization for the registry
+1. [ADR-008: Content-Addressable Storage](decisions/008_content_addressable_storage.md) - SHA256-based identification for deduplication and integrity verification
+1. [ADR-009: API Design](decisions/009_api_design.md) - API endpoints organization for the registry
+1. [ADR-010: Data Retention](decisions/010_data_retention.md) - Retention policies for artifacts, audit logs, and cached content
 -->
+1. [ADR-009: API Design](decisions/009_api_design.md) - API endpoints organization for the registry
 1. [ADR-010: Data Retention](decisions/010_data_retention.md) - Retention policies for artifacts, audit logs, and cached content
