@@ -44,7 +44,7 @@ You may not extend paid parental leave through the use of Paid [Caregiver Sick T
 1. **Share when comfortable**: You can share your news with your manager whenever you feel ready, but we recommend communicating 2-3 months before your leave starts for workload planning.
 1. **30-45 days prior to leave**: *remember to review your [location's reporting requirements](/handbook/total-rewards/benefits/general-and-entity-benefits/#entity-specific-benefits)!*
 
-**USA and Canada:** Please submit your Parental Leave request to Tilt (accessed through Okta). Once your request is submitted, it takes 2-5 business days to build your personalized leave plan. You will receive a notification when it is ready.
+**USA and Canada:** Please submit your Parental Leave request to Tilt (accessed through Okta). Once your request is submitted, it takes 2-5 business days to build your personalized leave plan. You will receive a notification when it is ready. If you have questions about your leave, you should contact Tilt directly at LeaveSupport@ourtilt.com, through the contact form, or text via (970) 449-0178. Team members can also reach out to the Tilt team to schedule a call and a Leave Specialist will send a scheduling link to set up time to chat live.
 
 **All other Locations:** Enter your Parental Leave into Workday by selecting the "GitLab Parental Leave" option under the Leaves dropdown menu.
 
