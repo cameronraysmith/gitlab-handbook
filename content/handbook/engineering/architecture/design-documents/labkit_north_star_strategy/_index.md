@@ -237,6 +237,10 @@ However, when a team requires LabKit support for a language not currently mainta
 
 New language implementations should not be undertaken lightly. Teams considering this path should engage with Developer Experience early to discuss whether the use case justifies the ongoing maintenance burden, and whether alternative approaches exist.
 
+## Decisions
+
+- [ADR 001: HTTP routing approach for Go services](decisions/001_http_routing_approach.md)
+
 ## Alternative Solutions
 
 **Do Nothing:** we've already determined through interviews with corresponding staff+ engineers across the company
