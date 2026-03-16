@@ -24,6 +24,26 @@ As GitLab's developer experience team, we prioritize GitLab Duo as our primary A
 - **Sharing what works.** When you find a useful prompt, workflow, or technique, document it here or share in our team channel so the whole team benefits.
 - **Transparency with collaborators.** When AI meaningfully contributed to a deliverable (document, design, code), note it so collaborators understand the context.
 
+### AI-Assistance Level Labels
+
+To build a clearer picture of how AI is shaping our work, we expect every merge request author to apply a **`devex-ai-assistance`** scoped label before merging. The label is a simple 1–5 scale that captures how much AI contributed to the MR:
+
+| Label | Meaning |
+|---|---|
+| `devex-ai-assistance::1` | **No AI usage.** The MR was written entirely by a human with no AI assistance. |
+| `devex-ai-assistance::2` | **Minor AI assistance.** AI was used for small, isolated tasks such as looking up syntax, generating a commit message, or auto-completing a few lines. The human drove the work. |
+| `devex-ai-assistance::3` | **Moderate AI assistance.** AI contributed meaningfully to parts of the MR — for example drafting a section of code, generating tests, or helping structure a document — but a human made the key decisions and performed significant editing. |
+| `devex-ai-assistance::4` | **Significant AI assistance.** The majority of the MR content was generated or heavily guided by AI. The human's role was primarily directing, reviewing, and refining the output. |
+| `devex-ai-assistance::5` | **Fully AI-driven.** AI was used for all elements of the task with minimal human input beyond prompting and a final review pass. |
+
+**Why we do this:**
+
+- It gives us data to understand where AI is most effective and where it isn't yet.
+- It supports our transparency principle — reviewers and collaborators can see at a glance how the work was produced.
+- Over time, it helps the team calibrate expectations around review depth for heavily AI-assisted MRs.
+
+Because this is a [scoped label](https://docs.gitlab.com/ee/user/project/labels.html#scoped-labels), only one level can be applied at a time. If you're unsure which level fits, pick the one that feels closest — precision matters less than building the habit.
+
 ### What We Avoid
 
 - **Committing AI-generated code without review.** All code, AI-assisted or not, goes through standard review. AI output can be confidently wrong.
