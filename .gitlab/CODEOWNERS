@@ -176,7 +176,7 @@
 /content/handbook/engineering/infrastructure-platforms/data-access/ @glopezfernandez
 /content/handbook/engineering/infrastructure-platforms/tenant-scale/gitaly/ @jcaigitlab
 /content/handbook/engineering/infrastructure-platforms/tenant-scale/git/ @pks-gitlab
-/content/handbook/engineering/infrastructure-platforms/developer-experience/ @marin @amyphillips @pjphillips @mgamea @ndenisenko
+/content/handbook/engineering/infrastructure-platforms/developer-experience/ @marin @amyphillips @pjphillips @ndenisenko
 /content/handbook/engineering/infrastructure-platforms/gitlab-delivery/ @marin @mbursi @dawsmith @denisra
 /content/handbook/engineering/infrastructure-platforms/production-engineering/ @marin @rnienaber @lmcandrew @kkyrala @sabrams
 /content/handbook/engineering/careers/matrix/infrastructure @marin @dawsmith @amyphillips @rnienaber @mbursi @bill_staples
@@ -203,9 +203,9 @@
 
 ^[Eng-Developer-Experience-department]
 /content/handbook/engineering/workflow/automation.md @rymai @marin
-/content/handbook/engineering/infrastructure-platforms/developer-experience/onboarding.md @pjphillips @mgamea @marin @amyphillips @ndenisenko
+/content/handbook/engineering/infrastructure-platforms/developer-experience/onboarding.md @pjphillips @marin @amyphillips @ndenisenko
 /content/handbook/engineering/infrastructure-platforms/developer-experience/development-analytics/ @pjphillips
-/content/handbook/engineering/infrastructure-platforms/developer-experience/development-tooling/ @mgamea
+/content/handbook/engineering/infrastructure-platforms/developer-experience/development-tooling/ @amyphillips
 /content/handbook/engineering/infrastructure-platforms/developer-experience/test-governance/ @ndenisenko @amyphillips
 /content/handbook/engineering/infrastructure-platforms/developer-experience/performance-enablement/ @amyphillips @mkomor1
 /content/handbook/engineering/testing/ @amyphillips @ndenisenko @pjphillips @mkomor1
