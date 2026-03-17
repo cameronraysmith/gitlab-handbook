@@ -25,7 +25,15 @@ We are migrating tech stack applications to Lumos iteratively and not all apps a
 
     <img src="/images/security/corporate/systems/lumos/ar/lumos_appstore_and_app.png" alt="Lumos App Store and Access Request" width="600"/><br>
 
-4. When all approvals are completed, Lumos will notify you that access is granted
+### Or in Slack
+
+1. Find the Lumos app 
+2. Click **Request Access** 
+3. Select the app, permission, and the target user
+
+<img src="/images/security/corporate/systems/lumos/ar/lumos_appstore_slack.png" alt="Lumos App Store in Slack" width="400"/><br>
+
+When all approvals are completed, Lumos will notify you that access is granted
 
 ## Approve an Access Request
 
