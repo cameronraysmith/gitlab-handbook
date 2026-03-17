@@ -7,14 +7,14 @@ The specific aspects of user management in Gainsight are detailed here.
 
 ## GitLab Access Requests and Offboarding Issues
 
-For a user to gain access to Gainsight, an [Access Request](/handbook/security/corporate/end-user-services/access-requests/access-requests/) (AR) must be created. These should be created automatically for new employees. Similarly, when users leave GitLab an Offboarding issue will be created. The following GitLab pages will show any ARs or Offboarding issues that need to be actioned by the CS Ops team:
+For a user to gain access to Gainsight, an [Access Request](https://app.lumosidentity.com/app_store?domainAppId=1175903) through Lumos must be created.
 
-- [Access Requests](https://gitlab.com/gitlab-com/team-member-epics/access-requests/-/issues/?sort=milestone_due_desc&state=opened&label_name%5B%5D=CSOpsAR%3A%3AAction%20Needed&first_page_size=20&_gl=1*hm7n*_ga*MTc0NDE2MzMzOS4xNjE4NDE5NTU3*_ga_ENFH3X7M5Y*MTY3NTE3MzU0Ny4xMDMuMS4xNjc1MTczNTY4LjAuMC4w): When a user joins GitLab, the **CSOps::Action Needed** label should automatically be added to their AR (there may be situations where this will need to be added manually). If an AR has this tag it will appear on the list. Once the needed actions have been taken, change the label to **CSOpsAR::Completed** and it will no longer appear on the list.
+- [Access Requests](https://app.lumosidentity.com/app_store?domainAppId=1175903): Gainsight access is provisioned through [Lumos](https://app.lumosidentity.com/). When a user joins GitLab, they should submit a Gainsight access request via Lumos based on their role:
+  - **Full License**: Customer Success Managers, Customer Success Engineers, and Customer Success Architects are entitled to a Full License.
+  - **Viewer License**: All other roles that require Gainsight access should request a Viewer Analytics license.
 - [Offboarding Issues](https://gitlab.com/gitlab-com/team-member-epics/employment/-/issues/?sort=milestone_due_desc&state=opened&label_name%5B%5D=offboarding&not%5Blabel_name%5D%5B%5D=CSOps%3A%3AOffboarding%20Completed&first_page_size=20&_gl=1*rt0jmx*_ga*MTc0NDE2MzMzOS4xNjE4NDE5NTU3*_ga_ENFH3X7M5Y*MTY3NTE3MzU0Ny4xMDMuMS4xNjc1MTczNTY4LjAuMC4w): Any issues that DO NOT have the **CSOps::Offboarding Complete** label will appear on this list. Once the needed actions have been taken, change the label to CSOps::Offboarding Complete and it will no longer appear on the list.
 
-There are some situations where an AR is not automatically created. If this happens for a user that should receive a Gainsight license, direct the user/user's manager to create an AR. Make sure to add the **CSOps::Action Needed** label to the AR once it is created so it will not get lost.
-
-If a user that is not already approved to receive a Gainsight license requests access to Gainsight, work with CS Ops leadership to determine if the user should receive a Gainsight license or not.
+If a user that is not already approved to receive a Gainsight license requests access to Gainsight, work with RevTech leadership to determine if the user should receive a Gainsight license or not.
 
 ## Salesforce Account Setup & License Provisioning
 
