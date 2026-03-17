@@ -88,7 +88,7 @@ Once you have confirmed the user has synced from Salesforce successfully, you wi
 4. Click Add Permission Bundles and add the user to the correct bundle (this is usually specified on the Access Request issue). For more information see the [Gainsight Bundles (Permission Sets)](#gainsight-bundles-permission-sets) section.
 5. Perform these steps if applicable to the user:
    - *(If applicable)* For Sales users, fill in the Page Layout field to say "Account Planning"
-   - *(If applicable)* For CSM Managers or anyone who needs to be able to edit the CSM assigned to an account, change the CSM Edit? field to "Yes".
+   - *(If applicable)* For CSM/A/E Managers or anyone who needs to be able to edit the CSM assigned to an account, change the CSM Edit? field to "Yes".
    - *(If applicable)* If the user is a PubSec CSM or leader, set the US PubSec User field to Yes.
    - *(If applicable)* From the main User Management page there will be a status next to the user's name. Occasionally the user is inactive, and you will need to click the ... menu and select Activate User
 6. Add the user to the Okta gainsight user group:
@@ -121,7 +121,6 @@ These are the most used bundles:
 | Default                    | Bundle assigned to GS admins, provides access to all areas of Gainsight. |
 | GS Admin sans provisioning | This is a GS admin role that has access to everything except for User Management. |
 | CSM Users                  | Permission group for CSM Users. Includes access to C360, Dashboards, Home, Timeline, Cockpit, Success Plans, and analytics for surveys and NPS. This is the bundle assigned to most users. |
-| SAL Users                  | This is the role for SALs to run and manage their account planning. |
 | View                       | Default View User Group allows admin to assign view access to resources for selected users. |
 | View Analytics             | Default permission bundle for Viewer Analytics Licensed Users which gives access to Dashboards, Timeline, and Company 360. |
 
@@ -181,8 +180,7 @@ If you are unable to locate the Gainsight tile, ask for help on the #gainsight-u
 
 To access Gainsight through Salesforce:
 
-1. Log in to Salesforce, and click on the "Gainsight NXT" tab at the top of the screen.
-   - If you don't see "Gainsight NXT" as a choice, you can add it by clicking the "+" sign, choosing "Customize My Tabs" and choosing Gainsight NXT from the applications list.
+1. Log in to Salesforce, and click on the "Gainsight" in the App Launcher or waffle menu. 
 To hide the Salesforce header to maximize Gainsight screen space, click the "double arrow" icon in the top right corner of the Gainsight header, next to your profile icon.
 
 ## Troubleshooting
