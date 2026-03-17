@@ -217,7 +217,7 @@ Please use the [Other G&D Types](https://gitlab.com/gitlab-com/people-group/lear
 >
 > We appreciate your patience and are excited to come back with an even stronger coaching experience.
 
-Please note, using G&D for coaching is only available for managers and leaders grade 8+. Team members with approprtiate job levels can receive external coaching from [Modern Health](/handbook/total-rewards/benefits/modern-health/#understanding-your-options).
+Please note, using G&D for coaching is only available for managers and leaders with appropriate job levels. Team members with lower job levels can receive external coaching from [Modern Health](/handbook/total-rewards/benefits/modern-health/#understanding-your-options).
 
 #### Coaching Right Now
 

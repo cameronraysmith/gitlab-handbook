@@ -172,7 +172,7 @@ This position reports to Technical Program Management Leadership.
 
 #### Technical Program Manager Job Level
 
-The role is a grade 6.
+The role is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 #### Technical Program Manager Responsibilities
 
@@ -193,7 +193,7 @@ This position reports to Technical Program Management Leadership.
 
 #### Senior Technical Program Manager Job Level
 
-The role is a grade 7.
+The role is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 #### Senior Technical Program Manager Responsibilities
 
@@ -218,7 +218,7 @@ This position reports to Technical Program Management Leadership.
 
 #### Staff Technical Program Manager Job Level
 
-The role is a grade 8.
+The role is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 #### Staff Technical Program Manager Responsibilities
 
@@ -269,7 +269,7 @@ This role manages a team of Technical Program Managers and reports to PMO leader
 
 #### Manager, Technical Program Management Job Level
 
-The role is a grade 8.
+The role is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 #### Manager, Technical Program Management Responsibilities
 

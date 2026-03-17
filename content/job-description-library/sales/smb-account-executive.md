@@ -44,7 +44,7 @@ The SMB Advocate Team Lead reports to the SMB Regional Manager.
 
 ### SMB Advocate Team Lead Job Level
 
-The SMB Advocate Team Lead is a grade 6.
+The SMB Advocate Team Lead is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 ### SMB Advocate Team Lead Responsibilities
 
@@ -75,7 +75,7 @@ The Regional Manager, SMB reports to the Senior Director, High Velocity Sales & 
 
 ### Regional Manager, SMB Job Level
 
-The Regional Manager, SMB is a grade level 8.
+The Regional Manager, SMB is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 ### Regional Manager, SMB Responsibilities
 
@@ -114,7 +114,7 @@ The Senior Regional Manager, SMB reports to the Senior Director, High Velocity S
 
 ### Senior Regional Manager, SMB Job Level
 
-The Senior Regional Manager, SMB is a grade level 9.
+The Senior Regional Manager, SMB is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
 
 ### Senior Regional Manager, SMB Responsibilities
 

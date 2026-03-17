@@ -256,7 +256,7 @@ The Director, Global Social Media is outlined in the [Job Levels](https://docs.g
 #### Career Ladder
 
 - Individual contributor roles within Social Media will move from one job level to the next for career advancement
-- Staff and Principal Social Media Managers may shift toward team leadership or people management by moving to a grade 8 or grade 9 people manager role
+- Staff and Principal Social Media Managers may shift toward team leadership or people management by moving to a people manager role
 - People leadership roles will move from one job level to the next for career advancement
 
 ## Hiring Process
