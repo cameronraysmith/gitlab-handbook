@@ -601,8 +601,8 @@ content/handbook/people-group/time-off-and-absence/ @amccrank @dparsonage @vanes
 /content/handbook/security/policies_and_standards/security-logging-standard.md @mcoons @gitlab-com/egroup @gitlab-com/content-sites @bill_staples
 
 ^[solutions-architects]
-/content/handbook/solutions-architects/ @jfullam
-/content/handbook/solutions-architects/sa-practices/value-stream-discovery/ @simon_mansfield @reshmikrishna @jfullam
+/content/handbook/solutions-architects/ @isteward
+/content/handbook/solutions-architects/sa-practices/value-stream-discovery/ @simon_mansfield @reshmikrishna @isteward
 /content/handbook/solutions-architects/center-of-excellence/ @poffey21 @lfstucker @sjigjinni
 
 
