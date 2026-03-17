@@ -165,30 +165,6 @@ Adding a new corporate group under this namespace is as follows:
 1. [Gitpod with GDK - Introduction (video)](https://www.youtube.com/watch?v=OzgGP5tT4bo)
 1. [Gitpod with GDK - Setup (video)](https://www.youtube.com/watch?v=6VNm36wdXnI)
 
-## Leading Organizations
-
-### How do I add an organization or a user to an organization?
-
-- Navigate to the [Contributing Org Tracker](/handbook/marketing/developer-relations/engineering/contributing-org-tracker).
-- Go to the **MRARR Organization** tab.
-- If a user is not listed here, you can add it to the respective row, or add a new
-row at the bottom with the same structure.
-
-### How do I enable the Leading Organizations program benefits for organizations
-
-- Navigate to the [Contributing Org Tracker](/handbook/marketing/developer-relations/engineering/contributing-org-tracker).
-- Go to the **Leading Organization** tab.
-- Add the organization to the list with the exact same name as found in the **MRARR Organization** tab.
-- Make sure you enter an entry date & current MR count from the last 3 months so we can look back and understand their performance over time.
-
-### How do I stop the Leading Organizations program benefits for organizations
-
-- Navigate to the [Contributing Org Tracker](/handbook/marketing/developer-relations/engineering/contributing-org-tracker).
-- Go to the **Leading Organization** tab.
-- Enter the exit date next to the respective organization that should no longer receive the benefits.
-
-Caution: If an organization reaches the threshold it will be auto-enrolled in the program for receiving the review-time SLO.
-
 ## GitLab Notable Contributor Selection Process
 
 See [GitLab Notable Contributor Selection Process](/handbook/marketing/developer-relations/engineering/notable-contributor-process).
@@ -555,7 +531,7 @@ Customized GitLab merchandise will be created for these contributors and will be
 
 In an effort to understand, support, and empower the GitLab code contributor community, we have come up with the following lifecycle segments.
 
-These lifecycle segments are assigned on an individual user level. For organizational recognition, see [Leading Organizations](/handbook/marketing/developer-relations/leading-organizations/).
+These lifecycle segments are assigned on an individual user level. 
 
 | Contributor Experience level | MRs merged |
 | ------ | ------ |

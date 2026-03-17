@@ -77,9 +77,9 @@ We use GitLab to plan, collaborate and execute. More information about where and
   - [Contributors Program](/handbook/marketing/developer-relations/contributors-program/)
 - [Developer Advocacy](/handbook/marketing/developer-relations/developer-advocacy/)
 - [Developer Relations Programs](/handbook/marketing/developer-relations/programs/)
-  - [Open Source Program](/handbook/marketing/developer-relations/programs/open-source-program/)
-  - [Education Program](/handbook/marketing/developer-relations/programs/education-program/)
-- [Leading Organizations](/handbook/marketing/developer-relations/leading-organizations/)
+  - [Open Source](/handbook/marketing/developer-relations/programs/open-source-program/)
+  - [Education](/handbook/marketing/developer-relations/programs/education-program/)
+  - [Co-Create](/handbook/marketing/developer-relations/programs/cocreate/)
 
 ### <i class="far fa-clipboard fa-fw color-orange font-awesome"></i> Our workflows
 
