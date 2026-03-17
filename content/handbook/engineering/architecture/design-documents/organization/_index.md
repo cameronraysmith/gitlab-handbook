@@ -100,8 +100,8 @@ which is not efficient.
 
 Instance Level is not an issue for self-managed because there are no cells, and only one organization.
 
-Top Level Groups are a psuedo level that overload Group level with specific behavior.
-This has been the defacto method of GitLab.com finding parity with Self Managed, until Organizations,
+Top Level Groups are a pseudo level that overload Group level with specific behavior.
+This has been the de facto method of GitLab.com finding parity with Self Managed, until Organizations.
 
 Below is a depiction of the current and future hierarchy levels within GitLab.
 
@@ -128,6 +128,10 @@ graph TD
   un -. has many .- p
   ns[Namespace] -. has many .- ns[Namespace]
 ```
+
+## User Management
+
+For details on how Users are managed within an Organization, see [Organization Users](users.md).
 
 ## Roles and Permissions
 
@@ -195,58 +199,6 @@ gantt
     Full Parity : milestone, 2027-02-01,
 ```
 
-### Milestones
-
-#### FY26 Q2 - Dog fooding
-
-##### Dogfooding of Organizations
-
-We plan to release an internal-only preview of existing Organizations features to
-all GitLab team members by means of feature flags. Team members will be able to
-use the following Organizations features:
-
-- Create an Organization (not intended for GA)
-- Toggle between Organizations using the dropdown switcher (not intended for GA)
-- Create a new Group scoped to an Organization
-- Create a new Project scoped to an Organization
-- Navigate between Organizations and preserve scope via Organization Context
-
-Team members can opt out of the experience in case of emergency.
-
-##### Organization Context and Isolation
-
-Define Organization Context for web requests to a moderate degree.
-Specifically this will apply to Routable models, GraphQL queries, and some Organization scoped routes.
-
-We will continue to perform [database table sharding](https://gitlab.com/groups/gitlab-org/-/epics/11670)
-to link tables back to an Organization where possible.
-
-We also aim to [prevent reads from extending beyond the boundary of an Organization](https://gitlab.com/groups/gitlab-org/-/epics/17388).
-Our focus will be on the primary pages for group and project creation, as well as the users dashboards.
-
-#### FY26 Q3 - Minimum fully isolated Organization
-
-The target is to have a fully isolated Organization on the Legacy Cell.
-
-To make this target feasible within a quarter the Organization will have the smallest Organization footprint possible.
-This means the Organization will have a single user, who has been through the sign up process, and never returned to their account.
-
-In order to get data off the Legacy Cell and onto the ProtoCell we must:
-
-1. Deem a top-level group as being in an isolated state.
-2. Enforce isolation on that top-level group to maintain state integrity.
-    1. Unsupported Organization actions will invalidate the isolation state.
-3. Transfer that top-level group to an Organization.
-    1. Create an Organization.
-    2. Transfer the top-level group to the new Organization.
-4. Enforce isolation on that Organization.
-
-The following secondary targets will also be in place:
-
-1. Organization Management: Port selected admin pages to Organization level (e.g. users)
-2. Organization scoped paths: All necessary paths that don't define an Organization Context within the path, params, or headers will be modified to do so.
-3. Database sharding: We will continue to shard database tables.
-
 ### Work Streams
 
 #### Backend Essentials
@@ -255,13 +207,16 @@ This is foundational work to integrate the Organization at low levels of the cod
 Ensure all Organizations are equal by removing references to the Default Organization (ID = 1).
 This is in part a carry over from the 2023 roadmap.
 
-#### Organization Sharding
+#### Organization Context and Isolation
 
 Tables, with a small number of exceptions, should be related to an Organization.
 Organizational tables must have an `organization_id`, `namespace_id`, or a `project_id` column so all tables directly or indirectly belong to an Organization.
-This work is currently located within this epic: https://gitlab.com/groups/gitlab-org/-/epics/13678.
+This work is currently located within this epic: https://gitlab.com/groups/gitlab-org/-/work_items/11670.
 All tables with an `organization_id` foreign key are defined with not null foreign key constraints.
 All code paths are writing the correct `organization_id` value and are not relying on a default value.
+
+- We also aim to [prevent reads from extending beyond the boundary of an Organization](https://gitlab.com/groups/gitlab-org/-/epics/17388).
+- Our focus will be on the primary pages for group and project creation, as well as the users dashboards.
 
 #### Organization Product Feature
 
@@ -290,7 +245,7 @@ target. In some cases we have intentionally restricted the problem scope and int
   - [Roles and permissions](#roles-and-permissions)
   - The creation of an Organization appoints the creating User as the Organization Owner.
   - Organization Owners can update the existing role of a user from User to Owner or vice versa.
-  - There must be ast least one Organization owner per Organization.
+  - There must be at least one Organization owner per Organization.
   - A User can only be part of one Organization. A new account needs to be created for each Organization a User wants to be part of.
   - Organization Owners can delete users within their own Organization.
   - When a user becomes a member of a group or project they are also added as an Organization member. They receive an email informing them that they have been added to the Organization.
@@ -324,7 +279,7 @@ Features will move from Instance Level and Top Level Group to Organization
 Level. New features may also be built at the Organization Level. The focus
 will begin with core features such as authentication and billing.
 
-There is two phases to this work stream. The first phase is to migrate critical
+There are two phases to this work stream. The first phase is to migrate critical
 features that make Organization viable. A second phase after Organization
 release is to bring all remaining features to the Organization level.
 
