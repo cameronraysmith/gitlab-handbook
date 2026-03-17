@@ -237,6 +237,16 @@ These settings are documented here for reference and should rarely be changed.
 
 {{% /alert %}}
 
+### Modifying closed tickets
+
+While Zendesk has the ability to update some values within closed tickets, it is not an action that we will perform. After discussions with several teams utilizing data from Zendesk and a review of the customer facing impact modifying closed tickets would have, the decision is based off the following reasons:
+
+- Updating closed tickets would have a negative impact on customers (with no viable workaround)
+- Updating closed tickets would severely impact reports/dashboards in Zendesk Explore, requiring full re-configuration
+- Updating closed tickets would severely impact reports in our data warehouse, requiring full re-configuration
+- Updating closed tickets would require a full re-index of the data within our data warehouse (consuming massive amounts of resources and requiring 5+ days)
+- We have viable workarounds that can be done within our data warehouse using custom views, custom tables, and AI (negating any perceived benefits to performing updates on closed tickets)
+
 ### Modifying system ticket settings
 
 {{% alert title="Danger" color="danger" %}}
