@@ -106,6 +106,19 @@ This process uses an automated workflow to generate rules. This is accomplished 
 1. You may advertise the sweepstakes via email distribution to those attending the conference or in-person at the conference, before or during the event, provided that all advertising includes the abbreviated rules with a link to the full official rules. The abbreviated rules should be part of the same visual space as the remainder of the advertising message. Advertising should not be made available after the sweepstakes has ended, or to any person not attending the conference.
 1. No changes are permitted to the sweepstakes, the abbreviated rules, or the plan for advertising after the time period to enter has begun. The reason for this is that the countries designated as eligible under this process were selected in part on the basis that sweepstakes are allowed, and for some countries, under specific conditions. If you wish to advertise to additional persons or a broader audience to raise interest in the survey using the sweepstakes as an incentive, then you should not use this process and instead use the [regular channel of seeking legal approval for a promotional game](/handbook/legal/marketing-collaboration/#promotional-games).
 
+## Sweepstakes Call-Out Language: Expressing Chance
+
+1. Marketing materials that reference a sweepstakes must communicate that winning is based on chance. This is required for every call-out, headline or promotional statement connected to the sweepstakes. The language should not imply that the entrant *will* win, rather than *might* win. If the language can be read as a promise or guarantee of a prize, revise it to include a chance qualifier such as, "chance", "could" or "might." 
+1. The following expresses chance, and can be used:
+   1. "Enter for a chance to win..."
+   1. "You could win..."
+   1. "You might win..."
+1. The following implies guaranteed winning, and should not be used without a chance qualifier:
+   1. "Win a..."
+   1. "Get a..."
+   1. "Receive a..."
+1. When in doubt, ask yourself if the language suggests that everyone who enters *will* win something, or, that a winner is selected by chance. If it's the former, rewrite it. If you have any questions, reach out to [@LeeFalc](https://gitlab.com/LeeFalc).
+
 ## Administrative Responsibilities
 
 1. The DRI for each sweepstakes is responsible for determining the eligibility of entries prior to selecting a winner. This may be done manually or through an automated process and should include the rejection of all entries by an individual who submits more than 1 entry, and the rejection of any entries which do not meet eligibility requirements.
@@ -122,7 +135,7 @@ This process uses an automated workflow to generate rules. This is accomplished 
 ## Standard Promotional Rules and Abbreviated Rules
 
 - There is a set of official English language rules which applies to every sweepstakes offered and is permanently hosted [here](/handbook/legal/conference-sweepstakes-rules/). A German language version of the official rules is permanently hosted [here](/handbook/legal/conference-sweepstakes-rules-german-version/). The official rules are structured and formatted so that they apply to every sweepstakes.  The details which apply to a specific sweepstakes are outlined in the abbreviated rules - generated through the automated workflow of the Google form.
-- If any changes are needed to the abbreviated rules before the sweepstakes begins and before any advertising has been launched, reach out to [`@LeeFalc`](https://gitlab.com/LeeFalc).
+- If any changes are needed to the abbreviated rules before the sweepstakes begins and before any advertising has been launched, reach out to [@LeeFalc](https://gitlab.com/LeeFalc).
 
 Abbreviated rules will generate upon submission of the Google Form and will look similar to this:
 
