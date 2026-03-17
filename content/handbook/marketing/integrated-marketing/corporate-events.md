@@ -167,7 +167,6 @@ Content DRI’s will be in charge of creating their presentations based off of t
 * Recruiting - Onsite booth support
 * Design — Look & feel, tone, collateral (print), digital, environmental
 * Large & MidMarket sales teams - Attending & setting up meetings
-* [Leading Organization Team](/handbook/marketing/developer-relations/leading-organizations/) — Executive/customer meetings, attending social events (ex: receptions, dinners), panel discussions, speaking engagements, media interviews
 
 ### Staffing 3rd party sponsored event booths
 

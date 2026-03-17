@@ -23,7 +23,6 @@ aliases:
 |-----|-----|
 | **Workflows** | [Developer Relations Engineering Contributor Workflows](/handbook/marketing/developer-relations/engineering/community-contributors-workflows) |
 | **Metrics** | [Contributor metrics & dashboards](/handbook/marketing/developer-relations/engineering/metrics) |
-| **Contributing Organization Tracking** | [Contributing Organization Tracking](/handbook/marketing/developer-relations/engineering/contributing-org-tracker) |
 | **A Contributor's User Journey** | [User Journey](/handbook/marketing/developer-relations/engineering/user-journey) |
 | **Community pairing sessions** | [Community pairing sessions](/handbook/marketing/developer-relations/engineering/community-pairing-sessions) |
 | **Innovation Pitch Competition** | [Innovation Pitch Competition](/handbook/marketing/developer-relations/engineering/innovation-pitch-competition) |
@@ -44,7 +43,6 @@ ambition of 170+ contributors with merged MRs per month to GitLab. This is align
 
 In FY26 we will be continue our focus on the following key initiatives
 
-- Increasing [MRARR](#mrarr) through our GitLab [co-create program](https://about.gitlab.com/community/co-create/). Aligned with our value [results for customers](/handbook/values/#results)
 - Growing the number of unique new monthly contributors, code and non-code. Aligned with our [open source growth strategy](/handbook/engineering/open-source/growth-strategy/)
 - Reducing [Open Community MR Age (OCMA)](#open-community-mr-age-ocma). Aligned with our [open source growth strategy](/handbook/engineering/open-source/growth-strategy/)
 - Shifting the focus towards higher valued contributions aligned with our product roadmap. Aligned with our [open source growth strategy](/handbook/engineering/open-source/growth-strategy/)
@@ -153,21 +151,6 @@ More details can be found in the [Unique Wider Community Contributors per Month 
   - Partner with Engineering Productivity to provide feedback to improve contribution tooling (currently GDK).
 
 More details can be found in the [OCMA Developer Relations PI section](/handbook/marketing/developer-relations/performance-indicators/#open-community-mr-age)
-
-### MRARR
-
-- Activities:
-  - Reach out to top tier enterprise customers
-  - Help take-on inactive customer contribution to completion & merge
-  - Partner with CSMs to enlist and facilitate contribution from customers
-  - Launch contribution materials targeting large enterprises
-  - Partner with Developer Advocacy and Strategy teams
-  - Maintain a list of known contributors with a mapping to their accounts and the accounts ARR contribution as input to this KPI
-
-Please see [Contributing Orgs tracker](contributing-org-tracker) for details how to onboard or offboard a GitLab
-account from being linked to a customer account, and being counted into the MRARR metric.
-
-More details can be found at the [MRARR Developer Relations PI section](/handbook/marketing/developer-relations/performance-indicators/#mrarr)
 
 ## How we plan work
 
