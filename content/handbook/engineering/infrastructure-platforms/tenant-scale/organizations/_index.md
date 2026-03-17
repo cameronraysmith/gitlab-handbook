@@ -59,13 +59,23 @@ the project, ensuring clarity on objectives with the responsibility of looking
 forward 3-6 months to identify potential blocks or risks. Their work is not
 limited to that area and they also work in other areas as needed.
 
-| Project | DRI     | Team                               |
-| ------ |---------|------------------------------------|
-| [Organization backend essentials](https://gitlab.com/groups/gitlab-org/-/epics/14111) | Tim     | Chen                               |
-| [Organization isolation: sharding](https://gitlab.com/groups/gitlab-org/-/epics/11670) | Chen    | Leonardo da Rosa, Krasimir Angelov |
-| [Migrating project/group list pages to Vue](https://gitlab.com/gitlab-org/gitlab/-/issues/460856) | Peter   | Shane                              |
-| [Group archiving](https://gitlab.com/groups/gitlab-org/-/epics/15019)| Shubham | Peter, Abdul                           |
-| [Deletion flow enhancements](https://gitlab.com/groups/gitlab-org/-/epics/10087) | Remy    | Abdul, Shane                       |
+**Groups & Projects**
+
+| Project | DRI | Team |
+| ------ | --- | ---- |
+| [State Management Iteration 4: Replace legacy state checks with new system](https://gitlab.com/groups/gitlab-org/-/work_items/17958) | Aakriti, Abdul | Shubham |
+| [Migrate Explore > Projects to Vue](https://gitlab.com/groups/gitlab-org/-/epics/13786) | Peter | Shane |
+| [Migrate Explore > Groups to vue_shared/components/groups_list](https://gitlab.com/groups/gitlab-org/-/epics/13791) | Peter | Shane |
+| [Make project archival features compatible with group archival](https://gitlab.com/groups/gitlab-org/-/epics/19690) | Shubham, Abdul | Shane |
+| [Standardize deletion experience](https://gitlab.com/groups/gitlab-org/-/work_items/18618) | Peter | |
+
+**Organizations**
+
+| Project | DRI | Team |
+| ------ | --- | ---- |
+| [Create an Organization Administration Area](https://gitlab.com/groups/gitlab-org/-/epics/19424) | Drew | Peter, Jason |
+| [Cohort A Transfer group to an Organization](https://gitlab.com/groups/gitlab-org/-/epics/19841) | Drew | Tim |
+| [Enforce minimal Organization data isolation in Rails](https://gitlab.com/groups/gitlab-org/-/epics/19414) | TBD | Rutger, Alex |
 
 Projects can consist of one or multiple epics.
 Each epic that is part of a project gets a DRI from engineering assigned during the implementation phase.
