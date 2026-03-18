@@ -180,7 +180,7 @@ ProdSecEng uses the following criteria to prioritize maintenance work and co-cre
 
 Tools are categorized into one of the following path-forward categories:
 
-- **Integrate:** Clear product fit, customer value, and Operating Model alignment. An Epic exists following the [Internal Co-Create process](/handbook/security/product-security/security-platforms-architecture/security-interlock/prodsec-to-product-workflow/internal-co-create) and an upcoming milestone is applied.
+- **Integrate:** Clear product fit, customer value, and Operating Model alignment. An Epic exists and an upcoming milestone is applied.
 - **Maintain (KTLO):** Keep operational while meeting the tool's documented SLO & RTO. Feature requests are not accepted. Peer review of contributions are accepted.
 - **Improve, then Integrate** or **Improve, then Maintain** When work is required to move a tool to a different Category. Feature requests are actively triaged and put on the backlog or closed.
 - **Sunset:** Actively undergoing the Transition & Sunset workflow. Treated as "KTLO" until removed.

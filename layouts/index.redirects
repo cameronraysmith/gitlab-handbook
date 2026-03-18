@@ -351,3 +351,7 @@ handbook/company/culture/inclusion/tmrg-gitlab-women/ /handbook/company/culture/
 
 # Moved MCP GraphQL to docs site, Contribute area - remove 2026-06-10
 /handbook/engineering/architecture/design-documents/mcp_graphql/_index.md https://docs.gitlab.com/development/duo_agent_platform/mcp/graphql_integration/ 301
+
+# Merged team operating details from ProdSecEng child pages to parent pages remove 2026-06-13
+/handbook/security/product-security/security-platforms-architecture/security-interlock/prodsec-to-product-workflow/internal-co-create/ /handbook/security/product-security/security-platforms-architecture/security-interlock/prodsec-to-product-workflow/ 301
+/handbook/security/product-security/security-platforms-architecture/product-security-engineering/milestone-planning/ /handbook/security/product-security/security-platforms-architecture/product-security-engineering/detailed-workflow 301
