@@ -51,7 +51,7 @@ There are a lot of general channels, just to name a few:
 
 ### Getting in touch with the e-group
 
-To get in touch with the [e-group](/handbook/company/team/?department=executive) on Slack, you can use the following channels. When in doubt, you can use the general `#e-group` channel to reach out to the entire group.
+To get in touch with the [e-group](/handbook/company/team/?departmentOrDivision=Executive) on Slack, you can use the following channels. When in doubt, you can use the general `#e-group` channel to reach out to the entire group.
 
 | Member | Channel      |
 | ------ | ------------ |
