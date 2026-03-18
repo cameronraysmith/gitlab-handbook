@@ -185,4 +185,4 @@ The Developer Relations Programs team uses GitLab issues and labels to manage al
 
 ## FAQ
 
-See application page for [frequently asked questions on the GitLab for Education program](https://about.gitlab.com/solutions/education/join/#frequently-asked-questions).
+See application page for [frequently asked questions on the GitLab for Education program](https://about.gitlab.com/solutions/education/join/#faq).
