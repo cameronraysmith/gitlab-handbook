@@ -53,7 +53,7 @@ Connect with local team members by signing up for an environmental [volunteer ev
 
 This is a fun opportunity to spend the day outside while making a positive impact on the planet and building relationships with team members.
 
-Team members who volunteer are eligible to expense local travel (mileage, train, taxi/rideshare), parking for the event, and meals during the event (up to $25 limit). All expenses must comply with [GitLab's Travel & Expense Policy](/handbook/finance/expenses/#1-policy).
+Team members who volunteer are eligible to expense local travel (mileage, train, taxi/rideshare), parking for the event, and meals during the event (up to $25 limit). All expenses must comply with [GitLab's Travel & Expense Policy](https://internal.gitlab.com/handbook/finance/expenses/#1-policy).
 
 If you're volunteering locally, share your volunteer efforts with us [here](https://forms.gle/BnrFemupaUoT6uaeA) so we can celebrate the collective impact of our team members.
 

@@ -320,7 +320,7 @@ Support for your home internet costs as part of our remote work setup.
 
 <summary>How to Access</summary>
 
-* See [Global Travel and Expense Policy \- Internet section](/handbook/finance/expenses/#internet)
+* See [Global Travel and Expense Policy \- Internet section](https://internal.gitlab.com/handbook/finance/expenses/#internet)
 
 </details>
 

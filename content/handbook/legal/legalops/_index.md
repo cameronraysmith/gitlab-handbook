@@ -30,9 +30,9 @@ Accruals submission reminder notifications are automatically sent through Bright
 
 ## Legal & Corporate Affairs Expenditure Request Process
 
-This process is designed to enable LACA team members to submit requests related to attending events/conferences, furthering development, or purchasing tools/software funded by LACA. This process does not apply to [equipment](/handbook/finance/expenses/#equipment), [Individual Use Software](/handbook/finance/procurement/individual-use-software/) or other personal reimbursement requests.
+This process is designed to enable LACA team members to submit requests related to attending events/conferences, furthering development, or purchasing tools/software funded by LACA. This process does not apply to [equipment](https://internal.gitlab.com/handbook/finance/expenses/#equipment), [Individual Use Software](/handbook/finance/procurement/individual-use-software/) or other personal reimbursement requests.
 
-- All expenses / reimbursements must be in accordance with [GitLab's Travel & Expense Policy](/handbook/finance/expenses/).
+- All expenses / reimbursements must be in accordance with [GitLab's Travel & Expense Policy](https://internal.gitlab.com/handbook/finance/expenses/).
 - All requests for use of LACA funds require approval from applicable stakeholders within the LACA Expenditure Request Issue Template.
 - Requests must be submitted, (i) no less than ninety (90) days prior to the event/purchase request date, and (ii) no more than once per year.
 - For conferences or development requests, team members are expected to share materials and insight with others within LACA (and GitLab).
@@ -49,4 +49,4 @@ This process is designed to enable LACA team members to submit requests related 
 - Included within the LACA Expenditure Request Issue Template are details that the team member must complete.
 - Upon being submitted, the request will be reviewed internally by LACA leadership.
 - If approved, the request will then be assigned to Finance to ensure applicable funds are available.
-- Requests are considered fully approved only when all stakeholder checkboxes have been completed. Please note, all expenses tied to the request must be submitted in accordance with [GitLab's Travel & Expense Policy](/handbook/finance/expenses/).
+- Requests are considered fully approved only when all stakeholder checkboxes have been completed. Please note, all expenses tied to the request must be submitted in accordance with [GitLab's Travel & Expense Policy](https://internal.gitlab.com/handbook/finance/expenses/).

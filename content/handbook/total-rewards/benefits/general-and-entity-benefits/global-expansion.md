@@ -494,7 +494,7 @@ Life insurance coverage provided through our [AXA global plan](https://drive.goo
 **Allowances and Reimbursements**
 
 - **Internet & Electricity:** 2,200 MXN monthly (tax-exempt), this will be reflected as a line item on your payslip.
-- **Ergonomic Chair:** One-time 3,000 MXN reimbursement. Follow the [Navan policy guidelines](/handbook/finance/expenses/#equipment) for reimbursement instructions.
+- **Ergonomic Chair:** One-time 3,000 MXN reimbursement. Follow the [Navan policy guidelines](https://internal.gitlab.com/handbook/finance/expenses/#equipment) for reimbursement instructions.
 
 </details>
 

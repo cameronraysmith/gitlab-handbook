@@ -71,7 +71,7 @@ Under **no circumstance** should you be wiping your own laptop. Laptop wipes mus
 
 ### Can I keep my laptop?
 
-If you are returning your laptop to IT please purchase a cardboard box and packing foam before your last day and expense it in Navan under [Office supplies & consumables](/handbook/finance/expenses/#office-supplies--consumables). IT will be sending a prepaid shipping label to return the laptop.
+If you are returning your laptop to IT please purchase a cardboard box and packing foam before your last day and expense it in Navan under [Office supplies & consumables](https://internal.gitlab.com/handbook/finance/expenses/#office-supplies--consumables). IT will be sending a prepaid shipping label to return the laptop.
 
 Please refer to the Laptop Buy Back Policy [here](/handbook/security/corporate/end-user-services/laptop-management/laptop-offboarding-returns/#laptop-buybacks).
 
@@ -95,7 +95,7 @@ Please create your final expense report in Navan (for employees), OR, please fil
 
 ### How do I submit reimbursable expenses if I don't have a GitLab access to Navan?
 
-Please follow the process as listed on the Expense Handbook [page](/handbook/finance/expenses/#expense-reimbursement-for-terminated-team-members). For any queries regarding final expenses, please send an email to `ap@gitlab.com`
+Please follow the process as listed on the Expense Handbook [page](https://internal.gitlab.com/handbook/finance/expenses/#expense-reimbursement-for-terminated-team-members). For any queries regarding final expenses, please send an email to `ap@gitlab.com`
 
 ### Other Reimbursements, Refunds or Repurchasements
 

@@ -39,7 +39,7 @@ GitLab encourages team members to take a day of vacation on their special day in
 
 Retirement marks the end of decades of working life and is a significant life event. Celebrating a team member's retirement is an opportunity to acknowledge their career and express appreciation for their contributions. You may organize a virtual farewell gathering or [an E-Card](#sending-an-e-card) where team members can share memories and express best wishes as they embark on this new chapter.
 
-People Managers are encouraged to provide an appropriate gift for this significant life event within the limitations of our **[Global Travel and Expense Policy](/handbook/finance/expenses/#team-member-significant-life-events-and-team-member-gifts)**.
+People Managers are encouraged to provide an appropriate gift for this significant life event within the limitations of our **[Global Travel and Expense Policy](https://internal.gitlab.com/handbook/finance/expenses/#team-member-significant-life-events-and-team-member-gifts)**.
 
 ### Team Member Gifts and Flowers
 

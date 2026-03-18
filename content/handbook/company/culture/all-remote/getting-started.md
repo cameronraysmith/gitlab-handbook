@@ -126,7 +126,7 @@ Items such as standing/treadmill desks, standing mats, external keyboard/mice, h
 
 ## Do remote employers provide work equipment?
 
-Not all remote employers provide work equipment. This is an important question to ask during your interview process. However, at GitLab, team members are [allowed to spend company money](/handbook/finance/spending-company-money/) as they would their own, with [guidance provided](/handbook/finance/expenses/#equipment) for various types of equipment.
+Not all remote employers provide work equipment. This is an important question to ask during your interview process. However, at GitLab, team members are [allowed to spend company money](/handbook/finance/spending-company-money/) as they would their own, with [guidance provided](https://internal.gitlab.com/handbook/finance/expenses/#equipment) for various types of equipment.
 
 ## How to connect with people when starting a remote job
 

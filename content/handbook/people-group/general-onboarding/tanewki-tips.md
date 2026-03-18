@@ -17,7 +17,7 @@ The People Operations team will be your primary guide throughout onboarding and 
 
 #### Equipment Setup
 
-- Watch for your Welcome Email from the Candidate Experience Specialist team with instructions for ordering your [laptop](/handbook/security/corporate/end-user-services/laptop-management/) and [equipment](/handbook/finance/expenses/#equipment)
+- Watch for your Welcome Email from the Candidate Experience Specialist team with instructions for ordering your [laptop](/handbook/security/corporate/end-user-services/laptop-management/) and [equipment](https://internal.gitlab.com/handbook/finance/expenses/#equipment)
 - Please note that your laptop will be locked and will only be unlocked on your official first day (start date). You will then be able to complete the necessary onboarding steps and relevant access per the below.
 
 #### Documentation
@@ -123,7 +123,7 @@ Accessing accommodations is part of creating an inclusive environment where ever
 
 **Q: Can I purchase work items before my start date and get reimbursed later?**
 
-A: We recommend waiting until your start date, as you'll receive a [virtual card](/handbook/finance/expenses/#equipment) with funds for equipment purchases. If you do make purchases before starting, email expenses@gitlab.com immediately, as these will count against your onboarding funds.
+A: We recommend waiting until your start date, as you'll receive a [virtual card](https://internal.gitlab.com/handbook/finance/expenses/#equipment) with funds for equipment purchases. If you do make purchases before starting, email expenses@gitlab.com immediately, as these will count against your onboarding funds.
 
 **Q: What if my GitLab laptop hasn't arrived by my first day?**
 
@@ -135,11 +135,11 @@ A: You'll gain access to Navan (our expense system) during your first week. Subm
 
 **Q: Can I work from a co-working space instead of home?**
 
-A: Absolutely! Just review our co-working space guidelines in the [handbook](/handbook/finance/expenses/#co-working-space) before signing any agreements.
+A: Absolutely! Just review our co-working space guidelines in the [handbook](https://internal.gitlab.com/handbook/finance/expenses/#co-working-space) before signing any agreements.
 
 **Q: Does GitLab provide funds for home office equipment?**
 
-A: Yes! All new team members receive $1,500 USD (or local equivalent) via a [virtual card](/handbook/finance/expenses/#equipment) for office equipment purchases.
+A: Yes! All new team members receive $1,500 USD (or local equivalent) via a [virtual card](https://internal.gitlab.com/handbook/finance/expenses/#equipment) for office equipment purchases.
 
 ### Payroll & Benefits
 

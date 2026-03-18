@@ -153,9 +153,9 @@ Results will be measured through feedback gained via a pre-program survey, and p
 
 ### Relevant Handbook Links
 
-- [Expensing books](/handbook/finance/expenses/#books-audioe-books-included)
-- [Expensing conferences](/handbook/finance/expenses/#conferences)
-- [Expensing training/tuition](/handbook/finance/expenses/#trainingtuition)
+- [Expensing books](https://internal.gitlab.com/handbook/finance/expenses/#books-audioe-books-included)
+- [Expensing conferences](https://internal.gitlab.com/handbook/finance/expenses/#conferences)
+- [Expensing training/tuition](https://internal.gitlab.com/handbook/finance/expenses/#trainingtuition)
 - [Growth and Development Benefits](/handbook/people-group/learning-and-development/growth-and-development/)
   - [Bulk applications for conference cohorts](/handbook/people-group/learning-and-development/growth-and-development/#bulk-applications)
 

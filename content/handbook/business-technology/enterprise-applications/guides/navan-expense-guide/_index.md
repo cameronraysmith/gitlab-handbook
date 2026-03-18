@@ -580,7 +580,7 @@ If you cannot remove a user from your list of delegates, this indicates that a N
 ### How to see how much budget is left
 
 If you want to see how much you still are allowed to expense within the policy,
-for example how can expense on [office equipment](/handbook/finance/expenses/#equipment):
+for example how can expense on [office equipment](https://internal.gitlab.com/handbook/finance/expenses/#equipment):
 
 1. Navigate to the `Policy` tab.
 1. Click `Benefits`.
@@ -637,7 +637,7 @@ If you do not link your personal card to Navan Expense and you owe GitLab a repa
 
 ### In what countries are direct reimbursements available?
 
-Please check [this section](/handbook/finance/expenses/#44-reimbursement-payout-timelines) of the Expense handbook page for information on reimbursements and payout timelines.
+Please check [this section](https://internal.gitlab.com/handbook/finance/expenses/#44-reimbursement-payout-timelines) of the Expense handbook page for information on reimbursements and payout timelines.
 
 ### How can I receive my funds if my reimbursement fails?
 
