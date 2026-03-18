@@ -22,6 +22,7 @@ Refer to this page when a user has questions or issues related to **usage-based 
       - [Direct link to section](https://docs.google.com/document/d/1wtJ488t7uKAWZiglmSXMSDGhBBUvgpRllkmH9sRJByo/edit?tab=t.0#heading=h.fduj6pcdkua7)
     - **GitLab Credits for Free Namespaces** – how Free SaaS namespaces can purchase a monthly commitment, what’s in scope, and known limitations / expected questions.  
       - [Direct link to section](https://docs.google.com/document/d/1wtJ488t7uKAWZiglmSXMSDGhBBUvgpRllkmH9sRJByo/edit?tab=t.0#heading=h.5kb5y8w1g77h) *(same document, “GitLab Credits for Free Namespaces” section)*
+    - Support tooling and process gaps for DAP and Credits are being tracked in an open feature request [Support tooling and processes for DAP and credits](https://gitlab.com/gitlab-org/gitlab/-/work_items/591374) — check there for status updates and to add any functionality gaps you identify.
 
 ---
 
