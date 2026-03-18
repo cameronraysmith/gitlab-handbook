@@ -297,7 +297,7 @@
 - avoid:
   - Functional group leader
   use_instead:
-  - "[E-group](https://handbook.gitlab.com/handbook/leadership/#e-group) leader"
+  - "[E-group](https://handbook.gitlab.com/handbook/company/structure/#e-group) leader"
   reason: |
     The term "functional group leader" is a past term that has now been updated. See [Org Structure](https://handbook.gitlab.com/handbook/company/structure/#organizational-structure).
   exclude_from_exports: false
@@ -342,9 +342,9 @@
 - avoid:
   - Portal
   use_instead:
-  - "[CustomersDot](https://gitlab.com/gitlab-org/customers-gitlab-com/-/tree/staging/doc/architecture#customersdot)"
-  - "[Stripe](https://gitlab.com/gitlab-org/customers-gitlab-com/-/tree/staging/doc/architecture#stripe)"
-  - "[Zuora Billing](https://gitlab.com/gitlab-org/customers-gitlab-com/-/tree/staging/doc/architecture#zuora)"
+  - "[CustomersDot](https://gitlab.com/gitlab-org/customers-gitlab-com/-/tree/main/doc/architecture#customersdot)"
+  - "[Stripe](https://gitlab.com/gitlab-org/customers-gitlab-com/-/tree/main/doc/architecture#stripe)"
+  - "[Zuora Billing](https://gitlab.com/gitlab-org/customers-gitlab-com/-/tree/main/doc/architecture#zuora)"
   reason: The (Customer) Portal is an overloaded term that has come to represent multiple aspects in GitLab's Fulfillment process. To disambiguate the different components of the system we should use more specific language.
   exclude_from_exports: false
 
