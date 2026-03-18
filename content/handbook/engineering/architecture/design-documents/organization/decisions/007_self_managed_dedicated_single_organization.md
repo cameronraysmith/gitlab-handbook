@@ -1,9 +1,9 @@
 ---
 owning-stage: "~devops::tenant scale"
 title: 'Organizations ADR 007: Self-managed and Dedicated Single Organization'
-status: accepted
 creation-date: "2025-11-18"
 authors: [ "@tkuah" ]
+toc_hide: true
 ---
 
 ## Context

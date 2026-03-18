@@ -1,6 +1,7 @@
 ---
 owning-stage: "~devops::tenant scale"
 title: 'Organizations ADR 001: Organization context resolution'
+toc_hide: true
 ---
 
 ## Context

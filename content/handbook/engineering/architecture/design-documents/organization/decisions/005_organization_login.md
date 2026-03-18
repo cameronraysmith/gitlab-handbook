@@ -1,9 +1,9 @@
 ---
 owning-stage: "~devops::tenant scale"
 title: 'Organizations ADR 005: Multi-Step Authentication Flow'
-status: accepted
 creation-date: "2025-08-06"
 authors: [ "@ayufan" ]
+toc_hide: true
 ---
 
 ## Context

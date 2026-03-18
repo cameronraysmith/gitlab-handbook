@@ -1,6 +1,7 @@
 ---
 owning-stage: "~devops::tenant scale"
 title: 'Organizations ADR 004: Organization path scope'
+toc_hide: true
 ---
 
 ## Context
