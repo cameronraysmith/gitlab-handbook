@@ -4,7 +4,8 @@ description: "Job descriptions are organized by function at GitLab and we use th
 ---
 
 - Job descriptions are [organized by function in directories in the `content-sites/handbook` repository](https://gitlab.com/gitlab-com/content-sites/handbook/-/tree/main/content/job-description-library/).
-- For any questions related to job descriptions, please post in #job-family.
+- View job descriptions in the [Job Description Library](/job-description-library/).
+- For any questions related to job descriptions, please reach out to your Manager.
 
 ### Things to Keep in Mind
 
