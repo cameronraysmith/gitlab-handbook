@@ -1,9 +1,9 @@
 ---
 owning-stage: "~devops::tenant scale"
 title: 'Organizations ADR 006: Administration and Settings'
-status: accepted
 creation-date: "2025-08-26"
 authors: [ "@alexpooley" ]
+toc_hide: true
 ---
 
 ## Context

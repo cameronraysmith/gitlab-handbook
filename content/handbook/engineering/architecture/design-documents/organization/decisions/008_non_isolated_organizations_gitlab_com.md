@@ -1,9 +1,8 @@
 ---
 owning-stage: "~devops::tenant scale"
 title: 'Organizations ADR 008: Non-isolated organizations on GitLab.com'
-status: proposed
 creation-date: "2026-03-04"
-authors: [ "@tkuah", "alexpooley" ]
+authors: [ "@tkuah", "@alexpooley" ]
 toc_hide: true
 ---
 

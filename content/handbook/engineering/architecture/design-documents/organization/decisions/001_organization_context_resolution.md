@@ -1,13 +1,14 @@
 ---
 owning-stage: "~devops::tenant scale"
 title: 'Organizations ADR 001: Organization context resolution'
+toc_hide: true
 ---
 
 ## Context
 
 The GitLab data paradigm will shift from a global pool of instance wide data, to a multi-tenant pattern of isolated organizations within multiple instances.
 
-To accomodate this change Organization access will have to occur in an isolated environment through the full data stack. The solution ideally needs to have minimal impact on the engineering team.
+To accommodate this change Organization access will have to occur in an isolated environment through the full data stack. The solution ideally needs to have minimal impact on the engineering team.
 
 We have been through a number of Organization/Cell roadmaps over the last couple of years which have informed this decision.
 
@@ -21,7 +22,7 @@ Database interactions will filter according to the currently designated Organiza
 
 - We need to ensure all entry points define a Current Organization.
 - The database will filter view of the data according to the Organization context.
-- All other direct/indirect services will need to accomodate similar contextual data access.
+- All other direct/indirect services will need to accommodate similar contextual data access.
 - We allow global access for exceptional cases.
 
 ## Alternatives
