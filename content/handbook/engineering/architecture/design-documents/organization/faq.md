@@ -48,7 +48,7 @@ At this time we can only make rough estimates of how many Organizations or Cells
 
 As the Cells will be multi-tenanted, with many Organizations belonging to one Cell, there will inevitably be more Organizations than Cells.
 
-There will likely be thousands of Organisations spread across the Cells.
+There will likely be thousands of Organizations spread across the Cells.
 Possibly even millions of Organizations, if most top-level groups get converted to their own Organization.
 
 There will also likely be hundreds or even thousands of Cells.

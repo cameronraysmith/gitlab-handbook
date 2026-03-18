@@ -79,7 +79,7 @@ Organizations. Users can join an Organization by:
 
 1. Being invited by an Organization Owner. Because Organizations are private for
    now, only the Organization Owner can add new Users to an Organization
-   by iniviting them to create an account.
+   by inviting them to create an account.
 
 1. Becoming a Member of a Namespace (Group, Subgroup, or Project) contained
    within an Organization. A User can become a Member of a Namespace by:
