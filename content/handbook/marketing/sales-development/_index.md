@@ -51,10 +51,9 @@ If you can't find what you're looking for, please reach out to a member of the S
 | **BDR FO AMER (Manager — Christie Park)** | [`#bdr_amer_fo`](https://gitlab.enterprise.slack.com/archives/C04R8DN5H8R) |
 | **BDR FINS & LATAM AMER (Manager — Ashley Dunn)** | [`#bdr_amer_fo`](https://gitlab.enterprise.slack.com/archives/C04QL1YSXGW) |
 | **BDR ENTG EMEA DACH EGC — (Manager — Christopher Allenfort)** | [`#bdr_entg_emea_dach_egc`](https://gitlab.slack.com/archives/C04NP4VC449) |
-| **BDR ENTG EMEA NORTH — (Manager — Fintan Harrington)** | [`#bdr_emea_north`](https://gitlab.enterprise.slack.com/archives/C06TYUE1RU5) |
+| **BDR ENTG EMEA NORTH — (Manager — Eamon Keane)** | [`#bdr_emea_north`](https://gitlab.enterprise.slack.com/archives/C06TYUE1RU5) |
 | **BDR ENTG EMEA SEUR — (Manager — Tati Fernandez)** | [`#bdr_emea_high_growth_markets`](https://gitlab.slack.com/archives/C04NE65S6AE) |
-| **BDR EMEA FO SOUTH — (Manager — Maroussia Stolarczuk)** | [`#bdr_emea_fo_south`](https://gitlab.enterprise.slack.com/archives/C0A9HPNSPFF) |
-| **BDR EMEA FO NORTH — (Manager — Eamon Keane)** | [`#bdr_emea_fo_north`](https://gitlab.enterprise.slack.com/archives/C0ABK0PKHC3) |
+| **BDR EMEA FO — (Manager — Maroussia Stolarczuk)** | [`#bdr_emea_fo`](https://gitlab.enterprise.slack.com/archives/C0A9HPNSPFF) |
 | **BDR APJ — (Regional Director — Robin Falkowski / Manager — Aletha Alfarania)** | [`#apj_sales_dev`](https://gitlab.enterprise.slack.com/archives/C031EGFR5UK) |
 
 ### Where To Get Help
