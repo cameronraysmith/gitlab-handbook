@@ -43,7 +43,9 @@ Partners shall provide safe and healthy working and housing environments (if Par
 
 **ENVIRONMENT**
 
-Partners shall be sensitive to its impact on the environment (including but not limited to air emissions, water discharge, toxic substances and hazardous waste disposal) and local communities. Partner shall comply with the environmental laws and standards within its facilities. Partners must use care in handling hazardous materials or operating processes or equipment that use hazardous materials to prevent unplanned releases into the workplace or the environment.
+GitLab is committed to sustainable business practices, including measuring, reporting, and reducing our greenhouse gas (GHG) emissions. As a fully remote software company, our purchased goods and services make up a significant portion of our GHG footprint, and therefore our partners play an important role in helping to reduce GitLab’s emissions. Partners are expected to measure their GHG emissions on an annual basis and disclose the results to GitLab (if not publicly available), establish a science-aligned GHG emissions reduction target, and share progress toward achieving that target as reasonably requested by GitLab.  
+
+Partners also must comply with all applicable local, national, and international environmental laws and regulations and incorporate sustainable practices into their decision-making processes.
 
 **ANTI-BRIBERY AND ANTI-CORRUPTION**
 
