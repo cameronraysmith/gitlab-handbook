@@ -181,6 +181,35 @@ The structure of the success plan in GitLab organizes objectives as epics and in
 
 For ease of discovery and visibility, the GitLab continuous planning project must be linked in the customer's Gainsight success plan using the designated field on the plan info screen (to the right of Approval Status).
 
+## Use Success Plan as Single Source of Truth
+
+The success plan can provide a lot of value as a system of record and single source of truth for major initiatives, escalations, etc.
+
+- Every work item gets comprehensive context
+- Technical summary descriptions and proper tagging
+- All customer communication for work items get updated in work item/Success Plan (e.g. emails, Slack screenshots of customer convos, call summaries, etc copied into work item as comments)
+- Related internal product work items and support tickets get either linked via a table or related to the work item
+- Meeting notes updates after each interaction are directly documented in relevant work item(s)
+
+The goal is to make each work item a full account and history of everything that has happened on that specific item. This is really valuable for transparency, context, and GitLab’s async work culture. Anyone at GitLab (product, engineering, sales, SA's, PS, etc) can see a full documented history of everything that is being worked on and discussed for that particular customer work item—related internal product work items, support tickets, customer conversations, all of it.
+
+For examples, please reference [document](https://docs.google.com/document/d/1X7hrpydY_JVLPRpD8A4GjYKvhsNEbb-y_iVRxq49Kvs/edit?tab=t.0)
+
+### Addressing Common Concerns
+
+- **"What about internal discussions?"**
+  - Use Slack or internal notes. For sensitive product discussions, use the actual feature request work items or RFHs with internal notes and hyperlink back to the main Success Plan work item.
+- **"How does this relate to Epics?"**
+  - You create a large initiative representing what you want to accomplish with the customer. The work items and initiatives become the Verified Outcomes (VOs) as you work towards that larger goal. The problems we help customers solve have a defined start and end date.
+- **"This seems like extra work."**
+  - The context has to live somewhere—this work is already being documented, so it might as well exist somewhere valuable. The benefit of having everything in one place is immeasurable for the customer, CSM, other stakeholders, and management. There are also automations that can be put in place to minimize redundant input.
+- **"I might miss some requests."**
+  - The goal isn't perfection—it's having a running track of substantive work. A missed Slack access request won't break the model.
+- **"How does this tie into Epics?"**
+  - Work items capture the tactical work and specific initiatives. When a collection of work items evolves into a larger strategic goal (e.g., a Platform Migration), those work items should be promoted or linked to an Epic. The Epic represents the overarching Verified Outcome (VO), while the work items track the steps to get there.
+- **"What about Impact Metrics and VOs?"**
+  - As you work through a long-standing problem or initiative with the customer, metrics discussions become much easier to have—because you realize you may not have defined the success criteria early on. The running context helps surface when those metrics conversations need to happen. Because this tracks all work, you also get the benefit of illustrating efforts that aren't only strategic but still high-value to the customer (e.g., support escalations, product work items).
+
 ## Gainsight Success Plan
 
 Gainsight's success plan capability enables us to analyze and understand patterns across a CSM's book of business and our organization more broadly, helping identify what drives successful use case adoption.
