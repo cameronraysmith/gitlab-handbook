@@ -3,115 +3,69 @@ title: "Product Security Engineering"
 description: "Product Security Engineering Team Charter"
 ---
 
-## Mission Statement
+Product Security Engineering (ProdSecEng) is part of [Security Capabilities Engineering](/handbook/security/product-security/security-capabilities-engineering/) (SecCapEng), alongside the Vulnerability Management and PSIRT teams.
 
-The Product Security Engineering (ProdSecEng) team's mission is to create proactive and preventative controls which will scale with the organization and result in improved product security. We build ["paved roads"](https://netflixtechblog.com/scaling-appsec-at-netflix-part-2-c9e0f1488bc5) through product-first code contributions and automation that enables secure software development while maintaining Engineering's velocity.
+## Mission Statement (Why)
 
-## Value Proposition
+ProdSecEng creates proactive and preventative controls that scale with the organization and improve product security.  We build ["paved roads"](https://netflixtechblog.com/scaling-appsec-at-netflix-part-2-c9e0f1488bc5) through product-first code contributions and automation that enables secure software development while maintaining Engineering's velocity.
 
-We provide hands-on engineering expertise, scalable automation solutions, and product contributions to enable the Product Security (ProdSec) department to focus on high-value security initiatives than manual work, and GitLab's product teams can rapidly deliver security capabilities that solve real customer problems.
+## Value Proposition (What)
 
-## FY27 Primary Focus Areas
+We provide hands-on engineering expertise, scalable automation solutions, and product contributions to enable the Product Security (ProdSec) department to focus on high-value security initiatives rather than manual work, and GitLab's product teams can rapidly deliver security capabilities that solve real customer problems.
 
-Bottom line up front: In order to make progress on this mission, the ProdSecEng team's FY27 key focus areas are:
+## FY27 Focus Areas
 
 - Vulnerability management product features and automation
 - Active maintenance, sunsetting, and integration of tools into the product
 
 ## Scope and Responsibilities
 
-### Primary Areas of Ownership
+### What we own
 
 ProdSecEng owns the management and delivery of security engineering work across the following areas:
 
-1. **Security Enhancement Features**: We design and develop security features and improvements that reduce GitLab's product risk and enhance the product's security capabilities for customers.
-2. **ProdSec Automation**: We collaborate with other ProdSec teams on automation opportunities that reduce their manual burden and improve security capabilities and efficiency.
-3. **"Paved Roads" for Security**: We create product-first solutions and standards that make it easy for development teams to implement security best practices without friction.
-4. **ProdSec Tooling Integration**: We identify custom ProdSec tooling that should be integrated into GitLab and manage the implementation, rollout, and handover to appropriate product teams.
-5. **Security Requirements Implementation**: We work with the teams in the wider Security Division to translate their security requirements and use cases into product features and capabilities.
-6. **Proof of Concepts and Validation**: We develop proofs-of-concept and validate that proposed security solutions meet real-world needs before broader implementation or team handoff.
-7. **Maintainers of existing ProdSec tooling**: We maintain multiple projects and custom tooling on behalf of the Security Division (the [full list is confidential](https://internal.gitlab.com/handbook/security/product_security/product_security_engineering/) and available to GitLab Team Members only). This is our primary source of candidates for GitLab product integration.
-8. **Documentation and Knowledge Transfer**: We create and maintain documentation, runbooks, and guides that enable other teams to understand and leverage our contributions.
+1. **Security Enhancement Features**: Security features and improvements that reduce GitLab's product risk and enhance customer security capabilities.
+2. **"Paved Roads" for Security**: Product-first solutions that make it easy for development teams to follow security best practices.
+3. **ProdSec Automation**: Automation that reduces manual burden for Product Security teams.
+4. **Security Requirements Implementation**: Translating Security Division requirements and use cases into product features.
+5. **ProdSec Tooling Integration**: Identifying custom ProdSec tools for integration into GitLab, managing implementation, rollout, and handover.
+6. **Proof of Concepts and Validation**: Validating proposed security solutions before broader implementation or handoff.
+7. **Custom Tooling Maintenance**: Maintaining projects and tooling on behalf of the Security Division. The full inventory, including path-forward categories and maintenance details, is available in the [internal handbook](https://internal.gitlab.com/handbook/security/product_security/product_security_engineering/) (accessible to GitLab team members only).
+8. **Documentation and Knowledge Transfer**: Creating and maintaining documentation, runbooks, and guides for our contributions.
 
-### Interface Points
+### Where we get work from
 
 ProdSecEng sources work from several key areas and interfaces with teams that provide input to our backlog:
 
-- **ProdSec Automation Requests**:
-  - ProdSec teams identify automation candidates that would reduce manual security work burden.
-  - We evaluate requests against our automation request template criteria and integrate high-impact items into our backlog.
-  - **What this interface looks like**: Regular engagement to identify priorities, review completed automation, and discuss opportunities.
-
-- **Existing GitLab Security Enhancement Issues**:
-  - This includes issues within the custom tooling projects we maintain, or security-related issues across GitLab projects that require security engineering.
-  - We assess fit against our mission and capacity, then either commit to the work or identify the appropriate owning team.
-  - **What this interface looks like**: Issues are labeled as `~ProdSecEng Candidate` for our evaluation. Issues may be initiated by any team or team member. We triage and prioritize async through issue discussions.
-
-- **Cross-functional Security Requests**:
-  - Other security teams (Vulnerability Management, Security Compliance, Security Risk, Trust & Safety, SIRT) may identify product or automation needs.
-  - We evaluate these requests and integrate high-impact items into our backlog.
-  - **What this interface looks like**: The ProdSecEng team is mentioned in issues or work items, or async discussion in shared channels.
-
-- **Product Security Risk Register (PSRR)**:
-  - Security Platforms & Architecture (SPA) and the other ProdSec teams identify systemic risks in the PSRR that require product engineering solutions.
-  - We translate these risks into product features, tooling integrations, or automation that mitigates identified risks.
-  - **What this interface looks like**: Regular alignment with SPA on PSRR priorities, and ongoing collaboration on risk mitigation strategies.
-
-- **Security Interlock and Product Validation**:
-  - ProdSec teams validate that new and existing GitLab security features meet real-world use cases through Customer Zero initiatives.
-  - **What this interface looks like**: Participation in Security Interlock epics and feedback collection from ProdSec teams.
+1. **ProdSec Automation Requests**: ProdSec teams identify automation candidates; we evaluate against our [intake automation request criteria](/handbook/security/product-security/security-platforms-architecture/security-interlock/prodsec-to-product-workflow/).
+2. **Existing GitLab Security Enhancement Issues**: Security-related issues across GitLab projects, labeled `~ProdSecEng Candidate` for evaluation.
+3. **Cross-functional Security Requests**: Requests (mentioned via `@gitlab-com/gl-security/product-security/product-security-engineering`) from Vulnerability Management, Security Compliance, Security Risk, Trust & Safety, or SIRT.
+4. **Product Security Risk Register (PSRR)**: Systemic risks identified by Security Platforms & Architecture (SPA) and other ProdSec teams that need product engineering solutions.
+5. **Security Interlock and Product Validation**: Validating GitLab security features through [Customer Zero](/handbook/security/product-security/security-platforms-architecture/security-interlock/) initiatives.
 
 ### Out of Scope
 
-Below are areas outside of ProdSecEng's scope (and the DRI you can refer to instead):
-
-- Application security standards, reviews, or testing [DRI: AppSec]
-- Infrastructure, cloud, or data security tooling or architecture [DRI: InfraSec]
-- Vulnerability management operations [DRI: VulnMgmt]
-- Vulnerability disclosure, disclosure, and triage [DRI: PSIRT]
-
-## Communication Channels
-
-To reach ProdSecEng, you can go to:
-
-- Ask in [`#security_help`](https://gitlab.enterprise.slack.com/archives/C094L6F5D2A) on Slack and @ mention the `@product-security-engineering` handle
-- Mention `@gitlab-com/gl-security/product-security/product-security-engineering` on GitLab
-- Submit an issue in the [Product Security Engineering Team repository](https://gitlab.com/gitlab-com/gl-security/product-security/product-security-engineering/product-security-engineering-team/-/issues/new)
-
-In the event of an emergency, GitLab Team Members should page the Security Incident Response Team in any channel using the command `/security`
-
-For internal team communications, our team has a private channel that we use: [`#prod-sec-eng-team-internal`](https://gitlab.enterprise.slack.com/archives/C08KDNCTRBJ)
-
-### ProdSecEng for short
-
-For efficiency, we often refer to our team as ProdSecEng and avoid using the PSE
-acronym as it causes confusion with the [Professional Services Engineer](/job-description-library/sales/professional-services-engineer/)
-role.
+| Area | DRI |
+|------|-----|
+| Application security standards, reviews, or testing | [AppSec](/handbook/security/product-security/security-platforms-architecture/application-security/) |
+| Infrastructure, cloud, or data security tooling or architecture | [InfraSec](/handbook/security/product-security/infrastructure-security/) |
+| Vulnerability management operations | [Vulnerability Management](/handbook/security/product-security/vulnerability-management/) |
+| Vulnerability disclosure and triage | [PSIRT](/handbook/security/product-security/psirt/) |
 
 ## Operating Model
 
-ProdSecEng operates through a lightweight, iterative development process that emphasizes collaboration, clear ownership, and rapid delivery of security solutions. The following describes our core processes and how teams engage with us.
+ProdSecEng follows the shared [SecCapEng ways of working](/handbook/security/product-security/security-capabilities-engineering/) for planning, prioritization, sizing, and work tracking.
 
-### High-level Processes and Workflows
+For details on our team-specific workflows, including backlog management, refinement, development, and handoff processes, see [Detailed Workflows](detailed-workflow/).
 
-- **Backlog Management**: Issues are identified as `~ProdSecEng Candidate` and triaged by the team to prioritize high-impact work.
-- **Refinement and Planning**: Each milestone, team members perform ongoing refinement on candidate issues to ensure clarity, design, and readiness for development. The Security Engineering Manager is the DRI for prioritization decisions.
-- **Development**: Team members follow a lightweight development process with workflow labels (`~workflow::validation backlog`, `~workflow::ready for development`, `~workflow::in dev`, `~workflow::in review`, `~workflow::complete`). Each issue has a defined weight and acceptance criteria.
-- **Handoff and Ownership**: When work is complete, we transition ownership to the appropriate product team, providing documentation and support needed for long-term maintenance.
-- **Tooling Integration**: For custom ProdSec tooling, we follow a structured process: create integration epics, identify discrete functionality, develop solution architecture, coordinate with eventual owning teams, and establish sunsetting roadmaps.
+## Communication 
 
-For a more detailed breakdown of these processes, jump to [Detailed Processes Workflows](/handbook/security/product-security/security-platforms-architecture/product-security-engineering/detailed-workflow.md).
+- **Slack**: Ask in [`#security_help`](https://gitlab.enterprise.slack.com/archives/C094L6F5D2A) on Slack and @ mention the `@product-security-engineering` handle
+- **GitLab**: Mention `@gitlab-com/gl-security/product-security/product-security-engineering`
+- **Issues**: Submit to the [ProdSecEng team repository](https://gitlab.com/gitlab-com/gl-security/product-security/product-security-engineering/product-security-engineering-team/-/issues/new)
+- **Emergencies**: Page the Security Incident Response Team using `/security` in any Slack channel
 
-### Engagement Models
-
-- **ProdSec Collaboration**: Regular or as-needed synchronization to identify automation candidates, review completed automation, and discuss current workload priorities.
-- **Product Team Coordination**: Early engagement with product and engineering managers to align on proposed work, discuss existing initiatives, and establish clear ownership transitions.
-- **Cross-team Requests**: We respond to requests from other security and company teams through the standard intake process, evaluating fit against our mission and capacity.
-- **Peer Review**: Team members review each other's merge requests to encourage collaboration, knowledge sharing, and maintain quality standards.
-
-## Operational Runbooks
-
-For step-by-step procedures that ProdSecEng are responsible for, refer to our Please see our [Runbooks page](runbooks/).
+We use "ProdSecEng" as our short name to avoid confusion with [Professional Services Engineer](/job-description-library/sales/professional-services-engineer/).
 
 ## Success Metrics
 
@@ -148,13 +102,11 @@ To track team efficiency, below are operational KPI we track.
 
 | **Metric** | **Why It Matters** | **How it's Calculated** | **Measurement Frequency** | **Reporting Mechanism** |
 | --- | --- | --- | --- | --- |
-| **Backlog Health and Refinement** | Ensures we have a well-maintained, prioritized backlog of work ready for development | Count of candidate issues refined, issues in `~workflow::ready for development` state, participation in refinement across milestones | Monthly | TBD |
+| **Backlog Health and Refinement** | Ensures we have a well-maintained, prioritized backlog of work ready for development | Count of candidate issues refined, issues in `Ready for Development` status, participation in refinement across milestones | Monthly | TBD |
 | **Milestone Predictability** | Tracks our ability to complete committed work within planned milestones | Actual vs. planned work completed in each milestone (measured by weight and metric labels applied) | Monthly | TBD |
 | **Metric Label Coverage** | Ensures all work is properly categorized for tracking and reporting | Percentage of merged MRs and closed issues with appropriate `~ProdSecEngMetric::*` labels applied | Monthly | TBD |
 
 ## Team Composition
-
-### Current Roles
 
 The ProdSecEng team consists of:
 
@@ -173,6 +125,4 @@ Our team is a mix of software and security engineers. Our plans for internal tea
 
 ## Review and Updates
 
-This charter will be reviewed and updated quarterly to ensure alignment with company and divisional priorities, and the team's actual way of working.
-
-Next scheduled review: May 1, 2026
+This charter is reviewed quarterly. Next scheduled review: May 1, 2026.
