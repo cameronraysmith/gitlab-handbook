@@ -103,7 +103,7 @@ Admin Operations
 : System-wide admin tasks will use explicit context exemption blocks
 
 Scheduled Tasks
-: Cron jobs will likely initalize the job without a Current Organization and then define Current Organization per Organization batch.
+: Cron jobs will likely initialize the job without a Current Organization and then define Current Organization per Organization batch.
 
 An example exception may look like:
 

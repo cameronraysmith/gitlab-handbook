@@ -25,7 +25,7 @@ We will implement a multi-step authentication flow that separates user identific
 
 ### Step 1: User Identification
 
-Users will go through the sign in flow on the global sign in page (`/users/sign_in`) and be routed to the correct cell by the Typology service using the `login` query param. In the future when organizations support [verified domains](https://docs.gitlab.com/user/project/pages/custom_domains_ssl_tls_certification), users with a verified domain will be redirected to branded organization sign in pages (e.g. `/o/<org-path>/users/sign_in`).
+Users will go through the sign in flow on the global sign in page (`/users/sign_in`) and be routed to the correct cell by the Topology Service using the `login` query param. In the future when organizations support [verified domains](https://docs.gitlab.com/user/project/pages/custom_domains_ssl_tls_certification), users with a verified domain will be redirected to branded organization sign in pages (e.g. `/o/<org-path>/users/sign_in`).
 
 #### Without verified domains
 

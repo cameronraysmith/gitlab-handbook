@@ -11,7 +11,7 @@ toc_hide: true
 ---
 
 This blueprint details requirements for Organizations to be isolated.
-Read more about what an Organization is in [Organization](index.md).
+Read more about what an Organization is in [Organization](_index.md).
 
 ## What?
 
@@ -51,7 +51,7 @@ Not fulfilling the requirement of isolation means we risk creating a new top-lev
 
 ### Customer Data Segregation
 
-On GitLab.com there is demand for customers to have their own private data collection that is not part of the shared data pool. They want hard boundaries between their data and outside users, and also do not want to be distracted by data oustide of their interests.
+On GitLab.com there is demand for customers to have their own private data collection that is not part of the shared data pool. They want hard boundaries between their data and outside users, and also do not want to be distracted by data outside of their interests.
 
 Secondly, there is also demand for multi-tenant facilities within the Self Managed and Dedicated platforms. Organization isolation will allow these platforms to operate distinct GitLab data segments within the same instance.
 

@@ -84,7 +84,7 @@ sequenceDiagram
     GitLab->>DB: Lookup user by email or identity in the `identities` table
     alt User exists without linked Google identity
         GitLab->>DB: Get user from the users table
-        GitLab->>DB: Link user to Google indentity - Insert into identities
+        GitLab->>DB: Link user to Google identity - Insert into identities
     else User does not exist
         GitLab->>DB: Insert into users
         GitLab->>DB: Insert into identities
@@ -246,10 +246,10 @@ sequenceDiagram
       note right of Router: Routing based on org-path in URL
     end
     Cell1->>Cell1: Generate OAuth authorization request
-    Note right of Cell1: Omniauth builds authorization URL with:<br/>• client_id<br/>• response_type=code<br/>• scope=profile email<br/>• redirect_uri=o/org-path/auth/google_oauth2/callback<br/>• state (CSRF protection)<br/>• login_hint=emmail
+    Note right of Cell1: Omniauth builds authorization URL with:<br/>• client_id<br/>• response_type=code<br/>• scope=profile email<br/>• redirect_uri=o/org-path/auth/google_oauth2/callback<br/>• state (CSRF protection)<br/>• login_hint=email
     Note right of Cell1: Add org-id to the state parameter
     Cell1->>Browser: Redirect to Google authorization endpoint
-    Note right of Cell1: HTTP 302 to Google OAuth URL<br/>https://accounts.google.com/oauth/authorize<br/>?client_id=...&scope=profile+email&response_type=code<br/>&redirect_uri=...&state=...&login_hint=emmail
+    Note right of Cell1: HTTP 302 to Google OAuth URL<br/>https://accounts.google.com/oauth/authorize<br/>?client_id=...&scope=profile+email&response_type=code<br/>&redirect_uri=...&state=...&login_hint=email
     Browser->>Google: Request Google authorization endpoint
     Google->>Google: Validate authorization request
     Note left of Google: • Verify client_id<br/>• Validate redirect_uri against registered URIs<br/>• Check requested scopes
@@ -274,7 +274,7 @@ sequenceDiagram
     Cell1->>DB: Lookup user by email or identity in the `identities` table
     alt User exists without linked Google identity
         Cell1->>DB: Get user from the users table
-        Cell1->>DB: Link user to Google indentity - Insert into identities
+        Cell1->>DB: Link user to Google identity - Insert into identities
     else User does not exist
         Cell1->>DB: Insert into users
         Cell1->>DB: Insert into identities
@@ -377,7 +377,7 @@ sequenceDiagram
     Cell1->>DB: Lookup user by email or identity in the `identities` table
     alt User exists without linked Google identity
         Cell1->>DB: Get user from the users table
-        Cell1->>DB: Link user to Google indentity - Insert into identities
+        Cell1->>DB: Link user to Google identity - Insert into identities
     else User does not exist
         Cell1->>DB: Insert into users
         Cell1->>DB: Insert into identities
