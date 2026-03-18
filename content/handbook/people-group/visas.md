@@ -77,7 +77,7 @@ You can expense (for approved GitLab/company events):
 You can *not* expense relocation costs or costs related to visas for work authorization.
 
 Please note, that GitLab is only able to cover the costs of one VISA attempt. If your VISA request is rejected, team members are free to re-submit at their discretion and any additional costs will be need to be covered by the team member.
-Please refer to the [Global Travel and Expense Policy Handbook Page](/handbook/finance/expenses/#visaspermitscovid-tests) for more information regarding the reimbursement.
+Please refer to the [Global Travel and Expense Policy Handbook Page](https://internal.gitlab.com/handbook/finance/expenses/#visaspermitscovid-tests) for more information regarding the reimbursement.
 
 ### Arranging a visa for travel
 

@@ -124,7 +124,7 @@ Business travel reimbursement at government rates.
 <summary>Mileage Details</summary>
 
 - Current rates: [Belgian Government Portal](https://bosa.belgium.be/nl/news/het-staatsblad-kilometervergoeding-7)
-- Follows GitLab's [mileage & mileage rates policies](/handbook/finance/expenses/#how-mileage-rates-are-based)
+- Follows GitLab's [mileage & mileage rates policies](https://internal.gitlab.com/handbook/finance/expenses/#how-mileage-rates-are-based)
 
 </details>
 

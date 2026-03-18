@@ -141,13 +141,13 @@ All team members and volunteer activities must adhere to the [GitLab Philanthrop
 
 If volunteering in person, team members may incur some expenses. Team members can expense up to a total of $25 per volunteer event for expenses incurred that meet the allowed for reimbursement criteria. All expenses should be submitted in Navan using the "GiveLab" classification. Please note that GitLab does not allow team members to travel to in-person volunteer events. All in-person volunteering should be local to the team member.
 
-As with all [company expenses](/handbook/finance/expenses/#1-policy), team members must be thoughtful in spending the company's money and use best judgment to ensure that all expenses are deemed "ordinary and necessary." Team members should follow all [team member expense responsibilities](/handbook/finance/expenses/#2-responsibilities).
+As with all [company expenses](https://internal.gitlab.com/handbook/finance/expenses/#1-policy), team members must be thoughtful in spending the company's money and use best judgment to ensure that all expenses are deemed "ordinary and necessary." Team members should follow all [team member expense responsibilities](https://internal.gitlab.com/handbook/finance/expenses/#2-responsibilities).
 
 Expenses allowed for reimbursement (for in-person volunteer events):
 
-* Local travel only - [mileage](/handbook/finance/expenses/#mileage), [train](/handbook/finance/expenses/#train), [taxi/rideshares](/handbook/finance/expenses/#transportationparking). Must follow and comply with the current limits of our Expense Policy. Code under their individual travel category and use the "GiveLab" classification in Navan
-* [Parking](/handbook/finance/expenses/#transportationparking) for the event. Must follow and comply with the current limits of our Expense Policy. Please use the "GiveLab" classification in Navan
-* [Meal](/handbook/finance/expenses/#meals-company-provided-while-traveling) during the event. Must follow and comply with the current limits of our Expense Policy. Code under Travel-Meals for Myself and use the "GiveLab" classification in Navan
+* Local travel only - [mileage](https://internal.gitlab.com/handbook/finance/expenses/#mileage), [train](https://internal.gitlab.com/handbook/finance/expenses/#train), [taxi/rideshares](https://internal.gitlab.com/handbook/finance/expenses/#transportationparkingfuel). Must follow and comply with the current limits of our Expense Policy. Code under their individual travel category and use the "GiveLab" classification in Navan
+* [Parking](https://internal.gitlab.com/handbook/finance/expenses/#transportationparkingfuel) for the event. Must follow and comply with the current limits of our Expense Policy. Please use the "GiveLab" classification in Navan
+* [Meal](https://internal.gitlab.com/handbook/finance/expenses/#meals-company-provided-while-traveling) during the event. Must follow and comply with the current limits of our Expense Policy. Code under Travel-Meals for Myself and use the "GiveLab" classification in Navan
 
 Expenses not allowed for reimbursement:
 

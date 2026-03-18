@@ -24,7 +24,7 @@ Questions? Ask your [rotation leader](/handbook/engineering/devops/oncall/rotati
 
 ## Expense Mobile Phone Services
 
-Yes, being on-call for Tier 2 is considered **vital to position**, refer to the [expenses page](/handbook/finance/expenses/#phone-service) for more details.
+Yes, being on-call for Tier 2 is considered **vital to position**, refer to the [expenses page](https://internal.gitlab.com/handbook/finance/expenses/#phone-service) for more details.
 
 ### Related Pages
 

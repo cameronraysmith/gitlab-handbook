@@ -56,7 +56,7 @@ The Director, Enterprise Applications (Lead to Cash) is outlined in the [Job Lev
 - [Equity Compensation & Employee Stock Purchase Plan](/handbook/total-rewards/stock-options/)
 - [Growth and Development Fund](/handbook/people-group/learning-and-development/growth-and-development/)
 - [Parental leave](https://about.gitlab.com/handbook/total-rewards/benefits/general-and-entity-benefits/#parental-leave)
-- [Home office](/handbook/finance/expenses/#equipment) support
+- [Home office](https://internal.gitlab.com/handbook/finance/expenses/#equipment) support
 
 Please note that we welcome interest from candidates with varying levels of experience; many successful candidates do not meet every single requirement. Additionally, studies have shown that people from [underrepresented groups](https://about.gitlab.com/company/culture/inclusion/#examples-of-select-underrepresented-groups) are less likely to apply to a job unless they meet every single qualification. If you're excited about this role, please apply and allow our recruiters to assess your application.
 

@@ -462,7 +462,7 @@ Please refer to GitLab's [Expense Policy](../expenses/) for further details.
     - This will feed into NetSuite to show the bill as fully paid as well.
 1. Team memebers in a country paid through PEO will also receive expense reimbursement through their same payroll PEO payments each month.
     - **Please Note:**  The timing of reimbursement can vary if you are being reimbursed directly from payroll, CXC, SafeGuard, Global PEO, Remote and/or iiPay.
-    - More information on the timing of payouts can be found [here](/handbook/finance/expenses/#44-reimbursement-payout-timelines)
+    - More information on the timing of payouts can be found [here](https://internal.gitlab.com/handbook/finance/expenses/#44-reimbursement-payout-timelines)
 1. All non-US GitLab entities will be reimbursed through their respective payroll provider or paid directly through GitLab's Accounts Payable (AP) department with the normal weekly payment run.
     - Expense report must have been "final approved" no later than EOD Tuesday of that same week.
     - Any report "final approved" on Wednesday to Friday of that week will be reimbursed the following week.
@@ -477,7 +477,7 @@ Please refer to GitLab's [Expense Policy](../expenses/) for further details.
     - Only after a team member onboards themselves in Tipalti will payments be issued. Payee profile will show as "Payable".
     - Any team memebers hired after 2019-11-01 will be sent onboarding requests upon hire and/or upon first submission of an expense report.
 
-**Further details on the Expense reimbursement process can be found [here](/handbook/finance/expenses/#4-procedures)**
+**Further details on the Expense reimbursement process can be found [here](https://internal.gitlab.com/handbook/finance/expenses/#4-procedures)**
 
 #### Accounts Payable Analyst Performance Indicators - Expenses
 

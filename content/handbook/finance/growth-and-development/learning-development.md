@@ -4,7 +4,7 @@ title: Finance Learning and Development
 
 Welcome to Learning and Development for the Finance Department at GitLab! The resources in this page are meant to support team members to expand their knowledge and skills. This page compiles content that spans soft and hard skills in different formats. Everybody is welcome to contribute to this page with content they have found useful/interesting that might benefit other team members.
 
-The content can be mostly accessed through GitLab Learn but any content requiring payment [can be reimbursed following the GitLab reimbursement policies](/handbook/finance/expenses/#trainingtuition).
+The content can be mostly accessed through GitLab Learn but any content requiring payment [can be reimbursed following the GitLab reimbursement policies](https://internal.gitlab.com/handbook/finance/expenses/#trainingtuition).
 
 GitLab is committed to providing the time needed for in-depth learning too as part of your working time. You are encouraged to ask your manager to help you carve out time for Learning and Development.
 

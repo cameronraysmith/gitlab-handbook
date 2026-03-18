@@ -47,7 +47,7 @@ Note that everyone's needs are different, so consider the following as a list of
 - Show them the GitLab [architecture diagrams](/handbook/customer-success/professional-services-engineering/workflows/artifacts/arch-diagram/)
 - Show them some product or [support-team-meta](https://gitlab.com/gitlab-com/support/support-team-meta) issues and clarify that they can contribute to anything
 - Remind them they can get reimbursed for any books or training, and show them the [Spending Company Money](/handbook/finance/spending-company-money/) page. If it's expensive, talk to their manager first.
-- Remind them of their office equipment stipend, and show them the [expensing equipment handbook page](/handbook/finance/expenses/#equipment)
+- Remind them of their office equipment stipend, and show them the [expensing equipment handbook page](https://internal.gitlab.com/handbook/finance/expenses/#equipment)
 - Explain how to use the stipend and how to submit an expense in [Navan](/handbook/business-technology/enterprise-applications/guides/navan-expense-guide/)
 - Show them our [Testing Environments](/handbook/support/workflows/test_env), and introduce them to GitLab Sandbox Cloud for GCP
 - Encourage them to create MRs for the handbook or docs if they see something that needs to be updated.
