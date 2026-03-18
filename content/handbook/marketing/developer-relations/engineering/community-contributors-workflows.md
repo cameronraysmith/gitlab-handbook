@@ -156,7 +156,10 @@ Adding a new corporate group under this namespace is as follows:
         1. Permissions - Group mentions are disabled
         1. Wiki - Group-level wiki is disabled
         1. Roles allowed to create projects - `No one`
+        1. Roles allowed to create subgroups - `Owner`
+        1. Customer relations is enabled - disabled
         1. Membership - Users can request access (disabled)
+        1. GitLab Duo availability - `Always off`
 1. Add the user account of the Organization's designated user manager(s) to the group as `Owner`. (under Subgroup information > Members)
 1. Remove your user account as a direct member of the subgroup. (Under Group owners, filter for `Membership = Direct`, click the 'kebab menu', select 'Leave Group')
 
