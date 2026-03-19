@@ -109,7 +109,7 @@ Required labels need to be applied to enable prioritization and reporting and me
 | **Severity** | `severity::1`, `severity::2`, `severity::3`, `severity::4` | Aligns with GitLab standard severity framework. Use either priority/severity labels OR risk rating labels, not both |
 | **Risk Rating** | `RiskRating::Critical`, `RiskRating::High`,`RiskRating::Moderate`,`RiskRating::Low`| Alternative to severity and priority to rate risks|
 | **Risk Treatment** | `risk-treatment::remediate`, `risk-treatment::accept` | Indicates whether risk will be remediated or formally accepted |
-| **STORM Risk** | `STORM RISK:#` | To enable risk mapping reporting |
+| **STORM Risk** | `STORM RISK:#` | To enable risk mapping reporting - use the issue number from the appropriate item [here](https://gitlab.com/gitlab-com/gl-security/security-assurance/security-risk-team/storm-risk-register/-/work_items/views/1008054) |
 | **Finding Coordinator** | `FindingCoordinator::@team member` | To identify the coordinator responsible for monitoring the finding through the USRM process |
 
 #### Optional Labels
