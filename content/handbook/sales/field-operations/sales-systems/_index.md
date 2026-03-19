@@ -18,7 +18,6 @@ CRM Systems exists to support the GitLab field organization by providing reliabl
 - **Andie Wheeler - IT Enterprise Applications Administrator** GitLab handle:[alwheel](https://gitlab.com/alwheel) Slack handle: @Andie Wheeler
 - **Brett Latham - Senior Business Systems Administrator** GitLab handle: [Dlatham](https://gitlab.com/Dlatham) Slack handle: @Brett Latham
 - **Mohamed Hussain - Business Systems Administrator** GitLab handle: [Moh.hussain](https://gitlab.com/Moh.hussain) Slack handle: @Mohamed Hussain
-- **Neha Sharma - IT Enterprise Applications Administrator** GitLab handle: [nksharma2](https://gitlab.com/nksharma2) Slack handle: @Neha Sharma
 - **Pooja Chowdary Nayidi - IT Enterprise Applications Administrator** GitLab handle: [pnayidi](https://gitlab.com/pnayidi) Slack handle: @Pooja Chowdary Nayidi
 - **Christian Böhme - IT Enterprise Applications Engineer** GitLab handle: [chrisboehme](https://gitlab.com/chrisboehme) Slack handle: @Christian Böhme
 - **Deepak Kumar - IT Enterprise Applications Engineer** GitLab handle: [dkumarGitlab](https://gitlab.com/dkumarGitlab) Slack handle: @Deepak Kumar
@@ -117,7 +116,26 @@ This list is an example that pertains to common GitLab changes. Further types ca
 | **Email & Communication** | Email Templates<br>Email Alerts<br>Letterheads |
 | **Other Metadata** | Custom Labels<br>Static Resources<br>Quick Actions<br>Global Value Sets |
 
-### Process Requirements
+### Weekly Release Process
+
+Every week, the Salesforce Release Management Team will work to release all nominated issues on **Wednesdays**. All issues must have complete sign-offs and approvals by EOD Monday to be eligible for that Wednesday's release.
+
+| Rule | Detail |
+|---|---|
+| Hard Cutoff | All issues must be added to the Weekly Deploy by EOD Monday. |
+| Approval Requirement | All sign-offs must be complete and all MRs must be reviewed and approved before submission. |
+| RM Removal Right | Unapproved or partially approved issues will be removed from the list and relevant DRIs will be notified. |
+| Post-Cutoff Submissions | Issues added after EOD Monday require IT Director-level approval. |
+
+**What if an issue misses the cutoff, or is urgent/an emergency?**
+
+Issues submitted after EOD Monday will require **IT Director-level approval** before they can proceed.
+
+**What if I add an issue that is only partially approved?**
+
+The Release Team will remove it from the release list and add it as a comment. The responsible DRI will be tagged and notified that the issue will not move forward that week.
+
+### Release Process Requirements
 
 #### Deployment Tool
 
@@ -255,9 +273,9 @@ Persuant with GitLab's [best practices for password security](/handbook/security
 
 |Pre-Refresh step|Owner|To be completed by|Environments|Action steps|
 |-----|-----|-----|-----|-----|
-|Date Alignment|Systems|Systems|Developer, Test1, Test2|Align the date of the refresh within the team|
-|Date Publicization|Systems|@ana-moreno|Developer, Test1, Test2|Publicize the date of the refresh ahead of time so affected business stakeholders are aware and ready for post-refresh date steps.|
-|Sandbox Access Group Access|@ana-moreno|@ana-moreno (or User Management)||Review recent login access to relevant sandbox and add any missing or new users to relevant Sandbox Access group.|
+|Date Alignment|Systems|Systems|Developer, Test1, GTLBUAT|Align the date of the refresh within the team|
+|Date Publicization|Systems| Salesforce Release Mgmt|Developer, Test1, GTLBUAT|Publicize the date of the refresh ahead of time so affected business stakeholders are aware and ready for post-refresh date steps.|
+|Sandbox Access Group Access|Salesforce Release Mgmt|Salesforce Release Mgmt||Review recent login access to relevant sandbox and add any missing or new users to relevant Sandbox Access group.|
 |Disable Marketo sync|Marketing Operations|Marketing Operations|Test1|Contact MOPs to disable the SFDC sync (before refresh).|
 
 ##### Post-Refresh Steps
@@ -390,11 +408,10 @@ Salesforce CRM System Owners should provide the signoff. The signoff matrix is a
 | Main Approver                                         | Backup Approver                                                       |
 |-------------------------------------------------------|-----------------------------------------------------------------------|
 | Thiru Subramanian - Manager, CRM Systems              | Nishanth Sekhar - Director, Enterprise Applications (Lead to Cash)    |
-| Kiran Chinthapalli - Director, CRM Systems            | Raul Pavon - Director Enterprise architecture and Applications        |
-|                                                       | Monali Bhide - Manager, IT Enterprise Applications Engineering        |
+| Kiran Chinthapalli - Director, CRM Systems            | Monali Bhide - Manager, IT Enterprise Applications Engineering        |
 |                                                       | Pratik Gupta - Manager, IT Enterprise Applications Engineering        |
 
-#### [Systems DRI] Add the correct `SalesSystems::Deployed - #` GitLab Label
+#### [Change Implementor] Add the correct `entapps-RM::[deployment type]` GitLab Label
 
 Once the issue has been deployed, the issue should be tagged with one of the following deploy label following the [SDLC - Software Development Life Cycle](/handbook/sales/field-operations/sales-systems/#salesforcecom-change-management-processes-and-sdlc-software-development-life-cycle) by the sales systems team member assigned to the issue
 
@@ -402,7 +419,7 @@ Once the issue has been deployed, the issue should be tagged with one of the fol
 - entapps-RM manual-deployment
 - entapps-RM deployed-via-metadata-api
 
-#### [Systems DRI] Screenshot of Completed Change Set Attached and MR Attached (if Code)
+#### [Change Implementor] Screenshot of Completed Change Set Attached and MR Attached (if Code)
 
 If the issue ended up in label `entapps-RM deployed-via-metadata-api`, the systems member assigned to the issue should add the screenshot of the change set
 
