@@ -108,6 +108,17 @@ So spoofing in the Kubernetes Agent example might manifest in one `agentk` being
 
 Make sure to think a bit out of the box: a certain feature might work well on `GitLab.com` but cause trouble and outages in some self-managed environment which is set up quite differently than our SaaS platform. This can be a threat as well and it's caused due to some environmental change for our feature. This in conclusion means that we should always consider the environment our feature is being used in. That environment might change over time or in different deployment scenarios, and it might not always be friendly and trusted in the first place.
 
+### Consider Trust and Safety threats
+
+Features or products that introduce or expand access to free resources — compute minutes, storage, trial extensions, rate limit increases, or any form of quota allocation — carry an inherent abuse surface. Bad actors actively probe for ways to acquire resources at scale without paying. When the feature being reviewed touches any of the following, consider whether it could be abused for resource acquisition, cost avoidance, or platform manipulation:
+
+- Free tier limits or trial eligibility logic
+- CI/CD pipeline resources (compute minutes, runners, parallel jobs)
+- DAP feature flows that could allow AI token or LLM quota abuse (e.g. proxying or redirecting allocated inference credits to third-party or unintended LLM usage)
+- Invitation or referral mechanisms with resource side-effects
+
+If you identify potential for abuse in any of these areas, loop in the Trust and Safety team early. Reach out via `#abuse` on Slack or tag `@gitlab-com/gl-security/security-operations/trust-and-safety` in your issue or MR. They can assess the abuse risk, work on detection signals, and coordinate a post-launch plan if required.
+
 ## What's next?
 
 Once the initial steps have been done and we have a first set of well thought out threats we can now use this list during development of our feature to mitigate what we've deemed to be the threats and worst case scenarios.
