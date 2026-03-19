@@ -74,12 +74,12 @@ For this section of the course, we will use a template with prepopulated code to
 
     ```yml
     stages:
-        - test
+      - test
 
     include:
       - component: ilt.gitlabtraining.cloud/components/sast/sast@~latest
-          inputs:
-            excluded_paths: venv/
+        inputs:
+          excluded_paths: venv/
     ```
 
 1. Click the **Commit changes** button, and add an appropriate commit message (e.g `Add SAST template to .gitlab-ci.yml`).
@@ -118,13 +118,13 @@ To provide more thorough scanning and vulnerability detection, we will opt to en
 
     ```yml
     stages:
-    - test
+      - test
 
     include:
       - component: ilt.gitlabtraining.cloud/components/sast/sast@~latest
-      inputs:
-        excluded_paths: venv/
-        run_advanced_sast: true
+        inputs:
+          excluded_paths: venv/
+          run_advanced_sast: true
     ```
 
 1. Click **Commit changes**
@@ -155,11 +155,11 @@ The Secret Detection job belongs to the **test** stage by default. Since your `.
 
     ```yml
     include:
-    - component: ilt.gitlabtraining.cloud/components/sast/sast@~latest
-      inputs:
-        excluded_paths: venv/
-        run_advanced_sast: true
-    - component: ilt.gitlabtraining.cloud/components/secret-detection/secret-detection@~latest
+      - component: ilt.gitlabtraining.cloud/components/sast/sast@~latest
+        inputs:
+          excluded_paths: venv/
+          run_advanced_sast: true
+      - component: ilt.gitlabtraining.cloud/components/secret-detection/secret-detection@~latest
     ```
 
     > It is also possible to configure Secret Detection through the GitLab UI by navigating to **Secure > Security configuration** and clicking the **Configure Secret Detection** button. We will be configuring it by editing the `.gitlab-ci.yml` file for this lab to help you learn more about how it works under the hood.
@@ -180,7 +180,7 @@ The Secret Detection job belongs to the **test** stage by default. Since your `.
 
     ```yml
     stages:
-        - test
+      - test
 
     include:
       - component: ilt.gitlabtraining.cloud/components/sast/sast@~latest
