@@ -39,7 +39,11 @@ Every issue that comes in during a Data Platform Team member's triage week must 
    - If an issue is not urgent. Triager unassigns themselves and issue has been placed in the backlog.
    - If an issue is urgent. Triager aligns with a team member on assignment or assigns to Director Data Platform.
 
-**Note on blocked issues**: If issues remain blocked for an extended period of time (several weeks) and there is no activity from stakeholder, consider closing the issue.
+**Ownership continuity**: Any `workflow::1 - triage & validation` issues open during your triage week **remain assigned to you until resolved**, even if your triage week ends before they're complete. This preserves context and avoids unnecessary handoffs.
+
+- **Exceptions:** blocked issues, capacity constraints, domain expertise gaps requiring delegation, or issues opened after the triager's final business hours of their triage week (these fall to the incoming triager).
+
+**Note on blocked issues**: Blocked issues are an exception to ownership continuity. If an issue has been blocked for more than **five business days** with insufficient information to proceed, unassign yourself and relabel it to `workflow::blocked` so it drops off the triage board. Notify the stakeholder that when they provide the needed information, they should relabel it as `workflow::1 - triage & validation` for the next triager to pick up. If there is no stakeholder activity for two weeks+, consider closing the issue.
 
 ```mermaid
 flowchart TD
