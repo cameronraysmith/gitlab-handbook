@@ -216,7 +216,17 @@ from the following list for the number of first responses:
 | SaaS Accounts | 20 tickets  |
 | L&R           | 15 tickets |
 
-The goal is to ensure fair distribution of tickets across the team. Intermediate and senior engineers excluding those in core L&R and Associate SE roles are expected to develop as well-rounded contributors by consistently working on a balanced mix of SM, SaaS, and Dedicated tickets. These expectations are informed by overall ticket volume, team size, and an average PTO rate of 15%. We continuously monitor ticket volume and staffing levels to ensure these guidelines remain accurate and appropriate. For further details please review the [Support Engineer Performance Indicators FY26 issue](https://gitlab.com/gitlab-com/support/support-team-meta/-/issues/6635#note_2498022715).
+These goals represent the average number of new tickets you should provide a first substantive response to each week for the ticket types that apply to your role. The intent is to ensure a fair distribution of tickets across the team, while still allowing for variation week‑to‑week based on workload, escalations, and project work. Intermediate and senior engineers, excluding those in core L&R and Associate SE roles, are expected to develop as well‑rounded contributors by consistently working on a balanced mix of Self‑managed, SaaS, and Dedicated tickets.
+These assigned ticket baselines are one of the two primary ticket‑related baselines for Support Engineers. The second is Median Time to Resolve (TTR/MTTR) with ticket‑type specific targets:
+
+- Median TTR – Self‑Managed: target 141 hours
+- Median TTR – SaaS: target 76 hours
+- Median TTR – SaaS Account: target 25 hours
+- Median TTR – L&R: target 7 hours
+
+These expectations are informed by overall ticket volume, team size, and an average PTO rate of 15%. We continuously monitor ticket volume, staffing levels, and performance indicators to ensure these guidelines remain accurate and appropriate. For further details, including how these baselines are used in performance indicators and dashboards, please review the Support Engineer Performance Indicators FY26 work item, the [Support Engineer Performance Indicators FY26 issue](https://gitlab.com/gitlab-com/support/support-team-meta/-/issues/6635#note_2498022715) and the [Median TTR dashboard](https://gitlab.zendesk.com/explore/studio#/dashboards/5CB98A840DDD3FFF1A274944BCC070229D377C1D23901AF90988FBD0CA79C706).
+
+**Please Note:** EMEA Support Engineers should follow the [Shift Chair](/handbook/support/workflows/team/shift_chair/) workflow when selecting tickets.
 
 #### What if I can't meet baseline?
 
