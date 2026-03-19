@@ -68,7 +68,7 @@ Please note that the DoD may be different for sprints vs. releases, meaning inte
 * User Story Acceptance Criteria defined
 * User Story dependencies identified
 * User Story sized by Development Team
-* Scrum Team accepts User Experience artefacts
+* Scrum Team accepts User Experience artifacts
 * Performance criteria identified, where appropriate
 * Scalability criteria identified, where appropriate
 * Security criteria identified, where appropriate

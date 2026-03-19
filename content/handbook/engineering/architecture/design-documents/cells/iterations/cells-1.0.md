@@ -543,7 +543,7 @@ Details:
 
     Existing customers could still be migrated onto a Cells 1.0, but it would require to use import/export
     features similar to how we migrate customers from GitLab.com to Dedicated. As a result, not all information
-    would be migrated. For example, the current project import/export does neither migrate CI traces, nor job artefacts.
+    would be migrated. For example, the current project import/export does neither migrate CI traces, nor job artifacts.
 
 1. Is secret-based routing a problem?
 

@@ -8,7 +8,7 @@ This is a collection of best practices collected from working with customers on 
 
 | Topics | Description |
 | ----- | --------- |
-| [1. Elasticsearch - Advanced Search](#advanced-search-with-elasticsearch) | Enabling Elasticsearch for faster and more accurate searching of artefacts in GitLab |
+| [1. Elasticsearch - Advanced Search](#advanced-search-with-elasticsearch) | Enabling Elasticsearch for faster and more accurate searching of artifacts in GitLab |
 
 ## Advanced Search with Elasticsearch
 
