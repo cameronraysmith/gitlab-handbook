@@ -1,8 +1,6 @@
 ---
 title: "GitLab for Open Source Program"
 description: "Learn about the GitLab for Open Source Program and other open source programs from GitLab's Developer Relations team"
-aliases:
-  - /handbook/marketing/developer-relations/strategy-programs/open-source-program/
 ---
 
 GitLab's open source program is part of the [Developer Relations team](/handbook/marketing/developer-relations/). It consists of:

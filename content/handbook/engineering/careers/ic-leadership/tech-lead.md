@@ -1,7 +1,5 @@
 ---
 title: "Tech Lead at GitLab"
-aliases:
-  - /handbook/engineering/ic-leadership/tech-lead/
 ---
 
 ## Tech Lead at GitLab

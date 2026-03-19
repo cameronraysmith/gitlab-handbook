@@ -1,8 +1,6 @@
 ---
 title: "Engineering Management Project Management"
 description: "Project Management information and process to follow for Engineering Managers at GitLab."
-aliases:
-  - /handbook/engineering/management/project-management/
 ---
 
 [Product](/handbook/product/) is responsible for guiding the direction of our

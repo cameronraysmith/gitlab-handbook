@@ -1,9 +1,6 @@
 ---
 title: "Developer Relations Engineering Team"
 description: "Developer Relations Engineering Team"
-aliases:
-  - /handbook/marketing/developer-relations/contributor-success/
-  - /handbook/marketing/developer-relations/devrel-engineering/
 ---
 
 ## Common Links

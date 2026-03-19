@@ -1,8 +1,6 @@
 ---
 title: "Workflows for working with community contributions"
 description: All processes that DevRel Engineering work with
-aliases:
-  - /handbook/marketing/developer-relations/contributor-success/community-contributors-workflows/
 ---
 
 ## Workflows

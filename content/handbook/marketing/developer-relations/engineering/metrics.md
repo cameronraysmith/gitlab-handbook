@@ -1,8 +1,6 @@
 ---
 title: "Metrics & Tableau Dashboards"
 description: Learn about the dashboards that are used in community-related dashboards!
-aliases:
-  - /handbook/marketing/developer-relations/contributor-success/metrics/
 ---
 
 ### Dashboards we use

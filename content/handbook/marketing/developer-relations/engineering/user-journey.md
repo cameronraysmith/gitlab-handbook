@@ -1,8 +1,6 @@
 ---
 title: "DevRel Engineering Team - Code Contributor User Journey"
 description: "Code Contributor User Journey"
-aliases:
-  - /handbook/marketing/developer-relations/contributor-success/user-journey/
 ---
 
 ## Journey Map

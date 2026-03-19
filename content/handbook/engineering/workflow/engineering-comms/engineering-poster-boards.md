@@ -1,7 +1,5 @@
 ---
 title: Engineering Poster Boards
-aliases:
-  - /handbook/engineering/workflow/engineering-comms/engineering-poster-boards/
 ---
 
 ## Background

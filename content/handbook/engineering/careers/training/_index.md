@@ -1,7 +1,5 @@
 ---
 title: Development Department Learning and Development
-aliases:
-  - /handbook/engineering/training/
 ---
 
 ## Resources

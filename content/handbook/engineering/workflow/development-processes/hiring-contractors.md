@@ -1,6 +1,4 @@
 ---
-aliases:
-  - /handbook/engineering/workflow/development-processes/hiring-contractors/
 title: "Hiring Contingent Workers - Development Department"
 description: "How the development department hires engineers as contingent workers"
 ---

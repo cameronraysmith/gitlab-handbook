@@ -1,8 +1,6 @@
 ---
 title: Community pairing sessions
 description: Information and guidelines about community pairing sessions
-aliases:
-  - /handbook/marketing/developer-relations/contributor-success/community-pairing-sessions/
 ---
 
 ---

@@ -1,7 +1,5 @@
 ---
 title: On-Call Processes and Policies - Tier 2
-aliases:
-  - /handbook/engineering/infrastructure-platforms/incident-management/tier2-escalations/
 ---
 
 Tier 2 Rotations refer to on-call rotations that respond to pages where a human makes a decision to page a team member for support.

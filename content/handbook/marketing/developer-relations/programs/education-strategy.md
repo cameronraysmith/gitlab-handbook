@@ -1,7 +1,5 @@
 ---
 title: "Education Growth Strategy"
-aliases:
-  - /handbook/marketing/developer-relations/strategy-programs/education-strategy/
 ---
 
 ## Education Growth Strategy

@@ -1,8 +1,6 @@
 ---
 title: "GitLab for Education Program"
 description: "Learn about the GitLab for Education program from GitLab's DevRel Programs team"
-aliases:
-  - /handbook/marketing/developer-relations/strategy-programs/education-program/
 ---
 
 ## Overview

@@ -1,7 +1,5 @@
 ---
 title: "Engineering IC Leadership"
-aliases:
-  - /handbook/engineering/ic-leadership/
 ---
 
 ## Engineering IC Leadership at GitLab: going beyond Senior level

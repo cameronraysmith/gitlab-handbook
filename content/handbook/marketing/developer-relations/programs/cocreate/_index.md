@@ -1,8 +1,6 @@
 ---
 title: "Co-Create Program"
 description: "Enable enterprise customers to contribute directly to GitLab through guided collaboration"
-aliases:
-  - /handbook/marketing/developer-relations/strategy-programs/cocreate/
 ---
 
 ## Overview

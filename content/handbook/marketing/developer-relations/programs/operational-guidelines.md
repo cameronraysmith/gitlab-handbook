@@ -1,7 +1,5 @@
 ---
 title: "DevRel Programs Operational Guidelines"
-aliases:
-  - /handbook/marketing/developer-relations/strategy-programs/operational-guidelines/
 ---
 
 These operational guidelines define how the Developer Relations Programs team operates, collaborates, and executes our work. They provide the structural foundation and shared processes that enable us to deliver consistent, high-quality programs for the Education, Open Source, and Contributors ecosystems. We cultivate a deep understanding of our own product by using GitLab to manage our planning, collaboration, and execution.

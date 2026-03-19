@@ -1,7 +1,5 @@
 ---
 title: "A Compatibility Guide for Corporate Contributors: Navigating Project License Requirements:"
-aliases:
-  - /handbook/marketing/developer-relations/strategy-programs/cocreate/license-compatibility-guide/
 ---
 
 ## Understanding Contribution License Agreements at a Glance

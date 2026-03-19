@@ -1,7 +1,5 @@
 ---
 title: "Change Management"
-aliases:
-  - /handbook/engineering/infrastructure-platforms/change-management.md
 ---
 
 ## Purpose

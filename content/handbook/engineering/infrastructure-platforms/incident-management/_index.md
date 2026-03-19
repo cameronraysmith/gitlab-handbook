@@ -1,7 +1,5 @@
 ---
 title: Incident Management
-aliases:
-  - /handbook/engineering/incident-management/
 ---
 
 {{% alert color="warning" %}}

@@ -1,7 +1,5 @@
 ---
 title: "Innovation at GitLab"
-aliases:
-  - /handbook/engineering/engineering-innovation/
 ---
 
 This guide serves as a comprehensive handbook for GitLab team members (engineers, product managers, and designers) who want to create innovations (proofs-of-concept) and share them internally—and eventually, with the public—in a transparent and collaborative way.

@@ -1,9 +1,6 @@
 ---
 title: "Developer Relations Programs"
 description: "The Developer Relations Programs team is part of Developer Relations at GitLab"
-aliases:
-  - /handbook/marketing/developer-relations/strategy-programs/
-  - /handbook/marketing/developer-relations/devrel-programs/
 ---
 
 ## About Developer Relations Programs

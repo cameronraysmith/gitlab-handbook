@@ -1,7 +1,5 @@
 ---
 title: "Engineering Management"
-aliases:
-  - /handbook/engineering/management/
 ---
 
 ## How Engineering Management Works at GitLab

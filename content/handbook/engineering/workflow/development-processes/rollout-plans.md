@@ -1,6 +1,4 @@
 ---
-aliases:
-  - /handbook/engineering/workflow/development-processes/rollout-plans/
 title: Rollout Plan Process for Development
 ---
 
