@@ -25,7 +25,7 @@ The practice events provide an opportunity to practice the activities and proces
 - a **note taker** (another manager or senior engineer) will take notes of any learnings, improvements or gaps in documentation or process identified during the event
 - the rostered  **CMOC** will participate as though it were a live incident (but without the pressure of an actual incident or busy incident room!)
 
-### Practice event tools, artefacts, references
+### Practice event tools, artifacts, references
 
 - Practice event [Issue template](https://gitlab.com/gitlab-com/support/support-team-meta/-/blob/master/.gitlab/issue_templates/CMOC%20Practice%20Event.md)
 - Practice Environment for status.io - [status.io test](https://app.status.io/statuspage/5b36dc6502d06804c08349f7)

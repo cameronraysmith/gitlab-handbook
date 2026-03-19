@@ -36,7 +36,7 @@ An topic to highlight a certain value should include the following:
 1. Why is this valuable to a customer?
 
 2. What are the details of the best practice? (E.g. how to setup, how to configure)
-    a. Do not replicate existing artefacts from the documentation but provide links on where to best find them
+    a. Do not replicate existing artifacts from the documentation but provide links on where to best find them
 
 3. Any demo videos or links that might help an SA prepare for a meeting more efficiently
 

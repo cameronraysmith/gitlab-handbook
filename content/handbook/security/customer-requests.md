@@ -15,7 +15,7 @@ This applies to all paying GitLab.com SaaS customers on [Premium or Ultimate](ht
 
 ## Who is involved in this process?
 
-Customer Success Managers (CSMs) and GitLab Support are our customers' main contacts at GitLab. These teams will ensure that the communication with the customer takes place as efficiently as possible, will provide status updates regarding the log request, and ultimately hand out any artefacts that might result from the request to the customer.
+Customer Success Managers (CSMs) and GitLab Support are our customers' main contacts at GitLab. These teams will ensure that the communication with the customer takes place as efficiently as possible, will provide status updates regarding the log request, and ultimately hand out any artifacts that might result from the request to the customer.
 
 GitLab Support handles non-complex application log requests that are within a 7-day time window from the time of the request, and which don't disclose
 Personal Data, such as user names and IP addresses.
@@ -31,8 +31,8 @@ GitLab's Security Incident Response Team handles complex, extensive requests acc
 1. GitLab Support or CSM verifies that the requesting customer complies with our [conditions and requirements](#conditions-and-requirements) for the request.
 1. The relevant team (either GitLab Support or GitLab Security) starts working on the case, depending on the type of requests. The issue is updated with every new finding.
 1. GitLab Support or CSM provides status updates to the customer based on the updates captured in the issue on a 12-hour/business day best-effort cadence.
-1. Once the requested artefacts (i.e. log entries) are collected, GitLab Security and GitLab Legal review them.
-1. Once reviewed and approved, GitLab Support or CSM [share the artefacts](/handbook/support/workflows/log_requests/#sending-logs-and-other-personal-data) with the requesting customer.
+1. Once the requested artifacts (i.e. log entries) are collected, GitLab Security and GitLab Legal review them.
+1. Once reviewed and approved, GitLab Support or CSM [share the artifacts](/handbook/support/workflows/log_requests/#sending-logs-and-other-personal-data) with the requesting customer.
 1. The team that performed the log-dive [creates an issue](https://gitlab.com/gitlab-org/gitlab/-/issues) with ~"Category:Audit Events" and ~"Enterprise Edition" labels to document the gap in [Audit Events](https://docs.gitlab.com/ee/administration/audit_event_reports.html) that forced the customer to request our assistance. This is to ensure that the missing functionality in the product is added in the future.
 
 ## Conditions and requirements
