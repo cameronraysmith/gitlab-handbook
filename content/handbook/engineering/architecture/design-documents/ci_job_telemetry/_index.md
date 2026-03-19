@@ -167,7 +167,7 @@ resilient to future changes.
 | **Trace ID** | A 128-bit identifier that groups all spans for a pipeline hierarchy. Deterministically derived from the **root** pipeline ID (see [trace context initialization](#multi-source-trace-coordination)). All jobs across parent and child pipelines share this value. |
 | **Job span** | A span representing a single job's execution lifecycle. In the root pipeline, job spans are root-level spans (no parent). In child pipelines, job spans are children of the trigger (bridge) job's span. In Phase 1, there is no explicit job span — the Runner's `job_execution` span serves this role. Phase 2 (Rails integration) introduces proper Rails-created job lifecycle spans. |
 | **Parent span ID** | The span ID passed to the Runner in the job payload (`span_parent_id`) so it can attach child spans under the correct job. **Phase 1**: Only present for child pipeline jobs — derived from the bridge job's database ID (`format('%016x', bridge.id)`). Absent for top-level pipeline jobs, where the Runner creates root-level spans. **Phase 2** (Rails integration): Will contain a Rails-generated span ID for all jobs. |
-| **`features.tracing`** | A unified object in the `/api/v4/jobs/request` response that combines feature negotiation, trace context, and endpoint configuration. Its presence signals that telemetry is enabled; it always contains `trace_id` (pipeline) and `otel_endpoints` (Collector URLs, max 2), and optionally `span_parent_id` (present only for child pipeline jobs in Phase 1). See [job payload changes](#job-payload-changes). |
+| **`features.tracing`** | A unified object in the `/api/v4/jobs/request` response that combines feature negotiation, trace context, and endpoint configuration. Its presence signals that telemetry is enabled; it always contains `trace_id` (pipeline) and `otel_endpoints` (array of endpoint objects with URL and optional auth configuration, max 2), and optionally `span_parent_id` (present only for child pipeline jobs in Phase 1). See [job payload changes](#job-payload-changes). |
 | **`ServiceName`** | The OTEL [service name](https://opentelemetry.io/docs/specs/semconv/resource/#service) resource attribute identifying the emitting component (for example, `gitlab-ci-runner`, `gitlab-ci-job-router`, `gitlab-ci-rails`). Used to filter and route spans into domain-specific Materialized Views. |
 | **Resource attributes** | OTLP resource-level key-value pairs describing the entity producing telemetry (for example, `ci.pipeline.id`, `ci.job.id`, `ci.project.id`, `ci.pipeline.source`). Stored in `otel_traces.ResourceAttributes`. Stable per TracerProvider instance — in this design, per job. |
 | **Span attributes** | OTLP span-level key-value pairs describing a specific operation (for example, cache key, artifact name, transfer bytes). Stored in `otel_traces.SpanAttributes` and denormalized into typed columns in `ci_job_telemetry_traces`. |
@@ -310,9 +310,10 @@ against a [Rails endpoint](#token-based-authentication-gateway) before forwardin
 **Direct push architecture**: Each component uses standard OTEL exporters to push telemetry
 directly to a single, well-known [OTEL Collector](#key-definitions) endpoint. A shared
 [Trace ID](#key-definitions) stitches all traces together across components. Rails sends the
-endpoint URL to the Runner in the [`features.tracing`](#job-payload-changes) job payload
-(`otel_endpoints`), so the feature works automatically for any runner without static
-configuration — enablement depends on runner version and namespace plan, not manual setup.
+endpoint configuration to the Runner in the [`features.tracing`](#job-payload-changes) job payload
+(`otel_endpoints` — an array of endpoint objects carrying URL and authentication details), so
+the feature works automatically for any runner without static configuration — enablement
+depends on runner version and namespace plan, not manual setup.
 
 - **Runner** (MVC): Pushes CI Function spans (prepare, pull_image, get_sources, etc.)
 - **Rails** (Phase 2, [Rails integration](#workstream-rails-integration) workstream): Pushes job lifecycle spans (`job_lifecycle`, `job_pending`, `job_running`) — prioritized because it covers bridge jobs and external jobs out-of-the-box, giving customers a more complete pipeline picture
@@ -1141,12 +1142,23 @@ The `/api/v4/jobs/request` response includes a unified `features.tracing` object
 CI job telemetry. This is the contract between Rails and Runner:
 
 ```json
-// Top-level pipeline job (no bridge parent):
+// Top-level pipeline job on GitLab.com hosted runner (GCE metadata auth):
 {
   "features": {
     "tracing": {
       "trace_id": "000000000000000000000000001e240a",
-      "otel_endpoints": ["https://otel-collector.gitlab.example.com:4318"]
+      "otel_endpoints": [
+        {
+          "url": "https://otel-collector.gitlab.example.com:4318",
+          "auth": {
+            "type": "http_bearer",
+            "http_bearer": {
+              "token_url": "http://metadata.google.internal/computeMetadata/v1/instance/service-accounts/default/identity?audience=ci-runner-traces",
+              "token_request_headers": { "Metadata-Flavor": "Google" }
+            }
+          }
+        }
+      ]
     }
   }
 }
@@ -1157,19 +1169,41 @@ CI job telemetry. This is the contract between Rails and Runner:
     "tracing": {
       "trace_id": "000000000000000000000000001e240a",
       "span_parent_id": "00000000001e3b66",
-      "otel_endpoints": ["https://otel-collector.gitlab.example.com:4318"]
+      "otel_endpoints": [
+        {
+          "url": "https://otel-collector.gitlab.example.com:4318",
+          "auth": {
+            "type": "http_bearer",
+            "http_bearer": {
+              "token_url": "http://metadata.google.internal/computeMetadata/v1/instance/service-accounts/default/identity?audience=ci-runner-traces",
+              "token_request_headers": { "Metadata-Flavor": "Google" }
+            }
+          }
+        }
+      ]
     }
   }
 }
 
-// Job with BYO OTLP destination (customer-configured):
+// Job with BYO OTLP destination (customer-configured, no auth on BYO endpoint):
 {
   "features": {
     "tracing": {
       "trace_id": "000000000000000000000000001e240a",
       "otel_endpoints": [
-        "https://otel-collector.gitlab.example.com:4318",
-        "https://otel.customer.example.com:4318"
+        {
+          "url": "https://otel-collector.gitlab.example.com:4318",
+          "auth": {
+            "type": "http_bearer",
+            "http_bearer": {
+              "token_url": "http://metadata.google.internal/computeMetadata/v1/instance/service-accounts/default/identity?audience=ci-runner-traces",
+              "token_request_headers": { "Metadata-Flavor": "Google" }
+            }
+          }
+        },
+        {
+          "url": "https://otel.customer.example.com:4318"
+        }
       ]
     }
   }
@@ -1180,20 +1214,53 @@ CI job telemetry. This is the contract between Rails and Runner:
 |-------|------|-------------|
 | `trace_id` | String (32-char hex) | The [Trace ID](#key-definitions) derived from the **root** pipeline ID. All jobs across the pipeline hierarchy (parent and child pipelines) share this value. |
 | `span_parent_id` | String (16-char hex), optional | **Phase 1**: Only present for child pipeline jobs — derived deterministically from the trigger (bridge) job's database ID (`format('%016x', bridge.id)`). For top-level pipeline jobs, this field is absent and the Runner creates root-level spans grouped by the shared `trace_id`. **Phase 2** (Rails integration workstream): Once Rails creates job lifecycle spans, this field will contain a proper Rails-generated span ID for all jobs. |
-| `otel_endpoints` | Array of String (URL), max 2 | OTEL Collector OTLP/HTTP endpoint URLs. The first entry is GitLab's Collector (from a Rails application setting). An optional second entry is a customer-configured BYO OTLP destination (set at the project or group level). The Runner configures one OTLP exporter per entry, exporting to all endpoints in parallel. No static runner-side endpoint configuration is needed. |
+| `otel_endpoints` | Array of Object, max 2 | OTEL Collector endpoint configurations. Each object contains a `url` (OTLP/HTTP endpoint URL) and an optional `auth` object. The first entry is GitLab's Collector (from a Rails application setting). An optional second entry is a customer-configured BYO OTLP destination (set at the project or group level). The Runner configures one OTLP exporter per entry, exporting to all endpoints in parallel. When `auth` is absent, the Runner exports without authentication. See [endpoint auth schema](#endpoint-auth-schema) for field details. |
 
 **Semantics:**
 
-- **Presence** of `features.tracing` signals that telemetry is enabled for the job.
-  When absent, the Runner skips all telemetry instrumentation.
-- **Enablement** is controlled by a project-level feature flag and a configured
-  OTEL Collector endpoint (Rails application setting). Both conditions must be true for
-  `features.tracing` to be included. The object does not carry sampling configuration
-  (sampling is handled entirely at the [OTEL Collector level](#sampling-strategy)).
+- **Presence** of `features.tracing` signals that telemetry is enabled **and sampled**
+  for the job's pipeline. When absent, the Runner skips all telemetry instrumentation.
+- **Enablement** is controlled by a project-level feature flag, a configured OTEL Collector
+  endpoint (Rails application setting), and a [sampling decision](#sampling-strategy) based
+  on a global sampling rate applied deterministically per root pipeline ID. All three
+  conditions must be true for `features.tracing` to be included. The object does not carry
+  sampling configuration because the sampling decision was already made by Rails.
 - **BYO OTLP destination**: Customers can configure an additional OTLP endpoint at
   the project or group level (CI/CD settings). When set, Rails appends it to
   `otel_endpoints` and the Runner exports to both GitLab's Collector and the customer's
-  endpoint in parallel. At most one BYO endpoint is supported (max 2 total).
+  endpoint in parallel. Each endpoint carries its own auth configuration. At most one
+  BYO endpoint is supported (max 2 total).
+
+#### Endpoint auth schema {#endpoint-auth-schema}
+
+Each entry in `otel_endpoints` is an object with the following fields:
+
+| Field | Type | Description |
+|-------|------|-------------|
+| `url` | String (URL) | OTLP/HTTP endpoint URL. Required. |
+| `auth` | Object, optional | Authentication configuration. When absent, the Runner exports without authentication. Contains a `type` discriminator and a type-specific sub-object with the same name. |
+| `auth.type` | String | Authentication type. Determines which sub-object contains the configuration. The Runner ignores endpoint entries with an unrecognized `auth.type`. |
+
+**Supported auth types:**
+
+| `type` value | Sub-object | Description |
+|-------------|------------|-------------|
+| `http_bearer` | `auth.http_bearer` | Runner fetches a token from a URL and attaches it as `Authorization: Bearer <token>` on OTLP requests. |
+
+Future auth types (not yet implemented):
+
+- `mtls` — client certificate authentication (for self-managed customers)
+
+**`http_bearer` fields:**
+
+| Field | Type | Description |
+|-------|------|-------------|
+| `token_url` | String (URL) | URL to fetch the bearer token from (GET request). For GCE hosted runners, this is the [instance metadata identity endpoint](https://cloud.google.com/compute/docs/instances/verifying-instance-identity#request_signature) with the appropriate `audience` parameter. |
+| `token_request_headers` | Object (String → String), optional | Additional HTTP headers to include in the token request. For GCE metadata, this is `{"Metadata-Flavor": "Google"}`. |
+
+The Runner caches the fetched token and refreshes it before expiry. Token fetch failures are
+handled gracefully — the Runner logs a warning and continues exporting without authentication
+(best-effort telemetry).
 
 ### GitLab Runner changes
 
@@ -1202,11 +1269,11 @@ Each component uses [LabKit](https://gitlab.com/gitlab-org/labkit) (GitLab's Go 
 which wraps the standard OTEL SDK) to push spans to the OTEL Collector.
 Key implementation points:
 
-1. **OTEL SDK exporter through LabKit**: Use [LabKit tracing](https://gitlab.com/gitlab-org/labkit/-/blob/master/tracing/initialization_options.go) to push spans to the OTEL Collector endpoint(s) as CI Functions complete. The endpoint URLs come from Rails in `features.tracing.otel_endpoints` — no static runner manager configuration is needed. The Runner configures one OTLP exporter per endpoint and exports in parallel. The Observability team is [integrating an OTel collector directly into LabKit](https://gitlab.com/gitlab-org/labkit/-/merge_requests/280), which will provide sensible defaults on sampling and batching out of the box.
+1. **OTEL SDK exporter through LabKit**: Use [LabKit tracing](https://gitlab.com/gitlab-org/labkit/-/blob/master/tracing/initialization_options.go) to push spans to the OTEL Collector endpoint(s) as CI Functions complete. The endpoint configuration (URL and auth) comes from Rails in `features.tracing.otel_endpoints` — no static runner manager configuration is needed. The Runner configures one OTLP exporter per endpoint object, applying the specified [authentication](#endpoint-auth-schema) (for example, fetching a bearer token for `http_bearer` auth), and exports to all endpoints in parallel. The Observability team is [integrating an OTel collector directly into LabKit](https://gitlab.com/gitlab-org/labkit/-/merge_requests/280), which will provide sensible defaults on sampling and batching out of the box.
 1. **Timing collection**: Runner already tracks section start/end for trace log output; extend this to stream structured span data. The trace context (`trace_id`, `span_id`) enables future [correlation with CI job logs](#ci-job-log-correlation).
 1. **Metadata enrichment**: Add relevant context (image names, cache keys, Git parameters) from the job configuration
 1. **Graceful degradation**: Telemetry is best-effort and never affects job outcome. See [Failure handling](#failure-handling) for details.
-1. **Feature negotiation**: Runner checks for [`features.tracing`](#key-definitions) in the job payload response (see [job payload changes](#job-payload-changes) for field semantics). When present, the Runner configures LabKit with `otel_endpoints` and instruments the job. When absent, all telemetry is skipped. Runner instruments every enabled job; sampling is handled at the [OTEL Collector level](#sampling-strategy).
+1. **Feature negotiation**: Runner checks for [`features.tracing`](#key-definitions) in the job payload response (see [job payload changes](#job-payload-changes) for field semantics). When present, the Runner iterates over `otel_endpoints`, configures an OTLP exporter for each entry (with the specified URL and auth), and instruments the job. When absent, all telemetry is skipped. Runner instruments every enabled job; sampling is handled at the [OTEL Collector level](#sampling-strategy).
 1. **CI Functions support**: As the Runner adopts CI Functions, each function becomes a streamed span
 1. **Connection lifecycle**: Stream closes gracefully after `job_execution` span is sent (after `after_script` and artifact upload)
 
@@ -1317,38 +1384,57 @@ and enables extensible telemetry collection without coupling the step-runner to 
 
 ### Sampling strategy
 
-Sampling is handled **entirely at the OTEL Collector level** — feature negotiation controls
-only whether telemetry is **enabled** for a given job (project-level feature flag); the Runner
-instruments every enabled job, and the Collector decides which traces to keep. This separation
-means sampling strategies can evolve without any Runner or Rails changes.
+Sampling is handled through a **phased approach**, starting with Rails-side control and adding
+Collector-level sophistication as we gain confidence
+([original discussion](https://gitlab.com/gitlab-com/content-sites/handbook/-/merge_requests/17980#note_3109467086),
+[clarification](https://gitlab.com/gitlab-org/gitlab-runner/-/work_items/39231#note_3164573891)):
 
-The sampling strategy follows a **phased approach**, starting simple and adding sophistication
-as we gain confidence
-([discussion](https://gitlab.com/gitlab-com/content-sites/handbook/-/merge_requests/17980#note_3109467086)):
+#### Stage 1: Rails-side deterministic head sampling (MVC)
 
-#### Stage 1: Probabilistic head sampling (MVC)
+Rails makes the sampling decision **before** including `features.tracing` in the job payload.
+This ensures minimal overhead — only sampled pipelines generate telemetry traffic, and the
+Collector is not overwhelmed with data that would be dropped.
 
-Use the standard [probabilistic sampler processor](https://github.com/open-telemetry/opentelemetry-collector-contrib/tree/main/processor/probabilisticsamplerprocessor) at the OTEL Collector. The **client decides** which traces to sample at creation time,
-ensuring minimal overhead on the runner side and preventing the Collector from being
-overwhelmed with traffic that would be dropped in most cases.
+The decision uses two controls:
 
-1. Start with a low sampling rate (for example, 10%) to validate the pipeline works correctly
+1. **Feature flag** (`ci_job_telemetry`, Project actor): Gates which projects have telemetry
+   enabled. Standard `ops` flag with percentage-of-actors on Project.
+1. **Global application setting** (`ci_job_telemetry_sampling_rate`, float 0.0–1.0): Controls
+   what fraction of pipelines within enabled projects are instrumented.
+
+For each job, Rails evaluates both conditions. The sampling rate is applied deterministically
+using a hash of the **root pipeline ID**, so all jobs in the same pipeline hierarchy get the
+same result — either all are instrumented or none are. This preserves trace completeness
+(no partial traces with missing spans).
+
+The **Runner uses `AlwaysOn` SDK sampling** — if `features.tracing` is present in the job
+payload, it instruments everything and exports all spans. If absent, it skips all telemetry.
+The Runner has no sampling logic and no sampling configuration.
+
+NOTE:
+The Runner's OTEL SDK integration through
+[LabKit](https://gitlab.com/gitlab-org/labkit/-/merge_requests/280) provides batching
+defaults out of the box. However, **the Runner must override LabKit's default sampler**
+(which is `TraceIDRatioBased(0.01)` — 1% client-side sampling) with `AlwaysOn`
+(`Config{SampleRate: 1.0}`), since sampling decisions belong to Rails, not the SDK.
+
+**Rollout plan:**
+
+1. Start with a low sampling rate (for example, 10%) to validate the pipeline end-to-end
 1. Gradually increase the rate as we confirm storage and query performance are acceptable
 1. Target higher rates (up to 100%) for the Customer0 scope once the pipeline is proven,
    since this is a low-volume subset of overall CI traffic
 
-NOTE:
-The Runner's OTEL SDK integration through
-[LabKit](https://gitlab.com/gitlab-org/labkit/-/merge_requests/280) provides sensible
-defaults on sampling and batching, simplifying the initial rollout.
+#### Stage 2: Collector-side probabilistic sampling (broader rollout)
 
-#### Stage 2: Collector-based probabilistic sampling (broader rollout)
+As telemetry expands beyond Customer0, the OTEL Collector can apply **additional** sampling
+on top of Rails-side decisions using the standard
+[probabilistic sampler processor](https://github.com/open-telemetry/opentelemetry-collector-contrib/tree/main/processor/probabilisticsamplerprocessor).
+This provides a second layer of control without requiring Rails or Runner changes:
 
-Move probabilistic sampling decisions to the Collector for more flexibility. This allows
-adjusting sampling rates centrally without reconfiguring runner managers:
-
-1. Reset to a low sampling rate (for example, 1-5%) when expanding beyond CI Functions
-1. Gradually increase the percentage as we validate at higher volumes
+1. Different sampling rates per exporter pipeline (for example, the Observability CH instance
+   receives the full stream while the production CH instance receives a filtered subset)
+1. Centrally adjustable rates without redeploying Rails
 1. CI Functions may retain a higher sampling rate than general job traces, since they produce
    richer span hierarchies
 
@@ -1791,9 +1877,9 @@ NOTE:
 Customers can route telemetry to their own OTLP-compatible backends (Datadog, Grafana Cloud, New Relic,
 etc.) by configuring a BYO OTLP endpoint at the project or group level. Rails includes both GitLab's
 Collector and the customer's endpoint in [`features.tracing.otel_endpoints`](#job-payload-changes),
-and the Runner exports to all endpoints in parallel (max 2). On self-managed instances, the
-customer-deployed Collector can also be configured with additional exporter pipelines for further
-fan-out.
+each with its own [authentication configuration](#endpoint-auth-schema), and the Runner exports to
+all endpoints in parallel (max 2). On self-managed instances, the customer-deployed Collector can
+also be configured with additional exporter pipelines for further fan-out.
 
 ### Workstream: Rails integration
 
@@ -2168,7 +2254,10 @@ The following questions have been resolved during design review:
 | **Authentication approach** | OIDC/workload identity (MVC); token-based auth gateway (self-managed/Dedicated) | MVC uses OIDC/workload identity for GitLab.com hosted runners. Token-based auth gateway is planned for self-managed runners where OIDC is not available. Once self-managed auth is worked out, revisit whether OIDC can be kept as a preferred standard. ([discussion](https://gitlab.com/gitlab-com/content-sites/handbook/-/merge_requests/17980#note_3078583475), [follow-up](https://gitlab.com/gitlab-com/content-sites/handbook/-/merge_requests/17980#note_3079360806), [OIDC preference](https://gitlab.com/gitlab-com/content-sites/handbook/-/merge_requests/17980#note_3128555041)) |
 | **Auth gateway for self-managed** | Telemetry unavailable if auth gateway not deployed | Phase 2 (Beyond GitLab.com workstream) scope. Auth gateway must be included in Self-Managed/Dedicated deployment. Once worked out, revisit whether OIDC can replace the gateway if self-managed instances can issue OIDC tokens. |
 | **Self-managed Collector requirement** | Ship an OTEL Collector for in-product features | In-product CI telemetry features (GraphQL, GLQL, Duo) on self-managed require an OTEL Collector to ingest spans into ClickHouse. Distributed through the Observability team's [Tenant Observability Stack](https://gitlab-com.gitlab.io/gl-infra/terraform-modules/observability/tenant-observability-stack/) (`k8s-monitoring-stack` Helm chart) or [OAK](/handbook/engineering/architecture/design-documents/selfmanaged_segmentation/) for Omnibus. Disabled by default, enabled through configuration. |
-| **OTEL Collector endpoint configuration** | Rails application setting, sent in `features.tracing.otel_endpoints` | GitLab's Collector endpoint is a Rails application setting; an optional BYO OTLP endpoint can be configured per project/group. Both are passed to the Runner per-job in `otel_endpoints` (max 2). No static runner-side configuration (`config.toml`) is needed — the feature works automatically based on runner version and namespace plan. ([discussion](https://gitlab.com/gitlab-com/content-sites/handbook/-/merge_requests/17980#note_3112980648)) |
+| **OTEL Collector endpoint configuration** | Rails application setting, sent in `features.tracing.otel_endpoints` | GitLab's Collector endpoint is a Rails application setting; an optional BYO OTLP endpoint can be configured per project/group. Both are passed to the Runner per-job in `otel_endpoints` as structured objects (max 2) carrying URL and [per-endpoint auth configuration](#endpoint-auth-schema). No static runner-side configuration (`config.toml`) is needed — the feature works automatically based on runner version and namespace plan. ([discussion](https://gitlab.com/gitlab-com/content-sites/handbook/-/merge_requests/17980#note_3112980648)) |
+| **`otel_endpoints` schema** | Array of objects with `url` + typed `auth` | Implementation feedback surfaced that different endpoints require different auth mechanisms (GCE metadata OIDC for hosted runners, mTLS for some customers, bearer tokens for BYO). Each endpoint object carries a `type`-discriminated `auth` sub-object so Rails controls the auth strategy per endpoint, and the Runner doesn't hardcode assumptions about its environment. The `type` field ensures extensibility for future auth schemes without breaking the schema. ([discussion](https://gitlab.com/gitlab-org/gitlab-runner/-/work_items/39231#note_3145356104)) |
+| **Sampling location** | Rails-side deterministic head sampling (MVC); Collector-side as additional layer (Stage 2) | Rails uses a global application setting (`ci_job_telemetry_sampling_rate`) + deterministic hash of the root pipeline ID to decide whether a pipeline is sampled. The Runner uses `AlwaysOn` SDK sampling — if `features.tracing` is present, it instruments everything. The Collector receives only pre-sampled traces in MVC. This avoids overwhelming the Collector, ensures per-pipeline consistency (all jobs in a pipeline hierarchy get the same sampling decision), and keeps sampling control centralized in Rails. Collector-side sampling is layered on in Stage 2 for finer control per exporter pipeline. ([original rationale](https://gitlab.com/gitlab-com/content-sites/handbook/-/merge_requests/17980#note_3109467086), [clarification](https://gitlab.com/gitlab-org/gitlab-runner/-/work_items/39231#note_3164573891)) |
+| **Runner SDK sampler** | `AlwaysOn`, overriding LabKit default | LabKit's new OTEL integration ([v2/trace](https://gitlab.com/gitlab-org/labkit/-/merge_requests/280)) defaults to `TraceIDRatioBased(0.01)` (1% client-side sampling). The Runner must explicitly set `SampleRate: 1.0` (`AlwaysSample()`) to ensure all spans for sampled jobs are exported. Sampling decisions belong to Rails, not the SDK. |
 | **Capability fingerprint as metadata** | Yes, include in Phase 2 (Rails workstream) | Available in job payload, enables valuable queries like "which capability groups have slow cache restores?" |
 | **ClickHouse instance** | Observability team's instance (MVC) | The [Observability team's ClickHouse instance](https://gitlab.com/gitlab-com/gl-infra/observability/clickhouse-cloud/-/merge_requests/102) hosts the `otel_traces` table; the OTEL Collector writes to it directly. This instance is for **internal/operational use only** (Grafana dashboards, Observability team queries) and is not exposed to end-users. ([discussion](https://gitlab.com/gitlab-com/content-sites/handbook/-/merge_requests/17980#note_3078667261)) |
 | **Telemetry coverage measurement** | Use Service Ping | Report ratio of jobs with telemetry spans vs total jobs completed in a given period. |
@@ -2190,6 +2279,23 @@ Resolved — see [design decision: OTEL Collector fan-out](#design-decisions).
 ### OTEL Collector endpoint configuration
 
 Resolved — see [design decision: OTEL Collector endpoint configuration](#design-decisions).
+
+### LabKit `ParentBased` sampler wrapping
+
+LabKit's new OTEL integration ([v2/trace](https://gitlab.com/gitlab-org/labkit/-/merge_requests/280))
+uses a raw `TraceIDRatioBased` sampler without wrapping it in
+[`ParentBased`](https://opentelemetry.io/docs/specs/otel/trace/sdk/#parentbased). This means
+child spans can be independently sampled or dropped, regardless of the parent span's sampling
+decision. In distributed tracing scenarios where multiple components emit spans (Runner, Rails,
+Job Router in Phase 2), this could cause trace fragmentation — a parent span is kept but its
+child spans are dropped, or vice versa.
+
+For MVC this is not an issue because the Runner uses `AlwaysOn` sampling (overriding LabKit's
+default). However, when Rails and Job Router also emit spans (Phase 2) and potentially use
+LabKit's default sampler, the lack of `ParentBased` wrapping could cause incomplete traces.
+
+**Follow-up**: Raise with the Observability team whether LabKit should wrap its sampler with
+`ParentBased` by default, ensuring that child spans respect the parent's sampling decision.
 
 ### ClickHouse schema
 
