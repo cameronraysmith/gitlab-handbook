@@ -1,7 +1,5 @@
 ---
 title: "Core Team"
-aliases:
-  - /handbook/marketing/developer-relations/core-team/
 ---
 
 ## Becoming a Core Team member

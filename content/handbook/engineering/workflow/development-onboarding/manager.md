@@ -1,6 +1,4 @@
 ---
-aliases:
-  - /handbook/engineering/workflow/development-onboarding/manager/
 title: Engineering Manager Onboarding
 ---
 

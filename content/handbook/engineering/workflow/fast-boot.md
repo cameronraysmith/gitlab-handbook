@@ -1,7 +1,5 @@
 ---
 title: Fast Boot
-aliases:
-  - /handbook/engineering/workflow/fast-boot/
 ---
 
 A Fast Boot is an event that gathers the members of a team or group in one

@@ -1,7 +1,5 @@
 ---
 title: "Co-Create On-Site Engineer Guide"
-aliases:
-  - /handbook/marketing/developer-relations/strategy-programs/cocreate/on-site-engineer-guide/
 ---
 
 ## Overview

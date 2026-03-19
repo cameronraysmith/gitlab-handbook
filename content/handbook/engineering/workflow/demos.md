@@ -1,7 +1,5 @@
 ---
 title: Engineering Demo Process
-aliases:
-  - /handbook/engineering/workflow/demos/
 ---
 
 Occasionally, it is useful to set up a demo on a regular cadence to ensure cross-functional iterative alignment.

@@ -1,7 +1,5 @@
 ---
 title: On-Call Processes and Policies
-aliases:
-  - /handbook/engineering/on-call/
 ---
 
 {{% alert color="warning" %}}

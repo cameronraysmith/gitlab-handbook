@@ -64,35 +64,6 @@
 /handbook/security/standards/token-management-standard /handbook/security/policies_and_standards/token-management-standard/
 /handbook/security/token-management-standard /handbook/security/policies_and_standards/token-management-standard/
 
-# Moving DIB pages to a new structure - remove 2026-02-14
-/handbook/company/culture/inclusion/erg-guide/ /handbook/company/culture/inclusion/tmrg-tmag/ 301
-/handbook/company/culture/inclusion/tmrg-gitlab-api/ /handbook/company/culture/inclusion/tmrg-tmag/tmrg-gitlab-api/ 301
-/handbook/company/culture/inclusion/tmag-mental-health/ /handbook/company/culture/inclusion/tmrg-tmag/tmag-mental-health/ 301
-/handbook/company/culture/inclusion/tmag-gitlab-generational-understanding/ /handbook/company/culture/inclusion/tmrg-tmag/tmag-gitlab-generational-understanding/ 301
-/handbook/company/culture/inclusion/tmrg-caregivers/ /handbook/company/culture/inclusion/tmrg-tmag/tmrg-caregivers/ 301
-/handbook/company/culture/inclusion/tmrg-global-voices/ /handbook/company/culture/inclusion/tmrg-tmag/tmrg-global-voices/ 301
-/handbook/company/culture/inclusion/tmrg-gitlab-gente/ /handbook/company/culture/inclusion/tmrg-tmag/tmrg-gitlab-gente/ 301
-/handbook/company/culture/inclusion/erg-gitlab-diversability/ /handbook/company/culture/inclusion/tmrg-tmag/erg-gitlab-diversability/ 301
-/handbook/company/culture/inclusion/tmrg-gitlab-pride/ /handbook/company/culture/inclusion/tmrg-tmag/tmrg-gitlab-pride/ 301
-/handbook/company/culture/inclusion/tmrg-gitlab-black/ /handbook/company/culture/inclusion/tmrg-tmag/tmrg-gitlab-black/ 301
-handbook/company/culture/inclusion/tmrg-gitlab-women/ /handbook/company/culture/inclusion/tmrg-tmag/tmrg-gitlab-women/ 301
-
-# Incident Management moved to infrastructure-platforms - remove 2026-02-26
-/handbook/engineering/infrastructure/incident-management/ /handbook/engineering/infrastructure-platforms/incident-management/ 301
-/handbook/engineering/infrastructure/incident-management/* /handbook/engineering/infrastructure-platforms/incident-management/:splat 301
-
-# Database team moves to data excellence - remove 2026-02-31
-/handbook/engineering/data-engineering/data-frameworks/database-framework/ /handbook/engineering/data-engineering/database-excellence/database-frameworks/ 301
-/handbook/engineering/data-engineering/data-frameworks/database-framework/* /handbook/engineering/data-engineering/database-excellence/database-frameworks/:splat 301
-/handbook/engineering/infrastructure-platforms/data-access/database-operations/ /handbook/engineering/data-engineering/database-excellence/database-operations/ 301
-/handbook/engineering/infrastructure-platforms/data-access/database-operations/* /handbook/engineering/data-engineering/database-excellence/database-frameworks/:splat 301
-
-# Office of the CEO removal - remove 2026-02-31
-/handbook/ceo/office-of-the-ceo/readmes/yyugitlab/ /handbook/finance/readmes/yyugitlab/ 301
-/handbook/ceo/office-of-the-ceo/jihu-support/ /handbook/finance/jihu-support/ 301
-/handbook/ceo/office-of-the-ceo/jihu-support/* /handbook/finance/jihu-support/:splat 301
-/handbook/ceo/office-of-the-ceo/embody-team/ /handbook/engineering/embody-team/ 301
-
 # Infrastructure environments move to infrastructure-platforms - remove 2026-03-21
 /handbook/engineering/infrastructure/environments/ /handbook/engineering/infrastructure-platforms/environments/ 301
 /handbook/engineering/infrastructure/environments/* /handbook/engineering/infrastructure-platforms/environments/:splat 301
@@ -102,20 +73,6 @@ handbook/company/culture/inclusion/tmrg-gitlab-women/ /handbook/company/culture/
 # Rate limiting move to infrastructure-platforms - remove 2026-03-21
 /handbook/engineering/infrastructure/rate-limiting/ /handbook/engineering/infrastructure-platforms/rate-limiting/ 301
 /handbook/engineering/infrastructure/rate-limiting/* /handbook/engineering/infrastructure-platforms/rate-limiting/:splat 301
-
-# DevOps handbook structure reorganization - remove 2026-03-02
-/handbook/engineering/devops/dev/create/ /handbook/engineering/devops/create/ 301
-/handbook/engineering/devops/dev/create/* /handbook/engineering/devops/create/:splat 301
-/handbook/engineering/devops/dev/plan/ /handbook/engineering/devops/plan/ 301
-/handbook/engineering/devops/dev/plan/* /handbook/engineering/devops/plan/:splat 301
-/handbook/engineering/devops/ops/package/ /handbook/engineering/devops/package/ 301
-/handbook/engineering/devops/ops/package/* /handbook/engineering/devops/package/:splat 301
-/handbook/engineering/devops/ops/verify/ /handbook/engineering/devops/verify/ 301
-/handbook/engineering/devops/ops/verify/* /handbook/engineering/devops/verify/:splat 301
-/handbook/engineering/devops/ops/deploy/ /handbook/engineering/devops/deploy/ 301
-/handbook/engineering/devops/ops/deploy/* /handbook/engineering/devops/deploy/:splat 301
-/handbook/engineering/devops/ops/ /handbook/engineering/devops/ 301
-/handbook/engineering/devops/ops/* /handbook/engineering/devops/:splat 301
 
 # Production pages moved to infrastructure-platforms - remove 2026-03-21
 /handbook/engineering/infrastructure/production/ /handbook/engineering/infrastructure-platforms/production/ 301
@@ -140,6 +97,26 @@ handbook/company/culture/inclusion/tmrg-gitlab-women/ /handbook/company/culture/
 /handbook/engineering/ai/context-systems/* /handbook/engineering/ai/ai-coding/:splat 301
 
 # Remove aliases - remove 2026-05-11
+/handbook/engineering/architecture/design-documents/cells/migration/ /handbook/engineering/architecture/design-documents/organization-data-migration/
+/handbook/engineering/automation/ /handbook/engineering/workflow/automation/
+/handbook/engineering/development/onboarding/ /handbook/engineering/workflow/development-onboarding/
+/handbook/engineering/development/processes/ /handbook/engineering/workflow/development-processes/
+/handbook/engineering/development/processes/* /handbook/engineering/workflow/development-processes/:splat
+/handbook/engineering/engineering-innovation/ /handbook/engineering/workflow/engineering-innovation/
+/handbook/engineering/hiring/ /handbook/engineering/workflow/hiring/
+/handbook/engineering/incident-management/ /handbook/engineering/infrastructure-platforms/incident-management/
+/handbook/engineering/infrastructure-platforms/change-management.md /handbook/engineering/infrastructure-platforms/change-management/
+/handbook/engineering/infrastructure-platforms/incident-management/tier2-escalations/ /handbook/engineering/infrastructure-platforms/incident-management/on-call/tier-2/
+/handbook/engineering/on-call/ /handbook/engineering/infrastructure-platforms/incident-management/on-call/
+/handbook/engineering/unplanned-upgrade-stop/ /handbook/engineering/workflow/unplanned-upgrade-stop/
+/handbook/marketing/developer-relations/contributor-success/ /handbook/marketing/developer-relations/engineering/
+/handbook/marketing/developer-relations/contributor-success/* /handbook/marketing/developer-relations/engineering/:splat
+/handbook/marketing/developer-relations/core-team/ /handbook/marketing/developer-relations/engineering/core-team/
+/handbook/marketing/developer-relations/devrel-engineering/ /handbook/marketing/developer-relations/engineering/
+/handbook/marketing/developer-relations/devrel-engineering/* /handbook/marketing/developer-relations/engineering/:splat
+/handbook/marketing/developer-relations/devrel-programs/ /handbook/marketing/developer-relations/programs/
+/handbook/marketing/developer-relations/strategy-programs/ /handbook/marketing/developer-relations/programs/
+/handbook/marketing/developer-relations/strategy-programs/* /handbook/marketing/developer-relations/programs/:splat
 /handbook/security/customer-support-operations/change-criticalities/ /handbook/security/customer-support-operations/criticalities/
 /handbook/security/customer-support-operations/docs/system-criticiality/ /handbook/security/customer-support-operations/criticalities/
 /handbook/security/customer-support-operations/coding-standards/ /handbook/security/customer-support-operations/resources/coding-standards/
@@ -288,24 +265,38 @@ handbook/company/culture/inclusion/tmrg-gitlab-women/ /handbook/company/culture/
 /handbook/security/customer-support-operations/workflows/zendesk/zd-sfdc-sync/ /handbook/security/customer-support-operations/zendesk-salesforce-sync/
 
 # Moving co-create to new workflow folder - remove 2026-05-13
-/handbook/security/product-security/security-platforms-architecture/security-interlock/internal-co-create/ /handbook/security/product-security/security-platforms-architecture/security-interlock/prodsec-to-product-workflow/internal-co-create/ 301
+/handbook/security/product-security/security-platforms-architecture/security-interlock/internal-co-create/ /handbook/security/product-security/security-platforms-architecture/security-interlock/prodsec-to-product-workflow/ 301
+
+# GitLab UX Research team name change to Experience Research - remove 2026-05-13
+/handbook/product/ux/ux-research/* /handbook/product/ux/experience-research/:splat 301
+/handbook/product/ux/ux-research-coordination/* /handbook/product/ux/research-operations/:splat 301
+
+# Customer Advisory Board page removed - remove 2026-05-24
+/handbook/product/product-processes/customer-advisory-board/ /handbook/marketing/brand-and-product-marketing/product-and-solution-marketing/customer-advocacy/ 301
 
 # Engineering mentoring pages consolidated - remove 2026-06-05
 /handbook/engineering/mentorship/ /handbook/people-group/learning-and-development/mentor/ 301
 /handbook/engineering/careers/mentoring/ /handbook/people-group/learning-and-development/mentor/ 301
 
-# Frontend pages removed - low traffic - remove 2027-03-01
+# Frontend pages removed - low traffic - remove 2026-06-01
 /handbook/engineering/frontend/ /handbook/engineering/ 301
 /handbook/engineering/frontend/* /handbook/engineering/:splat 301
 
-# Development OKRs page removed - low traffic - remove 2027-03-01
+# Development OKRs page removed - low traffic - remove 2026-06-01
 /handbook/engineering/development/okrs/ /handbook/engineering/ 301
 
-# Development secure coding page removed - low traffic - remove 2027-03-01
+# Development secure coding page removed - low traffic - remove 2026-06-01
 /handbook/engineering/development/secure-coding/ /handbook/security/secure-coding-training/ 301
 
-# Development managers page removed - low traffic - remove 2027-03-01
-/handbook/engineering/development/managers/ /handbook/engineering/management/ 301
+# Development managers page removed - low traffic - remove 2026-06-01
+/handbook/engineering/development/managers/ /handbook/engineering/careers/management/ 301
+
+# Moved MCP GraphQL to docs site, Contribute area - remove 2026-06-10
+/handbook/engineering/architecture/design-documents/mcp_graphql/_index.md https://docs.gitlab.com/development/duo_agent_platform/mcp/graphql_integration/ 301
+
+# Merged team operating details from ProdSecEng child pages to parent pages remove 2026-06-13
+/handbook/security/product-security/security-platforms-architecture/security-interlock/prodsec-to-product-workflow/internal-co-create/ /handbook/security/product-security/security-platforms-architecture/security-interlock/prodsec-to-product-workflow/ 301
+/handbook/security/product-security/security-platforms-architecture/product-security-engineering/milestone-planning/ /handbook/security/product-security/security-platforms-architecture/product-security-engineering/detailed-workflow 301
 
 # Andrew Newdigate DE page moved to infrastructure-platforms - remove 2026-07-22
 /handbook/engineering/infrastructure/team/dei/ /handbook/engineering/infrastructure-platforms/andrew-newdigate/ 301
@@ -326,8 +317,10 @@ handbook/company/culture/inclusion/tmrg-gitlab-women/ /handbook/company/culture/
 /handbook/engineering/infrastructure/engineering-productivity/triage-operations/ /handbook/engineering/infrastructure-platforms/developer-experience/triage-operations/ 301
 /handbook/engineering/infrastructure/engineering-productivity/triage-operations/* /handbook/engineering/infrastructure-platforms/developer-experience/triage-operations/:splat 301
 
-# GitLab Dedicated SLAs page moved to docs - remove 2026-12-18
-/handbook/engineering/infrastructure-platforms/gitlab-dedicated/slas/ https://docs.gitlab.com/administration/dedicated/disaster_recovery/ 301
+# Rename job-families to job-description-library - remove 2026-08-25
+/job-families/ /job-description-library/ 301
+/job-families/* /job-description-library/:splat 301
+/handbook/hiring/job-families/ /handbook/hiring/job-description-library/ 301
 
 # Engineering careers consolidation - remove 2026-09-01
 /handbook/engineering/training/ /handbook/engineering/careers/training/ 301
@@ -337,21 +330,5 @@ handbook/company/culture/inclusion/tmrg-gitlab-women/ /handbook/company/culture/
 /handbook/engineering/management/ /handbook/engineering/careers/management/ 301
 /handbook/engineering/management/* /handbook/engineering/careers/management/:splat 301
 
-# GitLab UX Research team name change to Experience Research - remove 2026-05-13
-/handbook/product/ux/ux-research/* /handbook/product/ux/experience-research/:splat 301
-/handbook/product/ux/ux-research-coordination/* /handbook/product/ux/research-operations/:splat 301
-
-# Customer Advisory Board page removed - remove 2026-05-24
-/handbook/product/product-processes/customer-advisory-board/ /handbook/marketing/brand-and-product-marketing/product-and-solution-marketing/customer-advocacy/ 301
-
-# Rename job-families to job-description-library - remove 2026-08-25
-/job-families/ /job-description-library/ 301
-/job-families/* /job-description-library/:splat 301
-/handbook/hiring/job-families/ /handbook/hiring/job-description-library/ 301
-
-# Moved MCP GraphQL to docs site, Contribute area - remove 2026-06-10
-/handbook/engineering/architecture/design-documents/mcp_graphql/_index.md https://docs.gitlab.com/development/duo_agent_platform/mcp/graphql_integration/ 301
-
-# Merged team operating details from ProdSecEng child pages to parent pages remove 2026-06-13
-/handbook/security/product-security/security-platforms-architecture/security-interlock/prodsec-to-product-workflow/internal-co-create/ /handbook/security/product-security/security-platforms-architecture/security-interlock/prodsec-to-product-workflow/ 301
-/handbook/security/product-security/security-platforms-architecture/product-security-engineering/milestone-planning/ /handbook/security/product-security/security-platforms-architecture/product-security-engineering/detailed-workflow 301
+# GitLab Dedicated SLAs page moved to docs - remove 2026-12-18
+/handbook/engineering/infrastructure-platforms/gitlab-dedicated/slas/ https://docs.gitlab.com/administration/dedicated/disaster_recovery/ 301

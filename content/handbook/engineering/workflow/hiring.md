@@ -1,7 +1,5 @@
 ---
 title: Engineering Hiring
-aliases:
-  - /handbook/engineering/hiring/
 ---
 
 ## Overview

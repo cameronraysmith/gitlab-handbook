@@ -1,6 +1,4 @@
 ---
-aliases:
-  - /handbook/engineering/workflow/development-processes/infra-dev-escalation/process/
 title: Development Escalation Process (Discontinued)
 ---
 

@@ -1,7 +1,5 @@
 ---
 title: "Program Resources and Workflows"
-aliases:
-  - /handbook/marketing/developer-relations/strategy-programs/program-resources/
 ---
 
 This page contains the tools and workflows used to drive awareness, engagement, retention and advocacy of our programs.

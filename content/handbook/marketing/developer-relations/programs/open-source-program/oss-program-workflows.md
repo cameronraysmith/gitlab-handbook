@@ -1,8 +1,6 @@
 ---
 title: "GitLab for Open Source Program Workflows"
 description: "Details on program-specific workflows related to the GitLab for Open Source Program"
-aliases:
-  - /handbook/marketing/developer-relations/strategy-programs/open-source-program/oss-program-workflows/
 ---
 
 ## Overview

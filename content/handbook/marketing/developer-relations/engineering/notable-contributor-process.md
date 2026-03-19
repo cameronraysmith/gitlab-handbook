@@ -1,8 +1,6 @@
 ---
 title: "GitLab Notable Contributor Selection Process"
 description: Process for DevRel Engineering to select GitLab Notable Contributors
-aliases:
-  - /handbook/marketing/developer-relations/contributor-success/notable-contributor-process/
 ---
 
 ## GitLab Notable Contributor

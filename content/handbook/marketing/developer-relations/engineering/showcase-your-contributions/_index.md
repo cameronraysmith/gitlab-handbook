@@ -1,8 +1,6 @@
 ---
 title: "Showcase Your Contributions"
 description: "Ways to showcase your contributions to GitLab"
-aliases:
-  - /handbook/marketing/developer-relations/contributor-success/showcase-your-contributions/
 ---
 
 As a GitLab contributor, you're part of a community that helps build one of the world's largest open source projects.

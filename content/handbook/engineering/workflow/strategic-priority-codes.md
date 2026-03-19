@@ -1,7 +1,5 @@
 ---
 title: Strategic Priority Codes
-aliases:
-  - /handbook/engineering/workflow/strategic-priority-codes/
 ---
 
 ## Strategic Priority Codes - Prioritization System

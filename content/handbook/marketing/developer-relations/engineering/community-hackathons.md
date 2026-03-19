@@ -1,7 +1,5 @@
 ---
 title: "GitLab Community Hackathons"
-aliases:
-  - /handbook/marketing/developer-relations/contributor-success/community-hackathons/
 ---
 
 **DRI:** Arianna Haradon

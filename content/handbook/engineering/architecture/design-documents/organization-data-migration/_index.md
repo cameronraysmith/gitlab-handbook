@@ -9,8 +9,6 @@ approvers: [ "@sranasinghe", "@luciezhao" ]
 owning-stage: "~devops::tenant scale"
 participating-stages: ["~devops::data stores", "~devops::systems"]
 toc_hide: true
-aliases:
-  - /handbook/engineering/architecture/design-documents/cells/migration/
 ---
 
 {{< engineering/design-document-header >}}

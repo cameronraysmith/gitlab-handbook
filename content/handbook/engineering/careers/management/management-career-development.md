@@ -1,8 +1,6 @@
 ---
 title: "Engineering Management Career Development"
 description: "Career development information and process to follow for Engineering Managers at GitLab."
-aliases:
-  - /handbook/engineering/management/management-career-development/
 ---
 
 Outside of [hiring](/handbook/engineering/careers/management/hiring/), the best way to improve the strengths of your team

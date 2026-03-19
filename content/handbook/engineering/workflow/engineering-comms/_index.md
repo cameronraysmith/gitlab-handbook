@@ -1,7 +1,5 @@
 ---
 title: Engineering Communication
-aliases:
-  - /handbook/engineering/workflow/engineering-comms/
 ---
 
 ## Communication

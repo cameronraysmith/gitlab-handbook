@@ -1,7 +1,5 @@
 ---
 title: "Merge Request Coach Lifecycle"
-aliases:
-  - /handbook/marketing/developer-relations/contributor-success/merge-request-coach-lifecycle/
 ---
 
 ## Applying to become a Merge Request Coach

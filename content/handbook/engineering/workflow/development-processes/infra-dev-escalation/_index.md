@@ -1,6 +1,4 @@
 ---
-aliases:
-  - /handbook/engineering/workflow/development-processes/infra-dev-escalation/
 title: General Information of Development Escalation Process
 ---
 

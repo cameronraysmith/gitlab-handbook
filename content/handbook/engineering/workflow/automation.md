@@ -1,8 +1,6 @@
 ---
 title: "Guidelines for automation and access tokens"
 description: "Guidelines for automation with project/group tokens or service accounts"
-aliases:
-  - /handbook/engineering/automation/
 ---
 
 ## Overview

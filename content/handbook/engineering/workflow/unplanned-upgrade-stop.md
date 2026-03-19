@@ -1,7 +1,5 @@
 ---
 title: Unplanned Upgrade Stop Workflow
-aliases:
-  - /handbook/engineering/unplanned-upgrade-stop/
 ---
 
 An unplanned upgrade stop is disruptive for customers as it requires to perform rollback and additional maintenance work for performing the upgrade. Unplanned stops should be treated as incidents. The process below outlines the different stages of the incident resolution process and the steps to be taken by the corresponding teams and Directly Responsible Individuals (DRIs).
