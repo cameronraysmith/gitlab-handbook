@@ -17,123 +17,127 @@ of GitLab's [product hierarchy](/handbook/product/categories/#hierarchy)
 - [Product Management Career Development Framework](/handbook/product/product-management/product-cdf-competencies/)
 - [Engineering Workflow](/handbook/engineering/workflow/)
 
-## Responsibilities
+## At A Glance
 
-- Make sure you have a great product team (recruit and hire, coach and mentor, promote proactively, identify underperformance)
-- Work on the vision with the [Product Leadership](/handbook/product/product-leaders/product-leadership/) and CEO; and communicate this vision internally and externally
-- Distill the overall vision into a compelling roadmap
-- Make sure the vision advances in every release and communicate this
-- Communicate our vision though demo's, conference speaking, blogging, and interviews
-- Work closely with Product Marketing, Sales, Engineering, etc.
-- Support direct reports in their career plans at GitLab and beyond
-
-## Requirements
-
-- Ability to use GitLab
-- Experience hiring teams in high growth companies
-- Experience in DevOps
-- Experience with solutions from the product category, groups or DevOps stages you will be responsible for
-- Technical background or clear understanding of developer products; familiarity with Git, Continuous Integration, Containers, Kubernetes, and Project Management software a plus
-- You are living wherever you want and are excited about the [all remote](/handbook/company/culture/all-remote/) lifestyle
-- You share our [values](/handbook/values/), and work in accordance with those values
-- [Leadership at GitLab](/handbook/company/structure/#director-group)
+|  | GPM (M3) | SGPM (M4) | Director (M5) | Sr Director (M6) |
+| ----- | ----- | ----- | ----- | ----- |
+| **Scope** | PMs within a stage, focused on team execution and PM development | PMs and/or GPMs across stage(s); multiplies team effectiveness at scale | GPMs, SGPMs, and PMs across a section; sets the operating model | Multiple sections or full sub-department; shapes organizational strategy and structure |
+| **Time Horizon** | 2–4 quarters | 4–6 quarters with 2–3 year vision | 12–18 months with 3-year vision cycle | 2–3 years with long-range organizational vision |
+| **Strategy** | Ensures PMs maintain strategy docs; coaches strategic thinking | Develops 2–3 year vision; integrates monetization and packaging | Drives section strategy framework; establishes decision architecture | Shapes sub-department strategy; aligns across sections and company OKRs |
+| **Customer & Market** | Holds PMs accountable to customer engagement; joins key meetings | Builds systematic insight approaches across teams; product walk-throughs | Sets customer insight standards across the sub-department | Establishes org-wide customer intelligence systems; represents GitLab with strategic partners |
+| **Outcomes** | PMs measured by adoption and business outcomes, not feature volume | Measurable business impact: ARR growth, adoption, retention | Sub-department measured by impact; owns section-level KPIs | Drives durable organizational outcomes; accountable for division-level business results |
+| **Data** | Ensures leading indicators defined; teams can articulate strategy | Analyzes GTM metrics; drives R\&D and GTM interaction improvements | Manages adoption funnels; informs pricing/packaging decisions | Defines measurement standards across sections; leads data-driven investment decisions |
+| **Cross-Functional** | Convenes stable counterparts within stage; GTM partnership on Use Cases | Drives high-impact workstreams beyond direct area; cross-group single-app experience | Champions cross-functional model; trusted partner to peer Directors | Operates as a strategic peer to VPs and C-suite; drives company-wide alignment |
+| **Execution** | Manages team capacity; removes blockers; routine operational decisions | Resolves crises independently; higher risk/complexity decisions | Sets sub-department objectives; resolves highly complex business challenges | Defines operating rhythms across sections; leads organizational transformation |
+| **Leadership** | Coaches PMs as decision-makers; models GitLab values | Recognized internally/externally; shapes PM function priorities; fosters values across org | Elevates PM culture; develops decision-makers and outcome drivers; champions values | Builds leadership bench; develops Directors; embeds values and high-performance culture at scale |
 
 ## Levels
 
-### Group Manager, Product (GMP)
+### **Group Product Manager (GPM)** 
 
-This role typically manages 2-4 Product Managers, and reports either to a [Director of Product](#director-of-product-management),
-a [Senior Director of Product Management](#senior-director-of-product-management) or the [VP of Product Management](/job-description-library/product/product-leadership/#vp-of-product-management).
+Job Grade: M3
 
-#### Group Manager, Product (GMP) - Job Level
+GPMs manage Product Managers as decision-makers accountable for their groups' investments and outcomes. They ensure teams are customer-focused, strategy-aligned, and measured by impact — not output.
 
-The Group Manager, Product is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
+Scope: Product Managers across related product areas within a stage. 
 
-#### Group Manager, Product (GMP) - Responsibilities
+Time Horizon: 2–4 quarters aligned with stage strategy.
 
-**Team responsibilities**
+**Product Strategy & Ownership**
 
-- Coach Product Managers through their [responsibilities](/job-description-library/product/product-manager/#responsibilities)
-- Ensure PMs receive regular [CDF](/handbook/product/product-management/product-cdf-competencies/) feedback and, if desired, Career Coaching
-- Ensure that Product Managers participate in [Validation](/handbook/product-development/how-we-work/product-development-flow/#validation-track) and [Build](/handbook/product-development/how-we-work/product-development-flow/#build-track) track activities while following our product principles so that our Product Performance indicators are met
-- Enable product managers to make the most effective decisions when [prioritizing R&D investment](/handbook/product/product-processes/cross-functional-prioritization/) in their [product groups](/handbook/company/structure/#product-groups) so that our upcoming releases contain relevant enhancements for our customers, users, prospects and us.
-- Convene a set of stable counterparts for your assigned [Product Hierarchy](/handbook/product/categories/#hierarchy) and Use Cases to ensure R&D and GTM [KPIs](/handbook/company/kpis/) are met
-- Join customer and partner visits that spawn ideas for new features
-- Ensure PMs develop an understanding of the market for their categories, including ensuring that the [DevOps tools](https://about.gitlab.com/why-gitlab/) and category directions relevant to their markets are up to date
-- Keep relevant [/direction](https://about.gitlab.com/direction/) pages up to date as our high level roadmap
-- Prioritize, build and assess business cases for new or existing opportunities in your group that have no investment
-- Understand deeply and synthesize the market, competition, and upcoming solutions in the space their team is responsible for.
-- Review release post announcements to ensure they focus on user problems and [jobs-to-be-done](/handbook/product/ux/jobs-to-be-done/)
-- Own driving connections between the groups their PMs drive to ensure a single-application user experience.
-- Demonstrate leadership as [expected of Managers across GitLab](/handbook/company/structure/#management-group).
-- Find opportunities where teams need to collaborate with each other and help them make those decisions that are optimal for the company even if they maybe sub-optimal in the short term for particular groups.
+- Ensures each PM maintains an approved strategy document that is reviewed at least twice per year  
+- Coaches PMs as strategic operators with clear points of view on what value to build and why  
+- Enables PMs to make tradeoffs on behalf of the company, ensuring the right product gets built
 
-*Please note: If the Group Manager has less than 4 direct reports or is a first-time manager, some individual contributor responsibilities may be expected to be maintained.*
+**Customer Insight & Engagement**
 
-#### Group Manager, Product (GMP) - Requirements
+- Holds PMs accountable to conduct regular customer meetings each quarter with insights tied to the roadmap  
+- Joins customer meetings regularly; ensures PMs are field-connected through Sales, CS, and Support  
+- Point-of-contact for escalated accounts; ensures most escalations are resolved at their level
 
-Requirements are outlined in the [Product Management Career Development Framework](/handbook/product/product-management/product-cdf-competencies/#cdf-for-product-leadership)
+**Outcome-Driven**
 
-#### Group Manager, Product (GMP) - Career Ladder
+- Ensures PMs are measured by adoption, customer satisfaction, and business outcomes — not feature volume  
+- Monitors the adoption funnel across groups  
+- Coaches PMs on ruthless prioritization — focusing on what drives the biggest impact
 
-The next step in the Group Manager, Product is to move to [Director of Product](#director-of-product-management).
+**Data & Insights**
 
-#### Group Manager, Product (GMP) - Specialties
+- Ensures PMs partner with Analytics on defining and validating success metrics  
+- Ensures teams create actionable leading indicators, not only lagging KPIs  
+- Ensures team members can articulate the product strategy and their role in delivering it
 
-##### Verify
+**Cross-Functional Leadership & Collaboration**
 
-Are responsible for managing the team of product managers covering the [Verify stage groups](/handbook/product/categories/#verify-stage). Leading the [Verify direction](https://about.gitlab.com/direction/ops/#verify) is a high impact position. Works with your team to ensure our [industry-leading CI](https://about.gitlab.com/press/releases/2019-09-20-gitlab-named-cloud-native-continuous-integration-tools-leader/) continues to be a [critical entry-point](/handbook/marketing/brand-and-product-marketing/product-and-solution-marketing/usecase-gtm/ci/) to our single DevOps platform. Work cross functionally as an expert and invest in your team of high caliber product managers to make sure our [R&D investment in Verify](https://internal.gitlab.com/handbook/product/investment/) is as effective as possible in fulfilling our [mission to enable everyone to contribute](/handbook/company/mission/#mission).
+- Convenes stable counterparts within stage; partners with GTM on assigned Use Cases  
+- Ensures PMs collaborate with UX Research, Design, and Engineering while owning what/why  
+- Cascades strategy to the team; represents the product group's direction to stakeholders
 
-##### Verify - Runner
+**Operational Excellence**
 
-The GMP for Verify:Runner is responsible for supporting our [Runner product groups](https://docs.gitlab.com/runner/) functional management and vision. Leading the direction as an individual contributor for the categories of [Runner Core](https://about.gitlab.com/direction/verify/runner_core/) and [Runner Fleet](https://about.gitlab.com/direction/verify/fleet_visibility/) while supporting the Product Manager over [Runner SaaS](https://about.gitlab.com/direction/verify/hosted_runners/), is an high visibility and mission-critical role. You will be working across two product groups to accelerate our [Verify stage direction](https://about.gitlab.com/direction/ops/#verify) growth and influence our [SaaS Platforms direction](https://about.gitlab.com/direction/saas-platforms/) via the implementation of our [Automated Software Delivery solution](https://about.gitlab.com/solutions/delivery-automation/). Investing in your team to curate Product Management excellence to effectively enable our position of being the [One DevOps Platform](https://about.gitlab.com/topics/devops-platform/).
+- Manages team capacity and removes blockers; makes routine operational decisions  
+- Models "right level of detail" — deep enough to uncover risks without drowning in noise  
+- Escalates issues cleanly to appropriate levels when decisions or progress are blocked
 
-##### Enablement
+**Innovation & Thought Leadership**
 
-Responsible for the [Geo](/handbook/product/categories/#geo-group), [Global Search](/handbook/product/categories/#global-search-group), [Memory](/handbook/product/categories/#memory-group), and [Database](/handbook/product/categories/#database-group) groups. These groups ensure GitLab can meet customer business continuity requirements, is performant at all scales, and enables users to find the content they are looking for in our single platform.
+- Coaches PMs as decision-makers, not backlog groomers  
+- Develops PMs' ability to synthesize inputs, make tradeoffs, and own outcomes  
+- Models GitLab values across the stage; fosters a culture of accountability and craft
 
-**GMP Enablement Requirements**
+---
 
-- Demonstrated understanding of software systems, distributed systems a plus
-- Previous experience with self-managed products and their lifecycle operations
-- Strong communications skills and ability to work cross-functionally, as these groups affect many parts of GitLab
+### **Senior Group Product Manager (SGPM)** 
 
-##### ModelOps
+Job Grade: M4
 
-Responsible for leading the team of PMs who manage the [ModelOps stage groups](/handbook/product/categories/#modelops-stage). This stage leader sets the vision and direction for how to empower GitLab users to leverage data science as part of their DevOps program—both by enabling users to build and run data science workloads, as well as by enriching existing GitLab product functionality with capabilities powered by machine learning. This individual will lead an expansion of GitLab's [core personas](/handbook/marketing/brand-and-product-marketing/product-and-solution-marketing/usecase-gtm/ci/#personas) to address the needs of data science teams and will work cross-functionality with [other GitLab stages](/handbook/product/categories/#devops-stages) in leveraging machine learning to deepen our [core differentiators](/handbook/marketing/brand-and-product-marketing/product-and-solution-marketing/usecase-gtm/ci/#top-3-gitlab-differentiators). This individual will be responsible for developing new revenue-generating products as well as enhancing existing products used by millions of users across the world.
+SGPMs lead PMs and GPMs as decision-makers driving material business impact. They shape product vision, ensure customer obsession at scale, and multiply team effectiveness.
 
-**GMP ModelOps Requirements**
+Scope: PMs and/or GPMs across stage(s) or sub-department. 
 
-- Knowledge of how to operationalize the lifecycle management of data science workloads, including data ingestion and ETL, feature engineering, development environment setup, CI/CD integration, model versioning, testing, and production deployment
-- Familiarity with the technical differences and operational requirements of various AI disciplines (e.g. supervised and unsupervised machine learning, deep learning, natural language processing, neural networks, etc.)
-- Deep understanding of the production pain points of data science products
-- Prior experience with data science products and use cases
+Time Horizon: 4–6 quarters with a 2–3 year product vision.
 
-##### Secure
+**Product Strategy & Ownership**
 
-Responsible for leading the team of PMs who manage the [Secure stage groups](/handbook/product/categories/#sec-section). This stage leader sets the vision and direction for how to enable GitLab users to minimize their security risk with continuous identification and prioritization of high-impact vulnerabilities and weaknesses across every stage of the DevOps process. This scope includes identifying, prioritizing, and managing security research requirements across the entire Sec section and working with GitLab's Vulnerability Research team to prioritize those requirements. The Secure GMP works hand in hand with the [Govern stage](/handbook/product/categories/#govern-stage) leader to ensure that their teams, together, are providing a holistic and world-class user experience across all of GitLab's security & compliance offerings.
+- Develops long-range plans (2–3 year vision) affecting major areas with cross-functional alignment  
+- Integrates monetization and packaging into product strategy  
+- Proposes and completes appropriate global optimizations of R\&D investment
 
-**GMP Secure - Requirements**
+**Customer Insight & Engagement**
 
-- Prior experience building or operating Application Security Testing (AST) products (e.g., SCA, SAST, DAST, etc.) products
-- Strong ability to understand the technical details underpinning security testing and software engineering concepts
-- Strong ability to define and maintain alignment on product vision and strategy
-- Excellent communication skills and ability to drive cross-functional execution
+- Builds systematic approaches to customer insight gathering that scale across multiple teams  
+- Ensures regular customer engagement is maintained across the organization  
+- Performs product walk-throughs to highlight opportunities for improved cross-group workflows
 
-##### Software Supply Chain Security
+**Outcome-Driven**
 
-Responsible for leading the team of PMs who manage the [Software Supply Chain Security stage groups](/handbook/product/categories/#software-supply-chain-security-stage). This stage leader sets the vision and direction for how to enable GitLab users with an effective, scalable, and lovable security and compliance solution. This individual also maintains and champions GitLab's [Software Supply Chain Security (SSCS) direction](https://about.gitlab.com/direction/supply-chain/) and coordinates execution of the SSCS roadmap across all GitLab stages. The Govern GMP works hand in hand with the [Secure stage](/handbook/product/categories/#sec-section) leader to ensure that their teams, together, are providing a holistic and word-class user experience across all of GitLab's security & compliance offerings.
+- Demonstrates measurable business impact (ARR growth, adoption, engagement, retention)  
+- Ensures teams define success metrics pre-launch and conduct retrospectives  
+- Demonstrates ability to pivot or stop low-value work early
 
-**GMP Software Supply Chain Security - Requirements**
+**Data & Insights**
 
-- Prior experience building operating security or compliance products
-- Deep knowledge of challenges in Software Supply Chain Security and how it intersects with each phase of the DevOps process
-- Strong ability to define and maintain alignment on product vision and strategy
-- Excellent communication skills and ability to drive cross-functional execution
+- Analyzes GTM metrics and proposes improvements to R\&D and GTM interactions  
+- Ensures teams build an organization-wide understanding of success metrics  
+- Identifies leading indicators at the stage/section level and uses them to drive investment decisions
 
-##### Fulfillment
+**Cross-Functional Leadership & Collaboration**
 
-The Group PM, Fulfillment is the PM DRI for the [Fulfillment Section](/handbook/product/categories/#fulfillment-section), which owns delivering a flexible and powerful billing and licensing system.  Has the opportunity to work cross-functionally to ensure the billing and licensing system meets our evolving business needs and delivers a world class customer experience.
+- Partners on multiple Use Cases; aligns senior engineering and cross-functional leaders  
+- Drives cross-functional, high-impact business workstreams outside the direct area of ownership  
+- Collaborates across peer groups to create single-app experiences, solving the job-to-be-done
+
+**Operational Excellence**
+
+- Resolves crises independently; makes tactical decisions at higher risk/complexity  
+- Maintains priorities for and champions acquisitions impacting product maturity  
+- Ensures adequate career coaching is available to all PMs in the organization
+
+**Innovation & Thought Leadership**
+
+- Recognized thought leader internally and externally; represents Section Direction  
+- Contributes strategic improvements to how the Product Leadership Team operates  
+- Shapes priorities of the Product Management function; fosters GitLab values across the organization
 
 #### Group Manager, Product (GMP) - Hiring Process
 
@@ -150,59 +154,59 @@ Candidates for this position can generally expect the hiring process to follow t
 
 This role typically manages 4-6 direct reports, including Product Managers and Group Managers of Product Management, and reports to either a [Senior Director of Product Management](#senior-director-of-product-management) or the [VP of Product Management](/job-description-library/product/product-leadership/#vp-of-product-management).
 
-#### Director of Product Management - Job Level
-
-The Director, Product Management is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
-
 #### Director of Product Management - Responsibilities
 
-##### Team responsibility
+Job Grade: M5
 
-- Perform all non-IC responsibilities of a [Group Manager of Product](#group-manager-product-gmp---responsibilities)
-- Contribute to the [job description library](/handbook/hiring/job-description-library/), [CDF](/handbook/product/product-management/product-cdf-competencies/) and [hiring content](https://gitlab.com/gitlab-com/people-group/hiring-processes/-/tree/master/Product) for the Product function
-- Help the team to avoid shipping our org chart
-  - Within the area of ownership, ensure that team creates product experiences that solve the job-to-be-done
-  - Across your peer group - work to identify areas to partner with peers to create single app experiences that solve the job-to-be-done
-- Ensure adequate Career Coaching is available to all Product Managers in your organization
-- Maintain a comprehensive understanding of GitLab's overall, and Section specific Product Direction to spot, propose and complete appropriate [global optimizations](/handbook/values/#efficiency-for-the-right-group) of our R&D investment
-- Analyze GTM metrics and propose and complete improvements to our R&D and GTM interactions including [pricing](/handbook/company/pricing/), product positioning and process
-- Maintain priorities for and champion [acquisitions](/handbook/acquisitions/) that impact our product maturity
-- Perform [product walk-throughs](/handbook/product/product-processes/#walk-through) regularly to highlight opportunities for improved workflows that span groups, stages and section
-- Exemplify, coach others on, and contribute to [GitLab values](/handbook/values/)
-- Drive cross-functional, high impact business workstreams outside of the direct area of ownership
-- Demonstrate leadership as [expected of Directors across GitLab](/handbook/company/structure/#director-group)
-- Contribute strategic improvements to how the [Product Leadership Team](/handbook/product/product-leaders/product-leadership/#product-leadership-team-structure) operates and shape the priorities of the Product Management function
+Directors lead across sections, driving organization-wide initiatives and establishing the operating model for how product teams work. They are accountable for section-level business outcomes and recognized as strategic partners across the company.
 
-#### Director of Product Management - Requirements
+Scope: GPMs, SGPMs, and PMs across a section or multiple stages. 
 
-Requirements for the role are outlined as part of the [Product Career Development Framework](/handbook/product/product-management/product-cdf-competencies/#cdf-for-product-leadership).
+Time Horizon: 12–18 months with a 3-year product vision cycle.
 
-- Prior experience managing product management managers (e.g., [Group Manager, Product roles](#group-manager-product-gmp)) preferred however not required.
+**Product Strategy & Ownership**
 
-#### Director of Product Management - Career Ladder
+- Drives section strategy framework; establishes the decision architecture that enables consistent, high-quality choices across the organization  
+- Translates company strategy into actionable product investment priorities across stages  
+- Leads evaluation of major strategic bets, partnerships, and build/buy/partner decisions within the section
 
-The next step for a Director of Product Management is to move to [Senior Director of Product Management](#senior-director-of-product-management).
+**Customer Insight & Engagement**
 
-#### Director of Product Management - Specialties
+- Establishes systematic customer insight standards across the sub-department  
+- Represents GitLab in strategic conversations with key enterprise customers and partners  
+- Ensures the organization maintains deep field connectivity across Sales, CS, and Support at scale
 
-##### CI
+**Outcome-Driven**
 
-The Director of Product Management, CI is the PM DRI for the [CI Section](/handbook/product/categories/#ci-section) and reports to the VP, Product Management - CI/CD, Enablement, & SaaS Platforms. The CI Section includes the Verify and Package Stages
+- Ensures the sub-department is measured by impact, not output — sets the standard for outcome-driven PM culture  
+- Owns section-level KPIs and business outcomes; holds GPMs and SGPMs accountable to results  
+- Identifies and acts on signals that investment should be reallocated or work stopped
 
-##### Enablement
+**Data & Insights**
 
-The Director of Product Management, SaaS Platforms is the PM DRI for the [Enablement Section](/handbook/product/categories/#enablement-section) and reports to the VP, Product Management - CI/CD, Enablement, & SaaS Platforms. The Enablement Section includes the Systems and Data Store Stages.
+- Manages adoption funnels across the section; uses data to drive investment and prioritization decisions  
+- Collaborates on pricing and packaging decisions with cross-functional partners  
+- Establishes the measurement standards and analytics frameworks used across the section
 
-##### SaaS Platforms
+**Cross-Functional Leadership & Collaboration**
 
-The Director of Product Management, SaaS Platforms is the PM DRI for the [SaaS Platforms Section](/handbook/product/categories/#saas-platforms-section) and reports to the VP, Product Management - CI/CD, Enablement, & SaaS Platforms. The SaaS Platforms Section includes the SaaS Platforms Stage.
+- Champions the cross-functional operating model across the section; recognized as a trusted partner by peer Directors  
+- Drives alignment across product, engineering, design, and GTM at the section level  
+- Represents product priorities to senior leadership; influences company-level trade-off decisions
 
-##### Requirements
+**Operational Excellence**
 
-- Familiarity with industry leading subscription management and CRM tools (e.g. Zuora, Salesforce)
-- Strong communications skills and ability to work cross-functionally, especially with GTM counterparts
+- Sets sub-department objectives and operating rhythms; resolves highly complex business challenges  
+- Builds and maintains a high-performing team; removes systemic blockers to execution  
+- Models operational excellence in planning cycles — annual, quarterly, and monthly
 
-#### Director of Product Management - Hiring Process
+**Innovation & Thought Leadership**
+
+- Elevates PM culture across the section by developing decision-makers, storytellers, and outcome drivers  
+- Internally and externally represents GitLab at conferences; demonstrates GitLab's leadership in the space  
+- Champions GitLab values at the organizational level; builds a culture of accountability, craft, and inclusion
+
+### Director of Product Management - Hiring Process
 
 Candidates for this position can generally expect the hiring process to follow the order below. Note that as candidates indicate preference or aptitude for one or more specialties, the hiring process will be adjusted to suit. Please keep in mind that candidates can be declined from the position at any stage of the process.
 
@@ -219,28 +223,57 @@ Candidates for this position can generally expect the hiring process to follow t
 
 This role typically manages 4-6 direct reports, including Product Managers, Group Managers of Product Management, and Directors of Product Management, and reports to the [VP of Product Management](/job-description-library/product/product-leadership/#vp-of-product-management).
 
-#### Senior Director of Product Management - Job Level
+Job Grade: M6
 
-The  Senior Director, Product Management is outlined in the [Job Levels](https://docs.google.com/spreadsheets/d/1kcDb-A2uwchPtTNSJON65BdqS9P0KQmNz0fbNMZMt_M/edit?gid=819074618#gid=819074618) resource.
+Senior Directors shape organizational strategy across multiple sections or a full sub-department. They operate as peers to VPs and C-suite partners, drive long-range investment decisions, and build the leadership bench that sustains GitLab's product ambition.
 
-#### Senior Director of Product Management - Requirements
+Scope: GPMs, SGPMs, Directors, and PMs across multiple sections or a full sub-department. 
 
-- Effective at hiring, coaching, and leading a team of 10+ that typically spans numerous stages, and is composed of Directors, Group Managers, and IC's
-- Demonstrated ability to manage and coach product validation in brand new market areas
-- Skilled at curating excellent cross-stage customer experiences
-- Experience and skill managing products at all stages of the lifecycle (incubation, growth, maturity, decline), and balancing priorities and investment accordingly
+Time Horizon: 2–3 years with a long-range organizational vision.
 
-#### Senior Director of Product Management - Responsibilities
+**Product Strategy & Ownership**
 
-- Visible strategic leader across the company
-- Skilled at big stage communications
-- Capable of coaching team members on excellent communication skills
+- Shapes sub-department strategy; integrates across sections to ensure coherent, company-aligned investment priorities  
+- Leads long-range product planning cycles; anticipates market shifts and positions the organization to respond  
+- Champions platform-level and cross-section initiatives that create durable competitive advantage
 
-#### Senior Director of Product Management - Career Ladder
+**Customer Insight & Engagement**
 
-The next step in the Product Management Leadership job family is to move to the [VP of Product Management](/job-description-library/product/product-management-leadership/) job family.
+- Establishes org-wide customer intelligence systems that scale across sections and inform strategic decisions  
+- Builds and maintains relationships with key strategic partners, analysts, and enterprise customers at the executive level  
+- Ensures the organization stays ahead of market trends; synthesizes intelligence into actionable strategy
 
-#### Senior Director of Product Management - Hiring Process
+**Outcome-Driven**
+
+- Accountable for business outcomes across multiple sections; drives durable improvements in ARR, adoption, and retention  
+- Ensures Directors are managing for impact and outcome — not activity or output  
+- Makes and owns high-stakes investment decisions with significant organizational and business consequences
+
+**Data & Insights**
+
+- Defines measurement standards and investment frameworks used across sections  
+- Leads data-driven decisions on build/buy/partner opportunities at the sub-department level  
+- Identifies and validates emerging market opportunities; brings financial and market proof to strategic bets
+
+**Cross-Functional Leadership & Collaboration**
+
+- Operates as a strategic peer to VPs and C-suite; drives company-wide alignment on product priorities  
+- Leads cross-functional initiatives requiring alignment across product, engineering, sales, marketing, and finance  
+- Resolves complex organizational challenges that span multiple sections or functional areas
+
+**Operational Excellence**
+
+- Defines the operating model and planning cadences across sections; ensures consistency and quality at scale  
+- Leads organizational transformation efforts — structural, process, or cultural — that improve how the org ships  
+- Builds succession depth; ensures Directors are developed and ready for expanded scope
+
+**Innovation & Thought Leadership**
+
+- Recognized externally as a leader in the product management discipline; speaks at industry events and contributes to the field  
+- Drives M\&A evaluation and recommendation at the sub-department level; champions strategic investments  
+- Embeds GitLab values and high-performance culture at scale; develops Directors as culture carriers and leaders
+
+### Senior Director of Product Management - Hiring Process
 
 Candidates for this position can generally expect the hiring process to follow the order below. Note that as candidates indicate preference or aptitude for one or more specialties, the hiring process will be adjusted to suit. Please keep in mind that candidates can be declined from the position at any stage of the process.
 
@@ -252,27 +285,3 @@ Candidates for this position can generally expect the hiring process to follow t
 - Next, candidates will be invited to schedule a 45 minute fifth interview with a Product or Engineering Director or above
 - Next, candidates will be invited to schedule a 45 minute Deep Dive interview with a Product Director
 - Finally, candidates may be asked to schedule a 50 minute final interview with our CEO
-
-## Performance Indicators
-
-Product Leadership is responsible for building the capacity and capability of their team and the groups they support to achieve:
-
-1. Their [relevant Product Performance Indicators](https://internal.gitlab.com/handbook/company/performance-indicators/product/#structure)
-1. Our global [Product KPIs](/handbook/company/kpis/#product-kpis)
-1. Job satisfaction of the team members who report to them (as measured by annual employee engagement survey)
-1. Hiring versus plan and [new hire location factor](https://internal.gitlab.com/handbook/company/performance-indicators/product/#new-hire-location-factor)
-1. IACV attained by assigned [use case](/handbook/marketing/use-cases/) as designated in `Why GitLab` of opportunity [Command Plans](/handbook/sales/command-of-the-message/command-plan/) ([Dashboard](https://app.periscopedata.com/app/gitlab/705822/Product-Management-+-Sales-Opportunity-Feedback)).
-
-In addition, some roles have role-specific activities and performance indicators.
-
-### Group Manager
-
-#### Activities
-
-- Completion of competitive analysis of [product adjacencies](https://www.mckinsey.com/industries/technology-media-and-telecommunications/our-insights/grow-fast-or-die-slow-pivoting-beyond-the-core#)
-- Delivery of cross-stage adoption Opportunity Canvases, such as [Why SCM users do not adopt CI?](https://docs.google.com/document/d/10AqH6kh1b1wSV61e9Hi3XQiLvt3zzdGxhq0Pi4T5m1U/edit#heading=h.4mt5fmtn0ax4)
-
-#### Performance Indicators
-
-- 1 per quarter adjacencies analysis for Stage OR
-- 1 per quarter cross-stage opportunity canvas

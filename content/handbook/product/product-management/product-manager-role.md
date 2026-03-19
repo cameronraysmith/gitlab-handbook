@@ -16,7 +16,7 @@ The GitLab Product team includes team members at various levels of [Product Mana
 | Level | Job Titles| Hierarchy Scopes |
 | ----- | ------------ | ---------------- |
 | IC | [Product Manager](/job-description-library/product/product-manager/#product-manager), [Senior PM](/job-description-library/product/product-manager/#senior-product-manager), [Principal PM](/job-description-library/product/product-manager/#principal-product-manager) | Group, Stage |
-| Manager | [Group Manager Product](/job-description-library/product/product-management-leadership/#group-manager-product-gmp), [Director of Product](/job-description-library/product/product-management-leadership/#director-of-product-management) | Collection of Groups, Stage, Section |
+| Manager | [Group Manager Product](/job-description-library/product/product-management-leadership/#group-product-manager-gpm), [Director of Product](/job-description-library/product/product-management-leadership/#director-of-product-management) | Collection of Groups, Stage, Section |
 | Director | [Director of Product](/job-description-library/product/product-management-leadership/#director-of-product-management), [Senior Director of Product](/job-description-library/product/product-management-leadership/#senior-director-of-product-management) | Section, Collection of Sections |
 | Senior Leader | [VP](/job-description-library/product/product-leadership/#vp-of-product-management) | All Sections (though depending on scope and business need, can also cover less) |
 | Executive | Chief Product Officer | Entire Function |
@@ -45,7 +45,7 @@ The first thing to do is to familiarize yourself with the following handbook pag
 As a GitLab Product Manager, your product scope is huge! It may seem daunting at first, but GitLab is constantly iterating on our processes and organization so that you can be successful. Since everything is in draft, please [make a proposal](/handbook/values/#make-a-proposal) to improve things.
 
 As a PM you may be extremely busy if you try to do everything that people ask you to do. This is not our expectation for the role.
-We do expect you to prioritize expertly and be a [manager of one](/handbook/values/#managers-of-one). And remember what your [core responsibilities](/job-description-library/product/product-manager/#core-pm-responsibilities) are! If you find yourself drowning in To-Dos, take a step back, prioritize, push-back, and focus your energy on the most important things.
+We do expect you to prioritize expertly and be a [manager of one](/handbook/values/#managers-of-one). And remember what your [core responsibilities](/job-description-library/product/product-manager/#what-pms-own) are! If you find yourself drowning in To-Dos, take a step back, prioritize, push-back, and focus your energy on the most important things. Refer to the [Product Manager job family](/job-description-library/product/product-manager/#what-pms-own) for details on what PMs own.
 
 Some helpful reminders:
 
@@ -75,7 +75,7 @@ planned, not come up with every idea or change.
 
 ### Job Requirements
 
-The job requirements and expectations for [Product Managers, Sr. Product Managers, and Principal Product Managers](/job-description-library/product/product-manager/), [Group Manager, Product Management](/job-description-library/product/product-management-leadership/#group-manager-product-gmp)
+The job requirements and expectations for [Product Managers, Sr. Product Managers, and Principal Product Managers](/job-description-library/product/product-manager/), [Group Manager, Product Management](/job-description-library/product/product-management-leadership/#group-product-manager-gpm)
 [Director of Product](/job-description-library/product/product-management-leadership/#director-of-product-management) and
 [VP of Product](/job-description-library/product/product-leadership/#vp-of-product-management) are outlined in our job families pages.
 

@@ -12,7 +12,7 @@ The GitLab Product team includes team members at various levels of [Product Mana
 | Level | Job Families | Hierarchy Scopes |
 | ----- | ------------ | ---------------- |
 | IC | [Product Manager](/job-description-library/product/product-manager/) | Group, Stage |
-| Manager | [Group Manager Product](/job-description-library/product/product-management-leadership/#group-manager-product-gmp), [Director of Product](/job-description-library/product/product-management-leadership/) | Section |
+| Manager | [Group Manager Product](/job-description-library/product/product-management-leadership/#group-product-manager-gpm), [Director of Product](/job-description-library/product/product-management-leadership/) | Section |
 | Senior Leader | [VP](/job-description-library/product/product-leadership/#vp-of-product-management) | All Sections |
 | Executive | [Chief Product Officer](/job-description-library/product/chief-product-officer/) | Entire Function |
 
@@ -46,7 +46,7 @@ expectations the leader should have in working with PMs, but is not intended
 to be hard and fast rules that take the place of having a strong working relationship
 and prioritizing things effectively together.
 
-**Note** - This is intended as a supplement to the [product director](/job-description-library/product/product-management-leadership/) or [group manager of product](/job-description-library/product/product-management-leadership/#group-manager-product-gmp)
+**Note** - This is intended as a supplement to the [product director](/job-description-library/product/product-management-leadership/) or [group manager of product](/job-description-library/product/product-management-leadership/#group-product-manager-gpm)
 job descriptions with specific focus on the interaction between PMs and their managers.
 General job responsibilities can be found at that link.
 
