@@ -2,7 +2,7 @@
 title: "Artifact Registry"
 status: proposed
 creation-date: "2025-12-15"
-authors: [ "@jdrpereira", "@10io" ]
+authors: [ "@jdrpereira", "@10io", "@dmeshcharakou" ]
 coaches: [ "@sxuereb" ]
 dris: [ "@trizzi", "@crystalpoole" ]
 owning-stage: "~devops::package"
@@ -436,6 +436,7 @@ Some ADRs include an **Open Questions** section capturing details not yet decide
 1. [ADR-001: Organizations as Anchor Point](decisions/001_organizations_as_anchor_point.md) - Why the registry anchors to Organizations
 1. [ADR-002: Storage Deduplication Scope](decisions/002_storage_deduplication_scope.md) - Deduplication scoped to Organizations rather than instance-wide
 1. [ADR-003: System Requirements](decisions/003_system_requirements.md) - Infrastructure requirements and performance constraints
+1. [ADR-004: Data and Application Limits](decisions/004_data_and_application_limits.md) - Storage, artifact size, rate, concurrency, and entity count limits
 1. [ADR-020: Authentication Flow](decisions/020_authentication_flow.md) - Authentication design for the Artifact Registry
 <!--
 1. [ADR-005: Implementation Architecture](decisions/005_implementation_architecture.md) - Rails monolith vs satellite service decision
