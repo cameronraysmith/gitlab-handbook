@@ -3,7 +3,6 @@
 
 | Date       | Host                 | Speaker 1              | Speaker 2         | Speaker 3         | Speaker 4\* |
 |------------|----------------------|------------------------|-------------------|-------------------|------------|
-| 2026-03-18 | Alexander Kozovski   | Sayo Bittencourt       | Michael Fangman   | Chad Lavimoniere  |            |
 | 2026-04-01 | Paul Wright          | Jason Hung             | Taylor Vanderhelm | TBD      |            |
 | 2026-04-15 | Marissa Henri        | Emily Bauman           | Nick Leonard      | Austin Regnery    |            |
 | 2026-04-29 | Gina Thisse         | Jesse Young            | Katie Macoy       | Alyssa Trinh      |            |
