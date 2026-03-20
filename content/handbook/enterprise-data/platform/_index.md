@@ -81,6 +81,7 @@ This document is limited to describe the Data Platform conceptually. There are o
 * [Meltano](https://internal.gitlab.com/handbook/enterprise-data/platform/Meltano-Gitlab/)
 * [R/RStudio](/handbook/enterprise-data/platform/rstudio/)
 * [Tableau](/handbook/enterprise-data/platform/tableau/)
+* [Agentic Tool Development](/handbook/enterprise-data/platform/agentic-tool-development/)
 
 ## <i class="fas fa-cubes fa-fw -text-orange"></i>Our Data Stack
 
