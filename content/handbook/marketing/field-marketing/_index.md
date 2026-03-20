@@ -85,8 +85,8 @@ If you are interested in requesting Regional Marketing's support for a particula
 | AMER - Public Sector Manager | Annatasia DeAngelis  |  `@adeangelis1` |
 | AMER - Public Sector Federal | Micaila Gardiner |  `@micailagardiner` |
 | AMER - Public Sector State, Local, and Education (SLED) | Robert Pokrashevsky | `@Rpokrashevsky` |
-| APJ - APAC/ANZ | Kate Baker | `@kbaker4` |
-| APJ - APAC/SEATK and India | Catherine Chien | `@cchien1` |
+| APJ - ANZ | Vivian Du | `@viviandu` |
+| APJ - SEATK and India | Catherine Chien | `@cchien1` |
 | APJ - Japan  | Shu Kawaguchi | `@skawaguchi1` |
 | EMEA Southern Europe | Juliette Francon | `@ju` |
 | EMEA Northern Europe | Neha Pujari | `@npujari2` |
@@ -923,7 +923,7 @@ For more information regarding Partner Marketing, channel, alliance, and hypersc
 | AMER West Coast | Em Liberato | Lisa Cartagena |
 | AMER Public Sector | Annatasia DeAngelis and Micaila Gardiner | David LaTour |
 | AMER LATAM | Amy Moy | Rodrigo Rios |
-| APJ APAC | Kate Baker and Catherine Chien | SJ Lim |
+| APJ ANZ and SEATK+India | Vivian Du and Catherine Chien | SJ Lim |
 | APJ Japan | Shu Kawaguchi | Ryuichiro Shinoki |
 | EMEA Southern Europe | Marcus Hall & Juliette Francon | Tristan Ouin |
 | EMEA Northern Europe | Neha Pujari| Aaron Burgess |
