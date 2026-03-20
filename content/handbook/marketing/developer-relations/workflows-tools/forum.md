@@ -397,9 +397,13 @@ The [trust levels](https://blog.discourse.org/2018/06/understanding-discourse-tr
 
 Requires an administrative login. Open an issue with mockup design before changing the design.
 
-- [Themes](https://forum.gitlab.com/admin/customize/themes/2): Top navbar menu navigation
-- [Colors](https://forum.gitlab.com/admin/customize/colors/1)
-- [User Fields](https://forum.gitlab.com/admin/customize/user_fields) asked during user registration: `GitLab Username`
+- [Themes](https://forum.gitlab.com/admin/config/customize/themes)
+  - Default theme: [Top Navbar](https://forum.gitlab.com/admin/customize/themes/2), menu navigation
+  - [Theme Components](https://forum.gitlab.com/admin/config/customize/components): OneTrust banner, Mermaid charts
+- [Colors](https://forum.gitlab.com/admin/config/colors)
+  - Default color: [gitlab](https://forum.gitlab.com/admin/customize/colors/1)
+- [User Fields](https://forum.gitlab.com/admin/config/user-fields)
+  - Asked during user registration: `GitLab Username`
 
 Workflow for applying customizations:
 
@@ -419,6 +423,10 @@ The OneTrust cookie banner is added as a [theme component with custom CSS/HTML](
 ##### Google Analytics
 
 Google Analytics is configured using the `GTM container ID` setting in the [`Basic Setup` section](https://forum.gitlab.com/admin/site_settings/category/basic?filter=csp). Walkthrough for GA4 in [this issue (internal)](https://gitlab.com/gitlab-com/marketing/marketing-strategy-performance/-/issues/1439#note_1697104119)
+
+##### Mermaid charts
+
+[Discourse Mermaid](https://meta.discourse.org/t/discourse-mermaid/218242?tl=en) is added as a [remote theme component](https://forum.gitlab.com/admin/customize/themes/10) with custom settings. This allows users to write code blocks with Mermaid chart rendering support, providing the same UX as with GitLab flavored Markdown. Examples are added to the [formatting FAQ topic](https://forum.gitlab.com/t/community-first-steps-code-config-log-block-formatting-in-topics-and-replies/72138#p-116262-mermaid-charts-10).
 
 #### API
 
