@@ -1,5 +1,5 @@
 ---
-title: "Sales Quick Start"
+title: "GitLab Revenue Academy"
 description: "GitLab Revenue Academy is the onboarding program for all new hires in the CRO org. It is our most ambitious onboarding experience yet — a blended learning journey designed to get new field team members customer-ready within their first 30 days."
 ---
 
@@ -23,13 +23,13 @@ New hires are enrolled on a rolling, weekly basis.
 
 ## GitLab Learner Journey
 
-<iframe src="https://docs.google.com/presentation/d/e/2PACX-1vQllSdgaO4pZ3ABn2zX3oqUeHi5gkUd3DzgbM2q14L3BQcYWLTaiBGgn2N1wGWcUM3J4cAQRrMz-Xdw/pub?start=false&loop=false&delayms=3000" frameborder="0" width="960" height="569" allowfullscreen="true" mozallowfullscreen="true" webkitallowfullscreen="true"></iframe>
+<iframe src="https://docs.google.com/presentation/d/e/2PACX-1vQllSdgaO4pZ3ABn2zX3oqUeHi5gkUd3DzgbM2q14L3BQcYWLTaiBGgn2N1wGWcUM3J4cAQRrMz-Xdw/pubembed?start=false&loop=false&delayms=3000" frameborder="0" width="960" height="569" allowfullscreen="true" mozallowfullscreen="true" webkitallowfullscreen="true"></iframe>
 
 ## Program Structure
 
 Revenue Academy is organized into four components that run across the first 6-8 weeks of onboarding, with simultaneous engagement from hiring managers and buddies throughout.
 
-### Component 1: GitLab Foundations (Weeks 1-2)
+### Component 1: GitLab Foundations 
 
 Self-paced, role-based eLearning covering foundational product knowledge, GitLab's positioning and differentiation, and an overview of the revenue organization.
 
@@ -37,13 +37,13 @@ Topics include:
 
 - The Revenue Org and Culture ("Who we are") — org structure, culture, intro to departments
 - Product, Positioning, and Differentiation ("What we sell") — AI Modernization (including DAP certification), DevOps Modernization, Security Modernization
-- Role-based learning paths for: xDRs, Enterprise/Commercial Sales, New Business Sales, Ecosystem Sales, SA, CSM, CSE, Renewals Manager, and All Other Roles
+- Role-based learning paths for: xDRs, Enterprise/Commercial Sales, New Business Sales, Ecosystem Sales, SA, CSM/A, CSE, Renewals Manager, PS and All Other Roles
 
 **Checkpoint:** Complete all coursework and pass knowledge checks by end of Week 3
 
 ---
 
-### Component 2: Command of the Message (Week 3)
+### Component 2: Value Sales Methodology
 
 Live, virtual, facilitator-led sessions covering GitLab's value selling framework and discovery methodology.
 
@@ -60,7 +60,7 @@ Format: Four 2-hour sessions
 
 ---
 
-### Component 3: Skills Development (Weeks 4-5)
+### Component 3: Role Based Skills Development Sessions
 
 Live virtual workshops facilitated by business SMEs and stakeholders, focused on role-specific skills, tools, and processes. Tools and process content is delivered asynchronously (docs and video); live sessions are reserved for skills and behaviors like objection handling and negotiation.
 
@@ -72,7 +72,7 @@ Format: Live virtual sessions offered on a rolling monthly rotation
 
 ---
 
-### Component 4: In-Person Graduation (Weeks 6-8)
+### Component 4: In-Person Graduation Workshop
 
 A 2- to 2.5-day regional event serving as both a cross-functional collaboration opportunity and the graduation capstone.
 
