@@ -5,6 +5,8 @@ description: "Learn about the GitLab Contributors Program from the Contributor S
 
 ## Summary
 
+**This program is currently on hold. The objective of growing number of contributions is one of the main unchanged objectives, but the capacity to change any of the strategic decisions, to better understand who & why people contribute are awaiting further capacity allocations with the Developer Relations Programs team.**
+
 The GitLab Contributors Program drives strategic growth of our open source contributor community to deliver measurable product improvements and a sustainable pipeline of contributing end users.
 By converting users into active contributors and then champions of GitLab, we create a scalable model where contributors solve real challenges, deepen their knowledge of GitLab, and tackle larger intiatives that impact millions of users.
 
