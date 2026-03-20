@@ -290,6 +290,7 @@ Based on certain criteria, a lead may auto-MQL. Note that any auto-MQL is consid
 | Web Chat - <br>Qualified  |Web chat interaction or meeting scheduled | +100 | 1/day |
 |* Inbound - Med|Inbound form, not above and excluding Startup applicants |    +100|1/day|
 |MM+ Valuable Trials | MM+ and Valuable Trials w/ EDU exclusion (SaaS & Self-Managed)  |+100 |1/6 months|
+|Trials that are Setup for team/company Use|Trials that are Setup for team/company Use|+100|1/6 months|
 
 #### Behavior Scoring
 

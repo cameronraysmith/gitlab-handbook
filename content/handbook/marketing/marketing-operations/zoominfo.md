@@ -146,17 +146,15 @@ To do this, follow the steps below:
 - Create Lead List Views & Contact List Views and filter using the operational field;
 - Create & Schedule Zoominfo enrichment jobs for both leads & contacts and select enrichment via the list views created at the previous step.
 
-### Groove Integration
+## Allow Lead Duplicate Creation
 
-The Zoominfo Groove Integration is live and you may export leads directly using it. The records, once exported as leads, will be created in SFDC and added to the selected Groove flows.
+Previously, the Zoominfo Chrome extension blocked lead exports when a matching lead already existed in Salesforce. In duplicate scenarios, reps couldn’t import directly from the ZoomInfo Chrome extension and instead had to create leads manually, which slowed sequence enrollment and added unnecessary friction to their workflow.
 
-There are three basic ways to export as detailed in [this GitLab Unfiltered video](https://www.youtube.com/watch?v=EJ1y5XkzZ9I):
+We’ve now enabled ZoomInfo to create duplicate leads in Salesforce and rely on a [RingLead deduplication job](https://gitlab.ringlead.com/deduplication/96556301/general/) that runs daily at 3 PM ET to identify and merge new duplicates. 
 
-- ZI Chrome Extension (Expand only);
-- Advanced Search in ZI;
-- Company Org Chart in ZI;
+The toggle for this lives in the ZoomInfo Salesforce integration settings (under the lead export/duplicate handling configuration) where “Allow Lead Duplicate Creation” can be turned on. This keeps the Chrome extension useful in the scenarios reps care about most—quickly pulling in fresh enrichment and getting prospects into sequences immediately, while the scheduled cleanup maintains data quality and keeps duplicate volume under control.
 
-### Marketo Integration
+## Marketo Integration
 
 The Marketo integration is utilizing ZoomInfo's **Enrich** product. This is done on an automated basis utilizing a webhook.
 
@@ -168,7 +166,7 @@ Marketo/ZoomInfo webhook is triggered, on form-fill, when the person record fill
 
 Enrich is mostly set to enrich the ZoomInfo fields. The ZoomInfo ([ZI]) fields, will have their values overwritten with the most up to date information. The other standard fields like `Employees Bucket` or other Marketo standard fields like (First Name, Last Name, Job Title) are getting enriched only if the information is missing.
 
-### Zoominfo Tagging
+## Zoominfo Tagging
 
 When you're importing leads from ZoomInfo, you can now use Zoominfo Tag to tag your leads in SFDC. If you tag and import records into SFDC, that tag will sync to the SFDC field called `Groove tag`. This field can be used for other tagging purposes as well.
 
@@ -180,7 +178,7 @@ Keep in mind that you'll have to tag the records before you export. The tagging 
 
 `Reminder:` Sometimes when you import folks into SFDC, the person already exists in our SFDC as a contact, not a lead. Zoominfo will enrich the individual that already exists in our SFDC and tag will apply on it. To surface these individuals, you'll need to use an identically make a contacts list view.
 
-### Is your Google Chrome stalling?
+## Is your Google Chrome stalling?
 
 This may be related to the Zoominfo Google Chrome extension. To troubleshoot the issue that you are encountering, we recommend following the steps outlined below:
 

@@ -58,6 +58,8 @@ To apply these filters in your Smart List in Marketo, select `Member of Smart Li
 
 You do not need to use the compliance segmentation in Marketo in your email sends, only the Smart Lists above as the segments are incorporated into the Smart Lists.
 
+We also have additional filters that should be used on emails. These are built into the list templates, but please confirm the correct exclusions are on operational emails. Details can be found in the [internal handbook](https://internal.gitlab.com/handbook/marketing/marketing-ops-and-analytics/marketing-operations/marketo/).
+
 ### Localized email footer snippet
 
 We have a [Localized email footer snippet](https://engage-ab.marketo.com/?munchkinId=194-VVC-221#/classic/SN15Z1B2ZN16) that can be used on localized email. This footer will include our standard unsubscribe and preference center in the language preferred by the person being emailed, based on their language preference segment. To add this footer to a nurture email (instructions are the same for most emails on the modular template):
