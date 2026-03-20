@@ -9,8 +9,6 @@ The Product Data Insights group consists of a team of product analysts. This gro
 the Enterprise Data & Insights organization and serves as an analytics team to support
 the GitLab Product Organization, in addition to product data-related analysis across GitLab.
 
-Read more about what we do at GitLab on our [Direction](https://about.gitlab.com/direction/product-analysis/) page.
-
 ### Team members
 
 Product Data Insights is a small (but mighty) team. In order to support the Product and
