@@ -78,9 +78,8 @@ If you are interested in requesting Regional Marketing's support for a particula
 | Region | FM DRI | GitLab User ID |
 | ------ | ------ | -------------- |
 | AMER - FinServ | Beth Parker | `@BParker` |
-| AMER - Northeast and Southeast| Stacey Goldman | `@sgoldman`  |
-| AMER - North and Canada  | Julie Wyatt | `@Julie Wyatt` |
-| AMER - West Coast and Southwest |  Em Liberato  | `@eliberato` |
+| AMER - Canada, Northeast and Southeast | Stacey Goldman | `@sgoldman`  |
+| AMER - North, West Coast and Southwest | Em Liberato | `@eliberato` |
 | AMER - LATAM  |  Amy Moy | `@amoy1` |
 | AMER - Public Sector Manager | Annatasia DeAngelis  |  `@adeangelis1` |
 | AMER - Public Sector Federal | Micaila Gardiner |  `@micailagardiner` |
