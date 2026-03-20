@@ -240,20 +240,19 @@ If a field needs to be created in Marketo AND SFDC, it must be created in SFDC f
 
 If you need assistance with Sales Systems follow the next steps:
 
-1. Open an [Sales System issue](https://gitlab.com/gitlab-com/sales-team/field-operations/systems/-/issues/new) in their project and assign the label `entapps-customer::MOPS`.
-    - If the issue is a part of a committed PMO project, please add the label `MktgSystems-PMO`
-2. If Mops member can create a changeset, please do so shortly after creating the issue to decrease time to deploy,
-3. Add [prioritization label](/handbook/marketing/marketing-operations/#labeling) of `MktgOpsPrio::00: Requested`
-4. Business process owner (Amy or Christine) will review, and if they approve of the request from a business standpoint, they will check the appropriate box and add the `MktgOpsPrio::01: Approved` label. If not, the request will stay in `MktgOpsPrio::00: Requested` status until blockers or outstanding questions are resolved.
-5. Once approved, requests will be added to the prioritization queue by the business proess owner to review with Sales Systems or the PMO and labeled `MktgOpsPrio::02: In Queue - Mops`
-6. Once Systems or PMO has agreed to take on work, the request will be added to a `Temp` holding milestone for further prioritization, and labeled `MktgOpsPrio::03: In Queue - Systems`
-7. Once a milestone is added and the issue is discussed, the label will be updated to `MktgOpsPrio::04: Actioned` by the MktgOps representative that is in the prioritization call.
+1. Open an [Sales System issue](https://gitlab.com/gitlab-com/sales-team/field-operations/systems/-/issues/new) in their project and assign the label `ETA Customer::Marketing Ops`.
+   - If the issue is a part of a committed PMO project, please add the label `MktgSystems-PMO`
+2. Add [prioritization label](/handbook/marketing/marketing-operations/#labeling) of `MktgOpsPrio::00: Requested`
+3. Business process owner (BPO) will review, and if they approve of the request from a business standpoint, they will check the appropriate box and add the `MktgOpsPrio::01: Approved` label. If not, the request will stay in `MktgOpsPrio::00: Requested` status until blockers or outstanding questions are resolved.
+4. Once approved, requests will be added to the prioritization queue by the business proess owner to review with Sales Systems or the PMO and labeled `MktgOpsPrio::02: In Queue - Mops`
+5. Once Systems assigns, but does not yet add to a milestone, the issue is labeled `MktgOpsPrio::03: In Queue - Systems`
+6. Once a milestone is added and the issue is discussed, the label will be updated to `MktgOpsPrio::04: Actioned` by the MktgOps representative that is in the prioritization call.
     - Once the label has been updated to `MktgOpsPrio::04: Actioned`, follow along with the Sales Systems labels for next steps.
-8. Systems will work on the issue and push any updates to the Staging environment first
-9. Once systems build, it is the responsibility of the Business Owner to test and accept. The Business Owner must show proof (such as a testing plan, or screenshot) that the solution is working correctly in the staging environment. This is an important step that represents acceptance of the solution, its testing, and the authority to change the related process. The issue will stay in `MktgOpsPrio:: 05: Business Owner UAT` during this time.
-10. Once ready to deploy, Systems manager will add `SFDCReleaseHelp` to flag to release managers it is ready for production release. Marketing Ops label should be updated to `MktgOpsPrio::05: Pending Release`
-11. Once in production, MktgOps should confirm again that the field/update in SFDC and corresponding/impacted systems is working as anticipated. Label updated to `MktgOpsPrio::06: Completed`
-12. Issue is closed and completed.
+7. Systems will work on the issue and push any updates to the Staging environment first
+8. Once systems build, it is the responsibility of the Business Owner to test and accept. The Business Owner must show proof (such as a testing plan, or screenshot) that the solution is working correctly in the staging environment. This is an important step that represents acceptance of the solution, its testing, and the authority to change the related process. The issue will stay in `MktgOpsPrio:: 05: Business Owner UAT` during this time.
+9. Once ready to deploy, Systems manager will add `entapps-status:: ready to deploy` to flag to release managers it is ready for production release. Marketing Ops label should be updated to `MktgOpsPrio::05: Pending Release`
+10. Once in production, MktgOps should confirm again that the field/update in SFDC and corresponding/impacted systems is working as anticipated. Label updated to `MktgOpsPrio::06: Completed`
+11. Issue is closed and completed.
 
 **Other helpful links:**
 
@@ -266,8 +265,7 @@ Workato is a low-code/no-code tool used to for automations and integrations acro
 1. Request the creation of a new automation/integration
       - For types of request that involve building something from scratch and you require assistence from the Integrations team
         1. Open an issue in the [Integrations Work](https://gitlab.com/gitlab-com/business-technology/enterprise-apps/integrations/integrations-work/-/issues/new) and follow the instructions in the issue template.
-        2. If the issue relates to marketing operations, make sure to tag @mihaiConteanu or @amy.waller
-
+        2. If the issue relates to marketing operations, make sure to tag @stran5 or @amy.waller
 2. Bug fixing or deploying recipes developed in the testing environment
       - For fixing issues with currently working recipes or to test and review an independently built recipe before moving it into production. Due to SOX compliance, any change to a recipe in production needs to be acompanied by a change management issue.
         1. Open an issue in the [Integrations Work Project](https://gitlab.com/gitlab-com/business-technology/enterprise-apps/integrations/integrations-work/-/issues/new) and depending on your specific need, choose a template for _Bug_, _Change_, or _Default_ and follow the instructions in the issue template.
@@ -421,6 +419,7 @@ Click to see dropdown list of available status page URLs.
 - [Hightouch](https://status.hightouch.io/)
 - [Outreach](https://status.outreach.io/)
 - [Goldcast](https://status.goldcast.io/)
+- [Aceelevents](https://status.accelevents.com/)
 
 </details>
 

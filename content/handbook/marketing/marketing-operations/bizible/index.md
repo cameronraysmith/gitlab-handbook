@@ -60,32 +60,15 @@ AMM tracks the position of a touchpoint based on its timing to other touchpoints
 
 ### Attribution Models
 
-GitLab uses [AMM's Custom Attribution model](/handbook/marketing/marketing-operations/bizible/#custom-attribution-based-on-bizible-machine-learning-algorithm) based on a unique machine learning algorithm from AMM. The Custom model uses our touchpoint data to calculate attribution weights for each stage based on how much each opportunity stage drove the deal to close.
+Adobe Marketo Measure (AMM) remains our system of record for **Buyer Touchpoints (BTs)** and **Buyer Attribution Touchpoints (BATs)** and provides several out-of-the-box attribution models (e.g., First Touch, U-Shaped, W-Shaped, Custom). AMM's Custom model still runs in the application, but it is **no longer treated as GitLab’s primary source of truth for marketing pipeline attribution**.
 
-Adobe Marketo Mesure supports [other attribution methods](https://experienceleague.adobe.com/en/docs/marketo-measure/using/introduction-to-marketo-measure/overview-resources/marketo-measure-attribution-models) not used by GitLab.
+Today, GitLab's primary pipeline-level attribution is defined in a **GitLab-owned multi-touch attribution model implemented in our Snowflake data warehouse**, not in the AMM Custom model. In this setup:
 
-**How is the Machine Learning model Calculated?**
+- AMM supplies the **raw touchpoint data and touchpoint-level model outputs**.
+- Our Enterprise Data models (**`fct_crm_attribution_touchpoint` → `mart_crm_attribution_touchpoint`**) apply GitLab's **data-driven weights and time-decay logic** to assign pipeline credit across touchpoints.
+- These warehouse models power our FY26+ marketing pipeline metrics, including **Marketing Generated Pipeline (MGP)** and **Marketing Progressed Pipeline (MPP).**
 
-AMM calculates the importance of each custom stage by using all of GitLab's touchpoint data. The criteria used to determine the importance of each stage are:
-
-- **Model Accuracy:** If we build a predictive model with the touchpoint data to predict whether we will win a deal eventually, how accurate will the model be? Higher predictive accuracy means that the details of this stage correlates more with whether a deal will close
-- **Conversion Rate:** If Leads or Opportunities at this certain stage convert to the next stage at a high rate, this suggests that the marketing activities that occurred at this stage didn't matter very much. Conversely, if a certain stage converts to the next stage at a low rate, this can suggest that the marketing activities that occurred at this stage were influential in driving the conversion.
-- **Touchpoint Uniqueness Weight:** If a stage occurs as a standalone transition, meaning there weren't any other stage transitions that occurred at the same time, this stage could receive a higher attribution weight. Conversely, if a touchpoint for a stage is shared with other stages (e.g. the touchpoint shares the First Touch, Lead Conversion, and Opportunity Conversion stages) this stage could receive a lower attribution weighting.
-The final weight for a custom stage is calculated as such:
-
-```text
-Model Percentage = Model Accuracy x Conversion Rate x Touchpoint Uniqueness Weight
-```
-
-The Custom Attribution Model's machine learning algorithm improves as it collects more data but does not automatically adjust stage weights. To ensure GitLab is using the best model, during the first month of the fiscal year, the Marketing Operations team updates the weight of each stage. The previous weights can be seen [on this Google Sheet](https://docs.google.com/spreadsheets/d/1gE0rLgVjz04kEEaZtw763SLcKlRcq5y4/edit#gid=1524071528).
-
-Currently the Custom Model has the following weights for each stage (updated February 14th, 2025):
-
-- **First Touch** - 34.3%
-- **Opportunity Creation** - 16.9%
-- **SAO** - 13.4%
-- **Closed (Lost, Won)** - 19.4%
-- **Middle Touches** - 16%
+The full methodology, including how data-driven touchpoint weights and time-decay are combined over a 365-day lookback window, is documented in the [Marketing Analytics handbook page](https://internal.gitlab.com/handbook/marketing/marketing-ops-and-analytics/marketing-analytics/marketing_pipeline_attribution)
 
 ### Online vs. Offline Touchpoints
 

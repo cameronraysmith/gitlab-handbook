@@ -204,7 +204,7 @@ Full Process Details → [BDR Sequence Creation Request Issue Template](https://
 
 ## Signature
 
-Sales Development will be set by Terminus Email Experiences. The integration is live so you will just need to sync your gmail for it to come through. It can take 24-48 hours for you to see the signature populate. If you make any changes to your signature, it will take about 24 hours to see it live.
+Sales Development will be set by Opensense. The integration is live so you will just need to sync your gmail for it to come through. If you need to make any changes in your signature, please do it through Opensense.
 
 ## Email Sending limits
 
@@ -303,9 +303,9 @@ All XDRs will be able to leverage the local dial feature. Outreach will automati
 
 ## Call Troubleshooting
 
-- Call Audio Troubleshooting- If you are experiencing any issues with the call audio after the call is connected. Please follow the steps as outlined in the linked page.
+- [Call Audio Troubleshooting](https://support.outreach.io/support/solutions/articles/159000426364)- If you are experiencing any issues with the call audio after the call is connected. Please follow the steps as outlined in the linked page.
 
-- Call Connection Troubleshooting - If you are experiencing any issues with the call not connecting. Please follow the steps as outlined in the linked page.
+- [Call Connection Troubleshooting](https://support.outreach.io/support/solutions/articles/159000425754-troubleshooting-outreach-voice-call-connection-issues) - If you are experiencing any issues with the call not connecting. Please follow the steps as outlined in the linked page.
 
 ## Inbound Calls
 
@@ -320,6 +320,40 @@ Outreach will route inbound calls with local presence in the following order:
 - If the phone number matches a single Prospect, route the last active user that called this number using ANY local presence phone number.
 - If the phone number matches a call (to/outgoing or from/incoming), route to the user that was on that call.
 - If the local number has never been used by Outreach (ex: the local number was recently purchased but never used), Outreach routes the call to the most recent active Outreach user.
+
+## Requesting a New Phone Number in Outreach
+
+**Overview**
+
+If you believe your current Outreach phone number has been flagged as spam, you can request a replacement number by following the process below. All requests require evidence that your current number is marked as spam before a new number will be provisioned.
+
+**Step 1: Confirm Your Number Is Marked as Spam**
+
+Before submitting a request, you must verify and document that your number has been flagged. Acceptable forms of evidence include:
+
+- A screenshot from a spam-checking tool such as [Should I Answer](https://www.shouldianswer.net/), or a similar number reputation service showing your number is flagged
+- A screenshot or recording of a prospect's caller ID displaying "Spam," "Spam Likely," or "Scam Likely"
+
+**Step 2: Submit a Request**
+
+Once you have documented evidence, submit a request through the **#mktgops** Slack channel or open a Marketing Operations issue with the following information:
+
+- Your current Outreach phone number
+- Your Outreach username / email
+- Your evidence (screenshot, as outlined above)
+- Your preferred area code for the replacement number (if applicable)
+
+**Step 3: Review and Provisioning**
+
+Marketing Operations will review your request. If the evidence is sufficient, a new number will be provisioned and assigned to your Outreach profile. You will be notified via Slack or GitLab issue when the change is complete.
+
+**Important Notes**
+
+- Requests submitted without spam evidence will not be processed.
+- To maintain number reputation, avoid high-volume cold calling patterns that can trigger carrier spam filters. Review best practices in the [Sales Development Outreach Playbook](/handbook/marketing/marketing-operations/outreach/#best-practices).
+- Number replacement does not guarantee the new number will remain spam-free. Calling cadence and behavior are the primary factors in number reputation.
+
+**Questions?** Reach out to Marketing Operations in **#mktgops**.
 
 ## Sync to/ From CRM Process
 
