@@ -308,6 +308,10 @@ Regional Marketing utilizes [Tableau](/handbook/enterprise-data/platform/tableau
 
 In addition to Tableau, we also utilize numerous saved reports in SFDC under the Regional Marketing folder [here](https://gitlab.lightning.force.com/lightning/r/Folder/00l61000000GAAtAAO/view?queryScope=userFolders).
 
+## Cross-Functional Partner Support Reporting
+
+Regional Marketing's SSoT is our budgeting and planning tool, [Allocadia](/handbook/marketing/strategy-performance/allocadia/). As soon as an event is ready for planning, our Regional Marketers add various details about the event into Allocadia. Our Allocadia panels include questions regarding whether support (staffing, content, branding, etc.) will be required from various teams. At the beginning of each month, a report of those details is pulled from Allocadia and submitted in [this epic](https://gitlab.com/groups/gitlab-com/marketing/-/work_items/5773). The monthly report includes all events through the remainder of the fiscal year that request cross-functional support.
+
 ## Rescheduling or Canceling Events
 
 ### Rescheduling or Canceling a Webcast or Virtual Workshop
