@@ -332,3 +332,7 @@
 
 # GitLab Dedicated SLAs page moved to docs - remove 2026-12-18
 /handbook/engineering/infrastructure-platforms/gitlab-dedicated/slas/ https://docs.gitlab.com/administration/dedicated/disaster_recovery/ 301
+
+# DevRel strategic plans moved under programs - remove 2026-09-20
+/handbook/marketing/developer-relations/strategic-plans/ /handbook/marketing/developer-relations/programs/strategic-plans/ 301
+/handbook/marketing/developer-relations/strategic-plans/contributor-program-unification/ /handbook/marketing/developer-relations/programs/strategic-plans/contributor-program-unification/ 301
