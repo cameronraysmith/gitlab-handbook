@@ -13,10 +13,6 @@ The purpose of this page is to outline the UTM strategy of the Community team an
 - Referencing surveys, blog posts, release posts or any other Content
 - Referencing Documentation pages
 
-### Campaign manager
-
-[CommunityApps](https://campaign-manager.gitlab.com) makes using working with this UTM Strategy easier, you can learn more in the CommunityApps [User Guide](/handbook/marketing/developer-relations/community-apps/campaign-manager/).
-
 ## <i class="" id="utm-parameters"></i> UTM Parameters
 
 UTM Parameters are used to track how a user got to a website, their transition through the website and at what point they existed. For the community team, UTM parameters will help use measure the impact of engagements with the community in driving contributions to GitLab and subscriptions. Choice of UTM parameters is restricted to certain values and managed by the MS & A team. Maintaining standards is essential for data to get to the right destination in Google Analytics and Sisense. The UTM parameters for agreed on for community team are as follows.

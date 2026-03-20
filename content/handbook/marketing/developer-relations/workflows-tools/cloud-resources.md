@@ -12,7 +12,6 @@ The Google Cloud project `group-community-a29572` is used for:
 
 | Name | Type | Scope | Team | Resources | Notes |
 |------|-------|------|------|-----------|-------|
-| Community App (UTM, URL Shortener) | Service | Production | Developer Advocacy | EC2 VM, Cloud Run (router, QR code), SQL (API) | [handbook](/handbook/marketing/developer-relations/community-apps/) |
 | Demo projects | Demos | Testing/Staging | Developer Advocacy | GKE clusters, VMs, DNS  | [handbook](/handbook/marketing/developer-relations/developer-advocacy/projects/#project-resources) |
 | Contributors Success | Storage/Traffic | Production | Contributors Success | Storage | [GDK-in-a-box virtual images](https://gitlab.com/gitlab-org/gitlab-development-kit/-/blob/main/doc/gdk_in_a_box.md) |
 
