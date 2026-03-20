@@ -74,7 +74,7 @@ We use GitLab to plan, collaborate and execute. More information about where and
 ### <i class="far fa-edit fa-fw color-orange font-awesome"></i> Our handbooks
 
 - [Developer Relations Engineering](/handbook/marketing/developer-relations/engineering/)
-  - [Contributors Program](/handbook/marketing/developer-relations/contributors-program/)
+  - [Contributors Program](/handbook/marketing/developer-relations/programs/contributors-program/)
 - [Developer Advocacy](/handbook/marketing/developer-relations/developer-advocacy/)
 - [Developer Relations Programs](/handbook/marketing/developer-relations/programs/)
   - [Open Source](/handbook/marketing/developer-relations/programs/open-source-program/)
