@@ -77,9 +77,7 @@ Non-Enterprise Users.
 Users are visible across all Organizations. This allows Users to move between
 Organizations. Users can join an Organization by:
 
-1. Being invited by an Organization Owner. Because Organizations are private for
-   now, only the Organization Owner can add new Users to an Organization
-   by inviting them to create an account.
+1. Being invited by an Organization Owner to create an account.
 
 1. Becoming a Member of a Namespace (Group, Subgroup, or Project) contained
    within an Organization. A User can become a Member of a Namespace by:
@@ -105,38 +103,7 @@ TBD
 
 ## When can Users see an Organization?
 
-For Protocells, an Organization can only be private. Private Organizations can
-only be seen by their Organization members. They can only contain private Groups
-and Projects.
-
-For Cells 2.0, Organizations can also be public. Public Organizations can be
-seen by everyone. They can contain public and private Groups and Projects.
-
-In the future, Organizations will get an additional internal visibility setting
-for Groups and Projects. This will allow us to introduce internal Organizations
-that can only be seen by the Users it contains. This would mean that only Users
-that are part of the Organization will see:
-
-- The Organization front page, instead of a 404 when navigating to the
-  Organization URL
-- Name of the Organization
-- Description of the Organization
-- Organization pages, such as the Activity page, Groups, Projects, and Users
-  overview. Content of these pages will be determined by each User's access to
-  specific Groups and Projects. For instance, private Projects would only be
-  seen by the members of this Project in the Project overview.
-- Internal Groups and Projects
-
-As an end goal, we plan to offer the following scenarios:
-
-| Organization visibility | Group/Project visibility | Who sees the Organization? | Who sees Groups/Projects? |
-| ------ | ------ | ------ | ------ |
-| public | public | Everyone | Everyone |
-| public | internal | Everyone | Organization members |
-| public | private | Everyone | Group/Project members |
-| internal | internal | Organization members | Organization members |
-| internal | private | Organization members | Group/Project members |
-| private | private | Organization members | Group/Project members |
+For details on Organization visibility, see [Visibility](_index.md#visibility).
 
 ## What can Users see in an Organization?
 

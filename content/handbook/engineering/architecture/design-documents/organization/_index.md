@@ -76,6 +76,13 @@ All Organization data and functionality in GitLab will be isolated.
 Isolation means that data and features can never cross Organization boundaries.
 This is covered in further detail at [Organization Isolation](isolation.md).
 
+On GitLab.com, organizations begin in a **non-isolated** state to support the
+gradual transition of top-level groups out of the Default Organization.
+Features that depend on organization-scoped data must check whether the current
+organization is non-isolated, or isolated, before enforcing organization boundary rules.
+See [ADR 008: Non-isolated organizations on GitLab.com](decisions/008_non_isolated_organizations_gitlab_com.md)
+for full details.
+
 ## Impact of the Organization on Other Domains
 
 Here is a growing list of pages that describe in more detail how
@@ -132,6 +139,37 @@ graph TD
 ## User Management
 
 For details on how Users are managed within an Organization, see [Organization Users](users.md).
+
+## Visibility
+
+Organizations can be public or private. Public Organizations can be seen by
+everyone. They can contain public and private Groups and Projects. Private
+Organizations can only be seen by their Organization members. They can only
+contain private Groups and Projects.
+
+In the future, Organizations will get an additional internal visibility setting
+for Groups and Projects. This will allow us to introduce internal Organizations
+that can only be seen by the Users it contains. This would mean that only Users
+that are part of the Organization will see:
+
+- The Organization front page, instead of a 404 when navigating to the
+  Organization URL
+- Name of the Organization
+- Description of the Organization
+- Organization pages, such as the Activity page, Groups, Projects, and Users
+  overview. Content of these pages will be determined by each User's access to
+  specific Groups and Projects. For instance, private Projects would only be
+  seen by the members of this Project in the Project overview.
+- Internal Groups and Projects
+
+As an end goal, we plan to offer the following scenarios:
+
+| Organization visibility | Group/Project visibility | Who sees the Organization? | Who sees Groups/Projects? |
+| ------ | ------ | ------ | ------ |
+| public | public | Everyone | Everyone |
+| public | internal | Everyone | Organization members |
+| public | private | Everyone | Group/Project members |
+| private | private | Organization members | Group/Project members |
 
 ## Roles and Permissions
 
@@ -236,10 +274,11 @@ target. In some cases we have intentionally restricted the problem scope and int
   - Organizations can be edited in the **Settings > General** section. Form fields include name, ID (readonly), description, avatar, and visibility. Only accessible by Organization Owners.
   - Organization slug can be changed in the **Settings > General** section. Only accessible by Organization Owners.
 - **Visibility**
-  - The Default Organization will be public, while every other organization will
-    be private.
+  - Organizations can be public or private.
+  - The Default Organization is public.
   - Requests made to non-Organization specific endpoints such as `/explore` will
     default to the default organization.
+  - Public Organizations can be seen by everyone. They can contain public and private Groups and Projects.
   - Private Organizations can only be seen by the Users that are part of the Organization. They can only contain private or internal Groups and Projects.
 - **Users**
   - [Roles and permissions](#roles-and-permissions)
