@@ -424,11 +424,12 @@ When a team member requests access to Navattic, follow this process:
 1. The Navattic admin will receive the Lumos request via Slack or email.
 2. **Validate the request** – Ensure the requester provides a valid business justification for using Navattic.
 3. **Check license availability** – Review the [Navattic users tracking spreadsheet](https://docs.google.com/spreadsheets/d/1x5T3rXhsqUZYHdMAz1BWt5gExNA_MLO9AtFpTVbzDwc/edit?gid=0#gid=0) to confirm that our license pool has availability for an additional user.
-4. **Approve the request in Lumos** – Once validated, approve the access request in Lumos for Okta access and Navattic account creation.
-5. **Send guidelines** – Share the [Navattic guidelines](#guideline-and-tips-for-creating-gitlab-tours-with-navattic) with the team member.
-6. **Communicate the trial period** – Inform the team member that access is granted for a **default period of 3 months**, based on the [Requesting Access to Navattic](#requesting-access-to-navattic) process.
-7. **Update tracking spreadsheet** – Add the team member to the [Navattic users tracking spreadsheet](https://docs.google.com/spreadsheets/d/1x5T3rXhsqUZYHdMAz1BWt5gExNA_MLO9AtFpTVbzDwc/edit?gid=0#gid=0) with their name, email, start date, and expected end date.
-8. **Add to Slack channel** – Invite the team member to the [#navattic-updates](https://gitlab.slack.com/archives/navattic-updates) Slack channel for ongoing communication and updates.
+4. **Approve the request in Lumos** – Once validated, approve the access request in Lumos for Okta access.
+5. **Send a Navattic invite** – In Navattic, invite the team member with the Builder role under the GitLab team.
+6. **Send guidelines** – Share the [Navattic guidelines](#guideline-and-tips-for-creating-gitlab-tours-with-navattic) with the team member.
+7. **Communicate the trial period** – Inform the team member that access is granted for a **default period of 3 months**, based on the [Requesting Access to Navattic](#requesting-access-to-navattic) process.
+8. **Update tracking spreadsheet** – Add the team member to the [Navattic users tracking spreadsheet](https://docs.google.com/spreadsheets/d/1x5T3rXhsqUZYHdMAz1BWt5gExNA_MLO9AtFpTVbzDwc/edit?gid=0#gid=0) with their name, email, start date, and expected end date.
+9. **Add to Slack channel** – Invite the team member to the [#navattic-updates](https://gitlab.slack.com/archives/navattic-updates) Slack channel for ongoing communication and updates.
 
 #### Publishing Product Tours
 
