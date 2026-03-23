@@ -93,8 +93,9 @@ solely on organic adoption. This approach does not scale.
 ### Managed bulk transfer (primary)
 
 We will progressively migrate TLGs into organizations on a schedule we control (much like cohorts).
-Migration order is determined by a taxonomy (Epic TBC) that balances migration complexity
-against business value.
+Migration order is determined by a taxonomy
+([Epic 21393](https://gitlab.com/groups/gitlab-org/-/work_items/21393))
+that balances migration complexity against business value.
 This is not a single big-bang event — it is a sustained, timeboxed program that can be paced, paused, and adjusted
 as tooling matures and the team learns from earlier cohorts.
 
