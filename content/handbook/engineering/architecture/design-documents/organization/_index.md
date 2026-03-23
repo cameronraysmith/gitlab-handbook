@@ -223,27 +223,19 @@ gantt
     todayMarker off
 
     %% Dates are for illustration purposes only.
-    Backend Essentials: active, be, 2024-01-01, 2025-10-31
-    Organization Sharding : active, sh, 2024-01-01, 2025-10-31
-    Organization Product Feature : active, ui, 2024-01-01, 2027-02-01
-    Now : milestone, now, 2024-03-18,
+    Organization Sharding : active, sh, 2025-01-01, 2026-07-31
+    Organization Product Feature : active, ui, 2025-01-01, 2027-02-01
+    Non-isolated Organizations : milestone, now, 2026-07-31,
+    Now : milestone, now, 2026-03-15,
 
-    Organization Scoping: active, sc, after now, 2025-10-31
-    Organization Isolation : milestone, 2025-11-01,
+    Organization Scoping: active, sc, 2026-01-01, 2026-10-31
+    Full Parity : milestone, 2026-10-31,
+    Organization Isolation Preview: milestone, 2026-10-31,
 
     Organization Level Features : co, after now, 2027-02-01
-    Organization Released : milestone, 2026-02-01,
-
-    Full Parity : milestone, 2027-02-01,
 ```
 
 ### Work Streams
-
-#### Backend Essentials
-
-This is foundational work to integrate the Organization at low levels of the code base.
-Ensure all Organizations are equal by removing references to the Default Organization (ID = 1).
-This is in part a carry over from the 2023 roadmap.
 
 #### Organization Context and Isolation
 
