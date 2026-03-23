@@ -394,8 +394,9 @@ that need to be regularly completed:
 
 | Version | Month | Release post check | Monthly doc release | Maintenance tasks |
 |---------|-------|------------------------------|---------------------|-------------------|
-| 19.4 | September 2026 | TBD | TBD |  {{< member-by-name "Roshni Sarangadharan" >}} |
-| 19.3 | August 2026 | TBD | {{< member-by-name "Roshni Sarangadharan" >}}  | {{< member-by-name "Fiona Neill" >}} |
+| 19.5 | October 2026 | TBD | TBD | {{< member-by-name "Phillip Wells" >}} |
+| 19.4 | September 2026 | TBD | {{< member-by-name "Phillip Wells" >}} |  {{< member-by-name "Roshni Sarangadharan" >}} |
+| 19.3 | August 2026 | {{< member-by-name "Phillip Wells" >}} | {{< member-by-name "Roshni Sarangadharan" >}} | {{< member-by-name "Fiona Neill" >}} |
 | 19.2 | July 2026 | {{< member-by-name "Roshni Sarangadharan" >}} | {{< member-by-name "Fiona Neill" >}} | {{< member-by-name "Achilleas Pipinellis" >}} |
 | 19.1 | June 2026 | {{< member-by-name "Lysanne Pinto" >}} | {{< member-by-name "Achilleas Pipinellis" >}} | {{< member-by-name "Jon Glassman" >}} |
 | 19.0 | May 2026 | {{< member-by-name "Achilleas Pipinellis" >}} | {{< member-by-name "Brendan Lynch" >}} | {{< member-by-name "Uma Chandran" >}} |
