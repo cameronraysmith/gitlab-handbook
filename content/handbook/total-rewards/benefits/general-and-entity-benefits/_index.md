@@ -94,7 +94,7 @@ Reliable backup care and tutoring services designed to support your family when 
 - Center-based and in-home backup childcare (US, Canada, UK)
 - In-home backup adult and elder care (US, Canada, UK)
 
-More information on the program can be found on the [Vivvi FAQ](https://drive.google.com/file/d/1_AcfteDGUB9L6ZocdUsG3PuNaTGKbD-Y/view) and in the [Vivvi webinar recording.](https://drive.google.com/file/d/1g7SugxmyV4kggCuVomtdfjRFZyliiCCO/view)
+More information on the program can be found on the [Vivvi FAQ](https://drive.google.com/file/d/1oU7Kzpcj8hrVJkCo6McAgDpktrVWqeTh/view?usp=sharing) and in the [Vivvi webinar recording.](https://drive.google.com/file/d/1g7SugxmyV4kggCuVomtdfjRFZyliiCCO/view)
 
 **How to Enroll:** [Click here](https://share.hsforms.com/1gj0LdnKCQ1-GXyLsGmFDjg47d19) to sign up and activate your benefits
 
