@@ -324,3 +324,22 @@
   info: |
     See [Customer Satisfaction Surveys](https://handbook.gitlab.com/handbook/sales/field-operations/customer-success-operations/cs-ops-programs/nps-csat-scores/).
 
+- acronym: SMOC
+  term: Support Manager On-call
+  info: |
+    See [How to be a Support Manager On-call](https://handbook.gitlab.com/handbook/support/workflows/support_manager-on-call/).
+
+- acronym: PAT
+  term: Personal Access Token
+  info: |
+    See [Personal Access Token](https://docs.gitlab.com/user/profile/personal_access_tokens/).
+
+- acronym: PrAT
+  term: Project Access Token
+  info: |
+    See [Project Access Token](https://docs.gitlab.com/user/project/settings/project_access_tokens/).
+
+- acronym: RFH
+  term: Typically refers to Request For Help issues. 
+  info: |
+    See [The Request For Help Landing Page](https://handbook.gitlab.com/handbook/support/workflows/how-to-get-help/#the-request-for-help-landing-page).
