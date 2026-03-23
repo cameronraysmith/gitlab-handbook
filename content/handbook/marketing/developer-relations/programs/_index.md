@@ -49,7 +49,7 @@ Enabling educational institutions to build the next generation of developers
 
 | Program | Overview | Website |  Email Address | DRI
 |-----------|-----------|-----------|-----------|-----
-|GitLab for Education| [Handbook](/handbook/marketing/developer-relations/programs/education-program/) | [GitLab for Education](https://about.gitlab.com/solutions/education/join/)  | `education@gitlab.com` | [@daniel-murphy](https://gitlab.com/daniel-murphy)
+|GitLab for Education| [Handbook](/handbook/marketing/developer-relations/programs/education-program/) | [GitLab for Education](https://about.gitlab.com/solutions/education/join/)  | `education@gitlab.com` | [@rodburns-gitlab](https://gitlab.com/rodburns-gitlab)
 
 ### Open Source
 
@@ -65,8 +65,8 @@ Empowering the individual contributors who drive innovation across GitLab's soft
 
 | Program | Overview | Website |  Email Address | DRI
 |-----------|-----------|-----------|-----------|-----
-| Co-Create| [Handbook](/handbook/marketing/developer-relations/programs/cocreate/) | [Website](https://about.gitlab.com/community/co-create/)  | `contributors@gitlab.com` | [@wdevrient-ext](https://gitlab.com/wdevrient-ext)
-|Notable Contributors|  | [Website](https://contributors.gitlab.com/docs/notable-contributors) | `contributors@gitlab.com` | [@wdevrient-ext](https://gitlab.com/wdevrient-ext)
+| Co-Create| [Handbook](/handbook/marketing/developer-relations/programs/cocreate/) | [Website](https://about.gitlab.com/community/co-create/)  | `contributors@gitlab.com` | [@ashleysezer](https://gitlab.com/ashleysezer)
+|Notable Contributors|  | [Website](https://contributors.gitlab.com/docs/notable-contributors) | `contributors@gitlab.com` | [@ihuerga](https://gitlab.com/ihuerga)
 
 ## Non Developer Relations programs
 
