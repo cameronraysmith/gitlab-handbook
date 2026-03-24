@@ -355,6 +355,39 @@ Glean is multi‑model:
 - GitLab controls which models are used for which use cases.
 - Glean abstracts cost as “Glean credits” rather than tokens. Credits depend on model complexity, context length, and output size.
 
+### When should I use Glean vs Claude?
+
+Use Glean first for anything GitLab‑specific. Glean is our internal AI knowledge platform wired into the handbook, GitLab.com, Slack, Google Drive, Salesforce, email, and other systems, while respecting existing permissions.
+
+Use Glean when the task needs GitLab context:
+
+- “How do we do X at GitLab?”
+- “Where is Y doc/epic/issue?”
+- Summarizing internal customer emails, meetings, or threads.
+- Cross‑system questions (handbook + GitLab.com + Slack + SFDC + Drive, etc). 
+
+Use Claude when the task is:
+
+- Generic, not GitLab‑specific.
+- Mostly about public web knowledge.
+- Very open‑ended brainstorming, long‑form writing, or experimentation where internal data isn’t required. 
+
+Under the hood, Glean uses retrieval‑augmented generation (RAG): it searches our indexed GitLab sources first, then feeds relevant snippets into the LLM, freeing more of the context window for conversation and follow‑ups and automatically including citations. 
+
+**Important**: Glean does not train on our data. It uses LLMs with GitLab context, but the underlying models are not fine‑tuned on our internal content.
+
+### Can I use Glean and Claude together?
+
+Yes, connecting the two is possible. Go to [https://claude.ai/customize/connectors](https://claude.ai/customize/connectors) and connect Glean. Once set up, Claude can search and retrieve from Glean's indexed GitLab sources mid-conversation, giving you the best of both: Claude's advanced reasoning and writing capabilities grounded in real GitLab context.
+
+This is especially useful when you need to:
+
+- Draft a document that requires pulling in internal research.
+- Synthesize information across multiple systems in one response.
+- Answer complex questions where depth of analysis and company-specific accuracy both matter.
+
+**Important**: Permissions are fully respected. Claude will only surface content you already have access to in Glean. 
+
 ### Can I create my own Glean agents?
 
 Not as a general self-service feature today. To keep things secure, avoid “agent sprawl”, minimize duplicate agents that solve the same problem in different ways, and ensure we’re using AI credits efficiently on high‑value, well‑designed workflows, agent creation and publishing is currently limited to a small group of trained builders in Enterprise Technology & AI and selected departmental owners.
@@ -375,7 +408,7 @@ Chat naming and grouping are not yet available, though chat renaming is on Glean
 
 ### Is Glean allowed to write back to Google Docs, Slack, or other systems (export, send, create)?
 
-No. For now, we have not granted Glean any write access. When you see buttons for “Send email”, “Post to Slack”, “Export to Docs,” they are not active in our configuration yet.
+Yes. Glean can now export content to Google Docs, create Gmail drafts, and draft content for Slack, and we’ll continue adding more actions over time as they’re enabled.
 
 ### Why did the Glean extension change my browser’s new tab page, and can I change it back?
 
@@ -397,3 +430,11 @@ The Mentions view is largely driven by @‑mentions of your user in documents, s
 ### Can Glean replace our existing knowledge‑management systems (handbooks, Highspot, etc.)?
 
 No. Glean is not a source of record. It is an index and assistant over existing sources. We will continue to maintain content in handbook.gitlab.com, GitLab repos, Google Docs, Highspot, etc. Use Glean to surface and unify that content. Any consolidation or rationalization of content systems is a separate strategy.
+
+### Can I connect Glean to other AI tools (e.g., make Claude call Glean)?
+
+Yes, in some cases. Glean now exposes an approved MCP server that you can connect from tools like Claude Code (and other MCP-aware clients such as OpenCode) so they can search and retrieve from Glean’s indexed GitLab sources mid-conversation. For setup details and security guidance, follow the [Setting Up the Glean MCP Server](https://internal.gitlab.com/handbook/ai-security-at-gitlab/guides/setup-guides/glean-mcp-setup/) instructions in the AI Security handbook.
+
+### Can I opt out of Glean scanning my Gmail?
+
+Yes. If you don’t want Gmail content indexed in Glean, you can opt out by adding yourself the Google Group `glean-gmail-opt-out@gitlab.com`. Glean is configured to exclude all members of this group from Gmail scanning.
