@@ -193,11 +193,11 @@ Lead views are pre-filtered by use case to help you prioritise and manage your p
 
 | View | Description |
 | ---- | ----------- |
-| S1 — High Priority View | Leads marked as `High Priority` due to a high Propensity To Purchase indication, or because they are part of a specific high-value campaign. |
-| S1 View | Net new leads in `MQL` status. |
-| S2 View | Existing leads with a populated `phone` datapoint — for managing your callable pipeline. |
-| S3 View | Leads in `Qualifying` status in active two-way conversation. Each must have an active sequence, an active task, or a future meeting scheduled (visible via a future Last Activity Date). |
-
+| Z1 — SDR Action Needed: First Focus | Leads in `MQL` status where `Last Interesting Moment` contains: Contact, Qualified, DAP, Executive, or Handraise — and not yet sequenced. 2-hour SLA applies. These are your highest-value new MQLs. Add to a High Touch sequence and action the first step immediately. Goal: speed to lead with quality, strategic outreach. Always use High Touch sequences for this view. |
+| Z2 — SDR Action Needed: Second Focus | Leads in `Accepted` or `Qualifying` status where `Last Interesting Moment` contains: Contact, Qualified, DAP, Executive, or Handraise — and already in a sequence. Next step is either due today, or the lead is in `Qualifying` status without a next step task scheduled. Goal: flawless execution on your most important in-flight leads until they move to `Recycle`, `Disqualified`, `Unqualified`, or SAO. |
+| Z3 — SDR Action Needed: Third Focus | Remaining `MQL` leads not covered by Z1. 24-hour SLA applies. Add to the appropriate sequence and action the first step. Goal: action lower-priority MQLs within the SLA window and decide whether a High Touch or Low Touch sequence is warranted. |
+| Z4 — SDR High Priority (Non-MQL Leads) | Non-MQL leads flagged as `High Priority` by Marketing. 2-day SLA applies. Goal: action leads that Marketing has requested attention on. These should only be worked after Z1, Z2, and Z3 have been cleared. |
+ 
 #### BDR Lead Views
 
 | View | Description |
@@ -596,11 +596,13 @@ If a child or subsidiary account is identified via ZoomInfo but not yet in SFDC,
 
 **Professional Services Opportunities:** A PS Opportunity covers any integration, consulting, or training sold separately and invoiced separately. PS opportunities are **not credited** to Sales Development — pass directly to the account AE.
 
----
-
 ## Rules of Engagement (RoE)
 
+These Rules of Engagement describe who should own and work leads and opportunities for SDRs, BDRs, and ISRs once Traction routing has assigned them. FY27 lead/contact routing logic (BDR vs SDR vs ISR vs AE vs queues) is defined in [the Lead & Contact Routing (Traction) handbook page](https://internal.gitlab.com/handbook/marketing/marketing-ops-and-analytics/marketing-operations/traction/#fy27-lead-routing) - this RoE should be read together with that routing logic.
+
 ### SDR Inbound RoE
+
+> Before working any inbound lead, check whether it meets the [ISR criteria](/handbook/marketing/sales-development/#isr-inbound-roe) above. If it does, do not action it — hold in the ISR queue.
 
 **SMB (0–250 employees)**
 
@@ -608,17 +610,39 @@ If a child or subsidiary account is identified via ZoomInfo but not yet in SFDC,
 
 → Prospects → SDR can work.
 
-**Mid-Market (250–2,400 employees)**
+**Mid-Market (250–4,000 employees)**
 
 → Customers → Do not work. Route to the BDR Assigned (if Actively Working), the AE Account Owner (if not AWA), the Base BDR (if Base territory), or the Account Owner (if a partner account).
 
 → Prospects → You can work if the account is not Actively Working, has no open Opportunities, and is not part of a Base territory.
 
-**Large / Enterprise (2,500+ employees)**
+**Large / Enterprise (4,000+ employees)**
 
 → Customers → Do not work if the account is Actively Working, part of a Base territory, or has an open Opportunity. Pass to the BDR Assigned if AWA. If you do work a customer, align with the AE first.
 
 → Prospects → You can work if the account is not Actively Working and not part of a Base territory.
+
+### ISR Inbound RoE
+
+The Inside Sales Representative (ISR) team sits at the intersection of product-led growth and traditional sales. ISRs are the first point of contact for qualified trial leads, focused on converting trial users into customers by directly closing transactional deals and partnering with Field Sales on more complex opportunities.
+
+**ISR routing takes priority over all other RoE steps.** Before applying SDR or BDR routing logic, check whether a lead meets all of the following criteria. If it does, it belongs to the ISR team.
+
+A lead is routed to the ISR team when **all** of the following are true:
+
+- `Last Interesting Moment Desc` contains "Auto-MQL from a valuable MM+ account signing up for a trial"
+- `Last Interesting Moment Date` is on or after the ISR team's go-live date
+- `Is First Order Person` = `True`
+- `Account Demographics: Sales Segment` is not `SMB`
+- `Matched Account BDR Prospecting Status` is not `Actively Working` or `Queued`
+- `Person Address: Country` = `CA` or `US`
+- `Matched Account Owner Role` starts with `AE_FO_AMER`, OR `Matched Account Owner Role` is blank (no account owner assigned)
+
+→ All conditions met → Route to the ISR team. If no ISR is yet assigned, hold in the **ISR queue**. Do not route to SDR or BDR. Stop here.
+
+→ Any condition not met → Continue to the [SDR Inbound RoE](/handbook/marketing/sales-development/#sdr-inbound-roe) or [Standard BDR RoE](/handbook/marketing/sales-development/#standard-bdr-roe) as applicable.
+
+> **Note:** This RoE is in active development. As the ISR team matures, additional guidance around credit attribution, handoff to Field Sales, and edge cases will be added here. If you encounter a scenario not covered above, reach out to the Sales Dev Ops team.
 
 ### Standard BDR RoE
 
@@ -632,7 +656,7 @@ Work through the steps below **in order** for every inbound lead:
 
 **Step 2 — Is the lead from an existing account?**
 
-→ No → The SDR team works this lead. Stop here.
+→ No → Check whether the lead meets [ISR criteria](/handbook/marketing/sales-development/#isr-inbound-roe). If yes → hold in ISR queue. Stop here. If no → the SDR team works this lead. Stop here.
 
 → Yes → Continue to Step 3.
 
@@ -650,7 +674,7 @@ Work through the steps below **in order** for every inbound lead:
 
 **Step 5 — Is the account Actively Working?**
 
-→ No → The SDR team works this lead. Stop here.
+→ No → Check whether the lead meets [ISR criteria](/handbook/marketing/sales-development/#isr-inbound-roe). If yes → hold in ISR queue. Stop here. If no → the SDR team works this lead. Stop here.
 
 → Yes → Continue to Step 6.
 
@@ -939,8 +963,6 @@ Qualifying UserGems leads are automatically enrolled in a UserGems Outreach sequ
 | [Gong](https://internal.gitlab.com/handbook/sales/sales-tools/gong/) | Call recording and conversation intelligence. Sales Dev members have collaborator licences. Use the `Gong Meeting` option when creating invites and add an AE with recorder access — Gong will record via the AE's licence. |
 | [Crayon](https://app.crayon.co/intel/gitlab/battlecards/) | Competitive intelligence and battle cards maintained by the Product Marketing team. |
 
----
-
 ## General Resources
 
 ### Cold Calling and Email Checklist
@@ -1098,6 +1120,8 @@ For full quota components depending on segment, see the [ARR in Practice handboo
 ### Sales Dev Performance Management Process
 
 Informal performance management will be initiated if a ramped team member has two consecutive months below 75–80% attainment on SAOs, Stage 1 XDR Net ARR, or Stage 3 Net ARR.
+
+_**We are currently in consultation with the NL WC about the changes to this page made in 2024. Whilst in this process, this guidance will not apply to our team members based in the Netherlands._
 
 #### SAOs and Stage 1 XDR Net ARR
 
@@ -1281,8 +1305,8 @@ Please tag the DRI below in `#sales_dev_global` to maintain our [shared reality]
 
 | Region / Timezone | Ops DRI | Complementary DRI |
 | ----------------- | ------- | ----------------- |
-| AMER | Ed Bao | — |
-| EMEA / APJ | Panos Rodopoulos | Ed Bao (APJ) |
+| AMER | TBH | — |
+| EMEA / APJ | Panos Rodopoulos | N/A |
 
 ### Sales Dev Operations Recurring Team Visits
 
@@ -1321,7 +1345,7 @@ A [Becoming a GitLab Manager](https://gitlab.com/gitlab-com/people-group/Trainin
 
 The BDR process is a proven, repeatable set of steps — it's important for a new manager to align to it quickly. The full process is [explained here](/handbook/marketing/sales-development/#first-order-fo-outbound-process).
 
-Use the Manager Attention Needed boards as your main tool for understanding where your team aligns to the BDR process and where they need help. [This document](https://docs.google.com/document/d/18k1_jDHVgNzy2SzcPZ7GAOdJ6zb9i37Z4-V1-dEFKiU/edit#) is your main go-to resource for your first month.
+Use the Manager Attention Needed boards as your main tool for understanding where your team aligns to the BDR process and where they need help. [This document](https://docs.google.com/document/d/18k1_jDHVgNzy2SzcPZ7GAOdJ6zb9i37Z4-V1-dEFKiU/edit#) is your main go-to resource for your first month. When onboarding new team members you can refer to the new hire onboarding document [here](https://docs.google.com/document/d/1ymdIfeGhFzFLJkz0_1qZhzVlLMaTpNaiTowfdbVJEao/edit?tab=t.0) and the new hire's version of the [onboarding checklist](https://docs.google.com/spreadsheets/d/14YdcHbQizanNRf-emYOdow6UP_Z246pIHo_KIWrrzyU/edit?gid=1023692240#gid=1023692240) to structure your next steps.
 
 | Action | Benefit |
 | ------ | ------- |
