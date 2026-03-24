@@ -24,6 +24,7 @@ A line item is considered *compliant* if it falls into one of these buckets (def
 2. Project level `gl_service` label with a valid reference to the service catalog
 3. General Networking costs: `service.description = 'Networking'`
 4. Support costs: `service.description = 'Support'`
+5. Other non-resource costs: SKU-based bucketing as defined in our [SQLMesh catalog](https://gitlab.com/gitlab-com/gl-infra/data/sqlmesh-catalog/-/tree/main/models/cloud_cost?ref_type=heads)
 
 Line items are evaluated in this precedence order — the first matching bucket wins.
 
@@ -69,7 +70,7 @@ Values must reference an entry in the GitLab service catalog. Example values inc
 
 > Please consult the [service catalog](https://gitlab.com/gitlab-com/runbooks/-/blob/master/services/service-catalog.yml) for the complete list of valid service catalog entries. Consider [adding to the catalog](https://gitlab.com/gitlab-com/runbooks/-/blob/master/services/README.md?ref_type=heads) if a service is not represented yet.
 
-### Non-resource cost: Networking, Support
+### Non-resource cost: Networking, Support, Other
 
 Networking and Support-related cost can't have resource labels.
 
@@ -79,6 +80,8 @@ However, for generic projects (e.g. `gitlab-production`), there is no 1:1 mappin
 For these cases, we capture Networking and Support cost using separate buckets (3, 4 in above list).
 
 These buckets are not associated with a service and don't have an explicit owner.
+
+"Other" non-resource costs (bucket 5) are line items tied to specific SKUs that inherently have no associated resource (e.g. licensing fees, committed use discounts, or platform-level charges). We determine these costs based on SKU-based bucketing rules defined in our [SQLMesh catalog](https://gitlab.com/gitlab-com/gl-infra/data/sqlmesh-catalog/-/tree/main/models/cloud_cost?ref_type=heads). These costs are considered compliant as they are explicitly identified and categorized, even though they cannot be attributed to a specific service.
 
 ## Related Documentation
 
