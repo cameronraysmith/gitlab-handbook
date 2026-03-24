@@ -54,7 +54,7 @@
 /content/handbook/company/faq-gitlab-licensing-technology-to-independent-chinese-company.md @bill_staples @yyugitlab
 /content/handbook/company/history.md @bill_staples
 /content/handbook/company/only-healthy-constraints.md @bill_staples
-/content/handbook/company/quote-to-cash.md @ppalanikumar @tgolubeva @courtmeddaugh @jeromezng @jameslopez @shreyasagarwal @jrabbits @mnarayan-gl @sbaranidharan @juliemalloy @annapiaseczna @simon-mundy @msubramanian @amiebright @manav-gl
+/content/handbook/company/quote-to-cash.md @ppalanikumar @tgolubeva @courtmeddaugh @jeromezng @jameslopez @shreyasagarwal @jrabbits @mnarayan-gl @sbaranidharan @annapiaseczna @simon-mundy @msubramanian @amiebright @manav-gl @jessicapross
 /content/handbook/company/stewardship.md @bill_staples
 /content/handbook/leadership/ @bill_staples
 /content/job-description-library/board-of-directors/ @bill_staples @robin
@@ -255,7 +255,7 @@
 /content/job-description-library/finance/ @james.shen @dparsonage @glucchesi @carlierussell @amccrank @rallen3
 
 [Finance required approvals]
-/content/handbook/finance/expenses.md @james.shen @RendiMiller @juliemalloy @gitlab-com/egroup @gitlab-com/content-sites
+/content/handbook/finance/expenses.md @james.shen @RendiMiller @gitlab-com/egroup @gitlab-com/content-sites @jessicapross
 
 ^[Infrastructure-Standards]
 /content/handbook/company/infrastructure-standards/ @gitlab-com/gl-security/identity/infra
