@@ -291,10 +291,11 @@ If accepted, this proposal would require changes to the following ADRs that are 
   `<slug>/repositories/<format>/<type>/<repo_name>`. The authorization model (dedicated groups/projects, access levels,
   visibility sync) is otherwise unaffected.
 
-- **[ADR-008: Content-Addressable Storage](https://gitlab.com/gitlab-com/content-sites/handbook/-/merge_requests/18457)**:
-  the object storage key hierarchy currently uses a hash of the registry ID for top-level isolation. With namespaces, data
-  in the storage bucket would be organized under each namespace's slug, providing human-readable isolation in the bucket 
-  and ensuring all artifacts for a namespace are co-located.
+- **[ADR-008: Content-Addressable Storage](008_content_addressable_storage.md)**:
+  the object storage key hierarchy uses a SHA256 hash of the namespace's internal numeric ID for top-level isolation.
+  Hashed paths are immutable by construction (no human-readable value to change), aligning with
+  [GitLab's hashed storage standard](https://gitlab.com/groups/gitlab-org/-/work_items/2320). All artifacts for a
+  namespace are co-located under the same hash prefix.
 
 Already-merged ADRs are not structurally changed:
 
@@ -314,7 +315,7 @@ Already-merged ADRs are not structurally changed:
 - [ADR-001: Organizations as Anchor Point](001_organizations_as_anchor_point.md)
 - [ADR-002: Storage Deduplication Scope](002_storage_deduplication_scope.md)
 - [ADR-007: Database Schema](https://gitlab.com/gitlab-com/content-sites/handbook/-/merge_requests/18456)
-- [ADR-008: Content-Addressable Storage](https://gitlab.com/gitlab-com/content-sites/handbook/-/merge_requests/18457)
+- [ADR-008: Content-Addressable Storage](008_content_addressable_storage.md)
 - [ADR-009: API Design](https://gitlab.com/gitlab-com/content-sites/handbook/-/merge_requests/18458)
 - [ADR-020: Authentication Flow](https://gitlab.com/gitlab-com/content-sites/handbook/-/merge_requests/18462)
 - [ADR-021: Authorization](https://gitlab.com/gitlab-com/content-sites/handbook/-/merge_requests/18717)

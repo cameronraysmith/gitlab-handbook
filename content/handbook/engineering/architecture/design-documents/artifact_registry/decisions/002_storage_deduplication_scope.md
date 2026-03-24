@@ -10,7 +10,7 @@ toc_hide: true
 
 ## Context
 
-Content-addressable storage <!-- (see [ADR-008](008_content_addressable_storage.md)) --> deduplicates identical content. We must choose the deduplication level: instance-wide, organization, top-level group, or repository.
+Content-addressable storage (see [ADR-008](008_content_addressable_storage.md)) deduplicates identical content. We must choose the deduplication level: instance-wide, organization, top-level group, or repository.
 
 This choice affects:
 
@@ -161,7 +161,7 @@ Deduplicate only within a single repository.
 
 ## Implementation Notes
 
-1. Content-addressable storage with SHA256 hashing <!-- (see [ADR-008](008_content_addressable_storage.md)) -->
+1. Content-addressable storage with SHA256 hashing (see [ADR-008](008_content_addressable_storage.md))
 2. Reference tracking scoped to individual organizations
 3. Cost calculation: sum blob sizes per organization
 
@@ -170,5 +170,5 @@ Deduplicate only within a single repository.
 - [Container Registry Deduplication Analysis](https://gitlab.com/gitlab-com/content-sites/handbook/-/merge_requests/17524#note_3023542021)
 - [Maven Package Registry Deduplication Analysis](https://gitlab.com/gitlab-com/content-sites/handbook/-/merge_requests/17524#note_3023014429)
 - [Maven Virtual Registry Cache Analysis](https://gitlab.com/gitlab-com/content-sites/handbook/-/merge_requests/17524#note_3027109326)
-<!-- - [ADR-008: Content-Addressable Storage](008_content_addressable_storage.md) -->
+- [ADR-008: Content-Addressable Storage](008_content_addressable_storage.md)
 - [Container Registry Deduplication Complexity](https://gitlab.com/gitlab-org/container-registry/-/issues/1242)
