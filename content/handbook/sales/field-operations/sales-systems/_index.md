@@ -24,6 +24,7 @@ CRM Systems exists to support the GitLab field organization by providing reliabl
 - **Devansh Devansh - IT Enterprise Applications Engineer** GitLab handle: [DDevansh](https://gitlab.com/DDevansh) Slack handle: @Devansh
 - **Harshit Bhandari - IT Enterprise Applications Engineer** GitLab handle: [hbhandari3](https://gitlab.com/hbhandari3) Slack handle: @Harshit
 - **Shruti Pisharody - Senior IT Enterprise Applications Engineer** GitLab handle: [shrutisridharan](https://gitlab.com/shrutisridharan) Slack handle: @Shruti Sridharan
+- **Kiran Chalamalasetty - Staff IT Enterprise Applications Engineer** GitLab handle: [kChalamalasetty](https://gitlab.com/kChalamalasetty) Slack handle: @KK (Kiran Kumar)
 
 ## Salesforce.com Change Management Processes and SDLC (Software Development Life Cycle)
 
