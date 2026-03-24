@@ -159,7 +159,7 @@ Detailed infrastructure sizing, deployment topologies, and environment-specific 
 ## References
 
 - [ADR-002: Storage Deduplication Scope](002_storage_deduplication_scope.md) - Deduplication scoped to organizations
-<!-- - [ADR-008: Content-Addressable Storage](008_content_addressable_storage.md) - Storage approach enabling deduplication -->
+- [ADR-008: Content-Addressable Storage](008_content_addressable_storage.md) - Storage approach enabling deduplication
 <!-- - [ADR-005: Implementation Architecture](005_implementation_architecture.md) - Rails monolith decision -->
 - [ADR-006: Technology Stack](006_technology_stack.md) - Technology choices based on these requirements
 - [ADR-010: Data Retention](010_data_retention.md) - Retention policies for artifacts, audit logs, and cached content
