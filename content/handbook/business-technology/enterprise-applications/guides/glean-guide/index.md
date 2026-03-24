@@ -86,9 +86,11 @@ _Additional systems will be connected over time._
 - We would also recommend accepting the option to replace the "new tab" experience.
 - However, this is optional and can be rolled back if you decide in future that you don't like it!
 
-**Mobile app:**
+**Mobile or desktop app:**
 
-- Download the [Glean app](https://www.glean.com/download-glean) from the iOS App Store or Google Play Store.
+- Download the [Glean app](https://www.glean.com/download-glean) for
+  - Mobile: iOS App Store or Google Play Store
+  - Desktop: macOS App Store
 - Sign in with Okta to search GitLab information on-the-go.
 
 ### When to use Search vs Assistant
@@ -302,8 +304,8 @@ By default, we recommend that Glean **does not** auto‑respond to channel‑lev
 
 To set this up:
 
-- In the Slack channel, type:  
-  
+- In the Slack channel, type:
+
   ```text
   /glean configure
   ```
@@ -329,9 +331,9 @@ In some curated channels (for example, a dedicated **#XYZ-help** or **#internal-
 
 **Further reading**
 
-- Glean docs – **Enable Gleanbot to respond in Slack channels** (covers channel settings, “Don’t respond”, and workspace‑level controls):  
+- Glean docs – **Enable Gleanbot to respond in Slack channels** (covers channel settings, “Don’t respond”, and workspace‑level controls):
   https://docs.glean.com/administration/platform/embedded-integrations/slackbot/use-glean-in-slack/respond-in-slack-channels
-- Glean docs – **Glean in Slack (Gleanbot) overview**:  
+- Glean docs – **Glean in Slack (Gleanbot) overview**:
   https://help.glean.com/en/articles/6581357-glean-in-slack
 
 ### How does Glean handle security, data classification, and permissions?
@@ -364,15 +366,15 @@ Use Glean when the task needs GitLab context:
 - “How do we do X at GitLab?”
 - “Where is Y doc/epic/issue?”
 - Summarizing internal customer emails, meetings, or threads.
-- Cross‑system questions (handbook + GitLab.com + Slack + SFDC + Drive, etc). 
+- Cross‑system questions (handbook + GitLab.com + Slack + SFDC + Drive, etc).
 
 Use Claude when the task is:
 
 - Generic, not GitLab‑specific.
 - Mostly about public web knowledge.
-- Very open‑ended brainstorming, long‑form writing, or experimentation where internal data isn’t required. 
+- Very open‑ended brainstorming, long‑form writing, or experimentation where internal data isn’t required.
 
-Under the hood, Glean uses retrieval‑augmented generation (RAG): it searches our indexed GitLab sources first, then feeds relevant snippets into the LLM, freeing more of the context window for conversation and follow‑ups and automatically including citations. 
+Under the hood, Glean uses retrieval‑augmented generation (RAG): it searches our indexed GitLab sources first, then feeds relevant snippets into the LLM, freeing more of the context window for conversation and follow‑ups and automatically including citations.
 
 **Important**: Glean does not train on our data. It uses LLMs with GitLab context, but the underlying models are not fine‑tuned on our internal content.
 
@@ -386,7 +388,7 @@ This is especially useful when you need to:
 - Synthesize information across multiple systems in one response.
 - Answer complex questions where depth of analysis and company-specific accuracy both matter.
 
-**Important**: Permissions are fully respected. Claude will only surface content you already have access to in Glean. 
+**Important**: Permissions are fully respected. Claude will only surface content you already have access to in Glean.
 
 ### Can I create my own Glean agents?
 
