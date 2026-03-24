@@ -86,17 +86,11 @@ The background job processing library will be wrapped with a LabKit abstraction 
 
 Satellite services lack the advanced migration tooling impacting development velocity. Database schema migrations will be wrapped with a LabKit abstraction as reusable infrastructure for all satellite services, providing zero-downtime migrations, safe schema changes (including partitioned tables), rollback capabilities, and migration state tracking. Migrations should be self-contained and triggered at pod startup using distributed locking (PostgreSQL advisory locks or Redis), avoiding the need for external orchestration or the monolith's post-deployment migration model. The application must enforce backwards schema compatibility around upgrades.
 
-**Candidate libraries**: [goose](https://github.com/pressly/goose) (supports PostgreSQL advisory locks for safe startup-time migrations), [Atlas](https://atlasgo.io/) (open-core, with an Apache 2.0 [Kubernetes operator](https://atlasgo.io/integrations/kubernetes)), and [pgroll](https://github.com/xataio/pgroll) (zero-downtime, reversible schema migrations).
+**[goose](https://github.com/pressly/goose)** is the selected migration tool, paired with **[squawk](https://github.com/sbdchd/squawk)** for migration linting. See the [database tooling evaluation](https://gitlab.com/gitlab-org/gitlab/-/work_items/592409) for details.
 
 #### 2.2 Database Query Layer
 
-The Go ecosystem offers several approaches to database interaction, ranging from full ORMs to type-safe query builders and code generation from SQL.
-
-**Candidate libraries**:
-
-- **ORMs**: [Ent](https://entgo.io/) (graph-based, code-generated schema), [Bun](https://bun.uptrace.dev/) (lightweight, SQL-first ORM)
-- **Type-safe query builders**: [go-jet/jet](https://github.com/go-jet/jet) (generates type-safe SQL from the database schema)
-- **SQL code generation**: [sqlc](https://sqlc.dev/) (generates Go code from raw SQL queries)
+**[go-jet/jet](https://github.com/go-jet/jet)** is the selected query tool, paired with **[gqlgen](https://gqlgen.com/)** for GraphQL. See the [database tooling evaluation](https://gitlab.com/gitlab-org/gitlab/-/work_items/592409) for details.
 
 ### 3. Blob Storage: Object Storage
 
