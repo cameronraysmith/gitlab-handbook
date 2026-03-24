@@ -247,7 +247,10 @@ GitLab is building out a global Authorized Distributor network similar to many o
 
 - Open Partners located in regions/countries with active Authorized GitLab Distributors must purchase GitLab via those distributors
 - Select Partners may choose to transact directly with GitLab (excluding certain regions) or via the region's authorized distributor(s)
-- In NORTH AMERICA, Partners transact with [Climb Solutions](https://www.climbcs.com/) via `sales@climbcs.com` and `sales@climbcs.ca` in the US and Canada, respectively
+- In NORTH AMERICA, Partners transact through one of the following distributors:
+  - [Climb Solutions](https://www.climbcs.com/): US (`sales@climbcs.com`) and Canada (`sales@climbcs.ca`)
+  - [Carahsoft Technology Corporation](https://www.carahsoft.com/): `gitlab@carahsoft.com`
+
 - In EMEA: Partners transact with [Amazic](https://distribution.amazic.com/) via `gitlab@amazic.com`
 
 - In APAC (several countries):  Partners transact with [Tech Data/TD Synnex](https://www.techdata.com/apac/en/partner-with-us/become-a-partner.html) via `GitLab.APJ@techdata.com`
@@ -259,7 +262,7 @@ GitLab sellers can also refer to the [partner billing section](/handbook/sales/f
 
 **For US PubSec:**
 
-- Partners transact with Carahsoft via `gitlab@carahsoft.com`
+- Partners transact with [Carahsoft Technology Corporation](https://www.carahsoft.com/) via `gitlab@carahsoft.com`
 
 #### Rules of Engagement for Distributor Quotes and Orders
 
