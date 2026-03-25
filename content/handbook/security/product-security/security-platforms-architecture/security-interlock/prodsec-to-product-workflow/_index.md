@@ -66,32 +66,95 @@ Use the intake workflow when:
 - An existing tool or automation is being transferred to ProdSecEng for ownership
 - A team wants to validate whether a tool idea aligns with product capabilities before building
 
+### How to Engage
+
+1. **For net-new requests:** [Open a new tooling/automation request](https://gitlab.com/gitlab-com/gl-security/product-security/product-security-engineering/product-security-engineering-team/-/issues/new?description_template=new_tooling_automation_request)
+1. **For ownership transfers:** [Open a handover request](https://gitlab.com/gitlab-com/gl-security/product-security/product-security-engineering/product-security-engineering-team/-/issues/new?description_template=existing_tooling_automation_handover)
+1. **For other requests:** [Open a request](https://gitlab.com/gitlab-com/gl-security/product-security/product-security-engineering/product-security-engineering-team/-/issues/new)
+1. **For general questions:** Reach out in `#security-capabilities-engineering` Slack channel and tag `@product-security-engineering`
+
 ### Intake Paths
 
 There are two distinct intake paths, each with different evaluation criteria:
 
 #### 1. Net-New Tooling/Automation Requests
 
-**Use when:** A team identifies a need but hasn't built a solution yet.
+**Use when:** A team identifies a need but hasn't built a solution yet, or wants to validate whether a tool idea aligns with product capabilities before building.
 
-**Key (technical and strategic) questions to answer:**
+This intake path focuses on understanding the problem, evaluating whether an existing solution (within GitLab or otherwise) could meet the need, and determining the best path forward — whether that's building new tooling, waiting for product development, or redirecting to an existing solution.
 
-1. (Key stakeholders) Which ProdSec team requested this? Which ProdSec teams also share this problem or could benefit from a solution?
-1. (Customer problem):
-    - What problem needs to be solved? What outcome is needed? Is this a process, scalability, or a deliverable problem?
-    - How critical is this problem to the requestor's or stakeholders' team mission?
-    - Do we have evidence that GitLab customers share a similar problem?
-1. (Requirements):
-    - What does "done" look like?
-    - What does an ideal solution look like? This can be described using ideal user flows, and/or as user requirements/capabilities.
-1. (Business case)
-    - What measurable outcome will this solution achieve? For example: Will it reduce manual effort?  Will it improve adoption of the product? Will it reduce the chance of process errors or control failures, or make these detectable?
-    - What strategic company goals does this problem relate to?
-1. (Solution validation):
-    - What alternative solutions (within GitLab or otherwise) were explored? Did you know of any reason why this couldn't be built in the product?
-    - Are there any design decisions that are already made (which would feed into technical requirements)? For example: Does the solution have to be built with a specific tech stack? Does it need to integrate with specific systems?
+##### Process Overview
 
-**Template:** [new_tooling_automation_request.md](https://gitlab.com/gitlab-com/gl-security/product-security/product-security-engineering/product-security-engineering-team/-/blob/main/.gitlab/issue_templates/new_tooling_automation_request.md)
+The net-new intake follows these steps:
+
+1. **[Understand the problem and need](#step-1-understand-the-problem-and-need)** — What problem needs to be solved, who is affected, and what has already been explored?
+1. **[Determine the path forward](#step-2-determine-the-path-forward)** — Should we build, wait, redirect, or defer? If we build, should it go directly into the product or be built as internal tooling first?
+1. **[Plan internal tooling (if applicable)](#step-3-plan-internal-tooling-if-applicable)** — For internal tooling only: what are the design decisions, and what level of maintenance can ProdSecEng commit to?
+1. **[Record decision and plan next steps](#step-4-record-decision-and-plan-next-steps)** — Finalise the intake decision and plan the work.
+
+The requesting team initiates the process by completing the [net-new request work item template](https://gitlab.com/gitlab-com/gl-security/product-security/product-security-engineering/product-security-engineering-team/-/issues/new?description_template=new_tooling_automation_request), which provides the information ProdSecEng needs to work through each step. Collaboration between ProdSecEng and the requesting team is needed to get to a decision.
+
+##### Step 1: Understand the problem and need
+
+The requesting team must provide enough information for ProdSecEng to understand the problem being solved and what has already been explored. This is captured through the [net-new request work item template](https://gitlab.com/gitlab-com/gl-security/product-security/product-security-engineering/product-security-engineering-team/-/issues/new?description_template=new_tooling_automation_request), which covers the problem statement, user requirements, alternatives explored, and business case.
+
+The discussions and decisions are captured within the work item.
+
+##### Step 2: Determine the path forward
+
+Before deciding to build, ProdSecEng evaluates whether the need could be met through existing or planned product capabilities. This prevents building internal tooling that duplicates or competes with product development already in progress.
+
+The possible outcomes of this step are: **build directly into the product**, **build as internal tooling first**, **wait** for upcoming product development, **redirect** to an existing solution, **defer** due to capacity, or the **requesting team self-serves** with optional ProdSecEng advisory support. 
+
+If the outcome is to build as internal tooling, proceed to Step 3 for design and maintainability decisions. For all other outcomes, proceed directly to Step 4.
+
+By the end of this step, the following will be decided:
+
+| Decision | Basis | Description |
+|----------|-------|-------------|
+| **Build in the product vs. build internally vs. wait vs. redirect** | Maps to the work item template response - Based on product fit, roadmap alignment, and urgency of the need | Whether ProdSecEng should build a solution now, wait for upcoming product development, or redirect to an existing tool or purchase |
+| **Path-forward category** (if building internally) | Maps to the work item template response - Based on product fit, customer value, and operating model alignment | If we decide to build internally, what is the future path to product (and why are we deferring). See [Path-Forward Categories](#path-forward-categories) in the Maintenance workflow |
+| **Co-create inputs** | Based on use cases and requirements captured in the request | What information is helpful to consider if/when starting product integration |
+
+##### Step 3: Plan internal tooling (if applicable)
+
+This step only applies when the outcome of Step 2 is to **build as internal tooling**. All other outcomes skip directly to Step 4.
+
+ProdSecEng assesses what level of support the tool will require and makes key design decisions upfront, guided by the [Good/Better/Best practices for automation guidance](https://internal.gitlab.com/handbook/security/product_security/product_security_engineering/automation_best_practices/) (accessible to GitLab team members only).
+
+By the end of this step, the following will be decided:
+
+| Decision | Basis | Description |
+|----------|-------|-------------|
+| **Criticality** | Maps to the work item template response | How critical the solution will be to the team and business. See [Prioritization Framework](#prioritization-framework) in the Maintenance workflow |
+| **SLO/RTO** | Based on the expected criticality | The response time (SLO) and recovery time (RTO) ProdSecEng will commit to once the tool is operational. See [SLO/RTO Commitments](#slorto-commitments) in the Maintenance workflow |
+| **Design decisions** | Based on the [automation best practices](https://internal.gitlab.com/handbook/security/product_security/product_security_engineering/automation_best_practices/) and requirements from the request | Key technical decisions including language choice, deployment model, data handling, and security considerations |
+
+##### Step 4: Record decision and plan next steps
+
+Once the assessment is complete, ProdSecEng finalises the intake decision and records it. This step ensures the request is formally tracked and that all stakeholders have a shared understanding of what happens next.
+
+Intake decisions could be:
+
+| Decision | Who decides | Notes |
+|----------|-------------|-------|
+| Build directly into the product | ProdSecEng, with Product and Engineering alignment | Moves into the [Co-create workflow](#co-create-workflow); no internal tooling phase |
+| Build as internal tooling | ProdSecEng | Design decisions, criticality, and SLO/RTO are documented; tool enters the Maintenance workflow once operational |
+| Wait for product development | ProdSecEng, with requesting team agreement | The need is documented; ProdSecEng monitors product roadmap progress and revisits if the timeline changes |
+| Redirect to existing solution | ProdSecEng | ProdSecEng may help the requesting team adopt the existing solution; no new tooling is built |
+| Defer due to capacity | ProdSecEng, with leadership and stakeholder awareness | The request is valid but cannot be accommodated now; documented and re-assessed once ready for prioritisation or as context changes |
+| Requesting team self-serves | Requesting team, with ProdSecEng guidance | The requesting team builds it themselves, optionally with ProdSecEng advisory support |
+
+By the end of this step, the following will be completed:
+
+| Action | Description |
+|--------|-------------|
+| **Intake decision recorded** | The outcome of the intake is documented in the work item, including the decision and any conditions |
+| **Tool added to inventory (if building internal tooling)** | If ProdSecEng builds internal tooling, it is added to their [tooling inventory](https://internal.gitlab.com/handbook/security/product_security/product_security_engineering/) with its criticality, path-forward category, and planned design decisions |
+| **Work planned** | The work is scoped into work items and prioritised for an upcoming milestone — either as internal tooling or as a co-create contribution |
+| **Stakeholders notified** | The requesting team and relevant stakeholders are informed of the decision and next steps |
+
+If built as internal tooling, the tool enters the [Maintenance workflow](#maintenance-and-inventory-prioritisation-workflow) once it is operational. If built directly into the product, the work follows the [Co-create workflow](#co-create-workflow).
 
 #### 2. Existing Tool/Ownership Transfers
 
@@ -108,13 +171,13 @@ The ownership transfer intake follows these steps:
 1. **[Understand the path to product](#step-3-understand-the-path-to-product)** — Could this become a GitLab product feature?
 1. **[Record decision and add to inventory](#step-4-record-decision-and-add-to-inventory)** — Finalise the intake decision and add the tool to ProdSecEng's tooling inventory.
 
-The transferring team initiates the process by completing the [handover issue template](https://gitlab.com/gitlab-com/gl-security/product-security/product-security-engineering/product-security-engineering-team/-/issues/new?description_template=existing_tooling_automation_handover), which provides the information ProdSecEng needs to work through each step. Collaboration between ProdSecEng and the transferring team is needed to get to a decision.
+The transferring team initiates the process by completing the [handover work item template](https://gitlab.com/gitlab-com/gl-security/product-security/product-security-engineering/product-security-engineering-team/-/issues/new?description_template=existing_tooling_automation_handover), which provides the information ProdSecEng needs to work through each step. Collaboration between ProdSecEng and the transferring team is needed to get to a decision.
 
 ##### Step 1: Understand the tool and its context
 
-The transferring team must provide enough information for ProdSecEng to understand the problem being solved, how the tool works, and who depends on it. This is captured through the [handover issue template](https://gitlab.com/gitlab-com/gl-security/product-security/product-security-engineering/product-security-engineering-team/-/issues/new?description_template=existing_tooling_automation_handover), which covers the customer problem and business process, current capabilities and users, and technical and architectural understanding.
+The transferring team must provide enough information for ProdSecEng to understand the problem being solved, how the tool works, and who depends on it. This is captured through the [handover work item template](https://gitlab.com/gitlab-com/gl-security/product-security/product-security-engineering/product-security-engineering-team/-/issues/new?description_template=existing_tooling_automation_handover), which covers the customer problem and business process, current capabilities and users, and technical and architectural understanding.
 
-The discussions and decisions in the steps are discussed within this issue. If the tool is transferred to ProdSecEng then the detail and decisions are recorded in their [project inventory](https://internal.gitlab.com/handbook/security/product_security/product_security_engineering/) (accessible to GitLab Team Members only).
+The discussions and decisions in the steps are discussed within this work item. If the tool is transferred to ProdSecEng then the detail and decisions are recorded in their [project inventory](https://internal.gitlab.com/handbook/security/product_security/product_security_engineering/) (accessible to GitLab Team Members only).
 
 ##### Step 2: Assess short-term maintainability
 
@@ -138,8 +201,8 @@ By the end of this step, the following will be decided:
 
 | Decision | Basis | Description |
 |----------|-------|-------------|
-| **Path-forward category** | Based on product fit, customer value, and operating model alignment with Product and Engineering roadmaps | How strong the customer value proposition is. See [Path-Forward Categories](#path-forward-categories) in the Maintenance workflow  |
-| **Co-create inputs** | Based on architectural decisions and use cases captured in the handover checklist | What information (such as ADR, previously raised issues or PoC) is helpful to consider if/when starting integration |
+| **Path-forward category** | Maps to the handover checklist - Based on product fit, customer value, and operating model alignment with Product and Engineering roadmaps | How strong the customer value proposition is. See [Path-Forward Categories](#path-forward-categories) in the Maintenance workflow  |
+| **Co-create inputs** | Based on architectural decisions and use cases captured in the handover checklist | What information (such as ADR, previously raised work items or PoC) is helpful to consider if/when starting integration |
 
 ##### Step 4: Record decision and add to inventory
 
@@ -150,7 +213,7 @@ Intake decisions could be:
 | Decision | Who decides | Notes |
 |----------|-------------|-------|
 | Accept a transfer — tool meets "Good" or above | ProdSecEng | Standard intake outcome; SLO/RTO based on criticality |
-| Accept a transfer with improvement plan | ProdSecEng | Gaps documented in issues and prioritised; lower SLO/RTO until improvements are delivered |
+| Accept a transfer with improvement plan | ProdSecEng | Gaps documented in work items and prioritised; lower SLO/RTO until improvements are delivered |
 | Best-effort support — gaps are unclear or significant | ProdSecEng, with leadership and stakeholder awareness | ProdSecEng provides best-effort support while evaluating whether to re-engineer an alternative solution |
 | Propose an alternative solution instead of maintaining the existing tool | ProdSecEng, with transferring team and leadership agreement | ProdSecEng works with the team to scope a new solution that addresses the same problem with better maintainability and product fit |
 | Reprioritise ProdSecEng's existing commitments to accommodate a transfer | ProdSec leadership | Leadership may reprioritise existing work to make room; impact on other commitments is documented |
@@ -159,31 +222,12 @@ By the end of this step, the following will be completed:
 
 | Action | Description |
 |--------|-------------|
-| **Intake decision recorded** | The outcome of the intake is documented in the issue, including any conditions (e.g., improvement plan, best-effort support) |
+| **Intake decision recorded** | The outcome of the intake is documented in the work item, including any conditions (e.g., improvement plan, best-effort support) |
 | **Tool added to inventory** | The tool is added to ProdSecEng's [tooling inventory](https://internal.gitlab.com/handbook/security/product_security/product_security_engineering/) with its criticality, path-forward category, and health |
-| **Improvement work created (if applicable)** | If the tool is below "Good" with addressable gaps, the specific improvements are documented in issues and prioritised |
+| **Improvement work created (if applicable)** | If the tool is below "Good" with addressable gaps, the specific improvements are documented in work items and prioritised |
 | **Stakeholders notified and documentation updated** | The transferring team and relevant stakeholders are informed of the decision and next steps, README and other documentation is updated to reflect the ownership change |
 
 The tool then enters the [Maintenance workflow](#maintenance-and-inventory-prioritisation-workflow) based on its assigned path-forward category.
-
-### Intake Outputs
-
-A completed intake produces the following artifacts:
-
-| Artifact | Purpose | Example |
-|----------|---------|---------|
-| **Internal use case documentation** | Captures the customer problem, business process, user requirements and capabilities | Pending 🚧 |
-| **Product fit assessment** | Captures the business case and strategic fit, and how the internal use case can serve the needs of external customers; Used to align with Product/Engineering roadmaps | Pending 🚧 |
-| **Operational assessment** | Captures the technical and operational assessment (SLO/RTO, criticality, health); Needed to maintain the tool in the short-term | Pending 🚧 |
-| **Architectural decisions record (ADR)** | Captures detailed key design decisions, tech stack, data flows — stored centrally for future reference | Pending 🚧 |
-
-These artifacts feed directly into the [Maintenance workflow](#maintenance-and-inventory-prioritisation-workflow) and inform prioritization for the [Co-create workflow](#co-create-workflow).
-
-### How to Engage
-
-1. **For net-new requests:** [Open a new tooling/automation request](https://gitlab.com/gitlab-com/gl-security/product-security/product-security-engineering/product-security-engineering-team/-/issues/new?description_template=new_tooling_automation_request)
-1. **For ownership transfers:** [Open a handover request](https://gitlab.com/gitlab-com/gl-security/product-security/product-security-engineering/product-security-engineering-team/-/issues/new?description_template=existing_tooling_automation_handover)
-1. **For questions:** Reach out in `#security-capabilities-engineering` Slack channel and tag `@product-security-engineering`
 
 ## Maintenance and Inventory Prioritisation Workflow
 
@@ -237,9 +281,9 @@ ProdSecEng provides different levels of support based on tool criticality:
 
 | Criticality | SLO (Response Time) | RTO (Recovery Time) | Example |
 |-------------|---------------------|---------------------|---------|
-| **Critical** | < 4 business hours | < 8 business hours | Tools blocking security releases or incident response |
+| **Critical** | < 4 business hours | < 12 business hours | Tools blocking security releases or incident response |
 | **High** | < 1 business day | < 2 business days | Tools supporting daily security operations |
-| **Medium** | < 3 business days | < 1 week | Tools used weekly or monthly |
+| **Medium** | < 3 business days | < 2 week | Tools used weekly or monthly |
 | **Low** | Best effort | Best effort | Experimental or rarely-used tools |
 
 Notes: 
@@ -263,7 +307,7 @@ Notes:
 
 ### Purpose
 
-The co-create workflow defines ProdSecEng's approach for collaboring with Engineering and Product to integrate internal security tooling capabilities into the GitLab product.
+The co-create workflow defines ProdSecEng's approach for collaborating with Engineering and Product to integrate internal security tooling capabilities into the GitLab product.
 
 ### The Two Loops
 
