@@ -24,7 +24,7 @@ When evaluating security issues or MRs, it can be useful to have a way to reprod
 1. Set up and configure Duo in your local GDK following instructions [here](https://gitlab-org.gitlab.io/gitlab-development-kit/howto/ai/#prerequisites)
 2. Verify your set up following instructions [here](https://gitlab-org.gitlab.io/gitlab-development-kit/howto/ai/#verify-your-setup).
 
-The Addtional Resources section [here](https://gitlab-org.gitlab.io/gitlab-development-kit/howto/ai/#additional-resources) provides documentation for troubleshooting.
+The Additional Resources section [here](https://gitlab-org.gitlab.io/gitlab-development-kit/howto/ai/#additional-resources) provides documentation for troubleshooting.
 
 ## Enable Duo with VS code
 
