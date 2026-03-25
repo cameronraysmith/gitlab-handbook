@@ -221,6 +221,27 @@ When artifacts are deleted by retention policies, lifecycle policies, or garbage
 
 GitLab project export/import may reference artifacts stored in the Artifact Registry. If artifacts have been deleted by retention or lifecycle policies before an export, the export should handle missing artifacts gracefully (for example, by excluding them and logging the omission rather than failing).
 
+### Subscription Expiration
+
+The Artifact Registry is a premium SKU add-on. When a customer's [subscription expires](https://docs.gitlab.com/subscriptions/manage_subscription/#expired-subscription), data follows a four-phase lifecycle that reuses the existing [soft delete](#soft-delete) and [garbage collection](#garbage-collection) mechanisms:
+
+| Phase | Duration | Access | Description |
+|-------|----------|--------|-------------|
+| Full access | 14 days after expiration (day 0-14) | Read + write | Covers billing hiccups and procurement delays without disrupting CI/CD pipelines. Aligns with GitLab's existing [14-day renewal window](https://docs.gitlab.com/subscriptions/manage_subscription/#expired-subscription). |
+| Write-blocked | 30 days after full access ends (day 14-44) | Read only (pull allowed, push blocked) | No new storage cost. Existing artifacts remain accessible, allowing teams to migrate or renew. [Retention policies](#artifact-retention) and [lifecycle policies](#lifecycle-policies) continue to run. |
+| Soft delete | 30 days after write-blocked ends (day 44-74) | No access, data recoverable | Data enters the existing [soft delete](#soft-delete) pipeline. Re-subscribing within this window restores all data. |
+| Hard deletion | After soft delete window (day 74+) | N/A | [Garbage collection](#garbage-collection) permanently removes data through the existing GC pipeline. |
+
+Notifications follow the same framework defined in the [Notifications](#notifications) section:
+
+- At subscription expiration: upcoming write-blocked transition in 14 days
+- 14 days before write-blocked phase ends: upcoming soft deletion
+- 14 days before soft delete window ends: upcoming permanent deletion
+
+This timeline is more generous than existing GitLab add-on precedents. [GitLab Duo add-ons retain seat assignments for 28 days](https://docs.gitlab.com/subscriptions/subscription-add-ons/#at-subscription-expiration) after expiration before removing them, with features becoming unavailable immediately. Standard [GitLab subscription expiration](https://docs.gitlab.com/subscriptions/manage_subscription/#expired-subscription) immediately downgrades to the free tier. The extended timeline for the Artifact Registry reflects two factors: first, unlike stateless features (such as GitLab Duo), the Artifact Registry stores customer data that cannot be re-created, and losing read access can break production deployments. Second, unlike GitLab's core platform, the Artifact Registry has no free tier to fall back to; expiration means complete loss of access, not a degraded experience.
+
+This section covers involuntary expiration (lapsed renewals). Intentional cancellation, where a customer actively opts out and controls their exit timeline, may warrant a different offboarding path. This is tracked in [#593942](https://gitlab.com/gitlab-org/gitlab/-/work_items/593942).
+
 ### Dependent Features
 
 CI pipelines, merge requests, and other GitLab features may reference artifacts managed by the Artifact Registry. When retention or lifecycle policies delete these artifacts, the **service or application that holds the reference** is responsible for handling the missing artifact gracefully:
