@@ -223,7 +223,7 @@ models they configure in their Workflow service.
 
 In order to allow self-managed customers to trial and rapidly adopt Duo
 Workflow without running all Workflow service components, this architecture will
-supported a mixed deployment mode. In this case, we assume that the cloud Duo
+support a mixed deployment mode. In this case, we assume that the cloud Duo
 Workflow Service will not have access to the customers GitLab instance but we can make
 use of the local executor (on the user's machine or in a CI runner) to proxy
 all interactions with GitLab.
