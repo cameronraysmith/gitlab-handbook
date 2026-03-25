@@ -65,9 +65,7 @@ To add your SSH key to GitLab, follow these steps:
 
 1. Navigate to your CI/CD project.
 
-1. Select your `.gitlab-ci.yml` file.
-
-1. Select **Edit > Edit in pipeline editor**.
+1. Select **Build > Pipeline Editor**.
 
 1. Add a new stage named deploy:
 

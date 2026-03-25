@@ -127,9 +127,7 @@ Let's create a component to use in our GitLab project.
 
 1. Navigate to your CI/CD project by clicking on the Tanuki logo in the top left corner of the page, then click on your project name.
 
-1. From the project, select your `.gitlab-ci.yml` file.
-
-1. Select **Edit > Edit in Pipeline Editor**.
+1. Select **Build > Pipeline Editor**.
 
 1. At the top of your file, below the image, add in the custom component we created earlier.
 

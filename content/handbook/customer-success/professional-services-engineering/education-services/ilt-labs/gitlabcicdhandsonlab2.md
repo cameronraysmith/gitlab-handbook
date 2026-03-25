@@ -49,7 +49,7 @@ run go:
 
 Let’s introduce a new job that adds a release based on the current project code.
 
-1. GitLab tracks releases of your project in the **Deploy > Releases** section. To create a new release, start by selecting your `.gitlab-ci.yml` file and selecting **Edit > Edit in pipeline editor**.
+1. GitLab tracks releases of your project in the **Deploy > Releases** section. To create a new release, select **Build > Pipeline Editor**.
 
 1. In the pipeline editor, add the `release` job to your `stages`:
 
@@ -131,7 +131,7 @@ A Merge Request pipeline will run every time you make a change to a branch with 
 
 To define a job that runs in a Merge Request, we will add a rules definition to the job. The rule we add will check the `CI_PIPELINE_SOURCE` to see if it is merge_request_event.
 
-1. Open your `.gitlab-ci.yml` file in the pipeline editor.
+1. Open your `.gitlab-ci.yml` file in the pipeline editor by selecting **Build > Pipeline Editor**.
 
 1. Below the `script` for your `build go` and `run go` jobs, add the following rule:
 

@@ -68,9 +68,7 @@ test linearsearch:
 
 1. Navigate to your project repository.
 
-1. Select the `.gitlab-ci.yml` file.
-
-1. Select **Edit > Edit in pipeline editor**.
+1. Select **Build > Pipeline Editor**.
 
 1. In our current `.gitlab-ci.yml` file, all of the tests contain the same set of artifacts. Instead of defining the artifacts at each job, you can instead first create a hidden job with the definition:
 

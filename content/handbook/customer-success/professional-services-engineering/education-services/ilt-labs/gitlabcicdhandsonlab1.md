@@ -207,7 +207,7 @@ When we explored the way jobs run, you saw that each job runs on its own runner.
 
 Without artifacts, we need to build our application twice.
 
-1. Navigate back to your pipeline editor.
+1. Navigate back to your pipeline editor by selecting **Build > Pipeline Editor**.
 
 1. Create a new stage called `run` and a job called `run go`.
 

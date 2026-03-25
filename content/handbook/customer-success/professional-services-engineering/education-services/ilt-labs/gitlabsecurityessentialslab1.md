@@ -149,7 +149,7 @@ The Secret Detection job belongs to the **test** stage by default. Since your `.
 
 1. In the Left sidebar, navigate to **Code > Repository**.
 
-1. Click the `.gitlab-ci.yml` file. In the top right above the code, navigate to **Edit > Edit in pipeline editor**.
+1. Select **Build > Pipeline Editor**.
 
 1. Enable Secret Detection by adding the component at the end of the existing `include:` section in `.gitlab-ci.yml`, below the component for SAST. This indent should be at the same level as the previous template.
 

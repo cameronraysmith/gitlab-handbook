@@ -92,9 +92,7 @@ Let’s introduce some code to test, as well as some unit tests for the code.
 
 Generally, tests will run inside of the test stage of a CI/CD process.
 
-1. Select your `.gitlab-ci.yml` file.
-
-1. Select **Edit > Edit in pipeline editor**.
+1. Select **Build > Pipeline Editor**.
 
 1. In the stages section, add the `test` stage before the `build` stage:
 

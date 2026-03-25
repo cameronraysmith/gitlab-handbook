@@ -235,11 +235,9 @@ To make these changes, we will push a `config.toml` file to the runner.
 
 1. Commit your `config.toml` file.
 
-1. Select your `.gitlab-ci.yml` file.
+1. Select **Build > Pipeline Editor**.
 
-1. Select **Edit > Edit in pipeline editor**.
-
-1. After the `gitlab-runner register` command, add the following into the script:
+1. Inside your .gitlab-ci.yml file, after the `gitlab-runner register` command, add the following into the script:
 
       ```yml
       - scp config.toml root@$ip:/etc/gitlab-runner/config.toml

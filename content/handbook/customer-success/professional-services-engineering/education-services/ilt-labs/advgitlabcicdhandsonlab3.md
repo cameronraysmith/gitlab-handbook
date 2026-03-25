@@ -58,9 +58,7 @@ In this example, let's look at how we can cancel the pipeline in the case where 
 
 1. Navigate to your `Node` project repository.
 
-1. Select `.gitlab-ci.yml`.
-
-1. Select **Edit > Edit in pipeline editor**.
+1. Select **Build > Pipeline Editor**.
 
 1. Just below the stages section of your `.gitlab-ci.yml` file, add a workflow to auto cancel the jobs.
 
@@ -91,9 +89,7 @@ In this example, let's look at how we can cancel the pipeline in the case where 
 
 1. Navigate to your repository.
 
-1. Select `.gitlab-ci.yml`.
-
-1. Select **Edit > Edit in pipeline editor**.
+1. Select **Build > Pipeline Editor**.
 
 1. Remove the `test fail` job. Your `.gitlab-ci.yml` file will look like this:
 
