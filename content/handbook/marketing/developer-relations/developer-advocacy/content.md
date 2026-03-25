@@ -304,7 +304,7 @@ After finishing the recording, choose to [save the project first](https://screen
 ![Screen Studio editor](/images/handbook/marketing/developer-relations/developer-advocacy/content/screenstudio-editor.png)
 
 1. In the editor, you can review all settings, video alignments, Zoom timeline, etc. before saving the final video.
-1. Ensure you are following the specifications detailed in the [Video Guidelines section](/handbook/marketing/developer-relations/developer-advocacy/content/#video-guidelines) of this page.  
+1. Ensure you are following the specifications detailed in the [Video Guidelines section](/handbook/marketing/developer-relations/developer-advocacy/content/#video-guidelines) of this page.
 1. After making these adjustments, save the project.
 1. Then `export` and `Export to file`.
 1. In the [export dialog](https://screen.studio/guide/exporting-the-video), choose `mp4` under `.mp4` dropdown
@@ -380,7 +380,7 @@ If you are using a professional broadcaster microphone (e.g. Shure SM7B), and th
 
 Review the discussion and tips in [this FY26Q2 issue (internal)](https://gitlab.com/gitlab-com/marketing/developer-relations/developer-advocacy/developer-advocacy-meta/-/issues/842).
 
-@dnsmichi 's setup is documented on [dnsmichi.at](https://dnsmichi.at/all-remote-workspace/#audio).
+@dnsmichi 's setup is documented on [dnsmichi.com](https://dnsmichi.com/all-remote-workspace/#audio).
 
 ### Product Tours guidelines
 
