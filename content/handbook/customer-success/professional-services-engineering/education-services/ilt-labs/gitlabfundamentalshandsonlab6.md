@@ -36,9 +36,7 @@ Let’s add this to our CI/CD file.
 
 1. Select the `initial-code` branch.
 
-1. Select your `.gitlab-ci.yml` file.
-
-1. Select **Edit > Edit in Pipeline Editor**.
+1. Select **Build > Pipeline Editor**.
 
 1. At the top of your file, below the image, add the SAST import at version main.
 

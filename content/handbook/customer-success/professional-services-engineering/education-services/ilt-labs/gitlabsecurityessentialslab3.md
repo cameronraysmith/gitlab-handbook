@@ -58,9 +58,7 @@ Our initial project has been built and we want to start on the deployment proces
 
 Now that you have dependencies added to your project, you want to ensure that the dependencies do not contain any security vulnerabilities. To validate this, you can add Dependency Scanning to your project.
 
-1. Open your `.gitlab-ci.yml` file.
-
-1. Select **Edit > Edit in pipeline editor**.
+1. Select **Build > Pipeline Editor**.
 
 1. Add the following line to your `include` block:
 
@@ -105,9 +103,7 @@ Now that you have dependencies added to your project, you want to ensure that th
 
 To add infrastructure as code scanning to your project:
 
-1. Open your `.gitlab-ci.yml` file.
-
-1. Select **Edit > Edit in pipeline editor**.
+1. Select **Build > Pipeline Editor**.
 
 1. In the `include` section, add the following component:
 
