@@ -34,6 +34,7 @@ It provides:
 - Escalation workflows for INHERITED users (cannot auto-revoke — triager notified for manual intervention)
 - Daily flag reset at midnight UTC (access restoration for revoked users is via Permifrost)
 - Separated architecture for maintainability and flexibility
+- Automatic cancellation of in-flight Cortex queries for CRITICAL users via `SYSTEM$CANCEL_QUERY` (prevents residual cost from running queries after enforcement)
 
 ## High Level overview of the process
 
@@ -126,12 +127,14 @@ flowchart TD
         INIT["INITIALIZE_CORTEX_MONITORING()"]
         NOTIFY_USER["NOTIFY_USER_THRESHOLD()"]
         ENFORCE["ENFORCE_CREDIT_LIMITS()"]:::critical
+        CANCEL["CANCEL_CORTEX_QUERIES()"]:::critical
         NOTIFY_TRIAGER["NOTIFY_TRIAGER_ALERTS()"]
     end
 
     subgraph Actions["⚡ Actions"]
         USER_EMAIL["User Email Notifications"]:::action
         REVOKE["<b>Revoke Access (Direct Users)</b>"]:::critical
+        CANCEL_QUERIES["<b>Cancel Running Cortex Queries</b>"]:::critical
         TRIAGER_DIGEST["Triager Digest Email"]:::action
     end
 
@@ -146,17 +149,19 @@ flowchart TD
     RESPOND --> INIT
     RESPOND --> NOTIFY_USER
     RESPOND ==> ENFORCE
+    RESPOND ==> CANCEL
     RESPOND --> NOTIFY_TRIAGER
     
     NOTIFY_USER --> USER_EMAIL
     ENFORCE ==> REVOKE
+    CANCEL ==> CANCEL_QUERIES
     NOTIFY_TRIAGER --> TRIAGER_DIGEST
     
-    INIT & NOTIFY_USER & ENFORCE & NOTIFY_TRIAGER --> ACTION_LOG
+    INIT & NOTIFY_USER & ENFORCE & CANCEL & NOTIFY_TRIAGER --> ACTION_LOG
     RESTORE --> USER_CONFIG
     RESTORE --> ACTION_LOG
 
-    linkStyle 5,8 stroke:#ff0000,stroke-width:4px;
+    linkStyle 5,6,9,10 stroke:#ff0000,stroke-width:4px;
 ```
 
 ### Procedure Architecture and Flow
@@ -192,10 +197,16 @@ flowchart TD
         S2_DESC["<b>CRITICAL ACTION:</b><br/>• DIRECT users: Revoke Access<br/>• INHERITED users: Flag only"]:::note
     end
 
-    subgraph Step3["Step 3: Triager Digest"]
+    subgraph Step3["Step 3: Query Cancellation"]
         direction TB
-        S3_PROC["<b>NOTIFY_TRIAGER_ALERTS(email)</b>"]:::step
-        S3_DESC["• WARNING_75+ users<br/>• Single digest email<br/>• Recipient: Triager only"]:::note
+        S3_PROC["<b>CANCEL_CORTEX_QUERIES()</b>"]:::critical
+        S3_DESC["<b>CRITICAL ACTION:</b><br/>• Find RUNNING Cortex queries<br/>• SYSTEM$CANCEL_QUERY each<br/>• Log cancellations"]:::note
+    end
+
+    subgraph Step4["Step 4: Triager Digest"]
+        direction TB
+        S4_PROC["<b>NOTIFY_TRIAGER_ALERTS(email)</b>"]:::step
+        S4_DESC["• WARNING_75+ users<br/>• Single digest email<br/>• Recipient: Triager only"]:::note
     end
 
     ORCH --- O_DESC
@@ -209,10 +220,13 @@ flowchart TD
     
     S2_PROC ==> S2_DESC
     S2_DESC ==> S3_PROC
-    
-    S3_PROC --- S3_DESC
 
-    linkStyle 6,7 stroke:#d32f2f,stroke-width:4px;
+    S3_PROC ==> S3_DESC
+    S3_DESC ==> S4_PROC
+    
+    S4_PROC --- S4_DESC
+
+    linkStyle 6,7,8,9 stroke:#d32f2f,stroke-width:4px;
 ```
 
 ### Design Benefits
@@ -755,6 +769,7 @@ This is an automated message from the Cortex AI Monitoring System.
 | `RESPOND_TO_THRESHOLD_BREACH` | Orchestrator - calls all sub-procedures | Task | Every 30 min |
 | `NOTIFY_USER_THRESHOLD` | User email notifications | Orchestrator | Every 30 min |
 | `ENFORCE_CREDIT_LIMITS` | Revoke DIRECT / flag INHERITED | Orchestrator | Every 30 min |
+| `CANCEL_CORTEX_QUERIES` | Cancel running Cortex queries for CRITICAL users | Orchestrator | Every 30 min |
 | `NOTIFY_TRIAGER_ALERTS` | Triager digest email | Orchestrator | Every 30 min |
 | `RESTORE_DAILY_ACCESS` | Restore access, reset flags | Task | Midnight UTC |
 
@@ -1052,7 +1067,8 @@ CALL RAW.CORTEX_MONITORING.RESPOND_TO_THRESHOLD_BREACH(
 | 0 | `INITIALIZE_CORTEX_MONITORING(?)` | Sync users/tables before monitoring |
 | 1 | `NOTIFY_USER_THRESHOLD()` | Send user notifications |
 | 2 | `ENFORCE_CREDIT_LIMITS()` | Revoke/flag actions |
-| 3 | `NOTIFY_TRIAGER_ALERTS(?)` | Send triager digest |
+| 3 | `CANCEL_CORTEX_QUERIES()` | Cancel running Cortex queries for CRITICAL users |
+| 4 | `NOTIFY_TRIAGER_ALERTS(?)` | Send triager digest |
 
 **Example Output**:
 
@@ -1061,8 +1077,9 @@ CALL RAW.CORTEX_MONITORING.RESPOND_TO_THRESHOLD_BREACH(
 Step 0 - User Sync: Step 3: USER_THRESHOLDS populated - 0 inserted, 42 updated | Total: 42 (DIRECT: 35, INHERITED: 7)
 Step 1 - User Notifications: 0 info, 1 warning_75, 0 warning_90, 0 critical sent. Errors: 0
 Step 2 - Enforcement: 0 revoked, 0 flagged, 0 already actioned, 0 errors
-Step 3 - Triager Digest: Sent to data-triager@gitlab.com (1 users reported)
-Duration: 28686ms
+Step 3 - Query Cancellation: No CRITICAL users — nothing to cancel
+Step 4 - Triager Digest: Sent to data-triager@gitlab.com (1 users reported)
+Duration: 415709ms
 ```
 
 **DDL**:
@@ -1132,14 +1149,25 @@ $$
 
     try {
         var stmt3 = snowflake.createStatement({
-            sqlText: 'CALL RAW.CORTEX_MONITORING.NOTIFY_TRIAGER_ALERTS(?)',
-            binds: [triager_email]
+            sqlText: 'CALL RAW.CORTEX_MONITORING.CANCEL_CORTEX_QUERIES()'
         });
         var result3 = stmt3.execute();
         result3.next();
         results.push('Step 3 - ' + result3.getColumnValue(1));
     } catch (err) {
-        results.push('Step 3 - Triager Digest: ERROR - ' + err.message);
+        results.push('Step 3 - Query Cancellation: ERROR - ' + err.message);
+    }
+
+    try {
+        var stmt4 = snowflake.createStatement({
+            sqlText: 'CALL RAW.CORTEX_MONITORING.NOTIFY_TRIAGER_ALERTS(?)',
+            binds: [triager_email]
+        });
+        var result4 = stmt4.execute();
+        result4.next();
+        results.push('Step 4 - ' + result4.getColumnValue(1));
+    } catch (err) {
+        results.push('Step 4 - Triager Digest: ERROR - ' + err.message);
     }
 
     var end_time = new Date();
@@ -1407,7 +1435,205 @@ $$
 $$;
 ```
 
-### 4. NOTIFY_TRIAGER_ALERTS
+### 4. CANCEL_CORTEX_QUERIES (Query Cancellation)
+
+**Purpose**: Finds and cancels all running Cortex AI queries for users who have exceeded their credit limit (CRITICAL status). This prevents additional cost accumulation from in-flight queries after enforcement.
+
+**Signature**:
+
+```sql
+CALL RAW.CORTEX_MONITORING.CANCEL_CORTEX_QUERIES();
+```
+
+**Returns**: Summary of cancellation actions (users checked, queries cancelled, errors).
+
+**Logic**:
+
+- Queries CRITICAL users from `CURRENT_USAGE_MONITOR`
+- Sets database context (`USE DATABASE RAW`) for `INFORMATION_SCHEMA` access
+- For each CRITICAL user:
+  - Calls `INFORMATION_SCHEMA.QUERY_HISTORY_BY_USER()` to find RUNNING queries matching `%SNOWFLAKE.CORTEX.%`
+  - Calls `SYSTEM$CANCEL_QUERY(query_id)` for each match
+  - Logs each cancellation or failure to `ACTION_LOG`
+
+**Why this runs after ENFORCE_CREDIT_LIMITS**: Enforcement revokes future access, but queries already running continue to consume credits. This procedure catches those in-flight queries. Cortex queries typically run 2-55 seconds (avg 15s for COMPLETE, up to 86s for complex calls), so cancellation within a 30-minute monitoring cycle limits residual cost.
+
+```mermaid
+flowchart TD
+    classDef critical stroke:#d32f2f,stroke-width:4px,fill:#ffebee,color:#b71c1c,font-weight:bold;
+    classDef step fill:#ffffff,stroke:#455a64,stroke-width:1.5px;
+    classDef note fill:#fffde7,stroke:#fbc02d,stroke-dasharray: 5 5;
+
+    START["CANCEL_CORTEX_QUERIES()"]:::step
+    GET_USERS["Query CRITICAL users<br/>from CURRENT_USAGE_MONITOR"]:::step
+    CHECK_NONE{"Any CRITICAL<br/>users?"}
+    SET_DB["USE DATABASE RAW<br/>(INFORMATION_SCHEMA context)"]:::step
+
+    subgraph Loop["For Each CRITICAL User"]
+        direction TB
+        FIND["QUERY_HISTORY_BY_USER()<br/>Filter: RUNNING + CORTEX pattern"]:::step
+        HAS_QUERIES{"Running Cortex<br/>queries found?"}
+        CANCEL["SYSTEM$CANCEL_QUERY(query_id)<br/>for each match"]:::critical
+        LOG_CANCEL["Log QUERY_CANCELLED<br/>to ACTION_LOG"]:::step
+        LOG_FAIL["Log CANCEL_FAILED<br/>to ACTION_LOG"]:::note
+        SKIP["Skip — no running queries"]:::note
+    end
+
+    RETURN["Return summary:<br/>users checked, cancelled, errors"]:::step
+
+    START --> GET_USERS --> CHECK_NONE
+    CHECK_NONE -- "No" --> RETURN
+    CHECK_NONE -- "Yes" --> SET_DB --> FIND
+    FIND --> HAS_QUERIES
+    HAS_QUERIES -- "No" --> SKIP
+    HAS_QUERIES -- "Yes" --> CANCEL
+    CANCEL -- "Success" --> LOG_CANCEL
+    CANCEL -- "Error" --> LOG_FAIL
+
+    linkStyle 8 stroke:#d32f2f,stroke-width:3px;
+```
+
+**ACTION_LOG Entries**:
+
+| action_type | When | Details |
+|-------------|------|---------|
+| `QUERY_CANCELLED` | Query successfully cancelled | Query ID, running duration, query preview |
+| `CANCEL_FAILED` | `SYSTEM$CANCEL_QUERY` error | Query ID, error message |
+| `CANCEL_LOOKUP_FAILED` | `QUERY_HISTORY_BY_USER` error | Error message for user lookup |
+
+**DDL**:
+
+```sql
+CREATE OR REPLACE PROCEDURE RAW.CORTEX_MONITORING.CANCEL_CORTEX_QUERIES()
+RETURNS VARCHAR
+LANGUAGE JAVASCRIPT
+EXECUTE AS CALLER
+AS
+$$
+    var stats = { cancelled: 0, errors: 0, users_checked: 0, no_queries: 0 };
+
+    function logAction(user_name, access_type, action_type, credits_used, limit_value, pct_used, notified_to, details) {
+        try {
+            var log_sql = "INSERT INTO RAW.CORTEX_MONITORING.ACTION_LOG " +
+                "(USER_NAME, ACCESS_TYPE, ACTION_TYPE, CREDITS_USED, LIMIT_VALUE, PERCENTAGE_USED, NOTIFICATION_SENT_TO, ACTION_DETAILS) " +
+                "VALUES (?, ?, ?, ?, ?, ?, ?, ?)";
+            var stmt = snowflake.createStatement({
+                sqlText: log_sql,
+                binds: [user_name, access_type, action_type, credits_used, limit_value, pct_used, notified_to, details]
+            });
+            stmt.execute();
+        } catch (err) {}
+    }
+
+    // Step 1: Get all CRITICAL users from the monitoring view
+    var users_sql = "SELECT user_name, access_type, credits_used_today, daily_hard_limit, percentage_used " +
+                    "FROM RAW.CORTEX_MONITORING.CURRENT_USAGE_MONITOR " +
+                    "WHERE status = 'CRITICAL' AND is_active = TRUE";
+    var users_stmt = snowflake.createStatement({sqlText: users_sql});
+    var users_result;
+    try {
+        users_result = users_stmt.execute();
+    } catch (err) {
+        return 'Query Cancellation: ERROR reading CURRENT_USAGE_MONITOR - ' + err.message;
+    }
+
+    var critical_users = [];
+    while (users_result.next()) {
+        critical_users.push({
+            user_name: users_result.getColumnValue('USER_NAME'),
+            access_type: users_result.getColumnValue('ACCESS_TYPE'),
+            credits_used: users_result.getColumnValue('CREDITS_USED_TODAY'),
+            daily_limit: users_result.getColumnValue('DAILY_HARD_LIMIT'),
+            pct_used: users_result.getColumnValue('PERCENTAGE_USED')
+        });
+    }
+
+    if (critical_users.length === 0) {
+        return 'Query Cancellation: No CRITICAL users — nothing to cancel';
+    }
+
+    // Step 2: Set database context for INFORMATION_SCHEMA access
+    try {
+        snowflake.execute({sqlText: 'USE DATABASE RAW'});
+    } catch (err) {
+        return 'Query Cancellation: ERROR setting database context - ' + err.message;
+    }
+
+    // Step 3: For each critical user, find and cancel running Cortex queries
+    for (var i = 0; i < critical_users.length; i++) {
+        var user = critical_users[i];
+        stats.users_checked++;
+
+        try {
+            var find_sql = "SELECT query_id, LEFT(query_text, 200) AS query_preview, " +
+                           "DATEDIFF('second', start_time, CURRENT_TIMESTAMP()) AS running_seconds " +
+                           "FROM TABLE(INFORMATION_SCHEMA.QUERY_HISTORY_BY_USER( " +
+                           "    USER_NAME => '" + user.user_name.replace(/'/g, "''") + "', " +
+                           "    END_TIME_RANGE_START => DATEADD('hour', -2, CURRENT_TIMESTAMP()), " +
+                           "    RESULT_LIMIT => 50 " +
+                           ")) " +
+                           "WHERE execution_status = 'RUNNING' " +
+                           "  AND UPPER(query_text) LIKE '%SNOWFLAKE.CORTEX.%' " +
+                           "ORDER BY start_time ASC";
+
+            var find_stmt = snowflake.createStatement({sqlText: find_sql});
+            var find_result = find_stmt.execute();
+
+            var queries_to_cancel = [];
+            while (find_result.next()) {
+                queries_to_cancel.push({
+                    query_id: find_result.getColumnValue('QUERY_ID'),
+                    preview: find_result.getColumnValue('QUERY_PREVIEW'),
+                    running_seconds: find_result.getColumnValue('RUNNING_SECONDS')
+                });
+            }
+
+            if (queries_to_cancel.length === 0) {
+                stats.no_queries++;
+                continue;
+            }
+
+            // Cancel each running Cortex query
+            for (var j = 0; j < queries_to_cancel.length; j++) {
+                var q = queries_to_cancel[j];
+                try {
+                    var cancel_sql = "SELECT SYSTEM$CANCEL_QUERY('" + q.query_id.replace(/'/g, "''") + "')";
+                    var cancel_stmt = snowflake.createStatement({sqlText: cancel_sql});
+                    cancel_stmt.execute();
+                    stats.cancelled++;
+
+                    logAction(
+                        user.user_name, user.access_type, 'QUERY_CANCELLED',
+                        user.credits_used, user.daily_limit, user.pct_used, 'SYSTEM',
+                        'Cancelled query ' + q.query_id + ' (running ' + q.running_seconds + 's): ' + q.preview
+                    );
+                } catch (cancel_err) {
+                    stats.errors++;
+                    logAction(
+                        user.user_name, user.access_type, 'CANCEL_FAILED',
+                        user.credits_used, user.daily_limit, user.pct_used, 'SYSTEM',
+                        'Failed to cancel ' + q.query_id + ': ' + cancel_err.message
+                    );
+                }
+            }
+        } catch (find_err) {
+            stats.errors++;
+            logAction(
+                user.user_name, user.access_type, 'CANCEL_LOOKUP_FAILED',
+                user.credits_used, user.daily_limit, user.pct_used, 'SYSTEM',
+                'Failed to lookup running queries: ' + find_err.message
+            );
+        }
+    }
+
+    return 'Query Cancellation: ' + stats.users_checked + ' users checked, ' +
+           stats.cancelled + ' queries cancelled, ' +
+           stats.no_queries + ' users with no running Cortex queries, ' +
+           stats.errors + ' errors';
+$$;
+```
+
+### 5. NOTIFY_TRIAGER_ALERTS
 
 **Purpose**: Sends a single digest email to the triager with all users at WARNING_75+.
 
@@ -1544,7 +1770,7 @@ $$
 $$;
 ```
 
-### 5. RESTORE_DAILY_ACCESS
+### 6. RESTORE_DAILY_ACCESS
 
 **Purpose**: Resets daily monitoring flags at midnight. Access restoration for revoked DIRECT users is handled manually or via Permifrost re-run (not by this procedure).
 
@@ -1681,9 +1907,10 @@ Deploy in this order (tables are auto-created by the init proc):
 -- 2. CURRENT_USAGE_MONITOR view
 -- 3. NOTIFY_USER_THRESHOLD
 -- 4. ENFORCE_CREDIT_LIMITS
--- 5. NOTIFY_TRIAGER_ALERTS
--- 6. RESPOND_TO_THRESHOLD_BREACH (orchestrator)
--- 7. RESTORE_DAILY_ACCESS
+-- 5. CANCEL_CORTEX_QUERIES
+-- 6. NOTIFY_TRIAGER_ALERTS
+-- 7. RESPOND_TO_THRESHOLD_BREACH (orchestrator)
+-- 8. RESTORE_DAILY_ACCESS
 ```
 
 #### Step 3: Run Initial User Population
