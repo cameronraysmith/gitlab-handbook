@@ -151,16 +151,15 @@ A VO must be **SMART**: Specific, Measurable, Attainable, Relevant, Time-bound.
 
 Every VO needs: a **baseline** (where you are today), **success criteria** (how you'll know you're done), **business impact** (in the customer's language), and a **timeline**.
 
-**Example — CI/CD optimization VO:**
+**Within-quarter VO examples:**
 
-| Baseline | Success Criteria | Timeframe | Business Impact |
-|---|---|---|---|
-| Deployment frequency: 2/week | Increase to 10/week | Before July 2025 | 5x improvement in time to market |
-| Avg deployment time: 4 hours | Reduce to 20 minutes | Throughout Q2 | 75% reduction, netting est. $$$ in savings |
-| Manual steps: 15 | Reduce to 2 | December 2025 | Reduced error rate by XX% |
-| Deployment success rate: 85% | Achieve 99.5% | September 2025 | XX fewer customer-facing incidents/year |
-
-Pick one or two measures most relevant to your customer — not all four.
+| VO | Baseline | Success Criteria | Timeframe | Business Impact |
+|---|---|---|---|---|
+| Deliver Compliance Policies workshop | Team has not used Compliance Pipelines; no enforced policy framework in place | Workshop delivered to security and engineering leads; customer confirms understanding of policy enforcement model | Within the quarter | Reduces compliance risk and manual audit overhead; customer team can enforce standards without relying on individual developer behavior |
+| Enable DAP and review promotional credits | Customer is unaware of DAP capabilities or available promotional credits | Top 5 DAP use cases walkthrough completed; promotional credits reviewed and applied or a plan confirmed with the customer | Within the quarter | Customer can immediately leverage credits to drive adoption; reduces time to value for DAP investment |
+| Onboard new development team to GitLab CI/CD | New team of 12 developers has no CI/CD pipelines in GitLab | All 12 developers have completed onboarding; at least one pipeline running in each team member's project | Within the quarter | Reduces manual deployment steps; team is unblocked and self-sufficient on GitLab CI/CD |
+| Complete GitLab Duo pilot with platform team | No Duo usage in the account; pilot group identified but not started | Duo enabled for pilot group; kickoff and use case walkthrough completed; customer provides initial feedback on adoption | Within the quarter | Builds internal champions for Duo expansion; positions customer to evaluate broader rollout with confidence |
+| Resolve critical pipeline reliability issue | Customer-reported pipeline failure rate of ~30% on main branch, blocking releases | Failure rate reduced to under 5%; root cause documented and shared with customer engineering lead | Within the quarter | Unblocks release cycle; reduces developer frustration and time lost to debugging flaky pipelines |
 
 **Discovery tips:**
 
