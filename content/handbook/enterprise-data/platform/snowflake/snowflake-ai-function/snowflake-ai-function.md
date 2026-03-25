@@ -43,7 +43,7 @@ This guide provides comprehensive guidance on using Snowflake AI Functions effec
 Before using Snowflake AI Functions, ensure you have:
 
 - **Snowflake Access**: Follow the [Warehouse Access](/handbook/enterprise-data/platform/#warehouse-access) process
-- **Required Roles**: Minimum `snowflake_analyst` role or higher depending on data sensitivity
+- **Required Roles**: `CORTEX_FUNCTIONS` account role — see [How to Get Cortex AI Access](/handbook/enterprise-data/platform/snowflake/snowflake-ai-function/snowflake-ai-credits-alert/#how-to-get-cortex-ai-access)
 - **Warehouse Access**: Access to appropriate compute warehouses (`dev_xs`, `dev_m`, or `reporting`)
 - **Cost Awareness**: Understanding of token-based billing implications
 
@@ -63,7 +63,14 @@ Examples:
 
 Credits are Snowflake's billing unit for AI services and compute resources
 
-<b>Standard Rate:</b> Credits are priced based on your Snowflake edition and region (typically $2-4 per credit for On Demand)
+<b>Credit Rates:</b> Snowflake bills Cortex AI credits at two distinct rates depending on the service type:
+
+| Service Type | Relative Credit Rate | What It Covers |
+|---|---|---|
+| **AI_INFERENCE** | 1x (base rate) | Single-purpose, stateless AI SQL function calls — `COMPLETE()`, `SENTIMENT()`, `SUMMARIZE()`, `TRANSLATE()`, `EMBED_TEXT()`, `AI_CLASSIFY()`, `AI_FILTER()`, etc. |
+| **AI_SERVICES** | ~10x | Higher-level orchestrated services (multiple LLM calls per request) — Cortex Analyst, Cortex Agent, Cortex Code (CoCo), Cortex Search |
+
+> **Note**: For exact rates, query your account's `SNOWFLAKE.ORGANIZATION_USAGE.RATE_SHEET_DAILY`.
 
 <b>Conversion:</b> Different models charge different rates per million tokens
 
@@ -77,15 +84,15 @@ Credits are Snowflake's billing unit for AI services and compute resources
 - `deepseek-r1:`      1.03 credits/million tokens
 - `snowflake-arctic:` 0.84 credits/million tokens
 
-<b>Cost Examples (Using Standard Enterprise Edition Rate)</b>
+<b>Credit Usage Examples</b>
 
-| Model | Credits per Million Tokens | Cost per Million Tokens* | Cost for 10M Tokens* |
-|-------|---------------------------|--------------------------|---------------------|
-| mistral-7b | 0.12 | $0.36 | $3.60 |
-| llama3.1-70b | 1.21 | $3.63 | $36.30 |
-| claude-4-sonnet | 2.55 | $7.65 | $76.50 |
+| Model | Credits per Million Tokens | Credits for 10M Tokens |
+|-------|---------------------------|------------------------|
+| mistral-7b | 0.12 | 1.2 |
+| llama3.1-70b | 1.21 | 12.1 |
+| claude-4-sonnet | 2.55 | 25.5 |
 
-*Based on $3.00/credit (Enterprise Edition, US regions).
+*AI_SERVICES (Cortex Agent, Analyst, Code) consume credits at ~10x the AI_INFERENCE rate. Query `RATE_SHEET_DAILY` for exact rates.
 
 ### Understanding Token-Based Billing
 
@@ -118,16 +125,16 @@ Snowflake provides several AI functions through the CORTEX namespace:
 
 | Model Tier | Examples | Cost Range | Best For |
 |------------|----------|------------|----------|
-| **Budget** | `mistral-7b`, `openai-gpt-oss-20b` | 0.05-0.12 | High-volume simple tasks, categorization |
-| **Balanced** | `mixtral-8x7b`, `llama4-maverick` | 0.22-0.25 | Most general-purpose tasks |
-| **Performance** | `llama3.1-70b`, `snowflake-arctic` | 0.84-1.21 | Complex analysis, nuanced reasoning |
-| **Premium** | `claude-4-sonnet`, `mistral-large2` | 2.55-1.95 | Customer-facing content, highest quality |
+| **Budget** | `mistral-7b`, `llama3.1-8b` | 0.05-0.12 | High-volume simple tasks, categorization |
+| **Balanced** | `mixtral-8x7b`, `llama3.1-70b` | 0.22-1.21 | Most general-purpose tasks |
+| **Performance** | `llama3.3-70b`, `snowflake-arctic` | 0.84-1.21 | Complex analysis, nuanced reasoning |
+| **Premium** | `claude-4-sonnet`, `mistral-large2` | 1.95-2.55 | Customer-facing content, highest quality |
 
 💡 **Cost Tip**: Use specialized functions (SENTIMENT, SUMMARIZE, EXTRACT_ANSWER) whenever possible - they're 3-30x cheaper than using COMPLETE for the same tasks!
 
 ## Snowflake AI Functions: Fixed vs Variable Pricing
 
-## Fixed-Price Functions
+### Fixed-Price Functions
 
 These functions have **fixed costs** - no model selection required, consistent pricing:
 
@@ -140,10 +147,10 @@ These functions have **fixed costs** - no model selection required, consistent p
 | `SNOWFLAKE.CORTEX.SUMMARIZE` | 0.10 | Text summarization |
 | `SNOWFLAKE.CORTEX.GUARD` | 0.25 | Content safety filtering |
 
- **Advanced Functions**
+ **Advanced Functions** 
 
 | Function | Cost (Credits/M Tokens) | Purpose |
-|----------|-------------------------|---------|
+|----------|-------------------------|---------| 
 | `SNOWFLAKE.CORTEX.AI_TRANSCRIBE` | 1.30 | Speech to text conversion |
 | `SNOWFLAKE.CORTEX.AI_CLASSIFY` | 1.39 | Advanced classification |
 | `SNOWFLAKE.CORTEX.AI_FILTER` | 1.39 | Intelligent data filtering |
@@ -218,68 +225,10 @@ cost_projection AS (
         sample_tokens * total_rows / sample_rows as estimated_total_tokens
     FROM sample_estimate
 )
-SELECT 
+SELECT
     estimated_total_tokens / 1000000 as estimated_million_tokens,
     estimated_million_tokens * 0.12 as estimated_credits  -- Check current rates
 FROM cost_projection;
-```
-
-## Is My Token Usage Reasonable?
-
-### Daily Usage Planning: How Much Can I Process Today?
-
-To control costs, we have budgets assigned to Team members/named Snowflake users. We've implemented these hard budgets as a safety net because Snowflake costs can escalate quickly and unintentionally. These budget limits can be discussed and revisited if needed.
-
-**Your Daily Budget: 250 Credits** | **Resets at 00:00 UTC**
-
-⚠️ **DAILY LIMIT ENFORCEMENT**
-
-When you exceed 250 credits in a single day:
-
-1. **AI function access is revoked** *(Currently manual - Data Platform Team. Can be automated in the future)*
-2. **An issue is created in the analytics project** *(Manual - Data Platform Team)*  
-3. **You must contact the Data Platform Team for restoration** *(Manual - Team member should respond to the issue)*
-4. **Access will only be restored after review and approval** *(Manual - Discussion and approval in issue)*
-
-**Note**: Detailed runbook procedures for the Data Platform Team are currently in development and will be maintained by the data platform team.
-
-**Current State vs Future Automation:**
-
-- **Current**: All enforcement and restoration steps are manual processes
-- **Future**: Access revocation can be automated, but restoration will remain manual for cost control
-
-| Zone | Credits Used | What This Means |
-|------|--------------|-----------------|
-| 🟢 **Safe Zone** | 0-125 credits (0-50%) | Normal daily usage |
-| 🟡 **Monitor Zone** | 126-200 credits (51-80%) | Moderate usage |
-| 🟠 **Caution Zone** | 201-240 credits (81-96%) | High usage |
-| 🔴 **Final Zone** | 241-249 credits (97-99%) | Nearly at limit |
-| 🚫 **Limit Exceeded** | 250+ credits (100%+) | Access revoked for AI function. Contact Data Platform Team |  
-
-💡 **Daily Limit Reminder**: Each team member has a 250 credit daily limit. Each day the limit resets. When overrun, AI function access is revoked until consultation with the Data Platform Team is completed. Plan your processing accordingly!
-
--- Quick check: How many credits do I have left today?
-
-```sql
-WITH daily_usage AS (
-    SELECT 
-        SUM(h.TOKEN_CREDITS) as credits_used_today
-    FROM SNOWFLAKE.ACCOUNT_USAGE.CORTEX_FUNCTIONS_QUERY_USAGE_HISTORY h
-    JOIN SNOWFLAKE.ACCOUNT_USAGE.QUERY_HISTORY q ON h.QUERY_ID = q.QUERY_ID
-    WHERE DATE(q.START_TIME) = CURRENT_DATE 
-    AND q.USER_NAME = CURRENT_USER()
-)
-SELECT 
-    COALESCE(credits_used_today, 0) as credits_used_today,
-    250 - COALESCE(credits_used_today, 0) as remaining_daily_credits,
-    CASE 
-        WHEN (250 - COALESCE(credits_used_today, 0)) >= 125 THEN '🟢 Plenty of capacity'
-        WHEN (250 - COALESCE(credits_used_today, 0)) >= 75 THEN '🟡 Moderate capacity'  
-        WHEN (250 - COALESCE(credits_used_today, 0)) >= 25 THEN '🟠 Limited capacity'
-        ELSE '🔴 Very limited capacity'
-    END as capacity_status,
-    ROUND(((COALESCE(credits_used_today, 0) / 250) * 100), 1) as percent_of_daily_limit
-FROM daily_usage;
 ```
 
 ### Step 3: Process in Controlled Batches
@@ -288,7 +237,7 @@ For large datasets, process data in manageable batches:
 
 ```sql
 -- Process data in daily batches
-SELECT 
+SELECT
     date_day,
     issue_id,
     SNOWFLAKE.CORTEX.COMPLETE(
@@ -298,6 +247,40 @@ SELECT
 FROM RAW.AIRFLOW_STITCH.AB_USER
 WHERE date_day = '2024-01-01'  -- Process one day at a time
 ORDER BY issue_id;
+```
+
+## Is My Token Usage Reasonable?
+
+### Daily Usage Planning: How Much Can I Process Today?
+
+To control costs, each user with Cortex AI access has a daily credit budget enforced by the [Cortex AI Credit Monitoring System](/handbook/enterprise-data/platform/snowflake/snowflake-ai-function/snowflake-ai-credits-alert/). These hard budgets are a safety net because Snowflake Cortex costs can escalate quickly and unintentionally. Limits can be adjusted by the Data Platform Team upon request.
+
+**Your Daily Budget: 50 Credits (default)** | **Resets at 00:00 UTC**
+
+**DAILY LIMIT ENFORCEMENT (Automated)**
+
+The monitoring system checks usage every 30 minutes and takes action automatically:
+
+- **DIRECT users** (granted `CORTEX_FUNCTIONS` via Permifrost): Access is **automatically revoked** when you exceed 100%. Restored on the next Permifrost run.
+- **INHERITED users** (access via `SNOWFLAKE_DB` role): Access **cannot be auto-revoked**. The triager is notified for manual intervention.
+
+| Zone | Credits Used | What Happens |
+|------|--------------|--------------|
+| **Safe** | 0–24 credits (< 50%) | No action |
+| **Monitor** | 25–37 credits (50–74%) | Logged only — no email |
+| **Warning** | 37–44 credits (75–89%) | Email notification sent to you |
+| **Urgent** | 45–49 credits (90–99%) | Urgent email sent to you |
+| **Critical** | 50+ credits (100%+) | Access revoked (DIRECT) or triager escalation (INHERITED) |
+
+For full details on thresholds, cost impact, and escalation procedures, see the [Cortex AI Credit Monitoring System](/handbook/enterprise-data/platform/snowflake/snowflake-ai-function/snowflake-ai-credits-alert/) handbook.
+
+Quick check: How many credits do I have left today?
+
+```sql
+SELECT USER_NAME, STATUS, CREDITS_USED_TODAY, DAILY_HARD_LIMIT,
+       CREDITS_REMAINING, PERCENTAGE_USED, CREDIT_SOURCES
+FROM RAW.CORTEX_MONITORING.CURRENT_USAGE_MONITOR
+WHERE USER_NAME = CURRENT_USER();
 ```
 
 ## Advanced Usage & Optimization
@@ -339,7 +322,7 @@ FROM your_table;
 **1. Function Selection Priority**
 
 - First choice: Use specialized functions (SENTIMENT, SUMMARIZE, EXTRACT_ANSWER) when possible
-- Second choice: Budget models for COMPLETE function (mistral-7b, openai-gpt-oss-20b)
+- Second choice: Budget models for COMPLETE function (mistral-7b, llama3.1-8b)
 Use shorter prompts and limit input data size wherever possible.
 
 **2. Data Preprocessing**
@@ -386,27 +369,35 @@ FROM sample_text;
 
 ### Daily Usage Tracking
 
-Monitor your daily credit consumption against the 250 credit limit.
+Monitor your daily credit consumption against your daily limit (default: 50 credits). Use the monitoring view for a real-time snapshot:
 
-For the daily usage monitoring query, see the [Daily Usage Planning](#daily-usage-planning-how-much-can-i-process-today) section above.
+```sql
+SELECT USER_NAME, STATUS, CREDITS_USED_TODAY, DAILY_HARD_LIMIT,
+       CREDITS_REMAINING, PERCENTAGE_USED, CREDIT_SOURCES
+FROM RAW.CORTEX_MONITORING.CURRENT_USAGE_MONITOR
+WHERE USER_NAME = CURRENT_USER();
+```
+
+For the full monitoring system, thresholds, and triager procedures, see the [Cortex AI Credit Monitoring System](/handbook/enterprise-data/platform/snowflake/snowflake-ai-function/snowflake-ai-credits-alert/) handbook.
 
 ### High-Cost Query Identification
 
 ```sql
--- Find your most expensive queries
-SELECT 
-    h.QUERY_ID,
-    h.FUNCTION_NAME,
-    h.TOKEN_CREDITS,
-    q.QUERY_TEXT,
-    q.START_TIME
-FROM SNOWFLAKE.ACCOUNT_USAGE.CORTEX_FUNCTIONS_QUERY_USAGE_HISTORY h
-JOIN SNOWFLAKE.ACCOUNT_USAGE.QUERY_HISTORY q ON h.QUERY_ID = q.QUERY_ID
-WHERE q.USER_NAME = CURRENT_USER()
-AND q.START_TIME >= CURRENT_DATE - 30
-ORDER BY h.TOKEN_CREDITS DESC
+SELECT
+    u.NAME AS USER_NAME,
+    DATE(cai.USAGE_TIME) AS USAGE_DATE,
+    cai.MODEL_NAME,
+    SUM(cai.TOKEN_CREDITS) AS TOTAL_CREDITS,
+    SUM(cai.TOKENS) AS TOTAL_TOKENS,
+    COUNT(*) AS REQUEST_COUNT
+FROM SNOWFLAKE.ACCOUNT_USAGE.CORTEX_AISQL_USAGE_HISTORY cai
+JOIN SNOWFLAKE.ACCOUNT_USAGE.USERS u ON cai.USER_ID = u.USER_ID
+WHERE u.NAME = CURRENT_USER()
+  AND cai.USAGE_TIME >= DATEADD('day', -30, CURRENT_TIMESTAMP())
+GROUP BY u.NAME, DATE(cai.USAGE_TIME), cai.MODEL_NAME
+ORDER BY TOTAL_CREDITS DESC
 LIMIT 10;
-```
+``` 
 
 ### Troubleshooting Common Issues
 
@@ -423,13 +414,13 @@ LIMIT 10;
 Solutions:
 
 - Switch to specialized functions when possible
-- Use budget models (mistral-7b, openai-gpt-oss-20b) for initial analysis
+- Use budget models (mistral-7b, llama3.1-8b) for initial analysis
 - Implement more aggressive data filtering
 - Process in smaller, controlled batches
 
 #### Function Timeouts
 
-**Problem: AI function queries failing or timing out**
+**Problem: AI function queries failing or timing out** 
 
 Solutions:
 
@@ -440,7 +431,7 @@ Solutions:
 
 #### Inconsistent Results
 
-**Problem: AI functions returning variable or unexpected outputs**
+**Problem: AI functions returning variable or unexpected outputs** 
 
 Solutions:
 
@@ -451,240 +442,194 @@ Solutions:
 
 ## Emergency Access Control Procedures - Data Platform Team
 
-**Audience**: Data Platform Team administrators only.  
-**Purpose**: Emergency lockdown.
-**Warning**: These procedures will disable AI functions for all users.
+**Audience**: Data Platform Team administrators only.
+**Purpose**: Emergency lockdown of all Cortex AI functions account-wide.
+**Warning**: These procedures will disable AI functions for **every user** in the account.
 
-## When to Use These Procedures
+### RED BUTTON: Immediate Account-Wide Cortex Shutdown
 
-**Emergency Lockdown Triggers:**
+<div style="border: 3px solid red; background-color: #fff0f0; padding: 15px; border-radius: 5px; margin-bottom: 15px;">
 
-- Security incident involving AI functions
-- Compliance violation requiring immediate action
-- Cost overrun emergency (>$X in single day)
-- Legal requirement for immediate cessation
-
-## Emergency Lockdown Procedures
-
-### Phase 1: Complete Cortex Lockdown
-
-In exceptional circumstances, you may need to completely disable Cortex functionality. Use the following commands responsibly, usually under guidance from the Data Platform Team or legal/compliance approval.
-
-#### Step 1.1: Emergency Lockdown at Account Level
-
-Execute these commands as ACCOUNTADMIN to immediately block all Cortex functionality:
+<p style="color: red; font-weight: bold; font-size: 1.2em;">If Cortex AI credit consumption is out of control and you need to shut it down for the entire account immediately, run this single command as ACCOUNTADMIN:</p>
 
 ```sql
-- Switch to ACCOUNTADMIN (required for account-level changes)
 USE ROLE ACCOUNTADMIN;
-
--- Block all models at account level (emergency shutoff)
 ALTER ACCOUNT SET CORTEX_MODELS_ALLOWLIST = 'None';
-
--- Verify the setting
-SHOW PARAMETERS LIKE 'CORTEX_MODELS_ALLOWLIST' IN ACCOUNT;
 ```
 
-#### Step 1.2: Revoke All Database Roles from PUBLIC
+<p>This instantly blocks <b>all</b> Cortex AI model invocations for every user and role in the account. No Cortex function (<code>COMPLETE</code>, <code>SENTIMENT</code>, <code>SUMMARIZE</code>, Cortex Agents, Cortex Analyst, Cortex Code, etc.) will work until the allowlist is restored.</p>
 
-Remove Cortex access from the PUBLIC role, which affects all users by default:  
+</div>
 
-```sql
--- Revoke primary Cortex database roles
-REVOKE DATABASE ROLE SNOWFLAKE.CORTEX_USER FROM ROLE PUBLIC;
-REVOKE DATABASE ROLE SNOWFLAKE.CORTEX_ANALYST_USER FROM ROLE PUBLIC;
-REVOKE DATABASE ROLE SNOWFLAKE.CORTEX_AGENT_USER FROM ROLE PUBLIC;
--- Revoke imported privileges on SNOWFLAKE database
-REVOKE IMPORTED PRIVILEGES ON DATABASE SNOWFLAKE FROM ROLE PUBLIC;
+> **Why this is the primary control:** SNOWFLAKE is an APPLICATION, and database role revokes are unreliable — legacy grants from pre-2020 cannot be individually revoked, and `SNOWFLAKE_DB` provides broad inherited access that cannot be surgically restricted. The `CORTEX_MODELS_ALLOWLIST` parameter is the **only** control that universally blocks all Cortex model invocations regardless of access path (DIRECT, INHERITED, or LEGACY). See [Cortex Access Architecture](#cortex-access-architecture) for details.
 
--- Revoke schema-level access if previously granted
-REVOKE USAGE ON SCHEMA SNOWFLAKE.CORTEX FROM ROLE PUBLIC;
-REVOKE USAGE ON SCHEMA SNOWFLAKE.MODELS FROM ROLE PUBLIC;
-```
-
-#### Step 1.3: Revoke Model Application Roles
-
-Remove access to specific LLM models through application roles:
+**Verify the kill switch took effect:**
 
 ```sql
--- Initialize model RBAC system (required before revoking application roles)
-CALL SNOWFLAKE.MODELS.CORTEX_BASE_MODELS_REFRESH();
-
--- Revoke all model access from PUBLIC
-REVOKE APPLICATION ROLE SNOWFLAKE."CORTEX-MODEL-ROLE-ALL" FROM ROLE PUBLIC;
-
--- Revoke specific model application roles that may have been granted
-REVOKE APPLICATION ROLE SNOWFLAKE."CORTEX-MODEL-ROLE-LLAMA3.1-70B" FROM ROLE PUBLIC;
-REVOKE APPLICATION ROLE SNOWFLAKE."CORTEX-MODEL-ROLE-CLAUDE-3-5-SONNET" FROM ROLE PUBLIC;
-REVOKE APPLICATION ROLE SNOWFLAKE."CORTEX-MODEL-ROLE-MISTRAL-LARGE2" FROM ROLE PUBLIC;
-REVOKE APPLICATION ROLE SNOWFLAKE."CORTEX-MODEL-ROLE-GEMMA-7B" FROM ROLE PUBLIC;
-```
-
-#### Step 1.4: Audit and Revoke from Existing Roles
-
-Identify and clean up any existing Cortex permissions on custom roles:
-
-```sql
--- Find all roles currently with Cortex access
-SHOW GRANTS OF DATABASE ROLE SNOWFLAKE.CORTEX_USER;
-
--- Revoke from identified roles (replace 'role_name' with actual roles found)
-REVOKE DATABASE ROLE SNOWFLAKE.CORTEX_USER FROM ROLE data_analyst;
-REVOKE DATABASE ROLE SNOWFLAKE.CORTEX_USER FROM ROLE data_scientist;
-REVOKE DATABASE ROLE SNOWFLAKE.CORTEX_USER FROM ROLE Engineer;
-
--- Check for other Cortex-related roles
-SHOW GRANTS OF DATABASE ROLE SNOWFLAKE.CORTEX_ANALYST_USER;
-SHOW GRANTS OF DATABASE ROLE SNOWFLAKE.CORTEX_AGENT_USER;
-
--- Revoke as needed
-REVOKE DATABASE ROLE SNOWFLAKE.CORTEX_ANALYST_USER FROM ROLE analytic_engineer;
-
-```
-
-#### Step 1.5: Verification of Complete Lockdown
-
-Verify that all Cortex access has been removed:
-
-```sql
--- Check no roles have CORTEX_USER access
-SELECT 
-    name as database_role,
-    grantee_name as granted_to_role
-FROM SNOWFLAKE.ACCOUNT_USAGE.GRANTS_TO_ROLES
-WHERE granted_on = 'DATABASE_ROLE' 
-  AND name = 'SNOWFLAKE.CORTEX_USER'
-  AND deleted_on IS NULL;
--- Should return no rows
-
--- Verify account-level model blocking
 SHOW PARAMETERS LIKE 'CORTEX_MODELS_ALLOWLIST' IN ACCOUNT;
 -- Should show 'None'
-
--- Test access with a non-admin role
-USE ROLE PUBLIC;
-SELECT SNOWFLAKE.CORTEX.COMPLETE('llama3.1-8b', 'test');
--- Should fail with permission error
-
--- Return to ACCOUNTADMIN for next phase
-USE ROLE ACCOUNTADMIN;
 ```
 
-Next Steps
+### When to Use the RED BUTTON
 
-**Document incident:** Record all actions taken and verification results.
-**Notify stakeholders:** Confirm lockdown completion.  
-**Plan restoration:** When incident is resolved, use "AI Functions Access Management" procedures.  
-**Business approval required:** All restoration requires appropriate business stakeholder approval.
+- Runaway cost: total account Cortex spend is accelerating beyond acceptable thresholds
+- Security incident involving AI functions
+- Compliance or legal requirement for immediate cessation
+- Automated per-user monitoring is insufficient (e.g., many users spiking simultaneously)
 
-⚠️ Important: Do NOT attempt to restore access without proper incident resolution and business approval.
+### Restoration (After Incident Resolution)
+
+**Business approval required** before restoring access.
+
+#### Step 1: Re-enable the Model Allowlist
+
+```sql
+USE ROLE ACCOUNTADMIN;
+ALTER ACCOUNT SET CORTEX_MODELS_ALLOWLIST =
+    'claude-4-sonnet,snowflake-arctic,snowflake-arctic-embed-m-v1.5,llama3.1-8b,llama3.1-70b,llama3.3-70b,mistral-7b,arctic-translate,arctic-extract,arctic-sentiment,arctic-parse-document,arctic-extract-answer,arctic-summarize';
+
+SHOW PARAMETERS LIKE 'CORTEX_MODELS_ALLOWLIST' IN ACCOUNT;
+```
+
+> **Allowlist model tiers:**
+>
+> | Tier | Models | Rationale |
+> |------|--------|-----------|
+> | **Production** | `claude-4-sonnet`, `snowflake-arctic`, `snowflake-arctic-embed-m-v1.5` | Actively used by AIRFLOW pipelines and embedding workflows |
+> | **Cost-effective** | `llama3.1-8b`, `llama3.1-70b`, `llama3.3-70b`, `mistral-7b` | Low-cost open models for general development use |
+> | **Managed function aliases** | `arctic-translate`, `arctic-extract`, `arctic-sentiment`, `arctic-parse-document`, `arctic-extract-answer`, `arctic-summarize` | Required by [BCR-2220](https://docs.snowflake.com/en/release-notes/bcr-bundles/2026_02/bcr-2220) — managed AI functions will enforce the allowlist |
+
+If you want to allow **all** models (return to pre-lockdown state):
+
+```sql
+ALTER ACCOUNT UNSET CORTEX_MODELS_ALLOWLIST;
+```
+
+#### Step 2: Resume Monitoring Tasks
+
+```sql
+ALTER TASK RAW.CORTEX_MONITORING.MONITOR_CORTEX_USAGE_TASK RESUME;
+ALTER TASK RAW.CORTEX_MONITORING.RESTORE_DAILY_ACCESS_TASK RESUME;
+```
+
+#### Step 3: Verify Restoration
+
+```sql
+SELECT SNOWFLAKE.CORTEX.COMPLETE('llama3.1-8b', 'Restoration test');
+-- Should succeed
+
+SELECT COUNT(*) AS monitored_users
+FROM RAW.CORTEX_MONITORING.USER_THRESHOLDS
+WHERE IS_ACTIVE = TRUE;
+```
+
+### Post-Incident
+
+1. **Document**: Record all actions taken, timeline, and root cause in a triage issue
+2. **Notify stakeholders**: Confirm lockdown/restoration status
+3. **Review thresholds**: Consider lowering per-user limits if the incident was cost-driven
+4. **Update runbook**: Add any new learnings to the [triager runbook](/handbook/enterprise-data/platform/snowflake/snowflake-ai-function/snowflake-ai-credits-alert/)
 
 ## AI Functions Access Management - Standard Operations
 
-## Overview
+### Cortex Access Architecture
 
-**Purpose:** Standard procedures for setting up and managing AI Functions access.  
-**Audience:** Data Platform Team for routine access provisioning.  
-**Usage:** Normal business operations, user onboarding, role management.  
+Snowflake's `SNOWFLAKE` object is an **APPLICATION** (not a regular database). This has critical implications for how Cortex database roles are granted, inherited, and revoked. There are three distinct access paths:
 
-⚠️ Note: These procedures should only be used after proper business approval. During emergencies, use the Emergency Lockdown procedures above.
+| Path | Role | Mechanism | Revocable? | Monitoring Enforcement |
+|------|------|-----------|------------|----------------------|
+| **DIRECT** | `CORTEX_FUNCTIONS` | Permifrost grants 6 Cortex database roles individually | Yes — per-user revoke/restore | Auto-revoke on limit breach |
+| **INHERITED** | `SNOWFLAKE_DB` | `USAGE ON APPLICATION SNOWFLAKE` → all 37+ database roles | Only by revoking `SNOWFLAKE_DB` from the user (breaks all SNOWFLAKE access) | Triager notification (cannot auto-revoke) |
+| **LEGACY** | Various group roles | Pre-2020 `USAGE ON DATABASE SNOWFLAKE` grants that became APPLICATION-managed metadata | **No** — `REVOKE` returns success but has no effect | N/A — these are metadata artifacts, not effective access |
 
-## Access Control Architecture
+**Roles with current `USAGE ON APPLICATION SNOWFLAKE`** (the only roles with effective inherited Cortex access):
 
-### Role Hierarchy Design
+| Role | Granted | Purpose |
+|------|---------|---------|
+| `SYSADMIN` | 2019-05-08 | Top-level admin |
+| `SNOWFLAKE_DB` | 2020-03-09 | Consolidated SNOWFLAKE access for user roles |
+| `READ_ALL` | 2020-06-11 | Read-only access role |
+| `SNOWFLAKE_ACCOUNT_USAGE` | 2022-11-01 | Account usage views |
+| `DATA_OBSERVABILITY` | 2025-10-09 | Data observability tooling |
 
-Create a structured approach with different roles for Cortex access:
+**Legacy grants (non-revocable):** `SHOW GRANTS OF DATABASE ROLE SNOWFLAKE.CORTEX_USER` shows ANALYST_PEOPLE, ANALYST_SALES, DATA_MANAGER, ENGINEER, PRODUCT_MANAGER, REPORTER_SENSITIVE, and TRANSFORMER with timestamps from 2019. These are APPLICATION-managed metadata from when these roles had direct `USAGE ON DATABASE SNOWFLAKE` (revoked in March 2020 during the SNOWFLAKE_DB consolidation). Individual `REVOKE DATABASE ROLE` commands return success but do not remove these entries. They do **not** represent effective access — these roles only have Cortex access if they inherit from one of the 5 roles listed above.
+
+> **Key takeaway:** The `CORTEX_MODELS_ALLOWLIST` account parameter is the **only** control that universally blocks Cortex across all access paths. Database role revokes are unreliable for the SNOWFLAKE APPLICATION.
+
+### Access Provisioning
+
+Cortex AI access is managed through two paths:
+
+**Path 1: DIRECT — `CORTEX_FUNCTIONS` via Permifrost (recommended)**
+
+This is the governed, per-user controllable path. The monitoring system can auto-revoke and restore access for users on this path.
+
+1. Open a merge request in the [`snowflake-permissions`](https://gitlab.com/gitlab-data/snowflake-permissions) repository
+2. Add `CORTEX_FUNCTIONS` to the user's role in `roles.yml` under `member_of:`
+3. Merge — Permifrost applies the grant automatically
+
+**Path 2: INHERITED — via `SNOWFLAKE_DB`**
+
+Roles that are members of `SNOWFLAKE_DB` inherit all SNOWFLAKE database roles, including all Cortex roles. This path **cannot** be surgically restricted — revoking Cortex would require removing `SNOWFLAKE_DB` entirely, which breaks access to ACCOUNT_USAGE views and other SNOWFLAKE objects. The monitoring system handles these users via triager escalation rather than auto-revoke.
+
+For full details, see [How to Get Cortex AI Access](/handbook/enterprise-data/platform/snowflake/snowflake-ai-function/snowflake-ai-credits-alert/#how-to-get-cortex-ai-access).
+
+### Model-Level Access Control (Allowlist Governance)
+
+The `CORTEX_MODELS_ALLOWLIST` account parameter controls which Cortex AI models can be invoked. Only `ACCOUNTADMIN` can modify it.
+
+**Current status:** `ALL` (no restrictions). **Recommendation:** Enforce the allowlist below to control costs and prevent unauthorized model usage.
 
 ```sql
--- Create cortex_analyst role
-CREATE ROLE IF NOT EXISTS cortex_analyst 
-    COMMENT = 'Full cortex access including cortex_user and cortext analyst';
+USE ROLE ACCOUNTADMIN;
 
--- Create role hierarchy (higher roles inherit from lower ones)
-GRANT ROLE cortex_analyst TO ROLE sysadmin;
-GRANT ROLE cortex_analyst TO ROLE analytic_engineer;
-```
+-- Enforce the approved model allowlist
+ALTER ACCOUNT SET CORTEX_MODELS_ALLOWLIST =
+    'claude-4-sonnet,snowflake-arctic,snowflake-arctic-embed-m-v1.5,llama3.1-8b,llama3.1-70b,llama3.3-70b,mistral-7b,arctic-translate,arctic-extract,arctic-sentiment,arctic-parse-document,arctic-extract-answer,arctic-summarize';
 
-### Selective Cortex Access Grants enable Controlled Model Access
-
-Configure the account to allow specific models for controlled access:
-
-```sql
--- Enable specific models (replace with your organization's approved models)
-ALTER ACCOUNT SET CORTEX_MODELS_ALLOWLIST = 
-    'llama3.1-8b,llama3.1-70b,mistral-large2,gemma-7b,snowflake-arctic';
-
--- Verify the change
+-- Verify
 SHOW PARAMETERS LIKE 'CORTEX_MODELS_ALLOWLIST' IN ACCOUNT;
 ```
 
-### Database Role Assignment
+| Tier | Models | Rationale |
+|------|--------|-----------|
+| **Production** | `claude-4-sonnet`, `snowflake-arctic`, `snowflake-arctic-embed-m-v1.5` | Actively used by AIRFLOW pipelines and embedding workflows |
+| **Cost-effective** | `llama3.1-8b`, `llama3.1-70b`, `llama3.3-70b`, `mistral-7b` | Low-cost open models for general development use |
+| **Managed function aliases** | `arctic-translate`, `arctic-extract`, `arctic-sentiment`, `arctic-parse-document`, `arctic-extract-answer`, `arctic-summarize` | Required by [BCR-2220](https://docs.snowflake.com/en/release-notes/bcr-bundles/2026_02/bcr-2220) — managed AI functions will enforce the allowlist |
 
-Assign appropriate access levels to tiers:
+**Blocked models** (not in allowlist): `claude-3-5-sonnet`, `claude-3-7-sonnet`, `claude-sonnet-4-5`, `claude-sonnet-4-6`, `mixtral-8x7b`, `mistral-large2`, `deepseek-r1`. These are either higher-cost Claude variants or unused models.
+
+**How it works:**
+
+- `ALL` (default) — all models allowed (no restriction)
+- `None` — all models blocked ([RED BUTTON](#red-button-immediate-account-wide-cortex-shutdown))
+- Comma-separated list — only listed models and aliases are permitted
+
+To allow all models (remove restrictions):
 
 ```sql
--- Basic users: Core AI functions only
-GRANT DATABASE ROLE SNOWFLAKE.CORTEX_USER TO ROLE cortex_analyst;
-GRANT DATABASE ROLE SNOWFLAKE.CORTEX_ANALYST_USER TO ROLE cortex_analyst;
+ALTER ACCOUNT UNSET CORTEX_MODELS_ALLOWLIST;
 ```
 
-### Configure Specific Model Access
+**When to update:** Review quarterly or when onboarding new Cortex use cases. Add models only after cost-impact assessment.
+
+### Test Access
 
 ```sql
--- Initialize model RBAC system (required before granting application roles)
-CALL SNOWFLAKE.MODELS.CORTEX_BASE_MODELS_REFRESH();
-
--- Grant specific model access to the role
-GRANT APPLICATION ROLE SNOWFLAKE."CORTEX-MODEL-ROLE-LLAMA3.1-70B" TO ROLE cortex_analyst;
-GRANT APPLICATION ROLE SNOWFLAKE."CORTEX-MODEL-ROLE-MISTRAL-7B" TO ROLE cortex_analyst;
-GRANT APPLICATION ROLE SNOWFLAKE."CORTEX-MODEL-ROLE-MIXTRAL-8X7B" TO ROLE cortex_analyst;
-
--- All available models if not given restrive model name
-GRANT APPLICATION ROLE SNOWFLAKE."CORTEX-MODEL-ROLE-ALL" TO ROLE cortex_analyst;
-```
-
-### Grant Additional Database and Schema Access
-
-Provide necessary database and schema privileges:
-
-```sql
--- Grant imported privileges on SNOWFLAKE database
-GRANT IMPORTED PRIVILEGES ON DATABASE SNOWFLAKE TO ROLE cortex_analyst;
-
--- Grant schema usage (inherited by higher roles)
-GRANT USAGE ON SCHEMA SNOWFLAKE.CORTEX TO ROLE cortex_analyst;
-GRANT USAGE ON SCHEMA SNOWFLAKE.MODELS TO ROLE cortex_analyst;
-```
-
-### User role Assignment
-
-Grant the tiered roles to specific users based on their needs:
-
-```sql
--- Business analysts - basic summarization and analysis
-GRANT ROLE cortex_analyst TO ROLE john_doe;
-```
-
-### Test Access Controls
-
-Verify that the access controls work as expected:
-
-```sql
--- Test basic user access (should work with limited models)
-USE ROLE john_doe;
+USE ROLE <username>;
 SELECT SNOWFLAKE.CORTEX.COMPLETE('llama3.1-8b', 'Hello, world!');
--- Should succeed
-
-SELECT SNOWFLAKE.CORTEX.COMPLETE('deepseek-r1', 'Hello, world!');
--- Should fail - model not allowed for this role
+-- Should succeed if user has CORTEX_FUNCTIONS
 ```
 
 ### Getting Help
 
 1. **Data Team Support**: Create an issue in the [analytics project](https://gitlab.com/gitlab-data/analytics/-/issues)
 2. **Slack Channels**:
+   - `#data-team` for general questions and usage help
    - `#data-engineering` for technical issues
-3. **Cost Concerns**: Contact the Data Platform Team for cost optimization guidance
+   - `@dataplatformtriage` for urgent monitoring alerts
+3. **Cost Concerns**: Contact the Data Platform Team for cost optimization guidance or limit adjustments
+4. **Monitoring System**: See the [Cortex AI Credit Monitoring System](/handbook/enterprise-data/platform/snowflake/snowflake-ai-function/snowflake-ai-credits-alert/) for thresholds, procedures, and runbook
 
 ## Related Resources
 
