@@ -7,232 +7,207 @@ View the [CSM Handbook homepage](/handbook/customer-success/csm/) for additional
 
 ---
 
-## Purpose of a success plan
+## New to success plans? Start here
 
-A success plan is the outline and roadmap for achieving customer objectives using GitLab. It is used on an ongoing basis to align on outcomes, action items, and status between the customer and the GitLab team. It is the foundation of a CSM's engagement with their customers.
+A success plan is the roadmap for achieving a customer's business objectives using GitLab. It is the foundation of every CSM engagement — built with the customer, and maintained throughout the relationship.
 
-The success plan is mutually agreed upon by both sides, ensuring the details are reflective of the customer's objectives and GitLab's plan to achieve those objectives and alignment across all involved on those details.
+There are three things to understand before you build one:
 
-It is a living document, and is reviewed & updated regularly in [cadence calls](/handbook/customer-success/csm/cadence-calls/), [business reviews](/handbook/customer-success/csm/ebr/), [account team meetings](/handbook/customer-success/account-team/#account-team-meetings), and all other situations involving customer journey planning & implementation.
+| Concept | What it is |
+|---|---|
+| **Objective** | A customer business outcome — with a clear goal, measurable success criteria, owners, and a timeline. |
+| **Initiative** | An action plan that supports an objective. Focused on the "how." |
+| **Verifiable Outcome (VO)** | An objective that is formally tracked, customer-validated, and reported quarterly. Must be [SMART](#what-makes-a-good-vo). |
 
-## How a success plan is used
+**Ready to build?** Jump to [Building your success plan](#building-your-success-plan).
 
-The success plan is part of most interactions with the customer, and as an anchor point for GitLab team planning.
-
-### Customer objectives
-
-Customer objectives are at the heart of a success plan. These are the core results that a customer needs to achieve, and define how we will work with the customer to achieve success. An objective has the following elements:
-
-- A clearly stated goal & outcome
-- Measurable success criteria
-- A timeline to achieve the objective, with steps & action items outlined in [initiatives](#initiatives)
-- Owner(s) and stakeholders
-
-These core elements form the foundation for the rest of the success plan and the initiatives that fall under each objective. Using these details, we can determine the steps needed to achieve the objective and track our progress over time.
-
-### Initiatives
-
-Once an objective has been fully defined, one or more initiatives are created as action plans to achieve the objective. These focus on the "how" to meet the customer outcomes, and enable a division of responsibility for different aspects of the plan.
-
-### Verifiable Outcomes
-
-Verifiable Outcomes (VOs) are a framework designed enhance the objectivity and visibility of customer achievements through adoption of GitLab. For a full video-based introduction to the concept, feel free to review the embedded youtube below (must be signed into GitLab Unfiltered account):
+Want the full conceptual introduction to Verifiable Outcomes first? See the video below (GitLab Unfiltered account required):
 
 <figure class="video_container">
   <iframe src="https://www.youtube.com/embed/i3n4cMMIJz8" frameborder="0" allowfullscreen="true"> </iframe>
 </figure>
 
-#### *Why* Verifiable Outcomes?
+---
 
-Much like buying a treadmill, the purchase of enterprise software only creates meaningful return on investment through careful planning, and dedicated effort over a sustained period of time. To avoid the trap of the metaphorical "treadmill" becoming a disused ornament where laundry is hung— it's crucial that GitLab's account teams partner with customers to:
+## Building your success plan
 
-- Capture the customer's desired outcomes
-- Measure and communicate the value of these outcomes in language relevant to the customer
+Success plans live in a GitLab customer collaboration group shared with your customer. Objectives are epics. Initiatives are issues. The [Success Plan Viewer](https://success-plan-viewer-c27524.gitlab.io/group) reads directly from this group — no additional tooling or pipeline setup required.
 
-The verifiable outcomes framework has been created to:
+> **Where to create your group:** Customer collaboration groups live in the [account-management](https://gitlab.com/gitlab-com/account-management) group under your region: **Western North America**, **Eastern North America**, **EMEA**, or **APAC**. Ask your CSM manager if you are unsure.
 
-- Drive stakeholder alignment through clear customer-aligned objectives
-- Capture growth opportunities by clearly illustrating return on investment
-- Empower strong negotiation positions through evidence-backed discussion of ROI
-- Improve internal recognition of CS value delivery
+---
 
-### What is a Verifiable Outcome?
+### Step 1 — Create an objective epic
 
-A verifiable outcome must be *SMART*:
+Each customer objective is a **GitLab epic** in the customer collaboration group. Use the [objective epic template](#objective-epic-template) to get started quickly.
 
-- **S**pecific
-- **M**easurable
-- **A**ttainable
-- **R**elevant
-- **T**ime-bound
+Every objective epic requires:
 
-To be *SMART*, outcomes must include:
+**Three labels — all must be present or the epic will not appear in reporting:**
 
-1. **Baseline metrics**: Where we are today
-2. **Success criteria**: How we'll know when we're done
-3. **Business impact**: The benefit to the customer's business, in their language
-4. **Timeline**: When we expect to finish
+| Label | What to set |
+|---|---|
+| `~SP Objective` | Always required — no value needed |
+| `~SP Objective::Status::` | `Not Started` · `On Track` · `Watchpoint` · `Concern` · `Closed Success` |
+| `~Verifiable Outcome::` | `Proposed` · `Accepted` · `Delivered` · `Verified` |
 
-### The Process
+**One use case label:**
+`~UseCase::` — pick one: `AI` · `CD` · `CI` · `Dedicated` · `Developer Experience` · `Infrastructure` · `Other` · `Plan` · `SCM` · `Security`
 
-Verifiable outcomes progress through a four-stage process, represented by scoped labels applied to objective epics in the success plan:
+**Optional labels:**
+`~Priority::` (`Low` · `Medium` · `High`) · `~Success Accelerator` (for Success Tier adoption accelerators)
 
-1. ~Verifiable Outcome::**Proposed**
-   - Gather baseline metrics
-   - Craft a plan with summary and child initiatives
-   - Strategize with peers, account team, and manager
-   - Present to customer (preferably in a cadence call)
-   - Adjust based on customer feedback
+**A due date** — treated as the target completion date in reporting.
 
-2. ~Verifiable Outcome::**Accepted**
-   - The customer is aligned on baseline measures, success criteria, and timeline
+**Two required description sections** — use exact headers, as they are parsed by the Success Plan Viewer:
 
-3. ~Verifiable Outcome::**Delivered**
-   - Execute on the planned initiatives
-   - Track progress against established metrics
+- `## Summary` — What the customer is trying to achieve and why it matters to their business. Write for a stakeholder audience. Optionally add `### Successes` and `### Risks` subsections.
+- `## Success Criteria` — Measurable bullet points that define completion.
 
-4. ~Verifiable Outcome::**Verified**
-   - The customer has validated that the desired objective was achieved
-   - Document business impact, in the customer's words
+#### Objective epic template
 
-### Best Practices and Guidelines
+Copy this into your epic description to start from the right structure:
 
-When developing verifiable outcomes:
+```markdown
+## Summary
 
-- **Talk to your stakeholders. Ask open-ended "TED" questions.**
-  - "**T**ell me about the most important priorities for your team. How do they relate to broader company objectives?"
-  - "**E**xplain...," "**D**escribe how...," etc.
+[What is the customer trying to achieve, and why does it matter to their business?
+Write for an executive stakeholder — focus on business impact, not GitLab features.]
 
-- **Leverage the resources and examples available to you, including:**
-  - Publicly available annual/quarterly investor reports
-  - News/Press releases/conference talks and other media
-  - Curate insights from GitLab case studies
+### Successes
 
-- **Draw upon examples from your peers**
+- [Key wins achieved so far]
 
-- **Strategize with your account team**
+### Risks
 
-- **Talk to your stakeholders**
+- [Blockers, dependencies, or concerns]
 
-### Examples of Effective and Ineffective Verifiable Outcomes
+## Success Criteria
 
-Imagine you have a customer who wants to shorten their time-to-market, improve their developer productivity, or reduce customer-facing incidents. You agree with their platform engineering
-team that through the use of GitLab's CI/CD pipeline capabilities, there's opportunity to drive standardization and optimization of common operations and broaden the use of common testing frameworks.
+- [Specific, measurable condition #1 — include baseline, target, and date]
+- [Specific, measurable condition #2]
+```
 
-To bring objectivity and frame the problem in a business-relevant manner, here are four suggested sets of baseline metrics, success criteria and impact statements.
+---
 
-| Baseline Metrics | Success Criteria | Timeframe | Business Impact |
-|-----------------|------------------|-------------|---------------------|
-| Deployment frequency: 2 per week | Increase to 10 deployments per week | Before July 2025 | Time to market improved by 5x |
-| Average deployment time: 4 hours | Reduce deployment time to 20 minutes | Throughout Q2 | 75% reduction in deployment time across X projects and Y deployments netting an estimated $$$ in time savings |
-| Manual steps required: 15 steps | Reduce manual steps to 2 | December 2025 | Reduced error rate by XX% |
-| Deployment success rate: 85% | Achieve 99.5% deployment success rate | September 2025 |  Reduced customer-facing incidents XX by XX per year |
+### Step 2 — Add initiative issues
 
-It's unlikely that all four will be relevant to your customer- considering reviewing one or two of your choosing, and align on which measure(s) they feel are most relevant to their situation.
+Each initiative is a **GitLab issue** inside the objective's epic. Every initiative issue should have:
 
-On a weekly basis, any open objectives in customer success plans will be triaged by the [continuous triage](https://gitlab.com/gitlab-com/account-management/continuous-planning-triage/) bot; provided your objective has draft success critieria, the bot will use GitLab Duo to suggest SMART success criteria with metrics & timelines for you.
+- An `## Update` section — current status, progress against success criteria, next steps
+- A due date
+- At least one assignee (GitLab DRI; add customer-side DRI where applicable)
+- A status label: `~SP Initiative::Status::` `Not Started` · `On Track` · `Watchpoint` · `Concern`
 
-/Consider using AI/ as a means to brainstorm and ideate on your verifiable outcome, and evaluate if the criteria, metrics and impact are "SMART" in nature.
+For Enablement Plan initiatives, also add `~EP Initiative::Status::` `On Track` · `Watchpoint` · `Concern` · `Proposal`.
 
-## Success plan lifecycle and process
+---
 
-### Pre-sales
+### Step 3 — Advance the VO lifecycle
 
-The success plan starts during the pre-sales phase, driven by the [Solutions Architect](/handbook/customer-success/account-team/#solutions-architect-sa). Throughout the product evaluation process the SA and the [Account Executive](/handbook/customer-success/account-team/#strategic-account-executive-sae--account-executive-ae) define customer objectives, and use these to demonstrate GitLab value aligned to these objectives. The SA documents these [objectives](#customer-objectives) in the [success plan slide deck](#success-plan-components) with all of the requisite details. This information is part of what is used for a [Proof of Value](/handbook/solutions-architects/tools-and-resources/pov/), and ensures that we have a clear understanding of the customer's needed business outcomes.
+Update the `~Verifiable Outcome::` label as work progresses. The SPV dashboard is live data — do not batch updates at quarter-end.
 
-To understand the full process between Pre-sales and Post-sales, please read about the [mutual customer success plan process](/handbook/solutions-architects/sa-practices/customer-success-plan/).
+| Stage | Label | When to apply |
+|---|---|---|
+| **Proposed** | `~Verifiable Outcome::Proposed` | VO identified; drafting internally before customer presentation |
+| **Accepted** | `~Verifiable Outcome::Accepted` | Customer aligned on objective, baseline, success criteria, and timeline |
+| **Delivered** | `~Verifiable Outcome::Delivered` | Work complete on GitLab's side |
+| **Verified** | `~Verifiable Outcome::Verified` | Customer has explicitly confirmed successful completion *(preferred)* |
 
-### Post-sales transition
+---
 
-Once the AE and SA close a customer, the transition to post-sales takes place. The customer goes through [onboarding](/handbook/customer-success/csm/onboarding/), during which the CSM uses the success plan to outline a plan for adoption and aligns with the customer on the details of this plan. This includes a review of the already-listed objectives to ensure accuracy and initiatives for each of those objectives related to enablement, implementation, and other actions needed for the customer to achieve their objectives using GitLab.
+### Step 4 — Close out a completed VO
 
-Coming out of this phase, there should be full alignment between the GitLab team and the customer stakeholders on the [objectives](#customer-objectives) and the plan to achieve them, including steps for each of the initiatives, ownership of those steps, and commitment from those owners based on defined timelines. Put simply, everyone should be clear on what comes next and who is responsible/accountable for it.
+All three steps are required, in order. Skipping any step causes reporting errors.
 
-### Enablement and implementation
+1. Set `~SP Objective::Status::Closed Success`
+2. Set `~Verifiable Outcome::Verified` (or `::Delivered` if customer confirmation is not available)
+3. **Close the epic**
 
-With the first iteration of the success plan agreed on with the customer, the CSM focuses on putting the plan into action. This has a few key facets:
+---
 
-- Overall management of progress against the plan, including regular reviews with stakeholders and [initiative](#initiatives) owners
-- Planning and delivery of enablement sessions (workshops, demos, etc.) to the customer in line with the agreed-upon initiatives
-- Recommendations to customer stakeholders on additional areas of opportunity for adoption and value realization based on existing objectives and knowledge of the customer
+## Quarterly VO tracking
 
-The most frequent customer engagement point for this is the [cadence call](/handbook/customer-success/csm/cadence-calls/). As the success plan is the hub of our work with the customer, details about initiatives and objectives are incorporated into the cadence call as part of our adoption efforts and overall customer management.
+VO completion is reported quarterly through the [Success Plan Viewer](https://success-plan-viewer-c27524.gitlab.io/group), which reads live from your customer collaboration group.
 
-### Business reviews
+**Each quarter, you are responsible for:**
 
-[Business reviews](/handbook/customer-success/csm/ebr/), similar to [cadence calls](/handbook/customer-success/csm/cadence-calls/), occur on a regular basis and provide the opportunity to review the success plan at a high level and demonstrate progress against the success criteria, as well as discover new objectives for the future.
+- All active VO epics have the three required labels applied
+- Initiative `## Update` sections are kept current — the dashboard is live, not a snapshot
+- Lifecycle labels are advanced in real time as work progresses
+- Completed VOs are fully closed out before the quarterly reporting deadline
 
-The success plan and business review should be thought of as mirror images of each other: the information maintained in the success plan feeds the discussion for the business review, and new information attained through the business review meeting is captured in the success plan to add to the roadmap for the customer's success.
+**Add the SPV link to these three places for easy stakeholder access:**
 
-## Success Plan Components
+- Gainsight Success Plan Link field (Plan info tab)
+- Your internal customer Slack channel topic
+- Your customer collaboration project README (customer view version)
 
-A success plan consists of two integrated components: the GitLab-based continuous planning project and the Gainsight success plan. These elements work together to ensure ongoing alignment across all stakeholders and enable measurement and analysis of our efforts.
+---
 
-## GitLab Continuous Planning Project
+## What makes a good VO?
 
-The success plan is maintained as a living document within a GitLab project, following our continuous planning methodology. This approach provides several key benefits:
+A VO must be **SMART**: Specific, Measurable, Attainable, Relevant, Time-bound.
 
-- Real-time collaboration and updates through GitLab's native features
-- Automated generation of presentation materials through CI/CD pipelines
-- Direct integration with daily workflow and project management
-- Standardized documentation through epic and issue templates
+Every VO needs: a **baseline** (where you are today), **success criteria** (how you'll know you're done), **business impact** (in the customer's language), and a **timeline**.
 
-The structure of the success plan in GitLab organizes objectives as epics and initiatives as issues, with standardized labels and templates ensuring consistent documentation. This makes it easy to track progress, demonstrate measurable results, and maintain up-to-date information that's accessible to all stakeholders.
+**Example — CI/CD optimization VO:**
 
-For ease of discovery and visibility, the GitLab continuous planning project must be linked in the customer's Gainsight success plan using the designated field on the plan info screen (to the right of Approval Status).
+| Baseline | Success Criteria | Timeframe | Business Impact |
+|---|---|---|---|
+| Deployment frequency: 2/week | Increase to 10/week | Before July 2025 | 5x improvement in time to market |
+| Avg deployment time: 4 hours | Reduce to 20 minutes | Throughout Q2 | 75% reduction, netting est. $$$ in savings |
+| Manual steps: 15 | Reduce to 2 | December 2025 | Reduced error rate by XX% |
+| Deployment success rate: 85% | Achieve 99.5% | September 2025 | XX fewer customer-facing incidents/year |
 
-## Use Success Plan as Single Source of Truth
+Pick one or two measures most relevant to your customer — not all four.
 
-The success plan can provide a lot of value as a system of record and single source of truth for major initiatives, escalations, etc.
+**Discovery tips:**
 
-- Every work item gets comprehensive context
-- Technical summary descriptions and proper tagging
-- All customer communication for work items get updated in work item/Success Plan (e.g. emails, Slack screenshots of customer convos, call summaries, etc copied into work item as comments)
-- Related internal product work items and support tickets get either linked via a table or related to the work item
-- Meeting notes updates after each interaction are directly documented in relevant work item(s)
+- Ask open-ended TED questions: *"Tell me about your team's priorities... Explain how... Describe what..."*
+- Reference investor reports, press releases, and GitLab case studies to frame business impact
+- Use GitLab Duo to test whether your criteria are truly SMART
+- The [continuous triage bot](https://gitlab.com/gitlab-com/account-management/continuous-planning-triage/) reviews open objectives weekly and suggests SMART criteria when draft success criteria exist
 
-The goal is to make each work item a full account and history of everything that has happened on that specific item. This is really valuable for transparency, context, and GitLab’s async work culture. Anyone at GitLab (product, engineering, sales, SA's, PS, etc) can see a full documented history of everything that is being worked on and discussed for that particular customer work item—related internal product work items, support tickets, customer conversations, all of it.
+For additional discovery questions and techniques, see [Questions & Techniques for Success Plan Discovery](/handbook/customer-success/csm/success-plans/questions-techniques/).
 
-For examples, please reference [document](https://docs.google.com/document/d/1X7hrpydY_JVLPRpD8A4GjYKvhsNEbb-y_iVRxq49Kvs/edit?tab=t.0)
+---
 
-### Addressing Common Concerns
+## Troubleshooting
 
-- **"What about internal discussions?"**
-  - Use Slack or internal notes. For sensitive product discussions, use the actual feature request work items or RFHs with internal notes and hyperlink back to the main Success Plan work item.
-- **"How does this relate to Epics?"**
-  - You create a large initiative representing what you want to accomplish with the customer. The work items and initiatives become the Verified Outcomes (VOs) as you work towards that larger goal. The problems we help customers solve have a defined start and end date.
-- **"This seems like extra work."**
-  - The context has to live somewhere—this work is already being documented, so it might as well exist somewhere valuable. The benefit of having everything in one place is immeasurable for the customer, CSM, other stakeholders, and management. There are also automations that can be put in place to minimize redundant input.
-- **"I might miss some requests."**
-  - The goal isn't perfection—it's having a running track of substantive work. A missed Slack access request won't break the model.
-- **"How does this tie into Epics?"**
-  - Work items capture the tactical work and specific initiatives. When a collection of work items evolves into a larger strategic goal (e.g., a Platform Migration), those work items should be promoted or linked to an Epic. The Epic represents the overarching Verified Outcome (VO), while the work items track the steps to get there.
-- **"What about Impact Metrics and VOs?"**
-  - As you work through a long-standing problem or initiative with the customer, metrics discussions become much easier to have—because you realize you may not have defined the success criteria early on. The running context helps surface when those metrics conversations need to happen. Because this tracks all work, you also get the benefit of illustrating efforts that aren't only strategic but still high-value to the customer (e.g., support escalations, product work items).
+### VO not appearing in reports?
 
-## Gainsight Success Plan
+| Symptom | Fix |
+|---|---|
+| Work item is an issue, not an epic | Promote it to an epic |
+| Missing `~SP Objective` label | Add it to the epic |
+| Missing `~SP Objective::Status::` label | Add the appropriate status value |
+| Missing `~Verifiable Outcome::` label | Add the appropriate stage value |
+| Epic not closed | Complete all three closeout steps |
+| Labels updated but epic still open, or epic closed but labels not updated | Ensure all three closeout steps are done in order |
 
-Gainsight's success plan capability enables us to analyze and understand patterns across a CSM's book of business and our organization more broadly, helping identify what drives successful use case adoption.
+---
 
-While detailed information about objectives and initiatives lives in the GitLab project, we maintain key objective actions / updated in Gainsight timeline, like customer calls, meeting or similar.
+## Success plan lifecycle
 
-When an objective is identified and documented as an epic in GitLab, it is also synced to Gainsight. Once an objective is achieved, or if it is removed for any reason, it is closed in both GitLab and Gainsight accordingly.
+Success plans span the full customer journey. Here is where the CSM's role fits in:
 
-This workflow minimizes duplication while enabling CSMs to maintain visibility into the progress and status of their initiatives across their book of business and track results over time.
+| Phase | Who leads | What happens |
+|---|---|---|
+| **Pre-sales** | SA + AE | Customer objectives are documented and used to demonstrate GitLab value. See the [mutual customer success plan process](/handbook/solutions-architects/sa-practices/customer-success-plan/). |
+| **Post-sales / Onboarding** | CSM | CSM reviews objectives, validates accuracy, and adds initiatives for enablement and implementation. Full alignment on what comes next and who owns it. |
+| **Ongoing engagement** | CSM | Success plan anchors every [cadence call](/handbook/customer-success/csm/cadence-calls/) and [business review](/handbook/customer-success/csm/ebr/). Cadence calls drive week-to-week progress; business reviews assess strategy and surface new objectives. |
 
-## Linking GitLab and Gainsight
+---
 
-GitLab.com serves as the source of truth for Success Plans, with automatic synchronization to Gainsight. This integration enables seamless visibility while reducing manual overhead.
+## Gainsight
 
-## How It Works
+GitLab.com is the source of truth for success plans. Gainsight reflects it and enables pattern analysis across the full book of business.
 
-- Success Plans created in GitLab.com (epics and tasks) automatically sync to Gainsight
-- Data is transferred via API, creating corresponding Success Plans in Gainsight
-- Updates in GitLab.com reflect automatically in Gainsight
+Key customer interactions — calls, meetings, milestone updates — are logged in Gainsight timeline. Objectives created in GitLab are reflected in Gainsight; when closed, they are updated in both.
 
-## Benefits
+For detailed guidance on Gainsight workflows, see [Using Gainsight as a CSM](/handbook/customer-success/csm/gainsight/).
 
-- Single source of truth in GitLab.com
-- Reduced manual data entry and maintenance
-- Consistent Success Plan visibility across platforms
-- Eliminates need to maintain plans in multiple locations
+**Phase 1 — Success Plan Viewer (current):** Quarterly VO tracking is available now via the [Success Plan Viewer](https://success-plan-viewer-c27524.gitlab.io/group). No manual Gainsight data entry is required for VO tracking.
+
+**Phase 2 — Gainsight integration (planned):** Full VO reporting within Gainsight is in development. This page will be updated when available.
