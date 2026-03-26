@@ -79,7 +79,7 @@ Please see the Monthly 2026 Rates effective 2026-03-01:
 |--------------------------|:---:|:----:|:----:|
 | Team Member Only         | £91.58 | £91.58  | £0   |
 | Team Member + Spouse     | £183.17 | £152.03 | £31.14 |
-| Team Member + Child.     | £155.69 | £133.69 | £21.80 |
+| Team Member + Child.     | £155.69 | £133.89 | £21.80 |
 | Family                   | £247.28 | £194.34 | £52.94 |
 
 The Team Member cost will be deducted from their paycheck on a monthly basis. The Benefit in Kind amount will be reported on a monthly basis and team members will be taxed on the value of the benefit. An audit and reconciliation of Benefit in Kind reporting and Deductions will occur annually around February.
