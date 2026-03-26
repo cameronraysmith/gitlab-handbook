@@ -206,6 +206,14 @@ Upon approval, the maintainer who merges the MR will:
 - Work on issues to gain familiarity with the project.
 - *Optional:* Reach out to an [existing maintainer](https://gitlab.com/gitlab-org/gitlab-elasticsearch-indexer/-/project_members?with_inherited_permissions=exclude) to [help you become](#how-to-become-a-project-maintainer) a maintainer.
 
+#### Project maintainer process for `gitlab-advanced-search-migration`
+
+- Familiarize with our [advanced search migration review process](https://docs.gitlab.com/ee/development/search/advanced_search_migration_review.html).
+- Understand how [advanced search migration helpers](https://docs.gitlab.com/development/search/advanced_search_migration_styleguide/#migration-helpers) work and review usage in existing migrations.
+- Understand our [advanced search migration style guide](https://docs.gitlab.com/ee/development/search/advanced_search_migration_styleguide.html) and review usage in [existing migrations](https://gitlab.com/gitlab-org/gitlab/-/tree/master/ee/elastic/migrate).
+- Join the `#g_global_search` Slack channel.
+- Optional: Reach out to an existing maintainer to help you become a maintainer.
+
 #### Project maintainer process for `customers-gitlab-com`
 
 [`customers-gitlab-com`](https://gitlab.com/gitlab-org/customers-gitlab-com)
