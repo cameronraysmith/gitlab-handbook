@@ -8,6 +8,10 @@ toc_hide: true
 <!-- Design Documents often contain forward-looking statements -->
 <!-- vale gitlab.FutureTense = NO -->
 
+## Status
+
+**Paused.** This ADR is under revision. The content below may be outdated and should not be relied upon.
+
 ## Context
 
 The Artifact Registry is a satellite service separate from the GitLab Rails monolith. Clients authenticate with tokens issued by GitLab Rails (PATs, group/project access tokens, CI job tokens), but the Artifact Registry cannot validate these tokens directly. A token exchange mechanism is needed to convert client credentials into cryptographically verifiable JWTs that the Artifact Registry can trust.
