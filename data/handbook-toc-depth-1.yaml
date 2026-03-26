@@ -1,0 +1,75 @@
+title: The Handbook
+path: /handbook/
+sections:
+- title: About the Handbook
+  path: /handbook/about/
+- title: Acquisitions Handbook
+  path: /handbook/acquisitions/
+- title: GitLab Alliances Handbook
+  path: /handbook/alliances/
+- title: Board of Directors and Corporate Governance
+  path: /handbook/board-meetings/
+- title: IT Enterprise Applications
+  path: /handbook/business-technology/
+- title: CEO
+  path: /handbook/ceo/
+- title: GitLab Communication
+  path: /handbook/communication/
+- title: About GitLab
+  path: /handbook/company/
+- title: Customer Experience (CX)
+  path: /handbook/customer-experience/
+- title: Customer Experience
+  path: /handbook/customer-success/
+- title: Executive Business Administrators (EBAs)
+  path: /handbook/eba/
+- title: Engineering
+  path: /handbook/engineering/
+- title: Enterprise Data Team
+  path: /handbook/enterprise-data/
+- title: Entity-Specific Information
+  path: /handbook/entity/
+- title: Enterprise Technology and AI
+  path: /handbook/eta/
+- title: Finance
+  path: /handbook/finance/
+- title: Hiring & Talent Acquisition Handbook
+  path: /handbook/hiring/
+- title: IT
+  path: /handbook/it/
+- title: Labor and Employment Notices
+  path: /handbook/labor-and-employment-notices/
+- title: Leadership
+  path: /handbook/leadership/
+- title: Legal & Corporate Affairs ("LACA")
+  path: /handbook/legal/
+- title: Marketing
+  path: /handbook/marketing/
+- title: People Group
+  path: /handbook/people-group/
+- title: People Policies
+  path: /handbook/people-policies/
+- title: Product Handbook
+  path: /handbook/product/
+- title: Product Development
+  path: /handbook/product-development/
+- title: GitLab Channel Partner Program
+  path: /handbook/resellers/
+- title: Sales
+  path: /handbook/sales/
+- title: Security at GitLab
+  path: /handbook/security/
+- title: Solutions Architects Handbook
+  path: /handbook/solutions-architects/
+- title: Support Team Handbook
+  path: /handbook/support/
+- title: TeamOps - Redefining Teamwork for the Modern Era
+  path: /handbook/teamops/
+- title: Tools and tips
+  path: /handbook/tools-and-tips/
+- title: GitLab's Guide to Total Rewards
+  path: /handbook/total-rewards/
+- title: Upstream Studios
+  path: /handbook/upstream-studios/
+- title: GitLab Values
+  path: /handbook/values/

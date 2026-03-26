@@ -1,0 +1,1077 @@
+title: The Handbook
+path: /handbook/
+sections:
+- title: About the Handbook
+  path: /handbook/about/
+  sections:
+  - title: Editing the Handbook
+    path: /handbook/about/editing-handbook/
+  pages:
+  - title: Contributing to the Handbook
+    path: /handbook/about/contributing/
+  - title: Handbook Direction
+    path: /handbook/about/direction/
+  - title: Handbook Escalation
+    path: /handbook/about/escalation/
+  - title: GitLab Handbook Usage
+    path: /handbook/about/handbook-usage/
+  - title: Content Websites
+    path: /handbook/about/maintenance/
+  - title: Handbook Style Guide
+    path: /handbook/about/style-guide/
+- title: Acquisitions Handbook
+  path: /handbook/acquisitions/
+  sections:
+  - title: Acquisition Process
+    path: /handbook/acquisitions/acquisition-process/
+- title: GitLab Alliances Handbook
+  path: /handbook/alliances/
+  pages:
+  - title: GitLab Integration Instructions
+    path: /handbook/alliances/integration-instructions/
+- title: Board of Directors and Corporate Governance
+  path: /handbook/board-meetings/
+- title: IT Enterprise Applications
+  path: /handbook/business-technology/
+  sections:
+  - title: Documentation
+    path: /handbook/business-technology/entapps-documentation/
+  - title: Organizational Structure
+    path: /handbook/business-technology/enterprise-applications/
+  - title: Enterprise Applications READMEs
+    path: /handbook/business-technology/readmes/
+  - title: Services
+    path: /handbook/business-technology/services/
+  - title: Tools
+    path: /handbook/business-technology/tools/
+  pages:
+  - title: Tech Stack Applications
+    path: /handbook/business-technology/tech-stack-applications/
+  - title: Business Technology - Tech Stack Details
+    path: /handbook/business-technology/tech-stack/
+- title: CEO
+  path: /handbook/ceo/
+  pages:
+  - title: CEO Shadow Program
+    path: /handbook/ceo/shadow/
+- title: GitLab Communication
+  path: /handbook/communication/
+  sections:
+  - title: GitLab Communication — Zoom
+    path: /handbook/communication/zoom/
+  pages:
+  - title: Ask Me Anything
+    path: /handbook/communication/ask-me-anything/
+  - title: GitLab Communication Chat
+    path: /handbook/communication/chat/
+  - title: Confidentiality levels
+    path: /handbook/communication/confidentiality-levels/
+  - title: Deep Dives
+    path: /handbook/communication/deep-dives/
+  - title: Power of the Pause
+    path: /handbook/communication/power-of-the-pause/
+  - title: Top Misused Terms - GitLab Communication
+    path: /handbook/communication/top-misused-terms/
+- title: About GitLab
+  path: /handbook/company/
+  sections:
+  - title: GitLab Culture
+    path: /handbook/company/culture/
+  - title: Infrastructure Standards
+    path: /handbook/company/infrastructure-standards/
+  - title: E-Group offsite
+    path: /handbook/company/offsite/
+  - title: General guidance to OKRs
+    path: /handbook/company/okrs/
+  - title: Working Groups
+    path: /handbook/company/working-groups/
+  pages:
+  - title: AMAs
+    path: /handbook/company/amas/
+  - title: Being a public company
+    path: /handbook/company/being-a-public-company/
+  - title: Cadence
+    path: /handbook/company/cadence/
+  - title: E-Group Weekly
+    path: /handbook/company/e-group-weekly/
+  - title: GitLab Environmental, Social, and Governance (ESG)
+    path: /handbook/company/esg/
+  - title: Family and Friends Day
+    path: /handbook/company/family-and-friends-day/
+  - title: GitLab licensing technology to independent Chinese company FAQ
+    path: /handbook/company/faq-gitlab-licensing-technology-to-independent-chinese-company/
+  - title: GitLab All-Company Meetings
+    path: /handbook/company/gitlab-all-company-meetings/
+  - title: History of GitLab
+    path: /handbook/company/history/
+  - title: KPIs
+    path: /handbook/company/kpis/
+  - title: GitLab Mission
+    path: /handbook/company/mission/
+  - title: Only Healthy Constraints
+    path: /handbook/company/only-healthy-constraints/
+  - title: Pricing model
+    path: /handbook/company/pricing/
+  - title: GitLab Purpose
+    path: /handbook/company/purpose/
+  - title: Quote to Cash
+    path: /handbook/company/quote-to-cash/
+  - title: Our stewardship of GitLab
+    path: /handbook/company/stewardship/
+  - title: Still a Startup
+    path: /handbook/company/still-a-startup/
+  - title: Organizational Structure
+    path: /handbook/company/structure/
+  - title: Meet Our Team
+    path: /handbook/company/team/
+  - title: GitLab Vision
+    path: /handbook/company/vision/
+- title: Customer Experience (CX)
+  path: /handbook/customer-experience/
+  sections:
+  - title: Customer Experience Journey Research
+    path: /handbook/customer-experience/cx-journey/
+  pages:
+  - title: About Customer Experience (CX)
+    path: /handbook/customer-experience/about-cx/
+  - title: Our Team & Partners
+    path: /handbook/customer-experience/raci/
+- title: Customer Experience
+  path: /handbook/customer-success/
+  sections:
+  - title: Commercial Sales - Customer Success
+    path: /handbook/customer-success/comm-sales/
+  - title: Customer Success Management Handbook
+    path: /handbook/customer-success/csm/
+  - title: Demo Systems
+    path: /handbook/customer-success/demo-systems/
+  - title: Educational Services
+    path: /handbook/customer-success/education-services/
+  - title: Initiatives
+    path: /handbook/customer-success/initiatives/
+  - title: Partners
+    path: /handbook/customer-success/partners/
+  - title: Customer Success Playbooks
+    path: /handbook/customer-success/playbooks/
+  - title: Product Usage Reporting Vision
+    path: /handbook/customer-success/product-usage-data/
+  - title: Professional Services Team Handbook
+    path: /handbook/customer-success/professional-services-engineering/
+  - title: Public Sector
+    path: /handbook/customer-success/public-sector/
+  - title: Renewals Managers
+    path: /handbook/customer-success/renewals-managers/
+  - title: CS & SA Roles Overview
+    path: /handbook/customer-success/roles-overview/
+  - title: Success Tiers
+    path: /handbook/customer-success/success-services/
+  - title: Customer Workshops
+    path: /handbook/customer-success/workshops/
+  pages:
+  - title: Account Team
+    path: /handbook/customer-success/account-team/
+  - title: APJ Customer Success
+    path: /handbook/customer-success/apj-customer-success/
+  - title: Resources to get started with GitLab
+    path: /handbook/customer-success/customer-content/
+  - title: Customer Terrain Mapping Engagements
+    path: /handbook/customer-success/customer-terrain-mapping/
+  - title: GitLab Product Training for Customer Success
+    path: /handbook/customer-success/education-enablement/
+  - title: Customer Success' Frequently Asked Questions
+    path: /handbook/customer-success/faq/
+  - title: GitLab Training - Seminar
+    path: /handbook/customer-success/gitlab-training-seminar/
+  - title: Transitioning Accounts from Pre-Sales to Post-Sales
+    path: /handbook/customer-success/pre-sales-post-sales-transition/
+  - title: Customer Success Reporting and Dashboarding framework
+    path: /handbook/customer-success/reporting-and-dashboarding-framework/
+  - title: DAP Customer Feedback Framework
+    path: /handbook/customer-success/submitting-customer-feedback/
+  - title: Using Salesforce within Customer Success
+    path: /handbook/customer-success/using-salesforce-within-customer-success/
+- title: Executive Business Administrators (EBAs)
+  path: /handbook/eba/
+  pages:
+  - title: CEO Scheduling & Preferences
+    path: /handbook/eba/ceo-scheduling/
+  - title: E-Group Scheduling
+    path: /handbook/eba/e-group-scheduling/
+- title: Engineering
+  path: /handbook/engineering/
+  sections:
+  - title: AI Engineering
+    path: /handbook/engineering/ai/
+  - title: Architecture
+    path: /handbook/engineering/architecture/
+  - title: Engineering Career Development
+    path: /handbook/engineering/careers/
+  - title: Data Engineering and Monetization
+    path: /handbook/engineering/data-engineering/
+  - title: Deployments and Releases
+    path: /handbook/engineering/deployments-and-releases/
+  - title: Development
+    path: /handbook/engineering/development/
+  - title: DevOps Engineering
+    path: /handbook/engineering/devops/
+  - title: Embody Team
+    path: /handbook/engineering/embody-team/
+  - title: Engineering Error Budgets
+    path: /handbook/engineering/error-budgets/
+  - title: Policies related to GitLab.com
+    path: /handbook/engineering/gitlab-com/
+  - title: Infrastructure
+    path: /handbook/engineering/infrastructure/
+  - title: Infrastructure Platforms
+    path: /handbook/engineering/infrastructure-platforms/
+  - title: Monitoring of GitLab.com
+    path: /handbook/engineering/monitoring/
+  - title: Open Source at GitLab
+    path: /handbook/engineering/open-source/
+  - title: Engineering Projects
+    path: /handbook/engineering/projects/
+  - title: Engineering Team Readmes
+    path: /handbook/engineering/readmes/
+  - title: GitLab Releases
+    path: /handbook/engineering/releases/
+  - title: Testing
+    path: /handbook/engineering/testing/
+  - title: Engineering Workflow
+    path: /handbook/engineering/workflow/
+  pages:
+  - title: CTO Leadership Team
+    path: /handbook/engineering/cto-leadership-team/
+  - title: Incident Management
+    path: /handbook/engineering/incident-management/
+  - title: On-Call
+    path: /handbook/engineering/on-call/
+  - title: Performance
+    path: /handbook/engineering/performance/
+  - title: Recognition in Engineering
+    path: /handbook/engineering/recognition/
+  - title: R&D Tax Credits
+    path: /handbook/engineering/tax-credits/
+- title: Enterprise Data Team
+  path: /handbook/enterprise-data/
+  sections:
+  - title: Data Governance
+    path: /handbook/enterprise-data/data-governance/
+  - title: Data Team - How We Work
+    path: /handbook/enterprise-data/how-we-work/
+  - title: Data Team Organization
+    path: /handbook/enterprise-data/organization/
+  - title: Data Team Platform
+    path: /handbook/enterprise-data/platform/
+- title: Entity-Specific Information
+  path: /handbook/entity/
+  pages:
+  - title: Entity-Specific Employment Policies
+    path: /handbook/entity/entity-specific-employment-policies/
+  - title: GitLab GmbH (Germany) information & benefits
+    path: /handbook/entity/gmbh-germany/
+  - title: GitLab Iberia s.r.l. (Spain) Information and Benefits
+    path: /handbook/entity/iberia-srl-spain/
+  - title: GitLab India Private Limited information & benefits
+    path: /handbook/entity/india-pvt-ltd/
+  - title: GitLab Israel Ltd. information & benefits
+    path: /handbook/entity/israel-ltd/
+- title: Enterprise Technology and AI
+  path: /handbook/eta/
+  sections:
+  - title: Artificial Intelligence
+    path: /handbook/eta/ai/
+  - title: IT Business Systems
+    path: /handbook/eta/business-systems/
+  - title: Corporate Information Technology
+    path: /handbook/eta/corporate-it/
+  - title: Enterprise Data
+    path: /handbook/eta/enterprise-data/
+  - title: IT Strategy and Operations
+    path: /handbook/eta/strategy-and-operations/
+- title: Finance
+  path: /handbook/finance/
+  sections:
+  - title: Accounting and Reporting
+    path: /handbook/finance/accounting/
+  - title: Accounts Payable
+    path: /handbook/finance/accounts-payable/
+  - title: Financial Planning & Analysis
+    path: /handbook/finance/financial-planning-and-analysis/
+  - title: Finance Growth and Development
+    path: /handbook/finance/growth-and-development/
+  - title: The Internal Audit Function
+    path: /handbook/finance/internal-audit/
+  - title: JiHu Support
+    path: /handbook/finance/jihu-support/
+  - title: The GitLab Procurement Team
+    path: /handbook/finance/procurement/
+  - title: GitLab Finance Team READMEs
+    path: /handbook/finance/readmes/
+  - title: The GitLab Tax Team
+    path: /handbook/finance/tax/
+  - title: Timekeeping Policies and Procedures
+    path: /handbook/finance/timekeeping/
+  - title: Travel Safety and Security
+    path: /handbook/finance/travel/
+  pages:
+  - title: Authorization Matrix
+    path: /handbook/finance/authorization-matrix/
+  - title: Committee Composition
+    path: /handbook/finance/committee-composition/
+  - title: Global Travel and Expense Policy
+    path: /handbook/finance/expenses/
+  - title: Finance Team Performance Indicators
+    path: /handbook/finance/finance-team-performance-indicators/
+  - title: Investor Relations
+    path: /handbook/finance/investor-relations/
+  - title: Payroll
+    path: /handbook/finance/payroll/
+  - title: Sales Compensation Plan
+    path: /handbook/finance/sales-comp-plan/
+  - title: Spending Company Money
+    path: /handbook/finance/spending-company-money/
+- title: Hiring & Talent Acquisition Handbook
+  path: /handbook/hiring/
+  sections:
+  - title: Candidate Handbook Page
+    path: /handbook/hiring/candidate-faq/
+  - title: Interviewer Prep Requirements
+    path: /handbook/hiring/interviewing/
+  pages:
+  - title: Conducting a GitLab Interview
+    path: /handbook/hiring/conducting-a-gitlab-interview/
+  - title: Job Description Library
+    path: /handbook/hiring/job-description-library/
+  - title: Referral Operations
+    path: /handbook/hiring/referral-operations/
+  - title: Referral Program and Process
+    path: /handbook/hiring/referral-process/
+- title: IT
+  path: /handbook/it/
+- title: Labor and Employment Notices
+  path: /handbook/labor-and-employment-notices/
+  pages:
+  - title: Offboarding Documents & Notices
+    path: /handbook/labor-and-employment-notices/offboarding-documents/
+- title: Leadership
+  path: /handbook/leadership/
+  sections:
+  - title: 1-1
+    path: /handbook/leadership/1-1/
+  - title: Emotional Intelligence
+    path: /handbook/leadership/emotional-intelligence/
+  - title: Managing Conflict
+    path: /handbook/leadership/managing-conflict/
+  pages:
+  - title: Biggest Tailwinds
+    path: /handbook/leadership/biggest-tailwinds/
+  - title: Book clubs
+    path: /handbook/leadership/book-clubs/
+  - title: Building Trust at GitLab
+    path: /handbook/leadership/building-trust/
+  - title: Coaching
+    path: /handbook/leadership/coaching/
+  - title: Compensation Review Conversations
+    path: /handbook/leadership/compensation-review-conversations/
+  - title: Crucial Conversations
+    path: /handbook/leadership/crucial-conversations/
+  - title: Effective Delegation
+    path: /handbook/leadership/effective-delegation/
+  - title: High Output Management
+    path: /handbook/leadership/high-output-management/
+  - title: GitLab Onsites - Getting your team together in person
+    path: /handbook/leadership/in-person/
+  - title: Making Decisions
+    path: /handbook/leadership/making-decisions/
+  - title: Identifying & Addressing Burnout
+    path: /handbook/leadership/managing-burnout/
+  - title: No Matrix Organization
+    path: /handbook/leadership/no-matrix-organization/
+  - title: Skip Level Meetings - Overview
+    path: /handbook/leadership/skip-levels/
+  - title: Underperformance
+    path: /handbook/leadership/underperformance/
+  - title: Workforce Planning
+    path: /handbook/leadership/workforce-planning/
+- title: Legal & Corporate Affairs ("LACA")
+  path: /handbook/legal/
+  sections:
+  - title: Sustainability
+    path: /handbook/legal/esg/
+  - title: GitLab's Ethics and Compliance Program
+    path: /handbook/legal/ethics-compliance-program/
+  - title: Legacy Terms and Agreements
+    path: /handbook/legal/legacy/
+  - title: Stategy & Legal Operations
+    path: /handbook/legal/legalops/
+  - title: Policies
+    path: /handbook/legal/policies/
+  - title: GitLab Privacy
+    path: /handbook/legal/privacy/
+  - title: Public Policy
+    path: /handbook/legal/public-policy/
+  - title: GitLab Legal Team READMEs
+    path: /handbook/legal/readmes/
+  pages:
+  - title: GitLab Acceptable Use Policy
+    path: /handbook/legal/acceptable-use-policy/
+  - title: Agile Planning Terms V1
+    path: /handbook/legal/agile-planning-terms-v1/
+  - title: Agile Planning Terms
+    path: /handbook/legal/agile-planning-terms/
+  - title: AI Functionality Terms V1
+    path: /handbook/legal/ai-functionality-terms-v1/
+  - title: AI Functionality Terms V2
+    path: /handbook/legal/ai-functionality-terms-v2/
+  - title: AI Functionality Terms V3
+    path: /handbook/legal/ai-functionality-terms-v3/
+  - title: AI Functionality Terms V4
+    path: /handbook/legal/ai-functionality-terms-v4/
+  - title: GitLab Duo AI Terms (Additional Terms)
+    path: /handbook/legal/ai-functionality-terms/
+  - title: Anti-Corruption Policy
+    path: /handbook/legal/anti-corruption-policy/
+  - title: Anti-Fraud Policy
+    path: /handbook/legal/anti-fraud-policy/
+  - title: Anti-Retaliation Policy
+    path: /handbook/legal/anti-retaliation-policy/
+  - title: GitLab API Terms of Use
+    path: /handbook/legal/api-terms/
+  - title: Guidelines on public discussion of competitor product features
+    path: /handbook/legal/competitor-discussion-guidelines/
+  - title: Conference Sweepstakes Official Rules - German Version
+    path: /handbook/legal/conference-sweepstakes-rules-german-version/
+  - title: Conference Sweepstakes Official Rules
+    path: /handbook/legal/conference-sweepstakes-rules/
+  - title: Corporate Communications Policy
+    path: /handbook/legal/corporate-communications/
+  - title: Sales Guide | Collaborating with GitLab Legal
+    path: /handbook/legal/customer-negotiations/
+  - title: GitLab Data Processing Addendum and Standard Contractual Clauses
+    path: /handbook/legal/data-processing-agreement/
+  - title: Content Removal Guidelines
+    path: /handbook/legal/dmca/
+  - title: DORA (Digital Operational Resilience Act) Mapping
+    path: /handbook/legal/dora/
+  - title: EU Illegal Content Report Form
+    path: /handbook/legal/dsa/
+  - title: GitLab for Education Program Agreement
+    path: /handbook/legal/education-agreement/
+  - title: 'Legal, Employment at GitLab: A Strategic Partnership'
+    path: /handbook/legal/employment-law/
+  - title: EU Data Act Supplemental Terms
+    path: /handbook/legal/eu-data-act-terms/
+  - title: Navigating the EU Data Act with GitLab
+    path: /handbook/legal/eudataact/
+  - title: External Materials Compliance Tips
+    path: /handbook/legal/external-materials-compliance-tips/
+  - title: Code of Business Conduct & Ethics
+    path: /handbook/legal/gitlab-code-of-business-conduct-and-ethics/
+  - title: GitLab Related Party Transactions Policy
+    path: /handbook/legal/gitlab-related-party-transactions-policy/
+  - title: Guidelines for Use of Creative Assets and Third-party Content in External Materials
+    path: /handbook/legal/ip-public-materials-guidelines/
+  - title: 'Marketing Guide: Collaborating with GitLab Legal'
+    path: /handbook/legal/marketing-collaboration/
+  - title: Materials Legal Review Process
+    path: /handbook/legal/materials-legal-review-process/
+  - title: GitLab's Modern Slavery Act Transparency Statement
+    path: /handbook/legal/modern-slavery-act-transparency-statement/
+  - title: Non-Disclosure Agreement Process
+    path: /handbook/legal/nda/
+  - title: GitLab for Open Source Program Agreement
+    path: /handbook/legal/opensource-agreement/
+  - title: Partner Code of Ethics
+    path: /handbook/legal/partner-code-of-ethics/
+  - title: Patents
+    path: /handbook/legal/patent-program/
+  - title: GitLab Inc. Philanthropy Policy
+    path: /handbook/legal/philanthropy-policy/
+  - title: Process for a Conference Sweepstakes (w/wo a Survey)
+    path: /handbook/legal/process-for-a-conference-sweepstakes/
+  - title: 'Procurement Guide: Collaborating with GitLab Legal'
+    path: /handbook/legal/procurement-guide-collaborating-with-gitlab-legal/
+  - title: Product and Intellectual Property
+    path: /handbook/legal/product/
+  - title: GitLab Professional Services Terms
+    path: /handbook/legal/professional-services-agreement/
+  - title: UX Research Team Promotional Rules
+    path: /handbook/legal/promotional-game-standard-rules/
+  - title: Corporate & Compliance Legal
+    path: /handbook/legal/publiccompanyresources/
+  - title: Publicity Waiver and Release Guidelines and Process
+    path: /handbook/legal/publicity-waiver-release/
+  - title: Record Retention Policy
+    path: /handbook/legal/record-retention-policy/
+  - title: Reseller/Referral Agreement
+    path: /handbook/legal/reseller-agreement/
+  - title: Fulfillment Reseller Flow-Through Terms
+    path: /handbook/legal/reseller-flow-through/
+  - title: Risk Management and Dispute Resolution (RMDR)
+    path: /handbook/legal/risk-management-dispute-resolution/
+  - title: Technology Partner Agreement
+    path: /handbook/legal/technology-partner-agreement/
+  - title: GitLab Testing Agreement v1
+    path: /handbook/legal/testing-agreement-v1/
+  - title: GitLab Testing Agreement v2
+    path: /handbook/legal/testing-agreement-v2/
+  - title: GitLab Testing Agreement V3
+    path: /handbook/legal/testing-agreement-v3/
+  - title: GitLab Testing Agreement v4
+    path: /handbook/legal/testing-agreement-v4/
+  - title: GitLab Testing Agreement
+    path: /handbook/legal/testing-agreement/
+  - title: Trade Compliance
+    path: /handbook/legal/trade-compliance/
+  - title: Trademarks at GitLab
+    path: /handbook/legal/trademarks-at-gitlab/
+  - title: Vendor Data Processing Addendum
+    path: /handbook/legal/vendor-dpa/
+  - title: Whistleblowing at GitLab
+    path: /handbook/legal/whistleblowing/
+- title: Marketing
+  path: /handbook/marketing/
+  sections:
+  - title: Account Based Marketing
+    path: /handbook/marketing/account-based-marketing/
+  - title: Blog Handbook
+    path: /handbook/marketing/blog/
+  - title: Brand and Product Marketing
+    path: /handbook/marketing/brand-and-product-marketing/
+  - title: Integrated Campaigns
+    path: /handbook/marketing/campaigns/
+  - title: Global Channel Marketing
+    path: /handbook/marketing/channel-marketing/
+  - title: Corporate Communications Handbook
+    path: /handbook/marketing/corporate-communications/
+  - title: Demand Generation
+    path: /handbook/marketing/demand-generation/
+  - title: Developer Relations
+    path: /handbook/marketing/developer-relations/
+  - title: Digital Experience Handbook
+    path: /handbook/marketing/digital-experience/
+  - title: GitLab Event Information
+    path: /handbook/marketing/events/
+  - title: Regional Marketing
+    path: /handbook/marketing/field-marketing/
+  - title: Growth Direction
+    path: /handbook/marketing/growth/
+  - title: Inbound Marketing Handbook
+    path: /handbook/marketing/inbound-marketing/
+  - title: Integrated Marketing
+    path: /handbook/marketing/integrated-marketing/
+  - title: Lifecycle Marketing
+    path: /handbook/marketing/lifecycle-marketing/
+  - title: Localization
+    path: /handbook/marketing/localization/
+  - title: Marketing Career Development - Overview
+    path: /handbook/marketing/marketing-career-development/
+  - title: Marketing Operations
+    path: /handbook/marketing/marketing-operations/
+  - title: Marketing Project Management Guidelines
+    path: /handbook/marketing/project-management-guidelines/
+  - title: GitLab Marketing Team READMEs
+    path: /handbook/marketing/readmes/
+  - title: Sales Development
+    path: /handbook/marketing/sales-development/
+  - title: Sales Plays
+    path: /handbook/marketing/sales-plays/
+  - title: CI/CD GTM Sales Plays
+    path: /handbook/marketing/sales-plays-cicd/
+  - title: Marketing Analytics
+    path: /handbook/marketing/strategy-performance/
+  - title: Virtual Events
+    path: /handbook/marketing/virtual-events/
+  pages:
+  - title: CMO Shadow Program
+    path: /handbook/marketing/cmo-shadow/
+  - title: Chief Marketing Officer
+    path: /handbook/marketing/cmo/
+  - title: Marketing Department Efficiency Working Group - FY24
+    path: /handbook/marketing/efficiency-wg-fy24/
+  - title: Marketing - Emergency Response
+    path: /handbook/marketing/emergency-response/
+  - title: Journeys
+    path: /handbook/marketing/journeys/
+  - title: 'Intra-Department Learning: Marketing Functional Conversations'
+    path: /handbook/marketing/marketing-enablement/
+  - title: Marketing Strategy & Platforms
+    path: /handbook/marketing/marketing-strategy-and-platforms/
+  - title: Marketing Team Processes - How We Work
+    path: /handbook/marketing/marketing-team-processes/
+  - title: FY22 Marketing Plan
+    path: /handbook/marketing/plan-fy22/
+  - title: FY23 Marketing Plan
+    path: /handbook/marketing/plan-fy23/
+  - title: GitLab Positioning FAQs
+    path: /handbook/marketing/positioning-faq/
+  - title: Prescriptive Buyer Journeys
+    path: /handbook/marketing/prescriptive-buyer-journeys/
+  - title: SMB Marketing
+    path: /handbook/marketing/smb-marketing/
+  - title: Team Member Social Media Policy
+    path: /handbook/marketing/team-member-social-media-policy/
+  - title: Core DevOps Solutions
+    path: /handbook/marketing/use-cases/
+  - title: User Engagement
+    path: /handbook/marketing/user-engagement/
+  - title: UTM Strategy
+    path: /handbook/marketing/utm-strategy/
+- title: People Group
+  path: /handbook/people-group/
+  sections:
+  - title: Talent brand
+    path: /handbook/people-group/employment-branding/
+  - title: GitLab Onboarding
+    path: /handbook/people-group/general-onboarding/
+  - title: Talent Development
+    path: /handbook/people-group/learning-and-development/
+  - title: GitLab Offboarding
+    path: /handbook/people-group/offboarding/
+  - title: People Business Partner Team
+    path: /handbook/people-group/people-business-partners/
+  - title: Global People Compliance at GitLab
+    path: /handbook/people-group/people-compliance/
+  - title: GitLab People Operations Team
+    path: /handbook/people-group/people-operations/
+  - title: People Operations Team
+    path: /handbook/people-group/people-ops-tech-analytics/
+  - title: Time Off and Absence at GitLab
+    path: /handbook/people-group/time-off-and-absence/
+  pages:
+  - title: 360 Feedback
+    path: /handbook/people-group/360-feedback/
+  - title: GitLab Internal Acceptable Use Policy
+    path: /handbook/people-group/acceptable-use-policy/
+  - title: Anti-Harassment Policy
+    path: /handbook/people-group/anti-harassment/
+  - title: New Hires, Celebrations and Significant Life Events
+    path: /handbook/people-group/celebrations/
+  - title: Competencies
+    path: /handbook/people-group/competencies/
+  - title: Contracts, Background Screenings, Probation Periods & PIAA
+    path: /handbook/people-group/contracts-probation-periods/
+  - title: Directly Responsible Individuals (DRI)
+    path: /handbook/people-group/directly-responsible-individuals/
+  - title: Employment Solutions - Overview
+    path: /handbook/people-group/employment-solutions/
+  - title: Engagement Surveys and Employer Awards
+    path: /handbook/people-group/engagement/
+  - title: GiveLab Volunteer Initiatives
+    path: /handbook/people-group/givelab-volunteer-initiatives/
+  - title: Guidance on Feedback
+    path: /handbook/people-group/guidance-on-feedback/
+  - title: Incident Response
+    path: /handbook/people-group/incident-response/
+  - title: Organizational Change Management
+    path: /handbook/people-group/organizational-change-management/
+  - title: Gender and Sexual Orientation Identity Definitions and FAQ
+    path: /handbook/people-group/orientation-identity/
+  - title: People Group Program Management
+    path: /handbook/people-group/people-group-program-management/
+  - title: Promotion Document Style Guide
+    path: /handbook/people-group/promotion-document-style-guide/
+  - title: Promotions and Transfers
+    path: /handbook/people-group/promotions-transfers/
+  - title: Pronoun Guidance and Information
+    path: /handbook/people-group/pronouns/
+  - title: Quarterly Talent Review (QTR)
+    path: /handbook/people-group/quarterly-talent-review/
+  - title: Relocation
+    path: /handbook/people-group/relocation/
+  - title: Talent Assessment
+    path: /handbook/people-group/talent-assessment/
+  - title: Talent Development Program
+    path: /handbook/people-group/talent-development-program/
+  - title: Team Member Relations at GitLab
+    path: /handbook/people-group/team-member-relations/
+  - title: Visas
+    path: /handbook/people-group/visas/
+- title: People Policies
+  path: /handbook/people-policies/
+  sections:
+  - title: GitLab India Private Limited Policy Against Sexual Harassment
+    path: /handbook/people-policies/india-ltd/
+  - title: Leave of Absence
+    path: /handbook/people-policies/leave-of-absence/
+  pages:
+  - title: People Policies - GitLab Inc (USA)
+    path: /handbook/people-policies/inc-usa/
+- title: Product Handbook
+  path: /handbook/product/
+  sections:
+  - title: AI-assisted features
+    path: /handbook/product/ai/
+  - title: Product sections, stages, groups, and categories
+    path: /handbook/product/categories/
+  - title: Collaboration on shared feature and experience areas
+    path: /handbook/product/cross-stage-features/
+  - title: Product Group and Team Pages
+    path: /handbook/product/groups/
+  - title: Personas
+    path: /handbook/product/personas/
+  - title: Product Leadership Team Resources
+    path: /handbook/product/product-leaders/
+  - title: GitLab Product Management
+    path: /handbook/product/product-management/
+  - title: Product Processes
+    path: /handbook/product/product-processes/
+  - title: Product READMEs
+    path: /handbook/product/readmes/
+  - title: UX Department
+    path: /handbook/product/ux/
+  pages:
+  - title: Product Principles
+    path: /handbook/product/product-principles/
+- title: Product Development
+  path: /handbook/product-development/
+  sections:
+  - title: How we work
+    path: /handbook/product-development/how-we-work/
+  - title: Product Development Programs
+    path: /handbook/product-development/programs/
+  - title: R&D PMO
+    path: /handbook/product-development/r-and-d-pmo/
+- title: GitLab Channel Partner Program
+  path: /handbook/resellers/
+  sections:
+  - title: GitLab Channel Program Guide
+    path: /handbook/resellers/channel-program-guide/
+  - title: GitLab Partner Champions Program
+    path: /handbook/resellers/partner-champions-program/
+  - title: Partner Technical Presales Enablement
+    path: /handbook/resellers/partner-enablement/
+  - title: Developing your GitLab Practice
+    path: /handbook/resellers/services/
+  pages:
+  - title: Channel Partner Tools and Resources
+    path: /handbook/resellers/channel-tools-resources/
+  - title: Partner Enablement
+    path: /handbook/resellers/training/
+- title: Sales
+  path: /handbook/sales/
+  sections:
+  - title: Account Planning
+    path: /handbook/sales/account-planning/
+  - title: Command of the Message
+    path: /handbook/sales/command-of-the-message/
+  - title: Commercial Sales
+    path: /handbook/sales/commercial/
+  - title: Field Communications
+    path: /handbook/sales/field-communications/
+  - title: Field Operations
+    path: /handbook/sales/field-operations/
+  - title: Using Gainsight at GitLab
+    path: /handbook/sales/gainsight/
+  - title: High Velocity Sales and First Orders Team at GitLab
+    path: /handbook/sales/high-velocity-sales-fo-team/
+  - title: Idea to Production Demo
+    path: /handbook/sales/idea-to-production-demo/
+  - title: Manager Operating Rhythm
+    path: /handbook/sales/manager-operating-rhythm/
+  - title: GitLab Revenue Academy
+    path: /handbook/sales/onboarding/
+  - title: Enterprise Sales
+    path: /handbook/sales/playbook/
+  - title: Sales Processes
+    path: /handbook/sales/process/
+  - title: READMEs
+    path: /handbook/sales/readmes/
+  - title: Communicating with the Field
+    path: /handbook/sales/sales-google-groups/
+  - title: Sales Operating Procedures
+    path: /handbook/sales/sales-operating-procedures/
+  - title: Sales Term Glossary
+    path: /handbook/sales/sales-term-glossary/
+  - title: Sales Territories
+    path: /handbook/sales/territories/
+  - title: Sales Training
+    path: /handbook/sales/training/
+  pages:
+  - title: Best Practices for Building Value with Customers
+    path: /handbook/sales/build-value-with-customers/
+  - title: CRO Career Development Day
+    path: /handbook/sales/crodevday/
+  - title: Customer & Partner Fireside Chat
+    path: /handbook/sales/customer-partner-fireside-chat/
+  - title: FAQ from prospects
+    path: /handbook/sales/faq-from-prospects/
+  - title: Field Manager Development Program
+    path: /handbook/sales/field-manager-development/
+  - title: Sales Forecasting
+    path: /handbook/sales/forecasting/
+  - title: Inside Sales Department
+    path: /handbook/sales/insidesales/
+  - title: Interview with an IT Agility Director
+    path: /handbook/sales/it-agility-director-interview/
+  - title: MEDDPPICC
+    path: /handbook/sales/meddppicc/
+  - title: Negotiate to Close
+    path: /handbook/sales/negotiate-to-close/
+  - title: Associating emails to Salesforce
+    path: /handbook/sales/prospect-engagement-best-practices/
+  - title: Sales Prospecting
+    path: /handbook/sales/prospecting/
+  - title: Public Sector
+    path: /handbook/sales/public-sector/
+  - title: Sales Discovery and Qualification Questions
+    path: /handbook/sales/qualification-questions/
+  - title: Sales Revenue Programs
+    path: /handbook/sales/revenue-programs/
+  - title: Field Team Meetings
+    path: /handbook/sales/sales-meetings/
+  - title: Sales Renewals Process Guide
+    path: /handbook/sales/sales-renewal-process/
+  - title: Tips for Selling GitLab or Partner Professional Services
+    path: /handbook/sales/selling-professional-services/
+  - title: The Customer-Ready Shadow Program
+    path: /handbook/sales/shadow-program/
+  - title: Sales Order Processing
+    path: /handbook/sales/sop/
+  - title: Total Addressable Market
+    path: /handbook/sales/tam/
+  - title: Territory Planning
+    path: /handbook/sales/territory-planning/
+  - title: Understanding How Our Customers Use GitLab
+    path: /handbook/sales/understand-customer-gitlab-use/
+- title: Security at GitLab
+  path: /handbook/security/
+  sections:
+  - title: Corporate Security (CorpSec)
+    path: /handbook/security/corporate/
+  - title: Customer Support Operations
+    path: /handbook/security/customer-support-operations/
+  - title: Identity and Access Management (IAM) v3
+    path: /handbook/security/identity/
+  - title: Security Planning
+    path: /handbook/security/planning/
+  - title: Security Policies and Standards
+    path: /handbook/security/policies_and_standards/
+  - title: Product Security
+    path: /handbook/security/product-security/
+  - title: Security READMEs
+    path: /handbook/security/readmes/
+  - title: Security Assurance
+    path: /handbook/security/security-assurance/
+  - title: Security Operations
+    path: /handbook/security/security-operations/
+  - title: Security Standards
+    path: /handbook/security/standards/
+  - title: Security Threat Management
+    path: /handbook/security/threat-management/
+  pages:
+  - title: Contributing to GitLab the Product as a Security Team Member
+    path: /handbook/security/contributing-to-gitlab-the-product/
+  - title: Controlled Document Procedure
+    path: /handbook/security/controlled-document-procedure/
+  - title: Critical Projects
+    path: /handbook/security/critical-projects/
+  - title: Providing assistance to GitLab.com customers during customer-based security incidents
+    path: /handbook/security/customer-requests/
+  - title: Security Division Ecosystem
+    path: /handbook/security/ecosystem/
+  - title: Engaging with Security
+    path: /handbook/security/engaging-with-security/
+  - title: Setting up external secret storage with Vault
+    path: /handbook/security/external-secret-storage/
+  - title: External Security Communications Procedure
+    path: /handbook/security/external-security-communications-procedure/
+  - title: Security Department Gearing Ratios
+    path: /handbook/security/gearing-ratios/
+  - title: GitLab Security Resource Center
+    path: /handbook/security/gitlab_security_resource_center/
+  - title: gitleaks on your laptop
+    path: /handbook/security/gitleaks/
+  - title: Individual Development Plan
+    path: /handbook/security/individual-development-plan/
+  - title: Information System Contingency Plan (ISCP)
+    path: /handbook/security/information-system-contingency-plan-iscp/
+  - title: Security Internship
+    path: /handbook/security/internship/
+  - title: Information Security and Artificial Intelligence Management System
+    path: /handbook/security/isms/
+  - title: Security Department Learning & Development
+    path: /handbook/security/learning-and-development/
+  - title: Security Division Maturity Models
+    path: /handbook/security/maturity-models/
+  - title: Isolating your work laptop from other devices in your home network
+    path: /handbook/security/network-isolation/
+  - title: Security OKRs
+    path: /handbook/security/okr/
+  - title: GitLab Password Guidelines
+    path: /handbook/security/password-guidelines/
+  - title: Security Department Performance Indicators
+    path: /handbook/security/performance-indicators/
+  - title: PGP Process
+    path: /handbook/security/pgp_process/
+  - title: Responding to Ransomware
+    path: /handbook/security/responding-to-ransomware/
+  - title: Root Cause Analysis for Critical Vulnerabilities
+    path: /handbook/security/root-cause-analysis/
+  - title: GitLab Security Secure Coding Training
+    path: /handbook/security/secure-coding-training/
+  - title: Security and Technology Policy Exception Process
+    path: /handbook/security/security-and-technology-policy-exception/
+  - title: Security Change Management Procedure
+    path: /handbook/security/security-change-management-procedure/
+  - title: Security Division Dogfooding Program
+    path: /handbook/security/security-division-dogfooding/
+  - title: Unified Security Risk Management (USRM) Program
+    path: /handbook/security/security-observations-risk-management/
+  - title: 'Security Shadow: Product Security'
+    path: /handbook/security/security-shadow-sec-eng-res/
+  - title: 'Security Shadow: Security Assurance'
+    path: /handbook/security/security-shadow-security-assurance/
+  - title: Security Shadow Program
+    path: /handbook/security/security-shadow/
+  - title: GitLab Security Labs Blog Category
+    path: /handbook/security/security_labs_blog/
+  - title: Transparency by Default
+    path: /handbook/security/transparency-by-default/
+  - title: Women in Security
+    path: /handbook/security/women-in-security/
+  - title: Working in Security
+    path: /handbook/security/working-in-security/
+- title: Solutions Architects Handbook
+  path: /handbook/solutions-architects/
+  sections:
+  - title: Solutions Architecture Center of Excellence Handbook
+    path: /handbook/solutions-architects/center-of-excellence/
+  - title: Solutions Architects Processes
+    path: /handbook/solutions-architects/processes/
+  - title: Solutions Architecture Rules of Engagement
+    path: /handbook/solutions-architects/rules-of-engagement/
+  - title: Solutions Architects Enablement
+    path: /handbook/solutions-architects/sa-enablement/
+  - title: SA Manager Operating Rhythm
+    path: /handbook/solutions-architects/sa-manager/
+  - title: SA Practices
+    path: /handbook/solutions-architects/sa-practices/
+  - title: Tools and Resources
+    path: /handbook/solutions-architects/tools-and-resources/
+  pages:
+  - title: Demonstrations
+    path: /handbook/solutions-architects/demonstrations/
+  - title: SA Career Development
+    path: /handbook/solutions-architects/sa-career-development/
+  - title: Solutions Architects Content Calendar
+    path: /handbook/solutions-architects/sa-content/
+  - title: Solutions Architects GitLab Docs Section
+    path: /handbook/solutions-architects/sa-documentation/
+  - title: Solutions Architects People Leader Shadow Program
+    path: /handbook/solutions-architects/sa-leader-shadow/
+  - title: Solutions Architect Sales Plays
+    path: /handbook/solutions-architects/sales-plays/
+  - title: Solutions Architects - Strategic Field Organization
+    path: /handbook/solutions-architects/strategic-field-org/
+- title: Support Team Handbook
+  path: /handbook/support/
+  sections:
+  - title: AI and Support Work
+    path: /handbook/support/ai/
+  - title: Browser Extensions
+    path: /handbook/support/browser-extensions/
+  - title: Support Engineer Resources
+    path: /handbook/support/engineering/
+  - title: Enhanced Support Offerings
+    path: /handbook/support/enhanced-support-offerings/
+  - title: Working With GitLab Support
+    path: /handbook/support/internal-support/
+  - title: Global Knowledge Base
+    path: /handbook/support/knowledge-base/
+  - title: Licensing & Renewals
+    path: /handbook/support/license-and-renewals/
+  - title: Support Managers
+    path: /handbook/support/managers/
+  - title: Partnerships
+    path: /handbook/support/partnerships/
+  - title: Readiness Team
+    path: /handbook/support/readiness/
+  - title: Support Pods
+    path: /handbook/support/support-pods/
+  - title: Support Learning & Training
+    path: /handbook/support/training/
+  - title: Support Workflows
+    path: /handbook/support/workflows/
+  pages:
+  - title: Support Team APAC
+    path: /handbook/support/apac/
+  - title: Support Channels
+    path: /handbook/support/channels/
+  - title: Support Engineering Data Analysis Community
+    path: /handbook/support/data-analysis/
+  - title: Requesting Gratis Support
+    path: /handbook/support/gratis-support/
+  - title: GitLab Support On-Call Guide
+    path: /handbook/support/on-call/
+  - title: Customer Support Department Performance Indicators
+    path: /handbook/support/performance-indicators/
+  - title: Gratis Support for Prospects
+    path: /handbook/support/priority_prospects/
+  - title: Providing Excellent Customer Service
+    path: /handbook/support/providing_excellent_customer_service/
+  - title: Support Engineer Career Path
+    path: /handbook/support/support-engineer-career-path/
+  - title: Support Engineer Responsibilities
+    path: /handbook/support/support-engineer-responsibilities/
+  - title: Support Glossary
+    path: /handbook/support/support-idk/
+  - title: Support Incident Response Framework
+    path: /handbook/support/support-incident-response/
+  - title: Support Stable Counterparts
+    path: /handbook/support/support-stable-counterparts/
+  - title: Support time off buddy system
+    path: /handbook/support/support-time-off-buddies/
+  - title: Support Team Member Time Off
+    path: /handbook/support/support-time-off/
+- title: TeamOps - Redefining Teamwork for the Modern Era
+  path: /handbook/teamops/
+- title: Tools and tips
+  path: /handbook/tools-and-tips/
+  sections:
+  - title: AI at GitLab Tips
+    path: /handbook/tools-and-tips/ai/
+  - title: Editors and IDEs
+    path: /handbook/tools-and-tips/editors-and-ides/
+  - title: Searching GitLab like a pro
+    path: /handbook/tools-and-tips/searching/
+  pages:
+  - title: git
+    path: /handbook/tools-and-tips/git/
+  - title: Linux tools and tips
+    path: /handbook/tools-and-tips/linux/
+  - title: macOS tools and tips
+    path: /handbook/tools-and-tips/mac/
+  - title: Mermaid Layouts
+    path: /handbook/tools-and-tips/mermaid/
+  - title: 1Password and Environment Variables
+    path: /handbook/tools-and-tips/onepassword-cli/
+  - title: Other apps
+    path: /handbook/tools-and-tips/other-apps/
+  - title: Personal VPN
+    path: /handbook/tools-and-tips/personal-vpn/
+  - title: RuboCop
+    path: /handbook/tools-and-tips/rubocop/
+  - title: Slack
+    path: /handbook/tools-and-tips/slack/
+  - title: Zoom
+    path: /handbook/tools-and-tips/zoom/
+- title: GitLab's Guide to Total Rewards
+  path: /handbook/total-rewards/
+  sections:
+  - title: Benefits
+    path: /handbook/total-rewards/benefits/
+  - title: Compensation at Gitlab
+    path: /handbook/total-rewards/compensation/
+  pages:
+  - title: Incentives at GitLab
+    path: /handbook/total-rewards/incentives/
+  - title: Equity Compensation
+    path: /handbook/total-rewards/stock-options/
+- title: Upstream Studios
+  path: /handbook/upstream-studios/
+  sections:
+  - title: Vision and Strategy
+    path: /handbook/upstream-studios/vision-strategy/
+- title: GitLab Values
+  path: /handbook/values/
