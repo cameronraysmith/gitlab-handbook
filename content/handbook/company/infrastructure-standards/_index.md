@@ -85,7 +85,7 @@ Learn more on the [sandbox realm handbook page](/handbook/company/infrastructure
 
 #### Group Environments
 
-**Are you looking for an AWS account or GCP project to deploy experimental or testing resources that you will share with your team?** You can request a Group AWS account or GCP project using the Sandbox Cloud. See the [handbook page for instructions](/handbook/company/infrastructure-standards/realms/sandbox/#groupteam-aws-account-or-gcp-project-non-production).
+**Are you looking for an AWS account or GCP project to deploy experimental or testing resources that you will share with your team?** You can request a Group AWS account or GCP project using the Sandbox Cloud. See the [handbook page for instructions](/handbook/company/infrastructure-standards/realms/sandbox/#collaborative-aws-account-or-gcp-project-non-production).
 
 #### Definition of Sandbox and Test Infrastructure
 

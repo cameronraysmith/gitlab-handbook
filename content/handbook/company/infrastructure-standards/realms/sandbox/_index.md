@@ -1,6 +1,6 @@
 ---
 title: "Sandbox Cloud Realm"
-description: "This handbook section defines the latest iteration of infrastructure standards for AWS and GCP across all departments and groups at GitLab."
+description: "This handbook section defines the latest iteration of infrastructure standards for AWS and GCP sandboxes across all departments and groups at GitLab."
 ---
 
 ### Quick links
@@ -17,15 +17,14 @@ description: "This handbook section defines the latest iteration of infrastructu
 
 #### Issue Tracking and Collaboration
 
-- [HackyStack issue tracking](https://gitlab.com/gitlab-com/infra-standards/hackystack/-/issues) (open source code feature development)
-- [CorpSec Infra issue tracking](https://gitlab.com/gitlab-com/gl-security/corp/issue-tracker/-/issues) (GitLab-specific topics and requests)
+- [HackyStack issue tracking](https://gitlab.com/gitlab-com/gl-security/identity/eng/hackystack-enhanced/-/issues) (feature development and bugs)
+- [CorpSec Infrastructure issue tracking](https://gitlab.com/gitlab-com/gl-security/corp/issue-tracker/-/issues) (GitLab-specific topics and requests)
 - `#sandbox-cloud-questions` Slack channel to ask questions and get help.
 
 #### Code and Examples
 
-- [HackyStack README](https://gitlab.com/gitlab-com/infra-standards/hackystack/-/blob/main/README.md)
-- [HackyStack source code](https://gitlab.com/gitlab-com/infra-standards/hackystack)
-- [HackyStack screenshots](https://gitlab.com/gitlab-com/infra-standards/hackystack/-/tree/main/docs/screenshots/)
+- [HackyStack Enhanced source code](https://gitlab.com/gitlab-com/gl-security/identity/eng/hackystack-enhanced)
+- [HackyStack Enhanced README](https://gitlab.com/gitlab-com/gl-security/identity/eng/hackystack-enhanced/-/blob/main/README.md)
 
 #### Infrastructure-as-Code
 
@@ -37,17 +36,13 @@ description: "This handbook section defines the latest iteration of infrastructu
 
 ## Overview
 
-The Sandbox Cloud is an automated provisioning platform for creating an AWS account or GCP project that you can use for demo/sandbox/testing purposes and is paid for by GitLab with consolidated invoice billing (no credit card required).
+The Sandbox Cloud is an automated provisioning platform for creating an AWS account or GCP project that you can use for demo, sandbox, testing and production-esque purposes, paid for by GitLab with consolidated invoice billing (no credit card required).
 
-This platform is powered by [HackyStack](https://gitlab.com/gitlab-com/infra-standards/hackystack), an open source project created by [Jeff Martin](https://gitlab.com/jeffersonmartin) and maintained by Jeff Martin and [Dillon Wheeler](https://gitlab.com/dillonwheeler) to automate the access request process using Okta integration, auto-assigning roles and permissions based on your department, and using the cloud provider API for provisioning your AWS account and/or GCP project.
+This platform is powered by [HackyStack Enhanced](https://gitlab.com/gitlab-com/gl-security/identity/eng/hackystack-enhanced), an open source Laravel application originally created by Jeff Martin, and currently maintained by Vlad Stoianovici. HackyStack automates the access request process using Okta integration, auto-assigns roles and permissions based on your department, and uses cloud provider APIs for provisioning your AWS account and GCP project.
 
-You can learn more in the [HackyStack High-Level Intro](https://docs.google.com/presentation/d/1kbaub1-ztxGCV7wAzhNWXsH5beIu_HAVGSBjr8-0qTw/edit#slide=id.gdfc093c5c0_0_11) presentation.
-
-The Sandbox Cloud is managed by the [IT Engineering](/handbook/security/corporate/) team. Please tag `Jeff Martin` in Slack with any questions.
+The Sandbox Cloud is managed by the [CorpSec Identity](/handbook/security/corporate/) team. Please ask in `#sandbox-cloud-questions` on Slack with any questions, or tag `@vlad` in a CorpSec issue.
 
 ### How to Get Started
-
-> We are currently at `beta` stability. Please post in `#sandbox-cloud-questions` if you see unexpected behavior.
 
 #### Individual AWS Account or GCP Project
 
@@ -62,7 +57,7 @@ Any team member can use the self service instructions below to provision an AWS 
 1. Please refresh your browser window every ~60 seconds until you see that your user account has changed from `Provisioning` to `Active`.
 1. See the instructions below for [Accessing your AWS Account](#accessing-your-aws-account) or [Accessing your GCP Project](#accessing-your-gcp-project).
 
-> You can sign-in with Okta, however please don't create a Cloud Account unless you intend to provision AWS resources. You can see the [screenshots](https://gitlab.com/gitlab-com/infra-standards/hackystack/-/tree/main/docs/screenshots/) of everything that a user sees.
+> You can sign-in with Okta, however please don't create a Cloud Account unless you intend to provision AWS resources.
 
 **Is your current AWS account experience problems?** Please ask for help in `#sandbox-cloud-questions`. If your problems are validated and approved for getting a new AWS account, please use the [New AWS Individual Account Rebuild Request](https://gitlab.com/gitlab-com/gl-security/corp/infra/issue-tracker/-/issues/new?issuable_template=aws_individual_account_rebuild_request) issue template.
 
@@ -78,13 +73,13 @@ This has immediate 28%+ cost savings by not having ephemeral infrastructure runn
 
 We will be working on AWS accounts in a future iteration.
 
-#### Group/Team AWS Account or GCP Project (Non-Production)
+#### Collaborative AWS Account or GCP Project (Non-Production)
 
-Any team member can request a new AWS account or GCP project for a specific project or working group, or for general usage by their department group for shared non-production resources.
+Any team member can request a new AWS account or GCP project for a specific project or working group, or for general usage by their department group for shared non-production resources. These are called Collaborative Accounts/Projects, as opposed to Individual Accounts/Projects, which every team member can self-provision from Sandbox Cloud.
 
 **No RED data is allowed in these accounts/projects.** Any RED data must be hosted in production AWS accounts or GCP projects managed by the appropriate Infrastructure Realm administrators (ex. `eng-infra-saas`, `it-infra`, etc.).
 
-Self-service creation and IAM management is not available yet for end users in HackyStack. In the meantime, we use access request style issue templates as our boring solution for security compliance reasons and the HackyStack administrators provision accounts and users using the Admin CLI.
+Collaborative Accounts/Projects self-service creation and IAM management is not available yet for end users in HackyStack. In the meantime, we use access request style issue templates as our boring solution for security compliance reasons and the HackyStack administrators provision accounts and users using the Admin CLI.
 
 - [Issue Template](https://gitlab.com/gitlab-com/gl-security/corp/issue-tracker/-/issues/new?issuable_template=aws_account_create): New AWS Group Workload (Multi-user) Account Request
 - [Issue Template](https://gitlab.com/gitlab-com/gl-security/corp/issue-tracker/-/issues/new?issuable_template=aws_account_iam_update): Add/Remove IAM Users from AWS Group Workload Account
@@ -101,7 +96,7 @@ Most environments are typically created in the [config-mgmt project](https://git
 
 You can learn more about GitLab.com SaaS on the [Production Architecture](/handbook/engineering/infrastructure-platforms/production/architecture/) handbook page.
 
-Any projects with [yellow or green](/handbook/security/policies_and_standards/data-classification-standard/#data-classification-levels) data usually are better suited for self management using [Group Projects](#groupteam-aws-account-or-gcp-project-non-production) using [Infrastructure Standards](/handbook/infrastructure-standards) guidelines.
+Any projects with [yellow or green](/handbook/security/policies_and_standards/data-classification-standard/#data-classification-levels) data usually are better suited for self management using [Group Projects](#collaborative-aws-account-or-gcp-project-non-production) using [Infrastructure Standards](/handbook/infrastructure-standards) guidelines.
 
 ##### Business Related
 
@@ -136,13 +131,6 @@ Self-hosted application infrastructure is determined on a case-by-case basis and
 See the [Domain Names and DNS Records](https://internal.gitlab.com/handbook/it/it-self-service/it-guides/domains-dns/) IT guide internal handbook page for more details.
 
 ## Terraform Environments
-
-In the [HackyStack v1.11 (November 2021) release](https://gitlab.com/gitlab-com/infra-standards/hackystack/-/blob/main/changelog/1.11.md), we introduced Terraform environment generation for GCP projects and a lot of underlying automation for GitOps with alpha stability. AWS will be supported in a future iteration.
-
-- [LucidChart Architecture Diagram Edit Source](https://lucid.app/lucidchart/b07c1d5a-17f4-40d9-abf4-5f773b597460/edit)
-- [LucidChart Architecture Diagram View Source](https://lucid.app/documents/view/b07c1d5a-17f4-40d9-abf4-5f773b597460) (password `WAUBVZA3bneq4oWx`)
-
-![LucidChart Architecture Diagram](https://lucid.app/publicSegments/view/2030e315-de55-481a-b155-851a8dad027c/image.jpeg)
 
 ### How Terraform Environments Work
 
@@ -205,104 +193,49 @@ In the [HackyStack v1.11 (November 2021) release](https://gitlab.com/gitlab-com/
 
 ## Delete an AWS account or GCP project
 
-Currently, deleting an AWS account or GCP project must be performed manually by IT Ops. This is done during offboarding for operational consistency. However, outside of offboarding, you must make a best effort to delete all resources within the account yourself. There may be a nominal monthly cost of a few dollars a month to keep the account in existence. At this time, this cost is deemed acceptable.
+When a team member departs GitLab, their individual sandbox accounts are automatically deprovisioned through Okta integration. For manual deletion of active accounts or projects outside of offboarding, please create a request in the [CorpSec issue tracker](https://gitlab.com/gitlab-com/gl-security/corp/issue-tracker/-/issues). Before requesting deletion, make a best effort to delete all resources within the account yourself.
 
-## Background Context and Problem Statement
+## Background and History
 
-**The oversimplified user story is "I need to spin up VM(s) or cluster(s) in GCP or AWS to try something (anything, may not be GitLab product specific), what's the company infrastructure standards for doing that?"**
+Over the years, GitLab's non-production infrastructure resources grew organically without accountability, cost controls, or security best practices across GCP and AWS. In FY21-Q3, company-wide [infrastructure standards](/handbook/company/infrastructure-standards/) were established with [labels, tags, and naming conventions](/handbook/company/infrastructure-standards/labels-tags/) and the concept of [realms](/handbook/company/infrastructure-standards/#gitlab-infrastructure-realms) to create separate security boundaries for different use cases.
 
-The goal is to create a frictionless approach for technical team members that includes the tagging needed for cost allocation, best practice security configurations, and streamline the provisioning of infrastructure without needing to wait several days or weeks for an access request to be approved and provisioned.
-
-This also reduces the burden on the accounting team that processes expense reports for team members each month. Each team member's account is now part of consolidated billing.
-
-### History
-
-Over the years, our non-production infrastructure resources have grown organically without accountability, cost controls, naming conventions, provisioning automation, or security best practices. This includes resources created in the GCP gitlab-internal project, AWS gitlab-np account, and DigitalOcean using [dev-resources](https://gitlab.com/gitlab-com/dev-resources).
-
-### Recent iterations
-
-[Epic 257](https://gitlab.com/groups/gitlab-com/gl-infra/-/epics/257) was created to iterate on our processes. In FY21-Q3, we created company-wide [infrastructure standards](/handbook/company/infrastructure-standards/) which solved the "naming things is hard" problem with [labels, tags, and naming conventions](/handbook/company/infrastructure-standards/labels-tags/) in our AWS and GCP organization accounts. The infrastructure standards define [realms](/handbook/company/infrastructure-standards/#gitlab-infrastructure-realms) to create separate security boundary namespaces for different use cases. For our sandbox use cases, we've created a [sandbox realm](/handbook/company/infrastructure-standards/realms/sandbox) for individual users and [department realms](/handbook/company/infrastructure-standards/labels-tags/#department-realms) for shared collaboration projects, notably the Engineering Development realm which allows each of the [department groups](/handbook/company/infrastructure-standards/labels-tags/#gitlab-department-group-gl_dept_group) (functional teams) to have a shared AWS account or GCP project for creating infrastructure.
-
-### Current iteration
-
-Jeff Martin developed the first release of [HackyStack](https://gitlab.com/hackystack/hackystack-portal) that powers the GitLab Sandbox Cloud. We developed the tooling in-house since the existing industry tools only solve 1-3 of the [Technical Problems We're Solving](#technical-problems-that-hackystack-is-solving) and we wanted to automate the workflow end-to-end.
-
-We are developing HackyStack as an open source project to allow other infrastructure or IT team to simplify their processes for provisioning sandbox accounts. HackyStack is not designed for individual use (yet). As we evolve, we'll be able to advocate HackyStack to partners and customers for deploying demo, testing, or training infrastructure without long manual provisioning documentation or burdening internal infrastructure team members.
+Jeff Martin developed the first release of [HackyStack](https://gitlab.com/hackystack/hackystack-portal) as an open source project to automate sandbox provisioning end-to-end. The codebase was later forked to [HackyStack Enhanced](https://gitlab.com/gitlab-com/gl-security/identity/eng/hackystack-enhanced) under the CorpSec Identity team for active development. Ownership and maintenance transferred from Jeff Martin to Vlad Stoianovici and the CorpSec Identity team.
 
 ### Business and financial impact
 
 - All infrastructure resources are associated with a user and department for cost allocation
 - Reduced or eliminated expense reports with AWS invoices for individual usage (consolidated billing)
 - Budgets and cost controls with Slack notifications to reduce abandoned test environment costs
-- Automated access request and provisioning process for IT Ops
+- Automated access request and provisioning process
 - Standardized organizational hierarchy and naming schema for AWS accounts and GCP projects
 - Automated security best practice controls and least privilege rights
-
-### Technical problems that HackyStack is solving
-
-1. **Self-Service Provisioning:** Creating an "easy button" for technical users at a company to get access to an AWS account or GCP project with zero manual provisioning by the IT team.
-1. **Cloud Agnostic:** Providing a universal interface that is cloud provider agnostic so you don't need to create different architecture and provisioning processes for AWS, GCP, etc.
-1. **Hierarchy:** Defining a standard reference architecture for organizational unit hierarchy.
-1. **Auto Labeling/Tagging:** Apply labels and tags to resource for cost management, infrastructure-as-code, and security policy compliance without users needing to remember to add tags.
-1. **Billing Costs per User:** Unified billing metrics across all cloud providers on a per-user, per-account/project, and per-group/team level.
-1. **Automated Access Requests:** Supplementing single sign-on (SSO) providers with pre-auth automated group membership provisioning with seamless manager approval(s)
-1. **Automated Access Approval Provisioning:** Supplementing single sign-on (SSO) providers with post-auth provisioning of infrastructure resources in one or more provider APIs.
-1. **GitOps Infrastructure-as-Code Provisioning:** Automatically creating Git projects with Terraform infrastructure-as-code scaffolding with security best practices that use CI/CD automation.
-1. **Standardized Infrastructure-as-Code Library:** Linking to a curated library of Terraform modules for easily deploying common infrastructure elements that follow company security best practices.
-1. **Daily Workflow Cost Controls:** Slack bots and notifications for users to easily provision or destroy infrastructure and threshold cost/usage report notifications.
+- Automated cleanup of departed team members' cloud resources through Okta integration (implemented November 2025), eliminating over $600K in annual cloud spend from abandoned accounts in FY26
 
 ### Tech Stack
 
-- [Laravel](https://laravel.com/docs/8.x) - web portal, CLI application, API provisioning handler
-- MySQL v5.7 - database
-- [Terraform v0.13+](https://www.terraform.io/) - Infrastructure as Code configuration
-- [AWS API](https://github.com/aws/aws-sdk-php)
-- [Google Cloud](https://github.com/googleapis/google-api-php-client)
-- [GitLab API](https://github.com/GitLabPHP/Client) - For Git SCM of Terraform configurations
-- [GitLab CI](https://docs.gitlab.com/ee/ci/) - For automated Terraform deployments
+- [Laravel 11](https://laravel.com/docs/11.x) (PHP 8.1) — web portal, CLI application, API provisioning handler
+- MySQL — database
+- [Terraform](https://www.terraform.io/) — infrastructure-as-code configuration
+- [AWS SDK for PHP](https://github.com/aws/aws-sdk-php)
+- [Google Cloud Client for PHP](https://github.com/googleapis/google-api-php-client)
+- [GitLab API](https://github.com/GitLabPHP/Client) — Git SCM of Terraform configurations
+- [GitLab CI](https://docs.gitlab.com/ee/ci/) — automated Terraform deployments
+- MCP Server (TypeScript) — programmatic access to Sandbox Cloud operations through HTTP API
 
-This project was built using Laravel instead of other viable languages due to Jeff's prior experience and proficiency with Laravel to achieve the most efficient time to business value. This builds on the success of the [GitLab Demo Systems](/handbook/customer-success/demo-systems/) that is powered by the [demosys-portal](https://gitlab.com/gitlab-com/customer-success/demo-systems/infrastructure/demosys-portal).
+### Recent developments
 
-For those who are not familiar with Laravel, it is the PHP equivalent of [Ruby on Rails](https://trends.google.com/trends/explore?date=all&q=ruby%20on%20rails,laravel) and [Django](https://trends.google.com/trends/explore?date=all&q=Django,laravel) and has seen [tremendous community popularity](https://packagist.org/packages/laravel/framework/stats) in recent years since PHP has made revolutionary improvements in recent years with PHP 5.x and PHP 7.x. This project also allows us to dogfood GitLab CI/CD capabilities for PHP projects.
+- **MCP HTTP API** (March 2026) — HTTPS endpoints on gitlabsandbox.cloud for programmatic access to Sandbox Cloud operations, eliminating the SSH/VPN dependency for automation
+- **Per-user MCP API keys** (March 2026) — individual API keys per user with SHA-256 hashing, replacing the shared API key model
+- **Okta integration** (March 2026) — OAuth client credentials flow with Okta for automated profile sync (department, title, manager) and webhook-driven account deprovisioning on employee departure
+- **Slack notifications framework** (March 2026) — cost digests, billing alerts, and decommission warnings delivered to users through Slack
+- **Bulk departed-user cleanup** (February 2026) — 263 accounts from departed users cleaned up across AWS and GCP, eliminating over $600K in annual cloud spend
 
-### Roadmap
+### Current priorities
 
-See the issue trackers for the latest up-to-date information.
+See the [Sandbox Cloud issues](https://gitlab.com/gitlab-com/gl-security/corp/issue-tracker/-/work_items?label_name%5B%5D=corpsys-sandbox-cloud) in the CorpSec issue tracker for the latest priorities and planned work.
 
-- [HackyStack issue tracking](https://gitlab.com/gitlab-com/infra-standards/hackystack/-/issues) (open source code feature development)
-- [CorpSec] Infrastructure issue tracking](https://gitlab.com/gitlab-com/gl-security/corp/issue-tracker/-/issues) (strategic or GitLab-specific issues)
+### How to contribute
 
-#### Current Projects
+Please post your ideas in `#sandbox-cloud-questions` on Slack or in the [CorpSec issue tracker](https://gitlab.com/gitlab-com/gl-security/corp/issue-tracker/-/issues/new) so we can discuss the best ways to implement them.
 
-1. [Released in v0.3](https://gitlab.com/gitlab-com/infra-standards/hackystack/-/blob/main/changelog/0.3.0.md)Add GCP project provisioning
-1. [Released in v1.11](https://gitlab.com/gitlab-com/infra-standards/hackystack/-/blob/main/changelog/1.11.md) Create GitOps project per Cloud Account
-1. [Released in v1.11](https://gitlab.com/gitlab-com/infra-standards/hackystack/-/blob/main/changelog/1.11.md) Add Terraform module library for users
-1. [it-infra#86 Project Playground](https://gitlab.com/gitlab-com/gl-security/corp/infra/issue-tracker/-/issues/86): Deprecate shared AWS accounts and GCP projects with legacy configurations including `dev-resources` and `support-resources`.
-1. [Released in v0.2](https://gitlab.com/gitlab-com/infra-standards/hackystack/-/blob/main/changelog/0.2.0.md) Create new group accounts with Admin CLI provisioning
-1. Add self-service provisioning and member management for group accounts
-1. Add automated access request audit reporting with IT ops issue tracker
-1. Add cost and usage reports for AWS and GCP
-1. Add Slack bots for easy infrastructure cost reporting and destroy button
-1. Implement and automate the GitLab Environment Toolkit (GET)
-
-#### Future Planning Themes
-
-**Phase 4** - Automated provisioning of AWS accounts and GCP projects for each user and team with streamlined/automated access requests (aka "Automate the manufacturing of everyone's green LEGO board"). This is being achieved with the HackyStack open source project that Jeff is building.
-
-**Phase 4.5** - Migrate everyone's resources in shared accounts into respective isolated accounts and apply labels/tags for cost management and reporting. See [it-infra#86 Project Playground](https://gitlab.com/gitlab-com/gl-security/corp/infra/issue-tracker/-/issues/86) for details.
-
-**Phase 5** - Curate centralized library of Terraform modules, Ansible roles, Packer images, Docker images, and other scripts that have best practice security standards are used for deploying common infrastructure (aka "Provide everyone a box of LEGO bricks and the tools to deploy them"). Integrate GitLab Environment Toolkit for deploying GitLab in decentralized test environments (user sandboxes, community member environments, etc). This will be open source with the community so partners and customer proofs of concept (POCs) can take advantage of what we have. This will solve Sid's request to ensuring we're all on the same page and using the same library for the millions of GitLab users.
-
-**Phase 6** - Create "easy button" for deploying the library of infrastructure (aka the LEGO kits) into a topology builder.
-
-**Product and Revenue Enablement** - Since a lot of provisioning functionality uses GitLab CI/CD and GitOps, we are dogfooding the GitLab product and allows users to manage their infrastructure-as-code in a GitLab repository and extend capabilities with other GitLab features as they see fit.
-
-**HackyStack and GitLab Premium Features** - We will eventually add premium features to HackyStack that would require features included with a GitLab paid subscription.
-
-### How to Contribute
-
-Please post your ideas on Slack or in the issue tracker so we can discuss the best ways to implement them.
-
-The GitLab Sandbox Cloud is a part-time side project for Jeff Martin, so we are not able to commit to firm timelines for feature development. We will try to resolve bugs promptly, however please comment in an issue and tag `@jeffersonmartin` if there is a feature or capability that needs to be prioritized.
-
-Please direct any questions about the Sandbox Cloud or HackyStack to Jeff Martin or Dave Smith.
+The Sandbox Cloud is maintained by the CorpSec Identity team. For questions, feature requests, or bug reports, tag `@vlad` in a CorpSec issue or ask in `#sandbox-cloud-questions`.
