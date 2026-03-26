@@ -20,7 +20,6 @@ Ensure maximum operational uptime of mission critical infrastructure and informa
 | | |
 |---|---|
 |Mitra Jozenazemian|[Security Manager](/job-description-library/security/security-incident-response-team/#manager-security-incident-response-team)|
-|Nicholas Slaughter|[Senior Security Manager](/job-description-library/security/security-incident-response-team/#senior-manager-security-incident-response-team)|
 |Robbie Dickson|[Security Manager](/job-description-library/security/security-incident-response-team/#manager-security-incident-response-team)|
 
 | | |
@@ -39,6 +38,7 @@ Ensure maximum operational uptime of mission critical infrastructure and informa
 |Sean Gillespie|[Senior Security Engineer](/job-description-library/security/security-incident-response-team/#senior-security-incident-response-team-engineer)|
 |Saksham Anand|[Security Engineer](/job-description-library/security/security-incident-response-team/#security-incident-response-team-engineer-intermediate)|
 |Dylan Stephenson|[Security Engineer](/job-description-library/security/security-incident-response-team/#security-incident-response-team-engineer-intermediate)|
+|Joel Clarke|[Security Engineer](/job-description-library/security/security-incident-response-team/#security-incident-response-team-engineer-intermediate)|
 
 ## <i class="fas fa-stream" id="biz-tech-icons"></i> Services We Provide
 
