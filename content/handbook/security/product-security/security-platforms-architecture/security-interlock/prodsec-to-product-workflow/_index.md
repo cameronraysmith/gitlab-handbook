@@ -128,7 +128,7 @@ By the end of this step, the following will be decided:
 |----------|-------|-------------|
 | **Criticality** | Maps to the work item template response | How critical the solution will be to the team and business. See [Prioritization Framework](#prioritization-framework) in the Maintenance workflow |
 | **SLO/RTO** | Based on the expected criticality | The response time (SLO) and recovery time (RTO) ProdSecEng will commit to once the tool is operational. See [SLO/RTO Commitments](#slorto-commitments) in the Maintenance workflow |
-| **Design decisions** | Based on the [automation best practices](https://internal.gitlab.com/handbook/security/product_security/product_security_engineering/automation_best_practices/) and requirements from the request | Key technical decisions including language choice, deployment model, data handling, and security considerations |
+| **Design decisions** | Based on the [automation best practices](https://internal.gitlab.com/handbook/security/product_security/product_security_engineering/automation_best_practices/) and requirements from the request | Key technical decisions including language choice, deployment model, data handling, and security considerations. Decisions should be recorded using the [ADR template](https://gitlab.com/gitlab-com/gl-security/product-security/product-security-engineering/product-security-engineering-team/-/blob/main/development_templates/adr_template.md) |
 
 ##### Step 4: Record decision and plan next steps
 
@@ -175,7 +175,7 @@ The transferring team initiates the process by completing the [handover work ite
 
 ##### Step 1: Understand the tool and its context
 
-The transferring team must provide enough information for ProdSecEng to understand the problem being solved, how the tool works, and who depends on it. This is captured through the [handover work item template](https://gitlab.com/gitlab-com/gl-security/product-security/product-security-engineering/product-security-engineering-team/-/issues/new?description_template=existing_tooling_automation_handover), which covers the customer problem and business process, current capabilities and users, and technical and architectural understanding.
+The transferring team must provide enough information for ProdSecEng to understand the problem being solved, how the tool works, and who depends on it. This is captured through the [handover work item template](https://gitlab.com/gitlab-com/gl-security/product-security/product-security-engineering/product-security-engineering-team/-/issues/new?description_template=existing_tooling_automation_handover), which covers the customer problem and business process, current capabilities and users, and technical and architectural understanding. If architectural decision records (ADRs) don't already exist, the transferring team should document key decisions retrospectively using the [ADR template](https://gitlab.com/gitlab-com/gl-security/product-security/product-security-engineering/product-security-engineering-team/-/blob/main/development_templates/adr_template.md).
 
 The discussions and decisions in the steps are discussed within this work item. If the tool is transferred to ProdSecEng then the detail and decisions are recorded in their [project inventory](https://internal.gitlab.com/handbook/security/product_security/product_security_engineering/) (accessible to GitLab Team Members only).
 
