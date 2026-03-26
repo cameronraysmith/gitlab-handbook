@@ -6,8 +6,14 @@ hierarchical YAML file representing the full organizational structure.
 
 Sections (_index.md) become nested mappings; leaf pages (other .md files)
 appear as items under their parent section.
+
+Usage:
+    python3 scripts/generate-toc.py                  # full depth to stdout
+    python3 scripts/generate-toc.py --max-depth 2    # truncate at depth 2
+    python3 scripts/generate-toc.py --all             # regenerate all tiers to data/
 """
 
+import argparse
 import re
 import sys
 from pathlib import Path
@@ -43,7 +49,7 @@ def extract_title(path: Path) -> str:
     return title or path.stem
 
 
-def build_tree(root: Path) -> dict:
+def build_tree(root: Path, max_depth: int | None = None, _depth: int = 0) -> dict:
     """Build a nested dict representing the section hierarchy.
 
     Each node has:
@@ -51,6 +57,9 @@ def build_tree(root: Path) -> dict:
       path: str           (URL path relative to /handbook/)
       sections: [node]    (child sections, from _index.md subdirs)
       pages: [leaf]       (leaf pages in this directory)
+
+    When max_depth is set, children beyond that depth are omitted.
+    Depth 0 is the root; depth 1 is the top-level sections, etc.
     """
     index = root / "_index.md"
     title = extract_title(index) if index.exists() else root.name
@@ -60,6 +69,10 @@ def build_tree(root: Path) -> dict:
 
     node = {"title": title, "path": url_path}
 
+    at_limit = max_depth is not None and _depth >= max_depth
+    if at_limit:
+        return node
+
     # Collect child sections (subdirectories that have _index.md).
     sections = []
     # Collect leaf pages (non-index .md files directly in this dir).
@@ -67,7 +80,7 @@ def build_tree(root: Path) -> dict:
 
     for child in sorted(root.iterdir()):
         if child.is_dir() and (child / "_index.md").exists():
-            sections.append(build_tree(child))
+            sections.append(build_tree(child, max_depth, _depth + 1))
         elif child.is_file() and child.suffix == ".md" and child.name != "_index.md":
             leaf_title = extract_title(child)
             leaf_rel = child.relative_to(CONTENT_ROOT.parent).with_suffix("")
@@ -81,22 +94,61 @@ def build_tree(root: Path) -> dict:
     return node
 
 
-def main() -> None:
-    if not CONTENT_ROOT.is_dir():
-        print(f"error: {CONTENT_ROOT} not found", file=sys.stderr)
-        sys.exit(1)
+TIERS = [
+    ("handbook-toc-depth-1.yaml", 1),
+    ("handbook-toc-depth-2.yaml", 2),
+    ("handbook-toc-full.yaml", None),
+]
 
-    tree = build_tree(CONTENT_ROOT)
+DATA_DIR = Path(__file__).resolve().parent.parent / "data"
 
-    # Emit clean YAML without anchors or aliases.
+
+def emit_yaml(tree: dict, dest) -> None:
     yaml.dump(
         tree,
-        sys.stdout,
+        dest,
         default_flow_style=False,
         allow_unicode=True,
         sort_keys=False,
         width=120,
     )
+
+
+def generate_all() -> None:
+    for filename, depth in TIERS:
+        tree = build_tree(CONTENT_ROOT, max_depth=depth)
+        out = DATA_DIR / filename
+        with out.open("w", encoding="utf-8") as f:
+            emit_yaml(tree, f)
+        line_count = out.read_text().count("\n")
+        print(f"  {filename}: {line_count} lines")
+
+
+def main() -> None:
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument(
+        "--max-depth",
+        type=int,
+        default=None,
+        help="truncate hierarchy at this depth (0=root only, 1=top sections, ...)",
+    )
+    parser.add_argument(
+        "--all",
+        action="store_true",
+        help="regenerate all tier files into data/",
+    )
+    args = parser.parse_args()
+
+    if not CONTENT_ROOT.is_dir():
+        print(f"error: {CONTENT_ROOT} not found", file=sys.stderr)
+        sys.exit(1)
+
+    if args.all:
+        generate_all()
+        return
+
+    tree = build_tree(CONTENT_ROOT, max_depth=args.max_depth)
+    emit_yaml(tree, sys.stdout)
 
 
 if __name__ == "__main__":
