@@ -17,8 +17,10 @@ The Global Voices TMRG has determined the three main objectives to generate impa
 
 ## Leads
 
-1. [Eliran Mesika](https://gitlab.com/eliran.mesika) - Lead
-1. [Marin Jankovski](https://gitlab.com/marin) - Co-Lead
+1. [Bindu Upadhyay](https://gitlab.com/binduupadhyay) - Co-Lead
+1. [Emily Chang](https://gitlab.com/emchang) - Co-Lead
+1. [Rakhi Reddy](https://gitlab.com/rakhireddy) - Co-Lead
+1. [Ravi Kumar](https://gitlab.com/rkumar555) - Co-Lead
 
 ## Executive Sponsors
 
