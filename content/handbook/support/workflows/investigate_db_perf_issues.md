@@ -21,19 +21,19 @@ Use this workflow when a customer reports performance symptoms that appear **dat
 
 1. Clarify **what is slow** and **for whom**:
 
-- Specific endpoints, actions, or workflows (for example, MR load, pipeline view, API calls)
-- Scope and impact (for example, user / project / entire instance)
+   - Specific endpoints, actions, or workflows (for example, MR load, pipeline view, API calls)
+   - Scope and impact (for example, user / project / entire instance)
 
 1. Capture **environment details** in the ticket:
 
-- GitLab version, deployment type (Omnibus / Helm / Dedicated), reference architecture size
-- Database engine/version, hosting (VM, managed DB, bare metal), HA/replica setup
+   - GitLab version, deployment type (Omnibus / Helm / Dedicated), reference architecture size
+   - Database engine/version, hosting (VM, managed DB, bare metal), HA/replica setup
 
 1. Confirm it is likely **DB-related**:
 
-- Metrics or logs showing high DB time, high `db_count`, lock waits, or obvious slow queries
+   - Metrics or logs showing high DB time, high `db_count`, lock waits, or obvious slow queries
 
-An example JQ query to identify Sidekiq events with long DB durations:
+   An example JQ query to identify Sidekiq events with long DB durations:
 
 ```shell
 cat current | jq -Rr 'fromjson? | select(.db_primary_duration_s != null and .db_primary_duration_s > 30) | [(.duration_s * 1000 | round / 1000), (.redis_duration_s * 1000 | round / 1000), (.db_primary_duration_s * 1000 | round / 1000), (.cpu_s * 1000 | round / 1000), ."meta.feature_category", .queue, .class, .correlation_id] | @tsv'
@@ -51,6 +51,7 @@ Gather enough to uniquely characterize the problem:
   - When the issue started, recent upgrades, config changes, or traffic spikes
 - **Key metrics / screenshots**:
   - DB CPU, I/O, connections, locks, slow query charts
+    - You can use [GitLab PostgreSQL Connection Calculator](https://postgresql-connection-calculator-759014.gitlab.io/) to calculate the maximum database connections.
 
 Keep these linked from the ticket for later use in issues/epics.
 
@@ -58,32 +59,32 @@ Keep these linked from the ticket for later use in issues/epics.
 
 1. **Search GitLab.com / Dedicated logs for similar patterns** (if you have access or through Infra):
 
-- Same worker names or endpoints
-- Same query signature or error text
-- Similar symptom patterns: timeouts, N+1-like behavior, memory spikes, etc.
-- Example Elastic search: https://log.gprd.gitlab.net/app/r/s/0Bvmn
+   - Same worker names or endpoints
+   - Same query signature or error text
+   - Similar symptom patterns: timeouts, N+1-like behavior, memory spikes, etc.
+   - Example Elastic search: https://log.gprd.gitlab.net/app/r/s/0Bvmn
 
 1. **Search GitLab issues** (`gitlab-org/gitlab` and relevant groups):
 
-- Search by:
-  - Worker or service names (for example, specific background jobs)
-  - Endpoint or feature names
-  - Query patterns or error strings
-- Filter by labels where relevant, for example:
-  - `performance`, `infradev`, `SLO::Missed`, `GitLab Dedicated`, `bug::availability`
-- Check any obvious related performance epics (for the affected area).
+   - Search by:
+     - Worker or service names (for example, specific background jobs)
+     - Endpoint or feature names
+     - Query patterns or error strings
+   - Filter by labels where relevant, for example:
+     - `performance`, `infradev`, `SLO::Missed`, `GitLab Dedicated`, `bug::availability`
+   - Check any obvious related performance epics (for the affected area).
 
 1. **Check infrastructure / Dedicated trackers**:
 
-- Look for GitLab.com / Dedicated incidents with similar:
-  - Symptoms (timeouts, high DB load, lock contention)
-  - Error messages or query patterns
-  - Workers / features
+   - Look for GitLab.com / Dedicated incidents with similar:
+     - Symptoms (timeouts, high DB load, lock contention)
+     - Error messages or query patterns
+     - Workers / features
 
 1. **Consult owning development group if needed**:
 
-- Use the RFC process to avoid investigating in isolation.
-- When you see a likely match but are unsure, @-mention the relevant group on an existing issue and briefly summarize customer evidence.
+   - Use the RFC process to avoid investigating in isolation.
+   - When you see a likely match but are unsure, @-mention the relevant group on an existing issue and briefly summarize customer evidence.
 
 ### 4. Decide: existing issue vs new issue
 
@@ -104,24 +105,24 @@ If there is an existing GitLab issue that matches the customer symptoms:
 
 1. If similar patterns **are** present on .com or Dedicated:
 
-- **Create a new issue** in `gitlab-org/gitlab` (or appropriate project) that:
-  - Summarizes the problem
-  - Includes evidence from both:
-    - The customer environment, and
-    - GitLab.com / Dedicated logs
-- Add labels such as:
-  - `customer`, `performance`, `infradev`, and deployment-type labels
-- Tag the owning group and link to any related epics.
-- Link the customer ticket to this new issue.
+   - **Create a new issue** in `gitlab-org/gitlab` (or appropriate project) that:
+     - Summarizes the problem
+     - Includes evidence from both:
+       - The customer environment, and
+       - GitLab.com / Dedicated logs
+   - Add labels such as:
+     - `customer`, `performance`, `infradev`, and deployment-type labels
+   - Tag the owning group and link to any related epics.
+   - Link the customer ticket to this new issue.
 
 1. If **no similar patterns** show up on .com / Dedicated:
 
-- Treat it as **potentially self-managed-specific**:
-  - Configuration, scaling, or environment-specific behavior
-- If the issue is **significant and reproducible**, still **open a GitLab issue** with:
-  - Clear reproduction notes
-  - Customer impact
-  - Any hypotheses (for example, schema, index, configuration, or workload characteristics)
+   - Treat it as **potentially self-managed-specific**:
+     - Configuration, scaling, or environment-specific behavior
+   - If the issue is **significant and reproducible**, still **open a GitLab issue** with:
+     - Clear reproduction notes
+     - Customer impact
+     - Any hypotheses (for example, schema, index, configuration, or workload characteristics)
 
 ### 5. Drive the database investigation
 
